@@ -83,11 +83,12 @@ AI 辅助的人类进化（AI-augmented human evolution）关注"人这一侧"�
 13. **科研闭环瓶颈**：评估AI科研加速不能用平均成功率外推；最弱任务环节、实验闭环、研究品味与监督决定端到端收益。
     - [研究加速报告：量化智能体研发效能](../../updates/2026-11-19/#item-15) · 2026-11-19
 14. **机器证明分层验真**：超长AI证明应先审计命题语义与关键证书，再用独立内核交叉复现；形式正确不能替代编码和可解释性审查。
+    - [黎曼猜想：形式化证明独立验证](../../updates/2026-11-29/#item-3) · 2026-11-29
     - [Navier–Stokes爆破证明：Claude协作与Lean核验](../../updates/2026-11-23/#navier-stokes-claude-lean) · 2026-11-23
     - [黎曼猜想形式化证明：多内核交叉验真](../../updates/2026-11-23/#item-7) · 2026-11-23
 15. **双目标任务分配**：人机分工要同时优化任务绩效与人的工作体验，显式建模对厌恶任务的规避，并随风险和决策主体调整权重。
     - [人机任务分配：绩效与体验协同权衡](../../updates/2026-11-25/#item-83) · 2026-11-25
-<!-- experience-seen: 2026-11-19/item-15 2026-11-20/item-5 2026-11-20/knowing-what-you-know 2026-11-23/item-7 2026-11-23/navier-stokes-claude-lean 2026-11-24/superintelligence-is-arriving-ai 2026-11-25/ai-assisted-programming 2026-11-25/calm-agent 2026-11-25/chatwise 2026-11-25/item-83 2026-11-26/ai-assisted-programming-and-labor-demand 2026-11-26/anthropic-ai 2026-11-26/item-44 -->
+<!-- experience-seen: 2026-11-23/item-7 2026-11-23/navier-stokes-claude-lean 2026-11-24/superintelligence-is-arriving-ai 2026-11-25/ai-assisted-programming 2026-11-25/calm-agent 2026-11-25/chatwise 2026-11-25/item-83 2026-11-26/ai-assisted-programming-and-labor-demand 2026-11-26/anthropic-ai 2026-11-26/item-44 2026-11-29/item-3 -->
 <!-- research-experience:end -->
 
 ## 相关工作
