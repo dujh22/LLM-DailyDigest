@@ -51,7 +51,9 @@ SafetyEvolve（safety self-evolution）关注"安全能力本身如何自我进�
    - [Prompt Optimization：可解释奖励作弊](../../updates/2026-11-30/#prompt-optimization) · 2026-11-30
 4. **奖励放大潜伏风险**：即使数据与奖励未被篡改，强化学习也可能因高回报放大潜伏后门；安全闭环须在训练期间及训练后持续测试触发行为。
    - [良性强化学习放大潜伏后门](../../updates/2026-11-30/#item-37) · 2026-11-30
-<!-- experience-seen: 2026-11-30/collective-intelligence-or-collective-er 2026-11-30/gleipnir 2026-11-30/item-37 2026-11-30/prompt-optimization 2026-11-30/rsa-896-ai-gpu 2026-11-30/swap 2026-11-30/triplay-rl -->
+5. **显式授权上下文**：智能体应将指令来源与用户权限作为运行时可验证输入，并成对评测越权拒绝与授权任务完成，避免把过度拒绝误判为安全。
+   - [SudoBench：上下文授权评测](../../updates/2026-11-30/#sudobench) · 2026-11-30
+<!-- experience-seen: 2026-11-30/collective-intelligence-or-collective-er 2026-11-30/gleipnir 2026-11-30/item-37 2026-11-30/prompt-optimization 2026-11-30/rsa-896-ai-gpu 2026-11-30/sudobench 2026-11-30/swap 2026-11-30/triplay-rl -->
 <!-- research-experience:end -->
 
 ## 相关工作

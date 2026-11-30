@@ -68,6 +68,7 @@ toc = true
    - [LARK：用 Lean 形式化验证 LLM 生成的 GPU Kernel](../../updates/2026-11-06/#lark-lean-llm-gpu-kernel) · 2026-11-06
    - [CompressionBench：编码智能体自主压缩 LLM 评测](../../updates/2026-11-06/#compressionbench-llm) · 2026-11-06
 3. **跨栈联合优化**：先建模引擎层级依赖和硬件能力，再联动算法、内核、通信与调度；单层最优常非端到端最优。
+   - [A-Train：智能体端到端训练优化](../../updates/2026-11-30/#a-train) · 2026-11-30
    - [Xing4.1-Preview：昇腾集群协同训练](../../updates/2026-11-29/#xing4-1-preview) · 2026-11-29
    - [Uni3Sim：统一系统级推理仿真](../../updates/2026-11-24/#uni3sim) · 2026-11-24
    - [RSIBench-Infra：生产级基础设施优化评测](../../updates/2026-11-19/#rsibench-infra) · 2026-11-19
@@ -146,7 +147,7 @@ toc = true
 15. **安全有状态沙箱**：生产级编程智能体应以最小权限隔离不可信操作，并原生支持状态持久化、回滚、分岔和迁移；无状态执行不足以承载长程任务。
     - [Codex 沙箱：跨平台权限隔离](../../updates/2026-11-19/#codex) · 2026-11-19
     - [CubeSandbox：状态化微虚拟机沙箱](../../updates/2026-11-18/#cubesandbox) · 2026-11-18
-<!-- experience-seen: 2026-11-23/contexture 2026-11-23/ctrl-gpu 2026-11-23/edagoat-eda-gpu 2026-11-24/dissparse-top-p 2026-11-24/shirudo-ebpf 2026-11-24/uni3sim 2026-11-25/glm-5-5-rsi 2026-11-25/hopper-4-bit-kv 2026-11-25/loomkv-kv 2026-11-25/mosaic 2026-11-25/noevera 2026-11-26/dfly2 2026-11-26/evolonai 2026-11-26/metaforge 2026-11-27/real2simlab 2026-11-29/801 2026-11-29/xing4-1-preview -->
+<!-- experience-seen: 2026-11-23/contexture 2026-11-23/ctrl-gpu 2026-11-23/edagoat-eda-gpu 2026-11-24/dissparse-top-p 2026-11-24/shirudo-ebpf 2026-11-24/uni3sim 2026-11-25/glm-5-5-rsi 2026-11-25/hopper-4-bit-kv 2026-11-25/loomkv-kv 2026-11-25/mosaic 2026-11-25/noevera 2026-11-26/dfly2 2026-11-26/evolonai 2026-11-26/metaforge 2026-11-27/real2simlab 2026-11-29/801 2026-11-29/xing4-1-preview 2026-11-30/a-train -->
 <!-- research-experience:end -->
 
 ## 相关工作

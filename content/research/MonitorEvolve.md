@@ -58,7 +58,8 @@ toc = true
    - [ExpGuard：经验风险预测与在线修复](../../updates/2026-11-25/#expguard) · 2026-11-25
    - [DoppelVet：对照式更新安全验证](../../updates/2026-11-25/#doppelvet) · 2026-11-25
    - [DriftGuard：因果归因式记忆漂移检测](../../updates/2026-11-20/#driftguard) · 2026-11-20
-5. **副作用层执行约束**：长程约束应落在真实系统副作用，跨动作保留策略状态，并以权限、验证和接管封闭执行边界。
+5. **副作用层执行约束**：长程约束应落在真实系统副作用，跨动作保留策略状态，并将指令来源与权限作为可验证上下文；越权拦截与合法任务完成须分开评测。
+   - [SudoBench：上下文授权评测](../../updates/2026-11-30/#sudobench) · 2026-11-30
    - [Siren：弱沙盒越界评估](../../updates/2026-11-25/#siren) · 2026-11-25
    - [Tether：可验证有状态策略执行](../../updates/2026-11-21/#tether) · 2026-11-21
    - [授权边界智能体：可审计实验执行](../../updates/2026-11-21/#item-26) · 2026-11-21
@@ -96,7 +97,7 @@ toc = true
     - [PROVE：证据驱动的协议强化](../../updates/2026-11-26/#prove) · 2026-11-26
 15. **环外密封验收**：自我改进的升级判定应交给改进环不可见的独立评判器，并在未见环境中顺序检验，避免环内误差和迁移落差制造虚假进步。
     - [SealedLoop：环外密封评判](../../updates/2026-11-26/#sealedloop) · 2026-11-26
-<!-- experience-seen: 2026-11-23/epistemic-guard 2026-11-23/metr-3-6 2026-11-23/openai-ai 2026-11-24/centry 2026-11-24/io-ai 2026-11-24/sro 2026-11-24/superintelligence-is-arriving-ai 2026-11-25/clr 2026-11-25/detection-gap 2026-11-25/doppelvet 2026-11-25/evolutionary-ai-control 2026-11-25/expguard 2026-11-25/interrogation-protocols 2026-11-25/item-123 2026-11-25/item-152 2026-11-25/item-29 2026-11-25/item-69 2026-11-25/p-tap 2026-11-25/siren 2026-11-26/item-23 2026-11-26/prove 2026-11-26/recordroute 2026-11-26/report-inconsistency 2026-11-26/sealedloop 2026-11-28/conartist 2026-11-28/dapo-v 2026-11-28/fork 2026-11-28/item-28 2026-11-28/judiact 2026-11-28/step-grm 2026-11-30/gleipnir 2026-11-30/swap -->
+<!-- experience-seen: 2026-11-23/epistemic-guard 2026-11-23/metr-3-6 2026-11-23/openai-ai 2026-11-24/centry 2026-11-24/io-ai 2026-11-24/sro 2026-11-24/superintelligence-is-arriving-ai 2026-11-25/clr 2026-11-25/detection-gap 2026-11-25/doppelvet 2026-11-25/evolutionary-ai-control 2026-11-25/expguard 2026-11-25/interrogation-protocols 2026-11-25/item-123 2026-11-25/item-152 2026-11-25/item-29 2026-11-25/item-69 2026-11-25/p-tap 2026-11-25/siren 2026-11-26/item-23 2026-11-26/prove 2026-11-26/recordroute 2026-11-26/report-inconsistency 2026-11-26/sealedloop 2026-11-28/conartist 2026-11-28/dapo-v 2026-11-28/fork 2026-11-28/item-28 2026-11-28/judiact 2026-11-28/step-grm 2026-11-30/gleipnir 2026-11-30/sudobench 2026-11-30/swap -->
 <!-- research-experience:end -->
 
 ## 相关工作
