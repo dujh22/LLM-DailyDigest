@@ -50,7 +50,12 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
    - [Fin-RSI：统一金融技能与自改进](../../updates/2026-11-25/#fin-rsi) · 2026-11-25
 3. **稀疏权重搜索**：成熟模型可优先搜索少量关键权重实现低成本自改进，不必默认采用端到端反向传播。
    - [Weight Coding：智能体直接编辑模型权重](../../updates/2026-11-25/#weight-coding) · 2026-11-25
-4. **数学证明可信链**：AI生成重大数学结论时，应把命题一致性、依赖透明、独立复现与多内核检查设为发布门槛，不能以代码可编译代替可信度。
+4. **数学证明可信链**：AI生成或搜索重大数学结论时，应检查命题语义、上游依赖、人类可读解释、独立复现与多内核结果；搜索还应输出独立检查器可验的证书。代码可编译只证明编码内一致性。
+   - [VP≠VNP证明：形式验证仍需语义复核](../../updates/2026-11-30/#vp-vnp) · 2026-11-30
+   - [SkyLadder：可认证逐阶搜索](../../updates/2026-11-30/#skyladder) · 2026-11-30
+   - [黎曼猜想衍生成果：Lean链式形式化验证](../../updates/2026-11-30/#lean) · 2026-11-30
+   - [黎曼猜想证明：压缩后多内核验证](../../updates/2026-11-30/#item-12) · 2026-11-30
+   - [AxiomProver：模块复用与开曲线证明](../../updates/2026-11-30/#axiomprover) · 2026-11-30
    - [黎曼猜想：形式化证明独立验证](../../updates/2026-11-29/#item-3) · 2026-11-29
    - [OpenAI Math：AI批量生成数学证明](../../updates/2026-11-26/#openai-math-ai) · 2026-11-26
    - [Cogentic：自主证明分解复杂度](../../updates/2026-11-26/#cogentic) · 2026-11-26
@@ -71,7 +76,17 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
    - [Play2Evolve：趣味反馈驱动游戏演化](../../updates/2026-11-27/#play2evolve) · 2026-11-27
 10. **状态资产化**：长程生成应将跨阶段差异编码为可验证、可复用、带版本的主动状态，并由层级智能体协同更新，而非无限扩充全局上下文。
     - [StateWeaver：故事状态转换协同](../../updates/2026-11-28/#stateweaver) · 2026-11-28
-<!-- experience-seen: 2026-11-25/ai-assisted-programming 2026-11-25/fin-rsi 2026-11-25/hfm 2026-11-25/weight-coding 2026-11-25/wemm-ecom 2026-11-26/ai-assisted-programming-and-labor-demand 2026-11-26/ai-buckingham 2026-11-26/cogentic 2026-11-26/dots 2026-11-26/egse 2026-11-26/medskill-e 2026-11-26/openai-math-ai 2026-11-26/patternminer 2026-11-26/powerfix 2026-11-26/sports-agent 2026-11-27/i2vt 2026-11-27/play2evolve 2026-11-28/casper 2026-11-28/gameanything 2026-11-28/stateweaver 2026-11-29/item-3 -->
+11. **形式模块复用**：大规模形式化应把已验证定理封装为可导入模块，并统一证明接口；这样可并行拼装衍生结果，但必须显式传递上游公理与未验证前提。
+    - [Left to Solve：众包智能体证明流水线](../../updates/2026-11-30/#left-to-solve) · 2026-11-30
+    - [黎曼猜想衍生成果：Lean链式形式化验证](../../updates/2026-11-30/#lean) · 2026-11-30
+    - [AxiomProver：模块复用与开曲线证明](../../updates/2026-11-30/#axiomprover) · 2026-11-30
+12. **轨迹经验蒸馏**：部署后适应用户漂移时，应把交互轨迹蒸馏为可迁移的中间经验再更新策略，避免用单一奖励丢失可复用监督。
+    - [OEAR：在策略经验蒸馏](../../updates/2026-11-30/#oear) · 2026-11-30
+13. **交互双方共演化**：多阶段交互中若任一方行为会漂移，应让双方模型共同更新，并把跨阶段有效决策沉淀为策略图等可复用结构。
+    - [CoE-Agent：医患共演化策略图](../../updates/2026-11-30/#coe-agent) · 2026-11-30
+14. **分布定向演化**：启发式优化应保留可靠种子目标，再按任务分布进化少量可解释的决胜项；不要默认追求跨分布通用的复杂规则。
+    - [EvoScore：进化装箱评分规则](../../updates/2026-11-30/#evoscore) · 2026-11-30
+<!-- experience-seen: 2026-11-25/ai-assisted-programming 2026-11-25/fin-rsi 2026-11-25/hfm 2026-11-25/weight-coding 2026-11-25/wemm-ecom 2026-11-26/ai-assisted-programming-and-labor-demand 2026-11-26/ai-buckingham 2026-11-26/cogentic 2026-11-26/dots 2026-11-26/egse 2026-11-26/medskill-e 2026-11-26/openai-math-ai 2026-11-26/patternminer 2026-11-26/powerfix 2026-11-26/sports-agent 2026-11-27/i2vt 2026-11-27/play2evolve 2026-11-28/casper 2026-11-28/gameanything 2026-11-28/stateweaver 2026-11-29/item-3 2026-11-30/axiomprover 2026-11-30/coe-agent 2026-11-30/deepmind-rsi 2026-11-30/evoscore 2026-11-30/item-12 2026-11-30/lean 2026-11-30/left-to-solve 2026-11-30/oear 2026-11-30/rsa-896-ai-gpu 2026-11-30/skyladder 2026-11-30/vp-vnp -->
 <!-- research-experience:end -->
 
 ## 相关工作
