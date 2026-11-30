@@ -67,7 +67,8 @@ toc = true
 3. **组件化环境重组**：将意图、规则、数据、服务与工具拆成可复用原子，通过重组扩展环境，比逐任务手工搭建更易维护和演化。
    - [LegoEnv：通过模块化重组实现智能体环境自演化](../../updates/2026-11-03/#legoenv) · 2026-11-03
    - [从手工到自进化：Agent 环境扩展五篇论文](../../updates/2026-10-30/#agent) · 2026-10-30
-4. **闭环环境修复**：环境上线前应用探测执行、强弱模型质量锚点和对抗审计排查缺陷；训练中还应异步修补被策略利用的验证器。
+4. **闭环环境修复**：环境上线前应用探测执行、质量锚点和对抗审计排查缺陷；修复时按错误对策略结果的反事实影响排序，训练中异步修补验证器。
+   - [Counterfactual Debugging：因果定位迁移失效](../../updates/2026-11-30/#counterfactual-debugging) · 2026-11-30
    - [Online Environment Repair：在线修复验证环境](../../updates/2026-11-25/#online-environment-repair) · 2026-11-25
    - [Openhagen Worlds：校准式科学发现环境](../../updates/2026-11-20/#openhagen-worlds) · 2026-11-20
    - [Benchmark Factory：无标签质量锚点造基准](../../updates/2026-11-17/#benchmark-factory) · 2026-11-17
@@ -143,7 +144,7 @@ toc = true
     - [MobileGym-Lite：完整覆盖与功能裁剪](../../updates/2026-11-19/#mobilegym-lite) · 2026-11-19
     - [RISE：全图交互环境扩展](../../updates/2026-11-17/#rise) · 2026-11-17
     - [EnvOpt：自动优化智能体的固定环境](../../updates/2026-11-06/#envopt) · 2026-11-06
-<!-- experience-seen: 2026-11-21/silicongym-eda 2026-11-21/turingspace 2026-11-23/search-rsi 2026-11-24/scape 2026-11-25/benchmint 2026-11-25/cua-see 2026-11-25/habitats 2026-11-25/item-63 2026-11-25/online-environment-repair 2026-11-25/robouniverse-10k 2026-11-25/vade 2026-11-26/3dcodefactory-3d 2026-11-26/cf-reward 2026-11-27/repofactory 2026-11-28/gremlin 2026-11-28/memphis -->
+<!-- experience-seen: 2026-11-23/search-rsi 2026-11-24/scape 2026-11-25/benchmint 2026-11-25/cua-see 2026-11-25/habitats 2026-11-25/item-63 2026-11-25/online-environment-repair 2026-11-25/robouniverse-10k 2026-11-25/vade 2026-11-26/3dcodefactory-3d 2026-11-26/cf-reward 2026-11-27/repofactory 2026-11-28/gremlin 2026-11-28/memphis 2026-11-30/counterfactual-debugging -->
 <!-- research-experience:end -->
 
 ## 相关工作

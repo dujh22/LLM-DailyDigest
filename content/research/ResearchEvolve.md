@@ -42,7 +42,12 @@ toc = true
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **形式化不替代审验**：重大主张应公开源码、数据与机器可检验证据；形式化只保证编码链条，仍需外部专家核对命题、假设及原稿一致性。
+1. **形式化不替代审验**：重大主张应公开源码、依赖与可独立编译的机器证据；形式化只保证已编码链条，仍需专家核对命题语义、假设、可信基及原稿一致性。
+   - [VP≠VNP证明：形式验证仍需语义复核](../../updates/2026-11-30/#vp-vnp) · 2026-11-30
+   - [SkyLadder：可认证逐阶搜索](../../updates/2026-11-30/#skyladder) · 2026-11-30
+   - [黎曼猜想衍生成果：Lean链式形式化验证](../../updates/2026-11-30/#lean) · 2026-11-30
+   - [黎曼猜想证明：压缩后多内核验证](../../updates/2026-11-30/#item-12) · 2026-11-30
+   - [AxiomProver：模块复用与开曲线证明](../../updates/2026-11-30/#axiomprover) · 2026-11-30
    - [OpenAI Math：AI批量生成数学证明](../../updates/2026-11-26/#openai-math-ai) · 2026-11-26
    - [Cogentic：自主证明分解复杂度](../../updates/2026-11-26/#cogentic) · 2026-11-26
    - [VP≠VNP：AI生成Lean证明](../../updates/2026-11-25/#vp-vnp-ai-lean) · 2026-11-25
@@ -72,6 +77,7 @@ toc = true
    - [CLAIMNOV：基于原子主张的科研创意新颖性评估](../../updates/2026-11-06/#claimnov) · 2026-11-06
    - [Ai2 发布新颖性评判基准，揭示 LLM 裁判高度不稳定](../../updates/2026-10-29/#ai2-llm) · 2026-10-29
 3. **执行与控制评测**：评测应采用真实任务、领域指标并执行产物，标明搜索与评价控制权；预测任务按决策时点隔离证据，验证拆成可追溯义务，无逐步真值时用统计证据，并以捷径基线排除泄漏与投机。
+   - [SkyLadder：可认证逐阶搜索](../../updates/2026-11-30/#skyladder) · 2026-11-30
    - [DRBench Pro：知识树驱动的深研评测](../../updates/2026-11-28/#drbench-pro) · 2026-11-28
    - [REE：开放科研能力评测](../../updates/2026-11-26/#ree) · 2026-11-26
    - [时序知识图谱预言机：区分药靶预测与记忆](../../updates/2026-11-26/#item-86) · 2026-11-26
@@ -153,6 +159,7 @@ toc = true
    - [验证器更强不等于发现质量更高：提议池构成才是关键](../../updates/2026-11-06/#item-66) · 2026-11-06
    - [rTaste：科研智能体是否具有研究品味？早期科研判断评测](../../updates/2026-10-30/#rtaste) · 2026-10-30
 8. **多智能体需协作机制**：增加智能体数量不会自动改善科研决策；应隔离候选演化，设置非对称审查角色，并以验证后共享、冲突解决和证据稳定度停止维持多样性与可信度。
+   - [Left to Solve：众包智能体证明流水线](../../updates/2026-11-30/#left-to-solve) · 2026-11-30
    - [TabbyML多智能体团队：契约驱动系统优化](../../updates/2026-11-27/#tabbyml) · 2026-11-27
    - [可追溯多智能体科研社区](../../updates/2026-11-23/#item-3) · 2026-11-23
    - [非对称角色与信念差控制](../../updates/2026-11-23/#item-23) · 2026-11-23
@@ -184,6 +191,8 @@ toc = true
    - [CONFIRM：可信智能体神经影像科学报告治理框架](../../updates/2026-11-03/#confirm) · 2026-11-03
    - [RSI-Master：受控实验驱动的自主模型改进](../../updates/2026-10-30/#rsi-master) · 2026-10-30
 10. **演化可复用资产**：长期自进化应沉淀工作流、工具、脚手架和技能，而非只保留单次答案；可复用资产更利于跨任务迁移与持续改进。
+    - [Left to Solve：众包智能体证明流水线](../../updates/2026-11-30/#left-to-solve) · 2026-11-30
+    - [AxiomProver：模块复用与开曲线证明](../../updates/2026-11-30/#axiomprover) · 2026-11-30
     - [PhyEvo-Mic-RSI：物理引导显微分析自进化](../../updates/2026-11-25/#phyevo-mic-rsi) · 2026-11-25
     - [科学论证迁移：显式脚手架训练](../../updates/2026-11-23/#item-25) · 2026-11-23
     - [Auto-Alpha：测试驱动因子研究闭环](../../updates/2026-11-20/#auto-alpha) · 2026-11-20
@@ -250,7 +259,7 @@ toc = true
     - [AI编码、拟合与迭代科学模型](../../updates/2026-11-08/#item-22) · 2026-11-08
     - [SAGE：LLM 智能体发现复杂网络的分层控制方程](../../updates/2026-11-06/#sage-llm) · 2026-11-06
     - [RecRSI：机制引导的推荐算法自动发现框架](../../updates/2026-11-06/#recrsi) · 2026-11-06
-<!-- experience-seen: 2026-11-21/claude-lean 2026-11-21/item-26 2026-11-21/sailsearch 2026-11-23/claude 2026-11-23/item-23 2026-11-23/item-25 2026-11-23/item-3 2026-11-23/item-7 2026-11-23/minimax 2026-11-23/navier-stokes-claude-lean 2026-11-24/item-4 2026-11-24/lean 2026-11-24/matharness 2026-11-24/mlevolver 2026-11-24/superintelligence-is-arriving-ai 2026-11-24/vp-vnp 2026-11-25/9-4 2026-11-25/beyond-accuracy 2026-11-25/gpt-6 2026-11-25/hfm 2026-11-25/item-151 2026-11-25/item-71 2026-11-25/leannext 2026-11-25/noevera 2026-11-25/pde 2026-11-25/phyevo-mic-rsi 2026-11-25/recurscibench-rsi 2026-11-25/tea-leaves 2026-11-25/vp-vnp-ai-lean 2026-11-26/agent-as-a-verifier 2026-11-26/ai-buckingham 2026-11-26/cogentic 2026-11-26/item-86 2026-11-26/openai-math-ai 2026-11-26/patternminer 2026-11-26/ree 2026-11-27/tabbyml 2026-11-28/casper 2026-11-28/drbench-pro 2026-11-28/soars -->
+<!-- experience-seen: 2026-11-23/claude 2026-11-23/item-23 2026-11-23/item-25 2026-11-23/item-3 2026-11-23/item-7 2026-11-23/minimax 2026-11-23/navier-stokes-claude-lean 2026-11-24/item-4 2026-11-24/lean 2026-11-24/matharness 2026-11-24/mlevolver 2026-11-24/superintelligence-is-arriving-ai 2026-11-24/vp-vnp 2026-11-25/9-4 2026-11-25/beyond-accuracy 2026-11-25/gpt-6 2026-11-25/hfm 2026-11-25/item-151 2026-11-25/item-71 2026-11-25/leannext 2026-11-25/noevera 2026-11-25/pde 2026-11-25/phyevo-mic-rsi 2026-11-25/recurscibench-rsi 2026-11-25/tea-leaves 2026-11-25/vp-vnp-ai-lean 2026-11-26/agent-as-a-verifier 2026-11-26/ai-buckingham 2026-11-26/cogentic 2026-11-26/item-86 2026-11-26/openai-math-ai 2026-11-26/patternminer 2026-11-26/ree 2026-11-27/tabbyml 2026-11-28/casper 2026-11-28/drbench-pro 2026-11-28/soars 2026-11-30/axiomprover 2026-11-30/item-12 2026-11-30/lean 2026-11-30/left-to-solve 2026-11-30/skyladder 2026-11-30/vp-vnp -->
 <!-- research-experience:end -->
 
 ## 相关工作

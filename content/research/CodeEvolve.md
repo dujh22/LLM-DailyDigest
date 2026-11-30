@@ -57,7 +57,8 @@ toc = true
    - [EvoTrias：智能体程序进化的权力分立架构](../../updates/2026-11-13/#evotrias) · 2026-11-13
    - [AI 智能体自主优化原子模拟数值算法](../../updates/2026-11-12/#item-94) · 2026-11-12
    - [ServerBench：编码智能体设计专用 LLM 服务系统的评测基准](../../updates/2026-11-06/#serverbench-llm) · 2026-11-06
-2. **证据边界校准**：代码评判不能只看单一参考、模型分或可执行性；应按任务校准规格、测试、实现与产品质量维度的证据边界，并检查错误通过、泄漏、越权和过度规定。
+2. **证据边界校准**：代码评判不能只看单一参考、模型分或可执行性；应校准规格、测试、实现与产品质量证据，随机化坐标等无关因素，并检查误过、泄漏、越权、过度规定和隐蔽捷径。
+   - [LLM-AAD：随机平移消除中心偏置](../../updates/2026-11-30/#llm-aad) · 2026-11-30
    - [GameAnything：灵感驱动可玩世界生成](../../updates/2026-11-28/#gameanything) · 2026-11-28
    - [Play2Evolve：趣味反馈驱动游戏演化](../../updates/2026-11-27/#play2evolve) · 2026-11-27
    - [SWE-Gym-Verified：执行证据式数据审计](../../updates/2026-11-25/#swe-gym-verified) · 2026-11-25
@@ -71,6 +72,7 @@ toc = true
    - [AutoRefine：基于工作流结果自动校准代码评判器](../../updates/2026-11-12/#autorefine) · 2026-11-12
    - [不可能代码，评分几乎不变：代码评判模型复现实验](../../updates/2026-11-03/#item-39) · 2026-11-03
 3. **目标硬件闭环**：系统性能搜索须闭环到目标硬件实测；跨后端迁移还需显式建模硬件能力、栈级依赖与成本。
+   - [RSA-896：AI移植GPU格筛](../../updates/2026-11-30/#rsa-896-ai-gpu) · 2026-11-30
    - [芯片PPA优化：模型挖掘成熟设计余量](../../updates/2026-11-19/#ppa) · 2026-11-19
    - [EmbedGym：虚拟硬件闭环调试](../../updates/2026-11-18/#embedgym) · 2026-11-18
    - [Accelerate Bench：应用级程序优化评测](../../updates/2026-11-18/#accelerate-bench) · 2026-11-18
@@ -111,6 +113,7 @@ toc = true
    - [HEMO：面向多目标组合优化的脚手架自演化](../../updates/2026-10-30/#hemo) · 2026-10-30
    - [Evolving Agent Teams：可演化智能体团队突破优化局部最优](../../updates/2026-10-29/#evolving-agent-teams) · 2026-10-29
 6. **群体保多样性**：固定单智能体容易陷入局部最优；并行群体、动态重组与经验共享可维持候选多样性并扩大搜索边界。
+   - [MiniMax内部评估：多智能体逆向重构](../../updates/2026-11-30/#minimax) · 2026-11-30
    - [TabbyML多智能体团队：契约驱动系统优化](../../updates/2026-11-27/#tabbyml) · 2026-11-27
    - [PDE元求解器：多智能体帕累托演化](../../updates/2026-11-25/#pde) · 2026-11-25
    - [MOSAIC：记忆组织式反模仿搜索](../../updates/2026-11-25/#mosaic) · 2026-11-25
@@ -123,7 +126,8 @@ toc = true
    - [SIGame：代码策略自我改进](../../updates/2026-11-20/#sigame) · 2026-11-20
    - [Option-GRPO：代码选项分层强化学习](../../updates/2026-11-19/#option-grpo) · 2026-11-19
    - [SeaFlow：基于语义任务分解的自演化智能体工作流](../../updates/2026-11-03/#seaflow) · 2026-11-03
-8. **执行轨迹自训练**：轨迹自训练不必依赖同题群组比较；可从高价值检查点分支，或提取单条执行轨迹的直接反馈，将失败现场和恢复示范转为训练信号。
+8. **执行轨迹自训练**：轨迹自训练不必依赖同题群组比较；可从高价值检查点分支、提取单轨迹反馈，或把失败程序投影到自生成的已验证见证，将失败现场转为方向性监督。
+   - [Repair Witnesses：自举见证监督代码修复](../../updates/2026-11-30/#repair-witnesses) · 2026-11-30
    - [DFPO：单轨迹直接反馈优化](../../updates/2026-11-28/#dfpo) · 2026-11-28
    - [SWE-Trail：历史引导的编码智能体轨迹收集](../../updates/2026-11-04/#swe-trail) · 2026-11-04
    - [ReTerm：让Code Agent从失败恢复中递归自我改进](../../updates/2026-11-04/#reterm-code-agent) · 2026-11-04
@@ -162,6 +166,7 @@ toc = true
     - [Harness-of-Harness：证据驱动持续开发](../../updates/2026-11-17/#harness-of-harness) · 2026-11-17
     - [Soei：面向多智能体软件工程的证据与意图结构化可观测性](../../updates/2026-10-30/#soei) · 2026-10-30
 12. **机制引导搜索**：用机制假设定位少量可干预结构，并以领域语言、方向性问题、层级知识或结构化反例约束搜索，比在任意代码或权重空间试错更省预算且便于迁移。
+    - [EvoScore：进化装箱评分规则](../../updates/2026-11-30/#evoscore) · 2026-11-30
     - [Kolpona：无梯度神经元编程](../../updates/2026-11-28/#kolpona) · 2026-11-28
     - [LeanNeXt：假设驱动架构发现](../../updates/2026-11-25/#leannext) · 2026-11-25
     - [量子纠错解码：DSL语法进化](../../updates/2026-11-20/#dsl) · 2026-11-20
@@ -181,6 +186,7 @@ toc = true
     - [Thomson问题：智能体搜索与精确认证](../../updates/2026-11-16/#thomson) · 2026-11-16
     - [Pdb 还是 Bash：用 Pass_X@k 比较智能体调试接口](../../updates/2026-11-12/#pdb-bash-pass-x-k) · 2026-11-12
 14. **证明携带代码**：高风险或昂贵难执行的生成代码，应携带机器可复核的等价性、安全或最优性证书，并明确形式化覆盖；部分验证不可外推整体可信，重大主张还须独立复核。
+    - [SkyLadder：可认证逐阶搜索](../../updates/2026-11-30/#skyladder) · 2026-11-30
     - [OpenAI Math：AI批量生成数学证明](../../updates/2026-11-26/#openai-math-ai) · 2026-11-26
     - [量子算法智能体：Lean验证式电路优化](../../updates/2026-11-24/#lean) · 2026-11-24
     - [SailSearch：双智能体辅助算法发现](../../updates/2026-11-21/#sailsearch) · 2026-11-21
@@ -194,7 +200,7 @@ toc = true
 15. **义务驱动终止**：补丁满足全部任务义务后应触发独立终止判定；无上限的继续探索会浪费预算，甚至撤销已正确的解。
     - [Evidence Interpretation：检查证据边界判定](../../updates/2026-11-19/#evidence-interpretation) · 2026-11-19
     - [终止滞后：编程智能体早已解题却迟迟不停](../../updates/2026-11-13/#item-32) · 2026-11-13
-<!-- experience-seen: 2026-11-21/formalfixer-rtl 2026-11-21/sailsearch 2026-11-23/claude 2026-11-23/edagoat-eda-gpu 2026-11-23/grok-bot 2026-11-23/item-10 2026-11-23/splitbench 2026-11-23/zhulong-se 2026-11-24/dive 2026-11-24/hoh 2026-11-24/lean 2026-11-24/shirudo-ebpf 2026-11-25/autoseco 2026-11-25/detection-gap 2026-11-25/fgl 2026-11-25/leannext 2026-11-25/margin 2026-11-25/mosaic 2026-11-25/notary 2026-11-25/online-environment-repair 2026-11-25/pde 2026-11-25/stcg 2026-11-25/swe-gym-verified 2026-11-25/wactorz 2026-11-26/3dcodefactory-3d 2026-11-26/autorlbench-rl 2026-11-26/dots 2026-11-26/fwsp 2026-11-26/openai-math-ai 2026-11-26/pax 2026-11-26/precept 2026-11-26/transharness 2026-11-27/play2evolve 2026-11-27/tabbyml 2026-11-28/dfpo 2026-11-28/gameanything 2026-11-28/kolpona 2026-11-28/ooas -->
+<!-- experience-seen: 2026-11-23/claude 2026-11-23/edagoat-eda-gpu 2026-11-23/grok-bot 2026-11-23/item-10 2026-11-23/splitbench 2026-11-23/zhulong-se 2026-11-24/dive 2026-11-24/hoh 2026-11-24/lean 2026-11-24/shirudo-ebpf 2026-11-25/autoseco 2026-11-25/detection-gap 2026-11-25/fgl 2026-11-25/leannext 2026-11-25/margin 2026-11-25/mosaic 2026-11-25/notary 2026-11-25/online-environment-repair 2026-11-25/pde 2026-11-25/stcg 2026-11-25/swe-gym-verified 2026-11-25/wactorz 2026-11-26/3dcodefactory-3d 2026-11-26/autorlbench-rl 2026-11-26/dots 2026-11-26/fwsp 2026-11-26/openai-math-ai 2026-11-26/pax 2026-11-26/precept 2026-11-26/transharness 2026-11-27/play2evolve 2026-11-27/tabbyml 2026-11-28/dfpo 2026-11-28/gameanything 2026-11-28/kolpona 2026-11-28/ooas 2026-11-30/evoscore 2026-11-30/llm-aad 2026-11-30/minimax 2026-11-30/repair-witnesses 2026-11-30/rsa-896-ai-gpu 2026-11-30/skyladder -->
 <!-- research-experience:end -->
 
 ## 相关工作

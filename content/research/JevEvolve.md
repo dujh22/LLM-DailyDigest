@@ -44,6 +44,7 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **闭集直接评分**：输出可结构化时优先单次前向直接评分；候选空间过大则按查询证据收缩菜单，高频判断可显著降低延迟和成本。
+   - [Decision Models：低成本检索重排](../../updates/2026-11-30/#decision-models) · 2026-11-30
    - [SOARS：系统一辅助检索重排](../../updates/2026-11-28/#soars) · 2026-11-28
    - [Prefill1：固定前缀单词元判决](../../updates/2026-11-25/#prefill1) · 2026-11-25
    - [EEG-Jev：单次前向统一脑电决策](../../updates/2026-11-25/#eeg-jev) · 2026-11-25
@@ -77,6 +78,7 @@ toc = true
    - [Q64：共享上下文候选评分与联合适配读出网络](../../updates/2026-11-06/#q64) · 2026-11-06
    - [Glance：生成器即重排器](../../updates/2026-10-30/#glance) · 2026-10-30
 3. **轻量读出与蒸馏**：冻结或复用生成骨干，再训练轻量读出或蒸馏多教师软分布，可把推理收益压入单遍评分并减少模型驻留。
+   - [Gleipnir：单次前向轨迹监控](../../updates/2026-11-30/#gleipnir) · 2026-11-30
    - [PixelOne：搜索教师空间蒸馏](../../updates/2026-11-28/#pixelone) · 2026-11-28
    - [GLiDE：推理蒸馏单遍决策](../../updates/2026-11-20/#glide) · 2026-11-20
    - [System 1决策模型：冻结编码器对比答题](../../updates/2026-11-19/#system-1) · 2026-11-19
@@ -141,7 +143,9 @@ toc = true
    - [Jev-as-a-Reward：概率安全评判验证](../../updates/2026-11-18/#jev-as-a-reward) · 2026-11-18
    - [行动者、评判者还是教师？长时程智能体中的决策模型](../../updates/2026-11-14/#item-11) · 2026-11-14
    - [RLiD：在决策平面强化学习语言智能体](../../updates/2026-11-06/#rlid) · 2026-11-06
-9. **呈现与注入鲁棒**：答案表征应保留集合、顺序或距离等真实结构，同时隔离展示顺序、标签、修辞和追加文本；用结构匹配编码与来源隔离复判抵抗操控。
+9. **呈现与注入鲁棒**：答案表征应保留集合、距离及有信息的先验排序，隔离无关顺序、标签、修辞和追加文本。低成本监控遇自适应规避仅作首道门，须高强度复判兜底。
+   - [Gleipnir：单次前向轨迹监控](../../updates/2026-11-30/#gleipnir) · 2026-11-30
+   - [Decision Models：低成本检索重排](../../updates/2026-11-30/#decision-models) · 2026-11-30
    - [Tree Attention：消除决策顺序敏感性](../../updates/2026-11-25/#tree-attention) · 2026-11-25
    - [DeciForm：答案空间结构感知决策](../../updates/2026-11-25/#deciform) · 2026-11-25
    - [Antares-Smaug：未见攻击泛化评测](../../updates/2026-11-25/#antares-smaug) · 2026-11-25
@@ -167,7 +171,8 @@ toc = true
     - [Microsoft-Decision-1.1：校准置信度与弃权](../../updates/2026-11-18/#microsoft-decision-1-1) · 2026-11-18
     - [ZeroPoint：轻量级能量决策模型](../../updates/2026-11-12/#zeropoint) · 2026-11-12
     - [决策模型充当编程智能体策略门：显式边界提升风险检测并减少误报](../../updates/2026-11-06/#item-131) · 2026-11-06
-12. **结构化语义输入**：记忆应按决策效用检索，长期任务按事件谱系保留时序证据并抽象程序；标签、原子问题、工具返回及变长标识须显式建模语义、长度与内容。
+12. **结构化语义输入**：记忆应按决策效用检索；流式长历史可压入定长递归状态，事件谱系与程序抽象保留时序证据。标签、原子问题及工具返回须显式建模。
+    - [MemJev：定长递归视觉记忆](../../updates/2026-11-30/#memjev) · 2026-11-30
     - [Procedure Memory：情节驱动的程序记忆](../../updates/2026-11-26/#procedure-memory) · 2026-11-26
     - [Needwise：免生成需求级决策](../../updates/2026-11-25/#needwise) · 2026-11-25
     - [DKnown-Jev-2：篇章级答案证据分类](../../updates/2026-11-25/#dknown-jev-2) · 2026-11-25
@@ -204,7 +209,7 @@ toc = true
     - [RELOAD：通过层循环扩展类型化决策模型推理](../../updates/2026-11-08/#reload) · 2026-11-08
 15. **日志反馈校准**：只有已选动作反馈时，应采用适合日志化Bandit的评分规则训练决策头，避免把未观测候选当负例，并同步监控校准与选择性风险。
     - [基于日志化 Bandit 反馈学习校准决策头](../../updates/2026-11-13/#bandit) · 2026-11-13
-<!-- experience-seen: 2026-11-23/altair-nidhogg 2026-11-23/dm-prm 2026-11-23/item-26 2026-11-23/jevrisk 2026-11-23/lever 2026-11-23/so-arena 2026-11-24/adapt 2026-11-24/molrejev 2026-11-24/omnidecisionbench 2026-11-25/antares-smaug 2026-11-25/catway 2026-11-25/deciform 2026-11-25/decision-models 2026-11-25/dknown-jev-2 2026-11-25/eeg-jev 2026-11-25/eegjev 2026-11-25/geodecisions 2026-11-25/item-128 2026-11-25/jev-2 2026-11-25/jevagentharness-jev 2026-11-25/jevbench 2026-11-25/needwise 2026-11-25/prefill1 2026-11-25/s1arena-mm 2026-11-25/tree-attention 2026-11-25/voyag 2026-11-26/lost-in-translation 2026-11-26/procedure-memory 2026-11-28/adaptrouter 2026-11-28/pixelone 2026-11-28/rap 2026-11-28/soars -->
+<!-- experience-seen: 2026-11-23/altair-nidhogg 2026-11-23/dm-prm 2026-11-23/item-26 2026-11-23/jevrisk 2026-11-23/lever 2026-11-23/so-arena 2026-11-24/adapt 2026-11-24/molrejev 2026-11-24/omnidecisionbench 2026-11-25/antares-smaug 2026-11-25/catway 2026-11-25/deciform 2026-11-25/decision-models 2026-11-25/dknown-jev-2 2026-11-25/eeg-jev 2026-11-25/eegjev 2026-11-25/geodecisions 2026-11-25/item-128 2026-11-25/jev-2 2026-11-25/jevagentharness-jev 2026-11-25/jevbench 2026-11-25/needwise 2026-11-25/prefill1 2026-11-25/s1arena-mm 2026-11-25/tree-attention 2026-11-25/voyag 2026-11-26/lost-in-translation 2026-11-26/procedure-memory 2026-11-28/adaptrouter 2026-11-28/pixelone 2026-11-28/rap 2026-11-28/soars 2026-11-30/decision-models 2026-11-30/gleipnir 2026-11-30/memjev -->
 <!-- research-experience:end -->
 
 ## 相关工作

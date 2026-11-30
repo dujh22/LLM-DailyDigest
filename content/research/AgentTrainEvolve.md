@@ -98,6 +98,7 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
    - [GUI 智能体的高效自适应训练：学习位置与 rollout 范围联合优化](../../updates/2026-10-30/#gui-rollout) · 2026-10-30
    - [ConCal：通过续程共享校准长程智能体动作价值](../../updates/2026-10-29/#concal) · 2026-10-29
 5. **长程信用细化**：终局奖励应借内部状态提示、执行反馈、语义阶段或责任模块下沉到关键动作；可靠的单轨迹反馈可免去同题群组比较。全局失败时，用策略续跑估值并以过程或反事实校准。
+   - [上下文价值学习：词元级信用分配](../../updates/2026-11-30/#item-31) · 2026-11-30
    - [OOAS：聚合反馈驱动的动态转向](../../updates/2026-11-28/#ooas) · 2026-11-28
    - [DFPO：单轨迹直接反馈优化](../../updates/2026-11-28/#dfpo) · 2026-11-28
    - [SPLICE：学习者条件选项拼接](../../updates/2026-11-26/#splice) · 2026-11-26
@@ -147,6 +148,7 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
    - [ZEST-Search：零标签异构协同演化训练工具高效搜索智能体](../../updates/2026-10-30/#zest-search) · 2026-10-30
    - [The Trinity：能力驱动的多模态智能体递归自我改进](../../updates/2026-10-29/#the-trinity) · 2026-10-29
 8. **失败恢复训练**：多轮RL的主要增益常是错误恢复而非单步知识；应把失败现场、恢复示范和续跑结果显式纳入训练。
+   - [Repair Witnesses：自举见证监督代码修复](../../updates/2026-11-30/#repair-witnesses) · 2026-11-30
    - [SPLICE：学习者条件选项拼接](../../updates/2026-11-26/#splice) · 2026-11-26
    - [DeLoop：重复动作自监督脱环](../../updates/2026-11-17/#deloop) · 2026-11-17
    - [SteerDistill：闭环教师引导的 LLM 智能体量化](../../updates/2026-11-13/#steerdistill-llm) · 2026-11-13
@@ -160,6 +162,7 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
    - [多轮强化学习究竟提升了 LLM 智能体的什么能力？](../../updates/2026-11-05/#llm-3) · 2026-11-05
    - [GUI 智能体的高效自适应训练：学习位置与 rollout 范围联合优化](../../updates/2026-10-30/#gui-rollout) · 2026-10-30
 10. **在策略经验蒸馏**：蒸馏应在学生实际访问的状态上，以执行证据校准动作或自然语言监督，并确保轨迹只依赖部署可见信息；无需复制隐藏思维链，逐词拟合教师反而会掩盖退化。
+    - [OEAR：在策略经验蒸馏](../../updates/2026-11-30/#oear) · 2026-11-30
     - [CoT-Proxy：跨格式长程策略蒸馏](../../updates/2026-11-26/#cot-proxy) · 2026-11-26
     - [CARE-OPD：覆盖采集与证据回放](../../updates/2026-11-26/#care-opd) · 2026-11-26
     - [CGSI：上下文对齐技能内化](../../updates/2026-11-25/#cgsi) · 2026-11-25
@@ -218,6 +221,7 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
     - [BuggyMLE：可控注错扩展工程难度](../../updates/2026-11-20/#buggymle) · 2026-11-20
     - [终端长程任务的真实深度测量与合成](../../updates/2026-11-03/#item-30) · 2026-11-03
 15. **部署经验飞轮**：将真实执行与用户反馈按后续轨迹增益及对当前优化的边际贡献策展，经技能验证、修复和分阶段再训练形成飞轮；仅内化验证通过且梯度方向有益的经验。
+    - [SRE：单反馈锚定探索](../../updates/2026-11-30/#sre) · 2026-11-30
     - [vSFT：语言监督式测试时调优](../../updates/2026-11-26/#vsft) · 2026-11-26
     - [E2L：梯度对齐经验演化](../../updates/2026-11-25/#e2l) · 2026-11-25
     - [From Acting to Learning：优化器感知梯度选样](../../updates/2026-11-23/#from-acting-to-learning) · 2026-11-23
@@ -231,7 +235,7 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
     - [NorthCUA：以规模化经验加速计算机操作智能体](../../updates/2026-11-04/#northcua) · 2026-11-04
     - [CUA-Master：开放世界双循环递归改进计算机使用智能体](../../updates/2026-11-04/#cua-master) · 2026-11-04
     - [百度搜索通过在线反馈闭环实现递归自我进化](../../updates/2026-11-01/#item-1) · 2026-11-01
-<!-- experience-seen: 2026-11-21/silicongym-eda 2026-11-21/zerovln 2026-11-23/ctrl-gpu 2026-11-23/dm-prm 2026-11-23/from-acting-to-learning 2026-11-23/search-rsi 2026-11-23/sh-prm 2026-11-23/weir 2026-11-24/adapt 2026-11-24/agrimanager 2026-11-24/duopra 2026-11-24/stride 2026-11-24/tool-to-self 2026-11-25/avalon-m1 2026-11-25/cgsi 2026-11-25/co-graft 2026-11-25/e2l 2026-11-25/epro 2026-11-25/fgl 2026-11-25/habitats 2026-11-25/harness-rehearsal 2026-11-25/item-20 2026-11-25/item-63 2026-11-25/jko-grpo-wasserstein 2026-11-25/mspo 2026-11-25/online-environment-repair 2026-11-25/refocus 2026-11-25/rlvb 2026-11-25/swe-gym-verified 2026-11-25/vade 2026-11-26/care-opd 2026-11-26/cf-reward 2026-11-26/cot-proxy 2026-11-26/feast 2026-11-26/maco-rl 2026-11-26/prior 2026-11-26/prove 2026-11-26/splice 2026-11-26/sports-agent 2026-11-26/u-statistics-powered-llm-reasoning 2026-11-26/vsft 2026-11-28/autorl 2026-11-28/dfpo 2026-11-28/gremlin 2026-11-28/ooas -->
+<!-- experience-seen: 2026-11-23/ctrl-gpu 2026-11-23/dm-prm 2026-11-23/from-acting-to-learning 2026-11-23/search-rsi 2026-11-23/sh-prm 2026-11-23/weir 2026-11-24/adapt 2026-11-24/agrimanager 2026-11-24/duopra 2026-11-24/stride 2026-11-24/tool-to-self 2026-11-25/avalon-m1 2026-11-25/cgsi 2026-11-25/co-graft 2026-11-25/e2l 2026-11-25/epro 2026-11-25/fgl 2026-11-25/habitats 2026-11-25/harness-rehearsal 2026-11-25/item-20 2026-11-25/item-63 2026-11-25/jko-grpo-wasserstein 2026-11-25/mspo 2026-11-25/online-environment-repair 2026-11-25/refocus 2026-11-25/rlvb 2026-11-25/swe-gym-verified 2026-11-25/vade 2026-11-26/care-opd 2026-11-26/cf-reward 2026-11-26/cot-proxy 2026-11-26/feast 2026-11-26/maco-rl 2026-11-26/prior 2026-11-26/prove 2026-11-26/splice 2026-11-26/sports-agent 2026-11-26/u-statistics-powered-llm-reasoning 2026-11-26/vsft 2026-11-28/autorl 2026-11-28/dfpo 2026-11-28/gremlin 2026-11-28/ooas 2026-11-30/item-31 2026-11-30/oear 2026-11-30/repair-witnesses 2026-11-30/sre -->
 <!-- research-experience:end -->
 
 ## 相关工作

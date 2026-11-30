@@ -72,7 +72,8 @@ toc = true
    - [表面之下：智能体演化中被忽视的可靠性、成本与迁移问题](../../updates/2026-11-08/#item-41) · 2026-11-08
    - [智能体脚手架显著影响固定 LLM 的银行合规表现](../../updates/2026-11-05/#llm-2) · 2026-11-05
    - [TraceTrial-Bench：智能体运行框架可靠性与故障归因基准](../../updates/2026-10-29/#tracetrial-bench) · 2026-10-29
-3. **全链路证据留痕**：过程归因应记录会话、决策、工具调用、状态与产物的可验证关联，并声明证据的资源、生命周期与授权边界；自述或单项检查不足以证明完成。
+3. **全链路证据留痕**：过程归因应记录会话、决策、工具调用、状态与产物的可验证关联，并声明证据边界；服务方自报Token或推理强度不可信时，应以随机配对和序贯检验外部审计。
+   - [SWAP：无参考推理投入审计](../../updates/2026-11-30/#swap) · 2026-11-30
    - [L2C：反馈驱动的工作流演化](../../updates/2026-11-19/#l2c) · 2026-11-19
    - [受治理实验全程审计](../../updates/2026-11-19/#item-36) · 2026-11-19
    - [Evidence Interpretation：检查证据边界判定](../../updates/2026-11-19/#evidence-interpretation) · 2026-11-19
@@ -143,7 +144,7 @@ toc = true
     - [Transport-Safe Evaluation：轨迹感知的随时有效审计](../../updates/2026-11-25/#transport-safe-evaluation) · 2026-11-25
     - [Verification Transport：抽象边界验证迁移](../../updates/2026-11-16/#verification-transport) · 2026-11-16
     - [EnvOS：动态环境下计算机使用智能体的审计与证据评估](../../updates/2026-10-30/#envos) · 2026-10-30
-<!-- experience-seen: 2026-11-19/done-but-still-working 2026-11-19/evidence-interpretation 2026-11-19/item-36 2026-11-19/item-47 2026-11-19/l2c 2026-11-19/ragharnessdebugger-jev 2026-11-19/score 2026-11-21/item-24 2026-11-24/item-67 2026-11-25/item-108 2026-11-25/item-133 2026-11-25/jevagentharness-jev 2026-11-25/transport-safe-evaluation 2026-11-26/recordroute -->
+<!-- experience-seen: 2026-11-24/item-67 2026-11-25/item-108 2026-11-25/item-133 2026-11-25/jevagentharness-jev 2026-11-25/transport-safe-evaluation 2026-11-26/recordroute 2026-11-30/swap -->
 <!-- research-experience:end -->
 
 ## 相关工作
