@@ -87,7 +87,8 @@ toc = true
    - [互补策展与整合驱动的智能体长期记忆](../../updates/2026-10-30/#item-70) · 2026-10-30
    - [TrawMem：面向任务角色自适应工作空间的智能体记忆](../../updates/2026-10-29/#trawmem) · 2026-10-29
    - [ETAMem：面向长期对话智能体的异构记忆解耦与对齐](../../updates/2026-10-29/#etamem) · 2026-10-29
-3. **证据溯源与验真**：长期记忆应保留来源、时态、派生谱系和外部执行结果；修正须回溯源头并让冲突证据汇合，不能只改错误出现处。
+3. **证据溯源与验真**：长期记忆应保留来源、时态、外部执行结果及足以决定结论的支持证书，无须保存完整血缘；修正须回溯源头并汇合冲突证据。
+   - [证书式记忆依赖修复](../../updates/2026-11-30/#item-44) · 2026-11-30
    - [MMMem：任务感知多模态经验固化](../../updates/2026-11-25/#mmmem) · 2026-11-25
    - [lumimax：深度证据链知识网络](../../updates/2026-11-25/#lumimax) · 2026-11-25
    - [ExpGuard：经验风险预测与在线修复](../../updates/2026-11-25/#expguard) · 2026-11-25
@@ -362,7 +363,7 @@ toc = true
     - [智能体需要睡眠吗？睡眠启发的记忆巩固](../../updates/2026-11-06/#item-129) · 2026-11-06
     - [Reglos：递归自我改进的自演化个人记忆智能体](../../updates/2026-11-05/#reglos) · 2026-11-05
     - [EvoGuard：缓解在线技能演化中的性能退化](../../updates/2026-11-05/#evoguard) · 2026-11-05
-<!-- experience-seen: 2026-11-23/embodied-harness 2026-11-23/epistemic-guard 2026-11-23/groupassistbench 2026-11-23/item-45 2026-11-23/memonce 2026-11-23/memory-tax 2026-11-23/navttt 2026-11-23/zhulong-se 2026-11-24/engram 2026-11-24/evovim 2026-11-24/hoh 2026-11-24/hyperharness 2026-11-24/memanto 2026-11-24/memt-1-0-pro 2026-11-24/respacebench 2026-11-24/skill-state 2026-11-24/vaw 2026-11-25/dmc-5 2026-11-25/expguard 2026-11-25/integral-deltanet 2026-11-25/item-105 2026-11-25/item-117 2026-11-25/item-64 2026-11-25/lumimax 2026-11-25/mimpa 2026-11-25/mmmem 2026-11-25/motion-mamba-2-0 2026-11-25/mxi-memicl 2026-11-25/notary 2026-11-25/reharness 2026-11-25/robolivemem 2026-11-25/sleep 2026-11-25/spatialcraft 2026-11-25/xmind 2026-11-26/dualpm 2026-11-26/egse 2026-11-26/home 2026-11-26/item-87 2026-11-26/knowledge-base-gradient-descent 2026-11-26/leto 2026-11-26/memru 2026-11-26/metadecomp 2026-11-26/procedure-memory 2026-11-26/sag-mem 2026-11-26/sim 2026-11-26/ssa 2026-11-26/task-memory 2026-11-28/bide-mem 2026-11-28/contextfact 2026-11-28/item-23 2026-11-28/merit 2026-11-29/801 2026-11-30/2026-ai-rsi 2026-11-30/endogenous-forgetting 2026-11-30/evomoskill 2026-11-30/memjev 2026-11-30/tima -->
+<!-- experience-seen: 2026-11-23/embodied-harness 2026-11-23/epistemic-guard 2026-11-23/groupassistbench 2026-11-23/item-45 2026-11-23/memonce 2026-11-23/memory-tax 2026-11-23/navttt 2026-11-23/zhulong-se 2026-11-24/engram 2026-11-24/evovim 2026-11-24/hoh 2026-11-24/hyperharness 2026-11-24/memanto 2026-11-24/memt-1-0-pro 2026-11-24/respacebench 2026-11-24/skill-state 2026-11-24/vaw 2026-11-25/dmc-5 2026-11-25/expguard 2026-11-25/integral-deltanet 2026-11-25/item-105 2026-11-25/item-117 2026-11-25/item-64 2026-11-25/lumimax 2026-11-25/mimpa 2026-11-25/mmmem 2026-11-25/motion-mamba-2-0 2026-11-25/mxi-memicl 2026-11-25/notary 2026-11-25/reharness 2026-11-25/robolivemem 2026-11-25/sleep 2026-11-25/spatialcraft 2026-11-25/xmind 2026-11-26/dualpm 2026-11-26/egse 2026-11-26/home 2026-11-26/item-87 2026-11-26/knowledge-base-gradient-descent 2026-11-26/leto 2026-11-26/memru 2026-11-26/metadecomp 2026-11-26/procedure-memory 2026-11-26/sag-mem 2026-11-26/sim 2026-11-26/ssa 2026-11-26/task-memory 2026-11-28/bide-mem 2026-11-28/contextfact 2026-11-28/item-23 2026-11-28/merit 2026-11-29/801 2026-11-30/2026-ai-rsi 2026-11-30/endogenous-forgetting 2026-11-30/evomoskill 2026-11-30/item-44 2026-11-30/memjev 2026-11-30/tima -->
 <!-- research-experience:end -->
 
 ## 相关工作
