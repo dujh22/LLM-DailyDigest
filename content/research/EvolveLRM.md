@@ -129,6 +129,7 @@ toc = true
    - [A-RSI：零数据多模态递归自我改进的自适应任务刷新](../../updates/2026-10-31/#a-rsi) · 2026-10-31
    - [LongZero：零外部数据增强长上下文推理](../../updates/2026-10-30/#longzero) · 2026-10-30
 10. **测试时扩展保多样**：测试时扩展应按语义策略而非文本分支计数，保留跨深度候选并继承前次有效推理；选择端用双向或逐项验证，避免投票固化错误。
+    - [TT-RSI：递归蒸馏测试时改进](../../updates/2026-11-30/#tt-rsi) · 2026-11-30
     - [TT-RSI：测试时递归自我改进](../../updates/2026-11-25/#tt-rsi) · 2026-11-25
     - [LPC-MCTS：表征共享式探索计数](../../updates/2026-11-18/#lpc-mcts) · 2026-11-18
     - [AGPV：智能体引导过程验证](../../updates/2026-11-17/#agpv) · 2026-11-17
@@ -183,7 +184,7 @@ toc = true
 15. **群体估计控偏稳方差**：奖励依赖同组答案时，GRPO基线会扭曲协作目标；应采用无偏组目标，并按悲观方差估计自适应调整组规模。
     - [U-Statistics-Powered LLM Reasoning：悲观估计自适应组规模](../../updates/2026-11-26/#u-statistics-powered-llm-reasoning) · 2026-11-26
     - [群体依赖奖励下，GRPO会演变为零和锦标赛](../../updates/2026-11-06/#grpo) · 2026-11-06
-<!-- experience-seen: 2026-11-21/pair-med 2026-11-23/creditfilter 2026-11-23/ctrl-gpu 2026-11-23/dm-prm 2026-11-23/item-25 2026-11-23/item-49 2026-11-23/item-53 2026-11-23/sh-prm 2026-11-23/structure-over-scale 2026-11-24/pbpt 2026-11-24/thrifty 2026-11-25/anchorcredit 2026-11-25/aprm 2026-11-25/clr 2026-11-25/elgo 2026-11-25/epro 2026-11-25/item-123 2026-11-25/item-56 2026-11-25/mspo 2026-11-25/pmopd 2026-11-25/tt-rsi 2026-11-25/vopd 2026-11-26/briar 2026-11-26/dart 2026-11-26/u-statistics-powered-llm-reasoning 2026-11-28/ars-vlm 2026-11-28/dapo-v 2026-11-28/saepo 2026-11-28/verilogic -->
+<!-- experience-seen: 2026-11-23/creditfilter 2026-11-23/ctrl-gpu 2026-11-23/dm-prm 2026-11-23/item-25 2026-11-23/item-49 2026-11-23/item-53 2026-11-23/sh-prm 2026-11-23/structure-over-scale 2026-11-24/pbpt 2026-11-24/thrifty 2026-11-25/anchorcredit 2026-11-25/aprm 2026-11-25/clr 2026-11-25/elgo 2026-11-25/epro 2026-11-25/item-123 2026-11-25/item-56 2026-11-25/mspo 2026-11-25/pmopd 2026-11-25/tt-rsi 2026-11-25/vopd 2026-11-26/briar 2026-11-26/dart 2026-11-26/u-statistics-powered-llm-reasoning 2026-11-28/ars-vlm 2026-11-28/dapo-v 2026-11-28/saepo 2026-11-28/verilogic 2026-11-30/tt-rsi -->
 <!-- research-experience:end -->
 
 ## 相关工作

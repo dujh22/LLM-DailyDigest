@@ -1,0 +1,61 @@
++++
+title = 'NewAgent'
+proposer = '杜晋华'
+since = '2026-11-30'
+date = 2026-11-30T00:00:00+08:00
+draft = false
+toc = true
++++
+
+# NewAgent
+
+> 研究方向：**新 Agent 产品**——跟踪面向终端用户的 Agent 产品（桌面 / 办公 Agent、常驻个人 Agent、超级应用内嵌 Agent）的形态演进、厂商赛马与商业化，关注"哪种 Agent 产品形态正在胜出、为什么胜出"，而非单个模型或单项 Agent 技术。
+
+## 研究范畴
+
+NewAgent（new agent product watch）是本站的横向跟踪方向，与 [NewModel]({{< relref "/research/NewModel" >}}) 跟踪模型本身的变化、[NewApply]({{< relref "/research/NewApply" >}}) 跟踪一般性的能力落地与开发框架不同，本方向只聚焦以 Agent 为核心形态的终端产品；与 [AgentEvolve]({{< relref "/research/AgentEvolve" >}})、[AutonomousAgentEvolve]({{< relref "/research/AutonomousAgentEvolve" >}}) 关心 Agent 如何自我进化相比，本方向关心 Agent 作为产品如何被用户接受、如何在市场与组织内部演化。本方向涵盖：从编程 Agent 外溢到非技术用户的办公工作台（Claude Code → Cowork、CodeBuddy → WorkBuddy）；以 OpenClaw 为代表的常驻电脑、远程操控的个人 Agent 及其厂商衍生品（"龙虾"生态）；超级应用内嵌 Agent（微信小微等）与设备管家型 Agent；企业版 Agent 的协作空间、权限与办公套件整合；以及厂商内部的产品赛马、组织调整与"免费 + 订阅 + 按量增购"的商业模式。社区关注的核心问题包括：Agent 产品的护城河来自模型、Harness 还是分发入口；Token 消耗、日活与收入等指标能否真实反映价值；高权限 Agent 的安全与授权边界；以及推理成本如何通过大小模型分工支撑免费获客。
+
+## 研究挑战
+
+- 指标口径：日活、月活、Token 消耗与年化收入口径各异，厂商披露常为自选口径，跨产品比较需回到财报与第三方数据核对。
+- 价值归因：同一模型在不同 Agent 产品中体验差异巨大，胜出原因究竟是模型、Harness、预装 Skill 还是分发入口，难以拆分。
+- 推理成本：长程任务与多轮工具调用让单用户成本远高于 ChatBot，免费试用与付费转化之间的成本结构决定产品能否持续。
+- 安全与授权：可操作电脑、读取群聊与文件的 Agent 天然拥有高权限，企业场景需要统一的账号、权限与审计体系。
+- 产品形态未定型：网页工作台、桌面客户端、IM 内嵌、设备管家等形态并行，赛马结果随组织与资源倾斜快速变化，单次结论时效短。
+
+## 自研项目
+
+- [LLM-DailyDigest](https://github.com/dujh22/LLM-DailyDigest) — 本站日报系统，持续采集 Agent 产品动态并按本研究方向聚合条目。
+- [EvolveLLM](https://github.com/dujh22/EvolveLLM) — 博士课题《Toward True ASI》承载仓库，Agent 产品的真实使用形态为其自进化研究提供落地参照。
+
+## 自研洞察
+
+<!-- human-only:start 自研洞察｜仅限人类手动编辑：AI 与自动化流程不得修改，确需修改必须先询问人类并获得同意 -->
+*（待人工补充）*
+<!-- human-only:end 自研洞察 -->
+
+## 自研经验
+
+<!-- human-only:start 自研经验｜仅限人类手动编辑：AI 与自动化流程不得修改，确需修改必须先询问人类并获得同意 -->
+*（待人工补充）*
+<!-- human-only:end 自研经验 -->
+
+## 研究经验
+
+<!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
+1. **办公生态闭环**：办公 Agent 规模化应优先嵌入既有办公生态、接入企业权限体系并降低操作门槛；这比单纯提升模型能力更易形成持续使用。
+   - [WorkBuddy：办公智能体赛马胜出](../../updates/2026-11-30/#workbuddy) · 2026-11-30
+<!-- experience-seen: 2026-11-30/workbuddy -->
+<!-- research-experience:end -->
+
+## 相关工作
+
+**代码 / 产品**
+- [OpenClaw](https://github.com/openclaw/openclaw) — 常驻电脑、远程控制、自主调用工具的开源个人 Agent，衍生出 WorkBuddy、QClaw、AutoClaw、ArkClaw 等大量厂商"龙虾"产品
+- [Claude Code](https://github.com/anthropics/claude-code) — 终端编程 Agent，其 Agent 能力后被搬进面向非程序员的桌面工作台 Claude Cowork
+- [Codex](https://github.com/openai/codex) — OpenAI 的编程 Agent，与 Claude Code 同为原生 Harness 路线的代表
+
+**报道 / 案例**
+- [腾讯AI赛马：WorkBuddy已立](https://mp.weixin.qq.com/s/2buQEA7vxSr2Zn1DD5bRoQ) — 量子位：WorkBuddy 沿用 CodeBuddy 的 Agent 底座与 SDK，1 月内部版本、3 月 9 日公测，八个多月做到日活破 1000 万、日耗超 100 万亿 Token，最近 7 天毛收入年化超 5 亿美元（腾讯会议的两倍以上），三季度收入为二季度 5 倍以上；同期内部赛马中 QClaw（7 月月活 225.9 万 vs WorkBuddy 658.2 万）被并入并宣布停运，Marvis 转型"AI 管家"；企业版落地 50 多个行业，接通企业微信并以 Buddy One 统一腾讯文档、会议、网盘与 ima 的 Agent 底座；Hy4 负责复杂长任务、Hy4 flash 低成本承接高频任务并支撑免费获客；腾讯 AI 入口形成 WorkBuddy（办公）、元宝（助手与搜索）、小微（微信内 Agent，灰度日活 3000 万）三足鼎立
+- [腾讯 2026 年第三季度业绩公告](https://www.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800449_c.pdf) — 上文数据的一手来源：腾讯云服务收入同比增速由 21% 提至 35%，WorkBuddy 与 MaaS、GPU 租赁共同驱动；剔除新 AI 产品后同口径经营利润同比增长 8%
+- [WorkBuddy 接入企业微信，打通企业办公全流程](../../updates/2026-10-22/#workbuddy) — 本站日报条目：企微侧边栏与通讯录接入，在权限控制下读取会话与文件、操作日程会议邮件，结果回流审批流与 CRM
