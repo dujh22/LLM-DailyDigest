@@ -73,7 +73,9 @@ toc = true
     - [Calm Agent：间歇注意式交互](../../updates/2026-11-25/#calm-agent) · 2026-11-25
 12. **知识能力分层演化**：持久状态只保证连续性，不代表自我演化；应分别建模和评估知识更新与能力形成，并按任务流选择学习机制。
     - [EvoLink-Bench：长程依赖任务流评测](../../updates/2026-11-26/#evolink-bench) · 2026-11-26
-<!-- experience-seen: 2026-11-23/epistemic-guard 2026-11-23/monitor-api 2026-11-24/grok-bot 2026-11-24/hoh 2026-11-24/skill-state 2026-11-25/calm-agent 2026-11-25/wactorz 2026-11-26/evolink-bench 2026-11-28/autorl 2026-11-30/2026-ai-rsi 2026-11-30/ai-rsi -->
+13. **工具技能共封装**：插件不应只暴露工具接口，还应封装可定制的操作技能，并让技能随接口共同演进，减少后台自主循环中的调用漂移。
+    - [MCP：技能内置与自主任务循环](../../updates/2026-12-01/#mcp) · 2026-12-01
+<!-- experience-seen: 2026-11-24/grok-bot 2026-11-24/hoh 2026-11-24/skill-state 2026-11-25/calm-agent 2026-11-25/wactorz 2026-11-26/evolink-bench 2026-11-28/autorl 2026-11-30/2026-ai-rsi 2026-11-30/ai-rsi 2026-12-01/mcp -->
 <!-- research-experience:end -->
 
 ## 相关工作
