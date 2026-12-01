@@ -212,11 +212,12 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
     - [HarnessSQL：面向真实数据库的长程交互 SQL Agent 训练框架](../../updates/2026-11-04/#harnesssql-sql-agent) · 2026-11-04
     - [Trajectory2Gym：面向工具智能体的决策接地交互合成](../../updates/2026-11-03/#trajectory2gym) · 2026-11-03
     - [WorkFactory：将职业意图转化为可执行任务以规模化训练智能体](../../updates/2026-10-29/#workfactory) · 2026-10-29
-12. **递归更新审计**：每轮更新前后应以隔离考试审计真实迁移、能力骤降、表征多样性、验证器盲区及训练—执行错位；优先复核会改变优势信号的错误，异常时回滚或收缩更新。
+12. **递归更新审计**：每轮更新前后应以隔离考试审计迁移、骤降、表征多样性、验证器盲区及训练—执行错位；递归自训练还需概率加权与基座锚定，成功样本保留本身不足以防退化，异常时回滚或收缩更新。
     - [Sampler Replay：采样器状态重放](../../updates/2026-12-01/#sampler-replay) · 2026-12-01
     - [RFPO：无比率稳健策略优化](../../updates/2026-12-01/#rfpo) · 2026-12-01
     - [可执行环境持续学习：执行验证式技能积累](../../updates/2026-12-01/#item-72) · 2026-12-01
     - [优势变化查询：按学习信号筛查错误](../../updates/2026-12-01/#item-175) · 2026-12-01
+    - [ASFT：加权锚定递归自训练](../../updates/2026-12-01/#asft) · 2026-12-01
     - [AgenticRL-Bench：真实事故式强化学习评测](../../updates/2026-12-01/#agenticrl-bench) · 2026-12-01
     - [AutoRL：多智能体自治强化学习](../../updates/2026-11-28/#autorl) · 2026-11-28
     - [U-Statistics-Powered LLM Reasoning：悲观估计自适应组规模](../../updates/2026-11-26/#u-statistics-powered-llm-reasoning) · 2026-11-26
@@ -262,7 +263,7 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
     - [NorthCUA：以规模化经验加速计算机操作智能体](../../updates/2026-11-04/#northcua) · 2026-11-04
     - [CUA-Master：开放世界双循环递归改进计算机使用智能体](../../updates/2026-11-04/#cua-master) · 2026-11-04
     - [百度搜索通过在线反馈闭环实现递归自我进化](../../updates/2026-11-01/#item-1) · 2026-11-01
-<!-- experience-seen: 2026-11-24/adapt 2026-11-24/agrimanager 2026-11-24/duopra 2026-11-24/stride 2026-11-24/tool-to-self 2026-11-25/avalon-m1 2026-11-25/cgsi 2026-11-25/co-graft 2026-11-25/e2l 2026-11-25/epro 2026-11-25/fgl 2026-11-25/habitats 2026-11-25/harness-rehearsal 2026-11-25/item-20 2026-11-25/item-63 2026-11-25/jko-grpo-wasserstein 2026-11-25/mspo 2026-11-25/online-environment-repair 2026-11-25/refocus 2026-11-25/rlvb 2026-11-25/swe-gym-verified 2026-11-25/vade 2026-11-26/care-opd 2026-11-26/cf-reward 2026-11-26/cot-proxy 2026-11-26/feast 2026-11-26/maco-rl 2026-11-26/prior 2026-11-26/prove 2026-11-26/splice 2026-11-26/sports-agent 2026-11-26/u-statistics-powered-llm-reasoning 2026-11-26/vsft 2026-11-28/autorl 2026-11-28/dfpo 2026-11-28/gremlin 2026-11-28/ooas 2026-11-30/item-31 2026-11-30/oear 2026-11-30/repair-witnesses 2026-11-30/sre 2026-12-01/agenticrl-bench 2026-12-01/atpo 2026-12-01/behaviorpilot 2026-12-01/cot-factory 2026-12-01/envopt 2026-12-01/epga 2026-12-01/frontiersd 2026-12-01/g-skill 2026-12-01/h-search 2026-12-01/item-175 2026-12-01/item-214 2026-12-01/item-72 2026-12-01/lookaheadopd 2026-12-01/memrsi 2026-12-01/mira 2026-12-01/no-reset 2026-12-01/origent 2026-12-01/procap 2026-12-01/rfpo 2026-12-01/sampler-replay 2026-12-01/seed-evolve-x 2026-12-01/signed-rl-environments 2026-12-01/sleep-time-training 2026-12-01/stateforge 2026-12-01/suffice 2026-12-01/teachrsi 2026-12-01/tensororbit 2026-12-01/venture -->
+<!-- experience-seen: 2026-11-24/adapt 2026-11-24/agrimanager 2026-11-24/duopra 2026-11-24/stride 2026-11-24/tool-to-self 2026-11-25/avalon-m1 2026-11-25/cgsi 2026-11-25/co-graft 2026-11-25/e2l 2026-11-25/epro 2026-11-25/fgl 2026-11-25/habitats 2026-11-25/harness-rehearsal 2026-11-25/item-20 2026-11-25/item-63 2026-11-25/jko-grpo-wasserstein 2026-11-25/mspo 2026-11-25/online-environment-repair 2026-11-25/refocus 2026-11-25/rlvb 2026-11-25/swe-gym-verified 2026-11-25/vade 2026-11-26/care-opd 2026-11-26/cf-reward 2026-11-26/cot-proxy 2026-11-26/feast 2026-11-26/maco-rl 2026-11-26/prior 2026-11-26/prove 2026-11-26/splice 2026-11-26/sports-agent 2026-11-26/u-statistics-powered-llm-reasoning 2026-11-26/vsft 2026-11-28/autorl 2026-11-28/dfpo 2026-11-28/gremlin 2026-11-28/ooas 2026-11-30/item-31 2026-11-30/oear 2026-11-30/repair-witnesses 2026-11-30/sre 2026-12-01/agenticrl-bench 2026-12-01/asft 2026-12-01/atpo 2026-12-01/behaviorpilot 2026-12-01/cot-factory 2026-12-01/envopt 2026-12-01/epga 2026-12-01/frontiersd 2026-12-01/g-skill 2026-12-01/h-search 2026-12-01/item-175 2026-12-01/item-214 2026-12-01/item-72 2026-12-01/lookaheadopd 2026-12-01/memrsi 2026-12-01/mira 2026-12-01/no-reset 2026-12-01/origent 2026-12-01/procap 2026-12-01/rfpo 2026-12-01/sampler-replay 2026-12-01/seed-evolve-x 2026-12-01/signed-rl-environments 2026-12-01/sleep-time-training 2026-12-01/stateforge 2026-12-01/suffice 2026-12-01/teachrsi 2026-12-01/tensororbit 2026-12-01/venture -->
 <!-- research-experience:end -->
 
 ## 相关工作

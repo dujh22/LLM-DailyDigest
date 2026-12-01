@@ -45,7 +45,8 @@ toc = true
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **偏差驱动模型修订**：面对偏差，先按机制、方程、边界、参数、几何或接口归因，再以反事实策略影响排序关键错误，沿可解释路径受限编辑并验证；候选方程还须量纲合法且解释观测依赖。
+1. **偏差驱动模型修订**：偏差先按机制、方程、边界、参数、几何或接口归因，再以反事实影响排序后受限编辑；候选机制须量纲合法、解释观测，并通过形式接口与证明筛选可组合性。
+   - [FormalGen：物理机制形式化验证](../../updates/2026-12-01/#formalgen) · 2026-12-01
    - [Counterfactual Debugging：因果定位迁移失效](../../updates/2026-11-30/#counterfactual-debugging) · 2026-11-30
    - [PowerFix：物理引导迭代修复](../../updates/2026-11-26/#powerfix) · 2026-11-26
    - [PartAgent：专家集成与闭环分割](../../updates/2026-11-26/#partagent) · 2026-11-26
@@ -203,7 +204,8 @@ toc = true
     - [具身双脑协同：让机器人跨任务复用经验](../../updates/2026-11-08/#item-19) · 2026-11-08
     - [Auto-Robotist：用可复用经验驱动机器人协同设计](../../updates/2026-11-08/#auto-robotist) · 2026-11-08
     - [HTCE：受同胚启发的跨场景导航经验规范化与复用](../../updates/2026-11-06/#htce) · 2026-11-06
-13. **世界模型服务决策**：世界模型不必完整生成未来；将隐状态或短程想象对齐动作接口，可用于候选重排、安全约束和训练信号，兼顾预见与低延迟。
+13. **世界模型服务决策**：世界模型不必完整生成未来；应将隐状态或短程想象对齐动作接口，用于候选重排与安全约束。评估适应收益时，还要区分动作建模改进与共享偏移造成的目标重定向。
+    - [GOALPOST：共享偏移重定目标](../../updates/2026-12-01/#goalpost) · 2026-12-01
     - [EponaX：轨迹闭环式世界动作建模](../../updates/2026-12-01/#eponax) · 2026-12-01
     - [ViDecide：决策中心式视频规划](../../updates/2026-11-25/#videcide) · 2026-11-25
     - [NoPeWorld：隐状态穿透防控](../../updates/2026-11-24/#nopeworld) · 2026-11-24
@@ -220,7 +222,7 @@ toc = true
 15. **检索基线先行**：评估VLA学习或自进化前应先做近邻动作复用基线；高分可能来自演示检索，而非形成了可迁移的新策略。
     - [MXI-MemICL：自检索交互记忆](../../updates/2026-11-25/#mxi-memicl) · 2026-11-25
     - [VLA 有多少能力来自 kNN 检索？](../../updates/2026-11-12/#vla-knn) · 2026-11-12
-<!-- experience-seen: 2026-11-24/agentrobocritic 2026-11-24/nopeworld 2026-11-24/respacebench 2026-11-24/scape 2026-11-24/stereovlm 2026-11-25/catway 2026-11-25/embo-harness 2026-11-25/evicraft 2026-11-25/gpt-6 2026-11-25/item-117 2026-11-25/item-151 2026-11-25/mxi-memicl 2026-11-25/nanoastra 2026-11-25/native-lam 2026-11-25/ovogo 2026-11-25/phyevo-mic-rsi 2026-11-25/plan4d-4d 2026-11-25/refocus 2026-11-25/roboada 2026-11-25/robouniverse-10k 2026-11-25/rynnvla-latent 2026-11-25/self-upgrading-embodied-agents 2026-11-25/videcide 2026-11-25/vla 2026-11-25/worldleague 2026-11-25/xmind 2026-11-26/ai-buckingham 2026-11-26/best-of-n-steering 2026-11-26/item-83 2026-11-26/omniact 2026-11-26/partagent 2026-11-26/powerfix 2026-11-26/robodojo-mirror 2026-11-26/s-mind 2026-11-26/sealedloop 2026-11-27/real2simlab 2026-11-28/forge 2026-11-28/motubrain-2-0 2026-11-28/ruibench 2026-11-28/sft-jepa 2026-11-30/counterfactual-debugging 2026-11-30/memjev 2026-12-01/agentassemble 2026-12-01/argus 2026-12-01/enrealworld-4d 2026-12-01/eponax 2026-12-01/fantasyevo 2026-12-01/gated-rsi 2026-12-01/hardwarersi 2026-12-01/leap-lean 2026-12-01/lightdecision-1 2026-12-01/lookout 2026-12-01/loom 2026-12-01/macr 2026-12-01/prep 2026-12-01/scigenesis 2026-12-01/supernav-1-5 2026-12-01/tensororbit 2026-12-01/vla 2026-12-01/vlm -->
+<!-- experience-seen: 2026-11-24/agentrobocritic 2026-11-24/nopeworld 2026-11-24/respacebench 2026-11-24/scape 2026-11-24/stereovlm 2026-11-25/catway 2026-11-25/embo-harness 2026-11-25/evicraft 2026-11-25/gpt-6 2026-11-25/item-117 2026-11-25/item-151 2026-11-25/mxi-memicl 2026-11-25/nanoastra 2026-11-25/native-lam 2026-11-25/ovogo 2026-11-25/phyevo-mic-rsi 2026-11-25/plan4d-4d 2026-11-25/refocus 2026-11-25/roboada 2026-11-25/robouniverse-10k 2026-11-25/rynnvla-latent 2026-11-25/self-upgrading-embodied-agents 2026-11-25/videcide 2026-11-25/vla 2026-11-25/worldleague 2026-11-25/xmind 2026-11-26/ai-buckingham 2026-11-26/best-of-n-steering 2026-11-26/item-83 2026-11-26/omniact 2026-11-26/partagent 2026-11-26/powerfix 2026-11-26/robodojo-mirror 2026-11-26/s-mind 2026-11-26/sealedloop 2026-11-27/real2simlab 2026-11-28/forge 2026-11-28/motubrain-2-0 2026-11-28/ruibench 2026-11-28/sft-jepa 2026-11-30/counterfactual-debugging 2026-11-30/memjev 2026-12-01/agentassemble 2026-12-01/argus 2026-12-01/enrealworld-4d 2026-12-01/eponax 2026-12-01/fantasyevo 2026-12-01/formalgen 2026-12-01/gated-rsi 2026-12-01/goalpost 2026-12-01/hardwarersi 2026-12-01/leap-lean 2026-12-01/lightdecision-1 2026-12-01/lookout 2026-12-01/loom 2026-12-01/macr 2026-12-01/prep 2026-12-01/scigenesis 2026-12-01/supernav-1-5 2026-12-01/tensororbit 2026-12-01/vla 2026-12-01/vlm -->
 <!-- research-experience:end -->
 
 ## 相关工作

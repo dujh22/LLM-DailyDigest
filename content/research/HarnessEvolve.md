@@ -76,6 +76,7 @@ toc = true
 2. **分层故障归因**：将结果、Harness机制和轨迹分层评分，并审计原生、抽象与恢复视图一致性；以反事实回放或反馈锚定的静态干预区分源头失误、传播效应与执行失真。
    - [SIRCA：静态干预式根因归因](../../updates/2026-12-01/#sirca) · 2026-12-01
    - [MultiVerse：跨脚手架可信工具评测](../../updates/2026-12-01/#multiverse) · 2026-12-01
+   - [MASH：跨层脚手架优化](../../updates/2026-12-01/#mash) · 2026-12-01
    - [AutoRLBench：真实RL故障诊修评测](../../updates/2026-11-26/#autorlbench-rl) · 2026-11-26
    - [TARE：无内容状态归因审计](../../updates/2026-11-25/#tare) · 2026-11-25
    - [RoHa-SGG：根因引导式脚手架优化](../../updates/2026-11-23/#roha-sgg) · 2026-11-23
@@ -287,9 +288,10 @@ toc = true
     - [终止滞后：编程智能体早已解题却迟迟不停](../../updates/2026-11-13/#item-32) · 2026-11-13
     - [OpenRouter 实测 MCP、CLI 与 Skills 的上下文 Token 成本](../../updates/2026-11-12/#openrouter-mcp-cli-skills-token) · 2026-11-12
     - [RECEIPT：测量并修复智能体工具调用的返回假设](../../updates/2026-11-03/#receipt) · 2026-11-03
-13. **长程运行时架构**：长程多任务Harness应分离路由与执行，以显式状态驱动决策，分别持久化环境事实、决策与制品并支持恢复；压缩须单测下一步动作、权限和规则遵循。
+13. **长程运行时架构**：长程多任务Harness应以消息驱动分离介入判断、路由与执行，持久化环境事实、决策、制品及跨任务经验并支持恢复；压缩须单测动作、权限和规则遵循。
     - [openJiuwen：长程桌面操作闭环脚手架](../../updates/2026-12-01/#openjiuwen) · 2026-12-01
     - [H-Search：状态化搜索与决策训练](../../updates/2026-12-01/#h-search) · 2026-12-01
+    - [Bots：消息驱动的常驻智能体](../../updates/2026-12-01/#bots) · 2026-12-01
     - [OS-Omni：跨平台长程操作评测](../../updates/2026-11-28/#os-omni) · 2026-11-28
     - [RoboHarness-Zero：规划控制解耦脚手架](../../updates/2026-11-25/#roboharness-zero) · 2026-11-25
     - [RLM-27B：脚手架组合泛化](../../updates/2026-11-24/#rlm-27b) · 2026-11-24
@@ -326,7 +328,7 @@ toc = true
     - [智能体恢复审计：公开报告证据评估](../../updates/2026-11-24/#item-60) · 2026-11-24
     - [AgentFaultBench：状态验证式故障恢复评测](../../updates/2026-11-17/#agentfaultbench) · 2026-11-17
     - [ReTrace：以目标导向动作重放评测计算机操作智能体恢复能力](../../updates/2026-11-04/#retrace) · 2026-11-04
-<!-- experience-seen: 2026-11-24/autopilot 2026-11-24/harnessdev 2026-11-24/hoh 2026-11-24/hyperharness 2026-11-24/item-60 2026-11-24/massys 2026-11-24/matharness 2026-11-24/mlevolver 2026-11-24/rlm-27b 2026-11-25/agent 2026-11-25/agl-skill 2026-11-25/ai-harness 2026-11-25/embo-harness 2026-11-25/evicraft 2026-11-25/glm-5-5-rsi 2026-11-25/harness-rehearsal 2026-11-25/harness2 2026-11-25/harnessmm 2026-11-25/harnesspro 2026-11-25/item-108 2026-11-25/item-128 2026-11-25/item-136 2026-11-25/jevagentharness-jev 2026-11-25/mini-psych-agent 2026-11-25/online-environment-repair 2026-11-25/oo-harness 2026-11-25/reharness 2026-11-25/roboharness-zero 2026-11-25/rvlm-x 2026-11-25/shellbench 2026-11-25/siren 2026-11-25/stcg 2026-11-25/tare 2026-11-25/toolsmith 2026-11-25/transport-safe-evaluation 2026-11-25/video-relook 2026-11-26/agnes-harness 2026-11-26/autorlbench-rl 2026-11-26/delegent 2026-11-26/harness-learning 2026-11-26/home 2026-11-26/metaforge 2026-11-26/nightwatch 2026-11-26/pax 2026-11-26/report-inconsistency 2026-11-26/roboevo 2026-11-26/skillsbench 2026-11-26/transharness 2026-11-27/real2simlab 2026-11-28/coevo-rsi 2026-11-28/conartist 2026-11-28/item-13 2026-11-28/metaskill 2026-11-28/motubrain-2-0 2026-11-28/os-omni 2026-11-28/rsi-2026 2026-11-28/ruibench 2026-11-30/milo 2026-11-30/sudobench 2026-12-01/biomed-harness 2026-12-01/clawshiftbench 2026-12-01/compact-moe 2026-12-01/fantasyevo 2026-12-01/h-search 2026-12-01/harness 2026-12-01/item-4 2026-12-01/kernelquest 2026-12-01/lookout 2026-12-01/measure-then-revise 2026-12-01/memrsi 2026-12-01/model-or-scaffold 2026-12-01/multiverse 2026-12-01/openjiuwen 2026-12-01/recurnav 2026-12-01/reinforcement-building 2026-12-01/signed-rl-environments 2026-12-01/sirca 2026-12-01/teachrsi 2026-12-01/vla -->
+<!-- experience-seen: 2026-11-24/autopilot 2026-11-24/harnessdev 2026-11-24/hoh 2026-11-24/hyperharness 2026-11-24/item-60 2026-11-24/massys 2026-11-24/matharness 2026-11-24/mlevolver 2026-11-24/rlm-27b 2026-11-25/agent 2026-11-25/agl-skill 2026-11-25/ai-harness 2026-11-25/embo-harness 2026-11-25/evicraft 2026-11-25/glm-5-5-rsi 2026-11-25/harness-rehearsal 2026-11-25/harness2 2026-11-25/harnessmm 2026-11-25/harnesspro 2026-11-25/item-108 2026-11-25/item-128 2026-11-25/item-136 2026-11-25/jevagentharness-jev 2026-11-25/mini-psych-agent 2026-11-25/online-environment-repair 2026-11-25/oo-harness 2026-11-25/reharness 2026-11-25/roboharness-zero 2026-11-25/rvlm-x 2026-11-25/shellbench 2026-11-25/siren 2026-11-25/stcg 2026-11-25/tare 2026-11-25/toolsmith 2026-11-25/transport-safe-evaluation 2026-11-25/video-relook 2026-11-26/agnes-harness 2026-11-26/autorlbench-rl 2026-11-26/delegent 2026-11-26/harness-learning 2026-11-26/home 2026-11-26/metaforge 2026-11-26/nightwatch 2026-11-26/pax 2026-11-26/report-inconsistency 2026-11-26/roboevo 2026-11-26/skillsbench 2026-11-26/transharness 2026-11-27/real2simlab 2026-11-28/coevo-rsi 2026-11-28/conartist 2026-11-28/item-13 2026-11-28/metaskill 2026-11-28/motubrain-2-0 2026-11-28/os-omni 2026-11-28/rsi-2026 2026-11-28/ruibench 2026-11-30/milo 2026-11-30/sudobench 2026-12-01/biomed-harness 2026-12-01/bots 2026-12-01/clawshiftbench 2026-12-01/compact-moe 2026-12-01/fantasyevo 2026-12-01/h-search 2026-12-01/harness 2026-12-01/item-4 2026-12-01/kernelquest 2026-12-01/lookout 2026-12-01/mash 2026-12-01/measure-then-revise 2026-12-01/memrsi 2026-12-01/model-or-scaffold 2026-12-01/multiverse 2026-12-01/openjiuwen 2026-12-01/recurnav 2026-12-01/reinforcement-building 2026-12-01/signed-rl-environments 2026-12-01/sirca 2026-12-01/teachrsi 2026-12-01/vla -->
 <!-- research-experience:end -->
 
 ## 相关工作

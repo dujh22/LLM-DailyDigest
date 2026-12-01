@@ -102,6 +102,7 @@ toc = true
    - [AxiomProver 多智能体形式化有限单群分类定理](../../updates/2026-10-31/#axiomprover) · 2026-10-31
    - [数十个 AI Agent 24 天形式化有限单群分类定理](../../updates/2026-10-29/#ai-agent-24) · 2026-10-29
 9. **形式化驱动发现**：形式化不应只作事后验收；将失败引理与可检验规格反馈给搜索，在实测昂贵时以证明替代实验评价，可发现反例、替代方案与更紧界。
+   - [FormalGen：物理机制形式化验证](../../updates/2026-12-01/#formalgen) · 2026-12-01
    - [量子算法智能体：Lean验证式电路优化](../../updates/2026-11-24/#lean) · 2026-11-24
    - [Turing Agent：分工式端到端形式化验证](../../updates/2026-11-18/#turing-agent) · 2026-11-18
    - [Claude Code形式化三元哥德巴赫猜想并发现原证明错误](../../updates/2026-11-13/#claude-code) · 2026-11-13
@@ -114,6 +115,7 @@ toc = true
     - [AutoAssumption：搜索算法假设以发现 ML 系统新算法](../../updates/2026-11-13/#autoassumption-ml) · 2026-11-13
     - [AI 引导的 Lean 证明精化改进解析常数界](../../updates/2026-11-12/#ai-lean) · 2026-11-12
 11. **可溯源知识监督**：训练与自进化知识库应保留来源、课程顺序、证明依赖和定量保证，并将已验结论封装为可导入模块，使监督可审计且可跨任务复用。
+    - [FormalGen：物理机制形式化验证](../../updates/2026-12-01/#formalgen) · 2026-12-01
     - [AxiomProver：模块复用与开曲线证明](../../updates/2026-11-30/#axiomprover) · 2026-11-30
     - [TOME-Math：从结构化教科书扩展数学证明监督](../../updates/2026-11-13/#tome-math) · 2026-11-13
     - [FARMS：面向自动化计算科学的可验证知识基础](../../updates/2026-11-01/#farms) · 2026-11-01
@@ -127,7 +129,7 @@ toc = true
     - [LEAP：Lean可验证机器人控制](../../updates/2026-12-01/#leap-lean) · 2026-12-01
 15. **符号化逻辑评测**：开放式推理回答不宜仅按文本相似度评分；先规范化为一阶逻辑图，再比较结构与蕴含，才能识别逻辑不等价和结构性错误。
     - [FOLBench：一阶逻辑图语义评测](../../updates/2026-12-01/#folbench) · 2026-12-01
-<!-- experience-seen: 2026-11-24/item-67 2026-11-24/lean 2026-11-24/vp-vnp 2026-11-25/9-4 2026-11-25/vp-vnp-ai-lean 2026-11-26/fol-proof 2026-11-26/merlin-bench 2026-11-26/openai-math-ai 2026-11-28/verilogic 2026-11-29/item-3 2026-11-30/axiomprover 2026-11-30/item-12 2026-11-30/lean 2026-11-30/left-to-solve 2026-11-30/logicevolve 2026-11-30/vp-vnp 2026-12-01/axiom-erh 2026-12-01/claude 2026-12-01/folbench 2026-12-01/leap-lean 2026-12-01/par-for-the-proof -->
+<!-- experience-seen: 2026-11-24/item-67 2026-11-24/lean 2026-11-24/vp-vnp 2026-11-25/9-4 2026-11-25/vp-vnp-ai-lean 2026-11-26/fol-proof 2026-11-26/merlin-bench 2026-11-26/openai-math-ai 2026-11-28/verilogic 2026-11-29/item-3 2026-11-30/axiomprover 2026-11-30/item-12 2026-11-30/lean 2026-11-30/left-to-solve 2026-11-30/logicevolve 2026-11-30/vp-vnp 2026-12-01/axiom-erh 2026-12-01/claude 2026-12-01/folbench 2026-12-01/formalgen 2026-12-01/leap-lean 2026-12-01/par-for-the-proof -->
 <!-- research-experience:end -->
 
 ## 相关工作

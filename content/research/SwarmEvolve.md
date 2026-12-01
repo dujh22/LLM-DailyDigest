@@ -42,7 +42,8 @@ toc = true
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **协作结构联合演化**：开放式任务中，与其固定角色和流程，不如联合演化团队组成、交互规则与脚手架；影响力应匹配实测能力，避免弱成员放大群体误差。
+1. **协作结构联合演化**：开放式任务中，应联合演化团队组成、交互规则与脚手架，并跨节点、协作边和群体图统一诊断信息供需缺口；影响力须匹配实测能力。
+   - [MASH：跨层脚手架优化](../../updates/2026-12-01/#mash) · 2026-12-01
    - [Collective Intelligence or Collective Error：能力对齐式社会影响](../../updates/2026-11-30/#collective-intelligence-or-collective-er) · 2026-11-30
    - [CoE-Agent：医患共演化策略图](../../updates/2026-11-30/#coe-agent) · 2026-11-30
    - [L2C：反馈驱动的工作流演化](../../updates/2026-11-19/#l2c) · 2026-11-19
@@ -77,7 +78,8 @@ toc = true
    - [信息网络如何引导多智能体 LLM 系统的涌现行为](../../updates/2026-11-12/#llm-4) · 2026-11-12
    - [共享记忆触发 LLM 智能体无提示协调：双实现锁定复现](../../updates/2026-11-12/#llm-3) · 2026-11-12
    - [s³：通过协作式多智能体强化学习扩展智能体群体](../../updates/2026-11-12/#item-215) · 2026-11-12
-5. **可执行验证闭环**：长程科学或可执行世界任务应将形式化内核、反驳实验、规格测试与主动干预嵌入循环；生成文本、视觉效果或单次回放都不能替代验收。
+5. **可执行验证闭环**：长程科学或可执行世界任务应将可复用的形式化接口、证明筛选、反驳实验、规格测试与主动干预嵌入循环；文本、视觉效果或单次回放不能替代验收。
+   - [FormalGen：物理机制形式化验证](../../updates/2026-12-01/#formalgen) · 2026-12-01
    - [EnRealWorld：智能体式4D世界构建](../../updates/2026-12-01/#enrealworld-4d) · 2026-12-01
    - [ChipArc：验证器门控共享记忆](../../updates/2026-12-01/#chiparc) · 2026-12-01
    - [MiniMax内部评估：多智能体逆向重构](../../updates/2026-11-30/#minimax) · 2026-11-30
@@ -137,7 +139,7 @@ toc = true
     - [多准则攻防种群竞争共演化](../../updates/2026-11-17/#item-83) · 2026-11-17
 15. **异构能力分层委派**：保留强模型负责规划与验收，将低难度、可验证子任务委派给本地小模型；按难度路由可降成本而不损害质量。
     - [Delegent：小模型子任务委派](../../updates/2026-11-26/#delegent) · 2026-11-26
-<!-- experience-seen: 2026-11-24/lean 2026-11-24/massys 2026-11-25/avalon-m1 2026-11-25/evolutionary-ai-control 2026-11-25/item-63 2026-11-25/mimpa 2026-11-25/pde 2026-11-26/delegent 2026-11-26/prove 2026-11-27/tabbyml 2026-11-28/autorl 2026-11-28/fork 2026-11-28/item-27 2026-11-28/stateweaver 2026-11-30/ai-rsi 2026-11-30/coe-agent 2026-11-30/collective-intelligence-or-collective-er 2026-11-30/left-to-solve 2026-11-30/minimax 2026-12-01/autoconference 2026-12-01/chiparc 2026-12-01/crt 2026-12-01/enrealworld-4d 2026-12-01/frontier-llm-agents 2026-12-01/item-133 2026-12-01/redundancy-is-not-independence 2026-12-01/sopivot -->
+<!-- experience-seen: 2026-11-24/lean 2026-11-24/massys 2026-11-25/avalon-m1 2026-11-25/evolutionary-ai-control 2026-11-25/item-63 2026-11-25/mimpa 2026-11-25/pde 2026-11-26/delegent 2026-11-26/prove 2026-11-27/tabbyml 2026-11-28/autorl 2026-11-28/fork 2026-11-28/item-27 2026-11-28/stateweaver 2026-11-30/ai-rsi 2026-11-30/coe-agent 2026-11-30/collective-intelligence-or-collective-er 2026-11-30/left-to-solve 2026-11-30/minimax 2026-12-01/autoconference 2026-12-01/chiparc 2026-12-01/crt 2026-12-01/enrealworld-4d 2026-12-01/formalgen 2026-12-01/frontier-llm-agents 2026-12-01/item-133 2026-12-01/mash 2026-12-01/redundancy-is-not-independence 2026-12-01/sopivot -->
 <!-- research-experience:end -->
 
 ## 相关工作

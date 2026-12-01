@@ -47,6 +47,7 @@ toc = true
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **可迁移演化画像**：长期画像不要压成静态事实或绑定某代模型；应由用户掌控关系层，与智能体策略记忆分离共演，并显式记录关系、时间、偏好转变及策略效果，分开检测与修复变更。
    - [PRISM：个性化双记忆自进化](../../updates/2026-12-01/#prism) · 2026-12-01
+   - [MindMem：关系状态驱动记忆推理](../../updates/2026-12-01/#mindmem) · 2026-12-01
    - [MERIT：经验引导的个性化说服记忆](../../updates/2026-11-28/#merit) · 2026-11-28
    - [HabitusMem：信念式动态偏好记忆](../../updates/2026-11-20/#habitusmem) · 2026-11-20
    - [认知共生体：关系可迁移的终身增强](../../updates/2026-11-19/#item-1) · 2026-11-19
@@ -63,8 +64,10 @@ toc = true
    - [UAPM：从未来交互学习的不确定性感知动态用户画像](../../updates/2026-11-12/#uapm) · 2026-11-12
    - [WeFair：基于反馈保真度的短视频个性化查询改写](../../updates/2026-11-03/#wefair) · 2026-11-03
    - [HABIT-Bench：评估智能体从长期弱证据中归纳用户习惯](../../updates/2026-10-29/#habit-bench) · 2026-10-29
-4. **证据保真记忆**：长期记忆应保留局部语境与原始证据，并按实体、事件、情感、时间等视图组织；容量受限时按权限、错误代价和工作流影响决定留存，再按查询动态分配检索预算。
+4. **证据保真记忆**：长期记忆应保留局部语境与原始证据，按多视图组织；留存依权限、错误代价和工作流影响决策。检索前用全局画像选访问策略，并联合比较候选的更新、冲突与互补。
+   - [Vernier：单遍联合证据筛选](../../updates/2026-12-01/#vernier) · 2026-12-01
    - [Situated Memory：情境价值驱动的记忆留存](../../updates/2026-12-01/#situated-memory) · 2026-12-01
+   - [GistPilot：用户轨迹引导的自适应记忆访问](../../updates/2026-12-01/#gistpilot) · 2026-12-01
    - [ContextFact：事实上下文记忆](../../updates/2026-11-28/#contextfact) · 2026-11-28
    - [Procedure Memory：情节驱动的程序记忆](../../updates/2026-11-26/#procedure-memory) · 2026-11-26
    - [STARK：事件作边的双图记忆](../../updates/2026-11-20/#stark) · 2026-11-20
@@ -90,7 +93,8 @@ toc = true
    - [Safe Personal RSI：回滚修复式安全更新](../../updates/2026-11-19/#safe-personal-rsi) · 2026-11-19
    - [长程角色扮演对话的递归自我改进](../../updates/2026-11-08/#item-53) · 2026-11-08
    - [Reglos：递归自我改进的自演化个人记忆智能体](../../updates/2026-11-05/#reglos) · 2026-11-05
-8. **主动协助闭环**：主动助手要联合评测感知、预判、介入时机、行动和适应；持续在线还需用户边界、失败重规划与可撤回机制。
+8. **主动协助闭环**：主动助手应在长期真实多模态轨迹上，联合评测隐性偏好推断、跨域迁移、介入时机、行动与适应；持续在线还需用户边界、失败重规划和可撤回机制。
+   - [JARVIS-Bench：长程真实用户个性化评测](../../updates/2026-12-01/#jarvis-bench) · 2026-12-01
    - [持续在线个人智能：三模块持续闭环](../../updates/2026-11-17/#item-1) · 2026-11-17
    - [Looki 发布第一视角多模态模型系列 Loom](../../updates/2026-11-14/#looki-loom) · 2026-11-14
    - [Deep Personalization：面向本地主动智能体的持续上下文观察](../../updates/2026-11-12/#deep-personalization) · 2026-11-12
@@ -127,7 +131,7 @@ toc = true
     - [EpiCoach：面向个体生理建模的智能体贝叶斯实验设计](../../updates/2026-10-30/#epicoach) · 2026-10-30
 15. **托管导向指标**：Personal Agent应以事务托管量、完成率、长期托管留存和人工接管率衡量进化收益，而非使用时长或活跃度。
     - [Personal Agent 的北极星指标：从活跃度转向事务托管](../../updates/2026-11-13/#personal-agent) · 2026-11-13
-<!-- experience-seen: 2026-11-24/ai-twin 2026-11-24/hyperharness 2026-11-25/wasp 2026-11-26/p-fedskill 2026-11-26/procedure-memory 2026-11-28/contextfact 2026-11-28/merit 2026-11-30/oear 2026-12-01/autopersona 2026-12-01/btn 2026-12-01/memrsi 2026-12-01/prism 2026-12-01/situated-memory 2026-12-01/sleep-time-training -->
+<!-- experience-seen: 2026-11-24/ai-twin 2026-11-24/hyperharness 2026-11-25/wasp 2026-11-26/p-fedskill 2026-11-26/procedure-memory 2026-11-28/contextfact 2026-11-28/merit 2026-11-30/oear 2026-12-01/autopersona 2026-12-01/btn 2026-12-01/gistpilot 2026-12-01/jarvis-bench 2026-12-01/memrsi 2026-12-01/mindmem 2026-12-01/prism 2026-12-01/situated-memory 2026-12-01/sleep-time-training 2026-12-01/vernier -->
 <!-- research-experience:end -->
 
 ## 相关工作

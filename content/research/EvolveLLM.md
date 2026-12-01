@@ -97,6 +97,7 @@ EvolveLLM 是关于**大语言模型自我进化 / 自我改进**的通用研究
 5. **巩固与能力回放**：持续更新要区分读出错配、塑性丧失与真实遗忘；应回放历史成功轨迹，并约束更新几何与后续数据的冲突，监测任务切换后的预激活负漂移。
    - [RETENTION PROBE：后训练鲁棒性的几何选择性](../../updates/2026-12-01/#retention-probe) · 2026-12-01
    - [kunekune：曲率匹配保持塑性](../../updates/2026-12-01/#kunekune) · 2026-12-01
+   - [ASFT：加权锚定递归自训练](../../updates/2026-12-01/#asft) · 2026-12-01
    - [Endogenous Forgetting：成功轨迹回放抑制遗忘](../../updates/2026-11-30/#endogenous-forgetting) · 2026-11-30
    - [双时间尺度遗忘：行为快抑制、表征慢漂移](../../updates/2026-11-28/#item-21) · 2026-11-28
    - [Shift Adapter：逐层恒定偏移适配](../../updates/2026-11-26/#shift-adapter) · 2026-11-26
@@ -194,7 +195,7 @@ EvolveLLM 是关于**大语言模型自我进化 / 自我改进**的通用研究
     - [CoEvoBench：模型与脚手架协同演化](../../updates/2026-11-23/#coevobench) · 2026-11-23
     - [Piccolo：模型数据协同自进化](../../updates/2026-11-20/#piccolo) · 2026-11-20
     - [Evo²：权重与Harness协同进化](../../updates/2026-11-20/#evo-harness) · 2026-11-20
-<!-- experience-seen: 2026-11-24/dive 2026-11-24/finevo 2026-11-24/pbpt 2026-11-24/self-wsp 2026-11-24/sro 2026-11-25/cspd 2026-11-25/e2l 2026-11-25/elgo 2026-11-25/glm-5-5-rsi 2026-11-25/instructreplay 2026-11-25/item-109 2026-11-25/item-90 2026-11-25/selfwrite 2026-11-25/tt-rsi 2026-11-25/weight-coding 2026-11-26/fwsp 2026-11-26/item-34 2026-11-26/scalpel-and-brush 2026-11-26/shift-adapter 2026-11-26/swgdn 2026-11-26/vfr 2026-11-28/item-21 2026-11-28/item-23 2026-11-28/item-28 2026-11-28/stable-gated-deltanet-2 2026-11-28/step-grm 2026-11-29/801 2026-11-30/bregman-tilting 2026-11-30/deepmind-rsi 2026-11-30/endogenous-forgetting 2026-11-30/it-rft 2026-11-30/item-37 2026-12-01/altum 2026-12-01/crossfeed 2026-12-01/gemini 2026-12-01/item-138 2026-12-01/item-72 2026-12-01/kunekune 2026-12-01/mllm-as-an-annotator 2026-12-01/online-learning-for-llms 2026-12-01/opsd 2026-12-01/opsd-2 2026-12-01/recast 2026-12-01/resolution-blind-spot 2026-12-01/retention-probe 2026-12-01/rfpo 2026-12-01/scrutinizing-the-scrutinizer 2026-12-01/tame 2026-12-01/wsp -->
+<!-- experience-seen: 2026-11-24/dive 2026-11-24/finevo 2026-11-24/pbpt 2026-11-24/self-wsp 2026-11-24/sro 2026-11-25/cspd 2026-11-25/e2l 2026-11-25/elgo 2026-11-25/glm-5-5-rsi 2026-11-25/instructreplay 2026-11-25/item-109 2026-11-25/item-90 2026-11-25/selfwrite 2026-11-25/tt-rsi 2026-11-25/weight-coding 2026-11-26/fwsp 2026-11-26/item-34 2026-11-26/scalpel-and-brush 2026-11-26/shift-adapter 2026-11-26/swgdn 2026-11-26/vfr 2026-11-28/item-21 2026-11-28/item-23 2026-11-28/item-28 2026-11-28/stable-gated-deltanet-2 2026-11-28/step-grm 2026-11-29/801 2026-11-30/bregman-tilting 2026-11-30/deepmind-rsi 2026-11-30/endogenous-forgetting 2026-11-30/it-rft 2026-11-30/item-37 2026-12-01/altum 2026-12-01/asft 2026-12-01/crossfeed 2026-12-01/gemini 2026-12-01/item-138 2026-12-01/item-72 2026-12-01/kunekune 2026-12-01/mllm-as-an-annotator 2026-12-01/online-learning-for-llms 2026-12-01/opsd 2026-12-01/opsd-2 2026-12-01/recast 2026-12-01/resolution-blind-spot 2026-12-01/retention-probe 2026-12-01/rfpo 2026-12-01/scrutinizing-the-scrutinizer 2026-12-01/tame 2026-12-01/wsp -->
 <!-- research-experience:end -->
 
 ## 相关工作

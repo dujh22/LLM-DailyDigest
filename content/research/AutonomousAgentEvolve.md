@@ -46,6 +46,7 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **闭环而非驻留**：常驻能力应由感知、记忆与行动的跨请求闭环定义，并用用户边界约束其持续演化，而非让模型进程始终在线。
+   - [Bots：消息驱动的常驻智能体](../../updates/2026-12-01/#bots) · 2026-12-01
    - [持续在线个人智能：三模块持续闭环](../../updates/2026-11-17/#item-1) · 2026-11-17
 2. **事件驱动休眠**：长程 Agent 应默认休眠，由定时器或外部变化按需唤醒；持久状态与可靠事件处理比持续推理更省成本。
    - [Grok Bot：定时联网自动找折扣](../../updates/2026-11-24/#grok-bot) · 2026-11-24
@@ -79,7 +80,7 @@ toc = true
 14. **验证驱动沉淀**：经验写入或策略内化前应经环境与证据验证；失败轨迹可转为局部修复信号，新证据也应能追溯改写既有研究状态。
     - [Sleep-Time Training：睡眠期经验内化](../../updates/2026-12-01/#sleep-time-training) · 2026-12-01
     - [CytoCoScientist：任务内递归自我改进](../../updates/2026-12-01/#cytocoscientist) · 2026-12-01
-<!-- experience-seen: 2026-11-24/grok-bot 2026-11-24/hoh 2026-11-24/skill-state 2026-11-25/calm-agent 2026-11-25/wactorz 2026-11-26/evolink-bench 2026-11-28/autorl 2026-11-30/2026-ai-rsi 2026-11-30/ai-rsi 2026-12-01/cytocoscientist 2026-12-01/mcp 2026-12-01/no-reset 2026-12-01/sleep-time-training -->
+<!-- experience-seen: 2026-11-24/grok-bot 2026-11-24/hoh 2026-11-24/skill-state 2026-11-25/calm-agent 2026-11-25/wactorz 2026-11-26/evolink-bench 2026-11-28/autorl 2026-11-30/2026-ai-rsi 2026-11-30/ai-rsi 2026-12-01/bots 2026-12-01/cytocoscientist 2026-12-01/mcp 2026-12-01/no-reset 2026-12-01/sleep-time-training -->
 <!-- research-experience:end -->
 
 ## 相关工作

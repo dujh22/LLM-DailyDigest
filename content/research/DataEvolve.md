@@ -107,7 +107,8 @@ toc = true
 7. **数据收益分型评估**：评估数据时应把外观逼真、分布覆盖、收敛加速与最终上限分开，并用下游任务和前置小测验证持续收益。
    - [GUIDE：下游任务驱动评估](../../updates/2026-12-01/#guide) · 2026-12-01
    - [数据策展究竟提升上限还是加速训练？](../../updates/2026-10-29/#item-73) · 2026-10-29
-8. **防坍缩需真实锚点**：递归自消费会侵蚀稀有知识并造成表征漂移；应持续加入真实锚点，联合监测覆盖与特征，并在动力学稳定时用单代条件校准预警坍缩。
+8. **真实与基座双锚定**：递归自消费会侵蚀稀有知识并造成表征漂移；应保留真实数据或基座锚点，以概率加权目标训练，并联合监测覆盖与特征来预警坍缩。
+   - [ASFT：加权锚定递归自训练](../../updates/2026-12-01/#asft) · 2026-12-01
    - [单代校准预测稀有模式坍缩](../../updates/2026-11-25/#item-90) · 2026-11-25
    - [自消费训练：稀疏特征解释性退化](../../updates/2026-11-18/#item-59) · 2026-11-18
    - [自训练中的有序 Rényi 熵交叉：丰富度不等于均匀度](../../updates/2026-11-12/#r-nyi) · 2026-11-12
@@ -159,7 +160,7 @@ toc = true
     - [PhysLoop：以 LLM 物理认知驱动视频生成模型自我改进](../../updates/2026-11-14/#physloop-llm) · 2026-11-14
     - [EDGAR：以合成失败样本高效优化高斯化身](../../updates/2026-11-08/#edgar) · 2026-11-08
     - [PROVE：自博弈视觉-语言验证器的组合理解训练](../../updates/2026-11-06/#prove) · 2026-11-06
-<!-- experience-seen: 2026-11-24/thrifty 2026-11-25/daisy 2026-11-25/e2l 2026-11-25/glm-5-5-rsi 2026-11-25/item-20 2026-11-25/item-90 2026-11-25/swe-gym-verified 2026-11-25/vade 2026-11-25/veritouch 2026-11-26/3dcodefactory-3d 2026-11-26/dart 2026-11-26/exploratory-midtraining 2026-11-26/feast 2026-11-26/item-83 2026-11-26/knowledge-base-gradient-descent 2026-11-26/thinkmorph-ssl 2026-11-26/vfr 2026-11-28/autosft 2026-11-29/801 2026-12-01/behaviorpilot 2026-12-01/cot-factory 2026-12-01/crossfeed 2026-12-01/envopt 2026-12-01/guide 2026-12-01/item-136 2026-12-01/item-72 2026-12-01/mllm-as-an-annotator 2026-12-01/opsd 2026-12-01/seed-evolve-x 2026-12-01/shapevo-fe-shap 2026-12-01/stateforge 2026-12-01/zetta-rsr -->
+<!-- experience-seen: 2026-11-24/thrifty 2026-11-25/daisy 2026-11-25/e2l 2026-11-25/glm-5-5-rsi 2026-11-25/item-20 2026-11-25/item-90 2026-11-25/swe-gym-verified 2026-11-25/vade 2026-11-25/veritouch 2026-11-26/3dcodefactory-3d 2026-11-26/dart 2026-11-26/exploratory-midtraining 2026-11-26/feast 2026-11-26/item-83 2026-11-26/knowledge-base-gradient-descent 2026-11-26/thinkmorph-ssl 2026-11-26/vfr 2026-11-28/autosft 2026-11-29/801 2026-12-01/asft 2026-12-01/behaviorpilot 2026-12-01/cot-factory 2026-12-01/crossfeed 2026-12-01/envopt 2026-12-01/guide 2026-12-01/item-136 2026-12-01/item-72 2026-12-01/mllm-as-an-annotator 2026-12-01/opsd 2026-12-01/seed-evolve-x 2026-12-01/shapevo-fe-shap 2026-12-01/stateforge 2026-12-01/zetta-rsr -->
 <!-- research-experience:end -->
 
 ## 相关工作
