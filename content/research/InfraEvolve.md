@@ -56,7 +56,9 @@ toc = true
    - [ForgeKernel零样本自进化生成算子，性能超越DeepSeek FlashMLA 9.8%](../../updates/2026-10-31/#forgekernel-deepseek-flashmla-9-8) · 2026-10-31
    - [ForgeKernel 登顶华为与英伟达算子评测榜](../../updates/2026-10-29/#forgekernel) · 2026-10-29
    - [无问芯穹算子优化Agent斩获SOL-ExecBench 88项第一](../../updates/2026-10-29/#agent-sol-execbench-88) · 2026-10-29
-2. **独立验证门控**：候选须经独立执行、数值及领域约束测试，评判器不得受修改者控制；跨基准统一执行接口但保留原生评分，高风险内核另验功能与内存等价。
+2. **独立验证门控**：候选须由独立评判器执行数值、内存与领域约束测试，并主动覆盖降精度、重放等奖励漏洞；固定容差不足以保证模型行为，须做目标任务端到端门控。
+   - [KernelQuest：对抗式内核优化验证](../../updates/2026-12-01/#kernelquest) · 2026-12-01
+   - [GPU内核容差的推理影响评估](../../updates/2026-12-01/#gpu) · 2026-12-01
    - [Real2SimLab：真实到仿真统一评测](../../updates/2026-11-27/#real2simlab) · 2026-11-27
    - [GLM-5.5：多模型后训练汇流式RSI](../../updates/2026-11-25/#glm-5-5-rsi) · 2026-11-25
    - [EDAGoat：EDA约束验证式GPU优化](../../updates/2026-11-23/#edagoat-eda-gpu) · 2026-11-23
@@ -68,6 +70,9 @@ toc = true
    - [LARK：用 Lean 形式化验证 LLM 生成的 GPU Kernel](../../updates/2026-11-06/#lark-lean-llm-gpu-kernel) · 2026-11-06
    - [CompressionBench：编码智能体自主压缩 LLM 评测](../../updates/2026-11-06/#compressionbench-llm) · 2026-11-06
 3. **跨栈联合优化**：先建模引擎层级依赖和硬件能力，再联动算法、内核、通信与调度；单层最优常非端到端最优。
+   - [Online Learning for LLMs：激活保留免重放训练](../../updates/2026-12-01/#online-learning-for-llms) · 2026-12-01
+   - [Millie 2：驻留偏置流式推理](../../updates/2026-12-01/#millie-2) · 2026-12-01
+   - [EngineTailor：最小完整推理引擎](../../updates/2026-12-01/#enginetailor) · 2026-12-01
    - [A-Train：智能体端到端训练优化](../../updates/2026-11-30/#a-train) · 2026-11-30
    - [Xing4.1-Preview：昇腾集群协同训练](../../updates/2026-11-29/#xing4-1-preview) · 2026-11-29
    - [Uni3Sim：统一系统级推理仿真](../../updates/2026-11-24/#uni3sim) · 2026-11-24
@@ -79,6 +84,8 @@ toc = true
    - [IQuestRT 推理提速近 3 倍，Agent 两周反超人工精调](../../updates/2026-11-06/#iquestrt-3-agent) · 2026-11-06
    - [Formulaic：智能体驱动的 AI 基础设施软硬件协同设计](../../updates/2026-10-30/#formulaic-ai) · 2026-10-30
 4. **模型先验加实测**：用成本模型或低成本代理缩小搜索域，再以周期性或在线实测纠偏，比纯穷举或纯模型决策更省预算。
+   - [Omokage：GPU内核优化轨迹审计](../../updates/2026-12-01/#omokage-gpu) · 2026-12-01
+   - [A2Optimizer：仿真替代GPU评测](../../updates/2026-12-01/#a2optimizer-gpu) · 2026-12-01
    - [Uni3Sim：统一系统级推理仿真](../../updates/2026-11-24/#uni3sim) · 2026-11-24
    - [QDA：智能体闭环量化设计](../../updates/2026-11-19/#qda) · 2026-11-19
    - [NCCL-BOT：用在线多臂老虎机闭环优化 NCCL 成本决策](../../updates/2026-11-12/#nccl-bot-nccl) · 2026-11-12
@@ -87,6 +94,7 @@ toc = true
    - [Formulaic：智能体驱动的 AI 基础设施软硬件协同设计](../../updates/2026-10-30/#formulaic-ai) · 2026-10-30
 5. **经验持久化**：把成功改写、失败轨迹及其来源和适用边界结构化沉淀；跨模型与后端检索并交叉不同机制，可减少从零试错和经验误用。
    - [MCP：技能内置与自主任务循环](../../updates/2026-12-01/#mcp) · 2026-12-01
+   - [EngineTailor：最小完整推理引擎](../../updates/2026-12-01/#enginetailor) · 2026-12-01
    - [801：小闭环驱动前沿预训练](../../updates/2026-11-29/#801) · 2026-11-29
    - [MetaFORGE：执行反馈式脚手架优化](../../updates/2026-11-26/#metaforge) · 2026-11-26
    - [NoeVera：证据演化式配置搜索](../../updates/2026-11-25/#noevera) · 2026-11-25
@@ -114,7 +122,8 @@ toc = true
    - [Infrathon：真实世界长程 AI 基础设施优化智能体基准](../../updates/2026-11-12/#infrathon-ai) · 2026-11-12
    - [ServerBench：编码智能体设计专用 LLM 服务系统的评测基准](../../updates/2026-11-06/#serverbench-llm) · 2026-11-06
    - [RSIGym：面向递归自我改进的真实训练环境](../../updates/2026-11-05/#rsigym) · 2026-11-05
-8. **端到端SLO调度**：智能体服务应联合决定准入、放置、预填充路由和缓存去留；按端到端SLO优化比逐组件提利用率更可靠。
+8. **端到端SLO调度**：智能体服务应联合决定准入、放置、预填充路由、缓存去留及可池化状态的服务化；按端到端SLO优化比逐组件提利用率更可靠。
+   - [IndexServe：索引器服务化解耦](../../updates/2026-12-01/#indexserve) · 2026-12-01
    - [Contexture：工具感知式上下文驱逐](../../updates/2026-11-23/#contexture) · 2026-11-23
    - [静态图 NPU 多模型智能体工作流中的 KV 缓存恢复与重计算](../../updates/2026-11-13/#npu-kv) · 2026-11-13
    - [Evolving Infra：面向智能体负载的自适应 LLM 服务](../../updates/2026-11-13/#evolving-infra-llm) · 2026-11-13
@@ -129,7 +138,8 @@ toc = true
     - [AutoQS：大语言模型自动设计量化策略](../../updates/2026-11-12/#autoqs) · 2026-11-12
     - [SEED：浅层编码生成深层记忆](../../updates/2026-11-05/#seed) · 2026-11-05
     - [无需重训练的大规模混合 LLM 长上下文解码加速](../../updates/2026-11-05/#llm) · 2026-11-05
-11. **低比特软硬协同**：低比特KV缓存需联合设计量化误差、位操作和GPU流水线，单改数值格式难转化为端到端吞吐。
+11. **低比特软硬协同**：低比特注意力需联合设计误差判别、位操作与GPU流水线；只精炼可能改变检索胜者的窄边际项，比全面提高精度更易兑现吞吐。
+    - [ZenMargin：边际精炼双肢FP4注意力](../../updates/2026-12-01/#zenmargin-fp4) · 2026-12-01
     - [Hopper 4-bit KV解码：访存计算重叠](../../updates/2026-11-25/#hopper-4-bit-kv) · 2026-11-25
     - [FOSCAR：通过仿射折叠加速 2/4-bit KV Cache 解码注意力](../../updates/2026-11-12/#foscar-2-4-bit-kv-cache) · 2026-11-12
     - [BitDecoding-FP4：原生 FP4 KV 缓存解码](../../updates/2026-11-12/#bitdecoding-fp4-fp4-kv) · 2026-11-12
@@ -143,12 +153,13 @@ toc = true
 13. **假设与问题引导**：在关键节点先提出方向问题或待放宽假设，并用形式证明约束重推导，比直接反复改代码更省试错。
     - [AutoAssumption：搜索算法假设以发现 ML 系统新算法](../../updates/2026-11-13/#autoassumption-ml) · 2026-11-13
     - [KernelSeek：问题驱动的 GPU 内核优化智能体](../../updates/2026-11-06/#kernelseek-gpu) · 2026-11-06
-14. **反馈吞吐扩展**：大规模并行搜索扩容前先提升正确性验证与稳定测速吞吐；候选生成快于反馈时，增加智能体只会堆积待测实验。
+14. **反馈吞吐扩展**：大规模并行搜索扩容前，先用高可信代理筛选，再提升实机正确性验证与稳定测速吞吐；生成快于反馈时，增加智能体只会堆积待测实验。
+    - [A2Optimizer：仿真替代GPU评测](../../updates/2026-12-01/#a2optimizer-gpu) · 2026-12-01
     - [CompoundingKernel：谱系归档式内核进化](../../updates/2026-11-17/#compoundingkernel) · 2026-11-17
 15. **安全有状态沙箱**：生产级编程智能体应以最小权限隔离不可信操作，并原生支持状态持久化、回滚、分岔和迁移；无状态执行不足以承载长程任务。
     - [Codex 沙箱：跨平台权限隔离](../../updates/2026-11-19/#codex) · 2026-11-19
     - [CubeSandbox：状态化微虚拟机沙箱](../../updates/2026-11-18/#cubesandbox) · 2026-11-18
-<!-- experience-seen: 2026-11-24/dissparse-top-p 2026-11-24/shirudo-ebpf 2026-11-24/uni3sim 2026-11-25/glm-5-5-rsi 2026-11-25/hopper-4-bit-kv 2026-11-25/loomkv-kv 2026-11-25/mosaic 2026-11-25/noevera 2026-11-26/dfly2 2026-11-26/evolonai 2026-11-26/metaforge 2026-11-27/real2simlab 2026-11-29/801 2026-11-29/xing4-1-preview 2026-11-30/a-train 2026-12-01/mcp -->
+<!-- experience-seen: 2026-11-24/dissparse-top-p 2026-11-24/shirudo-ebpf 2026-11-24/uni3sim 2026-11-25/glm-5-5-rsi 2026-11-25/hopper-4-bit-kv 2026-11-25/loomkv-kv 2026-11-25/mosaic 2026-11-25/noevera 2026-11-26/dfly2 2026-11-26/evolonai 2026-11-26/metaforge 2026-11-27/real2simlab 2026-11-29/801 2026-11-29/xing4-1-preview 2026-11-30/a-train 2026-12-01/a2optimizer-gpu 2026-12-01/enginetailor 2026-12-01/gpu 2026-12-01/indexserve 2026-12-01/kernelquest 2026-12-01/mcp 2026-12-01/millie-2 2026-12-01/omokage-gpu 2026-12-01/online-learning-for-llms 2026-12-01/pocketrl 2026-12-01/zenmargin-fp4 -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -46,6 +46,11 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **模型接口耦合**：固定模型跨Harness比较会混淆接口上限与策略适配；应报告同接口横比、跨接口迁移矩阵及模型—Harness历代配对，而非只看同步升级。
+   - [MultiVerse：跨脚手架可信工具评测](../../updates/2026-12-01/#multiverse) · 2026-12-01
+   - [Model or Scaffold?：模型与脚手架能力归因](../../updates/2026-12-01/#model-or-scaffold) · 2026-12-01
+   - [Harness²：跨脚手架鲁棒性评测](../../updates/2026-12-01/#harness) · 2026-12-01
+   - [Compact MoE：编码脚手架协作差异](../../updates/2026-12-01/#compact-moe) · 2026-12-01
+   - [ClawShiftBench：跨契约结论迁移评测](../../updates/2026-12-01/#clawshiftbench) · 2026-12-01
    - [RUIBench：机器人接口可靠性评测](../../updates/2026-11-28/#ruibench) · 2026-11-28
    - [CoEvo-RSI：模型与脚手架协同演化](../../updates/2026-11-28/#coevo-rsi) · 2026-11-28
    - [RoboEvo²：脚手架策略协同进化](../../updates/2026-11-26/#roboevo) · 2026-11-26
@@ -68,7 +73,9 @@ toc = true
    - [智能体脚手架显著影响固定 LLM 的银行合规表现](../../updates/2026-11-05/#llm-2) · 2026-11-05
    - [EnvOS：动态环境下计算机使用智能体的审计与证据评估](../../updates/2026-10-30/#envos) · 2026-10-30
    - [智能体接口的决策几何：策略如何内化 Harness 偏好](../../updates/2026-10-29/#harness) · 2026-10-29
-2. **分层故障归因**：将结果、Harness机制和轨迹分层评分，并对原生、抽象与恢复视图做一致性审计；以反事实回放区分模型失误、信息丢失与执行失真。
+2. **分层故障归因**：将结果、Harness机制和轨迹分层评分，并审计原生、抽象与恢复视图一致性；以反事实回放或反馈锚定的静态干预区分源头失误、传播效应与执行失真。
+   - [SIRCA：静态干预式根因归因](../../updates/2026-12-01/#sirca) · 2026-12-01
+   - [MultiVerse：跨脚手架可信工具评测](../../updates/2026-12-01/#multiverse) · 2026-12-01
    - [AutoRLBench：真实RL故障诊修评测](../../updates/2026-11-26/#autorlbench-rl) · 2026-11-26
    - [TARE：无内容状态归因审计](../../updates/2026-11-25/#tare) · 2026-11-25
    - [RoHa-SGG：根因引导式脚手架优化](../../updates/2026-11-23/#roha-sgg) · 2026-11-23
@@ -88,6 +95,8 @@ toc = true
    - [Soei：面向多智能体软件工程的证据与意图结构化可观测性](../../updates/2026-10-30/#soei) · 2026-10-30
    - [TraceTrial-Bench：智能体运行框架可靠性与故障归因基准](../../updates/2026-10-29/#tracetrial-bench) · 2026-10-29
 3. **环境与基准认证**：环境与基准需逐任务认证并隔离跨运行状态，持续校验评分器、版本、推断配置、服务基底、资源、隐藏状态泄漏及测试—规格一致性；否则缺陷会重排榜单。
+   - [VLA评测：受控条件诊断](../../updates/2026-12-01/#vla) · 2026-12-01
+   - [Lookout：具身智能体感知审计](../../updates/2026-12-01/#lookout) · 2026-12-01
    - [STCG：检测过度规定测试](../../updates/2026-11-25/#stcg) · 2026-11-25
    - [EviCraft：证据闭包式具身评测](../../updates/2026-11-25/#evicraft) · 2026-11-25
    - [MASSys：服务基底敏感性评测](../../updates/2026-11-24/#massys) · 2026-11-24
@@ -109,6 +118,7 @@ toc = true
    - [VeriCUA：以智能体探索验证计算机操作智能体](../../updates/2026-10-30/#vericua) · 2026-10-30
    - [EnvOS：动态环境下计算机使用智能体的审计与证据评估](../../updates/2026-10-30/#envos) · 2026-10-30
 4. **过程结果双验**：工具型任务不能只验最终状态；流程、权限和证据义务应分别评分。模型自建Harness时还须分开验证构建与实际运行。
+   - [Signed RL Environments：签名轨迹保障奖励完整性](../../updates/2026-12-01/#signed-rl-environments) · 2026-12-01
    - [RUIBench：机器人接口可靠性评测](../../updates/2026-11-28/#ruibench) · 2026-11-28
    - [HarnessDev：自建执行框架评测](../../updates/2026-11-24/#harnessdev) · 2026-11-24
    - [EverydayBench：活网交付质量评测](../../updates/2026-11-20/#everydaybench) · 2026-11-20
@@ -124,6 +134,10 @@ toc = true
    - [VeriCUA：以智能体探索验证计算机操作智能体](../../updates/2026-10-30/#vericua) · 2026-10-30
    - [TauIndianBankBench：银行工具智能体的流程感知评测](../../updates/2026-10-30/#tauindianbankbench) · 2026-10-30
 5. **自演化质量门**：Harness自动改写应定位首个偏离点，观测与改进策略须随剩余错误更新。用因果回放、置换对照、旧能力回归、成本、留出集和序贯检验拒绝噪声获益与退化。
+   - [TeachRSI²：师导双环视觉关系学习](../../updates/2026-12-01/#teachrsi) · 2026-12-01
+   - [Reinforcement Building：验证门控式脚手架自进化](../../updates/2026-12-01/#reinforcement-building) · 2026-12-01
+   - [MemRSI：递归策略脚手架共演](../../updates/2026-12-01/#memrsi) · 2026-12-01
+   - [BioMed Harness：可追溯受限自改进](../../updates/2026-12-01/#biomed-harness) · 2026-12-01
    - [MILO：搜索策略与脚手架共进化](../../updates/2026-11-30/#milo) · 2026-11-30
    - [RSI 2026：自我进化效果验证](../../updates/2026-11-28/#rsi-2026) · 2026-11-28
    - [TransHarness：可迁移脚手架演化](../../updates/2026-11-26/#transharness) · 2026-11-26
@@ -150,6 +164,7 @@ toc = true
    - [HarnessEvolve：基于参考轨迹的可靠智能体自我进化](../../updates/2026-11-02/#harnessevolve) · 2026-11-02
    - [Harness 自进化研究进展与趋势盘点](../../updates/2026-10-30/#harness) · 2026-10-30
 6. **外置模块演化**：冻结模型并外置提示、工具、记忆、观察策略和控制流可降低演化成本，单元须模块化可回滚。自主观察仅在补充证据高价值且模型能可靠利用时启用。
+   - [FantasyEvo：物理提示脚手架自演化](../../updates/2026-12-01/#fantasyevo) · 2026-12-01
    - [Motubrain 2.0：世界动作模型协同编排](../../updates/2026-11-28/#motubrain-2-0) · 2026-11-28
    - [MetaSkill：可复用方法驱动技能编排](../../updates/2026-11-28/#metaskill) · 2026-11-28
    - [NightWatch：主动流式界面感知](../../updates/2026-11-26/#nightwatch) · 2026-11-26
@@ -192,6 +207,8 @@ toc = true
    - [CMU开源Hermit：统一Harness层RSI与持续学习框架](../../updates/2026-10-30/#cmu-hermit-harness-rsi) · 2026-10-30
    - [Evo²：冻结执行器权重，协同进化工作流与演化策略](../../updates/2026-10-29/#evo) · 2026-10-29
 7. **经验策展机制**：自改进经验应保留原始轨迹、修改因果、验证证据与适用边界，并按后续效用修订或删汰；跨环境传播须允许证据失效与授权撤销。
+   - [RecurNav：递归演化时空记忆](../../updates/2026-12-01/#recurnav) · 2026-12-01
+   - [BioMed Harness：可追溯受限自改进](../../updates/2026-12-01/#biomed-harness) · 2026-12-01
    - [MetaFORGE：执行反馈式脚手架优化](../../updates/2026-11-26/#metaforge) · 2026-11-26
    - [HoMe：评测驱动的记忆脚手架优化](../../updates/2026-11-26/#home) · 2026-11-26
    - [Agnes Harness：双系统经验复用](../../updates/2026-11-26/#agnes-harness) · 2026-11-26
@@ -210,7 +227,8 @@ toc = true
    - [冻结权重智能体从失败轨迹中自我改进的价值与局限](../../updates/2026-11-12/#item-134) · 2026-11-12
    - [EvoGroup：面向共享上下文群体智能体的自演化脚手架](../../updates/2026-11-06/#evogroup) · 2026-11-06
    - [GEPA-Curator：面向自改进智能体的经验策展学习](../../updates/2026-10-29/#gepa-curator) · 2026-10-29
-8. **评判器协同演化**：固定或显露目标易诱发定向适配；应做提示—裁判对照，按目标轨迹校准裁判并直接成对估计差值，再用人工或留出轨迹审计。
+8. **评判器协同演化**：固定或显露目标易诱发定向适配；裁判与验证器须随攻击能力演化，做提示—裁判对照和成对差值估计，再用人工或留出轨迹审计。
+   - [KernelQuest：对抗式内核优化验证](../../updates/2026-12-01/#kernelquest) · 2026-12-01
    - [Transport-Safe Evaluation：轨迹感知的随时有效审计](../../updates/2026-11-25/#transport-safe-evaluation) · 2026-11-25
    - [网页智能体评测：证据约束式差距估计](../../updates/2026-11-25/#item-108) · 2026-11-25
    - [AHE-Beta：需求中心式脚手架演化](../../updates/2026-11-20/#ahe-beta) · 2026-11-20
@@ -226,7 +244,8 @@ toc = true
    - [EnzymeRSI：用于酶设计的双循环递归自我改进系统](../../updates/2026-11-05/#enzymersi) · 2026-11-05
    - [CivHarness：以回放反馈训练长程 Freeciv 智能体](../../updates/2026-11-02/#civharness-freeciv) · 2026-11-02
    - [WorkRover：递归环境演化扩展长程协同智能体训练](../../updates/2026-10-30/#workrover) · 2026-10-30
-10. **分层预算与剪枝**：搜索阶段用稀疏反馈广筛、最终阶段集中预算确认；运行时可按中间状态动态分配模型与推理深度，任何剪枝须做行为等价检验。
+10. **分层预算与剪枝**：搜索阶段用稀疏反馈广筛、最终集中预算确认；超预算策略应按实测消耗定向修订，运行时按状态分配模型与深度，剪枝须验行为等价。
+    - [Measure Then Revise：实测修订预算路由](../../updates/2026-12-01/#measure-then-revise) · 2026-12-01
     - [Delegent：小模型子任务委派](../../updates/2026-11-26/#delegent) · 2026-11-26
     - [JevAgentHarness：Jev嵌入式快速决策](../../updates/2026-11-25/#jevagentharness-jev) · 2026-11-25
     - [层级执行控制：中间状态驱动计算分配](../../updates/2026-11-25/#item-128) · 2026-11-25
@@ -268,7 +287,9 @@ toc = true
     - [终止滞后：编程智能体早已解题却迟迟不停](../../updates/2026-11-13/#item-32) · 2026-11-13
     - [OpenRouter 实测 MCP、CLI 与 Skills 的上下文 Token 成本](../../updates/2026-11-12/#openrouter-mcp-cli-skills-token) · 2026-11-12
     - [RECEIPT：测量并修复智能体工具调用的返回假设](../../updates/2026-11-03/#receipt) · 2026-11-03
-13. **长程运行时架构**：长程多任务Harness应分离路由与执行，分别持久化环境事实、决策与制品并支持恢复；压缩须单测下一步动作、权限和规则遵循。
+13. **长程运行时架构**：长程多任务Harness应分离路由与执行，以显式状态驱动决策，分别持久化环境事实、决策与制品并支持恢复；压缩须单测下一步动作、权限和规则遵循。
+    - [openJiuwen：长程桌面操作闭环脚手架](../../updates/2026-12-01/#openjiuwen) · 2026-12-01
+    - [H-Search：状态化搜索与决策训练](../../updates/2026-12-01/#h-search) · 2026-12-01
     - [OS-Omni：跨平台长程操作评测](../../updates/2026-11-28/#os-omni) · 2026-11-28
     - [RoboHarness-Zero：规划控制解耦脚手架](../../updates/2026-11-25/#roboharness-zero) · 2026-11-25
     - [RLM-27B：脚手架组合泛化](../../updates/2026-11-24/#rlm-27b) · 2026-11-24
@@ -305,7 +326,7 @@ toc = true
     - [智能体恢复审计：公开报告证据评估](../../updates/2026-11-24/#item-60) · 2026-11-24
     - [AgentFaultBench：状态验证式故障恢复评测](../../updates/2026-11-17/#agentfaultbench) · 2026-11-17
     - [ReTrace：以目标导向动作重放评测计算机操作智能体恢复能力](../../updates/2026-11-04/#retrace) · 2026-11-04
-<!-- experience-seen: 2026-11-24/autopilot 2026-11-24/harnessdev 2026-11-24/hoh 2026-11-24/hyperharness 2026-11-24/item-60 2026-11-24/massys 2026-11-24/matharness 2026-11-24/mlevolver 2026-11-24/rlm-27b 2026-11-25/agent 2026-11-25/agl-skill 2026-11-25/ai-harness 2026-11-25/embo-harness 2026-11-25/evicraft 2026-11-25/glm-5-5-rsi 2026-11-25/harness-rehearsal 2026-11-25/harness2 2026-11-25/harnessmm 2026-11-25/harnesspro 2026-11-25/item-108 2026-11-25/item-128 2026-11-25/item-136 2026-11-25/jevagentharness-jev 2026-11-25/mini-psych-agent 2026-11-25/online-environment-repair 2026-11-25/oo-harness 2026-11-25/reharness 2026-11-25/roboharness-zero 2026-11-25/rvlm-x 2026-11-25/shellbench 2026-11-25/siren 2026-11-25/stcg 2026-11-25/tare 2026-11-25/toolsmith 2026-11-25/transport-safe-evaluation 2026-11-25/video-relook 2026-11-26/agnes-harness 2026-11-26/autorlbench-rl 2026-11-26/delegent 2026-11-26/harness-learning 2026-11-26/home 2026-11-26/metaforge 2026-11-26/nightwatch 2026-11-26/pax 2026-11-26/report-inconsistency 2026-11-26/roboevo 2026-11-26/skillsbench 2026-11-26/transharness 2026-11-27/real2simlab 2026-11-28/coevo-rsi 2026-11-28/conartist 2026-11-28/item-13 2026-11-28/metaskill 2026-11-28/motubrain-2-0 2026-11-28/os-omni 2026-11-28/rsi-2026 2026-11-28/ruibench 2026-11-30/milo 2026-11-30/sudobench 2026-12-01/item-4 -->
+<!-- experience-seen: 2026-11-24/autopilot 2026-11-24/harnessdev 2026-11-24/hoh 2026-11-24/hyperharness 2026-11-24/item-60 2026-11-24/massys 2026-11-24/matharness 2026-11-24/mlevolver 2026-11-24/rlm-27b 2026-11-25/agent 2026-11-25/agl-skill 2026-11-25/ai-harness 2026-11-25/embo-harness 2026-11-25/evicraft 2026-11-25/glm-5-5-rsi 2026-11-25/harness-rehearsal 2026-11-25/harness2 2026-11-25/harnessmm 2026-11-25/harnesspro 2026-11-25/item-108 2026-11-25/item-128 2026-11-25/item-136 2026-11-25/jevagentharness-jev 2026-11-25/mini-psych-agent 2026-11-25/online-environment-repair 2026-11-25/oo-harness 2026-11-25/reharness 2026-11-25/roboharness-zero 2026-11-25/rvlm-x 2026-11-25/shellbench 2026-11-25/siren 2026-11-25/stcg 2026-11-25/tare 2026-11-25/toolsmith 2026-11-25/transport-safe-evaluation 2026-11-25/video-relook 2026-11-26/agnes-harness 2026-11-26/autorlbench-rl 2026-11-26/delegent 2026-11-26/harness-learning 2026-11-26/home 2026-11-26/metaforge 2026-11-26/nightwatch 2026-11-26/pax 2026-11-26/report-inconsistency 2026-11-26/roboevo 2026-11-26/skillsbench 2026-11-26/transharness 2026-11-27/real2simlab 2026-11-28/coevo-rsi 2026-11-28/conartist 2026-11-28/item-13 2026-11-28/metaskill 2026-11-28/motubrain-2-0 2026-11-28/os-omni 2026-11-28/rsi-2026 2026-11-28/ruibench 2026-11-30/milo 2026-11-30/sudobench 2026-12-01/biomed-harness 2026-12-01/clawshiftbench 2026-12-01/compact-moe 2026-12-01/fantasyevo 2026-12-01/h-search 2026-12-01/harness 2026-12-01/item-4 2026-12-01/kernelquest 2026-12-01/lookout 2026-12-01/measure-then-revise 2026-12-01/memrsi 2026-12-01/model-or-scaffold 2026-12-01/multiverse 2026-12-01/openjiuwen 2026-12-01/recurnav 2026-12-01/reinforcement-building 2026-12-01/signed-rl-environments 2026-12-01/sirca 2026-12-01/teachrsi 2026-12-01/vla -->
 <!-- research-experience:end -->
 
 ## 相关工作

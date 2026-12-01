@@ -43,8 +43,13 @@ toc = true
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **双路径自进化**：部署后先用记忆、Harness与接口适配快速纠错，缺失能力再更新策略；脚手架验证的成功经验可蒸馏回权重，但须评测分布外能力保持。
+1. **双路径自进化**：部署后先用记忆、评论器与接口适配快速纠错，缺失能力再协同更新策略、世界模型或训练程序；经验内化须经不退化门控，并评测跨任务能力保持。
+   - [Zetta-RSR：接口引导式真实仿真闭环](../../updates/2026-12-01/#zetta-rsr) · 2026-12-01
+   - [MACR：能力保持式世界模型适配](../../updates/2026-12-01/#macr) · 2026-12-01
+   - [LBLP：动作块贝尔曼线性规划](../../updates/2026-12-01/#lblp) · 2026-12-01
+   - [跨任务共享动作修正](../../updates/2026-12-01/#item-125) · 2026-12-01
    - [小恩协作机器人：轻量异构双臂闭环](../../updates/2026-12-01/#item-1) · 2026-12-01
+   - [Gated RSI：门控策略与训练程序协同改进](../../updates/2026-12-01/#gated-rsi) · 2026-12-01
    - [RUIBench：机器人接口可靠性评测](../../updates/2026-11-28/#ruibench) · 2026-11-28
    - [Motubrain 2.0：世界动作模型协同编排](../../updates/2026-11-28/#motubrain-2-0) · 2026-11-28
    - [RoboEvo²：脚手架策略协同进化](../../updates/2026-11-26/#roboevo) · 2026-11-26
@@ -80,8 +85,9 @@ toc = true
    - [AeroRSI：续飞验证式递归自改进](../../updates/2026-11-19/#aerorsi) · 2026-11-19
    - [智能体机器人自学习中的模型、技能、反馈与课程控制研究](../../updates/2026-11-12/#item-202) · 2026-11-12
    - [Rollback：世界模型中的经验回溯与策略改进](../../updates/2026-10-29/#rollback) · 2026-10-29
-4. **自动仿真审计**：自动生成环境与轨迹不能只扩规模；须审计去重、物理可执行性及跨模态接触时序，保持长程状态连续，并以真实重建校准、隔离评分逻辑。
+4. **自动仿真审计**：自动生成环境与轨迹不能只扩规模；须审计去重、物理可执行性及接触时序，使内部状态—控制—结果形成连续因果闭环，并以真实重建校准、隔离评分逻辑。
    - [TensorOrbit：十秒生成具身训练场](../../updates/2026-12-01/#tensororbit) · 2026-12-01
+   - [SciGenesis：可执行科学世界构建](../../updates/2026-12-01/#scigenesis) · 2026-12-01
    - [VeriTouch：验证式视触觉轨迹合成](../../updates/2026-11-25/#veritouch) · 2026-11-25
    - [RoboUniverse-10K：万级可验证具身环境](../../updates/2026-11-25/#robouniverse-10k) · 2026-11-25
    - [γ-Scape：智能体中心具身世界](../../updates/2026-11-24/#scape) · 2026-11-24
@@ -90,7 +96,9 @@ toc = true
    - [PyRUA-DataFarm：LLM 远程操作者驱动的真实场景机器人数据采集](../../updates/2026-11-06/#pyrua-datafarm-llm) · 2026-11-06
    - [优必选发布Thinker-Sim具身智能仿真平台](../../updates/2026-11-03/#thinker-sim) · 2026-11-03
    - [Gym-Anything：用编程智能体规模化构建机器人仿真](../../updates/2026-10-30/#gym-anything) · 2026-10-30
-5. **主动孪生校准**：sim-to-real应以高信息量、无重置交互和实机失败证据持续反校孪生及设计，优于固定随机化或单向仿真搜索。
+5. **主动孪生校准**：sim-to-real应以高信息量交互和实机失败持续反校动力学、策略及形态设计；复杂接触可用少量成功轨迹自举，优于固定随机化或单向搜索。
+   - [RoboPSer：现实引导的模型策略精炼](../../updates/2026-12-01/#robopser) · 2026-12-01
+   - [HardwareRSI：机器人硬件递归改进](../../updates/2026-12-01/#hardwarersi) · 2026-12-01
    - [RoboBuilder：实机视频闭环机器人共设计](../../updates/2026-11-19/#robobuilder) · 2026-11-19
    - [CUE：通过自主机器人交互弥合动力学鸿沟](../../updates/2026-11-06/#cue) · 2026-11-06
 6. **课程基线优先**：固定训练预算下应先跑简单环境和低难度课程基线；复杂课程没有跨机器人与地形的稳定优势，须逐本体验证。
@@ -99,7 +107,9 @@ toc = true
    - [SLA：通过持续预训练扩展空间-语言-动作模型](../../updates/2026-11-08/#sla) · 2026-11-08
    - [Open-HumanWAM：扩展人类与机器人经验的开放具身基础模型方案](../../updates/2026-11-08/#open-humanwam) · 2026-11-08
    - [HuGe：基于自我中心经验的类人通用视觉-语言-动作模型](../../updates/2026-10-30/#huge) · 2026-10-30
-8. **跨本体潜在空间**：跨本体迁移应统一语义对齐的潜在动作或工具中心空间，并以场景条件运动学结构显式处理形态、参数化和控制频率差异。
+8. **跨本体潜在空间**：跨本体迁移应先核查源覆盖与观测—动作接口兼容，再分离形态无关决策与形态相关执行，或统一语义潜在动作，并显式处理运动学与频率差异。
+   - [X-Box：跨具身分层拳击](../../updates/2026-12-01/#x-box) · 2026-12-01
+   - [机器人学习迁移综述：双轴分类与证据分级](../../updates/2026-12-01/#item-217) · 2026-12-01
    - [OmniAct：运动学图驱动跨具身控制](../../updates/2026-11-26/#omniact) · 2026-11-26
    - [RynnVLA-Latent：几何潜动作预训练](../../updates/2026-11-25/#rynnvla-latent) · 2026-11-25
    - [Native LAM：世界模型提炼潜在动作](../../updates/2026-11-25/#native-lam) · 2026-11-25
@@ -108,10 +118,15 @@ toc = true
    - [EgoX：基于具身梦境的第一视角跨具身操控](../../updates/2026-11-14/#egox) · 2026-11-14
    - [DreamX：视频扩散模型驱动的通用潜在动作学习](../../updates/2026-11-05/#dreamx) · 2026-11-05
    - [连续动作世界模型：跨具身时空动力学先验学习](../../updates/2026-11-01/#item-15) · 2026-11-01
-9. **群体经验共享**：多机器人持续学习应异步汇聚同伴经验，并用失败条件引导检索与微调；容错训练是规模化真机学习的前提。
+9. **群体经验共享**：多机器人持续学习可异步汇聚同伴经验，但须按接收方控制状态与策略版本做兼容门控，并用失败条件引导检索；无筛选共享可能造成负迁移。
+   - [经验共享与策略复用干扰](../../updates/2026-12-01/#item-133) · 2026-12-01
    - [清华联合无问芯穹、智元提出机器人群体经验学习范式 CEL](../../updates/2026-10-30/#cel) · 2026-10-30
-10. **结构化经验复用**：经验应按用途结构化：控制历史压缩为可寻址状态，技能存为可组合、可调试的程序或语义动作块；易变惯例保留原始观测，避免摘要丢失情境。
+10. **结构化经验复用**：经验应按用途结构化：写入宜高频低延迟并验证事实，读取时再复杂推理；技能存为可组合程序、物理图式或语义动作块，易变惯例保留原始观测。
     - [SuperNav-1.5：结构化空间记忆](../../updates/2026-12-01/#supernav-1-5) · 2026-12-01
+    - [STRING：物理图式经验学习](../../updates/2026-12-01/#string) · 2026-12-01
+    - [ReflexMem：快速验证式具身记忆](../../updates/2026-12-01/#reflexmem) · 2026-12-01
+    - [RecurNav：递归演化时空记忆](../../updates/2026-12-01/#recurnav) · 2026-12-01
+    - [PREP：四轨迹反馈式控制](../../updates/2026-12-01/#prep) · 2026-12-01
     - [MemJev：定长递归视觉记忆](../../updates/2026-11-30/#memjev) · 2026-11-30
     - [Motubrain 2.0：世界动作模型协同编排](../../updates/2026-11-28/#motubrain-2-0) · 2026-11-28
     - [PyRUA-Dex：编程智能体生成双手策略](../../updates/2026-11-27/#pyrua-dex) · 2026-11-27
@@ -128,7 +143,8 @@ toc = true
     - [Auto-Robotist：用可复用经验驱动机器人协同设计](../../updates/2026-11-08/#auto-robotist) · 2026-11-08
     - [HTCE：受同胚启发的跨场景导航经验规范化与复用](../../updates/2026-11-06/#htce) · 2026-11-06
     - [CausGround：基于因果交互定位的自适应具身规划](../../updates/2026-10-30/#causground) · 2026-10-30
-11. **多维真实评测**：评测应覆盖进展、裕度、动态、跨本体、真机OOD、接口表达、工程故障与镜像反事实，并逐动作归因首错；任务完成须由外部观测验证，不能依赖智能体自报。
+11. **多维真实评测**：评测应覆盖真机OOD、跨本体、接口、工程故障与反事实，并受控改变初态、指令和时域检验排名稳定性；逐动作归因首错，完成须由外部观测验证。
+    - [VLA评测：受控条件诊断](../../updates/2026-12-01/#vla) · 2026-12-01
     - [RUIBench：机器人接口可靠性评测](../../updates/2026-11-28/#ruibench) · 2026-11-28
     - [RoboDojo-Mirror：镜像反射鲁棒性评测](../../updates/2026-11-26/#robodojo-mirror) · 2026-11-26
     - [WorldLeague：物理能动性统一评测](../../updates/2026-11-25/#worldleague) · 2026-11-25
@@ -169,7 +185,7 @@ toc = true
     - [OVOGO：离线价值引导生成优化](../../updates/2026-11-25/#ovogo) · 2026-11-25
     - [JKO-GRPO：Wasserstein近端更新](../../updates/2026-11-25/#jko-grpo-wasserstein) · 2026-11-25
     - [强化学习扩展通用机器人策略的多任务改进能力](../../updates/2026-11-06/#item-25) · 2026-11-06
-<!-- experience-seen: 2026-11-24/agentrobocritic 2026-11-24/nopeworld 2026-11-24/scape 2026-11-25/catway 2026-11-25/cgsi 2026-11-25/embo-harness 2026-11-25/evicraft 2026-11-25/item-117 2026-11-25/jko-grpo-wasserstein 2026-11-25/margin 2026-11-25/motion-mamba-2-0 2026-11-25/mxi-memicl 2026-11-25/nanoastra 2026-11-25/native-lam 2026-11-25/ovogo 2026-11-25/plan4d-4d 2026-11-25/refocus 2026-11-25/roboada 2026-11-25/roboharness-zero 2026-11-25/robolivemem 2026-11-25/robouniverse-10k 2026-11-25/rynnvla-latent 2026-11-25/self-upgrading-embodied-agents 2026-11-25/veritouch 2026-11-25/vla 2026-11-25/worldleague 2026-11-26/acap 2026-11-26/best-of-n-steering 2026-11-26/exploratory-midtraining 2026-11-26/item-83 2026-11-26/omniact 2026-11-26/robodojo-mirror 2026-11-26/roboevo 2026-11-26/sealedloop 2026-11-27/hog-wam 2026-11-27/pyrua-dex 2026-11-28/boundary-aware-policy-learning 2026-11-28/motubrain-2-0 2026-11-28/ruibench 2026-11-28/sft-jepa 2026-11-30/counterfactual-debugging 2026-11-30/memjev 2026-12-01/agent 2026-12-01/item-1 2026-12-01/supernav-1-5 2026-12-01/tensororbit 2026-12-01/wiser-rl -->
+<!-- experience-seen: 2026-11-24/agentrobocritic 2026-11-24/nopeworld 2026-11-24/scape 2026-11-25/catway 2026-11-25/cgsi 2026-11-25/embo-harness 2026-11-25/evicraft 2026-11-25/item-117 2026-11-25/jko-grpo-wasserstein 2026-11-25/margin 2026-11-25/motion-mamba-2-0 2026-11-25/mxi-memicl 2026-11-25/nanoastra 2026-11-25/native-lam 2026-11-25/ovogo 2026-11-25/plan4d-4d 2026-11-25/refocus 2026-11-25/roboada 2026-11-25/roboharness-zero 2026-11-25/robolivemem 2026-11-25/robouniverse-10k 2026-11-25/rynnvla-latent 2026-11-25/self-upgrading-embodied-agents 2026-11-25/veritouch 2026-11-25/vla 2026-11-25/worldleague 2026-11-26/acap 2026-11-26/best-of-n-steering 2026-11-26/exploratory-midtraining 2026-11-26/item-83 2026-11-26/omniact 2026-11-26/robodojo-mirror 2026-11-26/roboevo 2026-11-26/sealedloop 2026-11-27/hog-wam 2026-11-27/pyrua-dex 2026-11-28/boundary-aware-policy-learning 2026-11-28/motubrain-2-0 2026-11-28/ruibench 2026-11-28/sft-jepa 2026-11-30/counterfactual-debugging 2026-11-30/memjev 2026-12-01/agent 2026-12-01/argus 2026-12-01/gated-rsi 2026-12-01/hardwarersi 2026-12-01/item-1 2026-12-01/item-125 2026-12-01/item-133 2026-12-01/item-217 2026-12-01/lblp 2026-12-01/macr 2026-12-01/prep 2026-12-01/recurnav 2026-12-01/reflexmem 2026-12-01/robopser 2026-12-01/scigenesis 2026-12-01/string 2026-12-01/supernav-1-5 2026-12-01/tensororbit 2026-12-01/venture 2026-12-01/vla 2026-12-01/vlm 2026-12-01/wiser-rl 2026-12-01/x-box 2026-12-01/zetta-rsr -->
 <!-- research-experience:end -->
 
 ## 相关工作

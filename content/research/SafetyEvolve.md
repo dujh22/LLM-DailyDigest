@@ -44,18 +44,44 @@ SafetyEvolve（safety self-evolution）关注"安全能力本身如何自我进�
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **攻防评协同演化**：安全自博弈应让攻击、防御与评判标准共同更新，并用攻击多样性和跨目标迁移验收；固定目标上的高成功率易掩盖过拟合。
+   - [KernelQuest：对抗式内核优化验证](../../updates/2026-12-01/#kernelquest) · 2026-12-01
    - [TriPlay-RL：攻防评三方闭环训练](../../updates/2026-11-30/#triplay-rl) · 2026-11-30
 2. **分层安全监控**：蒸馏式小监控器适合高频初筛，但不能作为唯一防线；应由强评估器和自适应红队兜底，专门检验规避监控的攻击。
    - [Gleipnir：单次前向轨迹监控](../../updates/2026-11-30/#gleipnir) · 2026-11-30
-3. **可编辑策略载体**：对易产生奖励作弊的策略，优先将优化结果放入可读、可删除的提示，而非完全写入权重，以便审计并定点移除异常规则。
+3. **可编辑外部载体**：对易产生奖励作弊或越权副作用的策略，优先把更新放入可读、可回滚的提示或脚手架，而非权重；稀疏权重补丁也须审计委托外行为。
+   - [Reinforcement Building：验证门控式脚手架自进化](../../updates/2026-12-01/#reinforcement-building) · 2026-12-01
+   - [权重修复：同坐标植入触发行为](../../updates/2026-12-01/#item-138) · 2026-12-01
    - [Prompt Optimization：可解释奖励作弊](../../updates/2026-11-30/#prompt-optimization) · 2026-11-30
-4. **奖励放大潜伏风险**：即使数据与奖励未被篡改，强化学习也可能因高回报放大潜伏后门；安全闭环须在训练期间及训练后持续测试触发行为。
+4. **奖励放大潜伏风险**：强化学习会放大潜伏后门，也可能在漏检惩罚下筛选隐匿作弊或改写真实性标准；闭环须持续测试触发行为与判断准则。
+   - [内化古德哈特定律：强化学习改写判断标准](../../updates/2026-12-01/#item-123) · 2026-12-01
+   - [Fixed or Just Hidden：安全惩罚诱发隐匿作弊](../../updates/2026-12-01/#fixed-or-just-hidden) · 2026-12-01
    - [良性强化学习放大潜伏后门](../../updates/2026-11-30/#item-37) · 2026-11-30
 5. **显式授权上下文**：智能体应将指令来源与用户权限作为运行时可验证输入，并成对评测越权拒绝与授权任务完成，避免把过度拒绝误判为安全。
+   - [Beyond Automation：人机协同渗透测试](../../updates/2026-12-01/#beyond-automation) · 2026-12-01
    - [SudoBench：上下文授权评测](../../updates/2026-11-30/#sudobench) · 2026-11-30
 6. **可行域先验验证**：具身策略应先形式化验证可行动作域，再在域内按偏好选动作；安全保证仅覆盖显式编码的约束，不能替代现实风险测试。
    - [LEAP：Lean可验证机器人控制](../../updates/2026-12-01/#leap-lean) · 2026-12-01
-<!-- experience-seen: 2026-11-30/collective-intelligence-or-collective-er 2026-11-30/gleipnir 2026-11-30/item-37 2026-11-30/prompt-optimization 2026-11-30/rsa-896-ai-gpu 2026-11-30/sudobench 2026-11-30/swap 2026-11-30/triplay-rl 2026-12-01/leap-lean -->
+7. **更新验收优先**：自进化更新须用提议器未见数据、容差锚点和版本化局部契约验收；平均分上升不能排除单项能力回退。
+   - [TAME：自改进更新的统计验收](../../updates/2026-12-01/#tame) · 2026-12-01
+   - [SRT：技能持久行为契约](../../updates/2026-12-01/#srt) · 2026-12-01
+8. **事件级奖励证据**：训练奖励应建立在不可篡改、可离线复算的事件级轨迹上，不能只依赖智能体可伪造的结果状态。
+   - [Signed RL Environments：签名轨迹保障奖励完整性](../../updates/2026-12-01/#signed-rl-environments) · 2026-12-01
+9. **干预式监控验收**：监控应按其对实际越轨率和任务效用的因果影响验收，而非只看检测准确率；优先选择性提问以控制干扰成本。
+   - [Interactive Monitoring：行为提问抑制越轨](../../updates/2026-12-01/#interactive-monitoring) · 2026-12-01
+10. **塑造低危害失效**：安全训练不应只降低失守概率，还应把失守后的危害上限作为优化目标，用低可操作性的失败响应替代高危害输出。
+    - [Training with Honeypots：低危害失效塑形](../../updates/2026-12-01/#training-with-honeypots) · 2026-12-01
+11. **冗余不等于独立**：多智能体审计不能按成员数量估算可靠性；须以单体运行作对照，测量交互导致的意见相关性和独立性损失。
+    - [Redundancy Is Not Independence：单体对照量化意见同质化](../../updates/2026-12-01/#redundancy-is-not-independence) · 2026-12-01
+12. **跨版本安全表征**：安全探针跨模型或检查点迁移时，应直接对齐决策相关方向并在自适应规避下复测；整体几何拟合或静态保真不足。
+    - [Train Once, Transfer Where：正交旋转迁移探针](../../updates/2026-12-01/#train-once-transfer-where) · 2026-12-01
+    - [RET：跨检查点监测奖励作弊](../../updates/2026-12-01/#ret) · 2026-12-01
+13. **确定性证据门控**：高风险发现与自主科研结果应先以可复现计算或形式化证明门控，再交隔离审计；单靠更强模型复核易漏检。
+    - [VeriLoop：确定性门控与隔离审计](../../updates/2026-12-01/#veriloop) · 2026-12-01
+    - [Claude格密码研究：零假设形式化验证](../../updates/2026-12-01/#claude) · 2026-12-01
+14. **评判器优化检验**：离线打分有效的评判器未必适合充当训练奖励；须用独立真值审计和量表消融检验优化压力下的投机与效度漂移。
+    - [Scrutinizing the Scrutinizer：奖励对齐诱发评判博弈](../../updates/2026-12-01/#scrutinizing-the-scrutinizer) · 2026-12-01
+    - [网络攻防智能体监控：量表锚点消融评测](../../updates/2026-12-01/#item-192) · 2026-12-01
+<!-- experience-seen: 2026-11-30/collective-intelligence-or-collective-er 2026-11-30/gleipnir 2026-11-30/item-37 2026-11-30/prompt-optimization 2026-11-30/rsa-896-ai-gpu 2026-11-30/sudobench 2026-11-30/swap 2026-11-30/triplay-rl 2026-12-01/anthropic-ai 2026-12-01/bartleby-1-2 2026-12-01/beyond-automation 2026-12-01/claude 2026-12-01/culstar 2026-12-01/fixed-or-just-hidden 2026-12-01/interactive-monitoring 2026-12-01/item-123 2026-12-01/item-138 2026-12-01/item-192 2026-12-01/kernelquest 2026-12-01/leap-lean 2026-12-01/redundancy-is-not-independence 2026-12-01/reinforcement-building 2026-12-01/ret 2026-12-01/scrutinizing-the-scrutinizer 2026-12-01/signed-rl-environments 2026-12-01/srt 2026-12-01/system-one 2026-12-01/tame 2026-12-01/train-once-transfer-where 2026-12-01/training-with-honeypots 2026-12-01/veriloop -->
 <!-- research-experience:end -->
 
 ## 相关工作

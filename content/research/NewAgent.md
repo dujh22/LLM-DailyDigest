@@ -45,7 +45,7 @@ NewAgent（new agent product watch）是本站的横向跟踪方向，与 [NewMo
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **办公生态闭环**：办公 Agent 规模化应优先嵌入既有办公生态、接入企业权限体系并降低操作门槛；这比单纯提升模型能力更易形成持续使用。
    - [WorkBuddy：办公智能体赛马胜出](../../updates/2026-11-30/#workbuddy) · 2026-11-30
-<!-- experience-seen: 2026-11-30/workbuddy -->
+<!-- experience-seen: 2026-11-30/workbuddy 2026-12-01/playsmith -->
 <!-- research-experience:end -->
 
 ## 相关工作

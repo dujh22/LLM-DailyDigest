@@ -44,7 +44,10 @@ toc = true
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **执行验证共设计**：规模化合成任务时应同步保证环境可执行、结果可验证；只扩任务数量会放大坏环境与奖励噪声。
+1. **执行验证共设计**：规模化合成任务时应同步保证环境可执行、结果可验证，并以必要状态变化而非预设轨迹定义成功。生成任务上的进步还需隔离考试验证迁移。
+   - [StateForge：状态变化监督合成长程数据](../../updates/2026-12-01/#stateforge) · 2026-12-01
+   - [SciGenesis：可执行科学世界构建](../../updates/2026-12-01/#scigenesis) · 2026-12-01
+   - [可执行环境持续学习：执行验证式技能积累](../../updates/2026-12-01/#item-72) · 2026-12-01
    - [3DCodeFactory：实机验证式3D数据合成](../../updates/2026-11-26/#3dcodefactory-3d) · 2026-11-26
    - [RoboUniverse-10K：万级可验证具身环境](../../updates/2026-11-25/#robouniverse-10k) · 2026-11-25
    - [CrossEnv：跨环境可验证任务合成](../../updates/2026-11-19/#crossenv) · 2026-11-19
@@ -65,9 +68,13 @@ toc = true
    - [Trajectory2Gym：面向工具智能体的决策接地交互合成](../../updates/2026-11-03/#trajectory2gym) · 2026-11-03
    - [Trajectory2Gym：面向工具使用智能体的决策驱动交互合成](../../updates/2026-10-29/#trajectory2gym) · 2026-10-29
 3. **组件化环境重组**：将意图、规则、数据、服务与工具拆成可复用原子，通过重组扩展环境，比逐任务手工搭建更易维护和演化。
+   - [OriGent：可执行硬件环境合成](../../updates/2026-12-01/#origent) · 2026-12-01
    - [LegoEnv：通过模块化重组实现智能体环境自演化](../../updates/2026-11-03/#legoenv) · 2026-11-03
    - [从手工到自进化：Agent 环境扩展五篇论文](../../updates/2026-10-30/#agent) · 2026-10-30
 4. **闭环环境修复**：环境上线前应用探测执行、质量锚点和对抗审计排查缺陷；修复时按错误对策略结果的反事实影响排序，训练中异步修补验证器。
+   - [优势变化查询：按学习信号筛查错误](../../updates/2026-12-01/#item-175) · 2026-12-01
+   - [EnvOpt：闭环环境优化](../../updates/2026-12-01/#envopt) · 2026-12-01
+   - [EnRealWorld：智能体式4D世界构建](../../updates/2026-12-01/#enrealworld-4d) · 2026-12-01
    - [Counterfactual Debugging：因果定位迁移失效](../../updates/2026-11-30/#counterfactual-debugging) · 2026-11-30
    - [Online Environment Repair：在线修复验证环境](../../updates/2026-11-25/#online-environment-repair) · 2026-11-25
    - [Openhagen Worlds：校准式科学发现环境](../../updates/2026-11-20/#openhagen-worlds) · 2026-11-20
@@ -76,6 +83,7 @@ toc = true
    - [Gym-Anything：用编程智能体规模化构建机器人仿真](../../updates/2026-10-30/#gym-anything) · 2026-10-30
    - [WorkFactory：将职业意图转化为可执行任务以规模化训练智能体](../../updates/2026-10-29/#workfactory) · 2026-10-29
 5. **生成求解协同演化**：让任务提出者、求解器、验证器与演化器分工，并用执行反馈同步更新任务分布和证据边界，可在少标注下持续扩展能力边界。
+   - [Seed-Evolve-X：多策略演化任务合成](../../updates/2026-12-01/#seed-evolve-x) · 2026-12-01
    - [CUA-SEE：任务验证器协同演化](../../updates/2026-11-25/#cua-see) · 2026-11-25
    - [Search-RSI：能力前沿驱动搜索扩展](../../updates/2026-11-23/#search-rsi) · 2026-11-23
    - [PlayCraft：基于游玩经验的游戏迭代](../../updates/2026-11-20/#playcraft) · 2026-11-20
@@ -83,7 +91,8 @@ toc = true
    - [CUA-Master：开放世界双循环递归改进计算机使用智能体](../../updates/2026-11-04/#cua-master) · 2026-11-04
    - [ZEST-Search：零标签异构协同演化训练工具高效搜索智能体](../../updates/2026-10-30/#zest-search) · 2026-10-30
    - [The Trinity：能力驱动的多模态智能体递归自我改进](../../updates/2026-10-29/#the-trinity) · 2026-10-29
-6. **学习信号驱动课程**：课程应依据覆盖度、优势信号和正确率变化动态选题；优先低覆盖高信息任务，并在收益停滞时刷新题池。
+6. **学习信号驱动课程**：课程应按细粒度行为覆盖、失败率和优势变化动态选题，而非追求场景数量；优先补齐低覆盖高信息行为，收益停滞时刷新题池。
+   - [BehaviorPilot：行为引导式工具数据合成](../../updates/2026-12-01/#behaviorpilot) · 2026-12-01
    - [SPG-Select：潜在画像引导任务选择](../../updates/2026-11-17/#spg-select) · 2026-11-17
    - [A-RSI：零数据多模态递归自我改进的自适应任务刷新](../../updates/2026-10-31/#a-rsi) · 2026-10-31
    - [EnvSched：面向高效 Rollout 的环境感知智能体强化学习调度](../../updates/2026-10-29/#envsched-rollout) · 2026-10-29
@@ -124,7 +133,8 @@ toc = true
     - [CubeSandbox：状态化微虚拟机沙箱](../../updates/2026-11-18/#cubesandbox) · 2026-11-18
     - [WebHarbor：面向 GUI 智能体的真实网站环境套件](../../updates/2026-11-06/#webharbor-gui) · 2026-11-06
     - [RSIGym：面向递归自我改进的真实训练环境](../../updates/2026-11-05/#rsigym) · 2026-11-05
-13. **可验证奖励闭环**：长程任务应以客观结果或行为证据构造奖励，并把终局结果归因到回合。目标探索与奖励实现宜解耦；执行奖励还需经反事实实例复核，避免数据巧合或裁判漏洞。
+13. **可验证奖励闭环**：长程奖励应基于不可篡改、可离线复算的结果或事件证据，并归因到回合；目标探索与奖励实现解耦，执行奖励再经反事实实例复核。
+    - [Signed RL Environments：签名轨迹保障奖励完整性](../../updates/2026-12-01/#signed-rl-environments) · 2026-12-01
     - [CF Reward：反事实执行防奖励作弊](../../updates/2026-11-26/#cf-reward) · 2026-11-26
     - [多玩家社交游戏：可验证社会智能训练](../../updates/2026-11-25/#item-63) · 2026-11-25
     - [Habitats：开放式智能体目标演化](../../updates/2026-11-25/#habitats) · 2026-11-25
@@ -141,11 +151,12 @@ toc = true
     - [TSSDA：自主构建时序 Text-to-SQL 基准的智能体](../../updates/2026-11-06/#tssda-text-to-sql) · 2026-11-06
     - [GameVerse：面向长时程交互式世界建模的分钟级游戏数据集](../../updates/2026-11-06/#gameverse) · 2026-11-06
     - [Gym-Anything-RT：视觉语言智能体实时交互评测基准](../../updates/2026-10-29/#gym-anything-rt) · 2026-10-29
-15. **固定环境优化**：固定环境可裁剪无关功能以降本，但必须保留完整搜索空间、奖励路径与应用数据；预过滤会泄露答案并高估能力。
+15. **固定环境优化**：固定环境可裁剪无关功能，或先用低成本语义状态训练决策再对齐真实观测。必须保留完整搜索空间、奖励路径与应用数据，避免预过滤泄露答案。
+    - [Argus：栅格自博弈迁移实景驾驶](../../updates/2026-12-01/#argus) · 2026-12-01
     - [MobileGym-Lite：完整覆盖与功能裁剪](../../updates/2026-11-19/#mobilegym-lite) · 2026-11-19
     - [RISE：全图交互环境扩展](../../updates/2026-11-17/#rise) · 2026-11-17
     - [EnvOpt：自动优化智能体的固定环境](../../updates/2026-11-06/#envopt) · 2026-11-06
-<!-- experience-seen: 2026-11-24/scape 2026-11-25/benchmint 2026-11-25/cua-see 2026-11-25/habitats 2026-11-25/item-63 2026-11-25/online-environment-repair 2026-11-25/robouniverse-10k 2026-11-25/vade 2026-11-26/3dcodefactory-3d 2026-11-26/cf-reward 2026-11-27/repofactory 2026-11-28/gremlin 2026-11-28/memphis 2026-11-30/counterfactual-debugging 2026-12-01/tensororbit -->
+<!-- experience-seen: 2026-11-24/scape 2026-11-25/benchmint 2026-11-25/cua-see 2026-11-25/habitats 2026-11-25/item-63 2026-11-25/online-environment-repair 2026-11-25/robouniverse-10k 2026-11-25/vade 2026-11-26/3dcodefactory-3d 2026-11-26/cf-reward 2026-11-27/repofactory 2026-11-28/gremlin 2026-11-28/memphis 2026-11-30/counterfactual-debugging 2026-12-01/agentassemble 2026-12-01/argus 2026-12-01/behaviorpilot 2026-12-01/enrealworld-4d 2026-12-01/envopt 2026-12-01/item-175 2026-12-01/item-72 2026-12-01/origent 2026-12-01/scigenesis 2026-12-01/seed-evolve-x 2026-12-01/signed-rl-environments 2026-12-01/stateforge 2026-12-01/string 2026-12-01/tensororbit -->
 <!-- research-experience:end -->
 
 ## 相关工作
