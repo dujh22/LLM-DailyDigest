@@ -69,6 +69,7 @@ toc = true
    - [自递归软硬件脚手架驱动自主光学实验](../../updates/2026-11-06/#item-64) · 2026-11-06
    - [EvoSim：自进化多物理场建模系统](../../updates/2026-11-01/#evosim) · 2026-11-01
 2. **多层递归改进**：将策略、训练程序、记忆、验证器乃至物理本体分层演化，并按误差跨回合复现性决定更新与持久化；权重更新昂贵时，优先改可审计外部程序。
+   - [机器人智能体：受控脚手架递归改进](../../updates/2026-12-01/#item-232) · 2026-12-01
    - [HardwareRSI：机器人硬件递归改进](../../updates/2026-12-01/#hardwarersi) · 2026-12-01
    - [Gated RSI：门控策略与训练程序协同改进](../../updates/2026-12-01/#gated-rsi) · 2026-12-01
    - [FantasyEvo：物理提示脚手架自演化](../../updates/2026-12-01/#fantasyevo) · 2026-12-01
@@ -141,6 +142,7 @@ toc = true
    - [四足机器人无监督环境设计与课程学习基准](../../updates/2026-10-30/#item-41) · 2026-10-30
 8. **风险约束持续学习**：持续学习要同时检查旧技能与OOD能力，按动力学风险限制可塑性；部署时依错误成本和校准置信度选择执行、追问或拒绝，并固化安全边界。
    - [MACR：能力保持式世界模型适配](../../updates/2026-12-01/#macr) · 2026-12-01
+   - [机器人智能体：受控脚手架递归改进](../../updates/2026-12-01/#item-232) · 2026-12-01
    - [预训练VLA持续学习：分布外遗忘诊断](../../updates/2026-11-25/#vla) · 2026-11-25
    - [nanoAstra：语义动作建模与能力保持微调](../../updates/2026-11-25/#nanoastra) · 2026-11-25
    - [CATWAY：成本敏感三路决策](../../updates/2026-11-25/#catway) · 2026-11-25
@@ -222,7 +224,7 @@ toc = true
 15. **检索基线先行**：评估VLA学习或自进化前应先做近邻动作复用基线；高分可能来自演示检索，而非形成了可迁移的新策略。
     - [MXI-MemICL：自检索交互记忆](../../updates/2026-11-25/#mxi-memicl) · 2026-11-25
     - [VLA 有多少能力来自 kNN 检索？](../../updates/2026-11-12/#vla-knn) · 2026-11-12
-<!-- experience-seen: 2026-11-24/agentrobocritic 2026-11-24/nopeworld 2026-11-24/respacebench 2026-11-24/scape 2026-11-24/stereovlm 2026-11-25/catway 2026-11-25/embo-harness 2026-11-25/evicraft 2026-11-25/gpt-6 2026-11-25/item-117 2026-11-25/item-151 2026-11-25/mxi-memicl 2026-11-25/nanoastra 2026-11-25/native-lam 2026-11-25/ovogo 2026-11-25/phyevo-mic-rsi 2026-11-25/plan4d-4d 2026-11-25/refocus 2026-11-25/roboada 2026-11-25/robouniverse-10k 2026-11-25/rynnvla-latent 2026-11-25/self-upgrading-embodied-agents 2026-11-25/videcide 2026-11-25/vla 2026-11-25/worldleague 2026-11-25/xmind 2026-11-26/ai-buckingham 2026-11-26/best-of-n-steering 2026-11-26/item-83 2026-11-26/omniact 2026-11-26/partagent 2026-11-26/powerfix 2026-11-26/robodojo-mirror 2026-11-26/s-mind 2026-11-26/sealedloop 2026-11-27/real2simlab 2026-11-28/forge 2026-11-28/motubrain-2-0 2026-11-28/ruibench 2026-11-28/sft-jepa 2026-11-30/counterfactual-debugging 2026-11-30/memjev 2026-12-01/agentassemble 2026-12-01/argus 2026-12-01/enrealworld-4d 2026-12-01/eponax 2026-12-01/fantasyevo 2026-12-01/formalgen 2026-12-01/gated-rsi 2026-12-01/goalpost 2026-12-01/hardwarersi 2026-12-01/leap-lean 2026-12-01/lightdecision-1 2026-12-01/lookout 2026-12-01/loom 2026-12-01/macr 2026-12-01/prep 2026-12-01/scigenesis 2026-12-01/supernav-1-5 2026-12-01/tensororbit 2026-12-01/vla 2026-12-01/vlm -->
+<!-- experience-seen: 2026-11-24/agentrobocritic 2026-11-24/nopeworld 2026-11-24/respacebench 2026-11-24/scape 2026-11-24/stereovlm 2026-11-25/catway 2026-11-25/embo-harness 2026-11-25/evicraft 2026-11-25/gpt-6 2026-11-25/item-117 2026-11-25/item-151 2026-11-25/mxi-memicl 2026-11-25/nanoastra 2026-11-25/native-lam 2026-11-25/ovogo 2026-11-25/phyevo-mic-rsi 2026-11-25/plan4d-4d 2026-11-25/refocus 2026-11-25/roboada 2026-11-25/robouniverse-10k 2026-11-25/rynnvla-latent 2026-11-25/self-upgrading-embodied-agents 2026-11-25/videcide 2026-11-25/vla 2026-11-25/worldleague 2026-11-25/xmind 2026-11-26/ai-buckingham 2026-11-26/best-of-n-steering 2026-11-26/item-83 2026-11-26/omniact 2026-11-26/partagent 2026-11-26/powerfix 2026-11-26/robodojo-mirror 2026-11-26/s-mind 2026-11-26/sealedloop 2026-11-27/real2simlab 2026-11-28/forge 2026-11-28/motubrain-2-0 2026-11-28/ruibench 2026-11-28/sft-jepa 2026-11-30/counterfactual-debugging 2026-11-30/memjev 2026-12-01/agentassemble 2026-12-01/argus 2026-12-01/enrealworld-4d 2026-12-01/eponax 2026-12-01/fantasyevo 2026-12-01/formalgen 2026-12-01/gated-rsi 2026-12-01/goalpost 2026-12-01/hardwarersi 2026-12-01/item-232 2026-12-01/leap-lean 2026-12-01/lightdecision-1 2026-12-01/lookout 2026-12-01/loom 2026-12-01/macr 2026-12-01/prep 2026-12-01/scigenesis 2026-12-01/supernav-1-5 2026-12-01/tensororbit 2026-12-01/vla 2026-12-01/vlm -->
 <!-- research-experience:end -->
 
 ## 相关工作

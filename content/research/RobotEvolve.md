@@ -43,10 +43,11 @@ toc = true
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **双路径自进化**：部署后先用记忆、评论器与接口适配快速纠错，缺失能力再协同更新策略、世界模型或训练程序；经验内化须经不退化门控，并评测跨任务能力保持。
+1. **双路径自进化**：部署后先改进记忆、评论器与操作脚手架以快速纠错，缺失能力再更新策略、世界模型或训练程序；经验内化须经不退化门控，并将不可观测危险设为不可破坏约束。
    - [Zetta-RSR：接口引导式真实仿真闭环](../../updates/2026-12-01/#zetta-rsr) · 2026-12-01
    - [MACR：能力保持式世界模型适配](../../updates/2026-12-01/#macr) · 2026-12-01
    - [LBLP：动作块贝尔曼线性规划](../../updates/2026-12-01/#lblp) · 2026-12-01
+   - [机器人智能体：受控脚手架递归改进](../../updates/2026-12-01/#item-232) · 2026-12-01
    - [跨任务共享动作修正](../../updates/2026-12-01/#item-125) · 2026-12-01
    - [小恩协作机器人：轻量异构双臂闭环](../../updates/2026-12-01/#item-1) · 2026-12-01
    - [Gated RSI：门控策略与训练程序协同改进](../../updates/2026-12-01/#gated-rsi) · 2026-12-01
@@ -185,7 +186,7 @@ toc = true
     - [OVOGO：离线价值引导生成优化](../../updates/2026-11-25/#ovogo) · 2026-11-25
     - [JKO-GRPO：Wasserstein近端更新](../../updates/2026-11-25/#jko-grpo-wasserstein) · 2026-11-25
     - [强化学习扩展通用机器人策略的多任务改进能力](../../updates/2026-11-06/#item-25) · 2026-11-06
-<!-- experience-seen: 2026-11-24/agentrobocritic 2026-11-24/nopeworld 2026-11-24/scape 2026-11-25/catway 2026-11-25/cgsi 2026-11-25/embo-harness 2026-11-25/evicraft 2026-11-25/item-117 2026-11-25/jko-grpo-wasserstein 2026-11-25/margin 2026-11-25/motion-mamba-2-0 2026-11-25/mxi-memicl 2026-11-25/nanoastra 2026-11-25/native-lam 2026-11-25/ovogo 2026-11-25/plan4d-4d 2026-11-25/refocus 2026-11-25/roboada 2026-11-25/roboharness-zero 2026-11-25/robolivemem 2026-11-25/robouniverse-10k 2026-11-25/rynnvla-latent 2026-11-25/self-upgrading-embodied-agents 2026-11-25/veritouch 2026-11-25/vla 2026-11-25/worldleague 2026-11-26/acap 2026-11-26/best-of-n-steering 2026-11-26/exploratory-midtraining 2026-11-26/item-83 2026-11-26/omniact 2026-11-26/robodojo-mirror 2026-11-26/roboevo 2026-11-26/sealedloop 2026-11-27/hog-wam 2026-11-27/pyrua-dex 2026-11-28/boundary-aware-policy-learning 2026-11-28/motubrain-2-0 2026-11-28/ruibench 2026-11-28/sft-jepa 2026-11-30/counterfactual-debugging 2026-11-30/memjev 2026-12-01/agent 2026-12-01/argus 2026-12-01/gated-rsi 2026-12-01/hardwarersi 2026-12-01/item-1 2026-12-01/item-125 2026-12-01/item-133 2026-12-01/item-217 2026-12-01/lblp 2026-12-01/macr 2026-12-01/prep 2026-12-01/recurnav 2026-12-01/reflexmem 2026-12-01/robopser 2026-12-01/scigenesis 2026-12-01/string 2026-12-01/supernav-1-5 2026-12-01/tensororbit 2026-12-01/venture 2026-12-01/vla 2026-12-01/vlm 2026-12-01/wiser-rl 2026-12-01/x-box 2026-12-01/zetta-rsr -->
+<!-- experience-seen: 2026-11-24/agentrobocritic 2026-11-24/nopeworld 2026-11-24/scape 2026-11-25/catway 2026-11-25/cgsi 2026-11-25/embo-harness 2026-11-25/evicraft 2026-11-25/item-117 2026-11-25/jko-grpo-wasserstein 2026-11-25/margin 2026-11-25/motion-mamba-2-0 2026-11-25/mxi-memicl 2026-11-25/nanoastra 2026-11-25/native-lam 2026-11-25/ovogo 2026-11-25/plan4d-4d 2026-11-25/refocus 2026-11-25/roboada 2026-11-25/roboharness-zero 2026-11-25/robolivemem 2026-11-25/robouniverse-10k 2026-11-25/rynnvla-latent 2026-11-25/self-upgrading-embodied-agents 2026-11-25/veritouch 2026-11-25/vla 2026-11-25/worldleague 2026-11-26/acap 2026-11-26/best-of-n-steering 2026-11-26/exploratory-midtraining 2026-11-26/item-83 2026-11-26/omniact 2026-11-26/robodojo-mirror 2026-11-26/roboevo 2026-11-26/sealedloop 2026-11-27/hog-wam 2026-11-27/pyrua-dex 2026-11-28/boundary-aware-policy-learning 2026-11-28/motubrain-2-0 2026-11-28/ruibench 2026-11-28/sft-jepa 2026-11-30/counterfactual-debugging 2026-11-30/memjev 2026-12-01/agent 2026-12-01/argus 2026-12-01/gated-rsi 2026-12-01/hardwarersi 2026-12-01/item-1 2026-12-01/item-125 2026-12-01/item-133 2026-12-01/item-217 2026-12-01/item-232 2026-12-01/lblp 2026-12-01/macr 2026-12-01/prep 2026-12-01/recurnav 2026-12-01/reflexmem 2026-12-01/robopser 2026-12-01/scigenesis 2026-12-01/string 2026-12-01/supernav-1-5 2026-12-01/tensororbit 2026-12-01/venture 2026-12-01/vla 2026-12-01/vlm 2026-12-01/wiser-rl 2026-12-01/x-box 2026-12-01/zetta-rsr -->
 <!-- research-experience:end -->
 
 ## 相关工作
