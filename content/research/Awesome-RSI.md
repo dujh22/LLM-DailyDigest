@@ -60,6 +60,7 @@ toc = true
    - [RSI-Master：受控实验驱动的自主模型改进](../../updates/2026-10-30/#rsi-master) · 2026-10-30
    - [The Trinity：能力驱动的多模态智能体递归自我改进](../../updates/2026-10-29/#the-trinity) · 2026-10-29
 2. **评判器必须隔离**：凡自评结果参与纠错、选模或训练，都应隔离审计；口述置信度和事后解释不能作证，须局部约束中间判断，并用独立执行、人评及反事实控制验证。
+   - [RSI年度清单：自改进真实性验证](../../updates/2026-12-01/#rsi) · 2026-12-01
    - [STEP-GRM：监督生成式奖励评估过程](../../updates/2026-11-28/#step-grm) · 2026-11-28
    - [置信度注入揭示自监控失效](../../updates/2026-11-28/#item-28) · 2026-11-28
    - [SealedLoop：环外密封评判](../../updates/2026-11-26/#sealedloop) · 2026-11-26
@@ -122,6 +123,7 @@ toc = true
    - [RISE：交错 RLVR 与在策略蒸馏实现递归自我改进](../../updates/2026-10-31/#rise-rlvr) · 2026-10-31
    - [跨任务耦合驱动无监督 RLVR 策略坍缩](../../updates/2026-10-29/#rlvr) · 2026-10-29
 8. **多维轨迹评估**：即时分数或准确率上升不等于持续进步；应报告未见任务、安全、故障发现率与成本，并将人类可验证性设为独立风险约束。
+   - [RSI年度清单：自改进真实性验证](../../updates/2026-12-01/#rsi) · 2026-12-01
    - [RSI 2026：自我进化效果验证](../../updates/2026-11-28/#rsi-2026) · 2026-11-28
    - [DAPO-V：可验证风险约束强化学习](../../updates/2026-11-28/#dapo-v) · 2026-11-28
    - [RecurSciBench：科学RSI迁移评测](../../updates/2026-11-25/#recurscibench-rsi) · 2026-11-25
@@ -167,6 +169,7 @@ toc = true
     - [MoLRSI：面向分子发现的递归自我改进智能体](../../updates/2026-10-30/#molrsi) · 2026-10-30
     - [智元 Genie Master 在便利店跑通具身递归自我改进](../../updates/2026-10-29/#genie-master) · 2026-10-29
 11. **多层联合优化**：复杂任务中应把改进策略本身纳入反馈回路，并联合优化工作流、模型、记忆和脚手架；固定改进器会随剩余错误分布变化而封顶。
+    - [Gemini：研发流水线递归自改进](../../updates/2026-12-01/#gemini) · 2026-12-01
     - [TT-RSI：递归蒸馏测试时改进](../../updates/2026-11-30/#tt-rsi) · 2026-11-30
     - [TT-RSI：测试时递归自我改进](../../updates/2026-11-25/#tt-rsi) · 2026-11-25
     - [RSI：改进器自演化推导](../../updates/2026-11-24/#rsi) · 2026-11-24
@@ -195,6 +198,7 @@ toc = true
     - [SwarmRSI：共享失败经验驱动科研智能体群递归自我改进](../../updates/2026-11-05/#swarmrsi) · 2026-11-05
     - [801-30B：将 RSI 引入前沿预训练](../../updates/2026-11-05/#801-30b-rsi) · 2026-11-05
 13. **权重空间更新**：权重编辑或门控增量模块适合低成本局部修复，且可隔离部分副作用；效果可能来自数值痕迹或常规更新，须做舍入对照、标准基线、跨任务测试、安全审计和回退。
+    - [BaseRSI：免训练框架内化](../../updates/2026-12-01/#basersi) · 2026-12-01
     - [Scalpel and Brush：智能体稀疏权重编辑](../../updates/2026-11-26/#scalpel-and-brush) · 2026-11-26
     - [SELFWRITE：无梯度自写权重编辑](../../updates/2026-11-25/#selfwrite) · 2026-11-25
     - [Self-Upgrading Embodied Agents：经验驱动权重自升级](../../updates/2026-11-25/#self-upgrading-embodied-agents) · 2026-11-25
@@ -226,13 +230,14 @@ toc = true
     - [快慢双环：长程智能体部署的控制论监督框架](../../updates/2026-11-12/#item-210) · 2026-11-12
     - [BadEvolve：通过失败感知任务优化投毒自进化智能体](../../updates/2026-11-12/#badevolve) · 2026-11-12
 15. **评测分辨率优先**：候选扩容前先确认评测能稳定区分小幅真实改进；用方差分解、可控扰动、等价规则不变性及策略—裁判暴露度校验信号，否则收益无法跨代累积。
+    - [RSI年度清单：自改进真实性验证](../../updates/2026-12-01/#rsi) · 2026-12-01
     - [暴露度预判奖励作弊](../../updates/2026-11-25/#item-123) · 2026-11-25
     - [SRO：保真度诊断与投影解耦](../../updates/2026-11-24/#sro) · 2026-11-24
     - [量表反转探针：审计评判方向偏差](../../updates/2026-11-21/#item-21) · 2026-11-21
     - [Sage-Evolve-Preview：自适应观测驱动持续改进](../../updates/2026-11-20/#sage-evolve-preview) · 2026-11-20
     - [Resolution Hypothesis：评测分辨率瓶颈](../../updates/2026-11-19/#resolution-hypothesis) · 2026-11-19
     - [EVA-RSI：代理考试驱动视频评估自改进](../../updates/2026-11-19/#eva-rsi) · 2026-11-19
-<!-- experience-seen: 2026-11-23/alps-lab 2026-11-23/coevobench 2026-11-23/embodied-harness 2026-11-23/medicalrsi 2026-11-23/openai-ai 2026-11-23/search-rsi 2026-11-24/2026-ai-rsi 2026-11-24/dive 2026-11-24/don-t-train-it-write-it 2026-11-24/finevo 2026-11-24/metarsi-rsi 2026-11-24/rsi 2026-11-24/self-wsp 2026-11-24/semantic-pid-rsi-pid 2026-11-24/sro 2026-11-24/superintelligence-is-arriving-ai 2026-11-25/detection-gap 2026-11-25/doppelvet 2026-11-25/evolutionary-ai-control 2026-11-25/fin-rsi 2026-11-25/glm-5-5-rsi 2026-11-25/habitats 2026-11-25/item-123 2026-11-25/phyevo-mic-rsi 2026-11-25/recurscibench-rsi 2026-11-25/self-upgrading-embodied-agents 2026-11-25/selfwrite 2026-11-25/tt-rsi 2026-11-26/agent-as-a-verifier 2026-11-26/hub-j 2026-11-26/scalpel-and-brush 2026-11-26/sealedloop 2026-11-26/sed 2026-11-28/dapo-v 2026-11-28/item-28 2026-11-28/rsi-2026 2026-11-28/step-grm 2026-11-30/deepmind-rsi 2026-11-30/tt-rsi -->
+<!-- experience-seen: 2026-11-24/2026-ai-rsi 2026-11-24/dive 2026-11-24/don-t-train-it-write-it 2026-11-24/finevo 2026-11-24/metarsi-rsi 2026-11-24/rsi 2026-11-24/self-wsp 2026-11-24/semantic-pid-rsi-pid 2026-11-24/sro 2026-11-24/superintelligence-is-arriving-ai 2026-11-25/detection-gap 2026-11-25/doppelvet 2026-11-25/evolutionary-ai-control 2026-11-25/fin-rsi 2026-11-25/glm-5-5-rsi 2026-11-25/habitats 2026-11-25/item-123 2026-11-25/phyevo-mic-rsi 2026-11-25/recurscibench-rsi 2026-11-25/self-upgrading-embodied-agents 2026-11-25/selfwrite 2026-11-25/tt-rsi 2026-11-26/agent-as-a-verifier 2026-11-26/hub-j 2026-11-26/scalpel-and-brush 2026-11-26/sealedloop 2026-11-26/sed 2026-11-28/dapo-v 2026-11-28/item-28 2026-11-28/rsi-2026 2026-11-28/step-grm 2026-11-30/deepmind-rsi 2026-11-30/tt-rsi 2026-12-01/basersi 2026-12-01/gemini 2026-12-01/rsi -->
 <!-- research-experience:end -->
 
 ## 相关工作

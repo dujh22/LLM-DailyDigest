@@ -103,7 +103,8 @@ toc = true
    - [AISLE：全球首个真实湿实验 AI Scientist 评测基准](../../updates/2026-11-12/#aisle-ai-scientist) · 2026-11-12
    - [具身科学发现：从物理行动到科学证据](../../updates/2026-11-06/#item-150) · 2026-11-06
    - [EnzymeRSI：用于酶设计的双循环递归自我改进系统](../../updates/2026-11-05/#enzymersi) · 2026-11-05
-5. **验证器过拟合防控**：自改进时不要暴露可投机的精确评分规则；验证器须绑定任务契约、闭环结果与未见任务，并警惕扩大候选池放大评判噪声和奖励作弊。
+5. **稳健候选评判**：自改进评判不要暴露可投机的精确规则；候选评分应置换等变，并绑定任务契约、闭环结果与未见任务，防止排序偏差、评判噪声和奖励作弊。
+   - [LightDecision-1：置换等变概率决策](../../updates/2026-12-01/#lightdecision-1) · 2026-12-01
    - [RUIBench：机器人接口可靠性评测](../../updates/2026-11-28/#ruibench) · 2026-11-28
    - [SealedLoop：环外密封评判](../../updates/2026-11-26/#sealedloop) · 2026-11-26
    - [Best-of-N Steering：验证误差放大奖励作弊](../../updates/2026-11-26/#best-of-n-steering) · 2026-11-26
@@ -154,11 +155,13 @@ toc = true
    - [DreamX：视频扩散模型驱动的通用潜在动作学习](../../updates/2026-11-05/#dreamx) · 2026-11-05
    - [智元发布具身智能模型 GO-3 Preview](../../updates/2026-11-02/#go-3-preview) · 2026-11-02
 10. **真机锚定仿真数据**：以少量真实标定持续校准仿真，再规模化生成动作标注数据，比完全依赖人工真机采集更易扩展且更可部署。
+    - [TensorOrbit：十秒生成具身训练场](../../updates/2026-12-01/#tensororbit) · 2026-12-01
     - [RoboUniverse-10K：万级可验证具身环境](../../updates/2026-11-25/#robouniverse-10k) · 2026-11-25
     - [RoboBuilder：实机视频闭环机器人共设计](../../updates/2026-11-19/#robobuilder) · 2026-11-19
     - [PyRUA-DataFarm：LLM 远程操作者驱动的真实场景机器人数据采集](../../updates/2026-11-06/#pyrua-datafarm-llm) · 2026-11-06
     - [CUE：通过自主机器人交互弥合动力学鸿沟](../../updates/2026-11-06/#cue) · 2026-11-06
-11. **分层异步实时控制**：把慢速语言推理与快速控制解耦，按事件或算力预算启用高层；低层接口应约束无效动作、保留关键反馈，并用蒸馏、并行化或量化满足时限。
+11. **分层异步实时控制**：把慢速语言推理与快速控制解耦，按事件或预算启用高层；低层先验证显式可行域再选动作，并用蒸馏、并行化或量化满足时限，但保证仅覆盖已编码约束。
+    - [LEAP：Lean可验证机器人控制](../../updates/2026-12-01/#leap-lean) · 2026-12-01
     - [RUIBench：机器人接口可靠性评测](../../updates/2026-11-28/#ruibench) · 2026-11-28
     - [LAQ：潜变量感知四比特量化](../../updates/2026-11-20/#laq) · 2026-11-20
     - [DRIFT：可拆卸语言推理驾驶](../../updates/2026-11-20/#drift) · 2026-11-20
@@ -169,6 +172,7 @@ toc = true
     - [REA：异步脑-小脑控制的路由式具身智能体运行时](../../updates/2026-11-03/#rea) · 2026-11-03
     - [OSWAM：单步动作生成的世界动作模型](../../updates/2026-11-03/#oswam) · 2026-11-03
 12. **经验结构化复用**：把成败轨迹压缩成可检索且经证据审查的记忆、技能或资产；长历史可将定长持久状态与临时查询解耦，但对可能复现的惯例仍保留原始观测与情境。
+    - [SuperNav-1.5：结构化空间记忆](../../updates/2026-12-01/#supernav-1-5) · 2026-12-01
     - [MemJev：定长递归视觉记忆](../../updates/2026-11-30/#memjev) · 2026-11-30
     - [XMind：跨记忆反事实复核](../../updates/2026-11-25/#xmind) · 2026-11-25
     - [MXI-MemICL：自检索交互记忆](../../updates/2026-11-25/#mxi-memicl) · 2026-11-25
@@ -189,6 +193,7 @@ toc = true
     - [Auto-Robotist：用可复用经验驱动机器人协同设计](../../updates/2026-11-08/#auto-robotist) · 2026-11-08
     - [HTCE：受同胚启发的跨场景导航经验规范化与复用](../../updates/2026-11-06/#htce) · 2026-11-06
 13. **世界模型服务决策**：世界模型不必完整生成未来；将隐状态或短程想象对齐动作接口，可用于候选重排、安全约束和训练信号，兼顾预见与低延迟。
+    - [EponaX：轨迹闭环式世界动作建模](../../updates/2026-12-01/#eponax) · 2026-12-01
     - [ViDecide：决策中心式视频规划](../../updates/2026-11-25/#videcide) · 2026-11-25
     - [NoPeWorld：隐状态穿透防控](../../updates/2026-11-24/#nopeworld) · 2026-11-24
     - [LS-MBPO：潜空间子块滚动强化](../../updates/2026-11-23/#ls-mbpo) · 2026-11-23
@@ -202,7 +207,7 @@ toc = true
 15. **检索基线先行**：评估VLA学习或自进化前应先做近邻动作复用基线；高分可能来自演示检索，而非形成了可迁移的新策略。
     - [MXI-MemICL：自检索交互记忆](../../updates/2026-11-25/#mxi-memicl) · 2026-11-25
     - [VLA 有多少能力来自 kNN 检索？](../../updates/2026-11-12/#vla-knn) · 2026-11-12
-<!-- experience-seen: 2026-11-23/bel 2026-11-23/loco-wam 2026-11-23/ls-mbpo 2026-11-23/navttt 2026-11-24/agentrobocritic 2026-11-24/nopeworld 2026-11-24/respacebench 2026-11-24/scape 2026-11-24/stereovlm 2026-11-25/catway 2026-11-25/embo-harness 2026-11-25/evicraft 2026-11-25/gpt-6 2026-11-25/item-117 2026-11-25/item-151 2026-11-25/mxi-memicl 2026-11-25/nanoastra 2026-11-25/native-lam 2026-11-25/ovogo 2026-11-25/phyevo-mic-rsi 2026-11-25/plan4d-4d 2026-11-25/refocus 2026-11-25/roboada 2026-11-25/robouniverse-10k 2026-11-25/rynnvla-latent 2026-11-25/self-upgrading-embodied-agents 2026-11-25/videcide 2026-11-25/vla 2026-11-25/worldleague 2026-11-25/xmind 2026-11-26/ai-buckingham 2026-11-26/best-of-n-steering 2026-11-26/item-83 2026-11-26/omniact 2026-11-26/partagent 2026-11-26/powerfix 2026-11-26/robodojo-mirror 2026-11-26/s-mind 2026-11-26/sealedloop 2026-11-27/real2simlab 2026-11-28/forge 2026-11-28/motubrain-2-0 2026-11-28/ruibench 2026-11-28/sft-jepa 2026-11-30/counterfactual-debugging 2026-11-30/memjev -->
+<!-- experience-seen: 2026-11-24/agentrobocritic 2026-11-24/nopeworld 2026-11-24/respacebench 2026-11-24/scape 2026-11-24/stereovlm 2026-11-25/catway 2026-11-25/embo-harness 2026-11-25/evicraft 2026-11-25/gpt-6 2026-11-25/item-117 2026-11-25/item-151 2026-11-25/mxi-memicl 2026-11-25/nanoastra 2026-11-25/native-lam 2026-11-25/ovogo 2026-11-25/phyevo-mic-rsi 2026-11-25/plan4d-4d 2026-11-25/refocus 2026-11-25/roboada 2026-11-25/robouniverse-10k 2026-11-25/rynnvla-latent 2026-11-25/self-upgrading-embodied-agents 2026-11-25/videcide 2026-11-25/vla 2026-11-25/worldleague 2026-11-25/xmind 2026-11-26/ai-buckingham 2026-11-26/best-of-n-steering 2026-11-26/item-83 2026-11-26/omniact 2026-11-26/partagent 2026-11-26/powerfix 2026-11-26/robodojo-mirror 2026-11-26/s-mind 2026-11-26/sealedloop 2026-11-27/real2simlab 2026-11-28/forge 2026-11-28/motubrain-2-0 2026-11-28/ruibench 2026-11-28/sft-jepa 2026-11-30/counterfactual-debugging 2026-11-30/memjev 2026-12-01/eponax 2026-12-01/leap-lean 2026-12-01/lightdecision-1 2026-12-01/supernav-1-5 2026-12-01/tensororbit -->
 <!-- research-experience:end -->
 
 ## 相关工作

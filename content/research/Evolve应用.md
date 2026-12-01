@@ -44,7 +44,8 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **科研协作闭环**：开放式自主科研应把智能体、专家判断、实验资源和可接续记录纳入同一闭环，而非只增强单体能力。
+1. **科研协作闭环**：科研与模型研发应把智能体、专家判断、实验训练资源和可接续记录纳入同一闭环；先打通局部环节即可持续迭代，不必等待全自主研发。
+   - [Gemini：研发流水线递归自改进](../../updates/2026-12-01/#gemini) · 2026-12-01
    - [HFM：开放式自主科研协作](../../updates/2026-11-25/#hfm) · 2026-11-25
 2. **工具检查闭环**：工具密集场景应先统一工具描述与接口，再让智能体依据可执行检查迭代程序，比单独增强推理更可靠。
    - [Fin-RSI：统一金融技能与自改进](../../updates/2026-11-25/#fin-rsi) · 2026-11-25
@@ -86,7 +87,7 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
     - [CoE-Agent：医患共演化策略图](../../updates/2026-11-30/#coe-agent) · 2026-11-30
 14. **分布定向演化**：启发式优化应保留可靠种子目标，再按任务分布进化少量可解释的决胜项；不要默认追求跨分布通用的复杂规则。
     - [EvoScore：进化装箱评分规则](../../updates/2026-11-30/#evoscore) · 2026-11-30
-<!-- experience-seen: 2026-11-25/ai-assisted-programming 2026-11-25/fin-rsi 2026-11-25/hfm 2026-11-25/weight-coding 2026-11-25/wemm-ecom 2026-11-26/ai-assisted-programming-and-labor-demand 2026-11-26/ai-buckingham 2026-11-26/cogentic 2026-11-26/dots 2026-11-26/egse 2026-11-26/medskill-e 2026-11-26/openai-math-ai 2026-11-26/patternminer 2026-11-26/powerfix 2026-11-26/sports-agent 2026-11-27/i2vt 2026-11-27/play2evolve 2026-11-28/casper 2026-11-28/gameanything 2026-11-28/stateweaver 2026-11-29/item-3 2026-11-30/axiomprover 2026-11-30/coe-agent 2026-11-30/deepmind-rsi 2026-11-30/evoscore 2026-11-30/item-12 2026-11-30/lean 2026-11-30/left-to-solve 2026-11-30/oear 2026-11-30/rsa-896-ai-gpu 2026-11-30/skyladder 2026-11-30/vp-vnp -->
+<!-- experience-seen: 2026-11-25/ai-assisted-programming 2026-11-25/fin-rsi 2026-11-25/hfm 2026-11-25/weight-coding 2026-11-25/wemm-ecom 2026-11-26/ai-assisted-programming-and-labor-demand 2026-11-26/ai-buckingham 2026-11-26/cogentic 2026-11-26/dots 2026-11-26/egse 2026-11-26/medskill-e 2026-11-26/openai-math-ai 2026-11-26/patternminer 2026-11-26/powerfix 2026-11-26/sports-agent 2026-11-27/i2vt 2026-11-27/play2evolve 2026-11-28/casper 2026-11-28/gameanything 2026-11-28/stateweaver 2026-11-29/item-3 2026-11-30/axiomprover 2026-11-30/coe-agent 2026-11-30/deepmind-rsi 2026-11-30/evoscore 2026-11-30/item-12 2026-11-30/lean 2026-11-30/left-to-solve 2026-11-30/oear 2026-11-30/rsa-896-ai-gpu 2026-11-30/skyladder 2026-11-30/vp-vnp 2026-12-01/gemini -->
 <!-- research-experience:end -->
 
 ## 相关工作

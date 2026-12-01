@@ -61,6 +61,7 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **无梯度能力写入**：无梯度写入不应盲搜：前向激活、表示代数、任务不变性或稳定有界的黑箱响应可约束局部改写与搜索；上限取决于目标子空间可分性及冻结表征覆盖度。
+   - [BaseRSI：免训练框架内化](../../updates/2026-12-01/#basersi) · 2026-12-01
    - [FORGE：仅前向黑箱仿真训练](../../updates/2026-11-28/#forge) · 2026-11-28
    - [ARS-VLM：视觉对齐增强随机搜索](../../updates/2026-11-28/#ars-vlm) · 2026-11-28
    - [vSFT：语言监督式测试时调优](../../updates/2026-11-26/#vsft) · 2026-11-26
@@ -118,7 +119,8 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
     - [CLR：无痕隐藏目标推理](../../updates/2026-11-25/#clr) · 2026-11-25
     - [APRM：内部注意力过程奖励](../../updates/2026-11-25/#aprm) · 2026-11-25
     - [二维推理：语义图量化推理忠实与效率](../../updates/2026-11-24/#item-67) · 2026-11-24
-12. **外部能力内化**：教师分布、工具观察和专用中间令牌可作为可撤除脚手架，经蒸馏或表示监督内化为单遍决策、无工具感知或骨干能力。
+12. **外部能力内化**：教师分布、提示、工具观察和专用中间令牌可作为可撤除脚手架；可经蒸馏、表示监督或激活差异驱动的局部编辑，内化为单遍决策、无工具感知或骨干能力。
+    - [BaseRSI：免训练框架内化](../../updates/2026-12-01/#basersi) · 2026-12-01
     - [S-Mind：空间令牌内化多视图几何](../../updates/2026-11-26/#s-mind) · 2026-11-26
     - [Tool-to-Self：视觉工具能力内化](../../updates/2026-11-24/#tool-to-self) · 2026-11-24
     - [GLiDE：推理蒸馏单遍决策](../../updates/2026-11-20/#glide) · 2026-11-20
@@ -133,7 +135,7 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
 15. **成本敏感评测**：高难推理基准接近饱和后，应同时报告准确率、推理Token和单位任务成本；等精度下的计算压缩更能区分系统价值。
     - [Gemini 4 Neon：低成本高分推理](../../updates/2026-11-25/#gemini-4-neon) · 2026-11-25
     - [Gemini 4 Hydrogen：半量Token高分推理](../../updates/2026-11-21/#gemini-4-hydrogen-token) · 2026-11-21
-<!-- experience-seen: 2026-11-23/alps-lab 2026-11-23/bel 2026-11-23/creditfilter 2026-11-23/item-25 2026-11-23/item-53 2026-11-23/loco-wam 2026-11-23/orion 2026-11-23/structure-over-scale 2026-11-23/turnout 2026-11-23/weight-space-programming-icl 2026-11-24/don-t-train-it-write-it 2026-11-24/future-opsd 2026-11-24/item-67 2026-11-24/markovian-reasoning-llm 2026-11-24/rottt 2026-11-24/rtc 2026-11-24/tool-to-self 2026-11-25/9-4 2026-11-25/anchorcredit 2026-11-25/aprm 2026-11-25/clr 2026-11-25/elgo 2026-11-25/epro 2026-11-25/gemini-4-neon 2026-11-25/item-128 2026-11-25/item-56 2026-11-25/lce 2026-11-25/mspo 2026-11-25/p-tap 2026-11-25/trusuco 2026-11-25/tt-rsi 2026-11-25/videcide 2026-11-25/vopd 2026-11-26/briar 2026-11-26/cogentic 2026-11-26/dart 2026-11-26/dfly2 2026-11-26/fol-proof 2026-11-26/fwsp 2026-11-26/latent-merger-lora 2026-11-26/openai-math-ai 2026-11-26/s-mind 2026-11-26/thinkmorph-ssl 2026-11-26/u-statistics-powered-llm-reasoning 2026-11-26/vsft 2026-11-27/docseam 2026-11-28/ars-vlm 2026-11-28/forge 2026-11-28/item-28 2026-11-28/saepo 2026-11-28/sft-jepa 2026-11-28/solve-vision-with-code 2026-11-28/verilogic 2026-11-30/blade 2026-11-30/bregman-tilting 2026-11-30/item-31 2026-11-30/tt-rsi -->
+<!-- experience-seen: 2026-11-24/don-t-train-it-write-it 2026-11-24/future-opsd 2026-11-24/item-67 2026-11-24/markovian-reasoning-llm 2026-11-24/rottt 2026-11-24/rtc 2026-11-24/tool-to-self 2026-11-25/9-4 2026-11-25/anchorcredit 2026-11-25/aprm 2026-11-25/clr 2026-11-25/elgo 2026-11-25/epro 2026-11-25/gemini-4-neon 2026-11-25/item-128 2026-11-25/item-56 2026-11-25/lce 2026-11-25/mspo 2026-11-25/p-tap 2026-11-25/trusuco 2026-11-25/tt-rsi 2026-11-25/videcide 2026-11-25/vopd 2026-11-26/briar 2026-11-26/cogentic 2026-11-26/dart 2026-11-26/dfly2 2026-11-26/fol-proof 2026-11-26/fwsp 2026-11-26/latent-merger-lora 2026-11-26/openai-math-ai 2026-11-26/s-mind 2026-11-26/thinkmorph-ssl 2026-11-26/u-statistics-powered-llm-reasoning 2026-11-26/vsft 2026-11-27/docseam 2026-11-28/ars-vlm 2026-11-28/forge 2026-11-28/item-28 2026-11-28/saepo 2026-11-28/sft-jepa 2026-11-28/solve-vision-with-code 2026-11-28/verilogic 2026-11-30/blade 2026-11-30/bregman-tilting 2026-11-30/item-31 2026-11-30/tt-rsi 2026-12-01/basersi -->
 <!-- research-experience:end -->
 
 ## 相关工作

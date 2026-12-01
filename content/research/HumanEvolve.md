@@ -73,7 +73,8 @@ AI 辅助的人类进化（AI-augmented human evolution）关注"人这一侧"�
 10. **组织流程共演**：专业AI的工时节省不会自动兑现；应让用户按真实故障持续改造工具、审校流程和激励机制。
     - [Anthropic企业调研：组织流程制约AI价值](../../updates/2026-11-26/#anthropic-ai) · 2026-11-26
     - [实践生长型 AI 工具：用户与软件协同演化范式](../../updates/2026-11-08/#item-47) · 2026-11-08
-11. **间歇监督接口**：后台智能体应保存可快速恢复的任务状态、决策轨迹和边界，让人按检查点介入，而非被迫持续盯守。
+11. **间歇监督接口**：后台智能体应以人类可读的脚本、决策轨迹和边界保存任务状态，让人能按检查点恢复理解并介入，而非持续盯守。
+    - [AI 编程反思：人类可读的协作层](../../updates/2026-12-01/#item-4) · 2026-12-01
     - [Calm Agent：间歇注意式交互](../../updates/2026-11-25/#calm-agent) · 2026-11-25
 12. **初级通道空心化**：AI编程的近期冲击主要压缩编码密集型初级招聘；复杂、依赖情境判断的任务更能保留岗位，培养应转向设计、验证和整合。
     - [任务复杂性降低岗位替代意愿](../../updates/2026-11-26/#item-44) · 2026-11-26
@@ -88,7 +89,7 @@ AI 辅助的人类进化（AI-augmented human evolution）关注"人这一侧"�
     - [黎曼猜想形式化证明：多内核交叉验真](../../updates/2026-11-23/#item-7) · 2026-11-23
 15. **双目标任务分配**：人机分工要同时优化任务绩效与人的工作体验，显式建模对厌恶任务的规避，并随风险和决策主体调整权重。
     - [人机任务分配：绩效与体验协同权衡](../../updates/2026-11-25/#item-83) · 2026-11-25
-<!-- experience-seen: 2026-11-23/item-7 2026-11-23/navier-stokes-claude-lean 2026-11-24/superintelligence-is-arriving-ai 2026-11-25/ai-assisted-programming 2026-11-25/calm-agent 2026-11-25/chatwise 2026-11-25/item-83 2026-11-26/ai-assisted-programming-and-labor-demand 2026-11-26/anthropic-ai 2026-11-26/item-44 2026-11-29/item-3 -->
+<!-- experience-seen: 2026-11-24/superintelligence-is-arriving-ai 2026-11-25/ai-assisted-programming 2026-11-25/calm-agent 2026-11-25/chatwise 2026-11-25/item-83 2026-11-26/ai-assisted-programming-and-labor-demand 2026-11-26/anthropic-ai 2026-11-26/item-44 2026-11-29/item-3 2026-12-01/item-4 -->
 <!-- research-experience:end -->
 
 ## 相关工作
