@@ -143,6 +143,7 @@ toc = true
    - [A-RSI：零数据多模态递归自我改进的自适应任务刷新](../../updates/2026-10-31/#a-rsi) · 2026-10-31
    - [LongZero：零外部数据增强长上下文推理](../../updates/2026-10-30/#longzero) · 2026-10-30
 10. **测试时扩展保多样**：训练应对齐测试时实际执行的采样器；多轮搜索用显式状态承接证据，按语义策略计数并保留跨深度候选，选择端采用独立验证。
+    - [一步记忆：提升自博弈容错](../../updates/2026-12-02/#item-64) · 2026-12-02
     - [Sampler Replay：采样器状态重放](../../updates/2026-12-01/#sampler-replay) · 2026-12-01
     - [H-Search：状态化搜索与决策训练](../../updates/2026-12-01/#h-search) · 2026-12-01
     - [TT-RSI：递归蒸馏测试时改进](../../updates/2026-11-30/#tt-rsi) · 2026-11-30
@@ -203,7 +204,7 @@ toc = true
 15. **群体估计控偏稳方差**：奖励依赖同组答案时，GRPO基线会扭曲协作目标；应采用无偏组目标，并按悲观方差估计自适应调整组规模。
     - [U-Statistics-Powered LLM Reasoning：悲观估计自适应组规模](../../updates/2026-11-26/#u-statistics-powered-llm-reasoning) · 2026-11-26
     - [群体依赖奖励下，GRPO会演变为零和锦标赛](../../updates/2026-11-06/#grpo) · 2026-11-06
-<!-- experience-seen: 2026-11-25/anchorcredit 2026-11-25/aprm 2026-11-25/clr 2026-11-25/elgo 2026-11-25/epro 2026-11-25/item-123 2026-11-25/item-56 2026-11-25/mspo 2026-11-25/pmopd 2026-11-25/tt-rsi 2026-11-25/vopd 2026-11-26/briar 2026-11-26/dart 2026-11-26/u-statistics-powered-llm-reasoning 2026-11-28/ars-vlm 2026-11-28/dapo-v 2026-11-28/saepo 2026-11-28/verilogic 2026-11-30/endogenous-forgetting 2026-11-30/item-31 2026-11-30/item-37 2026-11-30/prompt-optimization 2026-11-30/tt-rsi 2026-12-01/advantage-matching 2026-12-01/beyond-sharpening 2026-12-01/cfa 2026-12-01/cross-scorer 2026-12-01/h-search 2026-12-01/intern-med 2026-12-01/item-123 2026-12-01/item-136 2026-12-01/opsd 2026-12-01/opsd-2 2026-12-01/pocketrl 2026-12-01/rfpo 2026-12-01/rlvr 2026-12-01/sampler-replay 2026-12-01/sprm 2026-12-01/tra 2026-12-02/alpha-kitten 2026-12-02/steepest-paths-first-fisher 2026-12-02/tsc -->
+<!-- experience-seen: 2026-11-25/anchorcredit 2026-11-25/aprm 2026-11-25/clr 2026-11-25/elgo 2026-11-25/epro 2026-11-25/item-123 2026-11-25/item-56 2026-11-25/mspo 2026-11-25/pmopd 2026-11-25/tt-rsi 2026-11-25/vopd 2026-11-26/briar 2026-11-26/dart 2026-11-26/u-statistics-powered-llm-reasoning 2026-11-28/ars-vlm 2026-11-28/dapo-v 2026-11-28/saepo 2026-11-28/verilogic 2026-11-30/endogenous-forgetting 2026-11-30/item-31 2026-11-30/item-37 2026-11-30/prompt-optimization 2026-11-30/tt-rsi 2026-12-01/advantage-matching 2026-12-01/beyond-sharpening 2026-12-01/cfa 2026-12-01/cross-scorer 2026-12-01/h-search 2026-12-01/intern-med 2026-12-01/item-123 2026-12-01/item-136 2026-12-01/opsd 2026-12-01/opsd-2 2026-12-01/pocketrl 2026-12-01/rfpo 2026-12-01/rlvr 2026-12-01/sampler-replay 2026-12-01/sprm 2026-12-01/tra 2026-12-02/alpha-kitten 2026-12-02/item-64 2026-12-02/steepest-paths-first-fisher 2026-12-02/tsc -->
 <!-- research-experience:end -->
 
 ## 相关工作

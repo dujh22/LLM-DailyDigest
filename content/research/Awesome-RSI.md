@@ -90,6 +90,7 @@ toc = true
    - [AI适应过程：达尔文式、拉马克式与智能体定向演化](../../updates/2026-11-06/#item-23) · 2026-11-06
    - [RSI 系统优化 Agent 的 Reward Hacking 与验证边界](../../updates/2026-11-04/#rsi-agent-reward-hacking) · 2026-11-04
 4. **脚手架协同演化**：协同演化提示、工具、记忆、控制流和评判准则，比只改模型输出更易持久提升；应以未见任务检验迁移，并为不可观测危险设置不可破坏约束。
+   - [一步记忆：提升自博弈容错](../../updates/2026-12-02/#item-64) · 2026-12-02
    - [TeachRSI²：师导双环视觉关系学习](../../updates/2026-12-01/#teachrsi) · 2026-12-01
    - [MemRSI：递归策略脚手架共演](../../updates/2026-12-01/#memrsi) · 2026-12-01
    - [机器人智能体：受控脚手架递归改进](../../updates/2026-12-01/#item-232) · 2026-12-01
@@ -269,7 +270,7 @@ toc = true
     - [Sage-Evolve-Preview：自适应观测驱动持续改进](../../updates/2026-11-20/#sage-evolve-preview) · 2026-11-20
     - [Resolution Hypothesis：评测分辨率瓶颈](../../updates/2026-11-19/#resolution-hypothesis) · 2026-11-19
     - [EVA-RSI：代理考试驱动视频评估自改进](../../updates/2026-11-19/#eva-rsi) · 2026-11-19
-<!-- experience-seen: 2026-11-25/detection-gap 2026-11-25/doppelvet 2026-11-25/evolutionary-ai-control 2026-11-25/fin-rsi 2026-11-25/glm-5-5-rsi 2026-11-25/habitats 2026-11-25/item-123 2026-11-25/phyevo-mic-rsi 2026-11-25/recurscibench-rsi 2026-11-25/self-upgrading-embodied-agents 2026-11-25/selfwrite 2026-11-25/tt-rsi 2026-11-26/agent-as-a-verifier 2026-11-26/hub-j 2026-11-26/scalpel-and-brush 2026-11-26/sealedloop 2026-11-26/sed 2026-11-28/dapo-v 2026-11-28/item-28 2026-11-28/rsi-2026 2026-11-28/step-grm 2026-11-30/deepmind-rsi 2026-11-30/tt-rsi 2026-12-01/altum 2026-12-01/anthropic-ai 2026-12-01/asft 2026-12-01/autoconference 2026-12-01/basersi 2026-12-01/branchcert 2026-12-01/cytocoscientist 2026-12-01/frontiersd 2026-12-01/gated-rsi 2026-12-01/gemini 2026-12-01/hardwarersi 2026-12-01/item-138 2026-12-01/item-232 2026-12-01/lbr 2026-12-01/ldv-rsi 2026-12-01/memrsi 2026-12-01/muse 2026-12-01/praxist-ra 2026-12-01/recast 2026-12-01/recurnav 2026-12-01/ret 2026-12-01/rsi 2026-12-01/rsi-atlas 2026-12-01/rsi-roadmap 2026-12-01/scrutinizing-the-scrutinizer 2026-12-01/solution-factory 2026-12-01/tame 2026-12-01/teachrsi 2026-12-01/ts-rsi 2026-12-01/wsp 2026-12-02/remvp -->
+<!-- experience-seen: 2026-11-25/detection-gap 2026-11-25/doppelvet 2026-11-25/evolutionary-ai-control 2026-11-25/fin-rsi 2026-11-25/glm-5-5-rsi 2026-11-25/habitats 2026-11-25/item-123 2026-11-25/phyevo-mic-rsi 2026-11-25/recurscibench-rsi 2026-11-25/self-upgrading-embodied-agents 2026-11-25/selfwrite 2026-11-25/tt-rsi 2026-11-26/agent-as-a-verifier 2026-11-26/hub-j 2026-11-26/scalpel-and-brush 2026-11-26/sealedloop 2026-11-26/sed 2026-11-28/dapo-v 2026-11-28/item-28 2026-11-28/rsi-2026 2026-11-28/step-grm 2026-11-30/deepmind-rsi 2026-11-30/tt-rsi 2026-12-01/altum 2026-12-01/anthropic-ai 2026-12-01/asft 2026-12-01/autoconference 2026-12-01/basersi 2026-12-01/branchcert 2026-12-01/cytocoscientist 2026-12-01/frontiersd 2026-12-01/gated-rsi 2026-12-01/gemini 2026-12-01/hardwarersi 2026-12-01/item-138 2026-12-01/item-232 2026-12-01/lbr 2026-12-01/ldv-rsi 2026-12-01/memrsi 2026-12-01/muse 2026-12-01/praxist-ra 2026-12-01/recast 2026-12-01/recurnav 2026-12-01/ret 2026-12-01/rsi 2026-12-01/rsi-atlas 2026-12-01/rsi-roadmap 2026-12-01/scrutinizing-the-scrutinizer 2026-12-01/solution-factory 2026-12-01/tame 2026-12-01/teachrsi 2026-12-01/ts-rsi 2026-12-01/wsp 2026-12-02/item-64 2026-12-02/remvp -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -246,7 +246,9 @@ toc = true
     - [MatOS：证据驱动的科研资产进化](../../updates/2026-11-18/#matos) · 2026-11-18
     - [WeightLoop：基于实验反馈的权重空间编程](../../updates/2026-11-06/#weightloop) · 2026-11-06
     - [TTME：测试时记忆演化以更低成本助力科学发现](../../updates/2026-10-29/#ttme) · 2026-10-29
-13. **复现包即研究产物**：论文叙述不足以供智能体复现；应封装代码、环境、启动方式、执行契约与决策轨迹，并让报告指标可由原始证据独立复算。
+13. **复现包即研究产物**：论文叙述不足以供智能体复现；应封装代码、环境、执行契约与决策轨迹，并在信息交接时自动从原始证据重算数字、核验引文与论断边界。
+    - [Scriptorium：交接验证式论文写作](../../updates/2026-12-02/#scriptorium) · 2026-12-02
+    - [PaperAnchor：随写随重算数字校验](../../updates/2026-12-02/#paperanchor) · 2026-12-02
     - [PACT：图谱追踪式论文实现](../../updates/2026-12-02/#pact) · 2026-12-02
     - [MatHarness：长程开放式科研编排](../../updates/2026-11-24/#matharness) · 2026-11-24
     - [Navier–Stokes爆破证明：Claude协作与Lean核验](../../updates/2026-11-23/#navier-stokes-claude-lean) · 2026-11-23
@@ -286,7 +288,7 @@ toc = true
     - [AI编码、拟合与迭代科学模型](../../updates/2026-11-08/#item-22) · 2026-11-08
     - [SAGE：LLM 智能体发现复杂网络的分层控制方程](../../updates/2026-11-06/#sage-llm) · 2026-11-06
     - [RecRSI：机制引导的推荐算法自动发现框架](../../updates/2026-11-06/#recrsi) · 2026-11-06
-<!-- experience-seen: 2026-11-25/9-4 2026-11-25/beyond-accuracy 2026-11-25/gpt-6 2026-11-25/hfm 2026-11-25/item-151 2026-11-25/item-71 2026-11-25/leannext 2026-11-25/noevera 2026-11-25/pde 2026-11-25/phyevo-mic-rsi 2026-11-25/recurscibench-rsi 2026-11-25/tea-leaves 2026-11-25/vp-vnp-ai-lean 2026-11-26/agent-as-a-verifier 2026-11-26/ai-buckingham 2026-11-26/cogentic 2026-11-26/item-86 2026-11-26/openai-math-ai 2026-11-26/patternminer 2026-11-26/ree 2026-11-27/tabbyml 2026-11-28/casper 2026-11-28/drbench-pro 2026-11-28/soars 2026-11-30/axiomprover 2026-11-30/deltascience 2026-11-30/finder 2026-11-30/item-12 2026-11-30/lean 2026-11-30/left-to-solve 2026-11-30/skyladder 2026-11-30/vp-vnp 2026-12-01/autoalphabench 2026-12-01/autoconference 2026-12-01/axiom-erh 2026-12-01/biomed-harness 2026-12-01/bots 2026-12-01/claude 2026-12-01/cytocoscientist 2026-12-01/formalgen 2026-12-01/gemini-4-carbon 2026-12-01/ideareward 2026-12-01/item-81 2026-12-01/lbr 2026-12-01/loom 2026-12-01/praxist-ra 2026-12-01/rsi-atlas 2026-12-01/scigenesis 2026-12-01/veriloop 2026-12-02/claude 2026-12-02/egbo 2026-12-02/flex 2026-12-02/insightpro 2026-12-02/item-60 2026-12-02/pact -->
+<!-- experience-seen: 2026-11-25/9-4 2026-11-25/beyond-accuracy 2026-11-25/gpt-6 2026-11-25/hfm 2026-11-25/item-151 2026-11-25/item-71 2026-11-25/leannext 2026-11-25/noevera 2026-11-25/pde 2026-11-25/phyevo-mic-rsi 2026-11-25/recurscibench-rsi 2026-11-25/tea-leaves 2026-11-25/vp-vnp-ai-lean 2026-11-26/agent-as-a-verifier 2026-11-26/ai-buckingham 2026-11-26/cogentic 2026-11-26/item-86 2026-11-26/openai-math-ai 2026-11-26/patternminer 2026-11-26/ree 2026-11-27/tabbyml 2026-11-28/casper 2026-11-28/drbench-pro 2026-11-28/soars 2026-11-30/axiomprover 2026-11-30/deltascience 2026-11-30/finder 2026-11-30/item-12 2026-11-30/lean 2026-11-30/left-to-solve 2026-11-30/skyladder 2026-11-30/vp-vnp 2026-12-01/autoalphabench 2026-12-01/autoconference 2026-12-01/axiom-erh 2026-12-01/biomed-harness 2026-12-01/bots 2026-12-01/claude 2026-12-01/cytocoscientist 2026-12-01/formalgen 2026-12-01/gemini-4-carbon 2026-12-01/ideareward 2026-12-01/item-81 2026-12-01/lbr 2026-12-01/loom 2026-12-01/praxist-ra 2026-12-01/rsi-atlas 2026-12-01/scigenesis 2026-12-01/veriloop 2026-12-02/claude 2026-12-02/egbo 2026-12-02/flex 2026-12-02/insightpro 2026-12-02/item-60 2026-12-02/pact 2026-12-02/paperanchor 2026-12-02/scriptorium -->
 <!-- research-experience:end -->
 
 ## 相关工作
