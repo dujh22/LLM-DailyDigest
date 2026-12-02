@@ -46,6 +46,7 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **偏差驱动模型修订**：偏差先按机制、方程、边界、参数、几何或接口归因，再以反事实影响排序后受限编辑；候选机制须量纲合法、解释观测，并通过形式接口与证明筛选可组合性。
+   - [智能体辅助气候模型权重编辑](../../updates/2026-12-02/#item-60) · 2026-12-02
    - [FormalGen：物理机制形式化验证](../../updates/2026-12-01/#formalgen) · 2026-12-01
    - [Counterfactual Debugging：因果定位迁移失效](../../updates/2026-11-30/#counterfactual-debugging) · 2026-11-30
    - [PowerFix：物理引导迭代修复](../../updates/2026-11-26/#powerfix) · 2026-11-26
@@ -68,7 +69,8 @@ toc = true
    - [LLM 智能体改进地球系统模型参数化](../../updates/2026-11-06/#llm-4) · 2026-11-06
    - [自递归软硬件脚手架驱动自主光学实验](../../updates/2026-11-06/#item-64) · 2026-11-06
    - [EvoSim：自进化多物理场建模系统](../../updates/2026-11-01/#evosim) · 2026-11-01
-2. **多层递归改进**：将策略、训练程序、记忆、验证器乃至物理本体分层演化，并按误差跨回合复现性决定更新与持久化；权重更新昂贵时，优先改可审计外部程序。
+2. **多层递归改进**：将策略、训练程序、记忆、验证器乃至物理本体分层演化；临时适应按跨回合复现性与预测兼容性分域巩固，权重更新昂贵时优先改可审计外部程序。
+   - [SE-JEPA：分域巩固式世界模型自进化](../../updates/2026-12-02/#se-jepa) · 2026-12-02
    - [机器人智能体：受控脚手架递归改进](../../updates/2026-12-01/#item-232) · 2026-12-01
    - [HardwareRSI：机器人硬件递归改进](../../updates/2026-12-01/#hardwarersi) · 2026-12-01
    - [Gated RSI：门控策略与训练程序协同改进](../../updates/2026-12-01/#gated-rsi) · 2026-12-01
@@ -184,7 +186,9 @@ toc = true
     - [VFlash：闪光基元解码加速精准视觉规划](../../updates/2026-11-08/#vflash) · 2026-11-08
     - [REA：异步脑-小脑控制的路由式具身智能体运行时](../../updates/2026-11-03/#rea) · 2026-11-03
     - [OSWAM：单步动作生成的世界动作模型](../../updates/2026-11-03/#oswam) · 2026-11-03
-12. **经验结构化复用**：把成败轨迹压缩成可检索且经证据审查的记忆、技能或资产；长历史可将定长持久状态与临时查询解耦，但对可能复现的惯例仍保留原始观测与情境。
+12. **经验结构化复用**：把成败轨迹压缩成可检索且经证据审查的记忆、技能或资产，并保留关键原始观测；须用动作读出检验记忆是否被执行，长文本状态应压缩或分层以免干扰动作头。
+    - [T4CT：动作读出激活关联记忆](../../updates/2026-12-02/#t4ct) · 2026-12-02
+    - [Heed：服从奖励与书面记忆](../../updates/2026-12-02/#heed) · 2026-12-02
     - [EmbodiedExploreGym：探索交互记忆评测](../../updates/2026-12-02/#embodiedexploregym) · 2026-12-02
     - [SuperNav-1.5：结构化空间记忆](../../updates/2026-12-01/#supernav-1-5) · 2026-12-01
     - [PREP：四轨迹反馈式控制](../../updates/2026-12-01/#prep) · 2026-12-01
@@ -207,7 +211,8 @@ toc = true
     - [具身双脑协同：让机器人跨任务复用经验](../../updates/2026-11-08/#item-19) · 2026-11-08
     - [Auto-Robotist：用可复用经验驱动机器人协同设计](../../updates/2026-11-08/#auto-robotist) · 2026-11-08
     - [HTCE：受同胚启发的跨场景导航经验规范化与复用](../../updates/2026-11-06/#htce) · 2026-11-06
-13. **世界模型服务决策**：世界模型不必完整生成未来；应将隐状态或短程想象对齐动作接口，用于候选重排与安全约束。评估适应收益时，还要区分动作建模改进与共享偏移造成的目标重定向。
+13. **世界模型服务决策**：世界模型不必完整生成未来；应将隐状态或短程想象对齐动作接口，用于候选重排与安全约束。适应可先用低维快状态，但须分别检查预测误差与控制回报。
+    - [Fast Plasticity：快状态校准冻结世界模型](../../updates/2026-12-02/#fast-plasticity) · 2026-12-02
     - [GOALPOST：共享偏移重定目标](../../updates/2026-12-01/#goalpost) · 2026-12-01
     - [EponaX：轨迹闭环式世界动作建模](../../updates/2026-12-01/#eponax) · 2026-12-01
     - [ViDecide：决策中心式视频规划](../../updates/2026-11-25/#videcide) · 2026-11-25
@@ -218,6 +223,7 @@ toc = true
     - [DexForesight：以隐式空间预见增强灵巧操作策略](../../updates/2026-11-12/#dexforesight) · 2026-11-12
     - [Jev-AD：基于语言世界模型的安全自动驾驶](../../updates/2026-11-06/#jev-ad) · 2026-11-06
 14. **可执行仿真验真**：评估仿真器时，先验证内态、控制机制与结果的可执行因果闭环，再用主动干预测试误差是否改变候选排序与设计结论。
+    - [RIFT：交互世界重建评测](../../updates/2026-12-02/#rift) · 2026-12-02
     - [Mundo：可编辑场景程序世界模型](../../updates/2026-12-02/#mundo) · 2026-12-02
     - [SciGenesis：可执行科学世界构建](../../updates/2026-12-01/#scigenesis) · 2026-12-01
     - [EnRealWorld：智能体式4D世界构建](../../updates/2026-12-01/#enrealworld-4d) · 2026-12-01
@@ -226,7 +232,7 @@ toc = true
 15. **检索基线先行**：评估VLA学习或自进化前应先做近邻动作复用基线；高分可能来自演示检索，而非形成了可迁移的新策略。
     - [MXI-MemICL：自检索交互记忆](../../updates/2026-11-25/#mxi-memicl) · 2026-11-25
     - [VLA 有多少能力来自 kNN 检索？](../../updates/2026-11-12/#vla-knn) · 2026-11-12
-<!-- experience-seen: 2026-11-25/catway 2026-11-25/embo-harness 2026-11-25/evicraft 2026-11-25/gpt-6 2026-11-25/item-117 2026-11-25/item-151 2026-11-25/mxi-memicl 2026-11-25/nanoastra 2026-11-25/native-lam 2026-11-25/ovogo 2026-11-25/phyevo-mic-rsi 2026-11-25/plan4d-4d 2026-11-25/refocus 2026-11-25/roboada 2026-11-25/robouniverse-10k 2026-11-25/rynnvla-latent 2026-11-25/self-upgrading-embodied-agents 2026-11-25/videcide 2026-11-25/vla 2026-11-25/worldleague 2026-11-25/xmind 2026-11-26/ai-buckingham 2026-11-26/best-of-n-steering 2026-11-26/item-83 2026-11-26/omniact 2026-11-26/partagent 2026-11-26/powerfix 2026-11-26/robodojo-mirror 2026-11-26/s-mind 2026-11-26/sealedloop 2026-11-27/real2simlab 2026-11-28/forge 2026-11-28/motubrain-2-0 2026-11-28/ruibench 2026-11-28/sft-jepa 2026-11-30/counterfactual-debugging 2026-11-30/memjev 2026-12-01/agentassemble 2026-12-01/argus 2026-12-01/enrealworld-4d 2026-12-01/eponax 2026-12-01/fantasyevo 2026-12-01/formalgen 2026-12-01/gated-rsi 2026-12-01/goalpost 2026-12-01/hardwarersi 2026-12-01/item-232 2026-12-01/leap-lean 2026-12-01/lightdecision-1 2026-12-01/lookout 2026-12-01/loom 2026-12-01/macr 2026-12-01/prep 2026-12-01/scigenesis 2026-12-01/supernav-1-5 2026-12-01/tensororbit 2026-12-01/vla 2026-12-01/vlm 2026-12-02/embodiedexploregym 2026-12-02/mundo -->
+<!-- experience-seen: 2026-11-25/catway 2026-11-25/embo-harness 2026-11-25/evicraft 2026-11-25/gpt-6 2026-11-25/item-117 2026-11-25/item-151 2026-11-25/mxi-memicl 2026-11-25/nanoastra 2026-11-25/native-lam 2026-11-25/ovogo 2026-11-25/phyevo-mic-rsi 2026-11-25/plan4d-4d 2026-11-25/refocus 2026-11-25/roboada 2026-11-25/robouniverse-10k 2026-11-25/rynnvla-latent 2026-11-25/self-upgrading-embodied-agents 2026-11-25/videcide 2026-11-25/vla 2026-11-25/worldleague 2026-11-25/xmind 2026-11-26/ai-buckingham 2026-11-26/best-of-n-steering 2026-11-26/item-83 2026-11-26/omniact 2026-11-26/partagent 2026-11-26/powerfix 2026-11-26/robodojo-mirror 2026-11-26/s-mind 2026-11-26/sealedloop 2026-11-27/real2simlab 2026-11-28/forge 2026-11-28/motubrain-2-0 2026-11-28/ruibench 2026-11-28/sft-jepa 2026-11-30/counterfactual-debugging 2026-11-30/memjev 2026-12-01/agentassemble 2026-12-01/argus 2026-12-01/enrealworld-4d 2026-12-01/eponax 2026-12-01/fantasyevo 2026-12-01/formalgen 2026-12-01/gated-rsi 2026-12-01/goalpost 2026-12-01/hardwarersi 2026-12-01/item-232 2026-12-01/leap-lean 2026-12-01/lightdecision-1 2026-12-01/lookout 2026-12-01/loom 2026-12-01/macr 2026-12-01/prep 2026-12-01/scigenesis 2026-12-01/supernav-1-5 2026-12-01/tensororbit 2026-12-01/vla 2026-12-01/vlm 2026-12-02/embodiedexploregym 2026-12-02/eva 2026-12-02/fast-plasticity 2026-12-02/heed 2026-12-02/item-60 2026-12-02/mundo 2026-12-02/rift 2026-12-02/se-jepa 2026-12-02/t4ct -->
 <!-- research-experience:end -->
 
 ## 相关工作

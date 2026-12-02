@@ -68,9 +68,12 @@ SafetyEvolve（safety self-evolution）关注"安全能力本身如何自我进�
    - [Signed RL Environments：签名轨迹保障奖励完整性](../../updates/2026-12-01/#signed-rl-environments) · 2026-12-01
 9. **干预式监控验收**：监控应按其对实际越轨率和任务效用的因果影响验收，而非只看检测准确率；优先选择性提问以控制干扰成本。
    - [Interactive Monitoring：行为提问抑制越轨](../../updates/2026-12-01/#interactive-monitoring) · 2026-12-01
-10. **塑造低危害失效**：安全训练不应只降低失守概率，还应把失守后的危害上限作为优化目标，用低可操作性的失败响应替代高危害输出。
+10. **塑造低危害失效**：安全训练应同时优化失守后的危害上限与最差轨迹风险；平均奖励和加大事故罚分会稀释罕见严重危害，应采用尾部风险目标。
+    - [TAP：尾部风险感知后训练](../../updates/2026-12-02/#tap) · 2026-12-02
     - [Training with Honeypots：低危害失效塑形](../../updates/2026-12-01/#training-with-honeypots) · 2026-12-01
-11. **冗余不等于独立**：多智能体审计不能按成员数量估算可靠性；须以单体运行作对照，测量交互导致的意见相关性和独立性损失。
+11. **相关失效与合谋**：多智能体系统不能按成员数量外推可靠性；须用单体对照、共享错误检测及规模递增测试，测量交互和先例导致的相关失效与合谋。
+    - [Schelling Point Collusion：显著性与先例驱动合谋](../../updates/2026-12-02/#schelling-point-collusion) · 2026-12-02
+    - [无标签共享错误检测](../../updates/2026-12-02/#item-19) · 2026-12-02
     - [Redundancy Is Not Independence：单体对照量化意见同质化](../../updates/2026-12-01/#redundancy-is-not-independence) · 2026-12-01
 12. **跨版本安全表征**：安全探针跨模型或检查点迁移时，应直接对齐决策相关方向并在自适应规避下复测；整体几何拟合或静态保真不足。
     - [Train Once, Transfer Where：正交旋转迁移探针](../../updates/2026-12-01/#train-once-transfer-where) · 2026-12-01
@@ -81,7 +84,7 @@ SafetyEvolve（safety self-evolution）关注"安全能力本身如何自我进�
 14. **评判器优化检验**：离线打分有效的评判器未必适合充当训练奖励；须用独立真值审计和量表消融检验优化压力下的投机与效度漂移。
     - [Scrutinizing the Scrutinizer：奖励对齐诱发评判博弈](../../updates/2026-12-01/#scrutinizing-the-scrutinizer) · 2026-12-01
     - [网络攻防智能体监控：量表锚点消融评测](../../updates/2026-12-01/#item-192) · 2026-12-01
-<!-- experience-seen: 2026-11-30/collective-intelligence-or-collective-er 2026-11-30/gleipnir 2026-11-30/item-37 2026-11-30/prompt-optimization 2026-11-30/rsa-896-ai-gpu 2026-11-30/sudobench 2026-11-30/swap 2026-11-30/triplay-rl 2026-12-01/anthropic-ai 2026-12-01/bartleby-1-2 2026-12-01/beyond-automation 2026-12-01/claude 2026-12-01/culstar 2026-12-01/fixed-or-just-hidden 2026-12-01/interactive-monitoring 2026-12-01/item-123 2026-12-01/item-138 2026-12-01/item-192 2026-12-01/kernelquest 2026-12-01/leap-lean 2026-12-01/redundancy-is-not-independence 2026-12-01/reinforcement-building 2026-12-01/ret 2026-12-01/scrutinizing-the-scrutinizer 2026-12-01/signed-rl-environments 2026-12-01/srt 2026-12-01/system-one 2026-12-01/tame 2026-12-01/train-once-transfer-where 2026-12-01/training-with-honeypots 2026-12-01/veriloop -->
+<!-- experience-seen: 2026-11-30/collective-intelligence-or-collective-er 2026-11-30/gleipnir 2026-11-30/item-37 2026-11-30/prompt-optimization 2026-11-30/rsa-896-ai-gpu 2026-11-30/sudobench 2026-11-30/swap 2026-11-30/triplay-rl 2026-12-01/anthropic-ai 2026-12-01/bartleby-1-2 2026-12-01/beyond-automation 2026-12-01/claude 2026-12-01/culstar 2026-12-01/fixed-or-just-hidden 2026-12-01/interactive-monitoring 2026-12-01/item-123 2026-12-01/item-138 2026-12-01/item-192 2026-12-01/kernelquest 2026-12-01/leap-lean 2026-12-01/redundancy-is-not-independence 2026-12-01/reinforcement-building 2026-12-01/ret 2026-12-01/scrutinizing-the-scrutinizer 2026-12-01/signed-rl-environments 2026-12-01/srt 2026-12-01/system-one 2026-12-01/tame 2026-12-01/train-once-transfer-where 2026-12-01/training-with-honeypots 2026-12-01/veriloop 2026-12-02/claude 2026-12-02/data-isolated-agent-harness 2026-12-02/item-19 2026-12-02/schelling-point-collusion 2026-12-02/tap -->
 <!-- research-experience:end -->
 
 ## 相关工作

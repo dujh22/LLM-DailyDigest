@@ -70,7 +70,8 @@ toc = true
    - [智元发布具身智能模型 GO-3 Preview](../../updates/2026-11-02/#go-3-preview) · 2026-11-02
    - [PhysicalRSI 1.0通过具身递归自我改进登顶RoboDojo](../../updates/2026-11-01/#physicalrsi-1-0-robodojo) · 2026-11-01
    - [智元 Genie Master 在便利店跑通具身递归自我改进](../../updates/2026-10-29/#genie-master) · 2026-10-29
-2. **潜在未来建模**：未来建模应按用途选形态：规划联合生成视觉与稠密4D几何，控制对齐动作分块，视觉鲁棒性用未来结构辅助；测试时按误差复现尺度分派快慢更新。
+2. **潜在未来建模**：未来建模应按用途选形态：规划生成视觉与稠密4D几何，控制对齐动作分块，视觉鲁棒性用未来结构辅助；测试时按误差复现尺度分派快慢更新，并以控制回报门控快状态校准。
+   - [Fast Plasticity：快状态校准冻结世界模型](../../updates/2026-12-02/#fast-plasticity) · 2026-12-02
    - [sft-JEPA：快慢分治测试时训练](../../updates/2026-11-28/#sft-jepa) · 2026-11-28
    - [HOG-WAM：未来梯度监督增强视觉鲁棒性](../../updates/2026-11-27/#hog-wam) · 2026-11-27
    - [Plan4D：生成式可规划4D世界](../../updates/2026-11-25/#plan4d-4d) · 2026-11-25
@@ -123,7 +124,9 @@ toc = true
 9. **群体经验共享**：多机器人持续学习可异步汇聚同伴经验，但须按接收方控制状态与策略版本做兼容门控，并用失败条件引导检索；无筛选共享可能造成负迁移。
    - [经验共享与策略复用干扰](../../updates/2026-12-01/#item-133) · 2026-12-01
    - [清华联合无问芯穹、智元提出机器人群体经验学习范式 CEL](../../updates/2026-10-30/#cel) · 2026-10-30
-10. **结构化经验复用**：经验应按用途结构化：写入宜高频低延迟并验证事实，读取时再复杂推理；技能存为可组合程序、物理图式或语义动作块，易变惯例保留原始观测。
+10. **结构化经验复用**：经验应按用途结构化并核验事实，技能存为可组合程序或语义动作块。读取须以动作读出或服从目标训练，文字状态应限长以免干扰控制。
+    - [T4CT：动作读出激活关联记忆](../../updates/2026-12-02/#t4ct) · 2026-12-02
+    - [Heed：服从奖励与书面记忆](../../updates/2026-12-02/#heed) · 2026-12-02
     - [SuperNav-1.5：结构化空间记忆](../../updates/2026-12-01/#supernav-1-5) · 2026-12-01
     - [STRING：物理图式经验学习](../../updates/2026-12-01/#string) · 2026-12-01
     - [ReflexMem：快速验证式具身记忆](../../updates/2026-12-01/#reflexmem) · 2026-12-01
@@ -187,7 +190,7 @@ toc = true
     - [OVOGO：离线价值引导生成优化](../../updates/2026-11-25/#ovogo) · 2026-11-25
     - [JKO-GRPO：Wasserstein近端更新](../../updates/2026-11-25/#jko-grpo-wasserstein) · 2026-11-25
     - [强化学习扩展通用机器人策略的多任务改进能力](../../updates/2026-11-06/#item-25) · 2026-11-06
-<!-- experience-seen: 2026-11-25/catway 2026-11-25/cgsi 2026-11-25/embo-harness 2026-11-25/evicraft 2026-11-25/item-117 2026-11-25/jko-grpo-wasserstein 2026-11-25/margin 2026-11-25/motion-mamba-2-0 2026-11-25/mxi-memicl 2026-11-25/nanoastra 2026-11-25/native-lam 2026-11-25/ovogo 2026-11-25/plan4d-4d 2026-11-25/refocus 2026-11-25/roboada 2026-11-25/roboharness-zero 2026-11-25/robolivemem 2026-11-25/robouniverse-10k 2026-11-25/rynnvla-latent 2026-11-25/self-upgrading-embodied-agents 2026-11-25/veritouch 2026-11-25/vla 2026-11-25/worldleague 2026-11-26/acap 2026-11-26/best-of-n-steering 2026-11-26/exploratory-midtraining 2026-11-26/item-83 2026-11-26/omniact 2026-11-26/robodojo-mirror 2026-11-26/roboevo 2026-11-26/sealedloop 2026-11-27/hog-wam 2026-11-27/pyrua-dex 2026-11-28/boundary-aware-policy-learning 2026-11-28/motubrain-2-0 2026-11-28/ruibench 2026-11-28/sft-jepa 2026-11-30/counterfactual-debugging 2026-11-30/memjev 2026-12-01/agent 2026-12-01/argus 2026-12-01/gated-rsi 2026-12-01/hardwarersi 2026-12-01/item-1 2026-12-01/item-125 2026-12-01/item-133 2026-12-01/item-217 2026-12-01/item-232 2026-12-01/lblp 2026-12-01/macr 2026-12-01/prep 2026-12-01/recurnav 2026-12-01/reflexmem 2026-12-01/robopser 2026-12-01/scigenesis 2026-12-01/string 2026-12-01/supernav-1-5 2026-12-01/tensororbit 2026-12-01/venture 2026-12-01/vla 2026-12-01/vlm 2026-12-01/wiser-rl 2026-12-01/x-box 2026-12-01/zetta-rsr 2026-12-02/mundo -->
+<!-- experience-seen: 2026-11-25/catway 2026-11-25/cgsi 2026-11-25/embo-harness 2026-11-25/evicraft 2026-11-25/item-117 2026-11-25/jko-grpo-wasserstein 2026-11-25/margin 2026-11-25/motion-mamba-2-0 2026-11-25/mxi-memicl 2026-11-25/nanoastra 2026-11-25/native-lam 2026-11-25/ovogo 2026-11-25/plan4d-4d 2026-11-25/refocus 2026-11-25/roboada 2026-11-25/roboharness-zero 2026-11-25/robolivemem 2026-11-25/robouniverse-10k 2026-11-25/rynnvla-latent 2026-11-25/self-upgrading-embodied-agents 2026-11-25/veritouch 2026-11-25/vla 2026-11-25/worldleague 2026-11-26/acap 2026-11-26/best-of-n-steering 2026-11-26/exploratory-midtraining 2026-11-26/item-83 2026-11-26/omniact 2026-11-26/robodojo-mirror 2026-11-26/roboevo 2026-11-26/sealedloop 2026-11-27/hog-wam 2026-11-27/pyrua-dex 2026-11-28/boundary-aware-policy-learning 2026-11-28/motubrain-2-0 2026-11-28/ruibench 2026-11-28/sft-jepa 2026-11-30/counterfactual-debugging 2026-11-30/memjev 2026-12-01/agent 2026-12-01/argus 2026-12-01/gated-rsi 2026-12-01/hardwarersi 2026-12-01/item-1 2026-12-01/item-125 2026-12-01/item-133 2026-12-01/item-217 2026-12-01/item-232 2026-12-01/lblp 2026-12-01/macr 2026-12-01/prep 2026-12-01/recurnav 2026-12-01/reflexmem 2026-12-01/robopser 2026-12-01/scigenesis 2026-12-01/string 2026-12-01/supernav-1-5 2026-12-01/tensororbit 2026-12-01/venture 2026-12-01/vla 2026-12-01/vlm 2026-12-01/wiser-rl 2026-12-01/x-box 2026-12-01/zetta-rsr 2026-12-02/eva 2026-12-02/fast-plasticity 2026-12-02/heed 2026-12-02/mundo 2026-12-02/t4ct -->
 <!-- research-experience:end -->
 
 ## 相关工作

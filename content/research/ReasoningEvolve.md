@@ -75,14 +75,17 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
    - [P-TAP：会话适配器渐进投毒](../../updates/2026-11-25/#p-tap) · 2026-11-25
    - [RoTTT：旋转监督式测试时训练](../../updates/2026-11-24/#rottt) · 2026-11-24
    - [LoCo-WAM：测试时训练延展长上下文](../../updates/2026-11-23/#loco-wam) · 2026-11-23
-3. **累积式自改进**：独立重采样不会形成自进化；应以不确定性定位失败分叉，保留局部正确步骤，并将异质失败抽象为可迁移经验或写回权重。
+3. **累积式自改进**：独立重采样不会形成自进化；应以不确定性或不可约视角分歧定位失败分叉，保留局部正确步骤，并将异质失败抽象为可迁移经验或写回权重。
+   - [多立场递归反思](../../updates/2026-12-02/#item-45) · 2026-12-02
    - [RECAST：分块信用驱动递归自改进](../../updates/2026-12-01/#recast) · 2026-12-01
    - [OPSD：错误轨迹也能自蒸馏](../../updates/2026-12-01/#opsd) · 2026-12-01
    - [TT-RSI：递归蒸馏测试时改进](../../updates/2026-11-30/#tt-rsi) · 2026-11-30
    - [DART：不确定性引导轨迹改写](../../updates/2026-11-26/#dart) · 2026-11-26
    - [TT-RSI：测试时递归自我改进](../../updates/2026-11-25/#tt-rsi) · 2026-11-25
    - [LCE：失败模式多样性诊断](../../updates/2026-11-25/#lce) · 2026-11-25
-4. **推理资源动态分配**：缓存、注意力、推理深度与重规划频率应按不确定性和状态质量动态配置，高熵时刷新缓存。远期计划或长文可先压成先验地图，再随近期反馈选择性重读。
+4. **推理资源动态分配**：缓存、注意力、推理深度与重规划应按不确定性、状态质量及升级纠错收益动态配置；上下游冲突可作路由信号，高熵时刷新缓存。长文先压成先验地图再选择性重读。
+   - [Tractus：温控双模决策](../../updates/2026-12-02/#tractus) · 2026-12-02
+   - [EpiArb：层级残差级联路由](../../updates/2026-12-02/#epiarb) · 2026-12-02
    - [SparseRepairer：熵触发KV刷新](../../updates/2026-12-01/#sparserepairer-kv) · 2026-12-01
    - [PIC重访：位移校正式缓存复用](../../updates/2026-12-01/#pic) · 2026-12-01
    - [PGM：预览引导式选择重读](../../updates/2026-12-01/#pgm) · 2026-12-01
@@ -99,7 +102,8 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
    - [Forget Faster, Think Shorter：记忆衰减缩短推理](../../updates/2026-12-01/#forget-faster-think-shorter) · 2026-12-01
    - [推理强度训练：密集目标分离强度层级](../../updates/2026-11-25/#item-56) · 2026-11-25
    - [Budget Internalization：固定预算内化约束](../../updates/2026-11-20/#budget-internalization) · 2026-11-20
-7. **强化学习起飞条件**：SFT应建立输出结构，并以不可约数据排除捷径；RL起飞须有足够成功事件推翻先验，组规模按梯度不确定性调节，但通常不能补造监督阶段缺失的组合能力。
+7. **强化学习起飞条件**：SFT应建立输出结构并以不可约数据排除捷径；RL起飞须有足够成功事件，早期多释放已有模式，后期再正交精炼。组规模按梯度不确定性调节，且通常不能补造缺失的组合能力。
+   - [Steepest Paths First：Fisher几何解耦推理强化](../../updates/2026-12-02/#steepest-paths-first-fisher) · 2026-12-02
    - [不可约监督驱动组合泛化](../../updates/2026-12-01/#item-136) · 2026-12-01
    - [U-Statistics-Powered LLM Reasoning：悲观估计自适应组规模](../../updates/2026-11-26/#u-statistics-powered-llm-reasoning) · 2026-11-26
    - [强化学习解耦推理形式与功能](../../updates/2026-11-23/#item-53) · 2026-11-23
@@ -137,6 +141,7 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
     - [APRM：内部注意力过程奖励](../../updates/2026-11-25/#aprm) · 2026-11-25
     - [二维推理：语义图量化推理忠实与效率](../../updates/2026-11-24/#item-67) · 2026-11-24
 12. **外部能力内化**：教师轨迹、工具观察、行为特质和专用令牌可作训练期脚手架并内化为骨干能力；应蒸馏可迁移结构而非盲从答案或分布，必要时以偏离教师激活深思考。
+    - [ReMVP：轨迹反馈递归技能生成](../../updates/2026-12-02/#remvp) · 2026-12-02
     - [TRA：反向教师对齐激活深思考](../../updates/2026-12-01/#tra) · 2026-12-01
     - [τ-OPSD：行为特质特权蒸馏](../../updates/2026-12-01/#opsd-2) · 2026-12-01
     - [OPSD：错误轨迹也能自蒸馏](../../updates/2026-12-01/#opsd) · 2026-12-01
@@ -152,12 +157,13 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
 14. **参数适配几何**：参数高效适配应优先设计可达更新流形并匹配预训练结构；持续合并知识时，宜在跨样本对齐的生成潜空间组合，而非直接叠加最终参数。
     - [Latent Merger：潜空间LoRA合并](../../updates/2026-11-26/#latent-merger-lora) · 2026-11-26
     - [Structure Over Scale：结构化适配防秩坍缩](../../updates/2026-11-23/#structure-over-scale) · 2026-11-23
-15. **成本敏感评测**：评测应同时报告准确率、推理Token、端到端时延、峰值显存和单位任务成本；缓存复用等优化须按完整请求完成效率比较，避免局部吞吐掩盖长链失败。
+15. **成本与稳健评测**：评测应同时报告准确率、推理Token、端到端时延、峰值显存和单位成本，并检查逻辑等价表述的一致性；系统优化须按完整请求效率比较。
+    - [Logical Equivariance：等价表述一致性训练](../../updates/2026-12-02/#logical-equivariance) · 2026-12-02
     - [PIC重访：位移校正式缓存复用](../../updates/2026-12-01/#pic) · 2026-12-01
     - [Online Learning for LLMs：激活保留免重放训练](../../updates/2026-12-01/#online-learning-for-llms) · 2026-12-01
     - [Gemini 4 Neon：低成本高分推理](../../updates/2026-11-25/#gemini-4-neon) · 2026-11-25
     - [Gemini 4 Hydrogen：半量Token高分推理](../../updates/2026-11-21/#gemini-4-hydrogen-token) · 2026-11-21
-<!-- experience-seen: 2026-11-25/9-4 2026-11-25/anchorcredit 2026-11-25/aprm 2026-11-25/clr 2026-11-25/elgo 2026-11-25/epro 2026-11-25/gemini-4-neon 2026-11-25/item-128 2026-11-25/item-56 2026-11-25/lce 2026-11-25/mspo 2026-11-25/p-tap 2026-11-25/trusuco 2026-11-25/tt-rsi 2026-11-25/videcide 2026-11-25/vopd 2026-11-26/briar 2026-11-26/cogentic 2026-11-26/dart 2026-11-26/dfly2 2026-11-26/fol-proof 2026-11-26/fwsp 2026-11-26/latent-merger-lora 2026-11-26/openai-math-ai 2026-11-26/s-mind 2026-11-26/thinkmorph-ssl 2026-11-26/u-statistics-powered-llm-reasoning 2026-11-26/vsft 2026-11-27/docseam 2026-11-28/ars-vlm 2026-11-28/forge 2026-11-28/item-28 2026-11-28/saepo 2026-11-28/sft-jepa 2026-11-28/solve-vision-with-code 2026-11-28/verilogic 2026-11-30/blade 2026-11-30/bregman-tilting 2026-11-30/item-31 2026-11-30/tt-rsi 2026-12-01/advantage-matching 2026-12-01/axiom-erh 2026-12-01/basersi 2026-12-01/beyond-reach-test 2026-12-01/beyond-sharpening 2026-12-01/forget-faster-think-shorter 2026-12-01/gemini-4-carbon 2026-12-01/item-136 2026-12-01/online-learning-for-llms 2026-12-01/opsd 2026-12-01/opsd-2 2026-12-01/pgm 2026-12-01/pic 2026-12-01/recast 2026-12-01/rfpo 2026-12-01/sampler-replay 2026-12-01/sparserepairer-kv 2026-12-01/sprm 2026-12-01/tra 2026-12-02/regap -->
+<!-- experience-seen: 2026-11-25/9-4 2026-11-25/anchorcredit 2026-11-25/aprm 2026-11-25/clr 2026-11-25/elgo 2026-11-25/epro 2026-11-25/gemini-4-neon 2026-11-25/item-128 2026-11-25/item-56 2026-11-25/lce 2026-11-25/mspo 2026-11-25/p-tap 2026-11-25/trusuco 2026-11-25/tt-rsi 2026-11-25/videcide 2026-11-25/vopd 2026-11-26/briar 2026-11-26/cogentic 2026-11-26/dart 2026-11-26/dfly2 2026-11-26/fol-proof 2026-11-26/fwsp 2026-11-26/latent-merger-lora 2026-11-26/openai-math-ai 2026-11-26/s-mind 2026-11-26/thinkmorph-ssl 2026-11-26/u-statistics-powered-llm-reasoning 2026-11-26/vsft 2026-11-27/docseam 2026-11-28/ars-vlm 2026-11-28/forge 2026-11-28/item-28 2026-11-28/saepo 2026-11-28/sft-jepa 2026-11-28/solve-vision-with-code 2026-11-28/verilogic 2026-11-30/blade 2026-11-30/bregman-tilting 2026-11-30/item-31 2026-11-30/tt-rsi 2026-12-01/advantage-matching 2026-12-01/axiom-erh 2026-12-01/basersi 2026-12-01/beyond-reach-test 2026-12-01/beyond-sharpening 2026-12-01/forget-faster-think-shorter 2026-12-01/gemini-4-carbon 2026-12-01/item-136 2026-12-01/online-learning-for-llms 2026-12-01/opsd 2026-12-01/opsd-2 2026-12-01/pgm 2026-12-01/pic 2026-12-01/recast 2026-12-01/rfpo 2026-12-01/sampler-replay 2026-12-01/sparserepairer-kv 2026-12-01/sprm 2026-12-01/tra 2026-12-02/epiarb 2026-12-02/item-45 2026-12-02/logical-equivariance 2026-12-02/regap 2026-12-02/remvp 2026-12-02/steepest-paths-first-fisher 2026-12-02/tractus -->
 <!-- research-experience:end -->
 
 ## 相关工作
