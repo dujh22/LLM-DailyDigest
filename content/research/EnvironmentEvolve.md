@@ -45,6 +45,7 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **执行验证共设计**：规模化合成任务时应同步保证环境可执行、结果可验证，并以必要状态变化而非预设轨迹定义成功。生成任务上的进步还需隔离考试验证迁移。
+   - [RIFT：交互世界重建评测](../../updates/2026-12-02/#rift) · 2026-12-02
    - [StateForge：状态变化监督合成长程数据](../../updates/2026-12-01/#stateforge) · 2026-12-01
    - [SciGenesis：可执行科学世界构建](../../updates/2026-12-01/#scigenesis) · 2026-12-01
    - [可执行环境持续学习：执行验证式技能积累](../../updates/2026-12-01/#item-72) · 2026-12-01
@@ -83,6 +84,7 @@ toc = true
    - [Gym-Anything：用编程智能体规模化构建机器人仿真](../../updates/2026-10-30/#gym-anything) · 2026-10-30
    - [WorkFactory：将职业意图转化为可执行任务以规模化训练智能体](../../updates/2026-10-29/#workfactory) · 2026-10-29
 5. **生成求解协同演化**：让任务提出者、求解器、验证器与演化器分工，并用执行反馈同步更新任务分布和证据边界，可在少标注下持续扩展能力边界。
+   - [EVA：虚实环境递归自我改进](../../updates/2026-12-02/#eva) · 2026-12-02
    - [Seed-Evolve-X：多策略演化任务合成](../../updates/2026-12-01/#seed-evolve-x) · 2026-12-01
    - [CUA-SEE：任务验证器协同演化](../../updates/2026-11-25/#cua-see) · 2026-11-25
    - [Search-RSI：能力前沿驱动搜索扩展](../../updates/2026-11-23/#search-rsi) · 2026-11-23
@@ -156,7 +158,7 @@ toc = true
     - [MobileGym-Lite：完整覆盖与功能裁剪](../../updates/2026-11-19/#mobilegym-lite) · 2026-11-19
     - [RISE：全图交互环境扩展](../../updates/2026-11-17/#rise) · 2026-11-17
     - [EnvOpt：自动优化智能体的固定环境](../../updates/2026-11-06/#envopt) · 2026-11-06
-<!-- experience-seen: 2026-11-24/scape 2026-11-25/benchmint 2026-11-25/cua-see 2026-11-25/habitats 2026-11-25/item-63 2026-11-25/online-environment-repair 2026-11-25/robouniverse-10k 2026-11-25/vade 2026-11-26/3dcodefactory-3d 2026-11-26/cf-reward 2026-11-27/repofactory 2026-11-28/gremlin 2026-11-28/memphis 2026-11-30/counterfactual-debugging 2026-12-01/agentassemble 2026-12-01/argus 2026-12-01/behaviorpilot 2026-12-01/enrealworld-4d 2026-12-01/envopt 2026-12-01/item-175 2026-12-01/item-72 2026-12-01/origent 2026-12-01/scigenesis 2026-12-01/seed-evolve-x 2026-12-01/signed-rl-environments 2026-12-01/stateforge 2026-12-01/string 2026-12-01/tensororbit -->
+<!-- experience-seen: 2026-11-25/benchmint 2026-11-25/cua-see 2026-11-25/habitats 2026-11-25/item-63 2026-11-25/online-environment-repair 2026-11-25/robouniverse-10k 2026-11-25/vade 2026-11-26/3dcodefactory-3d 2026-11-26/cf-reward 2026-11-27/repofactory 2026-11-28/gremlin 2026-11-28/memphis 2026-11-30/counterfactual-debugging 2026-12-01/agentassemble 2026-12-01/argus 2026-12-01/behaviorpilot 2026-12-01/enrealworld-4d 2026-12-01/envopt 2026-12-01/item-175 2026-12-01/item-72 2026-12-01/origent 2026-12-01/scigenesis 2026-12-01/seed-evolve-x 2026-12-01/signed-rl-environments 2026-12-01/stateforge 2026-12-01/string 2026-12-01/tensororbit 2026-12-02/eva 2026-12-02/rift 2026-12-02/se-jepa -->
 <!-- research-experience:end -->
 
 ## 相关工作

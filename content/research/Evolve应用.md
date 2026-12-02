@@ -44,13 +44,16 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **科研协作闭环**：科研与模型研发应把智能体、专家判断、实验训练资源和可接续记录纳入同一闭环；先打通局部环节即可持续迭代，不必等待全自主研发。
+1. **科研协作闭环**：科研与模型研发应把智能体、专家判断、实验资源和可接续记录纳入同一闭环；专家优先限定搜索空间、解释反馈，优化器负责噪声下精搜。
+   - [FLEX：专家引导的闭环添加剂发现](../../updates/2026-12-02/#flex) · 2026-12-02
+   - [EGBO：专家选域式贝叶斯优化](../../updates/2026-12-02/#egbo) · 2026-12-02
    - [Praxist-RA：人类引导递归改进](../../updates/2026-12-01/#praxist-ra) · 2026-12-01
    - [Gemini：研发流水线递归自改进](../../updates/2026-12-01/#gemini) · 2026-12-01
    - [HFM：开放式自主科研协作](../../updates/2026-11-25/#hfm) · 2026-11-25
 2. **工具检查闭环**：工具密集场景应先统一工具描述与接口，再让智能体依据可执行检查迭代程序，比单独增强推理更可靠。
    - [Fin-RSI：统一金融技能与自改进](../../updates/2026-11-25/#fin-rsi) · 2026-11-25
 3. **稀疏权重搜索**：成熟模型可优先搜索少量关键权重实现低成本自改进，不必默认采用端到端反向传播。
+   - [智能体辅助气候模型权重编辑](../../updates/2026-12-02/#item-60) · 2026-12-02
    - [Weight Coding：智能体直接编辑模型权重](../../updates/2026-11-25/#weight-coding) · 2026-11-25
 4. **数学证明可信链**：AI生成或搜索重大数学结论时，应检查命题语义、上游依赖、人类可读解释、独立复现与多内核结果；搜索还应输出独立检查器可验的证书。代码可编译只证明编码内一致性。
    - [Gemini 4 Carbon：阴影边界证明覆盖猜想](../../updates/2026-12-01/#gemini-4-carbon) · 2026-12-01
@@ -96,7 +99,7 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
     - [EvoScore：进化装箱评分规则](../../updates/2026-11-30/#evoscore) · 2026-11-30
 15. **稀缺评测校准**：真实评测稀缺时，可用持续校准的本地代理维持递归改进；人类应解释稀缺反馈并纠偏代理，而非逐步代做方法设计。
     - [Praxist-RA：人类引导递归改进](../../updates/2026-12-01/#praxist-ra) · 2026-12-01
-<!-- experience-seen: 2026-11-25/ai-assisted-programming 2026-11-25/fin-rsi 2026-11-25/hfm 2026-11-25/weight-coding 2026-11-25/wemm-ecom 2026-11-26/ai-assisted-programming-and-labor-demand 2026-11-26/ai-buckingham 2026-11-26/cogentic 2026-11-26/dots 2026-11-26/egse 2026-11-26/medskill-e 2026-11-26/openai-math-ai 2026-11-26/patternminer 2026-11-26/powerfix 2026-11-26/sports-agent 2026-11-27/i2vt 2026-11-27/play2evolve 2026-11-28/casper 2026-11-28/gameanything 2026-11-28/stateweaver 2026-11-29/item-3 2026-11-30/axiomprover 2026-11-30/coe-agent 2026-11-30/deepmind-rsi 2026-11-30/evoscore 2026-11-30/item-12 2026-11-30/lean 2026-11-30/left-to-solve 2026-11-30/oear 2026-11-30/rsa-896-ai-gpu 2026-11-30/skyladder 2026-11-30/vp-vnp 2026-12-01/axiom-erh 2026-12-01/beyond-automation 2026-12-01/biomed-harness 2026-12-01/claude 2026-12-01/cytocoscientist 2026-12-01/gemini 2026-12-01/gemini-4-carbon 2026-12-01/hope 2026-12-01/item-221 2026-12-01/loom 2026-12-01/playcompass 2026-12-01/praxist-ra -->
+<!-- experience-seen: 2026-11-25/ai-assisted-programming 2026-11-25/fin-rsi 2026-11-25/hfm 2026-11-25/weight-coding 2026-11-25/wemm-ecom 2026-11-26/ai-assisted-programming-and-labor-demand 2026-11-26/ai-buckingham 2026-11-26/cogentic 2026-11-26/dots 2026-11-26/egse 2026-11-26/medskill-e 2026-11-26/openai-math-ai 2026-11-26/patternminer 2026-11-26/powerfix 2026-11-26/sports-agent 2026-11-27/i2vt 2026-11-27/play2evolve 2026-11-28/casper 2026-11-28/gameanything 2026-11-28/stateweaver 2026-11-29/item-3 2026-11-30/axiomprover 2026-11-30/coe-agent 2026-11-30/deepmind-rsi 2026-11-30/evoscore 2026-11-30/item-12 2026-11-30/lean 2026-11-30/left-to-solve 2026-11-30/oear 2026-11-30/rsa-896-ai-gpu 2026-11-30/skyladder 2026-11-30/vp-vnp 2026-12-01/axiom-erh 2026-12-01/beyond-automation 2026-12-01/biomed-harness 2026-12-01/claude 2026-12-01/cytocoscientist 2026-12-01/gemini 2026-12-01/gemini-4-carbon 2026-12-01/hope 2026-12-01/item-221 2026-12-01/loom 2026-12-01/playcompass 2026-12-01/praxist-ra 2026-12-02/egbo 2026-12-02/flex 2026-12-02/item-60 2026-12-02/muse-charm -->
 <!-- research-experience:end -->
 
 ## 相关工作

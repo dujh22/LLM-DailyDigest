@@ -44,6 +44,7 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **可验证环境闭环**：扩展训练任务前，先保证环境可执行，并用反事实实例或执行证据验证语义、自动修复缺陷；否则规模只会放大奖励巧合与噪声。
+   - [SLAI T-Rex-V2：求解器闭环式运筹后训练](../../updates/2026-12-02/#slai-t-rex-v2) · 2026-12-02
    - [StateForge：状态变化监督合成长程数据](../../updates/2026-12-01/#stateforge) · 2026-12-01
    - [Signed RL Environments：签名轨迹保障奖励完整性](../../updates/2026-12-01/#signed-rl-environments) · 2026-12-01
    - [EnvOpt：闭环环境优化](../../updates/2026-12-01/#envopt) · 2026-12-01
@@ -105,7 +106,8 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
    - [SWE-Trail：历史引导的编码智能体轨迹收集](../../updates/2026-11-04/#swe-trail) · 2026-11-04
    - [GUI 智能体的高效自适应训练：学习位置与 rollout 范围联合优化](../../updates/2026-10-30/#gui-rollout) · 2026-10-30
    - [ConCal：通过续程共享校准长程智能体动作价值](../../updates/2026-10-29/#concal) · 2026-10-29
-5. **长程信用细化**：终局奖励应借内部状态、执行反馈、可信里程碑或责任模块下沉到关键动作，并将进展与合规分开归因；全局失败时，从同一持久状态反事实续跑备选动作，或用后缀兼容性校准。
+5. **长程信用细化**：终局奖励应借执行反馈、可信里程碑或责任模块下沉到关键动作，分开归因进展与合规；失败时反事实续跑或校准后缀兼容性，安全目标按尾部风险聚合。
+   - [TAP：尾部风险感知后训练](../../updates/2026-12-02/#tap) · 2026-12-02
    - [SuffiCE：后缀兼容性稠密监督](../../updates/2026-12-01/#suffice) · 2026-12-01
    - [ProCAP：多维行为信用分配](../../updates/2026-12-01/#procap) · 2026-12-01
    - [MiRA：子目标里程碑奖励](../../updates/2026-12-01/#mira) · 2026-12-01
@@ -155,7 +157,8 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
    - [ORSD：动态过程准则驱动的特权词元级信用分配](../../updates/2026-11-06/#orsd) · 2026-11-06
    - [Self-Evolving Rubrics：自进化准则驱动强化学习](../../updates/2026-11-02/#self-evolving-rubrics) · 2026-11-02
    - [RACE：策略与评分准则的奖励自适应协同演化](../../updates/2026-10-30/#race) · 2026-10-30
-7. **分工通信共演**：多智能体训练可用客观共享结果与时限让分工、通信和评审自主涌现；零数据可让异构角色共演，但长期互审须奖励验证证据，防止结果奖励诱发合谋。
+7. **分工通信共演**：多智能体训练可用共享结果与时限让分工、通信和评审自主涌现；零数据对抗可让异构角色联赛共演，但须联合对手覆盖、外部鲁棒性与内部排名，防止合谋。
+   - [Alpha-Kitten：联赛自博弈破解隐信息牌局](../../updates/2026-12-02/#alpha-kitten) · 2026-12-02
    - [PROVE：证据驱动的协议强化](../../updates/2026-11-26/#prove) · 2026-11-26
    - [多玩家社交游戏：可验证社会智能训练](../../updates/2026-11-25/#item-63) · 2026-11-25
    - [Avalon-M1：集体奖励组织训练](../../updates/2026-11-25/#avalon-m1) · 2026-11-25
@@ -264,7 +267,7 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
     - [NorthCUA：以规模化经验加速计算机操作智能体](../../updates/2026-11-04/#northcua) · 2026-11-04
     - [CUA-Master：开放世界双循环递归改进计算机使用智能体](../../updates/2026-11-04/#cua-master) · 2026-11-04
     - [百度搜索通过在线反馈闭环实现递归自我进化](../../updates/2026-11-01/#item-1) · 2026-11-01
-<!-- experience-seen: 2026-11-24/adapt 2026-11-24/agrimanager 2026-11-24/duopra 2026-11-24/stride 2026-11-24/tool-to-self 2026-11-25/avalon-m1 2026-11-25/cgsi 2026-11-25/co-graft 2026-11-25/e2l 2026-11-25/epro 2026-11-25/fgl 2026-11-25/habitats 2026-11-25/harness-rehearsal 2026-11-25/item-20 2026-11-25/item-63 2026-11-25/jko-grpo-wasserstein 2026-11-25/mspo 2026-11-25/online-environment-repair 2026-11-25/refocus 2026-11-25/rlvb 2026-11-25/swe-gym-verified 2026-11-25/vade 2026-11-26/care-opd 2026-11-26/cf-reward 2026-11-26/cot-proxy 2026-11-26/feast 2026-11-26/maco-rl 2026-11-26/prior 2026-11-26/prove 2026-11-26/splice 2026-11-26/sports-agent 2026-11-26/u-statistics-powered-llm-reasoning 2026-11-26/vsft 2026-11-28/autorl 2026-11-28/dfpo 2026-11-28/gremlin 2026-11-28/ooas 2026-11-30/item-31 2026-11-30/oear 2026-11-30/repair-witnesses 2026-11-30/sre 2026-12-01/agenticrl-bench 2026-12-01/asft 2026-12-01/atpo 2026-12-01/behaviorpilot 2026-12-01/cot-factory 2026-12-01/envopt 2026-12-01/epga 2026-12-01/fact 2026-12-01/frontiersd 2026-12-01/g-skill 2026-12-01/h-search 2026-12-01/item-175 2026-12-01/item-214 2026-12-01/item-72 2026-12-01/lookaheadopd 2026-12-01/memrsi 2026-12-01/mira 2026-12-01/no-reset 2026-12-01/origent 2026-12-01/procap 2026-12-01/rfpo 2026-12-01/sampler-replay 2026-12-01/seed-evolve-x 2026-12-01/signed-rl-environments 2026-12-01/sleep-time-training 2026-12-01/stateforge 2026-12-01/suffice 2026-12-01/teachrsi 2026-12-01/tensororbit 2026-12-01/venture -->
+<!-- experience-seen: 2026-11-25/avalon-m1 2026-11-25/cgsi 2026-11-25/co-graft 2026-11-25/e2l 2026-11-25/epro 2026-11-25/fgl 2026-11-25/habitats 2026-11-25/harness-rehearsal 2026-11-25/item-20 2026-11-25/item-63 2026-11-25/jko-grpo-wasserstein 2026-11-25/mspo 2026-11-25/online-environment-repair 2026-11-25/refocus 2026-11-25/rlvb 2026-11-25/swe-gym-verified 2026-11-25/vade 2026-11-26/care-opd 2026-11-26/cf-reward 2026-11-26/cot-proxy 2026-11-26/feast 2026-11-26/maco-rl 2026-11-26/prior 2026-11-26/prove 2026-11-26/splice 2026-11-26/sports-agent 2026-11-26/u-statistics-powered-llm-reasoning 2026-11-26/vsft 2026-11-28/autorl 2026-11-28/dfpo 2026-11-28/gremlin 2026-11-28/ooas 2026-11-30/item-31 2026-11-30/oear 2026-11-30/repair-witnesses 2026-11-30/sre 2026-12-01/agenticrl-bench 2026-12-01/asft 2026-12-01/atpo 2026-12-01/behaviorpilot 2026-12-01/cot-factory 2026-12-01/envopt 2026-12-01/epga 2026-12-01/fact 2026-12-01/frontiersd 2026-12-01/g-skill 2026-12-01/h-search 2026-12-01/item-175 2026-12-01/item-214 2026-12-01/item-72 2026-12-01/lookaheadopd 2026-12-01/memrsi 2026-12-01/mira 2026-12-01/no-reset 2026-12-01/origent 2026-12-01/procap 2026-12-01/rfpo 2026-12-01/sampler-replay 2026-12-01/seed-evolve-x 2026-12-01/signed-rl-environments 2026-12-01/sleep-time-training 2026-12-01/stateforge 2026-12-01/suffice 2026-12-01/teachrsi 2026-12-01/tensororbit 2026-12-01/venture 2026-12-02/alpha-kitten 2026-12-02/slai-t-rex-v2 2026-12-02/tap -->
 <!-- research-experience:end -->
 
 ## 相关工作

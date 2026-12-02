@@ -115,6 +115,7 @@ toc = true
    - [Decision 与 System One 模型的风湿病学准确率和校准评测](../../updates/2026-10-30/#decision-system-one) · 2026-10-30
    - [决策模型作为幻觉检测评判器](../../updates/2026-10-29/#item-65) · 2026-10-29
 5. **按需快慢路由**：路由前先审计候选互补性、宿主能力、工作流结构和按题上限；再按续推净收益与成本更新边界，自适应调参须用随时有效检验。
+   - [EpiArb：层级残差级联路由](../../updates/2026-12-02/#epiarb) · 2026-12-02
    - [Jev：选择性高层决策委托](../../updates/2026-12-01/#jev) · 2026-12-01
    - [ACTIS：统计保证的自适应级联调优](../../updates/2026-12-01/#actis) · 2026-12-01
    - [RAP：可路由性前置审计](../../updates/2026-11-28/#rap) · 2026-11-28
@@ -219,6 +220,7 @@ toc = true
     - [MMDM：大规模多任务决策能力评测基准](../../updates/2026-11-12/#mmdm) · 2026-11-12
     - [TandemBench：多智能体协作决策模型评测基准](../../updates/2026-11-06/#tandembench) · 2026-11-06
 14. **自适应计算深度**：计算深度应按续推净收益分配；可用浅层信号先淘汰易分候选，仅对难例深算，并联合核算校准、成本和尾延迟。
+    - [Tractus：温控双模决策](../../updates/2026-12-02/#tractus) · 2026-12-02
     - [REE-BoN：逐层检索重排评分](../../updates/2026-12-01/#ree-bon) · 2026-12-01
     - [层级执行控制：中间状态驱动计算分配](../../updates/2026-11-25/#item-128) · 2026-11-25
     - [FLCVA：全账本反事实推理审计](../../updates/2026-11-19/#flcva) · 2026-11-19
@@ -228,7 +230,7 @@ toc = true
     - [RELOAD：通过层循环扩展类型化决策模型推理](../../updates/2026-11-08/#reload) · 2026-11-08
 15. **日志反馈校准**：只有已选动作反馈时，应采用适合日志化Bandit的评分规则训练决策头，避免把未观测候选当负例，并同步监控校准与选择性风险。
     - [基于日志化 Bandit 反馈学习校准决策头](../../updates/2026-11-13/#bandit) · 2026-11-13
-<!-- experience-seen: 2026-11-24/adapt 2026-11-24/molrejev 2026-11-24/omnidecisionbench 2026-11-25/antares-smaug 2026-11-25/catway 2026-11-25/deciform 2026-11-25/decision-models 2026-11-25/dknown-jev-2 2026-11-25/eeg-jev 2026-11-25/eegjev 2026-11-25/geodecisions 2026-11-25/item-128 2026-11-25/jev-2 2026-11-25/jevagentharness-jev 2026-11-25/jevbench 2026-11-25/needwise 2026-11-25/prefill1 2026-11-25/s1arena-mm 2026-11-25/tree-attention 2026-11-25/voyag 2026-11-26/lost-in-translation 2026-11-26/procedure-memory 2026-11-28/adaptrouter 2026-11-28/pixelone 2026-11-28/rap 2026-11-28/soars 2026-11-30/blade 2026-11-30/decision-models 2026-11-30/gleipnir 2026-11-30/memjev 2026-12-01/actis 2026-12-01/bartleby-1-2 2026-12-01/biarbiter 2026-12-01/clone-invariant-choice-heads 2026-12-01/delegate-or-pay 2026-12-01/item-65 2026-12-01/item-94 2026-12-01/jev 2026-12-01/jev-2 2026-12-01/jev-gr-id 2026-12-01/jevidence 2026-12-01/lightdecision-1 2026-12-01/nlp 2026-12-01/osler 2026-12-01/ree-bon 2026-12-01/system-one 2026-12-01/vlm -->
+<!-- experience-seen: 2026-11-25/antares-smaug 2026-11-25/catway 2026-11-25/deciform 2026-11-25/decision-models 2026-11-25/dknown-jev-2 2026-11-25/eeg-jev 2026-11-25/eegjev 2026-11-25/geodecisions 2026-11-25/item-128 2026-11-25/jev-2 2026-11-25/jevagentharness-jev 2026-11-25/jevbench 2026-11-25/needwise 2026-11-25/prefill1 2026-11-25/s1arena-mm 2026-11-25/tree-attention 2026-11-25/voyag 2026-11-26/lost-in-translation 2026-11-26/procedure-memory 2026-11-28/adaptrouter 2026-11-28/pixelone 2026-11-28/rap 2026-11-28/soars 2026-11-30/blade 2026-11-30/decision-models 2026-11-30/gleipnir 2026-11-30/memjev 2026-12-01/actis 2026-12-01/bartleby-1-2 2026-12-01/biarbiter 2026-12-01/clone-invariant-choice-heads 2026-12-01/delegate-or-pay 2026-12-01/item-65 2026-12-01/item-94 2026-12-01/jev 2026-12-01/jev-2 2026-12-01/jev-gr-id 2026-12-01/jevidence 2026-12-01/lightdecision-1 2026-12-01/nlp 2026-12-01/osler 2026-12-01/ree-bon 2026-12-01/system-one 2026-12-01/vlm 2026-12-02/epiarb 2026-12-02/tractus -->
 <!-- research-experience:end -->
 
 ## 相关工作

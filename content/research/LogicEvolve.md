@@ -65,7 +65,8 @@ toc = true
    - [Verifiable Logic：神经符号临床推理审计](../../updates/2026-11-20/#verifiable-logic) · 2026-11-20
    - [后训练如何影响语言模型的显式算法推理](../../updates/2026-11-12/#item-80) · 2026-11-12
    - [Chain of Faith：策略内部奖励增强推理依赖](../../updates/2026-11-06/#chain-of-faith) · 2026-11-06
-4. **组合外推评测**：思维链外推依赖复用可靠的原子状态转移；评测应分别改变规则组合、语境与推理深度，并精确监督中间状态。
+4. **组合外推评测**：思维链外推依赖复用可靠的原子状态转移；评测应分别改变规则组合、推理深度及逻辑等价表述，并监督中间状态与跨表述一致性。
+   - [Logical Equivariance：等价表述一致性训练](../../updates/2026-12-02/#logical-equivariance) · 2026-12-02
    - [ORION：精确规范状态监督](../../updates/2026-11-23/#orion) · 2026-11-23
    - [规模化 ConceptARC：评估推理模型的概念理解](../../updates/2026-11-06/#conceptarc) · 2026-11-06
    - [思维链推理的分布外泛化机制](../../updates/2026-11-05/#item-35) · 2026-11-05
@@ -129,7 +130,7 @@ toc = true
     - [LEAP：Lean可验证机器人控制](../../updates/2026-12-01/#leap-lean) · 2026-12-01
 15. **符号化逻辑评测**：开放式推理回答不宜仅按文本相似度评分；先规范化为一阶逻辑图，再比较结构与蕴含，才能识别逻辑不等价和结构性错误。
     - [FOLBench：一阶逻辑图语义评测](../../updates/2026-12-01/#folbench) · 2026-12-01
-<!-- experience-seen: 2026-11-24/item-67 2026-11-24/lean 2026-11-24/vp-vnp 2026-11-25/9-4 2026-11-25/vp-vnp-ai-lean 2026-11-26/fol-proof 2026-11-26/merlin-bench 2026-11-26/openai-math-ai 2026-11-28/verilogic 2026-11-29/item-3 2026-11-30/axiomprover 2026-11-30/item-12 2026-11-30/lean 2026-11-30/left-to-solve 2026-11-30/logicevolve 2026-11-30/vp-vnp 2026-12-01/axiom-erh 2026-12-01/claude 2026-12-01/folbench 2026-12-01/formalgen 2026-12-01/leap-lean 2026-12-01/par-for-the-proof -->
+<!-- experience-seen: 2026-11-25/9-4 2026-11-25/vp-vnp-ai-lean 2026-11-26/fol-proof 2026-11-26/merlin-bench 2026-11-26/openai-math-ai 2026-11-28/verilogic 2026-11-29/item-3 2026-11-30/axiomprover 2026-11-30/item-12 2026-11-30/lean 2026-11-30/left-to-solve 2026-11-30/logicevolve 2026-11-30/vp-vnp 2026-12-01/axiom-erh 2026-12-01/claude 2026-12-01/folbench 2026-12-01/formalgen 2026-12-01/leap-lean 2026-12-01/par-for-the-proof 2026-12-02/logical-equivariance -->
 <!-- research-experience:end -->
 
 ## 相关工作

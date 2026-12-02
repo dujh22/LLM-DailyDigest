@@ -64,6 +64,7 @@ toc = true
    - [AutoRefine：基于工作流结果自动校准代码评判器](../../updates/2026-11-12/#autorefine) · 2026-11-12
    - [PromptOps：LLM 评判系统的迭代提示优化](../../updates/2026-11-06/#promptops-llm) · 2026-11-06
 6. **量规化优化接口**：将目标拆成任务量规或专用误差信号，比单一总分更易定位修改；评测昂贵时可用世界模型预筛编辑。
+   - [TableLoop：量表演化式多模态表格化](../../updates/2026-12-02/#tableloop) · 2026-12-02
    - [教育AI提示精炼：情感认知双反馈](../../updates/2026-11-24/#item-47) · 2026-11-24
    - [LegalEvolver：量规引导自进化的法律判决预测智能体](../../updates/2026-11-05/#legalevolver) · 2026-11-05
    - [RubricWorld：世界模型引导的 LLM 评分规约优化](../../updates/2026-11-03/#rubricworld-llm) · 2026-11-03
@@ -92,7 +93,7 @@ toc = true
     - [SEPO：演化系统提示集成](../../updates/2026-11-26/#sepo) · 2026-11-26
 15. **证据闭环优化**：优先让优化器围绕错误证据完成评估、反思、改写与复验；评测预算有限时，这比堆叠专用搜索机制更省调用。
     - [ReAPO：ReAct式提示优化](../../updates/2026-11-30/#reapo-react) · 2026-11-30
-<!-- experience-seen: 2026-11-24/item-47 2026-11-25/cspd 2026-11-25/lce 2026-11-25/notary 2026-11-26/item-39 2026-11-26/metaforge 2026-11-26/precept 2026-11-26/sepo 2026-11-26/vsft 2026-11-30/prompt-optimization 2026-11-30/reapo-react 2026-12-01/fantasyevo 2026-12-01/item-94 2026-12-01/tame -->
+<!-- experience-seen: 2026-11-25/cspd 2026-11-25/lce 2026-11-25/notary 2026-11-26/item-39 2026-11-26/metaforge 2026-11-26/precept 2026-11-26/sepo 2026-11-26/vsft 2026-11-30/prompt-optimization 2026-11-30/reapo-react 2026-12-01/fantasyevo 2026-12-01/item-94 2026-12-01/tame 2026-12-02/tableloop -->
 <!-- research-experience:end -->
 
 ## 相关工作

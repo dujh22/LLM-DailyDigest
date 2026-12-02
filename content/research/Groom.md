@@ -51,6 +51,7 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **终局成功不等于有效**：成功率会掩盖中间失效、冗余动作和偶然恢复；应联合评估终态、步骤合法性与轨迹质量，并检验过程分数相对结果、成本和行为统计的增量信息。
+   - [Redundant Checks Before Action：无关对话抑制冗余检查](../../updates/2026-12-02/#redundant-checks-before-action) · 2026-12-02
    - [TAE-Bench：证据图驱动的工具效率评测](../../updates/2026-12-01/#tae-bench) · 2026-12-01
    - [Lookout：具身智能体感知审计](../../updates/2026-12-01/#lookout) · 2026-12-01
    - [失败成本：错误历史的持续代价](../../updates/2026-12-01/#item-214) · 2026-12-01
@@ -165,7 +166,7 @@ toc = true
     - [Transport-Safe Evaluation：轨迹感知的随时有效审计](../../updates/2026-11-25/#transport-safe-evaluation) · 2026-11-25
     - [Verification Transport：抽象边界验证迁移](../../updates/2026-11-16/#verification-transport) · 2026-11-16
     - [EnvOS：动态环境下计算机使用智能体的审计与证据评估](../../updates/2026-10-30/#envos) · 2026-10-30
-<!-- experience-seen: 2026-11-24/item-67 2026-11-25/item-108 2026-11-25/item-133 2026-11-25/jevagentharness-jev 2026-11-25/transport-safe-evaluation 2026-11-26/recordroute 2026-11-30/swap 2026-12-01/flashevolve 2026-12-01/harness 2026-12-01/item-214 2026-12-01/jev 2026-12-01/lookout 2026-12-01/model-or-scaffold 2026-12-01/multiverse 2026-12-01/omokage-gpu 2026-12-01/openjiuwen 2026-12-01/sirca 2026-12-01/tae-bench -->
+<!-- experience-seen: 2026-11-25/item-108 2026-11-25/item-133 2026-11-25/jevagentharness-jev 2026-11-25/transport-safe-evaluation 2026-11-26/recordroute 2026-11-30/swap 2026-12-01/flashevolve 2026-12-01/harness 2026-12-01/item-214 2026-12-01/jev 2026-12-01/lookout 2026-12-01/model-or-scaffold 2026-12-01/multiverse 2026-12-01/omokage-gpu 2026-12-01/openjiuwen 2026-12-01/sirca 2026-12-01/tae-bench 2026-12-02/redundant-checks-before-action -->
 <!-- research-experience:end -->
 
 ## 相关工作

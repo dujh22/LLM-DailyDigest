@@ -46,7 +46,8 @@ AI 辅助的人类进化（AI-augmented human evolution）关注"人这一侧"�
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **隐性建议效应**：AI建议可显著改变专家判断，而用户常低估这种影响；高风险协作应记录建议暴露，并用真实结果校准信任。
    - [Anthropic实验：AI建议显著影响专家决策与自我归因](../../updates/2026-10-29/#anthropic-ai) · 2026-10-29
-2. **证据重叠约束**：选择AI决策支持不能只看单体准确率；人机依据高度重叠时互补增益有限，应按情境测量证据相关性与适当性。
+2. **行动边界互补**：选择AI决策支持不能只看单体准确率或预测增益；应同时测人机证据相关性，以及人类信号能否跨越奖励诱导的最优行动边界。
+   - [Boundary Regret：衡量人类决策增益](../../updates/2026-12-02/#boundary-regret) · 2026-12-02
    - [无真实标签条件下的人机互补性评估](../../updates/2026-11-12/#item-147) · 2026-11-12
    - [相关性忽视与信任下的 AI 辅助分类](../../updates/2026-11-06/#item-40) · 2026-11-06
 3. **结果门控介入**：人类介入应按预期下游收益和跨任务校准能力分配，不能用资历、活跃度或单次自信替代。
@@ -57,7 +58,8 @@ AI 辅助的人类进化（AI-augmented human evolution）关注"人这一侧"�
    - [Beyond Automation：人机协同渗透测试](../../updates/2026-12-01/#beyond-automation) · 2026-12-01
    - [人机任务分配：绩效与体验协同权衡](../../updates/2026-11-25/#item-83) · 2026-11-25
    - [RealCLI：统一评估 CLI 智能体的人机协作](../../updates/2026-10-30/#realcli-cli) · 2026-10-30
-5. **主动生成脚手架**：学习和初级工作中应先让人提出假设、草案与验收标准，再由AI补充；阶段奖励和协商权可减少一次性代答造成的技能流失。
+5. **主动生成脚手架**：学习和初级工作中应先让人提出假设、草案与验收标准，再由AI补充；用阶段奖励和协商权抑制代答，并以脱离AI后的重构、辨错和解释检验技能保持。
+   - [Vibe-Check：AI编程认知卸载量化](../../updates/2026-12-02/#vibe-check-ai) · 2026-12-02
    - [ChatWise：学习者能动性协商](../../updates/2026-11-25/#chatwise) · 2026-11-25
    - [结果重于学习？学生使用 AI 编程助手编写单元测试的证据](../../updates/2026-11-13/#item-40) · 2026-11-13
    - [AI 辅助工作中的技能学习激励与人力发展](../../updates/2026-11-05/#item-37) · 2026-11-05
@@ -92,7 +94,7 @@ AI 辅助的人类进化（AI-augmented human evolution）关注"人这一侧"�
     - [黎曼猜想形式化证明：多内核交叉验真](../../updates/2026-11-23/#item-7) · 2026-11-23
 15. **双目标任务分配**：人机分工要同时优化任务绩效与人的工作体验，显式建模对厌恶任务的规避，并随风险和决策主体调整权重。
     - [人机任务分配：绩效与体验协同权衡](../../updates/2026-11-25/#item-83) · 2026-11-25
-<!-- experience-seen: 2026-11-24/superintelligence-is-arriving-ai 2026-11-25/ai-assisted-programming 2026-11-25/calm-agent 2026-11-25/chatwise 2026-11-25/item-83 2026-11-26/ai-assisted-programming-and-labor-demand 2026-11-26/anthropic-ai 2026-11-26/item-44 2026-11-29/item-3 2026-12-01/beyond-automation 2026-12-01/item-221 2026-12-01/item-4 2026-12-01/praxist-ra 2026-12-01/quantifying-human-ai-synergy -->
+<!-- experience-seen: 2026-11-25/ai-assisted-programming 2026-11-25/calm-agent 2026-11-25/chatwise 2026-11-25/item-83 2026-11-26/ai-assisted-programming-and-labor-demand 2026-11-26/anthropic-ai 2026-11-26/item-44 2026-11-29/item-3 2026-12-01/beyond-automation 2026-12-01/item-221 2026-12-01/item-4 2026-12-01/praxist-ra 2026-12-01/quantifying-human-ai-synergy 2026-12-02/boundary-regret 2026-12-02/vibe-check-ai -->
 <!-- research-experience:end -->
 
 ## 相关工作

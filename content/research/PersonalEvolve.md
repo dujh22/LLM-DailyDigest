@@ -110,7 +110,8 @@ toc = true
     - [AI Twin：学习式社交评价](../../updates/2026-11-24/#ai-twin) · 2026-11-24
     - [个性化评测中的错误用户对照混淆](../../updates/2026-11-12/#item-187) · 2026-11-12
     - [ProcessPrefBench：个体过程偏好的跨任务迁移评测](../../updates/2026-11-05/#processprefbench) · 2026-11-05
-11. **轻量适配优先**：单用户数据少时先用随任务状态动态注入的偏好、规则、技能或脚手架；流式参数更新可由紧凑状态生成，但仅在预注册曲线稳定胜过简单基线后采用。
+11. **轻量适配优先**：单用户数据少时先用随任务状态动态注入的偏好、规则、技能或脚手架；确需流式改参时，须验证胜过简单基线，并比较分散稀疏原权重以降低遗忘。
+    - [LiT：随机权重坐标训练](../../updates/2026-12-02/#lit) · 2026-12-02
     - [AutoPersona：持续个性化注入](../../updates/2026-12-01/#autopersona) · 2026-12-01
     - [WASP：流式权重个性化](../../updates/2026-11-25/#wasp) · 2026-11-25
     - [HyperHarness：历史驱动的个性化脚手架生成](../../updates/2026-11-24/#hyperharness) · 2026-11-24
@@ -131,7 +132,7 @@ toc = true
     - [EpiCoach：面向个体生理建模的智能体贝叶斯实验设计](../../updates/2026-10-30/#epicoach) · 2026-10-30
 15. **托管导向指标**：Personal Agent应以事务托管量、完成率、长期托管留存和人工接管率衡量进化收益，而非使用时长或活跃度。
     - [Personal Agent 的北极星指标：从活跃度转向事务托管](../../updates/2026-11-13/#personal-agent) · 2026-11-13
-<!-- experience-seen: 2026-11-24/ai-twin 2026-11-24/hyperharness 2026-11-25/wasp 2026-11-26/p-fedskill 2026-11-26/procedure-memory 2026-11-28/contextfact 2026-11-28/merit 2026-11-30/oear 2026-12-01/autopersona 2026-12-01/btn 2026-12-01/gistpilot 2026-12-01/jarvis-bench 2026-12-01/memrsi 2026-12-01/mindmem 2026-12-01/prism 2026-12-01/situated-memory 2026-12-01/sleep-time-training 2026-12-01/vernier -->
+<!-- experience-seen: 2026-11-25/wasp 2026-11-26/p-fedskill 2026-11-26/procedure-memory 2026-11-28/contextfact 2026-11-28/merit 2026-11-30/oear 2026-12-01/autopersona 2026-12-01/btn 2026-12-01/gistpilot 2026-12-01/jarvis-bench 2026-12-01/memrsi 2026-12-01/mindmem 2026-12-01/prism 2026-12-01/situated-memory 2026-12-01/sleep-time-training 2026-12-01/vernier 2026-12-02/lit -->
 <!-- research-experience:end -->
 
 ## 相关工作
