@@ -74,7 +74,8 @@ toc = true
    - [OpenAI 发布 GPT-6.1 Terra：电脑操作能力比肩 Astra，成本降至十分之一](../../updates/2026-10-29/#openai-gpt-6-1-terra-astra) · 2026-10-29
 4. **工具感知调度**：智能体服务不能只按解码负载调度；联合考虑工具就绪、缓存收益和词元占用，才能降低端到端延迟。
    - [TAO：面向 LLM 智能体服务的工具感知联合调度](../../updates/2026-10-30/#tao-llm) · 2026-10-30
-5. **持续状态建模**：长期或主动助手需持续维护用户意图、关系与情境状态，并随交互更新；单轮提示难以处理目标演变。
+5. **持续状态建模**：长期或主动助手需持续维护用户意图、任务进展与情境状态，并显式决定等待、回应或更新时机；单轮提示难以处理连续交互。
+   - [LiveCue：免训练主动流媒体交互](../../updates/2026-12-02/#livecue) · 2026-12-02
    - [Needwise：免生成需求级决策](../../updates/2026-11-25/#needwise) · 2026-11-25
    - [从自主智能体到认知共生体：迈向 AI 增强人类智能](../../updates/2026-11-06/#item-147) · 2026-11-06
    - [Pandora：模拟心理治疗来访者的个性化表达](../../updates/2026-11-05/#pandora) · 2026-11-05
@@ -165,7 +166,7 @@ toc = true
     - [Grok Bot：约束验证驱动开发](../../updates/2026-11-23/#grok-bot) · 2026-11-23
     - [编程基准高分不等于实际产出](../../updates/2026-11-19/#item-49) · 2026-11-19
     - [GPT-6.2 Astra：基准满分却实务失灵](../../updates/2026-11-18/#gpt-6-2-astra) · 2026-11-18
-<!-- experience-seen: 2026-11-24/agrimanager 2026-11-24/autopilot 2026-11-24/finevo 2026-11-24/grok-bot 2026-11-24/item-4 2026-11-24/item-47 2026-11-24/semantic-pid-rsi-pid 2026-11-25/3agamefactory-motion 2026-11-25/embo-harness 2026-11-25/fin-rsi 2026-11-25/gpt-6 2026-11-25/lumimax 2026-11-25/needwise 2026-11-25/voyag 2026-11-25/wemm-ecom 2026-11-26/acap 2026-11-26/agnes-harness 2026-11-26/anthropic-ai 2026-11-26/antom 2026-11-26/dots 2026-11-26/lingsante-medguard 2026-11-26/partagent 2026-11-26/pax 2026-11-26/powerfix 2026-11-27/pixelmatte 2026-11-27/vibevideoagent 2026-11-28/item-13 2026-11-30/minimax 2026-12-01/agent 2026-12-01/eponax -->
+<!-- experience-seen: 2026-11-25/3agamefactory-motion 2026-11-25/embo-harness 2026-11-25/fin-rsi 2026-11-25/gpt-6 2026-11-25/lumimax 2026-11-25/needwise 2026-11-25/voyag 2026-11-25/wemm-ecom 2026-11-26/acap 2026-11-26/agnes-harness 2026-11-26/anthropic-ai 2026-11-26/antom 2026-11-26/dots 2026-11-26/lingsante-medguard 2026-11-26/partagent 2026-11-26/pax 2026-11-26/powerfix 2026-11-27/pixelmatte 2026-11-27/vibevideoagent 2026-11-28/item-13 2026-11-30/minimax 2026-12-01/agent 2026-12-01/eponax 2026-12-02/livecue -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -80,7 +80,9 @@ toc = true
 14. **验证驱动沉淀**：经验写入或策略内化前应经环境与证据验证；失败轨迹可转为局部修复信号，新证据也应能追溯改写既有研究状态。
     - [Sleep-Time Training：睡眠期经验内化](../../updates/2026-12-01/#sleep-time-training) · 2026-12-01
     - [CytoCoScientist：任务内递归自我改进](../../updates/2026-12-01/#cytocoscientist) · 2026-12-01
-<!-- experience-seen: 2026-11-24/grok-bot 2026-11-24/hoh 2026-11-24/skill-state 2026-11-25/calm-agent 2026-11-25/wactorz 2026-11-26/evolink-bench 2026-11-28/autorl 2026-11-30/2026-ai-rsi 2026-11-30/ai-rsi 2026-12-01/bots 2026-12-01/cytocoscientist 2026-12-01/mcp 2026-12-01/no-reset 2026-12-01/sleep-time-training -->
+15. **流式条件评测**：持续监控 Agent 应在因果流中评测用户条件识别与告警时机；静态场景理解不能证明其可可靠触发。
+    - [DriveStreamBench：用户条件驾驶流告警评测](../../updates/2026-12-02/#drivestreambench) · 2026-12-02
+<!-- experience-seen: 2026-11-25/calm-agent 2026-11-25/wactorz 2026-11-26/evolink-bench 2026-11-28/autorl 2026-11-30/2026-ai-rsi 2026-11-30/ai-rsi 2026-12-01/bots 2026-12-01/cytocoscientist 2026-12-01/mcp 2026-12-01/no-reset 2026-12-01/sleep-time-training 2026-12-02/drivestreambench -->
 <!-- research-experience:end -->
 
 ## 相关工作

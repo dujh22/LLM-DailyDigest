@@ -93,6 +93,7 @@ toc = true
    - [TrawMem：面向任务角色自适应工作空间的智能体记忆](../../updates/2026-10-29/#trawmem) · 2026-10-29
    - [ETAMem：面向长期对话智能体的异构记忆解耦与对齐](../../updates/2026-10-29/#etamem) · 2026-10-29
 3. **证据溯源与验真**：长期记忆应保留来源、时态、外部执行结果及支持证书，无须保存完整血缘；修正须汇合冲突证据，证据不足时拒绝裁决。
+   - [InsightPro：可溯源领域知识压缩](../../updates/2026-12-02/#insightpro) · 2026-12-02
    - [CRT：确定性共享记忆仲裁](../../updates/2026-12-01/#crt) · 2026-12-01
    - [BECOS：溯源式会话证据记忆](../../updates/2026-12-01/#becos) · 2026-12-01
    - [证书式记忆依赖修复](../../updates/2026-11-30/#item-44) · 2026-11-30
@@ -115,6 +116,7 @@ toc = true
    - [MemSteer：从用户历史生成监督信号以优化智能体记忆](../../updates/2026-10-30/#memsteer) · 2026-10-30
    - [ProactMem：面向事件驱动 LLM 智能体的主动记忆](../../updates/2026-10-29/#proactmem-llm) · 2026-10-29
 4. **可恢复记忆压缩**：压缩应把不可变原始证据与可压缩、多分辨率索引分离并允许恢复；固定容量状态的保留与淘汰须联合当前上下文和既有记忆，且约束递归更新一致性。
+   - [Paintress：持久高斯外观记忆](../../updates/2026-12-02/#paintress) · 2026-12-02
    - [Stiefel-Tucker Memory：四维立方核快权重记忆](../../updates/2026-12-01/#stiefel-tucker-memory) · 2026-12-01
    - [MMPact：自主多模态上下文压缩](../../updates/2026-12-01/#mmpact) · 2026-12-01
    - [HeadMem：检索头压缩记忆](../../updates/2026-12-01/#headmem) · 2026-12-01
@@ -221,6 +223,7 @@ toc = true
    - [ReScopeBench：演化环境中的智能体经验生命周期评测](../../updates/2026-11-06/#rescopebench) · 2026-11-06
    - [Meta提出路由式持续学习架构Routed CL](../../updates/2026-11-03/#meta-routed-cl) · 2026-11-03
 8. **双形态记忆协同**：保真情景证据宜留在外部记忆，隐含规律可固化为随轨迹更新的潜在状态或模块化参数；调用时须仲裁冲突，并约束内化更新的迁移稳定性。
+   - [MeT：独立扩展视觉记忆](../../updates/2026-12-02/#met) · 2026-12-02
    - [TeachRSI²：师导双环视觉关系学习](../../updates/2026-12-01/#teachrsi) · 2026-12-01
    - [TIMA：测试时潜在记忆内化](../../updates/2026-11-30/#tima) · 2026-11-30
    - [TASK Memory：激活引导与知识编辑记忆](../../updates/2026-11-26/#task-memory) · 2026-11-26
@@ -319,6 +322,7 @@ toc = true
     - [SUMONE：即插即用智能体记忆摘要器](../../updates/2026-11-06/#sumone) · 2026-11-06
     - [ModelBlaster：跨模型、内核与硬件后端的学习增强优化智能体](../../updates/2026-11-06/#modelblaster) · 2026-11-06
 12. **评测链路校准**：记忆评测应固定证据并分解写入—保留—检索—使用，区分覆盖、相关、正确与合理拒答。个性化须用真实多域长轨迹测隐性偏好、主动帮助、迁移与效率。
+    - [EmbodiedExploreGym：探索交互记忆评测](../../updates/2026-12-02/#embodiedexploregym) · 2026-12-02
     - [WM-Bench：分阶段诊断工作记忆](../../updates/2026-12-01/#wm-bench) · 2026-12-01
     - [R²-MobileMemory：动静分离记忆评测](../../updates/2026-12-01/#r-mobilememory) · 2026-12-01
     - [OmniMemBench：全模态长期记忆评测](../../updates/2026-12-01/#omnimembench) · 2026-12-01
@@ -402,7 +406,7 @@ toc = true
     - [智能体需要睡眠吗？睡眠启发的记忆巩固](../../updates/2026-11-06/#item-129) · 2026-11-06
     - [Reglos：递归自我改进的自演化个人记忆智能体](../../updates/2026-11-05/#reglos) · 2026-11-05
     - [EvoGuard：缓解在线技能演化中的性能退化](../../updates/2026-11-05/#evoguard) · 2026-11-05
-<!-- experience-seen: 2026-11-24/engram 2026-11-24/evovim 2026-11-24/hoh 2026-11-24/hyperharness 2026-11-24/memanto 2026-11-24/memt-1-0-pro 2026-11-24/respacebench 2026-11-24/skill-state 2026-11-24/vaw 2026-11-25/dmc-5 2026-11-25/expguard 2026-11-25/integral-deltanet 2026-11-25/item-105 2026-11-25/item-117 2026-11-25/item-64 2026-11-25/lumimax 2026-11-25/mimpa 2026-11-25/mmmem 2026-11-25/motion-mamba-2-0 2026-11-25/mxi-memicl 2026-11-25/notary 2026-11-25/reharness 2026-11-25/robolivemem 2026-11-25/sleep 2026-11-25/spatialcraft 2026-11-25/xmind 2026-11-26/dualpm 2026-11-26/egse 2026-11-26/home 2026-11-26/item-87 2026-11-26/knowledge-base-gradient-descent 2026-11-26/leto 2026-11-26/memru 2026-11-26/metadecomp 2026-11-26/procedure-memory 2026-11-26/sag-mem 2026-11-26/sim 2026-11-26/ssa 2026-11-26/task-memory 2026-11-28/bide-mem 2026-11-28/contextfact 2026-11-28/item-23 2026-11-28/merit 2026-11-29/801 2026-11-30/2026-ai-rsi 2026-11-30/endogenous-forgetting 2026-11-30/evomoskill 2026-11-30/item-44 2026-11-30/memjev 2026-11-30/tima 2026-12-01/autopersona 2026-12-01/becos 2026-12-01/bots 2026-12-01/chiparc 2026-12-01/context-flywheel 2026-12-01/crt 2026-12-01/culstar 2026-12-01/dcm 2026-12-01/fast-weights-recurrent-transformer-kv 2026-12-01/gistpilot 2026-12-01/headmem 2026-12-01/item-132 2026-12-01/item-214 2026-12-01/item-88 2026-12-01/jarvis-bench 2026-12-01/lifecycleskillbench 2026-12-01/memrr 2026-12-01/memrsi 2026-12-01/mindmem 2026-12-01/mmpact 2026-12-01/no-reset 2026-12-01/omnimembench 2026-12-01/pgm 2026-12-01/pq-mem 2026-12-01/prism 2026-12-01/r-mobilememory 2026-12-01/recurnav 2026-12-01/reflexmem 2026-12-01/situated-memory 2026-12-01/skill-venus 2026-12-01/skillace 2026-12-01/sopivot 2026-12-01/sqe 2026-12-01/stiefel-tucker-memory 2026-12-01/suffice 2026-12-01/supernav-1-5 2026-12-01/teachrsi 2026-12-01/vernier 2026-12-01/when-less-memory-helps 2026-12-01/wm-bench 2026-12-01/wmem -->
+<!-- experience-seen: 2026-11-25/dmc-5 2026-11-25/expguard 2026-11-25/integral-deltanet 2026-11-25/item-105 2026-11-25/item-117 2026-11-25/item-64 2026-11-25/lumimax 2026-11-25/mimpa 2026-11-25/mmmem 2026-11-25/motion-mamba-2-0 2026-11-25/mxi-memicl 2026-11-25/notary 2026-11-25/reharness 2026-11-25/robolivemem 2026-11-25/sleep 2026-11-25/spatialcraft 2026-11-25/xmind 2026-11-26/dualpm 2026-11-26/egse 2026-11-26/home 2026-11-26/item-87 2026-11-26/knowledge-base-gradient-descent 2026-11-26/leto 2026-11-26/memru 2026-11-26/metadecomp 2026-11-26/procedure-memory 2026-11-26/sag-mem 2026-11-26/sim 2026-11-26/ssa 2026-11-26/task-memory 2026-11-28/bide-mem 2026-11-28/contextfact 2026-11-28/item-23 2026-11-28/merit 2026-11-29/801 2026-11-30/2026-ai-rsi 2026-11-30/endogenous-forgetting 2026-11-30/evomoskill 2026-11-30/item-44 2026-11-30/memjev 2026-11-30/tima 2026-12-01/autopersona 2026-12-01/becos 2026-12-01/bots 2026-12-01/chiparc 2026-12-01/context-flywheel 2026-12-01/crt 2026-12-01/culstar 2026-12-01/dcm 2026-12-01/fast-weights-recurrent-transformer-kv 2026-12-01/gistpilot 2026-12-01/headmem 2026-12-01/item-132 2026-12-01/item-214 2026-12-01/item-88 2026-12-01/jarvis-bench 2026-12-01/lifecycleskillbench 2026-12-01/memrr 2026-12-01/memrsi 2026-12-01/mindmem 2026-12-01/mmpact 2026-12-01/no-reset 2026-12-01/omnimembench 2026-12-01/pgm 2026-12-01/pq-mem 2026-12-01/prism 2026-12-01/r-mobilememory 2026-12-01/recurnav 2026-12-01/reflexmem 2026-12-01/situated-memory 2026-12-01/skill-venus 2026-12-01/skillace 2026-12-01/sopivot 2026-12-01/sqe 2026-12-01/stiefel-tucker-memory 2026-12-01/suffice 2026-12-01/supernav-1-5 2026-12-01/teachrsi 2026-12-01/vernier 2026-12-01/when-less-memory-helps 2026-12-01/wm-bench 2026-12-01/wmem 2026-12-02/embodiedexploregym 2026-12-02/insightpro 2026-12-02/met 2026-12-02/paintress -->
 <!-- research-experience:end -->
 
 ## 相关工作
