@@ -245,7 +245,8 @@ toc = true
     - [Zuse：面向欧洲语言的决策模型](../../updates/2026-11-05/#zuse) · 2026-11-05
     - [ReLift：将稠密三维跟踪转化为轨迹修复](../../updates/2026-11-03/#relift) · 2026-11-03
     - [FrameForge：借助视频基础模型先验统一图像生成](../../updates/2026-11-03/#frameforge) · 2026-11-03
-15. **推理预算应可调**：推理计算应与输出长度解耦并按输入调节循环深度；循环时保留未来充分状态、复用跨轮缓存，深度外推失败可先定位读出瓶颈，再选择编辑权重或再训练。
+15. **推理预算应可调**：推理计算应与输出长度解耦并按输入调节循环深度、复用跨轮缓存；循环增益须控制网络形状、优化器与额外计算后再归因，参数重访本身未必有效。
+    - [LoopTitan：解构参数重访增益](../../updates/2026-12-02/#looptitan) · 2026-12-02
     - [Altum：权重重写扩展循环深度](../../updates/2026-12-01/#altum) · 2026-12-01
     - [MoLT：KV记忆式循环复用](../../updates/2026-11-27/#molt-kv) · 2026-11-27
     - [Sleep：循环前向提升上下文适应](../../updates/2026-11-25/#sleep) · 2026-11-25
@@ -265,7 +266,7 @@ toc = true
     - [商汤开源循环架构模型 SenseNova Loop-9B-Preview](../../updates/2026-11-03/#sensenova-loop-9b-preview) · 2026-11-03
     - [LARC：统一多模态模型的连续空间潜在推理](../../updates/2026-11-03/#larc) · 2026-11-03
     - [Mistral发布万亿参数开放权重模型Large 4](../../updates/2026-10-31/#mistral-large-4) · 2026-10-31
-<!-- experience-seen: 2026-11-25/deciform 2026-11-25/eeg-jev 2026-11-25/gemini-4-neon 2026-11-25/integral-deltanet 2026-11-25/item-152 2026-11-25/item-29 2026-11-25/leannext 2026-11-25/nanoastra 2026-11-25/native-lam 2026-11-25/pmopd 2026-11-25/sleep 2026-11-25/wemm-ecom 2026-11-26/aliceai-foundation 2026-11-26/antom 2026-11-26/gemini-4-neon 2026-11-26/gpt-6-2-sol 2026-11-26/lingsante-medguard 2026-11-26/loomformer 2026-11-26/qwen-image-hd 2026-11-26/s-mind 2026-11-26/ssa 2026-11-26/swgdn 2026-11-27/docseam 2026-11-27/dylomo-dit 2026-11-27/molt-kv 2026-11-27/sage-med 2026-11-28/ars-vlm 2026-11-28/item-23 2026-11-28/motubrain-2-0 2026-11-28/pixelone 2026-11-28/stable-gated-deltanet-2 2026-11-28/yggdrasil 2026-11-29/801 2026-11-29/xing4-1-preview 2026-12-01/altum 2026-12-01/clone-invariant-choice-heads 2026-12-01/dynamic-duos 2026-12-01/fast-weights-recurrent-transformer-kv 2026-12-01/intern-med 2026-12-01/lightdecision-1 2026-12-01/mindmem 2026-12-01/olmicro 2026-12-01/osler 2026-12-01/step-5-token 2026-12-01/stepquant 2026-12-01/stiefel-tucker-memory 2026-12-01/youtu-vl-2-0 2026-12-02/infix-v1 2026-12-02/met 2026-12-02/mundo 2026-12-02/semantic-forcing 2026-12-02/step-5-token 2026-12-02/universal-scaling-law -->
+<!-- experience-seen: 2026-11-25/deciform 2026-11-25/eeg-jev 2026-11-25/gemini-4-neon 2026-11-25/integral-deltanet 2026-11-25/item-152 2026-11-25/item-29 2026-11-25/leannext 2026-11-25/nanoastra 2026-11-25/native-lam 2026-11-25/pmopd 2026-11-25/sleep 2026-11-25/wemm-ecom 2026-11-26/aliceai-foundation 2026-11-26/antom 2026-11-26/gemini-4-neon 2026-11-26/gpt-6-2-sol 2026-11-26/lingsante-medguard 2026-11-26/loomformer 2026-11-26/qwen-image-hd 2026-11-26/s-mind 2026-11-26/ssa 2026-11-26/swgdn 2026-11-27/docseam 2026-11-27/dylomo-dit 2026-11-27/molt-kv 2026-11-27/sage-med 2026-11-28/ars-vlm 2026-11-28/item-23 2026-11-28/motubrain-2-0 2026-11-28/pixelone 2026-11-28/stable-gated-deltanet-2 2026-11-28/yggdrasil 2026-11-29/801 2026-11-29/xing4-1-preview 2026-12-01/altum 2026-12-01/clone-invariant-choice-heads 2026-12-01/dynamic-duos 2026-12-01/fast-weights-recurrent-transformer-kv 2026-12-01/intern-med 2026-12-01/lightdecision-1 2026-12-01/mindmem 2026-12-01/olmicro 2026-12-01/osler 2026-12-01/step-5-token 2026-12-01/stepquant 2026-12-01/stiefel-tucker-memory 2026-12-01/youtu-vl-2-0 2026-12-02/infix-v1 2026-12-02/looptitan 2026-12-02/met 2026-12-02/mundo 2026-12-02/semantic-forcing 2026-12-02/step-5-token 2026-12-02/universal-scaling-law -->
 <!-- research-experience:end -->
 
 ## 相关工作
