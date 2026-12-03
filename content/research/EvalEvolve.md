@@ -114,9 +114,10 @@ toc = true
    - [VeriCUA：以智能体探索验证计算机操作智能体](../../updates/2026-10-30/#vericua) · 2026-10-30
    - [OpenAI 邀外部专家与 Lean 核查 AI 科学证明](../../updates/2026-10-29/#openai-lean-ai) · 2026-10-29
    - [LiveSearch：以可执行验证代码构建金融搜索智能体实时评测基准](../../updates/2026-10-29/#livesearch) · 2026-10-29
-3. **全过程证据审计**：智能体评测须以只追加账本保存状态、权限、环境和版本，不能只看终局或把 CoT 当证据；还应量化失败记录的后续污染。归因时定位最早关键错误，用局部证据或结果边际贡献诊断。
+3. **全过程证据审计**：智能体评测须以只追加账本保存状态、来源、权限和版本，由运行时执行权限边界；不能只看终局或把CoT当证据。归因应定位最早关键错误，并量化错误历史污染与再授权成本。
    - [智能体技能摄取与转化审计](../../updates/2026-12-03/#item-47) · 2026-12-03
    - [BaC-77：信息效率式博弈评测](../../updates/2026-12-03/#bac-77) · 2026-12-03
+   - [Ask, Forget, Repair：溯源门控防记忆投毒](../../updates/2026-12-03/#ask-forget-repair) · 2026-12-03
    - [Redundant Checks Before Action：无关对话抑制冗余检查](../../updates/2026-12-02/#redundant-checks-before-action) · 2026-12-02
    - [SPRM：合作博弈式过程奖励归因](../../updates/2026-12-01/#sprm) · 2026-12-01
    - [SIRCA：静态干预式根因归因](../../updates/2026-12-01/#sirca) · 2026-12-01
@@ -193,8 +194,10 @@ toc = true
    - [Epi2Diff：利用LLM推理轨迹量化试题难度](../../updates/2026-11-03/#epi2diff-llm) · 2026-11-03
    - [BHI：为158个大模型评测基准进行健康度评分](../../updates/2026-11-01/#bhi-158) · 2026-11-01
    - [基准测试是难度分布的经验度量](../../updates/2026-10-31/#item-13) · 2026-10-31
-5. **长周期任务流**：长周期评测应保留跨任务状态，分测记忆写入、检索、使用及干扰控制；还应按共同评价对象组织跨事件证据，检验观点演变、冲突保留与新判断迁移。
+5. **长周期任务流**：长周期评测应分测记忆写入、检索、决策使用、干扰控制及失效淘汰，并用成对反事实验证其行动影响。跨事件证据应按共同对象组织，检验观点演变与冲突保留。
    - [Opinion-Target Memory：观点目标式长期记忆](../../updates/2026-12-03/#opinion-target-memory) · 2026-12-03
+   - [DC-Bench：决策关键记忆评测](../../updates/2026-12-03/#dc-bench) · 2026-12-03
+   - [Continual Orchestration Bench：策略变更下持续编排评测](../../updates/2026-12-03/#continual-orchestration-bench) · 2026-12-03
    - [EmbodiedExploreGym：探索交互记忆评测](../../updates/2026-12-02/#embodiedexploregym) · 2026-12-02
    - [WM-Bench：分阶段诊断工作记忆](../../updates/2026-12-01/#wm-bench) · 2026-12-01
    - [R²-MobileMemory：动静分离记忆评测](../../updates/2026-12-01/#r-mobilememory) · 2026-12-01
@@ -353,7 +356,8 @@ toc = true
    - [RSI 系统优化 Agent 的 Reward Hacking 与验证边界](../../updates/2026-11-04/#rsi-agent-reward-hacking) · 2026-11-04
    - [LLM 智能体脚手架演化中的评估预算分配](../../updates/2026-10-29/#llm-2) · 2026-10-29
    - [BiPA：用二部归因重新评估智能体技能优化](../../updates/2026-10-29/#bipa) · 2026-10-29
-9. **准则脚手架共演**：脚手架增益须以模型×脚手架×执行契约×任务完整交叉归因；工具与技能应分测发现、规划、选择、执行和验证，消融时保留只读可见性，再按残余失败分配资源。
+9. **准则脚手架共演**：脚手架增益须以模型×脚手架×执行契约×任务交叉归因；工具与技能应分测发现、规划、选择、执行和验证。诊断准则须随残余错误演化，并按修复效果与回归风险验收。
+   - [VideoCoEvo：诊断策略与脚手架协同演化](../../updates/2026-12-03/#videocoevo) · 2026-12-03
    - [Terminal-Bench与SWE-bench审计：四格差分验证](../../updates/2026-12-03/#terminal-bench-swe-bench) · 2026-12-03
    - [PSE：工具使用分解定位规划瓶颈](../../updates/2026-12-03/#pse) · 2026-12-03
    - [智能体技能摄取与转化审计](../../updates/2026-12-03/#item-47) · 2026-12-03
@@ -480,7 +484,8 @@ toc = true
     - [RealCLI：统一评估 CLI 智能体的人机协作](../../updates/2026-10-30/#realcli-cli) · 2026-10-30
     - [DynaRev：动态目标修订下的 Web 智能体评测基准](../../updates/2026-10-30/#dynarev-web) · 2026-10-30
     - [InteractiveWorld：可验证的人本交互式 MLLM 环境](../../updates/2026-10-29/#interactiveworld-mllm) · 2026-10-29
-13. **代理指标须校准**：代理指标须以真实下游成功、域外迁移和机制消融校准，能力增益还须经反事实排除解码可达性。离线有效的评判器转作训练奖励时仍须抗优化审计。
+13. **代理指标须校准**：代理指标须以真实下游成功、域外迁移和机制消融校准，能力增益须经反事实排除解码可达性。候选式决策应分测召回、排序与拒答；离线评判器转作奖励仍须抗优化审计。
+    - [MobSys1-Bench：下一位置决策评测](../../updates/2026-12-03/#mobsys1-bench) · 2026-12-03
     - [隐性AI劝服的八周实地实验](../../updates/2026-12-03/#item-95) · 2026-12-03
     - [DecideSQL：决策模型替代大模型](../../updates/2026-12-03/#decidesql) · 2026-12-03
     - [ReGAP：时序证据依赖评测](../../updates/2026-12-02/#regap) · 2026-12-02
@@ -577,9 +582,11 @@ toc = true
     - [FrontierPhysics：端到端物理研究智能体评测基准](../../updates/2026-11-06/#frontierphysics) · 2026-11-06
     - [CompressionBench：编码智能体自主压缩 LLM 评测](../../updates/2026-11-06/#compressionbench-llm) · 2026-11-06
     - [LoLBench：大型软件系统长程开发智能体评测](../../updates/2026-11-05/#lolbench) · 2026-11-05
-15. **评测流水线回归**：持续评测应版本化数据、标签时点、评估器、环境、推断配置及服务执行状态，隔离答案资产；更新须逐样本检查目标修复、行为漂移与受保护能力退化，并以自适应攻击回归验证器。
+15. **评测流水线回归**：持续评测应版本化全管线及样本选择事件，隔离答案资产；筛选日志重放须按保留机制校正。更新须逐样本检查目标修复、行为漂移与能力退化，并以自适应攻击回归验证器。
+    - [Parity Replay：奇偶条件式无偏重放](../../updates/2026-12-03/#parity-replay) · 2026-12-03
     - [MergeReady-Bench：超越测试通过的合并评测](../../updates/2026-12-03/#mergeready-bench) · 2026-12-03
     - [贪心评测噪声源分解](../../updates/2026-12-03/#item-61) · 2026-12-03
+    - [监控能力评测：实现细节左右结论](../../updates/2026-12-03/#item-112) · 2026-12-03
     - [Generic, Not Wrong：视觉缓存剪枝行为漂移](../../updates/2026-12-03/#generic-not-wrong) · 2026-12-03
     - [Screen2Bench：录屏重建可验证基准](../../updates/2026-12-02/#screen2bench) · 2026-12-02
     - [TAME：自改进更新的统计验收](../../updates/2026-12-01/#tame) · 2026-12-01
@@ -622,7 +629,7 @@ toc = true
     - [相同输出，不同得分：多模态基准评分器审计](../../updates/2026-11-06/#item-88) · 2026-11-06
     - [静默评测工具错误导致智能体排行榜重排](../../updates/2026-11-06/#item-67) · 2026-11-06
     - [Storage Agent Family：可追溯的持续评测与改进实践](../../updates/2026-11-04/#storage-agent-family) · 2026-11-04
-<!-- experience-seen: 2026-11-26/agent-as-a-verifier 2026-11-26/autorlbench-rl 2026-11-26/best-of-n-steering 2026-11-26/cf-reward 2026-11-26/evolink-bench 2026-11-26/hub-j 2026-11-26/irtiqa 2026-11-26/item-23 2026-11-26/item-39 2026-11-26/item-86 2026-11-26/lingsante-medguard 2026-11-26/lost-in-translation 2026-11-26/medskill-e 2026-11-26/merlin-bench 2026-11-26/recordroute 2026-11-26/ree 2026-11-26/robodojo-mirror 2026-11-26/sealedloop 2026-11-26/skillsbench 2026-11-26/vfr 2026-11-27/egousebench 2026-11-27/real2simlab 2026-11-28/bide-mem 2026-11-28/conartist 2026-11-28/drbench-pro 2026-11-28/item-13 2026-11-28/item-27 2026-11-28/item-28 2026-11-28/judiact 2026-11-28/memphis 2026-11-28/os-omni 2026-11-28/proxygenbench 2026-11-28/rap 2026-11-28/rsi-2026 2026-11-28/ruibench 2026-11-28/step-grm 2026-11-28/uncovering-the-tells 2026-11-28/vernier 2026-11-30/collective-intelligence-or-collective-er 2026-11-30/deltascience 2026-11-30/llm-aad 2026-11-30/minimax 2026-11-30/sudobench 2026-11-30/swap 2026-12-01/aaaworld 2026-12-01/agenticrl-bench 2026-12-01/autoalphabench 2026-12-01/autoconference 2026-12-01/beyond-reach-test 2026-12-01/biarbiter 2026-12-01/branchcert 2026-12-01/clawshiftbench 2026-12-01/compact-moe 2026-12-01/context2agent-bench 2026-12-01/cross-scorer 2026-12-01/dcm 2026-12-01/flashevolve 2026-12-01/folbench 2026-12-01/frontier-llm-agents 2026-12-01/gpu 2026-12-01/guide 2026-12-01/harness 2026-12-01/ideareward 2026-12-01/item-123 2026-12-01/item-162 2026-12-01/item-192 2026-12-01/item-202 2026-12-01/item-214 2026-12-01/item-217 2026-12-01/item-65 2026-12-01/item-80 2026-12-01/item-88 2026-12-01/item-94 2026-12-01/jarvis-bench 2026-12-01/kernelquest 2026-12-01/lifecycleskillbench 2026-12-01/longwm-bench 2026-12-01/lookout 2026-12-01/mediastormbench-cameralog-log 2026-12-01/memrr 2026-12-01/mindmem 2026-12-01/model-or-scaffold 2026-12-01/multiverse 2026-12-01/nlp 2026-12-01/no-reset 2026-12-01/omnimembench 2026-12-01/omokage-gpu 2026-12-01/osler 2026-12-01/quantifying-human-ai-synergy 2026-12-01/r-mobilememory 2026-12-01/ravel-kv 2026-12-01/redundancy-is-not-independence 2026-12-01/resolution-blind-spot 2026-12-01/rsi-atlas 2026-12-01/scrutinizing-the-scrutinizer 2026-12-01/sirca 2026-12-01/sprm 2026-12-01/sqe 2026-12-01/tae-bench 2026-12-01/tame 2026-12-01/train-once-transfer-where 2026-12-01/ts-rsi 2026-12-01/veriloop 2026-12-01/vla 2026-12-01/wm-bench 2026-12-02/boundary-regret 2026-12-02/drivestreambench 2026-12-02/embodiedexploregym 2026-12-02/gameswe 2026-12-02/gateaudit 2026-12-02/item-19 2026-12-02/livecraft 2026-12-02/logical-equivariance 2026-12-02/looptitan 2026-12-02/marrbench 2026-12-02/opal 2026-12-02/phonebench 2026-12-02/redundant-checks-before-action 2026-12-02/regap 2026-12-02/rift 2026-12-02/schelling-point-collusion 2026-12-02/screen2bench 2026-12-02/swe-gpu-bench-gpu 2026-12-02/tool-ablation 2026-12-03/adapt 2026-12-03/arkbench 2026-12-03/bac-77 2026-12-03/cuanything 2026-12-03/decidesql 2026-12-03/evalopt 2026-12-03/generic-not-wrong 2026-12-03/glm-5-4 2026-12-03/item-47 2026-12-03/item-61 2026-12-03/item-95 2026-12-03/jev 2026-12-03/laya 2026-12-03/mergeready-bench 2026-12-03/numina-hard-guess 2026-12-03/opinion-target-memory 2026-12-03/placebo-improvement 2026-12-03/pse 2026-12-03/roboescape 2026-12-03/terminal-bench-swe-bench 2026-12-03/webrelay 2026-12-03/when-does-feedback-help -->
+<!-- experience-seen: 2026-11-26/agent-as-a-verifier 2026-11-26/autorlbench-rl 2026-11-26/best-of-n-steering 2026-11-26/cf-reward 2026-11-26/evolink-bench 2026-11-26/hub-j 2026-11-26/irtiqa 2026-11-26/item-23 2026-11-26/item-39 2026-11-26/item-86 2026-11-26/lingsante-medguard 2026-11-26/lost-in-translation 2026-11-26/medskill-e 2026-11-26/merlin-bench 2026-11-26/recordroute 2026-11-26/ree 2026-11-26/robodojo-mirror 2026-11-26/sealedloop 2026-11-26/skillsbench 2026-11-26/vfr 2026-11-27/egousebench 2026-11-27/real2simlab 2026-11-28/bide-mem 2026-11-28/conartist 2026-11-28/drbench-pro 2026-11-28/item-13 2026-11-28/item-27 2026-11-28/item-28 2026-11-28/judiact 2026-11-28/memphis 2026-11-28/os-omni 2026-11-28/proxygenbench 2026-11-28/rap 2026-11-28/rsi-2026 2026-11-28/ruibench 2026-11-28/step-grm 2026-11-28/uncovering-the-tells 2026-11-28/vernier 2026-11-30/collective-intelligence-or-collective-er 2026-11-30/deltascience 2026-11-30/llm-aad 2026-11-30/minimax 2026-11-30/sudobench 2026-11-30/swap 2026-12-01/aaaworld 2026-12-01/agenticrl-bench 2026-12-01/autoalphabench 2026-12-01/autoconference 2026-12-01/beyond-reach-test 2026-12-01/biarbiter 2026-12-01/branchcert 2026-12-01/clawshiftbench 2026-12-01/compact-moe 2026-12-01/context2agent-bench 2026-12-01/cross-scorer 2026-12-01/dcm 2026-12-01/flashevolve 2026-12-01/folbench 2026-12-01/frontier-llm-agents 2026-12-01/gpu 2026-12-01/guide 2026-12-01/harness 2026-12-01/ideareward 2026-12-01/item-123 2026-12-01/item-162 2026-12-01/item-192 2026-12-01/item-202 2026-12-01/item-214 2026-12-01/item-217 2026-12-01/item-65 2026-12-01/item-80 2026-12-01/item-88 2026-12-01/item-94 2026-12-01/jarvis-bench 2026-12-01/kernelquest 2026-12-01/lifecycleskillbench 2026-12-01/longwm-bench 2026-12-01/lookout 2026-12-01/mediastormbench-cameralog-log 2026-12-01/memrr 2026-12-01/mindmem 2026-12-01/model-or-scaffold 2026-12-01/multiverse 2026-12-01/nlp 2026-12-01/no-reset 2026-12-01/omnimembench 2026-12-01/omokage-gpu 2026-12-01/osler 2026-12-01/quantifying-human-ai-synergy 2026-12-01/r-mobilememory 2026-12-01/ravel-kv 2026-12-01/redundancy-is-not-independence 2026-12-01/resolution-blind-spot 2026-12-01/rsi-atlas 2026-12-01/scrutinizing-the-scrutinizer 2026-12-01/sirca 2026-12-01/sprm 2026-12-01/sqe 2026-12-01/tae-bench 2026-12-01/tame 2026-12-01/train-once-transfer-where 2026-12-01/ts-rsi 2026-12-01/veriloop 2026-12-01/vla 2026-12-01/wm-bench 2026-12-02/boundary-regret 2026-12-02/drivestreambench 2026-12-02/embodiedexploregym 2026-12-02/gameswe 2026-12-02/gateaudit 2026-12-02/item-19 2026-12-02/livecraft 2026-12-02/logical-equivariance 2026-12-02/looptitan 2026-12-02/marrbench 2026-12-02/opal 2026-12-02/phonebench 2026-12-02/redundant-checks-before-action 2026-12-02/regap 2026-12-02/rift 2026-12-02/schelling-point-collusion 2026-12-02/screen2bench 2026-12-02/swe-gpu-bench-gpu 2026-12-02/tool-ablation 2026-12-03/adapt 2026-12-03/arkbench 2026-12-03/ask-forget-repair 2026-12-03/bac-77 2026-12-03/continual-orchestration-bench 2026-12-03/cuanything 2026-12-03/dc-bench 2026-12-03/decidesql 2026-12-03/evalopt 2026-12-03/generic-not-wrong 2026-12-03/glm-5-4 2026-12-03/item-112 2026-12-03/item-47 2026-12-03/item-61 2026-12-03/item-95 2026-12-03/jev 2026-12-03/laya 2026-12-03/mergeready-bench 2026-12-03/mobsys1-bench 2026-12-03/numina-hard-guess 2026-12-03/opinion-target-memory 2026-12-03/parity-replay 2026-12-03/placebo-improvement 2026-12-03/pse 2026-12-03/roboescape 2026-12-03/terminal-bench-swe-bench 2026-12-03/videocoevo 2026-12-03/webrelay 2026-12-03/when-does-feedback-help -->
 <!-- research-experience:end -->
 
 ## 相关工作

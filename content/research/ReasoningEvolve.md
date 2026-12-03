@@ -75,9 +75,10 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
    - [P-TAP：会话适配器渐进投毒](../../updates/2026-11-25/#p-tap) · 2026-11-25
    - [RoTTT：旋转监督式测试时训练](../../updates/2026-11-24/#rottt) · 2026-11-24
    - [LoCo-WAM：测试时训练延展长上下文](../../updates/2026-11-23/#loco-wam) · 2026-11-23
-3. **累积式自改进**：独立重采样不会形成自进化；应以不确定性或视角分歧定位失败分叉，让数据生成追踪当前策略盲区，并将纠错经验抽象为可迁移技能或写回权重。
+3. **累积式自改进**：独立重采样不会形成自进化；应让数据生成追踪策略盲区，并从历史纠错中学习易错分叉与介入时机，在错误扩散前复查，再将经验抽象为可迁移技能或写回权重。
    - [SC2SE：纠错经验驱动技能演化](../../updates/2026-12-03/#sc2se) · 2026-12-03
    - [OPSE：零数据在策略自进化](../../updates/2026-12-03/#opse) · 2026-12-03
+   - [E2SG：经验驱动流式纠错](../../updates/2026-12-03/#e2sg) · 2026-12-03
    - [多立场递归反思](../../updates/2026-12-02/#item-45) · 2026-12-02
    - [RECAST：分块信用驱动递归自改进](../../updates/2026-12-01/#recast) · 2026-12-01
    - [OPSD：错误轨迹也能自蒸馏](../../updates/2026-12-01/#opsd) · 2026-12-01
@@ -85,7 +86,8 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
    - [DART：不确定性引导轨迹改写](../../updates/2026-11-26/#dart) · 2026-11-26
    - [TT-RSI：测试时递归自我改进](../../updates/2026-11-25/#tt-rsi) · 2026-11-25
    - [LCE：失败模式多样性诊断](../../updates/2026-11-25/#lce) · 2026-11-25
-4. **推理资源动态分配**：缓存、注意力、推理深度与重规划应按不确定性、状态质量及升级纠错收益动态配置；上下游冲突可作路由信号，高熵时刷新缓存。长文先压成先验地图再选择性重读。
+4. **推理资源动态分配**：缓存、注意力及搜索宽深度应按不确定性、状态质量和纠错收益动态配置；限宽保留回溯可使深层搜索近线性扩展，高熵时刷新缓存，长文先压成先验地图再选择性重读。
+   - [WLTS：限宽可回溯树搜索](../../updates/2026-12-03/#wlts) · 2026-12-03
    - [QC：段落质检与无快照回退](../../updates/2026-12-03/#item-69) · 2026-12-03
    - [Tractus：温控双模决策](../../updates/2026-12-02/#tractus) · 2026-12-02
    - [EpiArb：层级残差级联路由](../../updates/2026-12-02/#epiarb) · 2026-12-02
@@ -179,7 +181,7 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
     - [Online Learning for LLMs：激活保留免重放训练](../../updates/2026-12-01/#online-learning-for-llms) · 2026-12-01
     - [Gemini 4 Neon：低成本高分推理](../../updates/2026-11-25/#gemini-4-neon) · 2026-11-25
     - [Gemini 4 Hydrogen：半量Token高分推理](../../updates/2026-11-21/#gemini-4-hydrogen-token) · 2026-11-21
-<!-- experience-seen: 2026-11-26/briar 2026-11-26/cogentic 2026-11-26/dart 2026-11-26/dfly2 2026-11-26/fol-proof 2026-11-26/fwsp 2026-11-26/latent-merger-lora 2026-11-26/openai-math-ai 2026-11-26/s-mind 2026-11-26/thinkmorph-ssl 2026-11-26/u-statistics-powered-llm-reasoning 2026-11-26/vsft 2026-11-27/docseam 2026-11-28/ars-vlm 2026-11-28/forge 2026-11-28/item-28 2026-11-28/saepo 2026-11-28/sft-jepa 2026-11-28/solve-vision-with-code 2026-11-28/verilogic 2026-11-30/blade 2026-11-30/bregman-tilting 2026-11-30/item-31 2026-11-30/tt-rsi 2026-12-01/advantage-matching 2026-12-01/axiom-erh 2026-12-01/basersi 2026-12-01/beyond-reach-test 2026-12-01/beyond-sharpening 2026-12-01/forget-faster-think-shorter 2026-12-01/gemini-4-carbon 2026-12-01/item-136 2026-12-01/online-learning-for-llms 2026-12-01/opsd 2026-12-01/opsd-2 2026-12-01/pgm 2026-12-01/pic 2026-12-01/recast 2026-12-01/rfpo 2026-12-01/sampler-replay 2026-12-01/sparserepairer-kv 2026-12-01/sprm 2026-12-01/tra 2026-12-02/epiarb 2026-12-02/item-45 2026-12-02/item-64 2026-12-02/logical-equivariance 2026-12-02/regap 2026-12-02/remvp 2026-12-02/steepest-paths-first-fisher 2026-12-02/tractus 2026-12-03/apt 2026-12-03/duet-prm 2026-12-03/item-69 2026-12-03/item-81 2026-12-03/life-vlr 2026-12-03/llm-grcr 2026-12-03/olmo-3 2026-12-03/opse 2026-12-03/pac 2026-12-03/rld 2026-12-03/sc2se 2026-12-03/seder 2026-12-03/sedo 2026-12-03/ssa 2026-12-03/zk-cot-prf -->
+<!-- experience-seen: 2026-11-26/briar 2026-11-26/cogentic 2026-11-26/dart 2026-11-26/dfly2 2026-11-26/fol-proof 2026-11-26/fwsp 2026-11-26/latent-merger-lora 2026-11-26/openai-math-ai 2026-11-26/s-mind 2026-11-26/thinkmorph-ssl 2026-11-26/u-statistics-powered-llm-reasoning 2026-11-26/vsft 2026-11-27/docseam 2026-11-28/ars-vlm 2026-11-28/forge 2026-11-28/item-28 2026-11-28/saepo 2026-11-28/sft-jepa 2026-11-28/solve-vision-with-code 2026-11-28/verilogic 2026-11-30/blade 2026-11-30/bregman-tilting 2026-11-30/item-31 2026-11-30/tt-rsi 2026-12-01/advantage-matching 2026-12-01/axiom-erh 2026-12-01/basersi 2026-12-01/beyond-reach-test 2026-12-01/beyond-sharpening 2026-12-01/forget-faster-think-shorter 2026-12-01/gemini-4-carbon 2026-12-01/item-136 2026-12-01/online-learning-for-llms 2026-12-01/opsd 2026-12-01/opsd-2 2026-12-01/pgm 2026-12-01/pic 2026-12-01/recast 2026-12-01/rfpo 2026-12-01/sampler-replay 2026-12-01/sparserepairer-kv 2026-12-01/sprm 2026-12-01/tra 2026-12-02/epiarb 2026-12-02/item-45 2026-12-02/item-64 2026-12-02/logical-equivariance 2026-12-02/regap 2026-12-02/remvp 2026-12-02/steepest-paths-first-fisher 2026-12-02/tractus 2026-12-03/apt 2026-12-03/duet-prm 2026-12-03/e2sg 2026-12-03/item-69 2026-12-03/item-81 2026-12-03/life-vlr 2026-12-03/llm-grcr 2026-12-03/olmo-3 2026-12-03/opse 2026-12-03/pac 2026-12-03/rld 2026-12-03/sc2se 2026-12-03/seder 2026-12-03/sedo 2026-12-03/ssa 2026-12-03/wlts 2026-12-03/zk-cot-prf -->
 <!-- research-experience:end -->
 
 ## 相关工作
