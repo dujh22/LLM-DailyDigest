@@ -48,6 +48,7 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **验证器反馈闭环**：可形式化任务宜采用“生成—局部验证—约束反馈—修复”闭环，确定性检查器比笼统反思更能阻断错误。有精确反馈时，预算优先增加闭环次数。
+   - [E2SG：经验驱动流式纠错](../../updates/2026-12-03/#e2sg) · 2026-12-03
    - [Par for the Proof：精确反馈驱动证明压缩](../../updates/2026-12-01/#par-for-the-proof) · 2026-12-01
    - [VeriLogic：可验证逻辑轨迹强化学习](../../updates/2026-11-28/#verilogic) · 2026-11-28
    - [FOL-Proof：确定性语义验证](../../updates/2026-11-26/#fol-proof) · 2026-11-26
@@ -137,7 +138,7 @@ toc = true
     - [LEAP：Lean可验证机器人控制](../../updates/2026-12-01/#leap-lean) · 2026-12-01
 15. **符号化逻辑评测**：开放式推理回答不宜仅按文本相似度评分；先规范化为一阶逻辑图，再比较结构与蕴含，才能识别逻辑不等价和结构性错误。
     - [FOLBench：一阶逻辑图语义评测](../../updates/2026-12-01/#folbench) · 2026-12-01
-<!-- experience-seen: 2026-11-26/fol-proof 2026-11-26/merlin-bench 2026-11-26/openai-math-ai 2026-11-28/verilogic 2026-11-29/item-3 2026-11-30/axiomprover 2026-11-30/item-12 2026-11-30/lean 2026-11-30/left-to-solve 2026-11-30/logicevolve 2026-11-30/vp-vnp 2026-12-01/axiom-erh 2026-12-01/claude 2026-12-01/folbench 2026-12-01/formalgen 2026-12-01/leap-lean 2026-12-01/par-for-the-proof 2026-12-02/item-64 2026-12-02/logical-equivariance 2026-12-02/opal 2026-12-03/duet-prm 2026-12-03/item-89 2026-12-03/llm-grcr 2026-12-03/numina-hard-guess 2026-12-03/sedo -->
+<!-- experience-seen: 2026-11-26/fol-proof 2026-11-26/merlin-bench 2026-11-26/openai-math-ai 2026-11-28/verilogic 2026-11-29/item-3 2026-11-30/axiomprover 2026-11-30/item-12 2026-11-30/lean 2026-11-30/left-to-solve 2026-11-30/logicevolve 2026-11-30/vp-vnp 2026-12-01/axiom-erh 2026-12-01/claude 2026-12-01/folbench 2026-12-01/formalgen 2026-12-01/leap-lean 2026-12-01/par-for-the-proof 2026-12-02/item-64 2026-12-02/logical-equivariance 2026-12-02/opal 2026-12-03/duet-prm 2026-12-03/e2sg 2026-12-03/item-89 2026-12-03/llm-grcr 2026-12-03/numina-hard-guess 2026-12-03/sedo -->
 <!-- research-experience:end -->
 
 ## 相关工作

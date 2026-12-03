@@ -124,7 +124,8 @@ toc = true
    - [验证器强化学习相对 SFT 的边际价值评估](../../updates/2026-11-08/#sft) · 2026-11-08
    - [RLVR只优化解题路径选择，未提升内在推理能力](../../updates/2026-11-06/#rlvr-4) · 2026-11-06
    - [RLVR 推理策略并非都能泛化：可控方程求解案例](../../updates/2026-11-06/#rlvr-2) · 2026-11-06
-8. **后训练防漂移放大**：RL、递归蒸馏或轨迹复用会因内生漂移遗忘、固错或失稳；可施加迁移约束，或冻结骨干仅训练新增计算模块，仍须独立OOD与安全评测。
+8. **后训练防漂移放大**：RL、递归蒸馏或筛选式轨迹复用会遗忘、固错或失稳；重放须按保留事件校正选择偏差，并配合迁移约束与独立OOD、安全评测。
+   - [Parity Replay：奇偶条件式无偏重放](../../updates/2026-12-03/#parity-replay) · 2026-12-03
    - [APT：冻结骨干的架构后训练](../../updates/2026-12-03/#apt) · 2026-12-03
    - [RFPO：无比率稳健策略优化](../../updates/2026-12-01/#rfpo) · 2026-12-01
    - [CFA：无内容锚点抗遗忘](../../updates/2026-12-01/#cfa) · 2026-12-01
@@ -146,7 +147,8 @@ toc = true
    - [SpeCal：隐藏态谱双层校准](../../updates/2026-11-17/#specal) · 2026-11-17
    - [A-RSI：零数据多模态递归自我改进的自适应任务刷新](../../updates/2026-10-31/#a-rsi) · 2026-10-31
    - [LongZero：零外部数据增强长上下文推理](../../updates/2026-10-30/#longzero) · 2026-10-30
-10. **测试时扩展保多样**：训练须分别控制rollout的权重滞后与推理引擎差异，并对齐测试时采样器；多轮搜索应显式承接状态、保留跨深度候选并独立验证。
+10. **测试时扩展保多样**：训练须控制rollout的权重滞后与推理引擎差异，并对齐测试时采样器；多轮搜索应以动态层宽保留回溯和跨深度候选，并独立验证。
+    - [WLTS：限宽可回溯树搜索](../../updates/2026-12-03/#wlts) · 2026-12-03
     - [GRACE：泄漏分解式刷新重加权](../../updates/2026-12-03/#grace) · 2026-12-03
     - [一步记忆：提升自博弈容错](../../updates/2026-12-02/#item-64) · 2026-12-02
     - [Sampler Replay：采样器状态重放](../../updates/2026-12-01/#sampler-replay) · 2026-12-01
@@ -180,7 +182,8 @@ toc = true
     - [TAC-CoT：交错显式 Token 增强工具化隐式思维链](../../updates/2026-11-06/#tac-cot-token) · 2026-11-06
     - [LARC：统一多模态模型的连续空间潜在推理](../../updates/2026-11-03/#larc) · 2026-11-03
     - [LatentWeave：面向多模态推理的测试时潜变量优化](../../updates/2026-10-30/#latentweave) · 2026-10-30
-13. **信用分配分层细化**：长链信用与选择须区分全局规划可靠性和局部步骤正确性，并对齐可检查状态、决策分叉与责任模块；无逐步标签时可按因果边际分配价值。
+13. **信用分配分层细化**：长链信用须区分全局规划与局部步骤，并对齐可检查状态和责任模块；有偏过程奖励仅宜小预算，预算充足时应转向无偏反馈。
+    - [不完美过程奖励：有限预算反馈反转](../../updates/2026-12-03/#item-107) · 2026-12-03
     - [Duet-PRM：规划与步骤奖励解耦](../../updates/2026-12-03/#duet-prm) · 2026-12-03
     - [SPRM：合作博弈式过程奖励归因](../../updates/2026-12-01/#sprm) · 2026-12-01
     - [Intern-Med：医学推理逐步信用分配](../../updates/2026-12-01/#intern-med) · 2026-12-01
@@ -213,7 +216,7 @@ toc = true
 15. **群体估计控偏稳方差**：奖励依赖同组答案时，GRPO基线会扭曲协作目标；应采用无偏组目标，并按悲观方差估计自适应调整组规模。
     - [U-Statistics-Powered LLM Reasoning：悲观估计自适应组规模](../../updates/2026-11-26/#u-statistics-powered-llm-reasoning) · 2026-11-26
     - [群体依赖奖励下，GRPO会演变为零和锦标赛](../../updates/2026-11-06/#grpo) · 2026-11-06
-<!-- experience-seen: 2026-11-26/briar 2026-11-26/dart 2026-11-26/u-statistics-powered-llm-reasoning 2026-11-28/ars-vlm 2026-11-28/dapo-v 2026-11-28/saepo 2026-11-28/verilogic 2026-11-30/endogenous-forgetting 2026-11-30/item-31 2026-11-30/item-37 2026-11-30/prompt-optimization 2026-11-30/tt-rsi 2026-12-01/advantage-matching 2026-12-01/beyond-sharpening 2026-12-01/cfa 2026-12-01/cross-scorer 2026-12-01/h-search 2026-12-01/intern-med 2026-12-01/item-123 2026-12-01/item-136 2026-12-01/opsd 2026-12-01/opsd-2 2026-12-01/pocketrl 2026-12-01/rfpo 2026-12-01/rlvr 2026-12-01/sampler-replay 2026-12-01/sprm 2026-12-01/tra 2026-12-02/alpha-kitten 2026-12-02/item-64 2026-12-02/steepest-paths-first-fisher 2026-12-02/tsc 2026-12-03/apt 2026-12-03/duet-prm 2026-12-03/grace 2026-12-03/item-81 2026-12-03/olmo-3 2026-12-03/pac 2026-12-03/rld 2026-12-03/seder 2026-12-03/sedo -->
+<!-- experience-seen: 2026-11-26/briar 2026-11-26/dart 2026-11-26/u-statistics-powered-llm-reasoning 2026-11-28/ars-vlm 2026-11-28/dapo-v 2026-11-28/saepo 2026-11-28/verilogic 2026-11-30/endogenous-forgetting 2026-11-30/item-31 2026-11-30/item-37 2026-11-30/prompt-optimization 2026-11-30/tt-rsi 2026-12-01/advantage-matching 2026-12-01/beyond-sharpening 2026-12-01/cfa 2026-12-01/cross-scorer 2026-12-01/h-search 2026-12-01/intern-med 2026-12-01/item-123 2026-12-01/item-136 2026-12-01/opsd 2026-12-01/opsd-2 2026-12-01/pocketrl 2026-12-01/rfpo 2026-12-01/rlvr 2026-12-01/sampler-replay 2026-12-01/sprm 2026-12-01/tra 2026-12-02/alpha-kitten 2026-12-02/item-64 2026-12-02/steepest-paths-first-fisher 2026-12-02/tsc 2026-12-03/apt 2026-12-03/duet-prm 2026-12-03/grace 2026-12-03/item-107 2026-12-03/item-81 2026-12-03/olmo-3 2026-12-03/pac 2026-12-03/parity-replay 2026-12-03/rld 2026-12-03/seder 2026-12-03/sedo 2026-12-03/wlts -->
 <!-- research-experience:end -->
 
 ## 相关工作

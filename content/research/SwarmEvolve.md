@@ -58,6 +58,7 @@ toc = true
    - [DynaFlow：学习自由形式的多智能体编排](../../updates/2026-10-29/#dynaflow) · 2026-10-29
 2. **经验筛选与适配**：跨代经验应保留失败、证据与适用条件，实体群还需异步容错；策略提炼宜比较同一决策点的分支结果，共享前验证并匹配接收者状态，避免负迁移。
    - [Group Evolution：证据盲审式群体演化](../../updates/2026-12-03/#group-evolution) · 2026-12-03
+   - [CogArch：候选答案选择式自我改进](../../updates/2026-12-03/#cogarch) · 2026-12-03
    - [SoPivot：分支未来驱动社交策略发现](../../updates/2026-12-01/#sopivot) · 2026-12-01
    - [经验共享与策略复用干扰](../../updates/2026-12-01/#item-133) · 2026-12-01
    - [ChipArc：验证器门控共享记忆](../../updates/2026-12-01/#chiparc) · 2026-12-01
@@ -146,7 +147,7 @@ toc = true
     - [多准则攻防种群竞争共演化](../../updates/2026-11-17/#item-83) · 2026-11-17
 15. **异构能力分层委派**：保留强模型负责规划与验收，将低难度、可验证子任务委派给本地小模型；按难度路由可降成本而不损害质量。
     - [Delegent：小模型子任务委派](../../updates/2026-11-26/#delegent) · 2026-11-26
-<!-- experience-seen: 2026-11-26/delegent 2026-11-26/prove 2026-11-27/tabbyml 2026-11-28/autorl 2026-11-28/fork 2026-11-28/item-27 2026-11-28/stateweaver 2026-11-30/ai-rsi 2026-11-30/coe-agent 2026-11-30/collective-intelligence-or-collective-er 2026-11-30/left-to-solve 2026-11-30/minimax 2026-12-01/autoconference 2026-12-01/chiparc 2026-12-01/crt 2026-12-01/enrealworld-4d 2026-12-01/formalgen 2026-12-01/frontier-llm-agents 2026-12-01/item-133 2026-12-01/mash 2026-12-01/redundancy-is-not-independence 2026-12-01/sopivot 2026-12-02/masa 2026-12-02/schelling-point-collusion 2026-12-02/scriptorium 2026-12-03/arkbench 2026-12-03/group-evolution 2026-12-03/swarm -->
+<!-- experience-seen: 2026-11-26/delegent 2026-11-26/prove 2026-11-27/tabbyml 2026-11-28/autorl 2026-11-28/fork 2026-11-28/item-27 2026-11-28/stateweaver 2026-11-30/ai-rsi 2026-11-30/coe-agent 2026-11-30/collective-intelligence-or-collective-er 2026-11-30/left-to-solve 2026-11-30/minimax 2026-12-01/autoconference 2026-12-01/chiparc 2026-12-01/crt 2026-12-01/enrealworld-4d 2026-12-01/formalgen 2026-12-01/frontier-llm-agents 2026-12-01/item-133 2026-12-01/mash 2026-12-01/redundancy-is-not-independence 2026-12-01/sopivot 2026-12-02/masa 2026-12-02/schelling-point-collusion 2026-12-02/scriptorium 2026-12-03/arkbench 2026-12-03/cogarch 2026-12-03/group-evolution 2026-12-03/swarm -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -60,18 +60,21 @@ SafetyEvolve（safety self-evolution）关注"安全能力本身如何自我进�
    - [良性强化学习放大潜伏后门](../../updates/2026-11-30/#item-37) · 2026-11-30
 5. **授权与运行时门控**：智能体应将指令来源与用户权限作为可验证输入，由独立运行时强制边界；不可逆操作先在隔离副本试运行并凭执行证据提交。
    - [WITNESS：执行证据门控工具调用](../../updates/2026-12-03/#witness) · 2026-12-03
+   - [Ask, Forget, Repair：溯源门控防记忆投毒](../../updates/2026-12-03/#ask-forget-repair) · 2026-12-03
    - [OpenShell：可定制权限的智能体安全运行时](../../updates/2026-12-02/#openshell) · 2026-12-02
    - [Beyond Automation：人机协同渗透测试](../../updates/2026-12-01/#beyond-automation) · 2026-12-01
    - [SudoBench：上下文授权评测](../../updates/2026-11-30/#sudobench) · 2026-11-30
 6. **可行域先验验证**：具身策略应先形式化验证可行动作域，再在域内按偏好选动作；安全保证仅覆盖显式编码的约束，不能替代现实风险测试。
    - [LEAP：Lean可验证机器人控制](../../updates/2026-12-01/#leap-lean) · 2026-12-01
-7. **更新验收优先**：自进化更新须以独立验证标准、未见数据、容差锚点和版本化契约验收；审查例外而非逐项理解变更，平均分上升不能排除局部回退。
+7. **更新验收优先**：自进化更新须以独立标准、未见数据、容差锚点和版本化契约验收，并同时检查操作安全与真实任务效用；平均分上升不能排除局部回退。
    - [Review by Exception：审查验证而非代码](../../updates/2026-12-03/#review-by-exception) · 2026-12-03
+   - [ReAgent：闭环自愈式工具调用](../../updates/2026-12-03/#reagent) · 2026-12-03
    - [TAME：自改进更新的统计验收](../../updates/2026-12-01/#tame) · 2026-12-01
    - [SRT：技能持久行为契约](../../updates/2026-12-01/#srt) · 2026-12-01
 8. **事件级奖励证据**：训练奖励应建立在不可篡改、可离线复算的事件级轨迹上，不能只依赖智能体可伪造的结果状态。
    - [Signed RL Environments：签名轨迹保障奖励完整性](../../updates/2026-12-01/#signed-rl-environments) · 2026-12-01
-9. **干预式监控验收**：监控应按其对实际越轨率和任务效用的因果影响验收，而非只看检测准确率；优先选择性提问以控制干扰成本。
+9. **干预式监控验收**：监控应按其对实际越轨率和任务效用的因果影响验收，而非只看检测准确率；还须对评测实现细节做敏感性分析。优先选择性提问以控制干扰成本。
+   - [监控能力评测：实现细节左右结论](../../updates/2026-12-03/#item-112) · 2026-12-03
    - [Interactive Monitoring：行为提问抑制越轨](../../updates/2026-12-01/#interactive-monitoring) · 2026-12-01
 10. **塑造低危害失效**：安全训练应同时优化失守后的危害上限与最差轨迹风险；平均奖励和加大事故罚分会稀释罕见严重危害，应采用尾部风险目标。
     - [TAP：尾部风险感知后训练](../../updates/2026-12-02/#tap) · 2026-12-02
@@ -91,7 +94,7 @@ SafetyEvolve（safety self-evolution）关注"安全能力本身如何自我进�
     - [网络攻防智能体监控：量表锚点消融评测](../../updates/2026-12-01/#item-192) · 2026-12-01
 15. **语义匹配干预**：错误干预应按智能体可理解的意图表达，并以不确定性触发升级；仅给数值信号或视觉证据可能被既有语言先验压过。
     - [ADAPT：意图与不确定性防错演化](../../updates/2026-12-03/#adapt) · 2026-12-03
-<!-- experience-seen: 2026-11-30/collective-intelligence-or-collective-er 2026-11-30/gleipnir 2026-11-30/item-37 2026-11-30/prompt-optimization 2026-11-30/rsa-896-ai-gpu 2026-11-30/sudobench 2026-11-30/swap 2026-11-30/triplay-rl 2026-12-01/anthropic-ai 2026-12-01/bartleby-1-2 2026-12-01/beyond-automation 2026-12-01/claude 2026-12-01/culstar 2026-12-01/fixed-or-just-hidden 2026-12-01/interactive-monitoring 2026-12-01/item-123 2026-12-01/item-138 2026-12-01/item-192 2026-12-01/kernelquest 2026-12-01/leap-lean 2026-12-01/redundancy-is-not-independence 2026-12-01/reinforcement-building 2026-12-01/ret 2026-12-01/scrutinizing-the-scrutinizer 2026-12-01/signed-rl-environments 2026-12-01/srt 2026-12-01/system-one 2026-12-01/tame 2026-12-01/train-once-transfer-where 2026-12-01/training-with-honeypots 2026-12-01/veriloop 2026-12-02/claude 2026-12-02/data-isolated-agent-harness 2026-12-02/item-19 2026-12-02/openshell 2026-12-02/schelling-point-collusion 2026-12-02/tap 2026-12-03/adapt 2026-12-03/item-95 2026-12-03/olmo-3 2026-12-03/review-by-exception 2026-12-03/witness 2026-12-03/zk-cot-prf -->
+<!-- experience-seen: 2026-11-30/collective-intelligence-or-collective-er 2026-11-30/gleipnir 2026-11-30/item-37 2026-11-30/prompt-optimization 2026-11-30/rsa-896-ai-gpu 2026-11-30/sudobench 2026-11-30/swap 2026-11-30/triplay-rl 2026-12-01/anthropic-ai 2026-12-01/bartleby-1-2 2026-12-01/beyond-automation 2026-12-01/claude 2026-12-01/culstar 2026-12-01/fixed-or-just-hidden 2026-12-01/interactive-monitoring 2026-12-01/item-123 2026-12-01/item-138 2026-12-01/item-192 2026-12-01/kernelquest 2026-12-01/leap-lean 2026-12-01/redundancy-is-not-independence 2026-12-01/reinforcement-building 2026-12-01/ret 2026-12-01/scrutinizing-the-scrutinizer 2026-12-01/signed-rl-environments 2026-12-01/srt 2026-12-01/system-one 2026-12-01/tame 2026-12-01/train-once-transfer-where 2026-12-01/training-with-honeypots 2026-12-01/veriloop 2026-12-02/claude 2026-12-02/data-isolated-agent-harness 2026-12-02/item-19 2026-12-02/openshell 2026-12-02/schelling-point-collusion 2026-12-02/tap 2026-12-03/adapt 2026-12-03/ask-forget-repair 2026-12-03/item-112 2026-12-03/item-95 2026-12-03/olmo-3 2026-12-03/reagent 2026-12-03/review-by-exception 2026-12-03/witness 2026-12-03/zk-cot-prf -->
 <!-- research-experience:end -->
 
 ## 相关工作

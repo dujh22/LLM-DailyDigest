@@ -48,7 +48,8 @@ toc = true
 1. **闭环而非驻留**：常驻能力应由感知、记忆与行动的跨请求闭环定义，并用用户边界约束其持续演化，而非让模型进程始终在线。
    - [Bots：消息驱动的常驻智能体](../../updates/2026-12-01/#bots) · 2026-12-01
    - [持续在线个人智能：三模块持续闭环](../../updates/2026-11-17/#item-1) · 2026-11-17
-2. **事件驱动休眠**：长程 Agent 应默认休眠，由定时器或外部变化按需唤醒；持久状态与可靠事件处理比持续推理更省成本。
+2. **事件驱动休眠**：长程 Agent 应默认休眠、由事件按需唤醒；任务可预测时，可在到达前或工具等待期做有界预计算，降低在线推理与调用成本。
+   - [Proactive Compute：任务预判式预计算](../../updates/2026-12-03/#proactive-compute) · 2026-12-03
    - [Grok Bot：定时联网自动找折扣](../../updates/2026-11-24/#grok-bot) · 2026-11-24
    - [Monitor API：变化触发式网页监控](../../updates/2026-11-23/#monitor-api) · 2026-11-23
    - [Always-on Agent：事件驱动休眠架构](../../updates/2026-11-17/#always-on-agent) · 2026-11-17
@@ -84,7 +85,7 @@ toc = true
     - [CytoCoScientist：任务内递归自我改进](../../updates/2026-12-01/#cytocoscientist) · 2026-12-01
 15. **流式条件评测**：持续监控 Agent 应在因果流中评测用户条件识别与告警时机；静态场景理解不能证明其可可靠触发。
     - [DriveStreamBench：用户条件驾驶流告警评测](../../updates/2026-12-02/#drivestreambench) · 2026-12-02
-<!-- experience-seen: 2026-11-26/evolink-bench 2026-11-28/autorl 2026-11-30/2026-ai-rsi 2026-11-30/ai-rsi 2026-12-01/bots 2026-12-01/cytocoscientist 2026-12-01/mcp 2026-12-01/no-reset 2026-12-01/sleep-time-training 2026-12-02/drivestreambench 2026-12-03/item-79 2026-12-03/memtab 2026-12-03/qbot -->
+<!-- experience-seen: 2026-11-26/evolink-bench 2026-11-28/autorl 2026-11-30/2026-ai-rsi 2026-11-30/ai-rsi 2026-12-01/bots 2026-12-01/cytocoscientist 2026-12-01/mcp 2026-12-01/no-reset 2026-12-01/sleep-time-training 2026-12-02/drivestreambench 2026-12-03/item-79 2026-12-03/memtab 2026-12-03/proactive-compute 2026-12-03/qbot -->
 <!-- research-experience:end -->
 
 ## 相关工作

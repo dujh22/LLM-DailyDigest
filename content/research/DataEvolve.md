@@ -106,7 +106,8 @@ toc = true
    - [JudgeMix：评判器引导的混合轨迹智能体数据合成](../../updates/2026-11-14/#judgemix) · 2026-11-14
    - [SWE-Trail：历史引导的编码智能体轨迹收集](../../updates/2026-11-04/#swe-trail) · 2026-11-04
    - [GEPA-Curator：面向自改进智能体的经验策展学习](../../updates/2026-10-29/#gepa-curator) · 2026-10-29
-7. **数据收益分型评估**：评估数据时应把外观逼真、覆盖、收敛加速与最终上限分开，并在下游任务中计入筛选成本、训练预算和跨任务复用，核算净收益。
+7. **数据收益分型评估**：评估数据应区分覆盖、收敛加速与最终上限，并计入筛选成本、训练预算和跨任务复用；重放筛选日志须条件化保留事件，校正幸存者偏差。
+   - [Parity Replay：奇偶条件式无偏重放](../../updates/2026-12-03/#parity-replay) · 2026-12-03
    - [固定预算下的数据选择价值](../../updates/2026-12-03/#item-98) · 2026-12-03
    - [GUIDE：下游任务驱动评估](../../updates/2026-12-01/#guide) · 2026-12-01
    - [数据策展究竟提升上限还是加速训练？](../../updates/2026-10-29/#item-73) · 2026-10-29
@@ -169,7 +170,7 @@ toc = true
     - [PhysLoop：以 LLM 物理认知驱动视频生成模型自我改进](../../updates/2026-11-14/#physloop-llm) · 2026-11-14
     - [EDGAR：以合成失败样本高效优化高斯化身](../../updates/2026-11-08/#edgar) · 2026-11-08
     - [PROVE：自博弈视觉-语言验证器的组合理解训练](../../updates/2026-11-06/#prove) · 2026-11-06
-<!-- experience-seen: 2026-11-26/3dcodefactory-3d 2026-11-26/dart 2026-11-26/exploratory-midtraining 2026-11-26/feast 2026-11-26/item-83 2026-11-26/knowledge-base-gradient-descent 2026-11-26/thinkmorph-ssl 2026-11-26/vfr 2026-11-28/autosft 2026-11-29/801 2026-12-01/asft 2026-12-01/behaviorpilot 2026-12-01/cot-factory 2026-12-01/crossfeed 2026-12-01/envopt 2026-12-01/guide 2026-12-01/item-136 2026-12-01/item-72 2026-12-01/mllm-as-an-annotator 2026-12-01/opsd 2026-12-01/seed-evolve-x 2026-12-01/shapevo-fe-shap 2026-12-01/stateforge 2026-12-01/zetta-rsr 2026-12-02/item-49 2026-12-02/sampler-drift 2026-12-02/tableloop 2026-12-03/gc-llm 2026-12-03/item-98 2026-12-03/jev 2026-12-03/mopa 2026-12-03/opse 2026-12-03/releasesynth 2026-12-03/ssa -->
+<!-- experience-seen: 2026-11-26/3dcodefactory-3d 2026-11-26/dart 2026-11-26/exploratory-midtraining 2026-11-26/feast 2026-11-26/item-83 2026-11-26/knowledge-base-gradient-descent 2026-11-26/thinkmorph-ssl 2026-11-26/vfr 2026-11-28/autosft 2026-11-29/801 2026-12-01/asft 2026-12-01/behaviorpilot 2026-12-01/cot-factory 2026-12-01/crossfeed 2026-12-01/envopt 2026-12-01/guide 2026-12-01/item-136 2026-12-01/item-72 2026-12-01/mllm-as-an-annotator 2026-12-01/opsd 2026-12-01/seed-evolve-x 2026-12-01/shapevo-fe-shap 2026-12-01/stateforge 2026-12-01/zetta-rsr 2026-12-02/item-49 2026-12-02/sampler-drift 2026-12-02/tableloop 2026-12-03/gc-llm 2026-12-03/item-98 2026-12-03/jev 2026-12-03/mopa 2026-12-03/opse 2026-12-03/parity-replay 2026-12-03/releasesynth 2026-12-03/ssa -->
 <!-- research-experience:end -->
 
 ## 相关工作

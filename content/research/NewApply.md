@@ -63,6 +63,7 @@ toc = true
    - [AutoPILOT：实时游戏控制脚手架](../../updates/2026-11-24/#autopilot) · 2026-11-24
    - [TaskFrame：连接任务级规划与帧级控制的游戏智能体框架](../../updates/2026-10-30/#taskframe) · 2026-10-30
 3. **分级模型路由**：高频边界明确任务优先用小型专用模型，并按校准置信度将复杂长尾升级旗舰模型；窄域微调需混入通用语料以防能力坍缩。
+   - [DecideSQL：决策模型驱动概率语义查询](../../updates/2026-12-03/#decidesql-2) · 2026-12-03
    - [WeMM-Ecom：电商多模态混合思考](../../updates/2026-11-25/#wemm-ecom) · 2026-11-25
    - [System 1决策模型：冻结编码器对比答题](../../updates/2026-11-19/#system-1) · 2026-11-19
    - [交通类型化决策模型：结构化低成本决策](../../updates/2026-11-19/#item-54) · 2026-11-19
@@ -174,7 +175,7 @@ toc = true
     - [Grok Bot：约束验证驱动开发](../../updates/2026-11-23/#grok-bot) · 2026-11-23
     - [编程基准高分不等于实际产出](../../updates/2026-11-19/#item-49) · 2026-11-19
     - [GPT-6.2 Astra：基准满分却实务失灵](../../updates/2026-11-18/#gpt-6-2-astra) · 2026-11-18
-<!-- experience-seen: 2026-11-26/acap 2026-11-26/agnes-harness 2026-11-26/anthropic-ai 2026-11-26/antom 2026-11-26/dots 2026-11-26/lingsante-medguard 2026-11-26/partagent 2026-11-26/pax 2026-11-26/powerfix 2026-11-27/pixelmatte 2026-11-27/vibevideoagent 2026-11-28/item-13 2026-11-30/minimax 2026-12-01/agent 2026-12-01/eponax 2026-12-02/data-isolated-agent-harness 2026-12-02/livecue 2026-12-02/muse-charm 2026-12-02/openshell 2026-12-02/slai-t-rex-v2 2026-12-03/dots 2026-12-03/parsec 2026-12-03/sage-interaction -->
+<!-- experience-seen: 2026-11-26/acap 2026-11-26/agnes-harness 2026-11-26/anthropic-ai 2026-11-26/antom 2026-11-26/dots 2026-11-26/lingsante-medguard 2026-11-26/partagent 2026-11-26/pax 2026-11-26/powerfix 2026-11-27/pixelmatte 2026-11-27/vibevideoagent 2026-11-28/item-13 2026-11-30/minimax 2026-12-01/agent 2026-12-01/eponax 2026-12-02/data-isolated-agent-harness 2026-12-02/livecue 2026-12-02/muse-charm 2026-12-02/openshell 2026-12-02/slai-t-rex-v2 2026-12-03/decidesql-2 2026-12-03/dots 2026-12-03/parsec 2026-12-03/sage-interaction -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -68,6 +68,7 @@ toc = true
    - [DCKV：混合语言模型提示词 KV Cache 的学习式变换编码](../../updates/2026-10-29/#dckv-kv-cache) · 2026-10-29
 3. **冗余表示与重建**：免改基础权重时，优先利用跨层、跨请求共享基、低秩、K/V代数或数值编码冗余做重建或无损压缩；部署需核算带宽、通信、编解码与内核开销。
    - [Gated DeltaNet：共享值基压缩循环状态](../../updates/2026-12-03/#gated-deltanet) · 2026-12-03
+   - [cuDNN Linear Attention：持久融合线性注意力](../../updates/2026-12-03/#cudnn-linear-attention) · 2026-12-03
    - [KVSeal：无损压缩常驻KV缓存](../../updates/2026-12-01/#kvseal-kv) · 2026-12-01
    - [LoomKV：无损KV缓存分层压缩](../../updates/2026-11-25/#loomkv-kv) · 2026-11-25
    - [Gemma 4 K=V Cache：重叠视图单份缓存](../../updates/2026-11-19/#gemma-4-k-v-cache) · 2026-11-19
@@ -78,8 +79,9 @@ toc = true
    - [LowRAM：可组合的测试时 KV Cache 压缩](../../updates/2026-11-06/#lowram-kv-cache) · 2026-11-06
    - [BasisKV：面向通信优化与键路由的 Value 潜表示](../../updates/2026-11-06/#basiskv-value) · 2026-11-06
    - [SEED：浅层编码生成深层记忆](../../updates/2026-11-05/#seed) · 2026-11-05
-4. **状态演化感知量化**：缓存量化应沿状态演化轴校准，块满后密封编码，并按记忆类型、层、寿命、任务敏感度与未来影响混精；循环状态需随机舍入、保护长期误差方向，低精度注意力仅精炼窄边际候选。
+4. **状态演化感知量化**：量化前消除不影响精确注意力的键通道偏移，再沿状态演化轴校准、分块密封，并按层、寿命和未来影响混精。循环状态保护长期误差方向；评估看预测损失，勿只看重建或注意力散度。
    - [SealKV：密封分块低比特缓存压缩](../../updates/2026-12-03/#sealkv) · 2026-12-03
+   - [Local Affine Quantization：偏移中心化KV量化](../../updates/2026-12-03/#local-affine-quantization-kv) · 2026-12-03
    - [ZenMargin：边际精炼双肢FP4注意力](../../updates/2026-12-01/#zenmargin-fp4) · 2026-12-01
    - [STEPQuant：时空联合状态量化](../../updates/2026-12-01/#stepquant) · 2026-12-01
    - [联合记忆量化：KV缓存与循环状态协同分配](../../updates/2026-12-01/#item-110) · 2026-12-01
@@ -113,9 +115,10 @@ toc = true
    - [粗粒度语义块实现免训练稀疏注意力加速](../../updates/2026-11-06/#item-69) · 2026-11-06
    - [递归稀疏注意力：以对数成本外推至百万词元](../../updates/2026-11-06/#item-22) · 2026-11-06
    - [CISA：用分块索引稀疏注意力改造稠密注意力模型](../../updates/2026-11-06/#cisa) · 2026-11-06
-6. **自适应压缩决策**：按任务语义、请求风险及相对已有缓存的条件增益决定压缩与保留；未知查询用代理查询或共享方向前瞻分配，以反馈联合优化字节、执行成本与逐样本行为漂移，并报告随机对照。
+6. **自适应压缩决策**：按任务语义、请求风险及条件增益决定压缩与保留；未知查询用代理查询或未来注意力前瞻，并连续保留低冗余证据块。以反馈联合优化成本与行为漂移，另测精确召回和随机对照。
    - [Generic, Not Wrong：视觉缓存剪枝行为漂移](../../updates/2026-12-03/#generic-not-wrong) · 2026-12-03
    - [CAR-KV：条件式视觉KV增量传输](../../updates/2026-12-03/#car-kv-kv) · 2026-12-03
+   - [AlignKV：未来注意力蒸馏与块选择](../../updates/2026-12-03/#alignkv) · 2026-12-03
    - [ReSQue：代理查询式缓存压缩](../../updates/2026-12-01/#resque) · 2026-12-01
    - [RAVEL-KV：请求级缓存压缩违例预测](../../updates/2026-12-01/#ravel-kv) · 2026-12-01
    - [PQ-MeM：伪查询引导前瞻记忆](../../updates/2026-12-01/#pq-mem) · 2026-12-01
@@ -203,7 +206,7 @@ toc = true
     - [LoopCache：置信更新与循环KV缓存](../../updates/2026-11-19/#loopcache-kv) · 2026-11-19
     - [KV Replay：跨迭代缓存复用](../../updates/2026-11-17/#kv-replay) · 2026-11-17
     - [Looped CED：零轮次 KV 增长的递归深度架构](../../updates/2026-11-12/#looped-ced-kv) · 2026-11-12
-<!-- experience-seen: 2026-11-26/dfly2 2026-11-26/fbq 2026-11-26/item-87 2026-11-26/ssa 2026-11-26/swgdn 2026-11-27/molt-kv 2026-11-28/item-23 2026-11-28/stable-gated-deltanet-2 2026-11-28/yggdrasil 2026-11-30/zenattention 2026-12-01/evicastkv 2026-12-01/fas-kv 2026-12-01/fast-weights-recurrent-transformer-kv 2026-12-01/forget-faster-think-shorter 2026-12-01/headmem 2026-12-01/indexserve 2026-12-01/item-110 2026-12-01/item-132 2026-12-01/item-162 2026-12-01/kvseal-kv 2026-12-01/millie-2 2026-12-01/olmicro 2026-12-01/pic 2026-12-01/pq-mem 2026-12-01/prefixchain 2026-12-01/ravel-kv 2026-12-01/resque 2026-12-01/sparserepairer-kv 2026-12-01/stepquant 2026-12-01/stiefel-tucker-memory 2026-12-01/suffice 2026-12-01/tala-kv 2026-12-01/tesserakv-kv 2026-12-01/weave 2026-12-01/when-less-memory-helps 2026-12-01/zenmargin-fp4 2026-12-02/direct-access-attention 2026-12-02/met 2026-12-02/sparse-transformer 2026-12-03/anchor 2026-12-03/car-kv-kv 2026-12-03/dla-kv 2026-12-03/gated-deltanet 2026-12-03/generic-not-wrong 2026-12-03/item-54 2026-12-03/item-65 2026-12-03/item-68 2026-12-03/nca-kv 2026-12-03/pheromonelm 2026-12-03/prism 2026-12-03/sealkv -->
+<!-- experience-seen: 2026-11-26/dfly2 2026-11-26/fbq 2026-11-26/item-87 2026-11-26/ssa 2026-11-26/swgdn 2026-11-27/molt-kv 2026-11-28/item-23 2026-11-28/stable-gated-deltanet-2 2026-11-28/yggdrasil 2026-11-30/zenattention 2026-12-01/evicastkv 2026-12-01/fas-kv 2026-12-01/fast-weights-recurrent-transformer-kv 2026-12-01/forget-faster-think-shorter 2026-12-01/headmem 2026-12-01/indexserve 2026-12-01/item-110 2026-12-01/item-132 2026-12-01/item-162 2026-12-01/kvseal-kv 2026-12-01/millie-2 2026-12-01/olmicro 2026-12-01/pic 2026-12-01/pq-mem 2026-12-01/prefixchain 2026-12-01/ravel-kv 2026-12-01/resque 2026-12-01/sparserepairer-kv 2026-12-01/stepquant 2026-12-01/stiefel-tucker-memory 2026-12-01/suffice 2026-12-01/tala-kv 2026-12-01/tesserakv-kv 2026-12-01/weave 2026-12-01/when-less-memory-helps 2026-12-01/zenmargin-fp4 2026-12-02/direct-access-attention 2026-12-02/met 2026-12-02/sparse-transformer 2026-12-03/alignkv 2026-12-03/anchor 2026-12-03/car-kv-kv 2026-12-03/cudnn-linear-attention 2026-12-03/dla-kv 2026-12-03/gated-deltanet 2026-12-03/generic-not-wrong 2026-12-03/item-54 2026-12-03/item-65 2026-12-03/item-68 2026-12-03/local-affine-quantization-kv 2026-12-03/nca-kv 2026-12-03/pheromonelm 2026-12-03/prism 2026-12-03/sealkv -->
 <!-- research-experience:end -->
 
 ## 相关工作
