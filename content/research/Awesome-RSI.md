@@ -47,6 +47,7 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **可验证闭环优先**：优先选择能自动生成且独立验证反馈的任务；缺少可证伪信号时，递归迭代容易把评测误差当作能力提升。
+   - [ReBranch：回溯分支式自进化](../../updates/2026-12-03/#rebranch) · 2026-12-03
    - [LDV-RSI：确定性验证器自改进](../../updates/2026-12-01/#ldv-rsi) · 2026-12-01
    - [CytoCoScientist：任务内递归自我改进](../../updates/2026-12-01/#cytocoscientist) · 2026-12-01
    - [Fin-RSI：统一金融技能与自改进](../../updates/2026-11-25/#fin-rsi) · 2026-11-25
@@ -117,7 +118,10 @@ toc = true
    - [R²Orch：通过技能内化与自博弈实现智能体编排的递归自我改进](../../updates/2026-11-03/#r-orch) · 2026-11-03
    - [A-RSI：零数据多模态递归自我改进的自适应任务刷新](../../updates/2026-10-31/#a-rsi) · 2026-10-31
    - [RKI：状态感知的递归知识改进框架](../../updates/2026-10-29/#rki) · 2026-10-29
-6. **失败经验资产化**：保留失败现场、修改理由、效果、评测环境与适用边界，可将失败转成跨轮次、跨任务复用的搜索资产。
+6. **失败经验资产化**：记录失败现场、错误位置、替代动作及其假设证据，并保留效果、环境与适用边界，可将稀疏成败转为跨轮次、跨任务复用的局部改进信号。
+   - [SC2SE：纠错经验驱动技能演化](../../updates/2026-12-03/#sc2se) · 2026-12-03
+   - [ReBranch：回溯分支式自进化](../../updates/2026-12-03/#rebranch) · 2026-12-03
+   - [MESH：信念与方案协同演化](../../updates/2026-12-03/#mesh) · 2026-12-03
    - [RecurNav：递归演化时空记忆](../../updates/2026-12-01/#recurnav) · 2026-12-01
    - [PhyEvo-Mic-RSI：物理引导显微分析自进化](../../updates/2026-11-25/#phyevo-mic-rsi) · 2026-11-25
    - [AeroRSI：续飞验证式递归自改进](../../updates/2026-11-19/#aerorsi) · 2026-11-19
@@ -189,6 +193,7 @@ toc = true
     - [MoLRSI：面向分子发现的递归自我改进智能体](../../updates/2026-10-30/#molrsi) · 2026-10-30
     - [智元 Genie Master 在便利店跑通具身递归自我改进](../../updates/2026-10-29/#genie-master) · 2026-10-29
 11. **多层联合优化**：复杂任务中应把改进策略本身纳入反馈回路，并联合优化工作流、模型、记忆、脚手架及具身形态；固定改进器会随剩余错误分布变化而封顶。
+    - [MESH：信念与方案协同演化](../../updates/2026-12-03/#mesh) · 2026-12-03
     - [ReMVP：轨迹反馈递归技能生成](../../updates/2026-12-02/#remvp) · 2026-12-02
     - [RSI Roadmap：双轴分类可靠演化](../../updates/2026-12-01/#rsi-roadmap) · 2026-12-01
     - [MUSE：元认知协同自进化](../../updates/2026-12-01/#muse) · 2026-12-01
@@ -211,6 +216,7 @@ toc = true
     - [PhysicalRSI 1.0通过具身递归自我改进登顶RoboDojo](../../updates/2026-11-01/#physicalrsi-1-0-robodojo) · 2026-11-01
     - [MoLRSI：面向分子发现的递归自我改进智能体](../../updates/2026-10-30/#molrsi) · 2026-10-30
 12. **共享记忆降本**：跨任务共享记忆可减少重复搜索，但须记录修改理由、效果、评测环境、来源与适用边界，避免把局部经验误当通则。
+    - [SC2SE：纠错经验驱动技能演化](../../updates/2026-12-03/#sc2se) · 2026-12-03
     - [AutoConference：开放科研社区共进化](../../updates/2026-12-01/#autoconference) · 2026-12-01
     - [Embodied-Harness：经验驱动脚手架自改进](../../updates/2026-11-23/#embodied-harness) · 2026-11-23
     - [JevRSI：递归改进决策脚手架](../../updates/2026-11-18/#jevrsi) · 2026-11-18
@@ -245,6 +251,7 @@ toc = true
     - [WeightLoop：基于实验反馈的权重空间编程](../../updates/2026-11-06/#weightloop) · 2026-11-06
     - [Astra 直接编程神经网络权重，显著提升 Qwen 数学能力](../../updates/2026-11-03/#astra-qwen) · 2026-11-03
 14. **持久更新治理**：持久更新应经独立审计、安全回归、非劣效验收与必要等待期，默认拒绝失败版本并保留回退；门控本身也须验证，各类自生成更新均按不可信输入处理。
+    - [ADAPT：意图与不确定性防错演化](../../updates/2026-12-03/#adapt) · 2026-12-03
     - [TAME：自改进更新的统计验收](../../updates/2026-12-01/#tame) · 2026-12-01
     - [Solution Factory：人类门控递归改进](../../updates/2026-12-01/#solution-factory) · 2026-12-01
     - [Gated RSI：门控策略与训练程序协同改进](../../updates/2026-12-01/#gated-rsi) · 2026-12-01
@@ -270,7 +277,7 @@ toc = true
     - [Sage-Evolve-Preview：自适应观测驱动持续改进](../../updates/2026-11-20/#sage-evolve-preview) · 2026-11-20
     - [Resolution Hypothesis：评测分辨率瓶颈](../../updates/2026-11-19/#resolution-hypothesis) · 2026-11-19
     - [EVA-RSI：代理考试驱动视频评估自改进](../../updates/2026-11-19/#eva-rsi) · 2026-11-19
-<!-- experience-seen: 2026-11-25/detection-gap 2026-11-25/doppelvet 2026-11-25/evolutionary-ai-control 2026-11-25/fin-rsi 2026-11-25/glm-5-5-rsi 2026-11-25/habitats 2026-11-25/item-123 2026-11-25/phyevo-mic-rsi 2026-11-25/recurscibench-rsi 2026-11-25/self-upgrading-embodied-agents 2026-11-25/selfwrite 2026-11-25/tt-rsi 2026-11-26/agent-as-a-verifier 2026-11-26/hub-j 2026-11-26/scalpel-and-brush 2026-11-26/sealedloop 2026-11-26/sed 2026-11-28/dapo-v 2026-11-28/item-28 2026-11-28/rsi-2026 2026-11-28/step-grm 2026-11-30/deepmind-rsi 2026-11-30/tt-rsi 2026-12-01/altum 2026-12-01/anthropic-ai 2026-12-01/asft 2026-12-01/autoconference 2026-12-01/basersi 2026-12-01/branchcert 2026-12-01/cytocoscientist 2026-12-01/frontiersd 2026-12-01/gated-rsi 2026-12-01/gemini 2026-12-01/hardwarersi 2026-12-01/item-138 2026-12-01/item-232 2026-12-01/lbr 2026-12-01/ldv-rsi 2026-12-01/memrsi 2026-12-01/muse 2026-12-01/praxist-ra 2026-12-01/recast 2026-12-01/recurnav 2026-12-01/ret 2026-12-01/rsi 2026-12-01/rsi-atlas 2026-12-01/rsi-roadmap 2026-12-01/scrutinizing-the-scrutinizer 2026-12-01/solution-factory 2026-12-01/tame 2026-12-01/teachrsi 2026-12-01/ts-rsi 2026-12-01/wsp 2026-12-02/item-64 2026-12-02/remvp -->
+<!-- experience-seen: 2026-11-26/agent-as-a-verifier 2026-11-26/hub-j 2026-11-26/scalpel-and-brush 2026-11-26/sealedloop 2026-11-26/sed 2026-11-28/dapo-v 2026-11-28/item-28 2026-11-28/rsi-2026 2026-11-28/step-grm 2026-11-30/deepmind-rsi 2026-11-30/tt-rsi 2026-12-01/altum 2026-12-01/anthropic-ai 2026-12-01/asft 2026-12-01/autoconference 2026-12-01/basersi 2026-12-01/branchcert 2026-12-01/cytocoscientist 2026-12-01/frontiersd 2026-12-01/gated-rsi 2026-12-01/gemini 2026-12-01/hardwarersi 2026-12-01/item-138 2026-12-01/item-232 2026-12-01/lbr 2026-12-01/ldv-rsi 2026-12-01/memrsi 2026-12-01/muse 2026-12-01/praxist-ra 2026-12-01/recast 2026-12-01/recurnav 2026-12-01/ret 2026-12-01/rsi 2026-12-01/rsi-atlas 2026-12-01/rsi-roadmap 2026-12-01/scrutinizing-the-scrutinizer 2026-12-01/solution-factory 2026-12-01/tame 2026-12-01/teachrsi 2026-12-01/ts-rsi 2026-12-01/wsp 2026-12-02/item-64 2026-12-02/remvp 2026-12-03/adapt 2026-12-03/mesh 2026-12-03/rebranch 2026-12-03/sc2se -->
 <!-- research-experience:end -->
 
 ## 相关工作

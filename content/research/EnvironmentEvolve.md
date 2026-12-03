@@ -44,8 +44,12 @@ toc = true
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **执行验证共设计**：规模化合成任务时应同步保证环境可执行、结果可验证，并以必要状态变化而非预设轨迹定义成功。生成任务上的进步还需隔离考试验证迁移。
+1. **执行验证共设计**：规模化合成任务时应同步保证环境可执行、结果可验证，并预编码可追踪的信息依赖，以必要状态变化而非预设轨迹定义成功。生成任务上的进步还需隔离考试验证迁移。
+   - [WebRelay：先规划后措辞的可验证任务合成](../../updates/2026-12-03/#webrelay) · 2026-12-03
    - [RoboUniverse-10K：真实视频生成万级环境](../../updates/2026-12-03/#robouniverse-10k) · 2026-12-03
+   - [RoboEscape：可验证机器人密室生成](../../updates/2026-12-03/#roboescape) · 2026-12-03
+   - [Loop2Scenic：闭环视觉反馈场景生成](../../updates/2026-12-03/#loop2scenic) · 2026-12-03
+   - [CUAnything：语义契约式界面合成](../../updates/2026-12-03/#cuanything) · 2026-12-03
    - [RIFT：交互世界重建评测](../../updates/2026-12-02/#rift) · 2026-12-02
    - [StateForge：状态变化监督合成长程数据](../../updates/2026-12-01/#stateforge) · 2026-12-01
    - [SciGenesis：可执行科学世界构建](../../updates/2026-12-01/#scigenesis) · 2026-12-01
@@ -70,10 +74,12 @@ toc = true
    - [Trajectory2Gym：面向工具智能体的决策接地交互合成](../../updates/2026-11-03/#trajectory2gym) · 2026-11-03
    - [Trajectory2Gym：面向工具使用智能体的决策驱动交互合成](../../updates/2026-10-29/#trajectory2gym) · 2026-10-29
 3. **组件化环境重组**：将意图、规则、数据、服务与工具拆成可复用原子，通过重组扩展环境，比逐任务手工搭建更易维护和演化。
+   - [CUAnything：语义契约式界面合成](../../updates/2026-12-03/#cuanything) · 2026-12-03
    - [OriGent：可执行硬件环境合成](../../updates/2026-12-01/#origent) · 2026-12-01
    - [LegoEnv：通过模块化重组实现智能体环境自演化](../../updates/2026-11-03/#legoenv) · 2026-11-03
    - [从手工到自进化：Agent 环境扩展五篇论文](../../updates/2026-10-30/#agent) · 2026-10-30
 4. **闭环环境修复**：环境上线前应用探测执行、质量锚点和对抗审计排查缺陷；修复时按错误对策略结果的反事实影响排序，训练中异步修补验证器。
+   - [Loop2Scenic：闭环视觉反馈场景生成](../../updates/2026-12-03/#loop2scenic) · 2026-12-03
    - [优势变化查询：按学习信号筛查错误](../../updates/2026-12-01/#item-175) · 2026-12-01
    - [EnvOpt：闭环环境优化](../../updates/2026-12-01/#envopt) · 2026-12-01
    - [EnRealWorld：智能体式4D世界构建](../../updates/2026-12-01/#enrealworld-4d) · 2026-12-01
@@ -156,12 +162,13 @@ toc = true
     - [TSSDA：自主构建时序 Text-to-SQL 基准的智能体](../../updates/2026-11-06/#tssda-text-to-sql) · 2026-11-06
     - [GameVerse：面向长时程交互式世界建模的分钟级游戏数据集](../../updates/2026-11-06/#gameverse) · 2026-11-06
     - [Gym-Anything-RT：视觉语言智能体实时交互评测基准](../../updates/2026-10-29/#gym-anything-rt) · 2026-10-29
-15. **固定环境优化**：固定环境可裁剪无关功能，或先用低成本语义状态训练决策再对齐真实观测。必须保留完整搜索空间、奖励路径与应用数据，避免预过滤泄露答案。
+15. **固定环境优化**：固定环境可裁剪无关功能，或联合设计任务、验证器与可访问信息，以低成本语义状态或本地仿真训练决策；须保留搜索空间、奖励路径与应用数据，避免预过滤泄露答案。
+    - [DR Tulu 2：任务环境协同合成](../../updates/2026-12-03/#dr-tulu-2) · 2026-12-03
     - [Argus：栅格自博弈迁移实景驾驶](../../updates/2026-12-01/#argus) · 2026-12-01
     - [MobileGym-Lite：完整覆盖与功能裁剪](../../updates/2026-11-19/#mobilegym-lite) · 2026-11-19
     - [RISE：全图交互环境扩展](../../updates/2026-11-17/#rise) · 2026-11-17
     - [EnvOpt：自动优化智能体的固定环境](../../updates/2026-11-06/#envopt) · 2026-11-06
-<!-- experience-seen: 2026-11-26/3dcodefactory-3d 2026-11-26/cf-reward 2026-11-27/repofactory 2026-11-28/gremlin 2026-11-28/memphis 2026-11-30/counterfactual-debugging 2026-12-01/agentassemble 2026-12-01/argus 2026-12-01/behaviorpilot 2026-12-01/enrealworld-4d 2026-12-01/envopt 2026-12-01/item-175 2026-12-01/item-72 2026-12-01/origent 2026-12-01/scigenesis 2026-12-01/seed-evolve-x 2026-12-01/signed-rl-environments 2026-12-01/stateforge 2026-12-01/string 2026-12-01/tensororbit 2026-12-02/eva 2026-12-02/rift 2026-12-02/se-jepa 2026-12-03/cohereworld 2026-12-03/robouniverse-10k -->
+<!-- experience-seen: 2026-11-26/3dcodefactory-3d 2026-11-26/cf-reward 2026-11-27/repofactory 2026-11-28/gremlin 2026-11-28/memphis 2026-11-30/counterfactual-debugging 2026-12-01/agentassemble 2026-12-01/argus 2026-12-01/behaviorpilot 2026-12-01/enrealworld-4d 2026-12-01/envopt 2026-12-01/item-175 2026-12-01/item-72 2026-12-01/origent 2026-12-01/scigenesis 2026-12-01/seed-evolve-x 2026-12-01/signed-rl-environments 2026-12-01/stateforge 2026-12-01/string 2026-12-01/tensororbit 2026-12-02/eva 2026-12-02/rift 2026-12-02/se-jepa 2026-12-03/cohereworld 2026-12-03/cuanything 2026-12-03/dr-tulu-2 2026-12-03/loop2scenic 2026-12-03/roboescape 2026-12-03/robouniverse-10k 2026-12-03/webrelay -->
 <!-- research-experience:end -->
 
 ## 相关工作
