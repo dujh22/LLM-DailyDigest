@@ -45,6 +45,7 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **冻结模型进化外层**：模型权重冻结时，优先改写提示、工具、记忆、控制流与部署配置；强模型少预设、弱模型多脚手架，外层方案须跨模型重验并设不可破坏约束。
+   - [JAMS：裁判门控中间件搜索](../../updates/2026-12-03/#jams) · 2026-12-03
    - [Freehand：最小预设智能体框架](../../updates/2026-12-03/#freehand) · 2026-12-03
    - [TableLoop：量表演化式多模态表格化](../../updates/2026-12-02/#tableloop) · 2026-12-02
    - [SelfQuant：固定预算自量化](../../updates/2026-12-02/#selfquant) · 2026-12-02
@@ -187,7 +188,8 @@ toc = true
    - [Reglos：递归自我改进的自演化个人记忆智能体](../../updates/2026-11-05/#reglos) · 2026-11-05
    - [RSI 系统优化 Agent 的 Reward Hacking 与验证边界](../../updates/2026-11-04/#rsi-agent-reward-hacking) · 2026-11-04
    - [HarnessEvolve：基于参考轨迹的可靠智能体自我进化](../../updates/2026-11-02/#harnessevolve) · 2026-11-02
-7. **评判准则协同演化**：将提案、治理与评判置于独立边界；有确定性规范时冻结验证器，否则评判器演化须以用户需求、类型契约和留出任务锚定。
+7. **评判准则协同演化**：将提案、治理与评判置于独立边界；有规范时冻结任务必需的正确性与成本约束，删除无关行为等价要求；否则以需求、类型契约和留出任务锚定评判器。
+   - [Beyond Equivalence：任务级验证释放架构优化](../../updates/2026-12-03/#beyond-equivalence) · 2026-12-03
    - [LDV-RSI：确定性验证器自改进](../../updates/2026-12-01/#ldv-rsi) · 2026-12-01
    - [TabbyML多智能体团队：契约驱动系统优化](../../updates/2026-11-27/#tabbyml) · 2026-11-27
    - [MetaRSI/RSI²：双轴元递归自改进](../../updates/2026-11-24/#metarsi-rsi) · 2026-11-24
@@ -199,7 +201,10 @@ toc = true
    - [Veritas：面向智能体任务的自动验证器生成框架](../../updates/2026-11-12/#veritas) · 2026-11-12
    - [RSI 系统优化 Agent 的 Reward Hacking 与验证边界](../../updates/2026-11-04/#rsi-agent-reward-hacking) · 2026-11-04
    - [RuHarness：评判准则与智能体脚手架协同演化](../../updates/2026-10-29/#ruharness) · 2026-10-29
-8. **证据归因式修复**：结合轨迹与反事实检验，将故障归因到首个偏离点、具体决策或跨层共享的信息缺口；针对根因联动修复比逐层独立反思更少重复搜索。
+8. **证据归因式修复**：结合轨迹、回溯分支与反事实检验，将成败归因到首个偏离点、具体动作或生成假设；以窄化验证更新信念并给出修复线索，减少重复搜索。
+   - [ReBranch：回溯分支式自进化](../../updates/2026-12-03/#rebranch) · 2026-12-03
+   - [MESH：信念与方案协同演化](../../updates/2026-12-03/#mesh) · 2026-12-03
+   - [QC：段落质检与无快照回退](../../updates/2026-12-03/#item-69) · 2026-12-03
    - [Measure Then Revise：实测修订预算路由](../../updates/2026-12-01/#measure-then-revise) · 2026-12-01
    - [MASH：跨层脚手架优化](../../updates/2026-12-01/#mash) · 2026-12-01
    - [TransHarness：可迁移脚手架演化](../../updates/2026-11-26/#transharness) · 2026-11-26
@@ -213,6 +218,7 @@ toc = true
    - [RiseHarness：双轨迹驱动脚手架进化](../../updates/2026-11-17/#riseharness) · 2026-11-17
    - [HarnessEvolve：基于参考轨迹的可靠智能体自我进化](../../updates/2026-11-02/#harnessevolve) · 2026-11-02
 9. **持久状态促进迁移**：跨轮次保存结构化状态、修改理由、来源与适用边界，并分离不可变全局记录和决策视图；避免完整历史造成成本与语义漂移。
+   - [CAR-KV：条件式视觉KV增量传输](../../updates/2026-12-03/#car-kv-kv) · 2026-12-03
    - [SIM：经验记忆驱动持续改进](../../updates/2026-11-26/#sim) · 2026-11-26
    - [PRECEPT：失误驱动的安全原则演化](../../updates/2026-11-26/#precept) · 2026-11-26
    - [HoMe：评测驱动的记忆脚手架优化](../../updates/2026-11-26/#home) · 2026-11-26
@@ -248,8 +254,10 @@ toc = true
 10. **能力课程驱动进化**：递归改进应主动生成可验证环境或选择当前可学习任务，让失败逐步内化为技能，而非只在固定基准上反复搜索。
     - [R²Orch：通过技能内化与自博弈实现智能体编排的递归自我改进](../../updates/2026-11-03/#r-orch) · 2026-11-03
     - [The Trinity：能力驱动的多模态智能体递归自我改进](../../updates/2026-10-29/#the-trinity) · 2026-10-29
-11. **多层协同进化**：规划、执行、工作流、模型、记忆与交互环境相互耦合时，应联合优化相关层级或参与者；只改提示或单一模块易受系统瓶颈限制。
+11. **多层协同进化**：规划、工作流、模型、记忆与运行时耦合时，应联合优化；训练须建模实际推理引擎、设备精度及其独立偏差，单改一层易受瓶颈限制。
+    - [TIERFLOW：精度感知分层在线学习](../../updates/2026-12-03/#tierflow) · 2026-12-03
     - [Sage-Med-Harness：协同演进医疗组件生态](../../updates/2026-12-03/#sage-med-harness) · 2026-12-03
+    - [GRACE：泄漏分解式刷新重加权](../../updates/2026-12-03/#grace) · 2026-12-03
     - [MASA：异步拓扑路由联优](../../updates/2026-12-02/#masa) · 2026-12-02
     - [MASH：跨层脚手架优化](../../updates/2026-12-01/#mash) · 2026-12-01
     - [联合记忆量化：KV缓存与循环状态协同分配](../../updates/2026-12-01/#item-110) · 2026-12-01
@@ -294,6 +302,7 @@ toc = true
     - [SeaFlow：基于语义任务分解的自演化智能体工作流](../../updates/2026-11-03/#seaflow) · 2026-11-03
     - [LangChain 开源设计智能体 Content Studio 的 harness](../../updates/2026-10-29/#langchain-content-studio-harness) · 2026-10-29
 13. **长时运行系统基座**：持续在线的自进化智能体需持久运行时、故障隔离、状态迁移、最小权限、变更审查与看门狗自愈；门控机制本身也须独立验收并保留人工兜底。
+    - [智能体会话恢复：对话快照无损续跑](../../updates/2026-12-03/#item-79) · 2026-12-03
     - [Solution Factory：人类门控递归改进](../../updates/2026-12-01/#solution-factory) · 2026-12-01
     - [dots：常驻智能体自建系统](../../updates/2026-11-26/#dots) · 2026-11-26
     - [Wactorz：自编写边缘智能体运行时](../../updates/2026-11-25/#wactorz) · 2026-11-25
@@ -309,8 +318,9 @@ toc = true
     - [CoworkOS：面向真实世界自动化的长程智能体协作框架](../../updates/2026-11-04/#coworkos) · 2026-11-04
     - [LobeHub 的 Super-agent 组织协作实验](../../updates/2026-11-02/#lobehub-super-agent) · 2026-11-02
     - [DeepSeek提出下一代 Super-agent Harness 架构](../../updates/2026-11-02/#deepseek-super-agent-harness) · 2026-11-02
-14. **条件化资源路由**：按任务阶段、中间状态、实测成本与升级后的预期纠错收益门控模型、推理、工具和服务；廉价路径先筛选，仅将高收益难例交给高成本资源，并在分布外重校准。
+14. **条件化资源路由**：按阶段、状态、实测成本与预期纠错收益门控模型、推理、工具和在线训练；仅在剩余流量可回收更新成本时训练，高成本路径须在分布外重校准。
     - [LeanWAM：稀疏深度路由想象](../../updates/2026-12-03/#leanwam) · 2026-12-03
+    - [负载感知式投机训练调度](../../updates/2026-12-03/#item-86) · 2026-12-03
     - [Tractus：温控双模决策](../../updates/2026-12-02/#tractus) · 2026-12-02
     - [EpiArb：层级残差级联路由](../../updates/2026-12-02/#epiarb) · 2026-12-02
     - [ZenMargin：边际精炼双肢FP4注意力](../../updates/2026-12-01/#zenmargin-fp4) · 2026-12-01
@@ -372,7 +382,7 @@ toc = true
     - [MakoBORN：前瞻式量化程序合成](../../updates/2026-11-19/#makoborn) · 2026-11-19
     - [No Second Run：预训练RSI炼出801-30B-A3B模型](../../updates/2026-11-14/#no-second-run-rsi-801-30b-a3b) · 2026-11-14
     - [801-30B：将 RSI 引入前沿预训练](../../updates/2026-11-05/#801-30b-rsi) · 2026-11-05
-<!-- experience-seen: 2026-11-26/dfly2 2026-11-26/dots 2026-11-26/harness-learning 2026-11-26/home 2026-11-26/item-87 2026-11-26/precept 2026-11-26/qwen-image-hd 2026-11-26/roboevo 2026-11-26/sim 2026-11-26/sports-agent 2026-11-26/transharness 2026-11-27/molt-kv 2026-11-27/tabbyml 2026-11-28/adaptrouter 2026-11-28/ars-vlm 2026-11-28/boundary-aware-policy-learning 2026-11-28/kolpona 2026-11-28/shownow 2026-11-28/yggdrasil 2026-11-29/xing4-1-preview 2026-11-30/a-train 2026-11-30/coe-agent 2026-11-30/gleipnir 2026-11-30/milo 2026-11-30/rsa-896-ai-gpu 2026-11-30/zenattention 2026-12-01/a2optimizer-gpu 2026-12-01/actis 2026-12-01/altum 2026-12-01/biarbiter 2026-12-01/biomed-harness 2026-12-01/branchcert 2026-12-01/brapo 2026-12-01/delegate-or-pay 2026-12-01/enginetailor 2026-12-01/fantasyevo 2026-12-01/fas-kv 2026-12-01/forget-faster-think-shorter 2026-12-01/indexserve 2026-12-01/item-110 2026-12-01/item-162 2026-12-01/item-204 2026-12-01/item-232 2026-12-01/kvseal-kv 2026-12-01/lbr 2026-12-01/ldv-rsi 2026-12-01/mash 2026-12-01/measure-then-revise 2026-12-01/memrsi 2026-12-01/millie-2 2026-12-01/online-learning-for-llms 2026-12-01/pocketrl 2026-12-01/prefixchain 2026-12-01/ree-bon 2026-12-01/reinforcement-building 2026-12-01/solution-factory 2026-12-01/sparserepairer-kv 2026-12-01/srt 2026-12-01/stepquant 2026-12-01/tame 2026-12-01/ts-rsi 2026-12-01/weave 2026-12-01/zenmargin-fp4 2026-12-02/epiarb 2026-12-02/infix-v1 2026-12-02/masa 2026-12-02/selfquant 2026-12-02/tableloop 2026-12-02/tractus 2026-12-03/freehand 2026-12-03/leanwam 2026-12-03/sage-med-harness -->
+<!-- experience-seen: 2026-11-26/dfly2 2026-11-26/dots 2026-11-26/harness-learning 2026-11-26/home 2026-11-26/item-87 2026-11-26/precept 2026-11-26/qwen-image-hd 2026-11-26/roboevo 2026-11-26/sim 2026-11-26/sports-agent 2026-11-26/transharness 2026-11-27/molt-kv 2026-11-27/tabbyml 2026-11-28/adaptrouter 2026-11-28/ars-vlm 2026-11-28/boundary-aware-policy-learning 2026-11-28/kolpona 2026-11-28/shownow 2026-11-28/yggdrasil 2026-11-29/xing4-1-preview 2026-11-30/a-train 2026-11-30/coe-agent 2026-11-30/gleipnir 2026-11-30/milo 2026-11-30/rsa-896-ai-gpu 2026-11-30/zenattention 2026-12-01/a2optimizer-gpu 2026-12-01/actis 2026-12-01/altum 2026-12-01/biarbiter 2026-12-01/biomed-harness 2026-12-01/branchcert 2026-12-01/brapo 2026-12-01/delegate-or-pay 2026-12-01/enginetailor 2026-12-01/fantasyevo 2026-12-01/fas-kv 2026-12-01/forget-faster-think-shorter 2026-12-01/indexserve 2026-12-01/item-110 2026-12-01/item-162 2026-12-01/item-204 2026-12-01/item-232 2026-12-01/kvseal-kv 2026-12-01/lbr 2026-12-01/ldv-rsi 2026-12-01/mash 2026-12-01/measure-then-revise 2026-12-01/memrsi 2026-12-01/millie-2 2026-12-01/online-learning-for-llms 2026-12-01/pocketrl 2026-12-01/prefixchain 2026-12-01/ree-bon 2026-12-01/reinforcement-building 2026-12-01/solution-factory 2026-12-01/sparserepairer-kv 2026-12-01/srt 2026-12-01/stepquant 2026-12-01/tame 2026-12-01/ts-rsi 2026-12-01/weave 2026-12-01/zenmargin-fp4 2026-12-02/epiarb 2026-12-02/infix-v1 2026-12-02/masa 2026-12-02/selfquant 2026-12-02/tableloop 2026-12-02/tractus 2026-12-03/beyond-equivalence 2026-12-03/car-kv-kv 2026-12-03/freehand 2026-12-03/gated-deltanet 2026-12-03/grace 2026-12-03/item-54 2026-12-03/item-69 2026-12-03/item-79 2026-12-03/item-86 2026-12-03/jams 2026-12-03/leanwam 2026-12-03/mesh 2026-12-03/rebranch 2026-12-03/sage-med-harness 2026-12-03/sealkv 2026-12-03/tierflow -->
 <!-- research-experience:end -->
 
 ## 相关工作

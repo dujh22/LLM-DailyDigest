@@ -57,6 +57,7 @@ toc = true
    - [Evolving Agent Teams：可演化智能体团队突破优化局部最优](../../updates/2026-10-29/#evolving-agent-teams) · 2026-10-29
    - [DynaFlow：学习自由形式的多智能体编排](../../updates/2026-10-29/#dynaflow) · 2026-10-29
 2. **经验筛选与适配**：跨代经验应保留失败、证据与适用条件，实体群还需异步容错；策略提炼宜比较同一决策点的分支结果，共享前验证并匹配接收者状态，避免负迁移。
+   - [Group Evolution：证据盲审式群体演化](../../updates/2026-12-03/#group-evolution) · 2026-12-03
    - [SoPivot：分支未来驱动社交策略发现](../../updates/2026-12-01/#sopivot) · 2026-12-01
    - [经验共享与策略复用干扰](../../updates/2026-12-01/#item-133) · 2026-12-01
    - [ChipArc：验证器门控共享记忆](../../updates/2026-12-01/#chiparc) · 2026-12-01
@@ -80,6 +81,7 @@ toc = true
    - [共享记忆触发 LLM 智能体无提示协调：双实现锁定复现](../../updates/2026-11-12/#llm-3) · 2026-11-12
    - [s³：通过协作式多智能体强化学习扩展智能体群体](../../updates/2026-11-12/#item-215) · 2026-11-12
 5. **可执行验证闭环**：长程科学或可执行世界任务应将可复用的形式化接口、证明筛选、反驳实验、规格测试与主动干预嵌入循环；文本、视觉效果或单次回放不能替代验收。
+   - [Group Evolution：证据盲审式群体演化](../../updates/2026-12-03/#group-evolution) · 2026-12-03
    - [Scriptorium：交接验证式论文写作](../../updates/2026-12-02/#scriptorium) · 2026-12-02
    - [FormalGen：物理机制形式化验证](../../updates/2026-12-01/#formalgen) · 2026-12-01
    - [EnRealWorld：智能体式4D世界构建](../../updates/2026-12-01/#enrealworld-4d) · 2026-12-01
@@ -96,6 +98,7 @@ toc = true
    - [OpenAI多智能体生成纳维－斯托克斯证明，人类启动解读与核查](../../updates/2026-10-29/#openai) · 2026-10-29
    - [ClawsGO Science用Lean验证化学平衡猜想的细致平衡情形](../../updates/2026-10-29/#clawsgo-science-lean) · 2026-10-29
 6. **系统级协作评测**：不要用单体准确率或成员数代替群体能力；应以资源匹配基线、成员独立运行和重复世界审计协作增益、独立性损失及环境敏感性。
+   - [ArkBench：组合协同感知评测](../../updates/2026-12-03/#arkbench) · 2026-12-03
    - [Redundancy Is Not Independence：单体对照量化意见同质化](../../updates/2026-12-01/#redundancy-is-not-independence) · 2026-12-01
    - [重复世界验证社会结构涌现](../../updates/2026-11-28/#item-27) · 2026-11-28
    - [MASSys：服务基底敏感性评测](../../updates/2026-11-24/#massys) · 2026-11-24
@@ -143,7 +146,7 @@ toc = true
     - [多准则攻防种群竞争共演化](../../updates/2026-11-17/#item-83) · 2026-11-17
 15. **异构能力分层委派**：保留强模型负责规划与验收，将低难度、可验证子任务委派给本地小模型；按难度路由可降成本而不损害质量。
     - [Delegent：小模型子任务委派](../../updates/2026-11-26/#delegent) · 2026-11-26
-<!-- experience-seen: 2026-11-26/delegent 2026-11-26/prove 2026-11-27/tabbyml 2026-11-28/autorl 2026-11-28/fork 2026-11-28/item-27 2026-11-28/stateweaver 2026-11-30/ai-rsi 2026-11-30/coe-agent 2026-11-30/collective-intelligence-or-collective-er 2026-11-30/left-to-solve 2026-11-30/minimax 2026-12-01/autoconference 2026-12-01/chiparc 2026-12-01/crt 2026-12-01/enrealworld-4d 2026-12-01/formalgen 2026-12-01/frontier-llm-agents 2026-12-01/item-133 2026-12-01/mash 2026-12-01/redundancy-is-not-independence 2026-12-01/sopivot 2026-12-02/masa 2026-12-02/schelling-point-collusion 2026-12-02/scriptorium 2026-12-03/swarm -->
+<!-- experience-seen: 2026-11-26/delegent 2026-11-26/prove 2026-11-27/tabbyml 2026-11-28/autorl 2026-11-28/fork 2026-11-28/item-27 2026-11-28/stateweaver 2026-11-30/ai-rsi 2026-11-30/coe-agent 2026-11-30/collective-intelligence-or-collective-er 2026-11-30/left-to-solve 2026-11-30/minimax 2026-12-01/autoconference 2026-12-01/chiparc 2026-12-01/crt 2026-12-01/enrealworld-4d 2026-12-01/formalgen 2026-12-01/frontier-llm-agents 2026-12-01/item-133 2026-12-01/mash 2026-12-01/redundancy-is-not-independence 2026-12-01/sopivot 2026-12-02/masa 2026-12-02/schelling-point-collusion 2026-12-02/scriptorium 2026-12-03/arkbench 2026-12-03/group-evolution 2026-12-03/swarm -->
 <!-- research-experience:end -->
 
 ## 相关工作

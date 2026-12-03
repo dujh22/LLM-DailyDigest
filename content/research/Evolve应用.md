@@ -50,8 +50,9 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
    - [Praxist-RA：人类引导递归改进](../../updates/2026-12-01/#praxist-ra) · 2026-12-01
    - [Gemini：研发流水线递归自改进](../../updates/2026-12-01/#gemini) · 2026-12-01
    - [HFM：开放式自主科研协作](../../updates/2026-11-25/#hfm) · 2026-11-25
-2. **工具检查闭环**：工具或程序密集场景应先统一描述与接口，并检查决定结果的可执行中间状态，再据此迭代程序；仅评判最终输出会漏掉结构错误。
+2. **组件工具闭环**：工具或组件密集场景应统一描述、接口与兼容关系，沉淀已验证工作流，并检查可执行中间状态；仅评判最终输出会漏掉结构错误。
    - [VideoRSI：程序级四维验证自改进](../../updates/2026-12-03/#videorsi) · 2026-12-03
+   - [Sage-Med-Harness：协同演进医疗组件生态](../../updates/2026-12-03/#sage-med-harness) · 2026-12-03
    - [Fin-RSI：统一金融技能与自改进](../../updates/2026-11-25/#fin-rsi) · 2026-11-25
 3. **稀疏权重搜索**：成熟模型可优先搜索少量关键权重实现低成本自改进，不必默认采用端到端反向传播。
    - [智能体辅助气候模型权重编辑](../../updates/2026-12-02/#item-60) · 2026-12-02
@@ -68,7 +69,8 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
    - [黎曼猜想：形式化证明独立验证](../../updates/2026-11-29/#item-3) · 2026-11-29
    - [OpenAI Math：AI批量生成数学证明](../../updates/2026-11-26/#openai-math-ai) · 2026-11-26
    - [Cogentic：自主证明分解复杂度](../../updates/2026-11-26/#cogentic) · 2026-11-26
-5. **混合式科学发现**：开放式科学发现宜由LLM编排数据生成，以可解释窄模型和符号工具提出假设，再用反例与分区检验筛选。
+5. **混合式科学发现**：开放式科学发现宜由LLM编排数据生成，以可解释窄模型和符号工具提出假设；在正反向搜索中用反例校准中间目标，再以分区检验筛选。
+   - [反例引导双向推理](../../updates/2026-12-03/#item-89) · 2026-12-03
    - [PatternMiner：小模型解释驱动数学发现](../../updates/2026-11-26/#patternminer) · 2026-11-26
    - [AI Buckingham：跨区间量纲标度发现](../../updates/2026-11-26/#ai-buckingham) · 2026-11-26
 6. **证据约束演化**：经验复用或系统演化应绑定适用条件、证据溯源和执行验证，并用受限编辑、回放审计与性能容差阻断错误累积。
@@ -80,6 +82,7 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
    - [PowerFix：物理引导迭代修复](../../updates/2026-11-26/#powerfix) · 2026-11-26
    - [EGSE：证据溯源式技能演化](../../updates/2026-11-26/#egse) · 2026-11-26
 7. **常驻智能体治理**：常驻智能体接入多应用前，应建立最小授权、全程审计和人工兜底；单项任务能力不足以支撑长期自主运行。
+   - [Dots：万款插件与虚拟执行](../../updates/2026-12-03/#dots) · 2026-12-03
    - [dots：常驻智能体自建系统](../../updates/2026-11-26/#dots) · 2026-11-26
 8. **技能调用诊断**：评测技能型智能体时应同时测自主与引导执行；两者差距可定位技能欠用，避免把脚手架缺陷误判为模型能力。
    - [MedSkill-E²：医疗技能评测与演化](../../updates/2026-11-26/#medskill-e) · 2026-11-26
@@ -93,7 +96,8 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
     - [Left to Solve：众包智能体证明流水线](../../updates/2026-11-30/#left-to-solve) · 2026-11-30
     - [黎曼猜想衍生成果：Lean链式形式化验证](../../updates/2026-11-30/#lean) · 2026-11-30
     - [AxiomProver：模块复用与开曲线证明](../../updates/2026-11-30/#axiomprover) · 2026-11-30
-12. **轨迹经验蒸馏**：部署后适应用户漂移时，应把交互轨迹蒸馏为可迁移的中间经验再更新策略，避免用单一奖励丢失可复用监督。
+12. **部署漂移适应**：部署后适应分布漂移时，应按反馈条件选择更新信号：有交互轨迹时蒸馏可迁移经验，无标签数据流则持续测试时学习。
+    - [供应链持续测试时学习：无标签在线适应](../../updates/2026-12-03/#item-94) · 2026-12-03
     - [OEAR：在策略经验蒸馏](../../updates/2026-11-30/#oear) · 2026-11-30
 13. **交互双方共演化**：多阶段交互中若任一方行为会漂移，应让双方模型共同更新，并把跨阶段有效决策沉淀为策略图等可复用结构。
     - [CoE-Agent：医患共演化策略图](../../updates/2026-11-30/#coe-agent) · 2026-11-30
@@ -101,7 +105,7 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
     - [EvoScore：进化装箱评分规则](../../updates/2026-11-30/#evoscore) · 2026-11-30
 15. **稀缺评测校准**：真实评测稀缺时，可用持续校准的本地代理维持递归改进；人类应解释稀缺反馈并纠偏代理，而非逐步代做方法设计。
     - [Praxist-RA：人类引导递归改进](../../updates/2026-12-01/#praxist-ra) · 2026-12-01
-<!-- experience-seen: 2026-11-26/ai-assisted-programming-and-labor-demand 2026-11-26/ai-buckingham 2026-11-26/cogentic 2026-11-26/dots 2026-11-26/egse 2026-11-26/medskill-e 2026-11-26/openai-math-ai 2026-11-26/patternminer 2026-11-26/powerfix 2026-11-26/sports-agent 2026-11-27/i2vt 2026-11-27/play2evolve 2026-11-28/casper 2026-11-28/gameanything 2026-11-28/stateweaver 2026-11-29/item-3 2026-11-30/axiomprover 2026-11-30/coe-agent 2026-11-30/deepmind-rsi 2026-11-30/evoscore 2026-11-30/item-12 2026-11-30/lean 2026-11-30/left-to-solve 2026-11-30/oear 2026-11-30/rsa-896-ai-gpu 2026-11-30/skyladder 2026-11-30/vp-vnp 2026-12-01/axiom-erh 2026-12-01/beyond-automation 2026-12-01/biomed-harness 2026-12-01/claude 2026-12-01/cytocoscientist 2026-12-01/gemini 2026-12-01/gemini-4-carbon 2026-12-01/hope 2026-12-01/item-221 2026-12-01/loom 2026-12-01/playcompass 2026-12-01/praxist-ra 2026-12-02/egbo 2026-12-02/flex 2026-12-02/item-60 2026-12-02/muse-charm 2026-12-02/opal 2026-12-03/videorsi -->
+<!-- experience-seen: 2026-11-26/ai-assisted-programming-and-labor-demand 2026-11-26/ai-buckingham 2026-11-26/cogentic 2026-11-26/dots 2026-11-26/egse 2026-11-26/medskill-e 2026-11-26/openai-math-ai 2026-11-26/patternminer 2026-11-26/powerfix 2026-11-26/sports-agent 2026-11-27/i2vt 2026-11-27/play2evolve 2026-11-28/casper 2026-11-28/gameanything 2026-11-28/stateweaver 2026-11-29/item-3 2026-11-30/axiomprover 2026-11-30/coe-agent 2026-11-30/deepmind-rsi 2026-11-30/evoscore 2026-11-30/item-12 2026-11-30/lean 2026-11-30/left-to-solve 2026-11-30/oear 2026-11-30/rsa-896-ai-gpu 2026-11-30/skyladder 2026-11-30/vp-vnp 2026-12-01/axiom-erh 2026-12-01/beyond-automation 2026-12-01/biomed-harness 2026-12-01/claude 2026-12-01/cytocoscientist 2026-12-01/gemini 2026-12-01/gemini-4-carbon 2026-12-01/hope 2026-12-01/item-221 2026-12-01/loom 2026-12-01/playcompass 2026-12-01/praxist-ra 2026-12-02/egbo 2026-12-02/flex 2026-12-02/item-60 2026-12-02/muse-charm 2026-12-02/opal 2026-12-03/dots 2026-12-03/item-89 2026-12-03/item-94 2026-12-03/parsec 2026-12-03/sage-med-harness 2026-12-03/videorsi -->
 <!-- research-experience:end -->
 
 ## 相关工作

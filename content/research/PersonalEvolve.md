@@ -64,7 +64,9 @@ toc = true
    - [UAPM：从未来交互学习的不确定性感知动态用户画像](../../updates/2026-11-12/#uapm) · 2026-11-12
    - [WeFair：基于反馈保真度的短视频个性化查询改写](../../updates/2026-11-03/#wefair) · 2026-11-03
    - [HABIT-Bench：评估智能体从长期弱证据中归纳用户习惯](../../updates/2026-10-29/#habit-bench) · 2026-10-29
-4. **证据保真记忆**：长期记忆应保留局部语境与原始证据，按多视图组织；留存依权限、错误代价和工作流影响决策。检索前用全局画像选访问策略，并联合比较候选的更新、冲突与互补。
+4. **证据保真记忆**：长期记忆应保留局部语境与原始证据，按共同评价对象串联多视图；留存依权限与错误代价决策。检索时随查询划分证据边界，并比较更新、冲突与互补。
+   - [Opinion-Target Memory：观点目标式长期记忆](../../updates/2026-12-03/#opinion-target-memory) · 2026-12-03
+   - [D-ACR：查询时动态对话检索](../../updates/2026-12-03/#d-acr) · 2026-12-03
    - [Vernier：单遍联合证据筛选](../../updates/2026-12-01/#vernier) · 2026-12-01
    - [Situated Memory：情境价值驱动的记忆留存](../../updates/2026-12-01/#situated-memory) · 2026-12-01
    - [GistPilot：用户轨迹引导的自适应记忆访问](../../updates/2026-12-01/#gistpilot) · 2026-12-01
@@ -75,7 +77,8 @@ toc = true
    - [KV-LTM：会话KV缓存长期记忆](../../updates/2026-11-18/#kv-ltm-kv) · 2026-11-18
    - [Axis-LoRA：面向个人记忆检索的多轴嵌入适配](../../updates/2026-11-08/#axis-lora) · 2026-11-08
    - [ETAMem：面向长期对话智能体的异构记忆解耦与对齐](../../updates/2026-10-29/#etamem) · 2026-10-29
-5. **历史自监督**：无标注或失败轨迹应经环境验证，转成带证据问答、局部修复对比或可迁移经验，而非单一奖励。终局反馈应拆为逐步、逐用户信用，先优化记忆再谨慎蒸馏。
+5. **历史自监督**：无标注或失败轨迹应经环境验证，转成带证据问答、局部修复对比或可迁移经验。终局反馈须逐步、逐用户且奖惩分轴归因，先优化记忆再谨慎蒸馏。
+   - [KuaFu-Credit：奖惩解耦逐轮信用分配](../../updates/2026-12-03/#kuafu-credit) · 2026-12-03
    - [Sleep-Time Training：睡眠期经验内化](../../updates/2026-12-01/#sleep-time-training) · 2026-12-01
    - [OEAR：在策略经验蒸馏](../../updates/2026-11-30/#oear) · 2026-11-30
    - [PMR：面向用户个性化记忆更新的细粒度信用分配](../../updates/2026-11-12/#pmr) · 2026-11-12
@@ -132,7 +135,7 @@ toc = true
     - [EpiCoach：面向个体生理建模的智能体贝叶斯实验设计](../../updates/2026-10-30/#epicoach) · 2026-10-30
 15. **托管导向指标**：Personal Agent应以事务托管量、完成率、长期托管留存和人工接管率衡量进化收益，而非使用时长或活跃度。
     - [Personal Agent 的北极星指标：从活跃度转向事务托管](../../updates/2026-11-13/#personal-agent) · 2026-11-13
-<!-- experience-seen: 2026-11-25/wasp 2026-11-26/p-fedskill 2026-11-26/procedure-memory 2026-11-28/contextfact 2026-11-28/merit 2026-11-30/oear 2026-12-01/autopersona 2026-12-01/btn 2026-12-01/gistpilot 2026-12-01/jarvis-bench 2026-12-01/memrsi 2026-12-01/mindmem 2026-12-01/prism 2026-12-01/situated-memory 2026-12-01/sleep-time-training 2026-12-01/vernier 2026-12-02/lit -->
+<!-- experience-seen: 2026-11-26/p-fedskill 2026-11-26/procedure-memory 2026-11-28/contextfact 2026-11-28/merit 2026-11-30/oear 2026-12-01/autopersona 2026-12-01/btn 2026-12-01/gistpilot 2026-12-01/jarvis-bench 2026-12-01/memrsi 2026-12-01/mindmem 2026-12-01/prism 2026-12-01/situated-memory 2026-12-01/sleep-time-training 2026-12-01/vernier 2026-12-02/lit 2026-12-03/d-acr 2026-12-03/kuafu-credit 2026-12-03/opinion-target-memory -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -44,6 +44,8 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **混合长上下文架构**：长上下文宜用线性或循环状态管全局、局部注意力保精度；动态Top-k稀疏注意力在有限深度有结构性瓶颈。视觉记忆可独立扩展，循环状态需选择性写入并保护长寿命误差方向。
+   - [PheromoneLM：岭回归高阶绑定记忆](../../updates/2026-12-03/#pheromonelm) · 2026-12-03
+   - [混合语言模型：循环写键、注意力读值](../../updates/2026-12-03/#item-54) · 2026-12-03
    - [Sparse Transformer：稀疏注意力平均情形下界](../../updates/2026-12-02/#sparse-transformer) · 2026-12-02
    - [MeT：独立扩展视觉记忆](../../updates/2026-12-02/#met) · 2026-12-02
    - [Stiefel-Tucker Memory：四维立方核快权重记忆](../../updates/2026-12-01/#stiefel-tucker-memory) · 2026-12-01
@@ -77,6 +79,7 @@ toc = true
    - [长上下文混合架构：线性注意力与滑窗注意力的协同机制](../../updates/2026-11-01/#item-11) · 2026-11-01
    - [文心 Unlimited OCR 2 开源：KV 缓存降低 96%](../../updates/2026-10-29/#unlimited-ocr-2-kv-96) · 2026-10-29
 2. **模型看有效算力**：评估大模型应看激活参数、每Token计算、通信、缓存与全任务成本；模型结构、分片和算子须适配硬件，纸面规模只有转化为稳定吞吐才有价值。
+   - [LFM3：硬件协同原生多模态](../../updates/2026-12-03/#lfm3) · 2026-12-03
    - [Ergo：开放权重智能体编程](../../updates/2026-12-03/#ergo) · 2026-12-03
    - [Step 5：智能与Token效率双提升](../../updates/2026-12-02/#step-5-token) · 2026-12-02
    - [Direct Access Attention：整数寻址式注意力](../../updates/2026-12-02/#direct-access-attention) · 2026-12-02
@@ -241,7 +244,8 @@ toc = true
     - [OpenAI GPT-6.2 Astra与Claude 5.5旗舰模型曝光](../../updates/2026-11-03/#openai-gpt-6-2-astra-claude-5-5) · 2026-11-03
     - [Google DeepMind 发布旗舰模型 Gemini 4 Carbon](../../updates/2026-10-30/#google-deepmind-gemini-4-carbon) · 2026-10-30
     - [Gemini 4 Carbon发布：强化长程编程、安全防御与成本效率](../../updates/2026-10-29/#gemini-4-carbon) · 2026-10-29
-14. **结构化复用模型先验**：新任务应优先复用成熟基座；轻量适配需按结构差异设计更新子空间或可门控模块，避免只加秩或混合损失导致能力冲突。
+14. **结构化复用模型先验**：新任务应优先复用成熟基座；轻量适配应按结构差异选择更新子空间、可门控模块或冻结骨干后重接计算图，避免能力冲突。
+    - [APT：冻结骨干的架构后训练](../../updates/2026-12-03/#apt) · 2026-12-03
     - [ARS-VLM：视觉对齐增强随机搜索](../../updates/2026-11-28/#ars-vlm) · 2026-11-28
     - [PMOPD：子空间保护式多教师蒸馏](../../updates/2026-11-25/#pmopd) · 2026-11-25
     - [Native LAM：世界模型提炼潜在动作](../../updates/2026-11-25/#native-lam) · 2026-11-25
@@ -257,6 +261,7 @@ toc = true
     - [ReLift：将稠密三维跟踪转化为轨迹修复](../../updates/2026-11-03/#relift) · 2026-11-03
     - [FrameForge：借助视频基础模型先验统一图像生成](../../updates/2026-11-03/#frameforge) · 2026-11-03
 15. **推理预算应可调**：推理计算应与输出长度解耦并按输入调节循环深度、复用跨轮缓存；循环增益须控制网络形状、优化器与额外计算后再归因，参数重访本身未必有效。
+    - [DLA：跨循环KV分解压缩](../../updates/2026-12-03/#dla-kv) · 2026-12-03
     - [LoopTitan：解构参数重访增益](../../updates/2026-12-02/#looptitan) · 2026-12-02
     - [Altum：权重重写扩展循环深度](../../updates/2026-12-01/#altum) · 2026-12-01
     - [MoLT：KV记忆式循环复用](../../updates/2026-11-27/#molt-kv) · 2026-11-27
@@ -277,7 +282,7 @@ toc = true
     - [商汤开源循环架构模型 SenseNova Loop-9B-Preview](../../updates/2026-11-03/#sensenova-loop-9b-preview) · 2026-11-03
     - [LARC：统一多模态模型的连续空间潜在推理](../../updates/2026-11-03/#larc) · 2026-11-03
     - [Mistral发布万亿参数开放权重模型Large 4](../../updates/2026-10-31/#mistral-large-4) · 2026-10-31
-<!-- experience-seen: 2026-11-26/aliceai-foundation 2026-11-26/antom 2026-11-26/gemini-4-neon 2026-11-26/gpt-6-2-sol 2026-11-26/lingsante-medguard 2026-11-26/loomformer 2026-11-26/qwen-image-hd 2026-11-26/s-mind 2026-11-26/ssa 2026-11-26/swgdn 2026-11-27/docseam 2026-11-27/dylomo-dit 2026-11-27/molt-kv 2026-11-27/sage-med 2026-11-28/ars-vlm 2026-11-28/item-23 2026-11-28/motubrain-2-0 2026-11-28/pixelone 2026-11-28/stable-gated-deltanet-2 2026-11-28/yggdrasil 2026-11-29/801 2026-11-29/xing4-1-preview 2026-12-01/altum 2026-12-01/clone-invariant-choice-heads 2026-12-01/dynamic-duos 2026-12-01/fast-weights-recurrent-transformer-kv 2026-12-01/intern-med 2026-12-01/lightdecision-1 2026-12-01/mindmem 2026-12-01/olmicro 2026-12-01/osler 2026-12-01/step-5-token 2026-12-01/stepquant 2026-12-01/stiefel-tucker-memory 2026-12-01/youtu-vl-2-0 2026-12-02/direct-access-attention 2026-12-02/infix-v1 2026-12-02/looptitan 2026-12-02/met 2026-12-02/mundo 2026-12-02/sampler-drift 2026-12-02/semantic-forcing 2026-12-02/slai-t-rex-v2 2026-12-02/spanner 2026-12-02/sparse-transformer 2026-12-02/step-5-token 2026-12-02/tractus 2026-12-02/universal-scaling-law 2026-12-03/ergo 2026-12-03/glm-5-4 2026-12-03/leanwam 2026-12-03/life-vlr 2026-12-03/sage-interaction -->
+<!-- experience-seen: 2026-11-26/aliceai-foundation 2026-11-26/antom 2026-11-26/gemini-4-neon 2026-11-26/gpt-6-2-sol 2026-11-26/lingsante-medguard 2026-11-26/loomformer 2026-11-26/qwen-image-hd 2026-11-26/s-mind 2026-11-26/ssa 2026-11-26/swgdn 2026-11-27/docseam 2026-11-27/dylomo-dit 2026-11-27/molt-kv 2026-11-27/sage-med 2026-11-28/ars-vlm 2026-11-28/item-23 2026-11-28/motubrain-2-0 2026-11-28/pixelone 2026-11-28/stable-gated-deltanet-2 2026-11-28/yggdrasil 2026-11-29/801 2026-11-29/xing4-1-preview 2026-12-01/altum 2026-12-01/clone-invariant-choice-heads 2026-12-01/dynamic-duos 2026-12-01/fast-weights-recurrent-transformer-kv 2026-12-01/intern-med 2026-12-01/lightdecision-1 2026-12-01/mindmem 2026-12-01/olmicro 2026-12-01/osler 2026-12-01/step-5-token 2026-12-01/stepquant 2026-12-01/stiefel-tucker-memory 2026-12-01/youtu-vl-2-0 2026-12-02/direct-access-attention 2026-12-02/infix-v1 2026-12-02/looptitan 2026-12-02/met 2026-12-02/mundo 2026-12-02/sampler-drift 2026-12-02/semantic-forcing 2026-12-02/slai-t-rex-v2 2026-12-02/spanner 2026-12-02/sparse-transformer 2026-12-02/step-5-token 2026-12-02/tractus 2026-12-02/universal-scaling-law 2026-12-03/apt 2026-12-03/dla-kv 2026-12-03/ergo 2026-12-03/glm-5-4 2026-12-03/item-54 2026-12-03/leanwam 2026-12-03/lfm3 2026-12-03/life-vlr 2026-12-03/pheromonelm 2026-12-03/sage-interaction -->
 <!-- research-experience:end -->
 
 ## 相关工作

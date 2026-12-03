@@ -44,7 +44,8 @@ AI 辅助的人类进化（AI-augmented human evolution）关注"人这一侧"�
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **隐性建议效应**：AI建议可显著改变专家判断，而用户常低估这种影响；高风险协作应记录建议暴露，并用真实结果校准信任。
+1. **建议暴露效应**：AI对判断的实际影响取决于建议效力与自然使用中的暴露机会；高风险协作应记录暴露，并用真实结果校准风险。
+   - [隐性AI劝服的八周实地实验](../../updates/2026-12-03/#item-95) · 2026-12-03
    - [Anthropic实验：AI建议显著影响专家决策与自我归因](../../updates/2026-10-29/#anthropic-ai) · 2026-10-29
 2. **行动边界互补**：选择AI决策支持不能只看单体准确率或预测增益；应同时测人机证据相关性，以及人类信号能否跨越奖励诱导的最优行动边界。
    - [Boundary Regret：衡量人类决策增益](../../updates/2026-12-02/#boundary-regret) · 2026-12-02
@@ -77,7 +78,8 @@ AI 辅助的人类进化（AI-augmented human evolution）关注"人这一侧"�
 10. **组织流程共演**：专业AI的工时节省不会自动兑现；应让用户按真实故障持续改造工具、审校流程和激励机制。
     - [Anthropic企业调研：组织流程制约AI价值](../../updates/2026-11-26/#anthropic-ai) · 2026-11-26
     - [实践生长型 AI 工具：用户与软件协同演化范式](../../updates/2026-11-08/#item-47) · 2026-11-08
-11. **间歇监督接口**：后台智能体应以人类可读的脚本、决策轨迹和边界保存任务状态，让人能按检查点恢复理解并介入，而非持续盯守。
+11. **间歇监督接口**：后台智能体应保存人类可读的任务状态，并以独立验证规则、授权边界和例外检查点支持介入，而非要求持续盯守或逐次审码。
+    - [Review by Exception：审查验证而非代码](../../updates/2026-12-03/#review-by-exception) · 2026-12-03
     - [AI 编程反思：人类可读的协作层](../../updates/2026-12-01/#item-4) · 2026-12-01
     - [Calm Agent：间歇注意式交互](../../updates/2026-11-25/#calm-agent) · 2026-11-25
 12. **初级通道空心化**：AI编程的近期冲击主要压缩编码密集型初级招聘；复杂、依赖情境判断的任务更能保留岗位，培养应转向设计、验证和整合。
@@ -94,7 +96,7 @@ AI 辅助的人类进化（AI-augmented human evolution）关注"人这一侧"�
     - [黎曼猜想形式化证明：多内核交叉验真](../../updates/2026-11-23/#item-7) · 2026-11-23
 15. **双目标任务分配**：人机分工要同时优化任务绩效与人的工作体验，显式建模对厌恶任务的规避，并随风险和决策主体调整权重。
     - [人机任务分配：绩效与体验协同权衡](../../updates/2026-11-25/#item-83) · 2026-11-25
-<!-- experience-seen: 2026-11-25/ai-assisted-programming 2026-11-25/calm-agent 2026-11-25/chatwise 2026-11-25/item-83 2026-11-26/ai-assisted-programming-and-labor-demand 2026-11-26/anthropic-ai 2026-11-26/item-44 2026-11-29/item-3 2026-12-01/beyond-automation 2026-12-01/item-221 2026-12-01/item-4 2026-12-01/praxist-ra 2026-12-01/quantifying-human-ai-synergy 2026-12-02/boundary-regret 2026-12-02/vibe-check-ai -->
+<!-- experience-seen: 2026-11-26/ai-assisted-programming-and-labor-demand 2026-11-26/anthropic-ai 2026-11-26/item-44 2026-11-29/item-3 2026-12-01/beyond-automation 2026-12-01/item-221 2026-12-01/item-4 2026-12-01/praxist-ra 2026-12-01/quantifying-human-ai-synergy 2026-12-02/boundary-regret 2026-12-02/vibe-check-ai 2026-12-03/item-95 2026-12-03/review-by-exception -->
 <!-- research-experience:end -->
 
 ## 相关工作

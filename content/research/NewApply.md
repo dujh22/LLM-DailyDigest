@@ -100,6 +100,7 @@ toc = true
 7. **主动观察**：长视频任务应先规划观察位置并补取关键证据，再生成或行动；均匀处理全部输入常浪费算力并遗漏重点。
    - [Reviso：面向视频字幕生成的优先级引导主动观察](../../updates/2026-11-04/#reviso) · 2026-11-04
 8. **可审计任务闭环**：高风险智能体应以可执行约束、局部证据、动态验证和权限控制限定搜索，并保留溯源；风险评测须分离模型失误、护栏与恢复能力，优先保证操作可撤销。
+   - [PARSEC：探测协调式安全空管框架](../../updates/2026-12-03/#parsec) · 2026-12-03
    - [OpenShell：可定制权限的智能体安全运行时](../../updates/2026-12-02/#openshell) · 2026-12-02
    - [数据库智能体错误损失分层评测](../../updates/2026-11-28/#item-13) · 2026-11-28
    - [VibeVideoAgent：多时钟闭环感知](../../updates/2026-11-27/#vibevideoagent) · 2026-11-27
@@ -159,6 +160,7 @@ toc = true
     - [uni-robot-agent：面向开源机器人智能体的统一 Harness](../../updates/2026-11-04/#uni-robot-agent-harness) · 2026-11-04
     - [优必选发布Thinker-Sim具身智能仿真平台](../../updates/2026-11-03/#thinker-sim) · 2026-11-03
 14. **可信事务托管**：个人智能体需打通私有上下文、跨应用连接与细粒度授权；长程事务宜由定时或变化事件按需唤醒，并以托管完成率、留存和接管率评估。
+    - [Dots：万款插件与虚拟执行](../../updates/2026-12-03/#dots) · 2026-12-03
     - [Muse Charm：独立联网的可穿戴智能体](../../updates/2026-12-02/#muse-charm) · 2026-12-02
     - [dots：常驻智能体自建系统](../../updates/2026-11-26/#dots) · 2026-11-26
     - [Grok Bot：定时联网自动找折扣](../../updates/2026-11-24/#grok-bot) · 2026-11-24
@@ -172,7 +174,7 @@ toc = true
     - [Grok Bot：约束验证驱动开发](../../updates/2026-11-23/#grok-bot) · 2026-11-23
     - [编程基准高分不等于实际产出](../../updates/2026-11-19/#item-49) · 2026-11-19
     - [GPT-6.2 Astra：基准满分却实务失灵](../../updates/2026-11-18/#gpt-6-2-astra) · 2026-11-18
-<!-- experience-seen: 2026-11-26/acap 2026-11-26/agnes-harness 2026-11-26/anthropic-ai 2026-11-26/antom 2026-11-26/dots 2026-11-26/lingsante-medguard 2026-11-26/partagent 2026-11-26/pax 2026-11-26/powerfix 2026-11-27/pixelmatte 2026-11-27/vibevideoagent 2026-11-28/item-13 2026-11-30/minimax 2026-12-01/agent 2026-12-01/eponax 2026-12-02/data-isolated-agent-harness 2026-12-02/livecue 2026-12-02/muse-charm 2026-12-02/openshell 2026-12-02/slai-t-rex-v2 2026-12-03/sage-interaction -->
+<!-- experience-seen: 2026-11-26/acap 2026-11-26/agnes-harness 2026-11-26/anthropic-ai 2026-11-26/antom 2026-11-26/dots 2026-11-26/lingsante-medguard 2026-11-26/partagent 2026-11-26/pax 2026-11-26/powerfix 2026-11-27/pixelmatte 2026-11-27/vibevideoagent 2026-11-28/item-13 2026-11-30/minimax 2026-12-01/agent 2026-12-01/eponax 2026-12-02/data-isolated-agent-harness 2026-12-02/livecue 2026-12-02/muse-charm 2026-12-02/openshell 2026-12-02/slai-t-rex-v2 2026-12-03/dots 2026-12-03/parsec 2026-12-03/sage-interaction -->
 <!-- research-experience:end -->
 
 ## 相关工作

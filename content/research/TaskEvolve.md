@@ -44,6 +44,8 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **可执行性先验**：将文字意图绑定真实资源与必要状态变化，再经探测运行、缺陷修复和结果验收生成任务；应验结果而非固定调用序列。
+   - [WebRelay：先规划后措辞的可验证任务合成](../../updates/2026-12-03/#webrelay) · 2026-12-03
+   - [Loop2Scenic：闭环视觉反馈场景生成](../../updates/2026-12-03/#loop2scenic) · 2026-12-03
    - [StateForge：状态变化监督合成长程数据](../../updates/2026-12-01/#stateforge) · 2026-12-01
    - [Seed-Evolve-X：多策略演化任务合成](../../updates/2026-12-01/#seed-evolve-x) · 2026-12-01
    - [CrossEnv：跨环境可验证任务合成](../../updates/2026-11-19/#crossenv) · 2026-11-19
@@ -87,7 +89,7 @@ toc = true
     - [AgentAssemble：双循环技能自进化](../../updates/2026-12-01/#agentassemble) · 2026-12-01
 14. **持久状态归因**：长程交互应从同一持久状态分支执行备选动作并续跑，以终局差异归因早期决策；不要将终局反馈笼统传播给整条轨迹。
     - [FACT：受控轨迹动作归因](../../updates/2026-12-01/#fact) · 2026-12-01
-<!-- experience-seen: 2026-11-27/play2evolve 2026-11-27/vibevideoagent 2026-11-28/gameanything 2026-11-28/memphis 2026-12-01/aaaworld 2026-12-01/agentassemble 2026-12-01/fact 2026-12-01/playcompass 2026-12-01/seed-evolve-x 2026-12-01/stateforge 2026-12-03/videorsi -->
+<!-- experience-seen: 2026-11-27/play2evolve 2026-11-27/vibevideoagent 2026-11-28/gameanything 2026-11-28/memphis 2026-12-01/aaaworld 2026-12-01/agentassemble 2026-12-01/fact 2026-12-01/playcompass 2026-12-01/seed-evolve-x 2026-12-01/stateforge 2026-12-03/loop2scenic 2026-12-03/videorsi 2026-12-03/webrelay -->
 <!-- research-experience:end -->
 
 ## 相关工作

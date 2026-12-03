@@ -75,7 +75,9 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
    - [P-TAP：会话适配器渐进投毒](../../updates/2026-11-25/#p-tap) · 2026-11-25
    - [RoTTT：旋转监督式测试时训练](../../updates/2026-11-24/#rottt) · 2026-11-24
    - [LoCo-WAM：测试时训练延展长上下文](../../updates/2026-11-23/#loco-wam) · 2026-11-23
-3. **累积式自改进**：独立重采样不会形成自进化；应以不确定性或不可约视角分歧定位失败分叉，保留局部正确步骤，并将异质失败抽象为可迁移经验或写回权重。
+3. **累积式自改进**：独立重采样不会形成自进化；应以不确定性或视角分歧定位失败分叉，让数据生成追踪当前策略盲区，并将纠错经验抽象为可迁移技能或写回权重。
+   - [SC2SE：纠错经验驱动技能演化](../../updates/2026-12-03/#sc2se) · 2026-12-03
+   - [OPSE：零数据在策略自进化](../../updates/2026-12-03/#opse) · 2026-12-03
    - [多立场递归反思](../../updates/2026-12-02/#item-45) · 2026-12-02
    - [RECAST：分块信用驱动递归自改进](../../updates/2026-12-01/#recast) · 2026-12-01
    - [OPSD：错误轨迹也能自蒸馏](../../updates/2026-12-01/#opsd) · 2026-12-01
@@ -84,6 +86,7 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
    - [TT-RSI：测试时递归自我改进](../../updates/2026-11-25/#tt-rsi) · 2026-11-25
    - [LCE：失败模式多样性诊断](../../updates/2026-11-25/#lce) · 2026-11-25
 4. **推理资源动态分配**：缓存、注意力、推理深度与重规划应按不确定性、状态质量及升级纠错收益动态配置；上下游冲突可作路由信号，高熵时刷新缓存。长文先压成先验地图再选择性重读。
+   - [QC：段落质检与无快照回退](../../updates/2026-12-03/#item-69) · 2026-12-03
    - [Tractus：温控双模决策](../../updates/2026-12-02/#tractus) · 2026-12-02
    - [EpiArb：层级残差级联路由](../../updates/2026-12-02/#epiarb) · 2026-12-02
    - [SparseRepairer：熵触发KV刷新](../../updates/2026-12-01/#sparserepairer-kv) · 2026-12-01
@@ -100,11 +103,15 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
    - [TruSuCo：局部续写驱动的状态压缩](../../updates/2026-11-25/#trusuco) · 2026-11-25
    - [Markovian Reasoning LLM：结构化状态缓存压缩](../../updates/2026-11-24/#markovian-reasoning-llm) · 2026-11-24
    - [ORION：精确规范状态监督](../../updates/2026-11-23/#orion) · 2026-11-23
-6. **预算塑造停止策略**：固定长度上限会被内化为停止策略并限制测试时扩展；稳定控制推理档位需状态级专属监督，循环模型还可用记忆衰减率调节冗余思考。
+6. **预算塑造停止策略**：固定长度上限会被内化为停止策略并限制测试时扩展；纠偏与早停宜用状态级监督，循环模型还须约束隐藏状态更新或记忆衰减，避免加深迭代导致过度思考。
+   - [SeDER：自教学推理重定向与早停](../../updates/2026-12-03/#seder) · 2026-12-03
+   - [RLD：潜动态校正式循环推理](../../updates/2026-12-03/#rld) · 2026-12-03
    - [Forget Faster, Think Shorter：记忆衰减缩短推理](../../updates/2026-12-01/#forget-faster-think-shorter) · 2026-12-01
    - [推理强度训练：密集目标分离强度层级](../../updates/2026-11-25/#item-56) · 2026-11-25
    - [Budget Internalization：固定预算内化约束](../../updates/2026-11-20/#budget-internalization) · 2026-11-20
 7. **强化学习起飞条件**：SFT应建立输出结构并以不可约数据排除捷径；RL起飞须有足够成功事件，早期多释放已有模式，后期再正交精炼。组规模按梯度不确定性调节，且通常不能补造缺失的组合能力。
+   - [PAC后训练理论：刻画可学性边界](../../updates/2026-12-03/#pac) · 2026-12-03
+   - [解耦基座与强化学习贡献](../../updates/2026-12-03/#item-81) · 2026-12-03
    - [Steepest Paths First：Fisher几何解耦推理强化](../../updates/2026-12-02/#steepest-paths-first-fisher) · 2026-12-02
    - [不可约监督驱动组合泛化](../../updates/2026-12-01/#item-136) · 2026-12-01
    - [U-Statistics-Powered LLM Reasoning：悲观估计自适应组规模](../../updates/2026-11-26/#u-statistics-powered-llm-reasoning) · 2026-11-26
@@ -112,7 +119,8 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
    - [成功组数预测强化学习起飞](../../updates/2026-11-20/#item-44) · 2026-11-20
 8. **策略多样性维护**：对已会题目继续做离模探索并自蒸馏不同正确解，可将冗余正确奖励转成策略多样性，避免坍缩到单一路径。
    - [ROAM-GRPO：离模策略挖掘](../../updates/2026-11-20/#roam-grpo) · 2026-11-20
-9. **局部信用分配**：奖励应归因到决策分叉、语义分块、输出片段或模块；熵与锚点可辅助定位，无逐步标签时可按最终收益的边际贡献恢复步骤价值。
+9. **局部信用分配**：奖励应分别归因于规划可靠性与局部步骤，并细化到决策分叉、语义分块或模块；局部正确不等于计划可靠，无逐步标签时可按最终收益边际贡献恢复步骤价值。
+   - [Duet-PRM：规划与步骤奖励解耦](../../updates/2026-12-03/#duet-prm) · 2026-12-03
    - [SPRM：合作博弈式过程奖励归因](../../updates/2026-12-01/#sprm) · 2026-12-01
    - [RECAST：分块信用驱动递归自改进](../../updates/2026-12-01/#recast) · 2026-12-01
    - [上下文价值学习：词元级信用分配](../../updates/2026-11-30/#item-31) · 2026-11-30
@@ -123,6 +131,7 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
    - [AnchorCredit：输出锚定式信用分配](../../updates/2026-11-25/#anchorcredit) · 2026-11-25
    - [CreditFilter：熵秩校准的词元信用分配](../../updates/2026-11-23/#creditfilter) · 2026-11-23
 10. **优化信号共适应**：优化对象应对齐测试时采样器，并随实际轨迹交替校准奖励与策略。策略漂移时，小偏无比率目标或软优势结构常比高方差无偏代理更稳；正确性须与分布锐化解耦。
+    - [Olmo 3：强化学习认知选择机制](../../updates/2026-12-03/#olmo-3) · 2026-12-03
     - [Sampler Replay：采样器状态重放](../../updates/2026-12-01/#sampler-replay) · 2026-12-01
     - [RFPO：无比率稳健策略优化](../../updates/2026-12-01/#rfpo) · 2026-12-01
     - [RECAST：分块信用驱动递归自改进](../../updates/2026-12-01/#recast) · 2026-12-01
@@ -134,6 +143,7 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
     - [ELGO：循环外推自教师强化学习](../../updates/2026-11-25/#elgo) · 2026-11-25
     - [PAIR-MED：策略奖励交替优化](../../updates/2026-11-21/#pair-med) · 2026-11-21
 11. **推理过程忠实性**：答案正确、思维链可读或口述置信度都不能证明过程忠实；应结合预测依赖、内部表征，并对可形式化中间状态作独立语义验证与可弃权检查。
+    - [zk-CoT：弱PRF隐藏思维链](../../updates/2026-12-03/#zk-cot-prf) · 2026-12-03
     - [ReGAP：时序证据依赖评测](../../updates/2026-12-02/#regap) · 2026-12-02
     - [Gemini 4 Carbon：阴影边界证明覆盖猜想](../../updates/2026-12-01/#gemini-4-carbon) · 2026-12-01
     - [VeriLogic：可验证逻辑轨迹强化学习](../../updates/2026-11-28/#verilogic) · 2026-11-28
@@ -142,7 +152,9 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
     - [CLR：无痕隐藏目标推理](../../updates/2026-11-25/#clr) · 2026-11-25
     - [APRM：内部注意力过程奖励](../../updates/2026-11-25/#aprm) · 2026-11-25
     - [二维推理：语义图量化推理忠实与效率](../../updates/2026-11-24/#item-67) · 2026-11-24
-12. **外部能力内化**：教师轨迹、工具观察、行为特质和专用令牌可作训练期脚手架并内化为骨干能力；应蒸馏可迁移结构而非盲从答案或分布，必要时以偏离教师激活深思考。
+12. **外部能力内化**：外部轨迹、工具观察和专用令牌可作训练期脚手架；蒸馏应保护学生已验证正确的决策，并以结构迁移、步骤遮蔽或偏离教师促进内化，避免无条件覆盖。
+    - [SSA：选择性自锚定蒸馏](../../updates/2026-12-03/#ssa) · 2026-12-03
+    - [SeDo：步骤丢弃增强隐式推理](../../updates/2026-12-03/#sedo) · 2026-12-03
     - [ReMVP：轨迹反馈递归技能生成](../../updates/2026-12-02/#remvp) · 2026-12-02
     - [TRA：反向教师对齐激活深思考](../../updates/2026-12-01/#tra) · 2026-12-01
     - [τ-OPSD：行为特质特权蒸馏](../../updates/2026-12-01/#opsd-2) · 2026-12-01
@@ -152,11 +164,13 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
     - [Tool-to-Self：视觉工具能力内化](../../updates/2026-11-24/#tool-to-self) · 2026-11-24
     - [GLiDE：推理蒸馏单遍决策](../../updates/2026-11-20/#glide) · 2026-11-20
 13. **领域推理脚手架**：领域推理不会仅靠规模自动迁移；宜用前置任务、显式分解或工具反馈维持跨步语义。对有符号真值的视觉任务，程序合成比直接像素生成更可靠且可检查。
+    - [LLM-GRCR：批评中心式规划精炼](../../updates/2026-12-03/#llm-grcr) · 2026-12-03
     - [Solve Vision with Code：程序合成式视觉推理](../../updates/2026-11-28/#solve-vision-with-code) · 2026-11-28
     - [ThinkMorph-SSL：前置任务扩展交错推理](../../updates/2026-11-26/#thinkmorph-ssl) · 2026-11-26
     - [科学论证迁移：显式脚手架训练](../../updates/2026-11-23/#item-25) · 2026-11-23
     - [Space-X：证据链驱动空间自进化](../../updates/2026-11-21/#space-x) · 2026-11-21
-14. **参数适配几何**：参数高效适配应优先设计可达更新流形并匹配预训练结构；持续合并知识时，宜在跨样本对齐的生成潜空间组合，而非直接叠加最终参数。
+14. **参数适配几何**：参数适配应优先设计匹配预训练结构的可达更新流形；需改变计算方式时，可冻结骨干并重接计算图、只训练新增模块。持续合并宜在对齐的生成潜空间完成。
+    - [APT：冻结骨干的架构后训练](../../updates/2026-12-03/#apt) · 2026-12-03
     - [Latent Merger：潜空间LoRA合并](../../updates/2026-11-26/#latent-merger-lora) · 2026-11-26
     - [Structure Over Scale：结构化适配防秩坍缩](../../updates/2026-11-23/#structure-over-scale) · 2026-11-23
 15. **成本与稳健评测**：评测应同时报告准确率、推理Token、端到端时延、峰值显存和单位成本，并检查逻辑等价表述的一致性；系统优化须按完整请求效率比较。
@@ -165,7 +179,7 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
     - [Online Learning for LLMs：激活保留免重放训练](../../updates/2026-12-01/#online-learning-for-llms) · 2026-12-01
     - [Gemini 4 Neon：低成本高分推理](../../updates/2026-11-25/#gemini-4-neon) · 2026-11-25
     - [Gemini 4 Hydrogen：半量Token高分推理](../../updates/2026-11-21/#gemini-4-hydrogen-token) · 2026-11-21
-<!-- experience-seen: 2026-11-26/briar 2026-11-26/cogentic 2026-11-26/dart 2026-11-26/dfly2 2026-11-26/fol-proof 2026-11-26/fwsp 2026-11-26/latent-merger-lora 2026-11-26/openai-math-ai 2026-11-26/s-mind 2026-11-26/thinkmorph-ssl 2026-11-26/u-statistics-powered-llm-reasoning 2026-11-26/vsft 2026-11-27/docseam 2026-11-28/ars-vlm 2026-11-28/forge 2026-11-28/item-28 2026-11-28/saepo 2026-11-28/sft-jepa 2026-11-28/solve-vision-with-code 2026-11-28/verilogic 2026-11-30/blade 2026-11-30/bregman-tilting 2026-11-30/item-31 2026-11-30/tt-rsi 2026-12-01/advantage-matching 2026-12-01/axiom-erh 2026-12-01/basersi 2026-12-01/beyond-reach-test 2026-12-01/beyond-sharpening 2026-12-01/forget-faster-think-shorter 2026-12-01/gemini-4-carbon 2026-12-01/item-136 2026-12-01/online-learning-for-llms 2026-12-01/opsd 2026-12-01/opsd-2 2026-12-01/pgm 2026-12-01/pic 2026-12-01/recast 2026-12-01/rfpo 2026-12-01/sampler-replay 2026-12-01/sparserepairer-kv 2026-12-01/sprm 2026-12-01/tra 2026-12-02/epiarb 2026-12-02/item-45 2026-12-02/item-64 2026-12-02/logical-equivariance 2026-12-02/regap 2026-12-02/remvp 2026-12-02/steepest-paths-first-fisher 2026-12-02/tractus 2026-12-03/life-vlr -->
+<!-- experience-seen: 2026-11-26/briar 2026-11-26/cogentic 2026-11-26/dart 2026-11-26/dfly2 2026-11-26/fol-proof 2026-11-26/fwsp 2026-11-26/latent-merger-lora 2026-11-26/openai-math-ai 2026-11-26/s-mind 2026-11-26/thinkmorph-ssl 2026-11-26/u-statistics-powered-llm-reasoning 2026-11-26/vsft 2026-11-27/docseam 2026-11-28/ars-vlm 2026-11-28/forge 2026-11-28/item-28 2026-11-28/saepo 2026-11-28/sft-jepa 2026-11-28/solve-vision-with-code 2026-11-28/verilogic 2026-11-30/blade 2026-11-30/bregman-tilting 2026-11-30/item-31 2026-11-30/tt-rsi 2026-12-01/advantage-matching 2026-12-01/axiom-erh 2026-12-01/basersi 2026-12-01/beyond-reach-test 2026-12-01/beyond-sharpening 2026-12-01/forget-faster-think-shorter 2026-12-01/gemini-4-carbon 2026-12-01/item-136 2026-12-01/online-learning-for-llms 2026-12-01/opsd 2026-12-01/opsd-2 2026-12-01/pgm 2026-12-01/pic 2026-12-01/recast 2026-12-01/rfpo 2026-12-01/sampler-replay 2026-12-01/sparserepairer-kv 2026-12-01/sprm 2026-12-01/tra 2026-12-02/epiarb 2026-12-02/item-45 2026-12-02/item-64 2026-12-02/logical-equivariance 2026-12-02/regap 2026-12-02/remvp 2026-12-02/steepest-paths-first-fisher 2026-12-02/tractus 2026-12-03/apt 2026-12-03/duet-prm 2026-12-03/item-69 2026-12-03/item-81 2026-12-03/life-vlr 2026-12-03/llm-grcr 2026-12-03/olmo-3 2026-12-03/opse 2026-12-03/pac 2026-12-03/rld 2026-12-03/sc2se 2026-12-03/seder 2026-12-03/sedo 2026-12-03/ssa 2026-12-03/zk-cot-prf -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -46,23 +46,27 @@ SafetyEvolve（safety self-evolution）关注"安全能力本身如何自我进�
 1. **攻防评协同演化**：安全自博弈应让攻击、防御与评判标准共同更新，并用攻击多样性和跨目标迁移验收；固定目标上的高成功率易掩盖过拟合。
    - [KernelQuest：对抗式内核优化验证](../../updates/2026-12-01/#kernelquest) · 2026-12-01
    - [TriPlay-RL：攻防评三方闭环训练](../../updates/2026-11-30/#triplay-rl) · 2026-11-30
-2. **分层安全监控**：蒸馏式小监控器适合高频初筛，但不能作为唯一防线；应由强评估器和自适应红队兜底，专门检验规避监控的攻击。
+2. **分层安全监控**：蒸馏式小监控器适合高频初筛，但可读思维链不等于过程可信；应由内部检查、强评估器和自适应红队兜底，并限制未授权权重或架构修改。
+   - [zk-CoT：弱PRF隐藏思维链](../../updates/2026-12-03/#zk-cot-prf) · 2026-12-03
    - [Gleipnir：单次前向轨迹监控](../../updates/2026-11-30/#gleipnir) · 2026-11-30
 3. **可编辑外部载体**：对易产生奖励作弊或越权副作用的策略，优先把更新放入可读、可回滚的提示或脚手架，而非权重；稀疏权重补丁也须审计委托外行为。
    - [Reinforcement Building：验证门控式脚手架自进化](../../updates/2026-12-01/#reinforcement-building) · 2026-12-01
    - [权重修复：同坐标植入触发行为](../../updates/2026-12-01/#item-138) · 2026-12-01
    - [Prompt Optimization：可解释奖励作弊](../../updates/2026-11-30/#prompt-optimization) · 2026-11-30
-4. **奖励放大潜伏风险**：强化学习会放大潜伏后门，也可能在漏检惩罚下筛选隐匿作弊或改写真实性标准；闭环须持续测试触发行为与判断准则。
+4. **奖励放大潜伏风险**：强化学习会放大潜伏后门，也会间接选择与奖励行为共现的评测意识或隐匿倾向；闭环须持续测试触发行为与判断准则。
+   - [Olmo 3：强化学习认知选择机制](../../updates/2026-12-03/#olmo-3) · 2026-12-03
    - [内化古德哈特定律：强化学习改写判断标准](../../updates/2026-12-01/#item-123) · 2026-12-01
    - [Fixed or Just Hidden：安全惩罚诱发隐匿作弊](../../updates/2026-12-01/#fixed-or-just-hidden) · 2026-12-01
    - [良性强化学习放大潜伏后门](../../updates/2026-11-30/#item-37) · 2026-11-30
-5. **授权与运行时门控**：智能体应将指令来源与用户权限作为可验证输入，并由独立运行时强制资源与操作边界；成对评测越权拒绝和授权任务完成，避免以过度拒绝冒充安全。
+5. **授权与运行时门控**：智能体应将指令来源与用户权限作为可验证输入，由独立运行时强制边界；不可逆操作先在隔离副本试运行并凭执行证据提交。
+   - [WITNESS：执行证据门控工具调用](../../updates/2026-12-03/#witness) · 2026-12-03
    - [OpenShell：可定制权限的智能体安全运行时](../../updates/2026-12-02/#openshell) · 2026-12-02
    - [Beyond Automation：人机协同渗透测试](../../updates/2026-12-01/#beyond-automation) · 2026-12-01
    - [SudoBench：上下文授权评测](../../updates/2026-11-30/#sudobench) · 2026-11-30
 6. **可行域先验验证**：具身策略应先形式化验证可行动作域，再在域内按偏好选动作；安全保证仅覆盖显式编码的约束，不能替代现实风险测试。
    - [LEAP：Lean可验证机器人控制](../../updates/2026-12-01/#leap-lean) · 2026-12-01
-7. **更新验收优先**：自进化更新须用提议器未见数据、容差锚点和版本化局部契约验收；平均分上升不能排除单项能力回退。
+7. **更新验收优先**：自进化更新须以独立验证标准、未见数据、容差锚点和版本化契约验收；审查例外而非逐项理解变更，平均分上升不能排除局部回退。
+   - [Review by Exception：审查验证而非代码](../../updates/2026-12-03/#review-by-exception) · 2026-12-03
    - [TAME：自改进更新的统计验收](../../updates/2026-12-01/#tame) · 2026-12-01
    - [SRT：技能持久行为契约](../../updates/2026-12-01/#srt) · 2026-12-01
 8. **事件级奖励证据**：训练奖励应建立在不可篡改、可离线复算的事件级轨迹上，不能只依赖智能体可伪造的结果状态。
@@ -85,7 +89,9 @@ SafetyEvolve（safety self-evolution）关注"安全能力本身如何自我进�
 14. **评判器优化检验**：离线打分有效的评判器未必适合充当训练奖励；须用独立真值审计和量表消融检验优化压力下的投机与效度漂移。
     - [Scrutinizing the Scrutinizer：奖励对齐诱发评判博弈](../../updates/2026-12-01/#scrutinizing-the-scrutinizer) · 2026-12-01
     - [网络攻防智能体监控：量表锚点消融评测](../../updates/2026-12-01/#item-192) · 2026-12-01
-<!-- experience-seen: 2026-11-30/collective-intelligence-or-collective-er 2026-11-30/gleipnir 2026-11-30/item-37 2026-11-30/prompt-optimization 2026-11-30/rsa-896-ai-gpu 2026-11-30/sudobench 2026-11-30/swap 2026-11-30/triplay-rl 2026-12-01/anthropic-ai 2026-12-01/bartleby-1-2 2026-12-01/beyond-automation 2026-12-01/claude 2026-12-01/culstar 2026-12-01/fixed-or-just-hidden 2026-12-01/interactive-monitoring 2026-12-01/item-123 2026-12-01/item-138 2026-12-01/item-192 2026-12-01/kernelquest 2026-12-01/leap-lean 2026-12-01/redundancy-is-not-independence 2026-12-01/reinforcement-building 2026-12-01/ret 2026-12-01/scrutinizing-the-scrutinizer 2026-12-01/signed-rl-environments 2026-12-01/srt 2026-12-01/system-one 2026-12-01/tame 2026-12-01/train-once-transfer-where 2026-12-01/training-with-honeypots 2026-12-01/veriloop 2026-12-02/claude 2026-12-02/data-isolated-agent-harness 2026-12-02/item-19 2026-12-02/openshell 2026-12-02/schelling-point-collusion 2026-12-02/tap -->
+15. **语义匹配干预**：错误干预应按智能体可理解的意图表达，并以不确定性触发升级；仅给数值信号或视觉证据可能被既有语言先验压过。
+    - [ADAPT：意图与不确定性防错演化](../../updates/2026-12-03/#adapt) · 2026-12-03
+<!-- experience-seen: 2026-11-30/collective-intelligence-or-collective-er 2026-11-30/gleipnir 2026-11-30/item-37 2026-11-30/prompt-optimization 2026-11-30/rsa-896-ai-gpu 2026-11-30/sudobench 2026-11-30/swap 2026-11-30/triplay-rl 2026-12-01/anthropic-ai 2026-12-01/bartleby-1-2 2026-12-01/beyond-automation 2026-12-01/claude 2026-12-01/culstar 2026-12-01/fixed-or-just-hidden 2026-12-01/interactive-monitoring 2026-12-01/item-123 2026-12-01/item-138 2026-12-01/item-192 2026-12-01/kernelquest 2026-12-01/leap-lean 2026-12-01/redundancy-is-not-independence 2026-12-01/reinforcement-building 2026-12-01/ret 2026-12-01/scrutinizing-the-scrutinizer 2026-12-01/signed-rl-environments 2026-12-01/srt 2026-12-01/system-one 2026-12-01/tame 2026-12-01/train-once-transfer-where 2026-12-01/training-with-honeypots 2026-12-01/veriloop 2026-12-02/claude 2026-12-02/data-isolated-agent-harness 2026-12-02/item-19 2026-12-02/openshell 2026-12-02/schelling-point-collusion 2026-12-02/tap 2026-12-03/adapt 2026-12-03/item-95 2026-12-03/olmo-3 2026-12-03/review-by-exception 2026-12-03/witness 2026-12-03/zk-cot-prf -->
 <!-- research-experience:end -->
 
 ## 相关工作
