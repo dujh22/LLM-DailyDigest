@@ -45,6 +45,7 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **执行验证共设计**：规模化合成任务时应同步保证环境可执行、结果可验证，并以必要状态变化而非预设轨迹定义成功。生成任务上的进步还需隔离考试验证迁移。
+   - [RoboUniverse-10K：真实视频生成万级环境](../../updates/2026-12-03/#robouniverse-10k) · 2026-12-03
    - [RIFT：交互世界重建评测](../../updates/2026-12-02/#rift) · 2026-12-02
    - [StateForge：状态变化监督合成长程数据](../../updates/2026-12-01/#stateforge) · 2026-12-01
    - [SciGenesis：可执行科学世界构建](../../updates/2026-12-01/#scigenesis) · 2026-12-01
@@ -119,6 +120,7 @@ toc = true
     - [VeriCUA：以智能体探索验证计算机操作智能体](../../updates/2026-10-30/#vericua) · 2026-10-30
     - [EnvOS：动态环境下计算机使用智能体的审计与证据评估](../../updates/2026-10-30/#envos) · 2026-10-30
 11. **真实来源合成**：从真实服务轨迹、职业工作流和多格式文件抽取结构再合成，可兼顾规模与真实性，并支持合成训练向分布外任务迁移。
+    - [RoboUniverse-10K：真实视频生成万级环境](../../updates/2026-12-03/#robouniverse-10k) · 2026-12-03
     - [TensorOrbit：十秒生成具身训练场](../../updates/2026-12-01/#tensororbit) · 2026-12-01
     - [Memphis：真实尝试播种仿真评测](../../updates/2026-11-28/#memphis) · 2026-11-28
     - [VADE：专业源可验证任务合成](../../updates/2026-11-25/#vade) · 2026-11-25
@@ -158,7 +160,7 @@ toc = true
     - [MobileGym-Lite：完整覆盖与功能裁剪](../../updates/2026-11-19/#mobilegym-lite) · 2026-11-19
     - [RISE：全图交互环境扩展](../../updates/2026-11-17/#rise) · 2026-11-17
     - [EnvOpt：自动优化智能体的固定环境](../../updates/2026-11-06/#envopt) · 2026-11-06
-<!-- experience-seen: 2026-11-25/benchmint 2026-11-25/cua-see 2026-11-25/habitats 2026-11-25/item-63 2026-11-25/online-environment-repair 2026-11-25/robouniverse-10k 2026-11-25/vade 2026-11-26/3dcodefactory-3d 2026-11-26/cf-reward 2026-11-27/repofactory 2026-11-28/gremlin 2026-11-28/memphis 2026-11-30/counterfactual-debugging 2026-12-01/agentassemble 2026-12-01/argus 2026-12-01/behaviorpilot 2026-12-01/enrealworld-4d 2026-12-01/envopt 2026-12-01/item-175 2026-12-01/item-72 2026-12-01/origent 2026-12-01/scigenesis 2026-12-01/seed-evolve-x 2026-12-01/signed-rl-environments 2026-12-01/stateforge 2026-12-01/string 2026-12-01/tensororbit 2026-12-02/eva 2026-12-02/rift 2026-12-02/se-jepa -->
+<!-- experience-seen: 2026-11-26/3dcodefactory-3d 2026-11-26/cf-reward 2026-11-27/repofactory 2026-11-28/gremlin 2026-11-28/memphis 2026-11-30/counterfactual-debugging 2026-12-01/agentassemble 2026-12-01/argus 2026-12-01/behaviorpilot 2026-12-01/enrealworld-4d 2026-12-01/envopt 2026-12-01/item-175 2026-12-01/item-72 2026-12-01/origent 2026-12-01/scigenesis 2026-12-01/seed-evolve-x 2026-12-01/signed-rl-environments 2026-12-01/stateforge 2026-12-01/string 2026-12-01/tensororbit 2026-12-02/eva 2026-12-02/rift 2026-12-02/se-jepa 2026-12-03/robouniverse-10k -->
 <!-- research-experience:end -->
 
 ## 相关工作

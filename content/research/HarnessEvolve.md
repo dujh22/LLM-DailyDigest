@@ -45,7 +45,8 @@ toc = true
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **模型接口耦合**：固定模型跨Harness比较会混淆接口上限与策略适配；应报告同接口横比、跨接口迁移矩阵及模型—Harness历代配对，而非只看同步升级。
+1. **模型接口耦合**：固定模型跨Harness比较会混淆接口上限与策略适配；应报告同接口横比、跨接口迁移矩阵及历代配对，并按模型能力校准预设控制强度。
+   - [Freehand：最小预设智能体框架](../../updates/2026-12-03/#freehand) · 2026-12-03
    - [LiveCraft：实时开放世界智能体评测](../../updates/2026-12-02/#livecraft) · 2026-12-02
    - [MultiVerse：跨脚手架可信工具评测](../../updates/2026-12-01/#multiverse) · 2026-12-01
    - [Model or Scaffold?：模型与脚手架能力归因](../../updates/2026-12-01/#model-or-scaffold) · 2026-12-01
@@ -125,7 +126,8 @@ toc = true
    - [静默评测工具错误导致智能体排行榜重排](../../updates/2026-11-06/#item-67) · 2026-11-06
    - [VeriCUA：以智能体探索验证计算机操作智能体](../../updates/2026-10-30/#vericua) · 2026-10-30
    - [EnvOS：动态环境下计算机使用智能体的审计与证据评估](../../updates/2026-10-30/#envos) · 2026-10-30
-4. **过程结果双验**：工具型任务不能只验最终状态；流程、权限和证据义务应分别评分。模型自建Harness时还须分开验证构建与实际运行。
+4. **过程结果双验**：可执行生成或工具任务不能只验最终输出；应分别验证中间状态、流程、权限和证据义务。模型自建Harness时还须分开验证构建与实际运行。
+   - [VideoRSI：程序级四维验证自改进](../../updates/2026-12-03/#videorsi) · 2026-12-03
    - [Signed RL Environments：签名轨迹保障奖励完整性](../../updates/2026-12-01/#signed-rl-environments) · 2026-12-01
    - [RUIBench：机器人接口可靠性评测](../../updates/2026-11-28/#ruibench) · 2026-11-28
    - [HarnessDev：自建执行框架评测](../../updates/2026-11-24/#harnessdev) · 2026-11-24
@@ -275,7 +277,8 @@ toc = true
     - [ParetoSaddler：面向质量与成本的智能体脚手架帕累托优化](../../updates/2026-11-06/#paretosaddler) · 2026-11-06
     - [AI 智能体如何浪费 Token 成本？](../../updates/2026-11-06/#ai-token) · 2026-11-06
     - [LLM 智能体脚手架演化中的评估预算分配](../../updates/2026-10-29/#llm-2) · 2026-10-29
-11. **统一适配层**：用可插拔适配层统一训练、评测和部署接口，可在不改模型时复用不同 Agent 与环境并降低迁移偏差。
+11. **统一适配层**：用可插拔适配层统一训练、评测和部署接口，并登记组件兼容关系与已验证工作流，可在不改模型时复用Agent与环境并降低迁移偏差。
+    - [Sage-Med-Harness：协同演进医疗组件生态](../../updates/2026-12-03/#sage-med-harness) · 2026-12-03
     - [Real2SimLab：真实到仿真统一评测](../../updates/2026-11-27/#real2simlab) · 2026-11-27
     - [Pax：插件化终端编码智能体](../../updates/2026-11-26/#pax) · 2026-11-26
     - [WorldFoundry：面向世界智能的统一基础设施](../../updates/2026-11-12/#worldfoundry) · 2026-11-12
@@ -301,7 +304,8 @@ toc = true
     - [终止滞后：编程智能体早已解题却迟迟不停](../../updates/2026-11-13/#item-32) · 2026-11-13
     - [OpenRouter 实测 MCP、CLI 与 Skills 的上下文 Token 成本](../../updates/2026-11-12/#openrouter-mcp-cli-skills-token) · 2026-11-12
     - [RECEIPT：测量并修复智能体工具调用的返回假设](../../updates/2026-11-03/#receipt) · 2026-11-03
-13. **长程运行时架构**：长程多任务Harness应以消息驱动分离介入判断、路由与执行，持久化环境事实、决策、制品及跨任务经验并支持恢复；压缩须单测动作、权限和规则遵循。
+13. **长程运行时架构**：长程或多智能体Harness应分离协调、路由、执行与验收，持久化事实、决策和制品并支持恢复；扩员前先验证任务可解耦，压缩须单测关键约束。
+    - [Swarm：五层原生多智能体编排](../../updates/2026-12-03/#swarm) · 2026-12-03
     - [openJiuwen：长程桌面操作闭环脚手架](../../updates/2026-12-01/#openjiuwen) · 2026-12-01
     - [H-Search：状态化搜索与决策训练](../../updates/2026-12-01/#h-search) · 2026-12-01
     - [Bots：消息驱动的常驻智能体](../../updates/2026-12-01/#bots) · 2026-12-01
@@ -341,7 +345,7 @@ toc = true
     - [智能体恢复审计：公开报告证据评估](../../updates/2026-11-24/#item-60) · 2026-11-24
     - [AgentFaultBench：状态验证式故障恢复评测](../../updates/2026-11-17/#agentfaultbench) · 2026-11-17
     - [ReTrace：以目标导向动作重放评测计算机操作智能体恢复能力](../../updates/2026-11-04/#retrace) · 2026-11-04
-<!-- experience-seen: 2026-11-25/agent 2026-11-25/agl-skill 2026-11-25/ai-harness 2026-11-25/embo-harness 2026-11-25/evicraft 2026-11-25/glm-5-5-rsi 2026-11-25/harness-rehearsal 2026-11-25/harness2 2026-11-25/harnessmm 2026-11-25/harnesspro 2026-11-25/item-108 2026-11-25/item-128 2026-11-25/item-136 2026-11-25/jevagentharness-jev 2026-11-25/mini-psych-agent 2026-11-25/online-environment-repair 2026-11-25/oo-harness 2026-11-25/reharness 2026-11-25/roboharness-zero 2026-11-25/rvlm-x 2026-11-25/shellbench 2026-11-25/siren 2026-11-25/stcg 2026-11-25/tare 2026-11-25/toolsmith 2026-11-25/transport-safe-evaluation 2026-11-25/video-relook 2026-11-26/agnes-harness 2026-11-26/autorlbench-rl 2026-11-26/delegent 2026-11-26/harness-learning 2026-11-26/home 2026-11-26/metaforge 2026-11-26/nightwatch 2026-11-26/pax 2026-11-26/report-inconsistency 2026-11-26/roboevo 2026-11-26/skillsbench 2026-11-26/transharness 2026-11-27/real2simlab 2026-11-28/coevo-rsi 2026-11-28/conartist 2026-11-28/item-13 2026-11-28/metaskill 2026-11-28/motubrain-2-0 2026-11-28/os-omni 2026-11-28/rsi-2026 2026-11-28/ruibench 2026-11-30/milo 2026-11-30/sudobench 2026-12-01/biomed-harness 2026-12-01/bots 2026-12-01/clawshiftbench 2026-12-01/compact-moe 2026-12-01/fantasyevo 2026-12-01/h-search 2026-12-01/harness 2026-12-01/item-232 2026-12-01/item-4 2026-12-01/kernelquest 2026-12-01/lookout 2026-12-01/mash 2026-12-01/measure-then-revise 2026-12-01/memrsi 2026-12-01/model-or-scaffold 2026-12-01/multiverse 2026-12-01/openjiuwen 2026-12-01/recurnav 2026-12-01/reinforcement-building 2026-12-01/signed-rl-environments 2026-12-01/sirca 2026-12-01/teachrsi 2026-12-01/vla 2026-12-02/data-isolated-agent-harness 2026-12-02/gameswe 2026-12-02/gateaudit 2026-12-02/livecraft 2026-12-02/livecue 2026-12-02/openshell 2026-12-02/phonebench 2026-12-02/screen2bench 2026-12-02/swe-gpu-bench-gpu 2026-12-02/tool-ablation -->
+<!-- experience-seen: 2026-11-26/agnes-harness 2026-11-26/autorlbench-rl 2026-11-26/delegent 2026-11-26/harness-learning 2026-11-26/home 2026-11-26/metaforge 2026-11-26/nightwatch 2026-11-26/pax 2026-11-26/report-inconsistency 2026-11-26/roboevo 2026-11-26/skillsbench 2026-11-26/transharness 2026-11-27/real2simlab 2026-11-28/coevo-rsi 2026-11-28/conartist 2026-11-28/item-13 2026-11-28/metaskill 2026-11-28/motubrain-2-0 2026-11-28/os-omni 2026-11-28/rsi-2026 2026-11-28/ruibench 2026-11-30/milo 2026-11-30/sudobench 2026-12-01/biomed-harness 2026-12-01/bots 2026-12-01/clawshiftbench 2026-12-01/compact-moe 2026-12-01/fantasyevo 2026-12-01/h-search 2026-12-01/harness 2026-12-01/item-232 2026-12-01/item-4 2026-12-01/kernelquest 2026-12-01/lookout 2026-12-01/mash 2026-12-01/measure-then-revise 2026-12-01/memrsi 2026-12-01/model-or-scaffold 2026-12-01/multiverse 2026-12-01/openjiuwen 2026-12-01/recurnav 2026-12-01/reinforcement-building 2026-12-01/signed-rl-environments 2026-12-01/sirca 2026-12-01/teachrsi 2026-12-01/vla 2026-12-02/data-isolated-agent-harness 2026-12-02/gameswe 2026-12-02/gateaudit 2026-12-02/livecraft 2026-12-02/livecue 2026-12-02/openshell 2026-12-02/phonebench 2026-12-02/screen2bench 2026-12-02/swe-gpu-bench-gpu 2026-12-02/tool-ablation 2026-12-03/freehand 2026-12-03/sage-med-harness 2026-12-03/swarm 2026-12-03/videorsi -->
 <!-- research-experience:end -->
 
 ## 相关工作

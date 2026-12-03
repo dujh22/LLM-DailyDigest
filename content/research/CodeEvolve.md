@@ -60,7 +60,8 @@ toc = true
    - [EvoTrias：智能体程序进化的权力分立架构](../../updates/2026-11-13/#evotrias) · 2026-11-13
    - [AI 智能体自主优化原子模拟数值算法](../../updates/2026-11-12/#item-94) · 2026-11-12
    - [ServerBench：编码智能体设计专用 LLM 服务系统的评测基准](../../updates/2026-11-06/#serverbench-llm) · 2026-11-06
-2. **证据边界校准**：代码评判不能只看单一参考、模型分或可执行性；应动态校准规格、测试、实现与产品质量证据，随机化无关因素，并检查误过、泄漏、越权、过度规定和隐蔽捷径。
+2. **证据边界校准**：代码评判不能只看单一参考、模型分、可执行性或最终外观；应联合检查规格、测试、可执行中间状态与产品质量，并排查误过、泄漏、越权和隐蔽捷径。
+   - [VideoRSI：程序级四维验证自改进](../../updates/2026-12-03/#videorsi) · 2026-12-03
    - [PlayCompass：视觉锚定演化量规](../../updates/2026-12-01/#playcompass) · 2026-12-01
    - [LLM-AAD：随机平移消除中心偏置](../../updates/2026-11-30/#llm-aad) · 2026-11-30
    - [GameAnything：灵感驱动可玩世界生成](../../updates/2026-11-28/#gameanything) · 2026-11-28
@@ -222,7 +223,7 @@ toc = true
 15. **义务驱动终止**：补丁满足全部任务义务后应触发独立终止判定；无上限的继续探索会浪费预算，甚至撤销已正确的解。
     - [Evidence Interpretation：检查证据边界判定](../../updates/2026-11-19/#evidence-interpretation) · 2026-11-19
     - [终止滞后：编程智能体早已解题却迟迟不停](../../updates/2026-11-13/#item-32) · 2026-11-13
-<!-- experience-seen: 2026-11-25/autoseco 2026-11-25/detection-gap 2026-11-25/fgl 2026-11-25/leannext 2026-11-25/margin 2026-11-25/mosaic 2026-11-25/notary 2026-11-25/online-environment-repair 2026-11-25/pde 2026-11-25/stcg 2026-11-25/swe-gym-verified 2026-11-25/wactorz 2026-11-26/3dcodefactory-3d 2026-11-26/autorlbench-rl 2026-11-26/dots 2026-11-26/fwsp 2026-11-26/openai-math-ai 2026-11-26/pax 2026-11-26/precept 2026-11-26/transharness 2026-11-27/play2evolve 2026-11-27/tabbyml 2026-11-28/dfpo 2026-11-28/gameanything 2026-11-28/kolpona 2026-11-28/ooas 2026-11-30/evoscore 2026-11-30/llm-aad 2026-11-30/minimax 2026-11-30/repair-witnesses 2026-11-30/rsa-896-ai-gpu 2026-11-30/skyladder 2026-12-01/atpo 2026-12-01/becos 2026-12-01/branchcert 2026-12-01/brapo 2026-12-01/chiparc 2026-12-01/compact-moe 2026-12-01/flashevolve 2026-12-01/item-132 2026-12-01/item-202 2026-12-01/item-4 2026-12-01/item-81 2026-12-01/ldv-rsi 2026-12-01/omokage-gpu 2026-12-01/origent 2026-12-01/par-for-the-proof 2026-12-01/playcompass 2026-12-01/playsmith 2026-12-01/shapevo-fe-shap 2026-12-01/solution-factory 2026-12-01/ts-rsi 2026-12-02/gameswe 2026-12-02/opal -->
+<!-- experience-seen: 2026-11-26/3dcodefactory-3d 2026-11-26/autorlbench-rl 2026-11-26/dots 2026-11-26/fwsp 2026-11-26/openai-math-ai 2026-11-26/pax 2026-11-26/precept 2026-11-26/transharness 2026-11-27/play2evolve 2026-11-27/tabbyml 2026-11-28/dfpo 2026-11-28/gameanything 2026-11-28/kolpona 2026-11-28/ooas 2026-11-30/evoscore 2026-11-30/llm-aad 2026-11-30/minimax 2026-11-30/repair-witnesses 2026-11-30/rsa-896-ai-gpu 2026-11-30/skyladder 2026-12-01/atpo 2026-12-01/becos 2026-12-01/branchcert 2026-12-01/brapo 2026-12-01/chiparc 2026-12-01/compact-moe 2026-12-01/flashevolve 2026-12-01/item-132 2026-12-01/item-202 2026-12-01/item-4 2026-12-01/item-81 2026-12-01/ldv-rsi 2026-12-01/omokage-gpu 2026-12-01/origent 2026-12-01/par-for-the-proof 2026-12-01/playcompass 2026-12-01/playsmith 2026-12-01/shapevo-fe-shap 2026-12-01/solution-factory 2026-12-01/ts-rsi 2026-12-02/gameswe 2026-12-02/opal 2026-12-03/videorsi -->
 <!-- research-experience:end -->
 
 ## 相关工作

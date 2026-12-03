@@ -78,7 +78,8 @@ toc = true
    - [BadEvolve：通过失败感知任务优化投毒自进化智能体](../../updates/2026-11-12/#badevolve) · 2026-11-12
 10. **目标奖励解耦**：开放式探索中，应分别决定探索目标与奖励实现；职责解耦比直接改写奖励更易形成多样且可迁移的行为库。
     - [Habitats：开放式智能体目标演化](../../updates/2026-11-25/#habitats) · 2026-11-25
-11. **多时钟感知验收**：多媒体产物不能以代码无错代替感知正确；应在生成早期做局部隔离检查，并用多模态证据对齐画面、声音等时钟。
+11. **多时钟感知验收**：多媒体产物不能以代码无错或最终二维观感代替结构正确；应尽早隔离检查可执行中间状态，并用多模态证据对齐画面、声音等时钟。
+    - [VideoRSI：程序级四维验证自改进](../../updates/2026-12-03/#videorsi) · 2026-12-03
     - [VibeVideoAgent：多时钟闭环感知](../../updates/2026-11-27/#vibevideoagent) · 2026-11-27
 12. **真实轨迹锚定**：仿真评测应从真实执行与失败轨迹构造任务，并保留关键决策瓶颈；扩大纯合成题库不能替代现实有效性。
     - [Memphis：真实尝试播种仿真评测](../../updates/2026-11-28/#memphis) · 2026-11-28
@@ -86,7 +87,7 @@ toc = true
     - [AgentAssemble：双循环技能自进化](../../updates/2026-12-01/#agentassemble) · 2026-12-01
 14. **持久状态归因**：长程交互应从同一持久状态分支执行备选动作并续跑，以终局差异归因早期决策；不要将终局反馈笼统传播给整条轨迹。
     - [FACT：受控轨迹动作归因](../../updates/2026-12-01/#fact) · 2026-12-01
-<!-- experience-seen: 2026-11-25/habitats 2026-11-25/margin 2026-11-27/play2evolve 2026-11-27/vibevideoagent 2026-11-28/gameanything 2026-11-28/memphis 2026-12-01/aaaworld 2026-12-01/agentassemble 2026-12-01/fact 2026-12-01/playcompass 2026-12-01/seed-evolve-x 2026-12-01/stateforge -->
+<!-- experience-seen: 2026-11-27/play2evolve 2026-11-27/vibevideoagent 2026-11-28/gameanything 2026-11-28/memphis 2026-12-01/aaaworld 2026-12-01/agentassemble 2026-12-01/fact 2026-12-01/playcompass 2026-12-01/seed-evolve-x 2026-12-01/stateforge 2026-12-03/videorsi -->
 <!-- research-experience:end -->
 
 ## 相关工作
