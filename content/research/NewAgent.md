@@ -47,7 +47,9 @@ NewAgent（new agent product watch）是本站的横向跟踪方向，与 [NewMo
    - [WorkBuddy：办公智能体赛马胜出](../../updates/2026-11-30/#workbuddy) · 2026-11-30
 2. **独立终端闭环**：可穿戴个人 Agent 要成为独立终端，应打通持续联网、身份验证与交易权限；仅把对话界面缩小到挂件难以替代手机。
    - [Muse Charm：独立联网的可穿戴智能体](../../updates/2026-12-02/#muse-charm) · 2026-12-02
-<!-- experience-seen: 2026-11-30/workbuddy 2026-12-01/playsmith 2026-12-02/livecue 2026-12-02/muse-charm -->
+3. **前后台任务解耦**：长任务 Agent 应拆分实时交互与异步执行，避免任务占用响应回路，同时保障对话流畅与任务完成。
+   - [Sage-Interaction：异步前后台任务委派](../../updates/2026-12-03/#sage-interaction) · 2026-12-03
+<!-- experience-seen: 2026-11-30/workbuddy 2026-12-01/playsmith 2026-12-02/livecue 2026-12-02/muse-charm 2026-12-03/sage-interaction -->
 <!-- research-experience:end -->
 
 ## 相关工作
