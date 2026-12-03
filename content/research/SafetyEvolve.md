@@ -43,7 +43,8 @@ SafetyEvolve（safety self-evolution）关注"安全能力本身如何自我进�
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **攻防评协同演化**：安全自博弈应让攻击、防御与评判标准共同更新，并用攻击多样性和跨目标迁移验收；固定目标上的高成功率易掩盖过拟合。
+1. **攻防评协同演化**：安全自博弈应让攻击、防御与评判标准共同更新，并将新攻击以证据约束格式沉淀为可复用技能库；用攻击多样性和跨目标迁移验收，避免固定目标过拟合。
+   - [Paper2Skill：越狱论文技能编译](../../updates/2026-12-03/#paper2skill) · 2026-12-03
    - [KernelQuest：对抗式内核优化验证](../../updates/2026-12-01/#kernelquest) · 2026-12-01
    - [TriPlay-RL：攻防评三方闭环训练](../../updates/2026-11-30/#triplay-rl) · 2026-11-30
 2. **分层安全监控**：蒸馏式小监控器适合高频初筛，但可读思维链不等于过程可信；应由内部检查、强评估器和自适应红队兜底，并限制未授权权重或架构修改。
@@ -94,7 +95,7 @@ SafetyEvolve（safety self-evolution）关注"安全能力本身如何自我进�
     - [网络攻防智能体监控：量表锚点消融评测](../../updates/2026-12-01/#item-192) · 2026-12-01
 15. **语义匹配干预**：错误干预应按智能体可理解的意图表达，并以不确定性触发升级；仅给数值信号或视觉证据可能被既有语言先验压过。
     - [ADAPT：意图与不确定性防错演化](../../updates/2026-12-03/#adapt) · 2026-12-03
-<!-- experience-seen: 2026-11-30/collective-intelligence-or-collective-er 2026-11-30/gleipnir 2026-11-30/item-37 2026-11-30/prompt-optimization 2026-11-30/rsa-896-ai-gpu 2026-11-30/sudobench 2026-11-30/swap 2026-11-30/triplay-rl 2026-12-01/anthropic-ai 2026-12-01/bartleby-1-2 2026-12-01/beyond-automation 2026-12-01/claude 2026-12-01/culstar 2026-12-01/fixed-or-just-hidden 2026-12-01/interactive-monitoring 2026-12-01/item-123 2026-12-01/item-138 2026-12-01/item-192 2026-12-01/kernelquest 2026-12-01/leap-lean 2026-12-01/redundancy-is-not-independence 2026-12-01/reinforcement-building 2026-12-01/ret 2026-12-01/scrutinizing-the-scrutinizer 2026-12-01/signed-rl-environments 2026-12-01/srt 2026-12-01/system-one 2026-12-01/tame 2026-12-01/train-once-transfer-where 2026-12-01/training-with-honeypots 2026-12-01/veriloop 2026-12-02/claude 2026-12-02/data-isolated-agent-harness 2026-12-02/item-19 2026-12-02/openshell 2026-12-02/schelling-point-collusion 2026-12-02/tap 2026-12-03/adapt 2026-12-03/ask-forget-repair 2026-12-03/item-112 2026-12-03/item-95 2026-12-03/olmo-3 2026-12-03/reagent 2026-12-03/review-by-exception 2026-12-03/witness 2026-12-03/zk-cot-prf -->
+<!-- experience-seen: 2026-11-30/collective-intelligence-or-collective-er 2026-11-30/gleipnir 2026-11-30/item-37 2026-11-30/prompt-optimization 2026-11-30/rsa-896-ai-gpu 2026-11-30/sudobench 2026-11-30/swap 2026-11-30/triplay-rl 2026-12-01/anthropic-ai 2026-12-01/bartleby-1-2 2026-12-01/beyond-automation 2026-12-01/claude 2026-12-01/culstar 2026-12-01/fixed-or-just-hidden 2026-12-01/interactive-monitoring 2026-12-01/item-123 2026-12-01/item-138 2026-12-01/item-192 2026-12-01/kernelquest 2026-12-01/leap-lean 2026-12-01/redundancy-is-not-independence 2026-12-01/reinforcement-building 2026-12-01/ret 2026-12-01/scrutinizing-the-scrutinizer 2026-12-01/signed-rl-environments 2026-12-01/srt 2026-12-01/system-one 2026-12-01/tame 2026-12-01/train-once-transfer-where 2026-12-01/training-with-honeypots 2026-12-01/veriloop 2026-12-02/claude 2026-12-02/data-isolated-agent-harness 2026-12-02/item-19 2026-12-02/openshell 2026-12-02/schelling-point-collusion 2026-12-02/tap 2026-12-03/adapt 2026-12-03/ask-forget-repair 2026-12-03/item-112 2026-12-03/item-95 2026-12-03/olmo-3 2026-12-03/paper2skill 2026-12-03/reagent 2026-12-03/review-by-exception 2026-12-03/witness 2026-12-03/zk-cot-prf -->
 <!-- research-experience:end -->
 
 ## 相关工作
