@@ -51,7 +51,8 @@ AI 辅助的人类进化（AI-augmented human evolution）关注"人这一侧"�
    - [Boundary Regret：衡量人类决策增益](../../updates/2026-12-02/#boundary-regret) · 2026-12-02
    - [无真实标签条件下的人机互补性评估](../../updates/2026-11-12/#item-147) · 2026-11-12
    - [相关性忽视与信任下的 AI 辅助分类](../../updates/2026-11-06/#item-40) · 2026-11-06
-3. **结果门控介入**：人类介入应按预期下游收益和跨任务校准能力分配，不能用资历、活跃度或单次自信替代。
+3. **结果门控介入**：人类介入应优先分配给预期下游收益高、暴露判断边界的分歧样本，并按跨任务校准能力调整，不能用资历、活跃度或单次自信替代。
+   - [EvalOpt：人类反馈驱动评估器演化](../../updates/2026-12-03/#evalopt) · 2026-12-03
    - [Knowing What You Know：结果门控的审查者校准](../../updates/2026-11-20/#knowing-what-you-know) · 2026-11-20
    - [CVD：面向 LLM 智能体的人类咨询价值学习](../../updates/2026-11-06/#cvd-llm) · 2026-11-06
 4. **协作多维评估**：评估人机协作不能只看准确率或完成率，还应分离个人能力与协作能力，并测可操控性、信任校准、安全边界与工作体验。
@@ -96,7 +97,7 @@ AI 辅助的人类进化（AI-augmented human evolution）关注"人这一侧"�
     - [黎曼猜想形式化证明：多内核交叉验真](../../updates/2026-11-23/#item-7) · 2026-11-23
 15. **双目标任务分配**：人机分工要同时优化任务绩效与人的工作体验，显式建模对厌恶任务的规避，并随风险和决策主体调整权重。
     - [人机任务分配：绩效与体验协同权衡](../../updates/2026-11-25/#item-83) · 2026-11-25
-<!-- experience-seen: 2026-11-26/ai-assisted-programming-and-labor-demand 2026-11-26/anthropic-ai 2026-11-26/item-44 2026-11-29/item-3 2026-12-01/beyond-automation 2026-12-01/item-221 2026-12-01/item-4 2026-12-01/praxist-ra 2026-12-01/quantifying-human-ai-synergy 2026-12-02/boundary-regret 2026-12-02/vibe-check-ai 2026-12-03/item-95 2026-12-03/review-by-exception -->
+<!-- experience-seen: 2026-11-26/ai-assisted-programming-and-labor-demand 2026-11-26/anthropic-ai 2026-11-26/item-44 2026-11-29/item-3 2026-12-01/beyond-automation 2026-12-01/item-221 2026-12-01/item-4 2026-12-01/praxist-ra 2026-12-01/quantifying-human-ai-synergy 2026-12-02/boundary-regret 2026-12-02/vibe-check-ai 2026-12-03/evalopt 2026-12-03/item-95 2026-12-03/review-by-exception -->
 <!-- research-experience:end -->
 
 ## 相关工作
