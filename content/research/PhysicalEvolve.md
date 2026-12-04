@@ -127,6 +127,7 @@ toc = true
    - [DFT-Agent Bench：自主 DFT 的脚手架效应与执行溯源评测](../../updates/2026-11-12/#dft-agent-bench-dft) · 2026-11-12
    - [学习任务还是学习验证器？具身自我改进中的标准暴露](../../updates/2026-11-08/#item-32) · 2026-11-08
 6. **异质真机评测**：真机能力应跨本体、任务、OOD环境及镜像变换评测，兼看动作偏差、部署故障与成本，并受控改变初态、指令和时域；若排名逆转或动作泄漏，终局分数不能证明物理泛化。
+   - [EmbodiVerse：开放世界具身评测](../../updates/2026-12-04/#embodiverse) · 2026-12-04
    - [VLA评测：受控条件诊断](../../updates/2026-12-01/#vla) · 2026-12-01
    - [Lookout：具身智能体感知审计](../../updates/2026-12-01/#lookout) · 2026-12-01
    - [Real2SimLab：真实到仿真统一评测](../../updates/2026-11-27/#real2simlab) · 2026-11-27
@@ -138,6 +139,7 @@ toc = true
    - [RoboColosseum：大规模真实场景物理智能评测框架](../../updates/2026-11-05/#robocolosseum) · 2026-11-05
    - [Motubrain 2.0 开启 Physical AI 全流程训练直播](../../updates/2026-10-30/#motubrain-2-0-physical-ai) · 2026-10-30
 7. **瓶颈驱动策略适配**：统一预算下没有课程、域随机化或控制策略跨任务稳定占优；先定位瓶颈，再按任务路由通用、专用或免训练适配路径，避免盲目增难或扩展单一策略。
+   - [Neso：课程强化学习解锁机器人操控](../../updates/2026-12-04/#neso) · 2026-12-04
    - [Mixture of Policies：通专策略与自改进路由](../../updates/2026-12-03/#mixture-of-policies) · 2026-12-03
    - [失败驱动数据飞轮：失败图引导数据合成](../../updates/2026-11-26/#item-83) · 2026-11-26
    - [ReFocus：进度引导式瓶颈加练](../../updates/2026-11-25/#refocus) · 2026-11-25
@@ -216,6 +218,7 @@ toc = true
     - [Auto-Robotist：用可复用经验驱动机器人协同设计](../../updates/2026-11-08/#auto-robotist) · 2026-11-08
     - [HTCE：受同胚启发的跨场景导航经验规范化与复用](../../updates/2026-11-06/#htce) · 2026-11-06
 13. **世界模型服务决策**：世界模型不必完整生成未来；应将隐状态或短程想象对齐动作接口，用于候选重排与安全约束。适应可先用低维快状态，但须分别检查预测误差与控制回报。
+    - [WAMderer：空间锚定世界动作生成](../../updates/2026-12-04/#wamderer) · 2026-12-04
     - [LeanWAM：稀疏深度路由想象](../../updates/2026-12-03/#leanwam) · 2026-12-03
     - [Fast Plasticity：快状态校准冻结世界模型](../../updates/2026-12-02/#fast-plasticity) · 2026-12-02
     - [GOALPOST：共享偏移重定目标](../../updates/2026-12-01/#goalpost) · 2026-12-01
@@ -239,7 +242,7 @@ toc = true
 15. **检索基线先行**：评估VLA学习或自进化前应先做近邻动作复用基线；高分可能来自演示检索，而非形成了可迁移的新策略。
     - [MXI-MemICL：自检索交互记忆](../../updates/2026-11-25/#mxi-memicl) · 2026-11-25
     - [VLA 有多少能力来自 kNN 检索？](../../updates/2026-11-12/#vla-knn) · 2026-11-12
-<!-- experience-seen: 2026-11-26/ai-buckingham 2026-11-26/best-of-n-steering 2026-11-26/item-83 2026-11-26/omniact 2026-11-26/partagent 2026-11-26/powerfix 2026-11-26/robodojo-mirror 2026-11-26/s-mind 2026-11-26/sealedloop 2026-11-27/real2simlab 2026-11-28/forge 2026-11-28/motubrain-2-0 2026-11-28/ruibench 2026-11-28/sft-jepa 2026-11-30/counterfactual-debugging 2026-11-30/memjev 2026-12-01/agentassemble 2026-12-01/argus 2026-12-01/enrealworld-4d 2026-12-01/eponax 2026-12-01/fantasyevo 2026-12-01/formalgen 2026-12-01/gated-rsi 2026-12-01/goalpost 2026-12-01/hardwarersi 2026-12-01/item-232 2026-12-01/leap-lean 2026-12-01/lightdecision-1 2026-12-01/lookout 2026-12-01/loom 2026-12-01/macr 2026-12-01/prep 2026-12-01/scigenesis 2026-12-01/supernav-1-5 2026-12-01/tensororbit 2026-12-01/vla 2026-12-01/vlm 2026-12-02/embodiedexploregym 2026-12-02/eva 2026-12-02/fast-plasticity 2026-12-02/heed 2026-12-02/item-60 2026-12-02/mundo 2026-12-02/rift 2026-12-02/se-jepa 2026-12-02/t4ct 2026-12-03/dominoplanner 2026-12-03/gigaevo-robotics 2026-12-03/leanwam 2026-12-03/mixture-of-policies 2026-12-03/roboescape 2026-12-03/sge 2026-12-03/vla -->
+<!-- experience-seen: 2026-11-27/real2simlab 2026-11-28/forge 2026-11-28/motubrain-2-0 2026-11-28/ruibench 2026-11-28/sft-jepa 2026-11-30/counterfactual-debugging 2026-11-30/memjev 2026-12-01/agentassemble 2026-12-01/argus 2026-12-01/enrealworld-4d 2026-12-01/eponax 2026-12-01/fantasyevo 2026-12-01/formalgen 2026-12-01/gated-rsi 2026-12-01/goalpost 2026-12-01/hardwarersi 2026-12-01/item-232 2026-12-01/leap-lean 2026-12-01/lightdecision-1 2026-12-01/lookout 2026-12-01/loom 2026-12-01/macr 2026-12-01/prep 2026-12-01/scigenesis 2026-12-01/supernav-1-5 2026-12-01/tensororbit 2026-12-01/vla 2026-12-01/vlm 2026-12-02/embodiedexploregym 2026-12-02/eva 2026-12-02/fast-plasticity 2026-12-02/heed 2026-12-02/item-60 2026-12-02/mundo 2026-12-02/rift 2026-12-02/se-jepa 2026-12-02/t4ct 2026-12-03/dominoplanner 2026-12-03/gigaevo-robotics 2026-12-03/leanwam 2026-12-03/mixture-of-policies 2026-12-03/roboescape 2026-12-03/sge 2026-12-03/vla 2026-12-04/embodiverse 2026-12-04/neso 2026-12-04/seed-scaling 2026-12-04/wamderer -->
 <!-- research-experience:end -->
 
 ## 相关工作

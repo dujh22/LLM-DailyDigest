@@ -79,6 +79,7 @@ toc = true
    - [长上下文混合架构：线性注意力与滑窗注意力的协同机制](../../updates/2026-11-01/#item-11) · 2026-11-01
    - [文心 Unlimited OCR 2 开源：KV 缓存降低 96%](../../updates/2026-10-29/#unlimited-ocr-2-kv-96) · 2026-10-29
 2. **模型看有效算力**：评估大模型应看激活参数、每Token计算、通信、缓存与全任务成本；模型结构、分片和算子须适配硬件，纸面规模只有转化为稳定吞吐才有价值。
+   - [MiniMax M4：国产芯软硬协同扩展](../../updates/2026-12-04/#minimax-m4) · 2026-12-04
    - [LFM3：硬件协同原生多模态](../../updates/2026-12-03/#lfm3) · 2026-12-03
    - [GMoE：分组路由专家混合](../../updates/2026-12-03/#gmoe) · 2026-12-03
    - [Ergo：开放权重智能体编程](../../updates/2026-12-03/#ergo) · 2026-12-03
@@ -130,7 +131,8 @@ toc = true
    - [LOWN：证书引导视觉路由加速扩散视觉语言模型](../../updates/2026-10-31/#lown) · 2026-10-31
    - [扩散智能发布350亿参数Agent模型Clover-35B-A3B](../../updates/2026-10-30/#350-agent-clover-35b-a3b) · 2026-10-30
    - [GUI-JEPA：基于候选条件潜变量的移动端 GUI 智能体快速动作策略](../../updates/2026-10-29/#gui-jepa-gui) · 2026-10-29
-4. **训练配方分步验证**：大规模训练应分阶段联动容量、数据难度、学习率与通信，并用小模型或早期检查点预测轨迹；专业后训练要闭环接入可验证反馈，自蒸馏须另查采样漂移。
+4. **训练配方分步验证**：大规模训练应分阶段联动容量、数据难度、学习率与通信，并用小模型或早期检查点预测轨迹；专业后训练可闭环接入可验证或黑盒排序反馈，自蒸馏须另查采样漂移。
+   - [DiffusionPOND：分布匹配式在线强化学习](../../updates/2026-12-04/#diffusionpond) · 2026-12-04
    - [Universal Scaling Law：全程训练轨迹预测](../../updates/2026-12-02/#universal-scaling-law) · 2026-12-02
    - [SLAI T-Rex-V2：求解器闭环式运筹后训练](../../updates/2026-12-02/#slai-t-rex-v2) · 2026-12-02
    - [Sampler Drift：解耦采样漂移与学习误差](../../updates/2026-12-02/#sampler-drift) · 2026-12-02
@@ -143,7 +145,9 @@ toc = true
    - [金融小型决策模型：专业化坍缩与混合语料修复](../../updates/2026-11-06/#item-102) · 2026-11-06
    - [单一算法统一训练基础模型](../../updates/2026-11-01/#item-13) · 2026-11-01
    - [Mid-Training 综述：大模型中期训练的统一框架](../../updates/2026-10-30/#mid-training) · 2026-10-30
-5. **显式状态维持交互**：长程交互与生成应把历史沉淀为可更新、可追溯且可执行的显式状态；空间任务外显几何物理，流式视频跟踪事件语义，比原始记录召回更易保持一致与可控。
+5. **显式状态维持一致性**：长程交互与迭代生成应把历史沉淀为可更新、可追溯的显式状态；空间任务外显几何物理，视频按对象或事件组织记忆，扩散跨步转发深层特征。
+   - [fwDiT：跨步特征转发增强DiT](../../updates/2026-12-04/#fwdit-dit) · 2026-12-04
+   - [DriveBlox：代码积木与实例级记忆](../../updates/2026-12-04/#driveblox) · 2026-12-04
    - [Semantic Forcing：语义演化驱动流式视频](../../updates/2026-12-02/#semantic-forcing) · 2026-12-02
    - [Mundo：可编辑场景程序世界模型](../../updates/2026-12-02/#mundo) · 2026-12-02
    - [MindMem：关系状态驱动记忆推理](../../updates/2026-12-01/#mindmem) · 2026-12-01
@@ -181,6 +185,7 @@ toc = true
    - [JEPA 证明并改进柏拉图式表征假说](../../updates/2026-10-31/#jepa) · 2026-10-31
    - [GUI-JEPA：基于候选条件潜变量的移动端 GUI 智能体快速动作策略](../../updates/2026-10-29/#gui-jepa-gui) · 2026-10-29
 10. **多模态统一共享接口**：统一多模态模型应共享骨干、潜空间或输出模式，并保留模态专用接口；仅把独立模块拼接难形成跨任务协同。
+    - [WeGen2：原生像素统一创作](../../updates/2026-12-04/#wegen2) · 2026-12-04
     - [Youtu-VL 2.0：模态感知路由与记忆](../../updates/2026-12-01/#youtu-vl-2-0) · 2026-12-01
     - [S-Mind：空间令牌内化多视图几何](../../updates/2026-11-26/#s-mind) · 2026-11-26
     - [WeMM-Video：全模态音视频联合推理](../../updates/2026-11-21/#wemm-video) · 2026-11-21
@@ -284,7 +289,7 @@ toc = true
     - [商汤开源循环架构模型 SenseNova Loop-9B-Preview](../../updates/2026-11-03/#sensenova-loop-9b-preview) · 2026-11-03
     - [LARC：统一多模态模型的连续空间潜在推理](../../updates/2026-11-03/#larc) · 2026-11-03
     - [Mistral发布万亿参数开放权重模型Large 4](../../updates/2026-10-31/#mistral-large-4) · 2026-10-31
-<!-- experience-seen: 2026-11-26/aliceai-foundation 2026-11-26/antom 2026-11-26/gemini-4-neon 2026-11-26/gpt-6-2-sol 2026-11-26/lingsante-medguard 2026-11-26/loomformer 2026-11-26/qwen-image-hd 2026-11-26/s-mind 2026-11-26/ssa 2026-11-26/swgdn 2026-11-27/docseam 2026-11-27/dylomo-dit 2026-11-27/molt-kv 2026-11-27/sage-med 2026-11-28/ars-vlm 2026-11-28/item-23 2026-11-28/motubrain-2-0 2026-11-28/pixelone 2026-11-28/stable-gated-deltanet-2 2026-11-28/yggdrasil 2026-11-29/801 2026-11-29/xing4-1-preview 2026-12-01/altum 2026-12-01/clone-invariant-choice-heads 2026-12-01/dynamic-duos 2026-12-01/fast-weights-recurrent-transformer-kv 2026-12-01/intern-med 2026-12-01/lightdecision-1 2026-12-01/mindmem 2026-12-01/olmicro 2026-12-01/osler 2026-12-01/step-5-token 2026-12-01/stepquant 2026-12-01/stiefel-tucker-memory 2026-12-01/youtu-vl-2-0 2026-12-02/direct-access-attention 2026-12-02/infix-v1 2026-12-02/looptitan 2026-12-02/met 2026-12-02/mundo 2026-12-02/sampler-drift 2026-12-02/semantic-forcing 2026-12-02/slai-t-rex-v2 2026-12-02/spanner 2026-12-02/sparse-transformer 2026-12-02/step-5-token 2026-12-02/tractus 2026-12-02/universal-scaling-law 2026-12-03/apt 2026-12-03/cudnn-linear-attention 2026-12-03/dla-kv 2026-12-03/ergo 2026-12-03/glm-5-4 2026-12-03/gmoe 2026-12-03/item-54 2026-12-03/leanwam 2026-12-03/lfm3 2026-12-03/life-vlr 2026-12-03/pheromonelm 2026-12-03/sage-interaction -->
+<!-- experience-seen: 2026-11-27/docseam 2026-11-27/dylomo-dit 2026-11-27/molt-kv 2026-11-27/sage-med 2026-11-28/ars-vlm 2026-11-28/item-23 2026-11-28/motubrain-2-0 2026-11-28/pixelone 2026-11-28/stable-gated-deltanet-2 2026-11-28/yggdrasil 2026-11-29/801 2026-11-29/xing4-1-preview 2026-12-01/altum 2026-12-01/clone-invariant-choice-heads 2026-12-01/dynamic-duos 2026-12-01/fast-weights-recurrent-transformer-kv 2026-12-01/intern-med 2026-12-01/lightdecision-1 2026-12-01/mindmem 2026-12-01/olmicro 2026-12-01/osler 2026-12-01/step-5-token 2026-12-01/stepquant 2026-12-01/stiefel-tucker-memory 2026-12-01/youtu-vl-2-0 2026-12-02/direct-access-attention 2026-12-02/infix-v1 2026-12-02/looptitan 2026-12-02/met 2026-12-02/mundo 2026-12-02/sampler-drift 2026-12-02/semantic-forcing 2026-12-02/slai-t-rex-v2 2026-12-02/spanner 2026-12-02/sparse-transformer 2026-12-02/step-5-token 2026-12-02/tractus 2026-12-02/universal-scaling-law 2026-12-03/apt 2026-12-03/cudnn-linear-attention 2026-12-03/dla-kv 2026-12-03/ergo 2026-12-03/glm-5-4 2026-12-03/gmoe 2026-12-03/item-54 2026-12-03/leanwam 2026-12-03/lfm3 2026-12-03/life-vlr 2026-12-03/pheromonelm 2026-12-03/sage-interaction 2026-12-04/diffusionpond 2026-12-04/driveblox 2026-12-04/fwdit-dit 2026-12-04/minimax-m4 2026-12-04/seed-scaling 2026-12-04/wegen2 -->
 <!-- research-experience:end -->
 
 ## 相关工作

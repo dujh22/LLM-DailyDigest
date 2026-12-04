@@ -59,7 +59,8 @@ toc = true
 4. **跨轮证据积累**：持续开发应保存版本状态、测试证据与未决缺陷，并让独立验收约束后续规划；单轮通过不能代表长期可维护。
    - [Harness-of-Harness：证据驱动持续开发](../../updates/2026-11-17/#harness-of-harness) · 2026-11-17
    - [Multi-step SWE：编码智能体的长程持续开发评测](../../updates/2026-11-06/#multi-step-swe) · 2026-11-06
-5. **功能体验双验收**：游戏等开放作品应先以功能测试守住可运行底线，再从当前可观察状态生成可诊断体验量规，结合跨熟练度试玩与真人偏好迭代。
+5. **功能体验双验收**：游戏等开放作品应以分阶段诊断检查资产与逻辑的一致集成，先用功能测试守住可运行底线，再从可观察状态生成体验量规并结合试玩迭代。
+   - [3AGameFactory-GameBench：全周期游戏开发评测](../../updates/2026-12-04/#3agamefactory-gamebench) · 2026-12-04
    - [PlayCompass：视觉锚定演化量规](../../updates/2026-12-01/#playcompass) · 2026-12-01
    - [AAAWorld：先试玩后评判游戏基准](../../updates/2026-12-01/#aaaworld) · 2026-12-01
    - [GameAnything：灵感驱动可玩世界生成](../../updates/2026-11-28/#gameanything) · 2026-11-28
@@ -89,7 +90,7 @@ toc = true
     - [AgentAssemble：双循环技能自进化](../../updates/2026-12-01/#agentassemble) · 2026-12-01
 14. **持久状态归因**：长程交互应从同一持久状态分支执行备选动作并续跑，以终局差异归因早期决策；不要将终局反馈笼统传播给整条轨迹。
     - [FACT：受控轨迹动作归因](../../updates/2026-12-01/#fact) · 2026-12-01
-<!-- experience-seen: 2026-11-27/play2evolve 2026-11-27/vibevideoagent 2026-11-28/gameanything 2026-11-28/memphis 2026-12-01/aaaworld 2026-12-01/agentassemble 2026-12-01/fact 2026-12-01/playcompass 2026-12-01/seed-evolve-x 2026-12-01/stateforge 2026-12-03/loop2scenic 2026-12-03/videorsi 2026-12-03/webrelay -->
+<!-- experience-seen: 2026-11-27/play2evolve 2026-11-27/vibevideoagent 2026-11-28/gameanything 2026-11-28/memphis 2026-12-01/aaaworld 2026-12-01/agentassemble 2026-12-01/fact 2026-12-01/playcompass 2026-12-01/seed-evolve-x 2026-12-01/stateforge 2026-12-03/loop2scenic 2026-12-03/videorsi 2026-12-03/webrelay 2026-12-04/3agamefactory-gamebench -->
 <!-- research-experience:end -->
 
 ## 相关工作
