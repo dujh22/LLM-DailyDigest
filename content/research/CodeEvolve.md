@@ -45,6 +45,7 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **可执行验证优先**：自进化优先用于可自动执行验证的任务；分布变化时还应在部署前缀上复验候选。验证器须与生成器权限分离，只门控任务级义务，代码在无密钥隔离环境运行。
+   - [AgenticEvolve：智能体演化搜索暴胀势](../../updates/2026-12-04/#agenticevolve) · 2026-12-04
    - [Self-Validating Heuristics：前缀回放式运行时验证](../../updates/2026-12-03/#self-validating-heuristics) · 2026-12-03
    - [Review by Exception：审查验证而非代码](../../updates/2026-12-03/#review-by-exception) · 2026-12-03
    - [Beyond Equivalence：任务级验证释放架构优化](../../updates/2026-12-03/#beyond-equivalence) · 2026-12-03
@@ -129,6 +130,7 @@ toc = true
    - [HEMO：面向多目标组合优化的脚手架自演化](../../updates/2026-10-30/#hemo) · 2026-10-30
    - [Evolving Agent Teams：可演化智能体团队突破优化局部最优](../../updates/2026-10-29/#evolving-agent-teams) · 2026-10-29
 6. **群体保多样性**：固定单智能体容易陷入局部最优；并行群体、动态重组与经验共享可维持候选多样性并扩大搜索边界。
+   - [AgenticEvolve：智能体演化搜索暴胀势](../../updates/2026-12-04/#agenticevolve) · 2026-12-04
    - [When Does Feedback Help：难度感知反馈评测](../../updates/2026-12-03/#when-does-feedback-help) · 2026-12-03
    - [MiniMax内部评估：多智能体逆向重构](../../updates/2026-11-30/#minimax) · 2026-11-30
    - [TabbyML多智能体团队：契约驱动系统优化](../../updates/2026-11-27/#tabbyml) · 2026-11-27
@@ -234,7 +236,7 @@ toc = true
 15. **义务驱动终止**：补丁满足全部任务义务后应触发独立终止判定；无上限的继续探索会浪费预算，甚至撤销已正确的解。
     - [Evidence Interpretation：检查证据边界判定](../../updates/2026-11-19/#evidence-interpretation) · 2026-11-19
     - [终止滞后：编程智能体早已解题却迟迟不停](../../updates/2026-11-13/#item-32) · 2026-11-13
-<!-- experience-seen: 2026-11-27/play2evolve 2026-11-27/tabbyml 2026-11-28/dfpo 2026-11-28/gameanything 2026-11-28/kolpona 2026-11-28/ooas 2026-11-30/evoscore 2026-11-30/llm-aad 2026-11-30/minimax 2026-11-30/repair-witnesses 2026-11-30/rsa-896-ai-gpu 2026-11-30/skyladder 2026-12-01/atpo 2026-12-01/becos 2026-12-01/branchcert 2026-12-01/brapo 2026-12-01/chiparc 2026-12-01/compact-moe 2026-12-01/flashevolve 2026-12-01/item-132 2026-12-01/item-202 2026-12-01/item-4 2026-12-01/item-81 2026-12-01/ldv-rsi 2026-12-01/omokage-gpu 2026-12-01/origent 2026-12-01/par-for-the-proof 2026-12-01/playcompass 2026-12-01/playsmith 2026-12-01/shapevo-fe-shap 2026-12-01/solution-factory 2026-12-01/ts-rsi 2026-12-02/gameswe 2026-12-02/opal 2026-12-03/beyond-equivalence 2026-12-03/fft 2026-12-03/gigaevo-robotics 2026-12-03/mergeready-bench 2026-12-03/releasesynth 2026-12-03/review-by-exception 2026-12-03/self-validating-heuristics 2026-12-03/videorsi 2026-12-03/when-does-feedback-help 2026-12-04/programgen 2026-12-04/reproboundary -->
+<!-- experience-seen: 2026-11-27/play2evolve 2026-11-27/tabbyml 2026-11-28/dfpo 2026-11-28/gameanything 2026-11-28/kolpona 2026-11-28/ooas 2026-11-30/evoscore 2026-11-30/llm-aad 2026-11-30/minimax 2026-11-30/repair-witnesses 2026-11-30/rsa-896-ai-gpu 2026-11-30/skyladder 2026-12-01/atpo 2026-12-01/becos 2026-12-01/branchcert 2026-12-01/brapo 2026-12-01/chiparc 2026-12-01/compact-moe 2026-12-01/flashevolve 2026-12-01/item-132 2026-12-01/item-202 2026-12-01/item-4 2026-12-01/item-81 2026-12-01/ldv-rsi 2026-12-01/omokage-gpu 2026-12-01/origent 2026-12-01/par-for-the-proof 2026-12-01/playcompass 2026-12-01/playsmith 2026-12-01/shapevo-fe-shap 2026-12-01/solution-factory 2026-12-01/ts-rsi 2026-12-02/gameswe 2026-12-02/opal 2026-12-03/beyond-equivalence 2026-12-03/fft 2026-12-03/gigaevo-robotics 2026-12-03/mergeready-bench 2026-12-03/releasesynth 2026-12-03/review-by-exception 2026-12-03/self-validating-heuristics 2026-12-03/videorsi 2026-12-03/when-does-feedback-help 2026-12-04/agenticevolve 2026-12-04/programgen 2026-12-04/reproboundary -->
 <!-- research-experience:end -->
 
 ## 相关工作

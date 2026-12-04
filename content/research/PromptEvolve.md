@@ -57,6 +57,7 @@ toc = true
    - [DualBO：多样生成与双视图提示优化](../../updates/2026-12-03/#dualbo) · 2026-12-03
    - [批处理反思优化循环：并行候选让 GEPA 更快更优](../../updates/2026-10-29/#gepa) · 2026-10-29
 4. **约束搜索空间**：冻结不可变契约，只开放必要编辑范围；文本决策任务应优先搜索相似示例和选项定义，而非角色、礼貌或格式等表层措辞。
+   - [RACE：规则级演化式上下文工程](../../updates/2026-12-04/#race) · 2026-12-04
    - [决策模型输入增强法则](../../updates/2026-12-01/#item-94) · 2026-12-01
    - [Prompt Optimization：可解释奖励作弊](../../updates/2026-11-30/#prompt-optimization) · 2026-11-30
    - [SPLICE：分块约束式提示演化](../../updates/2026-11-17/#splice) · 2026-11-17
@@ -94,7 +95,7 @@ toc = true
     - [SEPO：演化系统提示集成](../../updates/2026-11-26/#sepo) · 2026-11-26
 15. **证据闭环优化**：优先让优化器围绕错误证据完成评估、反思、改写与复验；评测预算有限时，这比堆叠专用搜索机制更省调用。
     - [ReAPO：ReAct式提示优化](../../updates/2026-11-30/#reapo-react) · 2026-11-30
-<!-- experience-seen: 2026-11-26/item-39 2026-11-26/metaforge 2026-11-26/precept 2026-11-26/sepo 2026-11-26/vsft 2026-11-30/prompt-optimization 2026-11-30/reapo-react 2026-12-01/fantasyevo 2026-12-01/item-94 2026-12-01/tame 2026-12-02/tableloop 2026-12-03/dualbo -->
+<!-- experience-seen: 2026-11-30/prompt-optimization 2026-11-30/reapo-react 2026-12-01/fantasyevo 2026-12-01/item-94 2026-12-01/tame 2026-12-02/tableloop 2026-12-03/dualbo 2026-12-04/race -->
 <!-- research-experience:end -->
 
 ## 相关工作

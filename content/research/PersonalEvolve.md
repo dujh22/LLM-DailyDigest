@@ -114,7 +114,8 @@ toc = true
     - [AI Twin：学习式社交评价](../../updates/2026-11-24/#ai-twin) · 2026-11-24
     - [个性化评测中的错误用户对照混淆](../../updates/2026-11-12/#item-187) · 2026-11-12
     - [ProcessPrefBench：个体过程偏好的跨任务迁移评测](../../updates/2026-11-05/#processprefbench) · 2026-11-05
-11. **轻量适配优先**：单用户数据少时，先用共享模型从少量选择推断偏好，或动态注入偏好、技能与脚手架；确需流式改参时，须胜过简单基线并用稀疏分散更新降低遗忘。
+11. **轻量适配优先**：单用户数据少时，先用共享模型推断偏好并动态注入提示、记忆或技能；联邦知识须验证与本地模型、私有上下文和执行环境兼容；改参须胜过简单基线并用稀疏分散更新减遗忘。
+    - [联邦LLM个性化：参数与非参数协同适配](../../updates/2026-12-04/#llm) · 2026-12-04
     - [Jev Digital Twin：选择驱动的心智理论](../../updates/2026-12-04/#jev-digital-twin) · 2026-12-04
     - [LiT：随机权重坐标训练](../../updates/2026-12-02/#lit) · 2026-12-02
     - [AutoPersona：持续个性化注入](../../updates/2026-12-01/#autopersona) · 2026-12-01
@@ -137,7 +138,7 @@ toc = true
     - [EpiCoach：面向个体生理建模的智能体贝叶斯实验设计](../../updates/2026-10-30/#epicoach) · 2026-10-30
 15. **托管导向指标**：Personal Agent应以事务托管量、完成率、长期托管留存和人工接管率衡量进化收益，而非使用时长或活跃度。
     - [Personal Agent 的北极星指标：从活跃度转向事务托管](../../updates/2026-11-13/#personal-agent) · 2026-11-13
-<!-- experience-seen: 2026-11-28/contextfact 2026-11-28/merit 2026-11-30/oear 2026-12-01/autopersona 2026-12-01/btn 2026-12-01/gistpilot 2026-12-01/jarvis-bench 2026-12-01/memrsi 2026-12-01/mindmem 2026-12-01/prism 2026-12-01/situated-memory 2026-12-01/sleep-time-training 2026-12-01/vernier 2026-12-02/lit 2026-12-03/d-acr 2026-12-03/kuafu-credit 2026-12-03/opinion-target-memory 2026-12-04/jev-digital-twin 2026-12-04/schema-mem -->
+<!-- experience-seen: 2026-11-28/contextfact 2026-11-28/merit 2026-11-30/oear 2026-12-01/autopersona 2026-12-01/btn 2026-12-01/gistpilot 2026-12-01/jarvis-bench 2026-12-01/memrsi 2026-12-01/mindmem 2026-12-01/prism 2026-12-01/situated-memory 2026-12-01/sleep-time-training 2026-12-01/vernier 2026-12-02/lit 2026-12-03/d-acr 2026-12-03/kuafu-credit 2026-12-03/opinion-target-memory 2026-12-04/jev-digital-twin 2026-12-04/llm 2026-12-04/schema-mem -->
 <!-- research-experience:end -->
 
 ## 相关工作

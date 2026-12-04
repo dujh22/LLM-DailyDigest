@@ -285,6 +285,7 @@ toc = true
     - [审计 AI 同行评审：基于真实科学论文的评测基准](../../updates/2026-11-14/#item-52) · 2026-11-14
     - [AI 同行评审能力评测：百项植入错误基准](../../updates/2026-11-12/#item-99) · 2026-11-12
 15. **结构化假设搜索**：开放发现应以机制、层级或知识缺口约束搜索，将机制写成带边界与闭合条件的可组合方程部件；依据拟合、证明、反例及组合失败迭代议程。
+    - [AgenticEvolve：智能体演化搜索暴胀势](../../updates/2026-12-04/#agenticevolve) · 2026-12-04
     - [反例引导双向推理](../../updates/2026-12-03/#item-89) · 2026-12-03
     - [EGBO：专家选域式贝叶斯优化](../../updates/2026-12-02/#egbo) · 2026-12-02
     - [Gemini 4 Carbon：阴影边界证明覆盖猜想](../../updates/2026-12-01/#gemini-4-carbon) · 2026-12-01
@@ -304,7 +305,7 @@ toc = true
     - [AI编码、拟合与迭代科学模型](../../updates/2026-11-08/#item-22) · 2026-11-08
     - [SAGE：LLM 智能体发现复杂网络的分层控制方程](../../updates/2026-11-06/#sage-llm) · 2026-11-06
     - [RecRSI：机制引导的推荐算法自动发现框架](../../updates/2026-11-06/#recrsi) · 2026-11-06
-<!-- experience-seen: 2026-11-27/tabbyml 2026-11-28/casper 2026-11-28/drbench-pro 2026-11-28/soars 2026-11-30/axiomprover 2026-11-30/deltascience 2026-11-30/finder 2026-11-30/item-12 2026-11-30/lean 2026-11-30/left-to-solve 2026-11-30/skyladder 2026-11-30/vp-vnp 2026-12-01/autoalphabench 2026-12-01/autoconference 2026-12-01/axiom-erh 2026-12-01/biomed-harness 2026-12-01/bots 2026-12-01/claude 2026-12-01/cytocoscientist 2026-12-01/formalgen 2026-12-01/gemini-4-carbon 2026-12-01/ideareward 2026-12-01/item-81 2026-12-01/lbr 2026-12-01/loom 2026-12-01/praxist-ra 2026-12-01/rsi-atlas 2026-12-01/scigenesis 2026-12-01/veriloop 2026-12-02/claude 2026-12-02/egbo 2026-12-02/flex 2026-12-02/insightpro 2026-12-02/item-60 2026-12-02/pact 2026-12-02/paperanchor 2026-12-02/scriptorium 2026-12-03/dr-tulu-2 2026-12-03/evidencetree 2026-12-03/fft 2026-12-03/group-evolution 2026-12-03/item-89 2026-12-03/laif 2026-12-03/mesh 2026-12-03/placebo-improvement 2026-12-04/automodelx 2026-12-04/cogentic-aletheia2-lean 2026-12-04/discovery-loop 2026-12-04/egal 2026-12-04/fantasticml 2026-12-04/gemini 2026-12-04/isp 2026-12-04/reproboundary 2026-12-04/seed-scaling -->
+<!-- experience-seen: 2026-11-27/tabbyml 2026-11-28/casper 2026-11-28/drbench-pro 2026-11-28/soars 2026-11-30/axiomprover 2026-11-30/deltascience 2026-11-30/finder 2026-11-30/item-12 2026-11-30/lean 2026-11-30/left-to-solve 2026-11-30/skyladder 2026-11-30/vp-vnp 2026-12-01/autoalphabench 2026-12-01/autoconference 2026-12-01/axiom-erh 2026-12-01/biomed-harness 2026-12-01/bots 2026-12-01/claude 2026-12-01/cytocoscientist 2026-12-01/formalgen 2026-12-01/gemini-4-carbon 2026-12-01/ideareward 2026-12-01/item-81 2026-12-01/lbr 2026-12-01/loom 2026-12-01/praxist-ra 2026-12-01/rsi-atlas 2026-12-01/scigenesis 2026-12-01/veriloop 2026-12-02/claude 2026-12-02/egbo 2026-12-02/flex 2026-12-02/insightpro 2026-12-02/item-60 2026-12-02/pact 2026-12-02/paperanchor 2026-12-02/scriptorium 2026-12-03/dr-tulu-2 2026-12-03/evidencetree 2026-12-03/fft 2026-12-03/group-evolution 2026-12-03/item-89 2026-12-03/laif 2026-12-03/mesh 2026-12-03/placebo-improvement 2026-12-04/agenticevolve 2026-12-04/automodelx 2026-12-04/cogentic-aletheia2-lean 2026-12-04/discovery-loop 2026-12-04/egal 2026-12-04/fantasticml 2026-12-04/gemini 2026-12-04/isp 2026-12-04/reproboundary 2026-12-04/seed-scaling -->
 <!-- research-experience:end -->
 
 ## 相关工作
