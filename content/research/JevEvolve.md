@@ -84,7 +84,8 @@ toc = true
    - [Flide：以精确状态分叉加速决策推理](../../updates/2026-11-12/#flide) · 2026-11-12
    - [Q64：共享上下文候选评分与联合适配读出网络](../../updates/2026-11-06/#q64) · 2026-11-06
    - [Glance：生成器即重排器](../../updates/2026-10-30/#glance) · 2026-10-30
-3. **轻量读出与蒸馏**：冻结或复用生成骨干，再训练轻量读出或蒸馏多教师软分布；多任务适配时锚定基座参数，可把收益压入单遍评分并保住迁移。
+3. **轻量读出与蒸馏**：冻结或复用骨干时可训练轻量读出、接口或蒸馏软分布；跨模态接入须保留空间对应，并验证冻结模型确实使用了输入证据。
+   - [Visual-JEV：冻结决策的视觉表征审计](../../updates/2026-12-04/#visual-jev) · 2026-12-04
    - [BiArbiter：锚定式双向单遍评分](../../updates/2026-12-01/#biarbiter) · 2026-12-01
    - [Gleipnir：单次前向轨迹监控](../../updates/2026-11-30/#gleipnir) · 2026-11-30
    - [PixelOne：搜索教师空间蒸馏](../../updates/2026-11-28/#pixelone) · 2026-11-28
@@ -246,7 +247,7 @@ toc = true
     - [RELOAD：通过层循环扩展类型化决策模型推理](../../updates/2026-11-08/#reload) · 2026-11-08
 15. **日志反馈校准**：只有已选动作反馈时，应采用适合日志化Bandit的评分规则训练决策头，避免把未观测候选当负例，并同步监控校准与选择性风险。
     - [基于日志化 Bandit 反馈学习校准决策头](../../updates/2026-11-13/#bandit) · 2026-11-13
-<!-- experience-seen: 2026-11-28/adaptrouter 2026-11-28/pixelone 2026-11-28/rap 2026-11-28/soars 2026-11-30/blade 2026-11-30/decision-models 2026-11-30/gleipnir 2026-11-30/memjev 2026-12-01/actis 2026-12-01/bartleby-1-2 2026-12-01/biarbiter 2026-12-01/clone-invariant-choice-heads 2026-12-01/delegate-or-pay 2026-12-01/item-65 2026-12-01/item-94 2026-12-01/jev 2026-12-01/jev-2 2026-12-01/jev-gr-id 2026-12-01/jevidence 2026-12-01/lightdecision-1 2026-12-01/nlp 2026-12-01/osler 2026-12-01/ree-bon 2026-12-01/system-one 2026-12-01/vlm 2026-12-02/epiarb 2026-12-02/tractus 2026-12-03/bac-77 2026-12-03/decidesql 2026-12-03/decidesql-2 2026-12-03/jams 2026-12-03/jev 2026-12-03/laya 2026-12-03/mobsys1-bench 2026-12-03/sge 2026-12-04/jev-digital-twin 2026-12-04/jevlm 2026-12-04/optio-audio-jev -->
+<!-- experience-seen: 2026-11-28/adaptrouter 2026-11-28/pixelone 2026-11-28/rap 2026-11-28/soars 2026-11-30/blade 2026-11-30/decision-models 2026-11-30/gleipnir 2026-11-30/memjev 2026-12-01/actis 2026-12-01/bartleby-1-2 2026-12-01/biarbiter 2026-12-01/clone-invariant-choice-heads 2026-12-01/delegate-or-pay 2026-12-01/item-65 2026-12-01/item-94 2026-12-01/jev 2026-12-01/jev-2 2026-12-01/jev-gr-id 2026-12-01/jevidence 2026-12-01/lightdecision-1 2026-12-01/nlp 2026-12-01/osler 2026-12-01/ree-bon 2026-12-01/system-one 2026-12-01/vlm 2026-12-02/epiarb 2026-12-02/tractus 2026-12-03/bac-77 2026-12-03/decidesql 2026-12-03/decidesql-2 2026-12-03/jams 2026-12-03/jev 2026-12-03/laya 2026-12-03/mobsys1-bench 2026-12-03/sge 2026-12-04/jev-digital-twin 2026-12-04/jevlm 2026-12-04/optio-audio-jev 2026-12-04/visual-jev -->
 <!-- research-experience:end -->
 
 ## 相关工作
