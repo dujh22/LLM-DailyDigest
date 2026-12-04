@@ -113,6 +113,7 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
    - [推理强度训练：密集目标分离强度层级](../../updates/2026-11-25/#item-56) · 2026-11-25
    - [Budget Internalization：固定预算内化约束](../../updates/2026-11-20/#budget-internalization) · 2026-11-20
 7. **强化学习起飞条件**：SFT应建立输出结构并以不可约数据排除捷径；RL起飞须有足够成功事件，早期多释放已有模式，后期再正交精炼。组规模按梯度不确定性调节，且通常不能补造缺失的组合能力。
+   - [MATH-Perturb：RLVR放大旧答案偏置](../../updates/2026-12-04/#math-perturb-rlvr) · 2026-12-04
    - [PAC后训练理论：刻画可学性边界](../../updates/2026-12-03/#pac) · 2026-12-03
    - [解耦基座与强化学习贡献](../../updates/2026-12-03/#item-81) · 2026-12-03
    - [Steepest Paths First：Fisher几何解耦推理强化](../../updates/2026-12-02/#steepest-paths-first-fisher) · 2026-12-02
@@ -166,7 +167,8 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
     - [S-Mind：空间令牌内化多视图几何](../../updates/2026-11-26/#s-mind) · 2026-11-26
     - [Tool-to-Self：视觉工具能力内化](../../updates/2026-11-24/#tool-to-self) · 2026-11-24
     - [GLiDE：推理蒸馏单遍决策](../../updates/2026-11-20/#glide) · 2026-11-20
-13. **领域推理脚手架**：领域推理不会仅靠规模自动迁移；宜用前置任务、显式分解或工具反馈维持跨步语义。时空视觉证据须采用与问题视角对齐的参照系；有符号真值时优先程序合成。
+13. **领域推理脚手架**：领域推理不会仅靠规模自动迁移；冻结骨干时可自动搜索证据组合脚手架，或用前置任务、显式分解与工具反馈维持跨步语义。时空证据须对齐问题视角。
+    - [SpatialDarwin：空间推理脚手架演化](../../updates/2026-12-04/#spatialdarwin) · 2026-12-04
     - [Quartet4D：问题对齐的相对轨迹](../../updates/2026-12-04/#quartet4d) · 2026-12-04
     - [LLM-GRCR：批评中心式规划精炼](../../updates/2026-12-03/#llm-grcr) · 2026-12-03
     - [Solve Vision with Code：程序合成式视觉推理](../../updates/2026-11-28/#solve-vision-with-code) · 2026-11-28
@@ -177,13 +179,14 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
     - [APT：冻结骨干的架构后训练](../../updates/2026-12-03/#apt) · 2026-12-03
     - [Latent Merger：潜空间LoRA合并](../../updates/2026-11-26/#latent-merger-lora) · 2026-11-26
     - [Structure Over Scale：结构化适配防秩坍缩](../../updates/2026-11-23/#structure-over-scale) · 2026-11-23
-15. **成本与稳健评测**：评测应同时报告准确率、推理Token、端到端时延、峰值显存和单位成本，并检查逻辑等价表述的一致性；系统优化须按完整请求效率比较。
+15. **成本与稳健评测**：评测应同时报告准确率、推理Token、端到端时延、峰值显存和单位成本，并用等价表述、题目扰动和全新题对照排查答案先验；系统优化须按完整请求效率比较。
+    - [MATH-Perturb：RLVR放大旧答案偏置](../../updates/2026-12-04/#math-perturb-rlvr) · 2026-12-04
     - [Logical Equivariance：等价表述一致性训练](../../updates/2026-12-02/#logical-equivariance) · 2026-12-02
     - [PIC重访：位移校正式缓存复用](../../updates/2026-12-01/#pic) · 2026-12-01
     - [Online Learning for LLMs：激活保留免重放训练](../../updates/2026-12-01/#online-learning-for-llms) · 2026-12-01
     - [Gemini 4 Neon：低成本高分推理](../../updates/2026-11-25/#gemini-4-neon) · 2026-11-25
     - [Gemini 4 Hydrogen：半量Token高分推理](../../updates/2026-11-21/#gemini-4-hydrogen-token) · 2026-11-21
-<!-- experience-seen: 2026-11-27/docseam 2026-11-28/ars-vlm 2026-11-28/forge 2026-11-28/item-28 2026-11-28/saepo 2026-11-28/sft-jepa 2026-11-28/solve-vision-with-code 2026-11-28/verilogic 2026-11-30/blade 2026-11-30/bregman-tilting 2026-11-30/item-31 2026-11-30/tt-rsi 2026-12-01/advantage-matching 2026-12-01/axiom-erh 2026-12-01/basersi 2026-12-01/beyond-reach-test 2026-12-01/beyond-sharpening 2026-12-01/forget-faster-think-shorter 2026-12-01/gemini-4-carbon 2026-12-01/item-136 2026-12-01/online-learning-for-llms 2026-12-01/opsd 2026-12-01/opsd-2 2026-12-01/pgm 2026-12-01/pic 2026-12-01/recast 2026-12-01/rfpo 2026-12-01/sampler-replay 2026-12-01/sparserepairer-kv 2026-12-01/sprm 2026-12-01/tra 2026-12-02/epiarb 2026-12-02/item-45 2026-12-02/item-64 2026-12-02/logical-equivariance 2026-12-02/regap 2026-12-02/remvp 2026-12-02/steepest-paths-first-fisher 2026-12-02/tractus 2026-12-03/apt 2026-12-03/budget-forcing 2026-12-03/duet-prm 2026-12-03/e2sg 2026-12-03/item-69 2026-12-03/item-81 2026-12-03/life-vlr 2026-12-03/llm-grcr 2026-12-03/olmo-3 2026-12-03/opse 2026-12-03/pac 2026-12-03/rld 2026-12-03/sc2se 2026-12-03/seder 2026-12-03/sedo 2026-12-03/ssa 2026-12-03/wlts 2026-12-03/zk-cot-prf 2026-12-04/quartet4d -->
+<!-- experience-seen: 2026-11-27/docseam 2026-11-28/ars-vlm 2026-11-28/forge 2026-11-28/item-28 2026-11-28/saepo 2026-11-28/sft-jepa 2026-11-28/solve-vision-with-code 2026-11-28/verilogic 2026-11-30/blade 2026-11-30/bregman-tilting 2026-11-30/item-31 2026-11-30/tt-rsi 2026-12-01/advantage-matching 2026-12-01/axiom-erh 2026-12-01/basersi 2026-12-01/beyond-reach-test 2026-12-01/beyond-sharpening 2026-12-01/forget-faster-think-shorter 2026-12-01/gemini-4-carbon 2026-12-01/item-136 2026-12-01/online-learning-for-llms 2026-12-01/opsd 2026-12-01/opsd-2 2026-12-01/pgm 2026-12-01/pic 2026-12-01/recast 2026-12-01/rfpo 2026-12-01/sampler-replay 2026-12-01/sparserepairer-kv 2026-12-01/sprm 2026-12-01/tra 2026-12-02/epiarb 2026-12-02/item-45 2026-12-02/item-64 2026-12-02/logical-equivariance 2026-12-02/regap 2026-12-02/remvp 2026-12-02/steepest-paths-first-fisher 2026-12-02/tractus 2026-12-03/apt 2026-12-03/budget-forcing 2026-12-03/duet-prm 2026-12-03/e2sg 2026-12-03/item-69 2026-12-03/item-81 2026-12-03/life-vlr 2026-12-03/llm-grcr 2026-12-03/olmo-3 2026-12-03/opse 2026-12-03/pac 2026-12-03/rld 2026-12-03/sc2se 2026-12-03/seder 2026-12-03/sedo 2026-12-03/ssa 2026-12-03/wlts 2026-12-03/zk-cot-prf 2026-12-04/grokking 2026-12-04/math-perturb-rlvr 2026-12-04/quartet4d 2026-12-04/spatialdarwin -->
 <!-- research-experience:end -->
 
 ## 相关工作

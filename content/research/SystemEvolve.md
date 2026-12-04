@@ -45,6 +45,7 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **冻结模型进化外层**：模型权重冻结时，优先改写提示、工具、记忆、控制流与部署配置；强模型少预设、弱模型多脚手架，外层方案须跨模型重验并设不可破坏约束。
+   - [SpatialDarwin：空间推理脚手架演化](../../updates/2026-12-04/#spatialdarwin) · 2026-12-04
    - [JAMS：裁判门控中间件搜索](../../updates/2026-12-03/#jams) · 2026-12-03
    - [Freehand：最小预设智能体框架](../../updates/2026-12-03/#freehand) · 2026-12-03
    - [TableLoop：量表演化式多模态表格化](../../updates/2026-12-02/#tableloop) · 2026-12-02
@@ -92,7 +93,8 @@ toc = true
    - [RSI综述：四组件七步自进化框架](../../updates/2026-11-16/#rsi) · 2026-11-16
    - [HEMO：面向多目标组合优化的脚手架自演化](../../updates/2026-10-30/#hemo) · 2026-10-30
    - [Evo²：冻结执行器权重，协同进化工作流与演化策略](../../updates/2026-10-29/#evo) · 2026-10-29
-3. **任务条件化编排**：同质企业SOP优先单智能体；异构任务再动态合成团队，并以失败轨迹更新组织规则。组件交接须落在接管方可控边界内，避免错误状态切换。
+3. **任务条件化编排**：同质企业SOP优先单智能体；异构任务先复用任务族共用协作拓扑，再按场景细化节点并以失败轨迹更新组织规则。交接须落在接管方可控边界内。
+   - [ReMAS：跨场景复用工作流拓扑](../../updates/2026-12-04/#remas) · 2026-12-04
    - [Boundary-Aware Policy Learning：策略交接边界塑形](../../updates/2026-11-28/#boundary-aware-policy-learning) · 2026-11-28
    - [L2C：反馈驱动的工作流演化](../../updates/2026-11-19/#l2c) · 2026-11-19
    - [企业级 SOP 中智能体架构的成本—成功率权衡评测](../../updates/2026-11-12/#sop) · 2026-11-12
@@ -389,7 +391,7 @@ toc = true
     - [MakoBORN：前瞻式量化程序合成](../../updates/2026-11-19/#makoborn) · 2026-11-19
     - [No Second Run：预训练RSI炼出801-30B-A3B模型](../../updates/2026-11-14/#no-second-run-rsi-801-30b-a3b) · 2026-11-14
     - [801-30B：将 RSI 引入前沿预训练](../../updates/2026-11-05/#801-30b-rsi) · 2026-11-05
-<!-- experience-seen: 2026-11-27/molt-kv 2026-11-27/tabbyml 2026-11-28/adaptrouter 2026-11-28/ars-vlm 2026-11-28/boundary-aware-policy-learning 2026-11-28/kolpona 2026-11-28/shownow 2026-11-28/yggdrasil 2026-11-29/xing4-1-preview 2026-11-30/a-train 2026-11-30/coe-agent 2026-11-30/gleipnir 2026-11-30/milo 2026-11-30/rsa-896-ai-gpu 2026-11-30/zenattention 2026-12-01/a2optimizer-gpu 2026-12-01/actis 2026-12-01/altum 2026-12-01/biarbiter 2026-12-01/biomed-harness 2026-12-01/branchcert 2026-12-01/brapo 2026-12-01/delegate-or-pay 2026-12-01/enginetailor 2026-12-01/fantasyevo 2026-12-01/fas-kv 2026-12-01/forget-faster-think-shorter 2026-12-01/indexserve 2026-12-01/item-110 2026-12-01/item-162 2026-12-01/item-204 2026-12-01/item-232 2026-12-01/kvseal-kv 2026-12-01/lbr 2026-12-01/ldv-rsi 2026-12-01/mash 2026-12-01/measure-then-revise 2026-12-01/memrsi 2026-12-01/millie-2 2026-12-01/online-learning-for-llms 2026-12-01/pocketrl 2026-12-01/prefixchain 2026-12-01/ree-bon 2026-12-01/reinforcement-building 2026-12-01/solution-factory 2026-12-01/sparserepairer-kv 2026-12-01/srt 2026-12-01/stepquant 2026-12-01/tame 2026-12-01/ts-rsi 2026-12-01/weave 2026-12-01/zenmargin-fp4 2026-12-02/epiarb 2026-12-02/infix-v1 2026-12-02/masa 2026-12-02/selfquant 2026-12-02/tableloop 2026-12-02/tractus 2026-12-03/beyond-equivalence 2026-12-03/car-kv-kv 2026-12-03/cudnn-linear-attention 2026-12-03/freehand 2026-12-03/gated-deltanet 2026-12-03/gmoe 2026-12-03/grace 2026-12-03/item-54 2026-12-03/item-69 2026-12-03/item-79 2026-12-03/item-86 2026-12-03/jams 2026-12-03/leanwam 2026-12-03/mesh 2026-12-03/proactive-compute 2026-12-03/reagent 2026-12-03/rebranch 2026-12-03/sage-med-harness 2026-12-03/sealkv 2026-12-03/tierflow 2026-12-03/videocoevo 2026-12-04/harnessminusminus 2026-12-04/sim -->
+<!-- experience-seen: 2026-11-27/molt-kv 2026-11-27/tabbyml 2026-11-28/adaptrouter 2026-11-28/ars-vlm 2026-11-28/boundary-aware-policy-learning 2026-11-28/kolpona 2026-11-28/shownow 2026-11-28/yggdrasil 2026-11-29/xing4-1-preview 2026-11-30/a-train 2026-11-30/coe-agent 2026-11-30/gleipnir 2026-11-30/milo 2026-11-30/rsa-896-ai-gpu 2026-11-30/zenattention 2026-12-01/a2optimizer-gpu 2026-12-01/actis 2026-12-01/altum 2026-12-01/biarbiter 2026-12-01/biomed-harness 2026-12-01/branchcert 2026-12-01/brapo 2026-12-01/delegate-or-pay 2026-12-01/enginetailor 2026-12-01/fantasyevo 2026-12-01/fas-kv 2026-12-01/forget-faster-think-shorter 2026-12-01/indexserve 2026-12-01/item-110 2026-12-01/item-162 2026-12-01/item-204 2026-12-01/item-232 2026-12-01/kvseal-kv 2026-12-01/lbr 2026-12-01/ldv-rsi 2026-12-01/mash 2026-12-01/measure-then-revise 2026-12-01/memrsi 2026-12-01/millie-2 2026-12-01/online-learning-for-llms 2026-12-01/pocketrl 2026-12-01/prefixchain 2026-12-01/ree-bon 2026-12-01/reinforcement-building 2026-12-01/solution-factory 2026-12-01/sparserepairer-kv 2026-12-01/srt 2026-12-01/stepquant 2026-12-01/tame 2026-12-01/ts-rsi 2026-12-01/weave 2026-12-01/zenmargin-fp4 2026-12-02/epiarb 2026-12-02/infix-v1 2026-12-02/masa 2026-12-02/selfquant 2026-12-02/tableloop 2026-12-02/tractus 2026-12-03/beyond-equivalence 2026-12-03/car-kv-kv 2026-12-03/cudnn-linear-attention 2026-12-03/freehand 2026-12-03/gated-deltanet 2026-12-03/gmoe 2026-12-03/grace 2026-12-03/item-54 2026-12-03/item-69 2026-12-03/item-79 2026-12-03/item-86 2026-12-03/jams 2026-12-03/leanwam 2026-12-03/mesh 2026-12-03/proactive-compute 2026-12-03/reagent 2026-12-03/rebranch 2026-12-03/sage-med-harness 2026-12-03/sealkv 2026-12-03/tierflow 2026-12-03/videocoevo 2026-12-04/harnessminusminus 2026-12-04/remas 2026-12-04/sim 2026-12-04/spatialdarwin -->
 <!-- research-experience:end -->
 
 ## 相关工作
