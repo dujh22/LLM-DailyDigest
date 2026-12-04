@@ -82,7 +82,8 @@ toc = true
    - [Meta提出路由式持续学习架构Routed CL](../../updates/2026-11-03/#meta-routed-cl) · 2026-11-03
    - [CaRE：扩展至300+任务的持续学习架构](../../updates/2026-11-03/#care-300) · 2026-11-03
    - [CaLLM：基于非参数适配器路由的持续适应](../../updates/2026-10-29/#callm) · 2026-10-29
-4. **更新前控险后巩固**：持续更新前先界定行为变化及覆盖风险；更新中权衡增益与保留，优先锚定已验证正确的决策并约束参数、激活或输出漂移；更新后回放巩固并验域外累积能力。
+4. **更新前控险后巩固**：持续更新前先界定行为变化及覆盖风险；更新中锚定已验证决策、约束漂移，并让有限反馈覆盖反事实候选；更新后回放巩固并验域外累积能力。
+   - [MeTAPlan：反事实监督元适应](../../updates/2026-12-04/#metaplan) · 2026-12-04
    - [GUARD：遗憾引导式防退化演进](../../updates/2026-12-04/#guard) · 2026-12-04
    - [SSA：选择性自锚定蒸馏](../../updates/2026-12-03/#ssa) · 2026-12-03
    - [LiT：随机权重坐标训练](../../updates/2026-12-02/#lit) · 2026-12-02
@@ -137,6 +138,7 @@ toc = true
    - [Falcon快速权重注意力实现持续学习](../../updates/2026-11-02/#falcon) · 2026-11-02
    - [Select-TTT：查询条件化的选择性快速权重更新](../../updates/2026-10-29/#select-ttt) · 2026-10-29
 7. **先测可恢复能力边界**：RLVR常先释放基座已有模式，后期再正交精炼；训练前应测完整解支持度、原子技能覆盖、正确行为可观测量及策略承载力，并防成功饱和耗尽相对优势信号。
+   - [Grokking：关系重叠与容量双条件](../../updates/2026-12-04/#grokking) · 2026-12-04
    - [PAC后训练理论：刻画可学性边界](../../updates/2026-12-03/#pac) · 2026-12-03
    - [解耦基座与强化学习贡献](../../updates/2026-12-03/#item-81) · 2026-12-03
    - [Steepest Paths First：Fisher几何解耦推理强化](../../updates/2026-12-02/#steepest-paths-first-fisher) · 2026-12-02
@@ -153,7 +155,9 @@ toc = true
    - [后训练策略优化理论：覆盖坍缩与参考策略重置](../../updates/2026-11-12/#item-64) · 2026-11-12
    - [KAPPO：控制 LLM 后训练中的策略锐化](../../updates/2026-11-06/#kappo-llm) · 2026-11-06
    - [RLVR 无免费午餐：pass@1 提升必付出 pass@k 代价](../../updates/2026-10-30/#rlvr-pass-1-pass-k) · 2026-10-30
-9. **核验推理机制泛化**：高分可能来自数据污染、验证器暴露、文本捷径、检索复用或解除输出障碍；应用污染校正、标准盲化、过程核验、模态消融、解码可达性和难度外推确认机制迁移。
+9. **核验推理机制泛化**：高分可能来自污染、旧答案先验、验证器暴露、文本捷径、检索复用或解除输出障碍；应以全新题对照扰动题、控制训练时间与重复暴露，并结合过程核验、消融和难度外推确认机制迁移。
+   - [Scaling Past Memorization：数据扩展难消记忆偏差](../../updates/2026-12-04/#scaling-past-memorization) · 2026-12-04
+   - [MATH-Perturb：RLVR放大旧答案偏置](../../updates/2026-12-04/#math-perturb-rlvr) · 2026-12-04
    - [Self-Validating Heuristics：前缀回放式运行时验证](../../updates/2026-12-03/#self-validating-heuristics) · 2026-12-03
    - [WSP：无梯度权重编辑](../../updates/2026-12-01/#wsp) · 2026-12-01
    - [RSI年度清单：自改进真实性验证](../../updates/2026-12-01/#rsi) · 2026-12-01
@@ -216,7 +220,7 @@ toc = true
     - [SelfImprove-Bench：自改进智能体泛化能力评测](../../updates/2026-11-06/#selfimprove-bench) · 2026-11-06
     - [SARBLOH：空间感知主导 ARC-AGI-3 交互推理](../../updates/2026-11-06/#sarbloh-arc-agi-3) · 2026-11-06
     - [规模化 ConceptARC：评估推理模型的概念理解](../../updates/2026-11-06/#conceptarc) · 2026-11-06
-<!-- experience-seen: 2026-11-27/i2vt 2026-11-28/adaptrouter 2026-11-28/dose 2026-11-28/item-21 2026-11-28/rsi-2026 2026-11-28/sft-jepa 2026-11-30/endogenous-forgetting 2026-11-30/finder 2026-11-30/it-rft 2026-11-30/llm-aad 2026-11-30/sre 2026-12-01/beyond-reach-test 2026-12-01/beyond-sharpening 2026-12-01/cfa 2026-12-01/classrest 2026-12-01/crest 2026-12-01/dynamic-duos 2026-12-01/epga 2026-12-01/goalpost 2026-12-01/item-125 2026-12-01/item-136 2026-12-01/item-217 2026-12-01/item-72 2026-12-01/kunekune 2026-12-01/macr 2026-12-01/measure-then-revise 2026-12-01/resolution-blind-spot 2026-12-01/retention-probe 2026-12-01/rsi 2026-12-01/train-once-transfer-where 2026-12-01/when-less-memory-helps 2026-12-01/wsp 2026-12-02/item-49 2026-12-02/item-64 2026-12-02/lit 2026-12-02/se-jepa 2026-12-02/steepest-paths-first-fisher 2026-12-03/cogarch 2026-12-03/continual-orchestration-bench 2026-12-03/item-68 2026-12-03/item-81 2026-12-03/item-94 2026-12-03/pac 2026-12-03/sedo 2026-12-03/self-validating-heuristics 2026-12-03/ssa 2026-12-04/guard -->
+<!-- experience-seen: 2026-11-27/i2vt 2026-11-28/adaptrouter 2026-11-28/dose 2026-11-28/item-21 2026-11-28/rsi-2026 2026-11-28/sft-jepa 2026-11-30/endogenous-forgetting 2026-11-30/finder 2026-11-30/it-rft 2026-11-30/llm-aad 2026-11-30/sre 2026-12-01/beyond-reach-test 2026-12-01/beyond-sharpening 2026-12-01/cfa 2026-12-01/classrest 2026-12-01/crest 2026-12-01/dynamic-duos 2026-12-01/epga 2026-12-01/goalpost 2026-12-01/item-125 2026-12-01/item-136 2026-12-01/item-217 2026-12-01/item-72 2026-12-01/kunekune 2026-12-01/macr 2026-12-01/measure-then-revise 2026-12-01/resolution-blind-spot 2026-12-01/retention-probe 2026-12-01/rsi 2026-12-01/train-once-transfer-where 2026-12-01/when-less-memory-helps 2026-12-01/wsp 2026-12-02/item-49 2026-12-02/item-64 2026-12-02/lit 2026-12-02/se-jepa 2026-12-02/steepest-paths-first-fisher 2026-12-03/cogarch 2026-12-03/continual-orchestration-bench 2026-12-03/item-68 2026-12-03/item-81 2026-12-03/item-94 2026-12-03/pac 2026-12-03/sedo 2026-12-03/self-validating-heuristics 2026-12-03/ssa 2026-12-04/grokking 2026-12-04/guard 2026-12-04/math-perturb-rlvr 2026-12-04/metaplan 2026-12-04/scaling-past-memorization -->
 <!-- research-experience:end -->
 
 ## 相关工作

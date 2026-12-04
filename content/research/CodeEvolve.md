@@ -64,6 +64,7 @@ toc = true
    - [AI 智能体自主优化原子模拟数值算法](../../updates/2026-11-12/#item-94) · 2026-11-12
    - [ServerBench：编码智能体设计专用 LLM 服务系统的评测基准](../../updates/2026-11-06/#serverbench-llm) · 2026-11-06
 2. **证据边界校准**：代码评判不能只看单一参考、模型分、可执行性或最终外观；应联合检查规格、测试、可执行中间状态与产品质量，并排查误过、泄漏、越权和隐蔽捷径。
+   - [ReproBoundary：科研复现边界评测](../../updates/2026-12-04/#reproboundary) · 2026-12-04
    - [VideoRSI：程序级四维验证自改进](../../updates/2026-12-03/#videorsi) · 2026-12-03
    - [MergeReady-Bench：超越测试通过的合并评测](../../updates/2026-12-03/#mergeready-bench) · 2026-12-03
    - [PlayCompass：视觉锚定演化量规](../../updates/2026-12-01/#playcompass) · 2026-12-01
@@ -160,6 +161,8 @@ toc = true
    - [Multi-step SWE：编码智能体的长程持续开发评测](../../updates/2026-11-06/#multi-step-swe) · 2026-11-06
    - [编程智能体能否在持续演化中避免遗忘？](../../updates/2026-11-06/#item-94) · 2026-11-06
 10. **真实长程环境**：评测与自训练环境应覆盖状态化、多步骤、资源受限且上下文不完整的端到端任务；用真实记录或结构指标分级构建，并在未见实例检验可行性、质量与时延。
+    - [ReproBoundary：科研复现边界评测](../../updates/2026-12-04/#reproboundary) · 2026-12-04
+    - [ProgramGen：双向编程环境构造](../../updates/2026-12-04/#programgen) · 2026-12-04
     - [ReleaseSynth：版本演化任务合成](../../updates/2026-12-03/#releasesynth) · 2026-12-03
     - [GameSWE：真实游戏运行时评测](../../updates/2026-12-02/#gameswe) · 2026-12-02
     - [OriGent：可执行硬件环境合成](../../updates/2026-12-01/#origent) · 2026-12-01
@@ -231,7 +234,7 @@ toc = true
 15. **义务驱动终止**：补丁满足全部任务义务后应触发独立终止判定；无上限的继续探索会浪费预算，甚至撤销已正确的解。
     - [Evidence Interpretation：检查证据边界判定](../../updates/2026-11-19/#evidence-interpretation) · 2026-11-19
     - [终止滞后：编程智能体早已解题却迟迟不停](../../updates/2026-11-13/#item-32) · 2026-11-13
-<!-- experience-seen: 2026-11-26/3dcodefactory-3d 2026-11-26/autorlbench-rl 2026-11-26/dots 2026-11-26/fwsp 2026-11-26/openai-math-ai 2026-11-26/pax 2026-11-26/precept 2026-11-26/transharness 2026-11-27/play2evolve 2026-11-27/tabbyml 2026-11-28/dfpo 2026-11-28/gameanything 2026-11-28/kolpona 2026-11-28/ooas 2026-11-30/evoscore 2026-11-30/llm-aad 2026-11-30/minimax 2026-11-30/repair-witnesses 2026-11-30/rsa-896-ai-gpu 2026-11-30/skyladder 2026-12-01/atpo 2026-12-01/becos 2026-12-01/branchcert 2026-12-01/brapo 2026-12-01/chiparc 2026-12-01/compact-moe 2026-12-01/flashevolve 2026-12-01/item-132 2026-12-01/item-202 2026-12-01/item-4 2026-12-01/item-81 2026-12-01/ldv-rsi 2026-12-01/omokage-gpu 2026-12-01/origent 2026-12-01/par-for-the-proof 2026-12-01/playcompass 2026-12-01/playsmith 2026-12-01/shapevo-fe-shap 2026-12-01/solution-factory 2026-12-01/ts-rsi 2026-12-02/gameswe 2026-12-02/opal 2026-12-03/beyond-equivalence 2026-12-03/fft 2026-12-03/gigaevo-robotics 2026-12-03/mergeready-bench 2026-12-03/releasesynth 2026-12-03/review-by-exception 2026-12-03/self-validating-heuristics 2026-12-03/videorsi 2026-12-03/when-does-feedback-help -->
+<!-- experience-seen: 2026-11-27/play2evolve 2026-11-27/tabbyml 2026-11-28/dfpo 2026-11-28/gameanything 2026-11-28/kolpona 2026-11-28/ooas 2026-11-30/evoscore 2026-11-30/llm-aad 2026-11-30/minimax 2026-11-30/repair-witnesses 2026-11-30/rsa-896-ai-gpu 2026-11-30/skyladder 2026-12-01/atpo 2026-12-01/becos 2026-12-01/branchcert 2026-12-01/brapo 2026-12-01/chiparc 2026-12-01/compact-moe 2026-12-01/flashevolve 2026-12-01/item-132 2026-12-01/item-202 2026-12-01/item-4 2026-12-01/item-81 2026-12-01/ldv-rsi 2026-12-01/omokage-gpu 2026-12-01/origent 2026-12-01/par-for-the-proof 2026-12-01/playcompass 2026-12-01/playsmith 2026-12-01/shapevo-fe-shap 2026-12-01/solution-factory 2026-12-01/ts-rsi 2026-12-02/gameswe 2026-12-02/opal 2026-12-03/beyond-equivalence 2026-12-03/fft 2026-12-03/gigaevo-robotics 2026-12-03/mergeready-bench 2026-12-03/releasesynth 2026-12-03/review-by-exception 2026-12-03/self-validating-heuristics 2026-12-03/videorsi 2026-12-03/when-does-feedback-help 2026-12-04/programgen 2026-12-04/reproboundary -->
 <!-- research-experience:end -->
 
 ## 相关工作

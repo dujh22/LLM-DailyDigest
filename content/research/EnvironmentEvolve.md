@@ -45,6 +45,7 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **执行验证共设计**：规模化合成任务时应同步保证环境可执行、结果可验证，并预编码可追踪的信息依赖，以必要状态变化而非预设轨迹定义成功。生成任务上的进步还需隔离考试验证迁移。
+   - [ProgramGen：双向编程环境构造](../../updates/2026-12-04/#programgen) · 2026-12-04
    - [WebRelay：先规划后措辞的可验证任务合成](../../updates/2026-12-03/#webrelay) · 2026-12-03
    - [RoboUniverse-10K：真实视频生成万级环境](../../updates/2026-12-03/#robouniverse-10k) · 2026-12-03
    - [RoboEscape：可验证机器人密室生成](../../updates/2026-12-03/#roboescape) · 2026-12-03
@@ -114,7 +115,8 @@ toc = true
    - [RepoFactory：代码训练环境演化](../../updates/2026-11-18/#repofactory) · 2026-11-18
    - [终端长程任务的真实深度测量与合成](../../updates/2026-11-03/#item-30) · 2026-11-03
    - [Trajectory2Gym：面向工具使用智能体的决策驱动交互合成](../../updates/2026-10-29/#trajectory2gym) · 2026-10-29
-9. **可控多样性缩放**：分别控制工具、任务和数据库多样性，才能归因环境规模带来的泛化收益，并建立可用于预算规划的缩放关系。
+9. **可控多样性缩放**：应分别控制世界结构、工具、任务和数据库多样性，以归因环境规模的泛化收益并规划预算；导航中扩展结构分布通常优于固定世界重复采样。
+   - [LightNav-0.5：程序化世界扩展导航](../../updates/2026-12-04/#lightnav-0-5) · 2026-12-04
    - [可控环境合成揭示工具使用智能体缩放定律](../../updates/2026-10-29/#item-58) · 2026-10-29
 10. **动态证据验证**：动态环境中应组合 GUI 探索、代码检查和领域规则收集证据，并区分智能体失误、环境漂移与评分器错误。
     - [CUA-SEE：任务验证器协同演化](../../updates/2026-11-25/#cua-see) · 2026-11-25
@@ -126,6 +128,7 @@ toc = true
     - [VeriCUA：以智能体探索验证计算机操作智能体](../../updates/2026-10-30/#vericua) · 2026-10-30
     - [EnvOS：动态环境下计算机使用智能体的审计与证据评估](../../updates/2026-10-30/#envos) · 2026-10-30
 11. **真实来源合成**：从真实服务轨迹、职业工作流和多格式文件抽取结构再合成，可兼顾规模与真实性，并支持合成训练向分布外任务迁移。
+    - [ProgramGen：双向编程环境构造](../../updates/2026-12-04/#programgen) · 2026-12-04
     - [RoboUniverse-10K：真实视频生成万级环境](../../updates/2026-12-03/#robouniverse-10k) · 2026-12-03
     - [TensorOrbit：十秒生成具身训练场](../../updates/2026-12-01/#tensororbit) · 2026-12-01
     - [Memphis：真实尝试播种仿真评测](../../updates/2026-11-28/#memphis) · 2026-11-28
@@ -168,7 +171,7 @@ toc = true
     - [MobileGym-Lite：完整覆盖与功能裁剪](../../updates/2026-11-19/#mobilegym-lite) · 2026-11-19
     - [RISE：全图交互环境扩展](../../updates/2026-11-17/#rise) · 2026-11-17
     - [EnvOpt：自动优化智能体的固定环境](../../updates/2026-11-06/#envopt) · 2026-11-06
-<!-- experience-seen: 2026-11-26/3dcodefactory-3d 2026-11-26/cf-reward 2026-11-27/repofactory 2026-11-28/gremlin 2026-11-28/memphis 2026-11-30/counterfactual-debugging 2026-12-01/agentassemble 2026-12-01/argus 2026-12-01/behaviorpilot 2026-12-01/enrealworld-4d 2026-12-01/envopt 2026-12-01/item-175 2026-12-01/item-72 2026-12-01/origent 2026-12-01/scigenesis 2026-12-01/seed-evolve-x 2026-12-01/signed-rl-environments 2026-12-01/stateforge 2026-12-01/string 2026-12-01/tensororbit 2026-12-02/eva 2026-12-02/rift 2026-12-02/se-jepa 2026-12-03/cohereworld 2026-12-03/cuanything 2026-12-03/dr-tulu-2 2026-12-03/loop2scenic 2026-12-03/roboescape 2026-12-03/robouniverse-10k 2026-12-03/webrelay -->
+<!-- experience-seen: 2026-11-27/repofactory 2026-11-28/gremlin 2026-11-28/memphis 2026-11-30/counterfactual-debugging 2026-12-01/agentassemble 2026-12-01/argus 2026-12-01/behaviorpilot 2026-12-01/enrealworld-4d 2026-12-01/envopt 2026-12-01/item-175 2026-12-01/item-72 2026-12-01/origent 2026-12-01/scigenesis 2026-12-01/seed-evolve-x 2026-12-01/signed-rl-environments 2026-12-01/stateforge 2026-12-01/string 2026-12-01/tensororbit 2026-12-02/eva 2026-12-02/rift 2026-12-02/se-jepa 2026-12-03/cohereworld 2026-12-03/cuanything 2026-12-03/dr-tulu-2 2026-12-03/loop2scenic 2026-12-03/roboescape 2026-12-03/robouniverse-10k 2026-12-03/webrelay 2026-12-04/lightnav-0-5 2026-12-04/programgen -->
 <!-- research-experience:end -->
 
 ## 相关工作

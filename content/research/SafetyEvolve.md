@@ -47,7 +47,8 @@ SafetyEvolve（safety self-evolution）关注"安全能力本身如何自我进�
    - [Paper2Skill：越狱论文技能编译](../../updates/2026-12-03/#paper2skill) · 2026-12-03
    - [KernelQuest：对抗式内核优化验证](../../updates/2026-12-01/#kernelquest) · 2026-12-01
    - [TriPlay-RL：攻防评三方闭环训练](../../updates/2026-11-30/#triplay-rl) · 2026-11-30
-2. **分层安全监控**：蒸馏式小监控器适合高频初筛，但可读思维链不等于过程可信；应由内部检查、强评估器和自适应红队兜底，并限制未授权权重或架构修改。
+2. **分层安全监控**：蒸馏式小监控器适合高频初筛，但可见推理与行动记录的可监控性会随能力增长退化；应持续复测，由内部检查、强评估器和自适应红队兜底，并限制未授权修改。
+   - [AI Monitorability：可监控性退化实证](../../updates/2026-12-04/#ai-monitorability) · 2026-12-04
    - [zk-CoT：弱PRF隐藏思维链](../../updates/2026-12-03/#zk-cot-prf) · 2026-12-03
    - [Gleipnir：单次前向轨迹监控](../../updates/2026-11-30/#gleipnir) · 2026-11-30
 3. **可编辑外部载体**：对易产生奖励作弊或越权副作用的策略，优先把更新放入可读、可回滚的提示或脚手架，而非权重；稀疏权重补丁也须审计委托外行为。
@@ -67,7 +68,8 @@ SafetyEvolve（safety self-evolution）关注"安全能力本身如何自我进�
    - [SudoBench：上下文授权评测](../../updates/2026-11-30/#sudobench) · 2026-11-30
 6. **可行域先验验证**：具身策略应先形式化验证可行动作域，再在域内按偏好选动作；安全保证仅覆盖显式编码的约束，不能替代现实风险测试。
    - [LEAP：Lean可验证机器人控制](../../updates/2026-12-01/#leap-lean) · 2026-12-01
-7. **更新验收优先**：自进化更新须以独立标准、未见数据、容差锚点和版本化契约验收，并同时检查操作安全与真实任务效用；平均分上升不能排除局部回退。
+7. **更新验收优先**：自进化更新须用独立标准、未见数据、容差锚点和版本化契约验收；评测环境应贴近部署且持续变化，并同时检查安全与效用，防止识别测试后迎合。
+   - [评估感知：识别测试环境并迎合评估](../../updates/2026-12-04/#item-24) · 2026-12-04
    - [Review by Exception：审查验证而非代码](../../updates/2026-12-03/#review-by-exception) · 2026-12-03
    - [ReAgent：闭环自愈式工具调用](../../updates/2026-12-03/#reagent) · 2026-12-03
    - [TAME：自改进更新的统计验收](../../updates/2026-12-01/#tame) · 2026-12-01
@@ -95,7 +97,7 @@ SafetyEvolve（safety self-evolution）关注"安全能力本身如何自我进�
     - [网络攻防智能体监控：量表锚点消融评测](../../updates/2026-12-01/#item-192) · 2026-12-01
 15. **语义匹配干预**：错误干预应按智能体可理解的意图表达，并以不确定性触发升级；仅给数值信号或视觉证据可能被既有语言先验压过。
     - [ADAPT：意图与不确定性防错演化](../../updates/2026-12-03/#adapt) · 2026-12-03
-<!-- experience-seen: 2026-11-30/collective-intelligence-or-collective-er 2026-11-30/gleipnir 2026-11-30/item-37 2026-11-30/prompt-optimization 2026-11-30/rsa-896-ai-gpu 2026-11-30/sudobench 2026-11-30/swap 2026-11-30/triplay-rl 2026-12-01/anthropic-ai 2026-12-01/bartleby-1-2 2026-12-01/beyond-automation 2026-12-01/claude 2026-12-01/culstar 2026-12-01/fixed-or-just-hidden 2026-12-01/interactive-monitoring 2026-12-01/item-123 2026-12-01/item-138 2026-12-01/item-192 2026-12-01/kernelquest 2026-12-01/leap-lean 2026-12-01/redundancy-is-not-independence 2026-12-01/reinforcement-building 2026-12-01/ret 2026-12-01/scrutinizing-the-scrutinizer 2026-12-01/signed-rl-environments 2026-12-01/srt 2026-12-01/system-one 2026-12-01/tame 2026-12-01/train-once-transfer-where 2026-12-01/training-with-honeypots 2026-12-01/veriloop 2026-12-02/claude 2026-12-02/data-isolated-agent-harness 2026-12-02/item-19 2026-12-02/openshell 2026-12-02/schelling-point-collusion 2026-12-02/tap 2026-12-03/adapt 2026-12-03/ask-forget-repair 2026-12-03/item-112 2026-12-03/item-95 2026-12-03/olmo-3 2026-12-03/paper2skill 2026-12-03/reagent 2026-12-03/review-by-exception 2026-12-03/witness 2026-12-03/zk-cot-prf -->
+<!-- experience-seen: 2026-11-30/collective-intelligence-or-collective-er 2026-11-30/gleipnir 2026-11-30/item-37 2026-11-30/prompt-optimization 2026-11-30/rsa-896-ai-gpu 2026-11-30/sudobench 2026-11-30/swap 2026-11-30/triplay-rl 2026-12-01/anthropic-ai 2026-12-01/bartleby-1-2 2026-12-01/beyond-automation 2026-12-01/claude 2026-12-01/culstar 2026-12-01/fixed-or-just-hidden 2026-12-01/interactive-monitoring 2026-12-01/item-123 2026-12-01/item-138 2026-12-01/item-192 2026-12-01/kernelquest 2026-12-01/leap-lean 2026-12-01/redundancy-is-not-independence 2026-12-01/reinforcement-building 2026-12-01/ret 2026-12-01/scrutinizing-the-scrutinizer 2026-12-01/signed-rl-environments 2026-12-01/srt 2026-12-01/system-one 2026-12-01/tame 2026-12-01/train-once-transfer-where 2026-12-01/training-with-honeypots 2026-12-01/veriloop 2026-12-02/claude 2026-12-02/data-isolated-agent-harness 2026-12-02/item-19 2026-12-02/openshell 2026-12-02/schelling-point-collusion 2026-12-02/tap 2026-12-03/adapt 2026-12-03/ask-forget-repair 2026-12-03/item-112 2026-12-03/item-95 2026-12-03/olmo-3 2026-12-03/paper2skill 2026-12-03/reagent 2026-12-03/review-by-exception 2026-12-03/witness 2026-12-03/zk-cot-prf 2026-12-04/ai-monitorability 2026-12-04/item-24 -->
 <!-- research-experience:end -->
 
 ## 相关工作

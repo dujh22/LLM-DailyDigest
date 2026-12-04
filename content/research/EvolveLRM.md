@@ -114,7 +114,8 @@ toc = true
    - [后训练如何影响语言模型的显式算法推理](../../updates/2026-11-12/#item-80) · 2026-11-12
    - [Chain of Faith：策略内部奖励增强推理依赖](../../updates/2026-11-06/#chain-of-faith) · 2026-11-06
    - [视频 RLVR 中的捷径放大与感知不确定性坍缩](../../updates/2026-10-29/#rlvr-2) · 2026-10-29
-7. **泛化须测策略变化**：RLVR常只重排或维持监督阶段已有解法；组合泛化应先用结构与观测均不可约的数据排除浅层捷径，再以受控SFT、难度外推和结构变换检验。
+7. **泛化须测策略变化**：RLVR常只重排既有解法或放大旧答案先验；组合泛化应以全新题对照扰动题，再用不可约数据、受控SFT、难度外推和结构变换排除捷径。
+   - [MATH-Perturb：RLVR放大旧答案偏置](../../updates/2026-12-04/#math-perturb-rlvr) · 2026-12-04
    - [解耦基座与强化学习贡献](../../updates/2026-12-03/#item-81) · 2026-12-03
    - [Steepest Paths First：Fisher几何解耦推理强化](../../updates/2026-12-02/#steepest-paths-first-fisher) · 2026-12-02
    - [不可约监督驱动组合泛化](../../updates/2026-12-01/#item-136) · 2026-12-01
@@ -217,7 +218,7 @@ toc = true
 15. **群体估计控偏稳方差**：奖励依赖同组答案时，GRPO基线会扭曲协作目标；应采用无偏组目标，并按悲观方差估计自适应调整组规模。
     - [U-Statistics-Powered LLM Reasoning：悲观估计自适应组规模](../../updates/2026-11-26/#u-statistics-powered-llm-reasoning) · 2026-11-26
     - [群体依赖奖励下，GRPO会演变为零和锦标赛](../../updates/2026-11-06/#grpo) · 2026-11-06
-<!-- experience-seen: 2026-11-26/briar 2026-11-26/dart 2026-11-26/u-statistics-powered-llm-reasoning 2026-11-28/ars-vlm 2026-11-28/dapo-v 2026-11-28/saepo 2026-11-28/verilogic 2026-11-30/endogenous-forgetting 2026-11-30/item-31 2026-11-30/item-37 2026-11-30/prompt-optimization 2026-11-30/tt-rsi 2026-12-01/advantage-matching 2026-12-01/beyond-sharpening 2026-12-01/cfa 2026-12-01/cross-scorer 2026-12-01/h-search 2026-12-01/intern-med 2026-12-01/item-123 2026-12-01/item-136 2026-12-01/opsd 2026-12-01/opsd-2 2026-12-01/pocketrl 2026-12-01/rfpo 2026-12-01/rlvr 2026-12-01/sampler-replay 2026-12-01/sprm 2026-12-01/tra 2026-12-02/alpha-kitten 2026-12-02/item-64 2026-12-02/steepest-paths-first-fisher 2026-12-02/tsc 2026-12-03/apt 2026-12-03/budget-forcing 2026-12-03/duet-prm 2026-12-03/grace 2026-12-03/item-107 2026-12-03/item-81 2026-12-03/olmo-3 2026-12-03/pac 2026-12-03/parity-replay 2026-12-03/rld 2026-12-03/seder 2026-12-03/sedo 2026-12-03/wlts -->
+<!-- experience-seen: 2026-11-28/ars-vlm 2026-11-28/dapo-v 2026-11-28/saepo 2026-11-28/verilogic 2026-11-30/endogenous-forgetting 2026-11-30/item-31 2026-11-30/item-37 2026-11-30/prompt-optimization 2026-11-30/tt-rsi 2026-12-01/advantage-matching 2026-12-01/beyond-sharpening 2026-12-01/cfa 2026-12-01/cross-scorer 2026-12-01/h-search 2026-12-01/intern-med 2026-12-01/item-123 2026-12-01/item-136 2026-12-01/opsd 2026-12-01/opsd-2 2026-12-01/pocketrl 2026-12-01/rfpo 2026-12-01/rlvr 2026-12-01/sampler-replay 2026-12-01/sprm 2026-12-01/tra 2026-12-02/alpha-kitten 2026-12-02/item-64 2026-12-02/steepest-paths-first-fisher 2026-12-02/tsc 2026-12-03/apt 2026-12-03/budget-forcing 2026-12-03/duet-prm 2026-12-03/grace 2026-12-03/item-107 2026-12-03/item-81 2026-12-03/olmo-3 2026-12-03/pac 2026-12-03/parity-replay 2026-12-03/rld 2026-12-03/seder 2026-12-03/sedo 2026-12-03/wlts 2026-12-04/math-perturb-rlvr -->
 <!-- research-experience:end -->
 
 ## 相关工作

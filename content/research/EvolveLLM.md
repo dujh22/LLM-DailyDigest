@@ -53,6 +53,7 @@ EvolveLLM 是关于**大语言模型自我进化 / 自我改进**的通用研究
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **可审计改进闭环**：递归改进应记录知识状态与失败归因，以受控实验和独立锚点评测验收；须隔离答案键、教师与评审者的共因偏差，平均收益不能排除单项或跨周期退化。
+   - [Gemini：智能体驱动模型自迭代](../../updates/2026-12-04/#gemini) · 2026-12-04
    - [Taught Alike, Graded Alike：共享评测偏差溯源](../../updates/2026-12-03/#taught-alike-graded-alike) · 2026-12-03
    - [TAME：自改进更新的统计验收](../../updates/2026-12-01/#tame) · 2026-12-01
    - [Resolution Blind Spot：代理评测盲区审计](../../updates/2026-12-01/#resolution-blind-spot) · 2026-12-01
@@ -208,7 +209,7 @@ EvolveLLM 是关于**大语言模型自我进化 / 自我改进**的通用研究
     - [CoEvoBench：模型与脚手架协同演化](../../updates/2026-11-23/#coevobench) · 2026-11-23
     - [Piccolo：模型数据协同自进化](../../updates/2026-11-20/#piccolo) · 2026-11-20
     - [Evo²：权重与Harness协同进化](../../updates/2026-11-20/#evo-harness) · 2026-11-20
-<!-- experience-seen: 2026-11-26/fwsp 2026-11-26/item-34 2026-11-26/scalpel-and-brush 2026-11-26/shift-adapter 2026-11-26/swgdn 2026-11-26/vfr 2026-11-28/item-21 2026-11-28/item-23 2026-11-28/item-28 2026-11-28/stable-gated-deltanet-2 2026-11-28/step-grm 2026-11-29/801 2026-11-30/bregman-tilting 2026-11-30/deepmind-rsi 2026-11-30/endogenous-forgetting 2026-11-30/it-rft 2026-11-30/item-37 2026-12-01/altum 2026-12-01/asft 2026-12-01/cfa 2026-12-01/crossfeed 2026-12-01/gemini 2026-12-01/item-138 2026-12-01/item-72 2026-12-01/kunekune 2026-12-01/mllm-as-an-annotator 2026-12-01/online-learning-for-llms 2026-12-01/opsd 2026-12-01/opsd-2 2026-12-01/recast 2026-12-01/resolution-blind-spot 2026-12-01/retention-probe 2026-12-01/rfpo 2026-12-01/scrutinizing-the-scrutinizer 2026-12-01/tame 2026-12-01/wsp 2026-12-02/infix-v1 2026-12-02/item-45 2026-12-02/item-49 2026-12-02/lit 2026-12-02/remvp 2026-12-02/sampler-drift 2026-12-02/selfquant 2026-12-03/apt 2026-12-03/cogarch 2026-12-03/gc-llm 2026-12-03/item-69 2026-12-03/mopa 2026-12-03/opse 2026-12-03/ssa 2026-12-03/taught-alike-graded-alike -->
+<!-- experience-seen: 2026-11-28/item-21 2026-11-28/item-23 2026-11-28/item-28 2026-11-28/stable-gated-deltanet-2 2026-11-28/step-grm 2026-11-29/801 2026-11-30/bregman-tilting 2026-11-30/deepmind-rsi 2026-11-30/endogenous-forgetting 2026-11-30/it-rft 2026-11-30/item-37 2026-12-01/altum 2026-12-01/asft 2026-12-01/cfa 2026-12-01/crossfeed 2026-12-01/gemini 2026-12-01/item-138 2026-12-01/item-72 2026-12-01/kunekune 2026-12-01/mllm-as-an-annotator 2026-12-01/online-learning-for-llms 2026-12-01/opsd 2026-12-01/opsd-2 2026-12-01/recast 2026-12-01/resolution-blind-spot 2026-12-01/retention-probe 2026-12-01/rfpo 2026-12-01/scrutinizing-the-scrutinizer 2026-12-01/tame 2026-12-01/wsp 2026-12-02/infix-v1 2026-12-02/item-45 2026-12-02/item-49 2026-12-02/lit 2026-12-02/remvp 2026-12-02/sampler-drift 2026-12-02/selfquant 2026-12-03/apt 2026-12-03/cogarch 2026-12-03/gc-llm 2026-12-03/item-69 2026-12-03/mopa 2026-12-03/opse 2026-12-03/ssa 2026-12-03/taught-alike-graded-alike 2026-12-04/gemini -->
 <!-- research-experience:end -->
 
 ## 相关工作
