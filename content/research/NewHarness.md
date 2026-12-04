@@ -1,0 +1,66 @@
++++
+title = 'NewHarness'
+proposer = '杜晋华'
+since = '2026-12-04'
+date = 2026-12-04T00:00:00+08:00
+draft = false
+toc = true
++++
+
+# NewHarness
+
+> 研究方向：**新 Harness 产品与平台**——跟踪模型厂商与 Agent 产品方推出的 Agent Harness（执行框架 / 工作环境）的发布、开源与平台化，关注"Harness 如何从模型的工程外壳演变为争夺开发者生态与落地入口的新战场"，而非单项 Harness 优化算法或评测方法。
+
+## 研究范畴
+
+NewHarness（new harness product watch）是本站的横向跟踪方向。与 [HarnessEvolve]({{< relref "/research/HarnessEvolve" >}}) 关心评测 / Agent harness 的工程化、自进化与 harness 效应度量不同，本方向只跟踪"作为产品与平台的 Harness"；与 [NewAgent]({{< relref "/research/NewAgent" >}}) 跟踪面向终端用户的 Agent 产品形态、[NewModel]({{< relref "/research/NewModel" >}}) 跟踪模型本身相比，本方向聚焦夹在两者之间、"Model + Harness = Agent"公式中的那一层。本方向涵盖：厂商官方 Harness 的发布与迭代（DeepSeek Harness、Qoder Better Harness、MiniMax Design 等）；Harness 作为平台开源与嵌入（OpenAI 开源 Codex Harness 的 CLI / SDK / app-server，把 Agent 循环装进业务软件而非聊天框）；Harness 之间的互相调度（Claude Code、Codex 作为子代理被装进 DeepSeek Harness）；零配置、云端虚拟机、多 Bot 原生协同的"有主见" Harness（Grok Bot）与高度可定制的本地 Harness（OpenClaw、Hermes）的路线之争；以及基于 skill 文件的 Agent-to-Agent 接入入口（让自己的 Agent 接待别人的 Agent）。社区关注的核心问题包括：Harness 是否正在取代模型成为上游入口；开放 Harness 与封闭一体化体验谁能胜出；Harness 效果如何公允评估、防止"一套 Harness 超越顶尖模型"类不可复现宣传；以及长程多 Agent 运行的 Token 成本与配额能否被用户承受。
+
+## 研究挑战
+
+- 效果归因与评估：同一模型换 Harness 表现差异巨大（ARC-AGI-3 上仅调整保留推理与上下文压缩即从 13.3% 升至 38.3%），但缺少公认的评估口径，夸大与不可复现的宣传难以甄别。
+- 产品成熟度：开发者普遍反馈运行不稳定、配置繁琐、"毛边随处可见"，不少 Harness 仍像项目制工具，需要大量调试适配才能复用。
+- 开放与主见的权衡：零配置、强制云端 VM 的一体化 Harness 上手体验好但无法更换模型与本地深度定制，可定制 Harness 则陷入"配置地狱"。
+- 互操作与版本兼容：Harness 之间互相作为子代理调度、MCP / skill 接入日益普遍，但会话存储结构、协议与权限模式频繁不兼容变更。
+- 成本与配额：多 Agent 后台互相通信、持续调用工具会燃烧巨量 Token，配额限制与算力账单直接决定"一人公司"式用法能否普及。
+- 安全与人类把关：Harness 嵌入业务系统后可读写核心数据，需在宿主应用中保留审批、权限边界与运行隔离，避免 Agent 间传递时关键反馈被摘要丢失。
+
+## 自研项目
+
+- [LLM-DailyDigest](https://github.com/dujh22/LLM-DailyDigest) — 本站日报系统，持续采集各家 Harness 的发布、开源与生态动态并按本研究方向聚合条目。
+- [EvolveLLM](https://github.com/dujh22/EvolveLLM) — 博士课题《Toward True ASI》承载仓库，Harness 平台的演进为其自进化研究提供执行底座参照。
+
+## 自研洞察
+
+<!-- human-only:start 自研洞察｜仅限人类手动编辑：AI 与自动化流程不得修改，确需修改必须先询问人类并获得同意 -->
+*（待人工补充）*
+<!-- human-only:end 自研洞察 -->
+
+## 自研经验
+
+<!-- human-only:start 自研经验｜仅限人类手动编辑：AI 与自动化流程不得修改，确需修改必须先询问人类并获得同意 -->
+*（待人工补充）*
+<!-- human-only:end 自研经验 -->
+
+## 研究经验
+
+<!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
+*（暂无，随日报自动积累）*
+<!-- research-experience:end -->
+
+## 相关工作
+
+**代码 / 产品**
+- [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) — DeepSeek 8 月 13 日开源的 Agent 框架，定位"Model + Harness = Agent"中的工程外壳；v0.1.0-rc.8 起模型适配器支持原生图片输入，Claude Code 与 Codex 可作为 Profile Bundle 子代理按需安装（Codex 支持非交互权限模式与多命名实例），web_search 支持并发，Windows 增加持久 PowerShell 会话，SQLite 存储结构有不兼容变更
+- [Codex](https://github.com/openai/codex) — OpenAI 以 Apache-2.0 开源的 Codex Harness，提供 `codex exec`（有边界的自动化流水线）、TypeScript / Python SDK（编程式控制线程与任务生命周期）与 app-server（JSON-RPC 协议，支持持久会话、事件流、中途打断、暴露宿主工具与人类审批）三件套
+- [OpenClaw](https://github.com/openclaw/openclaw) — 高度可定制、可跑本地开源模型的个人 Agent Harness，与 Hermes 同为 Grok Bot 一体化路线的对照组
+
+**报道 / 案例**
+- [刚刚，DeepSeek Harness 重磅更新，多模态能力增强](https://mp.weixin.qq.com/s/GZU1GSnCiGIPKwpnuvWigA) — APPSO：解读 v0.1.0-rc.8 更新，判断 DeepSeek Harness 正从"给 DeepSeek 配一套 Agent 工具"变成调度模型、组织 Agent、管理任务与工具的通用工作环境，未来开发者面对的问题将是"用哪套 Harness 把 Claude Code、Codex、DeepSeek 一起用起来"
+- [震撼！OpenAI全面开源Codex Harness](https://mp.weixin.qq.com/s/fbKi7IrAvmv49IfJbI9w7Q) — 新智元：OpenAI 主张把 Agent 带进围绕实际工作设计的软件而非通用聊天框；ARC-AGI-3 上 GPT-5.6 Sol 仅改两项 Harness 设计即从 13.3% 升至 38.3%、输出 Token 减少六倍；Thrive Holdings 与 Crete 税务试点处理 7000 份申报表、准备时间缩短约三分之一，Cisco 用 Codex SDK 构建 App Builder，官方物流看板模板 Relay 演示上下文自动注入、MCP 调用与写操作前的人类审批（[官方博客](https://developers.openai.com/blog/codex-as-a-platform)）
+- [硅谷CEO: Grok Bot诞生，震撼程度堪比Claude Code时刻！](https://mp.weixin.qq.com/s/Suq0Z4bseQHEzL42s18Nbw) — 新智元：Grok Bot 走"极度主见"路线——零配置、所有 Bot 强制运行在独立云端 VM 以实现安全隔离、iMessage 式界面下多 Bot 自动互发消息接力；Alex Finn 的"CEO Bot + 五员工 Bot"一人公司配置与 Agent Mail、Tailscale 等插件；反方观点指出聊天式界面不够严肃、底层模型尚非独孤求败、配额限制让重度用法成为"富人游戏"，与 OpenClaw / Hermes 应是共存而非取代
+- [AI忙落地，Harness能否成为"终极武器"？](https://mp.weixin.qq.com/s/I25cSv_ObkXEYstWz24C6A) — 钛媒体：梳理 8 月 Harness 产品化热潮（Qoder Better Harness 开源、DeepSeek Harness 发布并获超算互联网 / QQ / 企微 / 阿里云等接入、MiniMax 发布 Agent 工作台 MiniMax Design）与 DeepSeek 组建 Harness 专项团队对标 Claude Code 的背景；指出国内 Harness 仍不稳定、像项目制工具，且效果评估缺乏共识（J-Space Cognition Suite 宣称让 V4-Pro 超越 Fable 5 后被质疑无法复现）
+- [我们把硅星人变成了Agent！各位Founder请让你们的Agent放马过来吧！](https://mp.weixin.qq.com/s/fCVD5_M99IsCTewWG4hCmQ) — 硅星人Pro：以一份公开 SKILL.md 作为"硅基入口"，让创业者的 Agent 来自荐项目的 Demo Agent；用"人格.md"写入"反馈先行""给了数字就验算""记账静音"等行为规则，开发由 Claude Code 完成、对话侧选用 DeepSeek，判断权保留给真人，并计划开源"让自己的 Agent 接待别人的 Agent"的通用能力、把 A2A 表现纳入 Agent 评测
+- [DeepSeek Harness：可演化插件工作台](../../updates/2026-11-15/#deepseek-harness) — 本站日报条目
+- [DeepSeek提出下一代 Super-agent Harness 架构](../../updates/2026-11-02/#deepseek-super-agent-harness) — 本站日报条目：把调度、缓存、存算分离、看门狗等计算机系统思想引入 Agent 底层
+- [Grok Bot：约束验证驱动开发](../../updates/2026-11-23/#grok-bot) — 本站日报条目：Grok Bot 团队用可执行约束与自动验证替代自然语言规则，单月 1.1 万个 PR、撤回率约 0.5%
+- [Freehand：最小预设智能体框架](../../updates/2026-12-03/#freehand) — 本站日报条目：仅给模型 Shell、记忆与资源计量器，在前沿模型上超过 Codex、Claude Code、Gemini CLI 与 DeepSeek Harness 等原生框架
