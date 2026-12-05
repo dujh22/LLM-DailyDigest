@@ -97,7 +97,8 @@ toc = true
    - [Safe Personal RSI：回滚修复式安全更新](../../updates/2026-11-19/#safe-personal-rsi) · 2026-11-19
    - [长程角色扮演对话的递归自我改进](../../updates/2026-11-08/#item-53) · 2026-11-08
    - [Reglos：递归自我改进的自演化个人记忆智能体](../../updates/2026-11-05/#reglos) · 2026-11-05
-8. **主动协助闭环**：主动助手应在长期真实多模态轨迹上，联合评测隐性偏好推断、跨域迁移、介入时机、行动与适应；持续在线还需用户边界、失败重规划和可撤回机制。
+8. **主动协助闭环**：主动助手应在长期真实多模态轨迹上，联合评测偏好推断、跨域迁移、介入时机、行动与适应；持续在线还需最小可撤销权限、可验证履约和失败重规划。
+   - [Personal Agent：权限与安全拖慢商业化](../../updates/2026-12-05/#personal-agent) · 2026-12-05
    - [JARVIS-Bench：长程真实用户个性化评测](../../updates/2026-12-01/#jarvis-bench) · 2026-12-01
    - [持续在线个人智能：三模块持续闭环](../../updates/2026-11-17/#item-1) · 2026-11-17
    - [Looki 发布第一视角多模态模型系列 Loom](../../updates/2026-11-14/#looki-loom) · 2026-11-14
@@ -137,8 +138,9 @@ toc = true
 14. **个体实验闭环**：高噪声个体反馈宜用可审计、可证伪的N-of-1实验和贝叶斯选试验，避免把短期相关性固化为长期画像。
     - [EpiCoach：面向个体生理建模的智能体贝叶斯实验设计](../../updates/2026-10-30/#epicoach) · 2026-10-30
 15. **托管导向指标**：Personal Agent应以事务托管量、完成率、长期托管留存和人工接管率衡量进化收益，而非使用时长或活跃度。
+    - [Personal Agent：权限与安全拖慢商业化](../../updates/2026-12-05/#personal-agent) · 2026-12-05
     - [Personal Agent 的北极星指标：从活跃度转向事务托管](../../updates/2026-11-13/#personal-agent) · 2026-11-13
-<!-- experience-seen: 2026-11-28/contextfact 2026-11-28/merit 2026-11-30/oear 2026-12-01/autopersona 2026-12-01/btn 2026-12-01/gistpilot 2026-12-01/jarvis-bench 2026-12-01/memrsi 2026-12-01/mindmem 2026-12-01/prism 2026-12-01/situated-memory 2026-12-01/sleep-time-training 2026-12-01/vernier 2026-12-02/lit 2026-12-03/d-acr 2026-12-03/kuafu-credit 2026-12-03/opinion-target-memory 2026-12-04/jev-digital-twin 2026-12-04/llm 2026-12-04/schema-mem -->
+<!-- experience-seen: 2026-11-28/contextfact 2026-11-28/merit 2026-11-30/oear 2026-12-01/autopersona 2026-12-01/btn 2026-12-01/gistpilot 2026-12-01/jarvis-bench 2026-12-01/memrsi 2026-12-01/mindmem 2026-12-01/prism 2026-12-01/situated-memory 2026-12-01/sleep-time-training 2026-12-01/vernier 2026-12-02/lit 2026-12-03/d-acr 2026-12-03/kuafu-credit 2026-12-03/opinion-target-memory 2026-12-04/jev-digital-twin 2026-12-04/llm 2026-12-04/schema-mem 2026-12-05/personal-agent -->
 <!-- research-experience:end -->
 
 ## 相关工作

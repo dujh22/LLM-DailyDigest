@@ -43,7 +43,8 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **可验证环境闭环**：扩展训练任务前，先保证环境可执行，并用反事实实例或执行证据验证语义、自动修复缺陷；否则规模只会放大奖励巧合与噪声。
+1. **可验证环境闭环**：扩展训练任务前，先保证环境可执行，并用反事实实例、行为探针或执行证据验证语义与判分抗捷径性，自动修复缺陷；否则规模只会放大奖励巧合与噪声。
+   - [Harbor：门禁探针式环境合成](../../updates/2026-12-05/#harbor) · 2026-12-05
    - [ProgramGen：双向编程环境构造](../../updates/2026-12-04/#programgen) · 2026-12-04
    - [WebRelay：先规划后措辞的可验证任务合成](../../updates/2026-12-03/#webrelay) · 2026-12-03
    - [VideoRSI：程序级四维验证自改进](../../updates/2026-12-03/#videorsi) · 2026-12-03
@@ -284,7 +285,7 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
     - [NorthCUA：以规模化经验加速计算机操作智能体](../../updates/2026-11-04/#northcua) · 2026-11-04
     - [CUA-Master：开放世界双循环递归改进计算机使用智能体](../../updates/2026-11-04/#cua-master) · 2026-11-04
     - [百度搜索通过在线反馈闭环实现递归自我进化](../../updates/2026-11-01/#item-1) · 2026-11-01
-<!-- experience-seen: 2026-11-28/autorl 2026-11-28/dfpo 2026-11-28/gremlin 2026-11-28/ooas 2026-11-30/item-31 2026-11-30/oear 2026-11-30/repair-witnesses 2026-11-30/sre 2026-12-01/agenticrl-bench 2026-12-01/asft 2026-12-01/atpo 2026-12-01/behaviorpilot 2026-12-01/cot-factory 2026-12-01/envopt 2026-12-01/epga 2026-12-01/fact 2026-12-01/frontiersd 2026-12-01/g-skill 2026-12-01/h-search 2026-12-01/item-175 2026-12-01/item-214 2026-12-01/item-72 2026-12-01/lookaheadopd 2026-12-01/memrsi 2026-12-01/mira 2026-12-01/no-reset 2026-12-01/origent 2026-12-01/procap 2026-12-01/rfpo 2026-12-01/sampler-replay 2026-12-01/seed-evolve-x 2026-12-01/signed-rl-environments 2026-12-01/sleep-time-training 2026-12-01/stateforge 2026-12-01/suffice 2026-12-01/teachrsi 2026-12-01/tensororbit 2026-12-01/venture 2026-12-02/alpha-kitten 2026-12-02/item-64 2026-12-02/slai-t-rex-v2 2026-12-02/tap 2026-12-03/adaopd 2026-12-03/cogarch 2026-12-03/dr-tulu-2 2026-12-03/item-107 2026-12-03/kuafu-credit 2026-12-03/molmoweb-2 2026-12-03/reagent 2026-12-03/releasesynth 2026-12-03/videorsi 2026-12-03/webrelay 2026-12-04/crisp 2026-12-04/neso 2026-12-04/programgen -->
+<!-- experience-seen: 2026-11-28/autorl 2026-11-28/dfpo 2026-11-28/gremlin 2026-11-28/ooas 2026-11-30/item-31 2026-11-30/oear 2026-11-30/repair-witnesses 2026-11-30/sre 2026-12-01/agenticrl-bench 2026-12-01/asft 2026-12-01/atpo 2026-12-01/behaviorpilot 2026-12-01/cot-factory 2026-12-01/envopt 2026-12-01/epga 2026-12-01/fact 2026-12-01/frontiersd 2026-12-01/g-skill 2026-12-01/h-search 2026-12-01/item-175 2026-12-01/item-214 2026-12-01/item-72 2026-12-01/lookaheadopd 2026-12-01/memrsi 2026-12-01/mira 2026-12-01/no-reset 2026-12-01/origent 2026-12-01/procap 2026-12-01/rfpo 2026-12-01/sampler-replay 2026-12-01/seed-evolve-x 2026-12-01/signed-rl-environments 2026-12-01/sleep-time-training 2026-12-01/stateforge 2026-12-01/suffice 2026-12-01/teachrsi 2026-12-01/tensororbit 2026-12-01/venture 2026-12-02/alpha-kitten 2026-12-02/item-64 2026-12-02/slai-t-rex-v2 2026-12-02/tap 2026-12-03/adaopd 2026-12-03/cogarch 2026-12-03/dr-tulu-2 2026-12-03/item-107 2026-12-03/kuafu-credit 2026-12-03/molmoweb-2 2026-12-03/reagent 2026-12-03/releasesynth 2026-12-03/videorsi 2026-12-03/webrelay 2026-12-04/crisp 2026-12-04/neso 2026-12-04/programgen 2026-12-05/harbor -->
 <!-- research-experience:end -->
 
 ## 相关工作

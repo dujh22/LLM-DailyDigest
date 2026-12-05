@@ -162,7 +162,8 @@ toc = true
     - [面向低成本智能体脚手架的系统优化](../../updates/2026-11-12/#item-108) · 2026-11-12
     - [表面之下：智能体演化中被忽视的可靠性、成本与迁移问题](../../updates/2026-11-08/#item-41) · 2026-11-08
     - [ParetoSaddler：面向质量与成本的智能体脚手架帕累托优化](../../updates/2026-11-06/#paretosaddler) · 2026-11-06
-14. **难度因素分离控制**：横评应控制依赖深度、候选规模、活跃状态与接口条件，并直接估计成对差值；单体分数准确不保证排名差距准确。
+14. **难度因素分离控制**：横评应控制依赖深度、候选规模、活跃状态、接口与硬件条件；时延应按逐任务人类基线归一，并直接估计成对差值，单体分数准确不保证排名差距准确。
+    - [ScreenSpot-Efficiency：人类参照GUI效率评测](../../updates/2026-12-05/#screenspot-efficiency-gui) · 2026-12-05
     - [MultiVerse：跨脚手架可信工具评测](../../updates/2026-12-01/#multiverse) · 2026-12-01
     - [Lookout：具身智能体感知审计](../../updates/2026-12-01/#lookout) · 2026-12-01
     - [Harness²：跨脚手架鲁棒性评测](../../updates/2026-12-01/#harness) · 2026-12-01
@@ -174,7 +175,7 @@ toc = true
     - [Transport-Safe Evaluation：轨迹感知的随时有效审计](../../updates/2026-11-25/#transport-safe-evaluation) · 2026-11-25
     - [Verification Transport：抽象边界验证迁移](../../updates/2026-11-16/#verification-transport) · 2026-11-16
     - [EnvOS：动态环境下计算机使用智能体的审计与证据评估](../../updates/2026-10-30/#envos) · 2026-10-30
-<!-- experience-seen: 2026-11-30/swap 2026-12-01/flashevolve 2026-12-01/harness 2026-12-01/item-214 2026-12-01/jev 2026-12-01/lookout 2026-12-01/model-or-scaffold 2026-12-01/multiverse 2026-12-01/omokage-gpu 2026-12-01/openjiuwen 2026-12-01/sirca 2026-12-01/tae-bench 2026-12-02/redundant-checks-before-action 2026-12-03/bac-77 2026-12-03/item-47 2026-12-03/pse 2026-12-03/terminal-bench-swe-bench 2026-12-03/witness 2026-12-04/harnessminusminus 2026-12-04/previsworld-3d -->
+<!-- experience-seen: 2026-11-30/swap 2026-12-01/flashevolve 2026-12-01/harness 2026-12-01/item-214 2026-12-01/jev 2026-12-01/lookout 2026-12-01/model-or-scaffold 2026-12-01/multiverse 2026-12-01/omokage-gpu 2026-12-01/openjiuwen 2026-12-01/sirca 2026-12-01/tae-bench 2026-12-02/redundant-checks-before-action 2026-12-03/bac-77 2026-12-03/item-47 2026-12-03/pse 2026-12-03/terminal-bench-swe-bench 2026-12-03/witness 2026-12-04/harnessminusminus 2026-12-04/previsworld-3d 2026-12-05/screenspot-efficiency-gui -->
 <!-- research-experience:end -->
 
 ## 相关工作

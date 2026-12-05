@@ -79,7 +79,9 @@ toc = true
    - [OriGent：可执行硬件环境合成](../../updates/2026-12-01/#origent) · 2026-12-01
    - [LegoEnv：通过模块化重组实现智能体环境自演化](../../updates/2026-11-03/#legoenv) · 2026-11-03
    - [从手工到自进化：Agent 环境扩展五篇论文](../../updates/2026-10-30/#agent) · 2026-10-30
-4. **闭环环境修复**：环境上线前应用探测执行、质量锚点和对抗审计排查缺陷；修复时按错误对策略结果的反事实影响排序，训练中异步修补验证器。
+4. **闭环环境修复**：环境上线前应用探测执行、质量锚点和对抗审计排查缺陷；按错误的反事实影响排序修复，并将修复沉淀为可复用规则，训练中异步修补验证器。
+   - [USDCraft v2：物理类型化自改进建模](../../updates/2026-12-05/#usdcraft-v2) · 2026-12-05
+   - [Harbor：门禁探针式环境合成](../../updates/2026-12-05/#harbor) · 2026-12-05
    - [Loop2Scenic：闭环视觉反馈场景生成](../../updates/2026-12-03/#loop2scenic) · 2026-12-03
    - [优势变化查询：按学习信号筛查错误](../../updates/2026-12-01/#item-175) · 2026-12-01
    - [EnvOpt：闭环环境优化](../../updates/2026-12-01/#envopt) · 2026-12-01
@@ -147,6 +149,7 @@ toc = true
     - [WebHarbor：面向 GUI 智能体的真实网站环境套件](../../updates/2026-11-06/#webharbor-gui) · 2026-11-06
     - [RSIGym：面向递归自我改进的真实训练环境](../../updates/2026-11-05/#rsigym) · 2026-11-05
 13. **可验证奖励闭环**：长程奖励应基于不可篡改、可离线复算的结果或事件证据，并归因到回合；目标探索与奖励实现解耦，执行奖励再经反事实实例复核。
+    - [Harbor：门禁探针式环境合成](../../updates/2026-12-05/#harbor) · 2026-12-05
     - [Signed RL Environments：签名轨迹保障奖励完整性](../../updates/2026-12-01/#signed-rl-environments) · 2026-12-01
     - [CF Reward：反事实执行防奖励作弊](../../updates/2026-11-26/#cf-reward) · 2026-11-26
     - [多玩家社交游戏：可验证社会智能训练](../../updates/2026-11-25/#item-63) · 2026-11-25
@@ -171,7 +174,7 @@ toc = true
     - [MobileGym-Lite：完整覆盖与功能裁剪](../../updates/2026-11-19/#mobilegym-lite) · 2026-11-19
     - [RISE：全图交互环境扩展](../../updates/2026-11-17/#rise) · 2026-11-17
     - [EnvOpt：自动优化智能体的固定环境](../../updates/2026-11-06/#envopt) · 2026-11-06
-<!-- experience-seen: 2026-11-27/repofactory 2026-11-28/gremlin 2026-11-28/memphis 2026-11-30/counterfactual-debugging 2026-12-01/agentassemble 2026-12-01/argus 2026-12-01/behaviorpilot 2026-12-01/enrealworld-4d 2026-12-01/envopt 2026-12-01/item-175 2026-12-01/item-72 2026-12-01/origent 2026-12-01/scigenesis 2026-12-01/seed-evolve-x 2026-12-01/signed-rl-environments 2026-12-01/stateforge 2026-12-01/string 2026-12-01/tensororbit 2026-12-02/eva 2026-12-02/rift 2026-12-02/se-jepa 2026-12-03/cohereworld 2026-12-03/cuanything 2026-12-03/dr-tulu-2 2026-12-03/loop2scenic 2026-12-03/roboescape 2026-12-03/robouniverse-10k 2026-12-03/webrelay 2026-12-04/lightnav-0-5 2026-12-04/programgen -->
+<!-- experience-seen: 2026-11-28/gremlin 2026-11-28/memphis 2026-11-30/counterfactual-debugging 2026-12-01/agentassemble 2026-12-01/argus 2026-12-01/behaviorpilot 2026-12-01/enrealworld-4d 2026-12-01/envopt 2026-12-01/item-175 2026-12-01/item-72 2026-12-01/origent 2026-12-01/scigenesis 2026-12-01/seed-evolve-x 2026-12-01/signed-rl-environments 2026-12-01/stateforge 2026-12-01/string 2026-12-01/tensororbit 2026-12-02/eva 2026-12-02/rift 2026-12-02/se-jepa 2026-12-03/cohereworld 2026-12-03/cuanything 2026-12-03/dr-tulu-2 2026-12-03/loop2scenic 2026-12-03/roboescape 2026-12-03/robouniverse-10k 2026-12-03/webrelay 2026-12-04/lightnav-0-5 2026-12-04/programgen 2026-12-05/harbor 2026-12-05/usdcraft-v2 -->
 <!-- research-experience:end -->
 
 ## 相关工作

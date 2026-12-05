@@ -93,7 +93,8 @@ toc = true
    - [AeroRSI：续飞验证式递归自改进](../../updates/2026-11-19/#aerorsi) · 2026-11-19
    - [智能体机器人自学习中的模型、技能、反馈与课程控制研究](../../updates/2026-11-12/#item-202) · 2026-11-12
    - [Rollback：世界模型中的经验回溯与策略改进](../../updates/2026-10-29/#rollback) · 2026-10-29
-4. **自动仿真审计**：自动生成环境与轨迹不能只扩采样量；应优先扩展空间结构分布，并审计去重、可解性、物理执行与接触时序，使状态—控制—结果闭合。
+4. **自动仿真审计**：自动生成环境与轨迹不能只扩采样量；应优先扩展空间结构分布，并审计去重、可解性、物理执行与接触时序；资产失败修复应沉淀为物理类型化规则。
+   - [USDCraft v2：物理类型化自改进建模](../../updates/2026-12-05/#usdcraft-v2) · 2026-12-05
    - [LightNav-0.5：程序化世界扩展导航](../../updates/2026-12-04/#lightnav-0-5) · 2026-12-04
    - [RoboUniverse-10K：真实视频生成万级环境](../../updates/2026-12-03/#robouniverse-10k) · 2026-12-03
    - [RoboEscape：可验证机器人密室生成](../../updates/2026-12-03/#roboescape) · 2026-12-03
@@ -205,7 +206,7 @@ toc = true
     - [OVOGO：离线价值引导生成优化](../../updates/2026-11-25/#ovogo) · 2026-11-25
     - [JKO-GRPO：Wasserstein近端更新](../../updates/2026-11-25/#jko-grpo-wasserstein) · 2026-11-25
     - [强化学习扩展通用机器人策略的多任务改进能力](../../updates/2026-11-06/#item-25) · 2026-11-06
-<!-- experience-seen: 2026-11-27/hog-wam 2026-11-27/pyrua-dex 2026-11-28/boundary-aware-policy-learning 2026-11-28/motubrain-2-0 2026-11-28/ruibench 2026-11-28/sft-jepa 2026-11-30/counterfactual-debugging 2026-11-30/memjev 2026-12-01/agent 2026-12-01/argus 2026-12-01/gated-rsi 2026-12-01/hardwarersi 2026-12-01/item-1 2026-12-01/item-125 2026-12-01/item-133 2026-12-01/item-217 2026-12-01/item-232 2026-12-01/lblp 2026-12-01/macr 2026-12-01/prep 2026-12-01/recurnav 2026-12-01/reflexmem 2026-12-01/robopser 2026-12-01/scigenesis 2026-12-01/string 2026-12-01/supernav-1-5 2026-12-01/tensororbit 2026-12-01/venture 2026-12-01/vla 2026-12-01/vlm 2026-12-01/wiser-rl 2026-12-01/x-box 2026-12-01/zetta-rsr 2026-12-02/eva 2026-12-02/fast-plasticity 2026-12-02/heed 2026-12-02/mundo 2026-12-02/t4ct 2026-12-03/gigaevo-robotics 2026-12-03/leanwam 2026-12-03/mixture-of-policies 2026-12-03/prism 2026-12-03/roboescape 2026-12-03/robouniverse-10k 2026-12-03/sge 2026-12-03/vla 2026-12-04/embodievo 2026-12-04/embodiverse 2026-12-04/lightnav-0-5 2026-12-04/metaplan 2026-12-04/motubrain-2-0 2026-12-04/neso 2026-12-04/wamderer -->
+<!-- experience-seen: 2026-11-28/boundary-aware-policy-learning 2026-11-28/motubrain-2-0 2026-11-28/ruibench 2026-11-28/sft-jepa 2026-11-30/counterfactual-debugging 2026-11-30/memjev 2026-12-01/agent 2026-12-01/argus 2026-12-01/gated-rsi 2026-12-01/hardwarersi 2026-12-01/item-1 2026-12-01/item-125 2026-12-01/item-133 2026-12-01/item-217 2026-12-01/item-232 2026-12-01/lblp 2026-12-01/macr 2026-12-01/prep 2026-12-01/recurnav 2026-12-01/reflexmem 2026-12-01/robopser 2026-12-01/scigenesis 2026-12-01/string 2026-12-01/supernav-1-5 2026-12-01/tensororbit 2026-12-01/venture 2026-12-01/vla 2026-12-01/vlm 2026-12-01/wiser-rl 2026-12-01/x-box 2026-12-01/zetta-rsr 2026-12-02/eva 2026-12-02/fast-plasticity 2026-12-02/heed 2026-12-02/mundo 2026-12-02/t4ct 2026-12-03/gigaevo-robotics 2026-12-03/leanwam 2026-12-03/mixture-of-policies 2026-12-03/prism 2026-12-03/roboescape 2026-12-03/robouniverse-10k 2026-12-03/sge 2026-12-03/vla 2026-12-04/embodievo 2026-12-04/embodiverse 2026-12-04/lightnav-0-5 2026-12-04/metaplan 2026-12-04/motubrain-2-0 2026-12-04/neso 2026-12-04/wamderer 2026-12-05/usdcraft-v2 -->
 <!-- research-experience:end -->
 
 ## 相关工作

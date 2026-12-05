@@ -82,6 +82,7 @@ toc = true
    - [实时捕获并纠正 LLM 推理错误](../../updates/2026-11-12/#llm-2) · 2026-11-12
    - [BiVerify：双向验证闭环驱动数学自我纠错](../../updates/2026-11-12/#biverify) · 2026-11-12
 7. **形式证明信任链**：机器编译只保证给定命题可推导；前沿证明还须审计题面对应、依赖与外部证书，并由独立内核和专家复现。
+   - [Lean：小内核分离证明与验证](../../updates/2026-12-05/#lean) · 2026-12-05
    - [OPAL：指标驱动的库级证明优化](../../updates/2026-12-02/#opal) · 2026-12-02
    - [Claude格密码研究：零假设形式化验证](../../updates/2026-12-01/#claude) · 2026-12-01
    - [VP≠VNP证明：形式验证仍需语义复核](../../updates/2026-11-30/#vp-vnp) · 2026-11-30
@@ -139,7 +140,7 @@ toc = true
     - [LEAP：Lean可验证机器人控制](../../updates/2026-12-01/#leap-lean) · 2026-12-01
 15. **符号化逻辑评测**：开放式推理回答不宜仅按文本相似度评分；先规范化为一阶逻辑图，再比较结构与蕴含，才能识别逻辑不等价和结构性错误。
     - [FOLBench：一阶逻辑图语义评测](../../updates/2026-12-01/#folbench) · 2026-12-01
-<!-- experience-seen: 2026-11-28/verilogic 2026-11-29/item-3 2026-11-30/axiomprover 2026-11-30/item-12 2026-11-30/lean 2026-11-30/left-to-solve 2026-11-30/logicevolve 2026-11-30/vp-vnp 2026-12-01/axiom-erh 2026-12-01/claude 2026-12-01/folbench 2026-12-01/formalgen 2026-12-01/leap-lean 2026-12-01/par-for-the-proof 2026-12-02/item-64 2026-12-02/logical-equivariance 2026-12-02/opal 2026-12-03/duet-prm 2026-12-03/e2sg 2026-12-03/item-89 2026-12-03/llm-grcr 2026-12-03/numina-hard-guess 2026-12-03/sedo 2026-12-04/cogentic-aletheia2-lean 2026-12-04/isp -->
+<!-- experience-seen: 2026-11-28/verilogic 2026-11-29/item-3 2026-11-30/axiomprover 2026-11-30/item-12 2026-11-30/lean 2026-11-30/left-to-solve 2026-11-30/logicevolve 2026-11-30/vp-vnp 2026-12-01/axiom-erh 2026-12-01/claude 2026-12-01/folbench 2026-12-01/formalgen 2026-12-01/leap-lean 2026-12-01/par-for-the-proof 2026-12-02/item-64 2026-12-02/logical-equivariance 2026-12-02/opal 2026-12-03/duet-prm 2026-12-03/e2sg 2026-12-03/item-89 2026-12-03/llm-grcr 2026-12-03/numina-hard-guess 2026-12-03/sedo 2026-12-04/cogentic-aletheia2-lean 2026-12-04/isp 2026-12-05/lean -->
 <!-- research-experience:end -->
 
 ## 相关工作

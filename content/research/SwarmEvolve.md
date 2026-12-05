@@ -43,6 +43,7 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **协作结构联合演化**：跨场景设计时，应先搜索任务族可复用的抽象协作拓扑，再按场景联合演化团队组成、模型路由、节点与交互规则；影响力须匹配实测能力。
+   - [EvoMap：自组织蜂群继承经验](../../updates/2026-12-05/#evomap) · 2026-12-05
    - [ReMAS：跨场景复用工作流拓扑](../../updates/2026-12-04/#remas) · 2026-12-04
    - [MASA：异步拓扑路由联优](../../updates/2026-12-02/#masa) · 2026-12-02
    - [MASH：跨层脚手架优化](../../updates/2026-12-01/#mash) · 2026-12-01
@@ -58,6 +59,7 @@ toc = true
    - [Evolving Agent Teams：可演化智能体团队突破优化局部最优](../../updates/2026-10-29/#evolving-agent-teams) · 2026-10-29
    - [DynaFlow：学习自由形式的多智能体编排](../../updates/2026-10-29/#dynaflow) · 2026-10-29
 2. **经验筛选与适配**：跨代经验应保留失败、证据与适用条件，实体群还需异步容错；策略提炼宜比较同一决策点的分支结果，共享前验证并匹配接收者状态，避免负迁移。
+   - [EvoMap：自组织蜂群继承经验](../../updates/2026-12-05/#evomap) · 2026-12-05
    - [Group Evolution：证据盲审式群体演化](../../updates/2026-12-03/#group-evolution) · 2026-12-03
    - [CogArch：候选答案选择式自我改进](../../updates/2026-12-03/#cogarch) · 2026-12-03
    - [SoPivot：分支未来驱动社交策略发现](../../updates/2026-12-01/#sopivot) · 2026-12-01
@@ -111,7 +113,8 @@ toc = true
    - [WorkflowArena：可执行多智能体工作流编排评测基准](../../updates/2026-11-12/#workflowarena) · 2026-11-12
    - [TandemBench：多智能体协作决策模型评测基准](../../updates/2026-11-06/#tandembench) · 2026-11-06
    - [CLASHarness：多智能体冲突场景评测与数据合成框架](../../updates/2026-11-01/#clasharness) · 2026-11-01
-7. **集中协调强基线**：共享资源和强耦合动作场景应先用单协调器作强基线；多智能体增益依赖任务可解耦、隔离执行与独立验收，点对点团队还须并发和停滞控制。
+7. **集中协调强基线**：共享资源和强耦合动作场景先以单协调器作强基线；规模扩大后若汇聚判断成瓶颈，应在任务可解耦、独立验收时转向去中心化组队。
+   - [EvoMap：自组织蜂群继承经验](../../updates/2026-12-05/#evomap) · 2026-12-05
    - [Swarm：五层原生多智能体编排](../../updates/2026-12-03/#swarm) · 2026-12-03
    - [Anthropic 发布 MAMUBench：多智能体协作失灵评测](../../updates/2026-11-12/#anthropic-mamubench) · 2026-11-12
 8. **共享骨干分支搜索**：大群体搜索不必串行递归；可共享骨干与KV状态，并将依赖和拓扑编码为DAG或并行算子，降低误差传播和候选边际成本。
@@ -150,7 +153,7 @@ toc = true
     - [多准则攻防种群竞争共演化](../../updates/2026-11-17/#item-83) · 2026-11-17
 15. **异构能力分层委派**：保留强模型负责规划与验收，将低难度、可验证子任务委派给本地小模型；按难度路由可降成本而不损害质量。
     - [Delegent：小模型子任务委派](../../updates/2026-11-26/#delegent) · 2026-11-26
-<!-- experience-seen: 2026-11-27/tabbyml 2026-11-28/autorl 2026-11-28/fork 2026-11-28/item-27 2026-11-28/stateweaver 2026-11-30/ai-rsi 2026-11-30/coe-agent 2026-11-30/collective-intelligence-or-collective-er 2026-11-30/left-to-solve 2026-11-30/minimax 2026-12-01/autoconference 2026-12-01/chiparc 2026-12-01/crt 2026-12-01/enrealworld-4d 2026-12-01/formalgen 2026-12-01/frontier-llm-agents 2026-12-01/item-133 2026-12-01/mash 2026-12-01/redundancy-is-not-independence 2026-12-01/sopivot 2026-12-02/masa 2026-12-02/schelling-point-collusion 2026-12-02/scriptorium 2026-12-03/arkbench 2026-12-03/cogarch 2026-12-03/group-evolution 2026-12-03/swarm 2026-12-04/discovery-loop 2026-12-04/egal 2026-12-04/remas -->
+<!-- experience-seen: 2026-11-28/autorl 2026-11-28/fork 2026-11-28/item-27 2026-11-28/stateweaver 2026-11-30/ai-rsi 2026-11-30/coe-agent 2026-11-30/collective-intelligence-or-collective-er 2026-11-30/left-to-solve 2026-11-30/minimax 2026-12-01/autoconference 2026-12-01/chiparc 2026-12-01/crt 2026-12-01/enrealworld-4d 2026-12-01/formalgen 2026-12-01/frontier-llm-agents 2026-12-01/item-133 2026-12-01/mash 2026-12-01/redundancy-is-not-independence 2026-12-01/sopivot 2026-12-02/masa 2026-12-02/schelling-point-collusion 2026-12-02/scriptorium 2026-12-03/arkbench 2026-12-03/cogarch 2026-12-03/group-evolution 2026-12-03/swarm 2026-12-04/discovery-loop 2026-12-04/egal 2026-12-04/remas 2026-12-05/evomap -->
 <!-- research-experience:end -->
 
 ## 相关工作

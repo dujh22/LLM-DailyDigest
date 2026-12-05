@@ -68,6 +68,7 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
    - [DeepMind：自演化智能体能否持续学习？](../../updates/2026-10-29/#deepmind) · 2026-10-29
    - [CLE：LLM 智能体长时程持续学习与经验学习基准](../../updates/2026-10-29/#cle-llm) · 2026-10-29
 2. **外部状态优先演化**：参数冻结时优先更新外部记忆与Harness；在可验证任务上可比测试时训练更省算力且更易部署。
+   - [Agentic Geometric Perception：按样本搜索推理程序](../../updates/2026-12-05/#agentic-geometric-perception) · 2026-12-05
    - [RecurNav：递归演化时空记忆](../../updates/2026-12-01/#recurnav) · 2026-12-01
    - [PREP：四轨迹反馈式控制](../../updates/2026-12-01/#prep) · 2026-12-01
    - [CytoCoScientist：任务内递归自我改进](../../updates/2026-12-01/#cytocoscientist) · 2026-12-01
@@ -211,6 +212,7 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
    - [智能体需要睡眠吗？睡眠启发的记忆巩固](../../updates/2026-11-06/#item-129) · 2026-11-06
    - [MemEvolve：智能体记忆架构的元进化](../../updates/2026-11-02/#memevolve) · 2026-11-02
 7. **确定性技能程序化**：将确定性步骤编译为带适用条件的可验证程序，只把歧义决策留给模型，可提升稳定性、审计性和复用率。
+   - [USDCraft v2：物理类型化自改进建模](../../updates/2026-12-05/#usdcraft-v2) · 2026-12-05
    - [PlaySmith：自构建代码世界模型](../../updates/2026-12-01/#playsmith) · 2026-12-01
    - [智能体轨迹编译为类型化工作流](../../updates/2026-12-01/#item-204) · 2026-12-01
    - [EngineTailor：最小完整推理引擎](../../updates/2026-12-01/#enginetailor) · 2026-12-01
@@ -337,7 +339,8 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
     - [EvoGuard：缓解在线技能演化中的性能退化](../../updates/2026-11-05/#evoguard) · 2026-11-05
     - [下一轮部署前：诊断策略更新引发的技能效用变化](../../updates/2026-10-30/#item-72) · 2026-10-30
     - [BiPA：用二部归因重新评估智能体技能优化](../../updates/2026-10-29/#bipa) · 2026-10-29
-12. **群体共享演化资产**：共享资产应按用户、会话与作用域分域，以本地实效而非相似度决定复用；检索权限由运行时强制执行，跨域事实须重新授权，并在经验隔离下评测。
+12. **群体共享演化资产**：群体资产应分域授权，并按本地实效选择性传播；大规模协作宜去中心化组队与继承，避免中心汇聚瓶颈，跨域事实须重新授权。
+    - [EvoMap：自组织蜂群继承经验](../../updates/2026-12-05/#evomap) · 2026-12-05
     - [Ask, Forget, Repair：溯源门控防记忆投毒](../../updates/2026-12-03/#ask-forget-repair) · 2026-12-03
     - [经验共享与策略复用干扰](../../updates/2026-12-01/#item-133) · 2026-12-01
     - [Context Flywheel：调查反馈式安全知识增长](../../updates/2026-12-01/#context-flywheel) · 2026-12-01
@@ -389,7 +392,7 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
     - [智能体机器人自学习中的模型、技能、反馈与课程控制研究](../../updates/2026-11-12/#item-202) · 2026-11-12
     - [SARBLOH：空间感知主导 ARC-AGI-3 交互推理](../../updates/2026-11-06/#sarbloh-arc-agi-3) · 2026-11-06
     - [Reviso：面向视频字幕生成的优先级引导主动观察](../../updates/2026-11-04/#reviso) · 2026-11-04
-<!-- experience-seen: 2026-11-27/play2evolve 2026-11-28/autosft 2026-11-28/boundary-aware-policy-learning 2026-11-28/coevo-rsi 2026-11-28/fork 2026-11-28/kolpona 2026-11-28/metaskill 2026-11-28/motubrain-2-0 2026-11-28/soars 2026-11-29/801 2026-11-30/a-train 2026-11-30/blade 2026-11-30/coe-agent 2026-11-30/evomoskill 2026-11-30/finder 2026-11-30/tima 2026-12-01/agentassemble 2026-12-01/becos 2026-12-01/bots 2026-12-01/clawshiftbench 2026-12-01/context-flywheel 2026-12-01/context2agent-bench 2026-12-01/cytocoscientist 2026-12-01/dcm 2026-12-01/delegate-or-pay 2026-12-01/enginetailor 2026-12-01/epga 2026-12-01/fact 2026-12-01/frontiersd 2026-12-01/g-skill 2026-12-01/hardwarersi 2026-12-01/hbt 2026-12-01/item-133 2026-12-01/item-204 2026-12-01/item-214 2026-12-01/item-80 2026-12-01/item-88 2026-12-01/lblp 2026-12-01/lbr 2026-12-01/ldv-rsi 2026-12-01/lifecycleskillbench 2026-12-01/mcp 2026-12-01/mmpact 2026-12-01/muse 2026-12-01/playsmith 2026-12-01/prep 2026-12-01/prism 2026-12-01/recurnav 2026-12-01/skill-venus 2026-12-01/skillace 2026-12-01/solution-factory 2026-12-01/sopivot 2026-12-01/sqe 2026-12-01/srt 2026-12-01/string 2026-12-01/teachrsi 2026-12-01/wmem 2026-12-02/alpha-kitten 2026-12-02/ctrlb-recall 2026-12-02/eva 2026-12-02/paperanchor 2026-12-02/remvp 2026-12-03/adapt 2026-12-03/anchor 2026-12-03/ask-forget-repair 2026-12-03/continual-orchestration-bench 2026-12-03/e2sg 2026-12-03/freehand 2026-12-03/gigaevo-robotics 2026-12-03/item-47 2026-12-03/mov-evol 2026-12-03/proactive-compute 2026-12-03/reagent 2026-12-03/rebranch 2026-12-03/sc2se 2026-12-03/self-context 2026-12-03/tapmem 2026-12-03/tierflow 2026-12-03/when-does-feedback-help 2026-12-04/agenticevolve 2026-12-04/embodievo 2026-12-04/race -->
+<!-- experience-seen: 2026-11-28/autosft 2026-11-28/boundary-aware-policy-learning 2026-11-28/coevo-rsi 2026-11-28/fork 2026-11-28/kolpona 2026-11-28/metaskill 2026-11-28/motubrain-2-0 2026-11-28/soars 2026-11-29/801 2026-11-30/a-train 2026-11-30/blade 2026-11-30/coe-agent 2026-11-30/evomoskill 2026-11-30/finder 2026-11-30/tima 2026-12-01/agentassemble 2026-12-01/becos 2026-12-01/bots 2026-12-01/clawshiftbench 2026-12-01/context-flywheel 2026-12-01/context2agent-bench 2026-12-01/cytocoscientist 2026-12-01/dcm 2026-12-01/delegate-or-pay 2026-12-01/enginetailor 2026-12-01/epga 2026-12-01/fact 2026-12-01/frontiersd 2026-12-01/g-skill 2026-12-01/hardwarersi 2026-12-01/hbt 2026-12-01/item-133 2026-12-01/item-204 2026-12-01/item-214 2026-12-01/item-80 2026-12-01/item-88 2026-12-01/lblp 2026-12-01/lbr 2026-12-01/ldv-rsi 2026-12-01/lifecycleskillbench 2026-12-01/mcp 2026-12-01/mmpact 2026-12-01/muse 2026-12-01/playsmith 2026-12-01/prep 2026-12-01/prism 2026-12-01/recurnav 2026-12-01/skill-venus 2026-12-01/skillace 2026-12-01/solution-factory 2026-12-01/sopivot 2026-12-01/sqe 2026-12-01/srt 2026-12-01/string 2026-12-01/teachrsi 2026-12-01/wmem 2026-12-02/alpha-kitten 2026-12-02/ctrlb-recall 2026-12-02/eva 2026-12-02/paperanchor 2026-12-02/remvp 2026-12-03/adapt 2026-12-03/anchor 2026-12-03/ask-forget-repair 2026-12-03/continual-orchestration-bench 2026-12-03/e2sg 2026-12-03/freehand 2026-12-03/gigaevo-robotics 2026-12-03/item-47 2026-12-03/mov-evol 2026-12-03/proactive-compute 2026-12-03/reagent 2026-12-03/rebranch 2026-12-03/sc2se 2026-12-03/self-context 2026-12-03/tapmem 2026-12-03/tierflow 2026-12-03/when-does-feedback-help 2026-12-04/agenticevolve 2026-12-04/embodievo 2026-12-04/race 2026-12-05/agentic-geometric-perception 2026-12-05/evomap 2026-12-05/usdcraft-v2 -->
 <!-- research-experience:end -->
 
 ## 相关工作

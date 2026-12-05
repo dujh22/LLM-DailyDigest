@@ -87,10 +87,11 @@ toc = true
 12. **真实轨迹锚定**：仿真评测应从真实执行与失败轨迹构造任务，并保留关键决策瓶颈；扩大纯合成题库不能替代现实有效性。
     - [Memphis：真实尝试播种仿真评测](../../updates/2026-11-28/#memphis) · 2026-11-28
 13. **显式技能沉淀**：跨任务经验应沉淀为含检查规则与工具调用的可执行技能流程，并用运行验证和评测反馈改写，以便跨任务、跨模型复用。
+    - [USDCraft v2：物理类型化自改进建模](../../updates/2026-12-05/#usdcraft-v2) · 2026-12-05
     - [AgentAssemble：双循环技能自进化](../../updates/2026-12-01/#agentassemble) · 2026-12-01
 14. **持久状态归因**：长程交互应从同一持久状态分支执行备选动作并续跑，以终局差异归因早期决策；不要将终局反馈笼统传播给整条轨迹。
     - [FACT：受控轨迹动作归因](../../updates/2026-12-01/#fact) · 2026-12-01
-<!-- experience-seen: 2026-11-27/play2evolve 2026-11-27/vibevideoagent 2026-11-28/gameanything 2026-11-28/memphis 2026-12-01/aaaworld 2026-12-01/agentassemble 2026-12-01/fact 2026-12-01/playcompass 2026-12-01/seed-evolve-x 2026-12-01/stateforge 2026-12-03/loop2scenic 2026-12-03/videorsi 2026-12-03/webrelay 2026-12-04/3agamefactory-gamebench -->
+<!-- experience-seen: 2026-11-28/gameanything 2026-11-28/memphis 2026-12-01/aaaworld 2026-12-01/agentassemble 2026-12-01/fact 2026-12-01/playcompass 2026-12-01/seed-evolve-x 2026-12-01/stateforge 2026-12-03/loop2scenic 2026-12-03/videorsi 2026-12-03/webrelay 2026-12-04/3agamefactory-gamebench 2026-12-05/usdcraft-v2 -->
 <!-- research-experience:end -->
 
 ## 相关工作

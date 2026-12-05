@@ -131,7 +131,8 @@ toc = true
    - [LOWN：证书引导视觉路由加速扩散视觉语言模型](../../updates/2026-10-31/#lown) · 2026-10-31
    - [扩散智能发布350亿参数Agent模型Clover-35B-A3B](../../updates/2026-10-30/#350-agent-clover-35b-a3b) · 2026-10-30
    - [GUI-JEPA：基于候选条件潜变量的移动端 GUI 智能体快速动作策略](../../updates/2026-10-29/#gui-jepa-gui) · 2026-10-29
-4. **训练配方分步验证**：大规模训练应分阶段联动容量、数据难度、学习率与通信，并用小模型或早期检查点预测轨迹；专业后训练可闭环接入可验证或黑盒排序反馈，自蒸馏须另查采样漂移。
+4. **训练配方分步验证**：大规模训练应分阶段联动容量、数据难度、学习率与通信，并用小模型或早期检查点预测轨迹；后训练反馈须闭环，蒸馏监督须对齐学生实际访问状态。
+   - [AnyFlow 2.0：分布轨迹回归蒸馏](../../updates/2026-12-05/#anyflow-2-0) · 2026-12-05
    - [DiffusionPOND：分布匹配式在线强化学习](../../updates/2026-12-04/#diffusionpond) · 2026-12-04
    - [Universal Scaling Law：全程训练轨迹预测](../../updates/2026-12-02/#universal-scaling-law) · 2026-12-02
    - [SLAI T-Rex-V2：求解器闭环式运筹后训练](../../updates/2026-12-02/#slai-t-rex-v2) · 2026-12-02
@@ -146,6 +147,7 @@ toc = true
    - [单一算法统一训练基础模型](../../updates/2026-11-01/#item-13) · 2026-11-01
    - [Mid-Training 综述：大模型中期训练的统一框架](../../updates/2026-10-30/#mid-training) · 2026-10-30
 5. **显式状态维持一致性**：长程交互与迭代生成应把历史沉淀为可更新、可追溯的显式状态；空间任务外显几何物理，视频按对象或事件组织记忆，扩散跨步转发深层特征。
+   - [SWM2：地空一体城市智能体仿真](../../updates/2026-12-05/#swm2) · 2026-12-05
    - [fwDiT：跨步特征转发增强DiT](../../updates/2026-12-04/#fwdit-dit) · 2026-12-04
    - [DriveBlox：代码积木与实例级记忆](../../updates/2026-12-04/#driveblox) · 2026-12-04
    - [Semantic Forcing：语义演化驱动流式视频](../../updates/2026-12-02/#semantic-forcing) · 2026-12-02
@@ -232,7 +234,8 @@ toc = true
     - [OpenAI 发布 GPT-6.1 Terra：电脑操作能力比肩 Astra，成本降至十分之一](../../updates/2026-10-29/#openai-gpt-6-1-terra-astra) · 2026-10-29
     - [Liquid AI 发布 6 款 LFM3 端侧模型，2B 视觉模型追平 12B](../../updates/2026-10-29/#liquid-ai-6-lfm3-2b-12b) · 2026-10-29
     - [GUI-JEPA：基于候选条件潜变量的移动端 GUI 智能体快速动作策略](../../updates/2026-10-29/#gui-jepa-gui) · 2026-10-29
-13. **发布结论分级采信**：仅有厂商基准、限量开放或行为相似时，不应判定能力边界或权重继承；前者需可复现实测并比较任务成本与访问条件，后者需用对称性不变的权重度量。
+13. **发布结论分级采信**：仅有厂商基准、限量开放或行为相似时，不应判定能力边界或权重继承；前者须以真实长任务的可验收成品、单位成本和长尾失败复测，后者须用权重度量。
+    - [MiniMax M4：千沙箱真实任务实测](../../updates/2026-12-05/#minimax-m4) · 2026-12-05
     - [Spanner：跨架构权重谱系度量](../../updates/2026-12-02/#spanner) · 2026-12-02
     - [Gemini 4 Neon：长流程智能体优化](../../updates/2026-11-26/#gemini-4-neon) · 2026-11-26
     - [前沿模型安全失控引发停发讨论](../../updates/2026-11-25/#item-29) · 2026-11-25
@@ -270,7 +273,8 @@ toc = true
     - [Zuse：面向欧洲语言的决策模型](../../updates/2026-11-05/#zuse) · 2026-11-05
     - [ReLift：将稠密三维跟踪转化为轨迹修复](../../updates/2026-11-03/#relift) · 2026-11-03
     - [FrameForge：借助视频基础模型先验统一图像生成](../../updates/2026-11-03/#frameforge) · 2026-11-03
-15. **推理预算应可调**：推理计算应与输出长度解耦并按输入调节循环深度、复用跨轮缓存；循环增益须控制网络形状、优化器与额外计算后再归因，参数重访本身未必有效。
+15. **推理预算应可调**：推理计算应与输出长度解耦，按输入调节循环深度并复用缓存；循环共享权重时须保留当前词元独立通路，且控制网络形状、优化器与计算后再归因。
+    - [Recurloop Transformer：深度词元双循环](../../updates/2026-12-05/#recurloop-transformer) · 2026-12-05
     - [DLA：跨循环KV分解压缩](../../updates/2026-12-03/#dla-kv) · 2026-12-03
     - [LoopTitan：解构参数重访增益](../../updates/2026-12-02/#looptitan) · 2026-12-02
     - [Altum：权重重写扩展循环深度](../../updates/2026-12-01/#altum) · 2026-12-01
@@ -292,7 +296,7 @@ toc = true
     - [商汤开源循环架构模型 SenseNova Loop-9B-Preview](../../updates/2026-11-03/#sensenova-loop-9b-preview) · 2026-11-03
     - [LARC：统一多模态模型的连续空间潜在推理](../../updates/2026-11-03/#larc) · 2026-11-03
     - [Mistral发布万亿参数开放权重模型Large 4](../../updates/2026-10-31/#mistral-large-4) · 2026-10-31
-<!-- experience-seen: 2026-11-27/docseam 2026-11-27/dylomo-dit 2026-11-27/molt-kv 2026-11-27/sage-med 2026-11-28/ars-vlm 2026-11-28/item-23 2026-11-28/motubrain-2-0 2026-11-28/pixelone 2026-11-28/stable-gated-deltanet-2 2026-11-28/yggdrasil 2026-11-29/801 2026-11-29/xing4-1-preview 2026-12-01/altum 2026-12-01/clone-invariant-choice-heads 2026-12-01/dynamic-duos 2026-12-01/fast-weights-recurrent-transformer-kv 2026-12-01/intern-med 2026-12-01/lightdecision-1 2026-12-01/mindmem 2026-12-01/olmicro 2026-12-01/osler 2026-12-01/step-5-token 2026-12-01/stepquant 2026-12-01/stiefel-tucker-memory 2026-12-01/youtu-vl-2-0 2026-12-02/direct-access-attention 2026-12-02/infix-v1 2026-12-02/looptitan 2026-12-02/met 2026-12-02/mundo 2026-12-02/sampler-drift 2026-12-02/semantic-forcing 2026-12-02/slai-t-rex-v2 2026-12-02/spanner 2026-12-02/sparse-transformer 2026-12-02/step-5-token 2026-12-02/tractus 2026-12-02/universal-scaling-law 2026-12-03/apt 2026-12-03/cudnn-linear-attention 2026-12-03/dla-kv 2026-12-03/ergo 2026-12-03/glm-5-4 2026-12-03/gmoe 2026-12-03/item-54 2026-12-03/leanwam 2026-12-03/lfm3 2026-12-03/life-vlr 2026-12-03/pheromonelm 2026-12-03/sage-interaction 2026-12-04/beers-vlm 2026-12-04/diffusionpond 2026-12-04/driveblox 2026-12-04/fwdit-dit 2026-12-04/lightnav-0-5 2026-12-04/minimax-m4 2026-12-04/motubrain-2-0 2026-12-04/seed-scaling 2026-12-04/wegen2 -->
+<!-- experience-seen: 2026-11-28/ars-vlm 2026-11-28/item-23 2026-11-28/motubrain-2-0 2026-11-28/pixelone 2026-11-28/stable-gated-deltanet-2 2026-11-28/yggdrasil 2026-11-29/801 2026-11-29/xing4-1-preview 2026-12-01/altum 2026-12-01/clone-invariant-choice-heads 2026-12-01/dynamic-duos 2026-12-01/fast-weights-recurrent-transformer-kv 2026-12-01/intern-med 2026-12-01/lightdecision-1 2026-12-01/mindmem 2026-12-01/olmicro 2026-12-01/osler 2026-12-01/step-5-token 2026-12-01/stepquant 2026-12-01/stiefel-tucker-memory 2026-12-01/youtu-vl-2-0 2026-12-02/direct-access-attention 2026-12-02/infix-v1 2026-12-02/looptitan 2026-12-02/met 2026-12-02/mundo 2026-12-02/sampler-drift 2026-12-02/semantic-forcing 2026-12-02/slai-t-rex-v2 2026-12-02/spanner 2026-12-02/sparse-transformer 2026-12-02/step-5-token 2026-12-02/tractus 2026-12-02/universal-scaling-law 2026-12-03/apt 2026-12-03/cudnn-linear-attention 2026-12-03/dla-kv 2026-12-03/ergo 2026-12-03/glm-5-4 2026-12-03/gmoe 2026-12-03/item-54 2026-12-03/leanwam 2026-12-03/lfm3 2026-12-03/life-vlr 2026-12-03/pheromonelm 2026-12-03/sage-interaction 2026-12-04/beers-vlm 2026-12-04/diffusionpond 2026-12-04/driveblox 2026-12-04/fwdit-dit 2026-12-04/lightnav-0-5 2026-12-04/minimax-m4 2026-12-04/motubrain-2-0 2026-12-04/seed-scaling 2026-12-04/wegen2 2026-12-05/anyflow-2-0 2026-12-05/minimax-m4 2026-12-05/recurloop-transformer 2026-12-05/swm2 -->
 <!-- research-experience:end -->
 
 ## 相关工作
