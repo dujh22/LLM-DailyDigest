@@ -75,6 +75,7 @@ AI 辅助的人类进化（AI-augmented human evolution）关注"人这一侧"�
    - [多智能体审议对人机协同决策的影响](../../updates/2026-11-13/#item-35) · 2026-11-13
 9. **纵向目标对齐**：短期满意度、使用时长或偏好提升不代表能力、安全与长期福祉改善；持续协作系统应按使用意图分层，并追踪技能保持、依赖和安全。
    - [AI使用与人类幸福感：刻意使用关联幸福感](../../updates/2026-12-05/#item-22) · 2026-12-05
+   - [Beyond the Implant：结构化辅导加速科研入门](../../updates/2026-12-05/#beyond-the-implant) · 2026-12-05
    - [生成式 AI 的对齐短视问题](../../updates/2026-11-06/#item-28) · 2026-11-06
    - [RSI Arena：基于人类反馈的递归自我改进实验](../../updates/2026-10-30/#rsi-arena) · 2026-10-30
 10. **组织流程共演**：专业AI的工时节省不会自动兑现，遮蔽投入痕迹还会削弱同行反馈；应持续改造工具、审校流程、贡献信号与激励机制。
@@ -100,7 +101,7 @@ AI 辅助的人类进化（AI-augmented human evolution）关注"人这一侧"�
 15. **双目标任务分配**：人机分工要同时优化绩效与体验；声明的任务偏好须相对强默认用行为校验，言行冲突时先澄清，再按风险与决策主体调权。
     - [偏好询问：声明偏好难预测实际评分](../../updates/2026-12-05/#item-100) · 2026-12-05
     - [人机任务分配：绩效与体验协同权衡](../../updates/2026-11-25/#item-83) · 2026-11-25
-<!-- experience-seen: 2026-11-29/item-3 2026-12-01/beyond-automation 2026-12-01/item-221 2026-12-01/item-4 2026-12-01/praxist-ra 2026-12-01/quantifying-human-ai-synergy 2026-12-02/boundary-regret 2026-12-02/vibe-check-ai 2026-12-03/evalopt 2026-12-03/item-95 2026-12-03/review-by-exception 2026-12-05/item-100 2026-12-05/item-22 2026-12-05/not-worth-the-effort-ai -->
+<!-- experience-seen: 2026-11-29/item-3 2026-12-01/beyond-automation 2026-12-01/item-221 2026-12-01/item-4 2026-12-01/praxist-ra 2026-12-01/quantifying-human-ai-synergy 2026-12-02/boundary-regret 2026-12-02/vibe-check-ai 2026-12-03/evalopt 2026-12-03/item-95 2026-12-03/review-by-exception 2026-12-05/beyond-the-implant 2026-12-05/item-100 2026-12-05/item-22 2026-12-05/not-worth-the-effort-ai -->
 <!-- research-experience:end -->
 
 ## 相关工作

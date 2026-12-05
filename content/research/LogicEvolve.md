@@ -64,6 +64,7 @@ toc = true
    - [H²R：基于分层提示奖励的数学推理强化学习](../../updates/2026-10-30/#h-r) · 2026-10-30
 3. **忠实性单独优化**：答案正确或推理简短都不代表模型真实依赖所述步骤；训练与评测需单列依赖忠实性，并接受其与性能、效率的权衡。
    - [Tracepiler：程序语义化推理验证](../../updates/2026-12-05/#tracepiler) · 2026-12-05
+   - [高阶符号引导：忠实团队行为预测](../../updates/2026-12-05/#item-123) · 2026-12-05
    - [CUMath：本科数学逐步推理评测](../../updates/2026-12-05/#cumath) · 2026-12-05
    - [Numina-HARD-guess：反猜测验证差距评测](../../updates/2026-12-03/#numina-hard-guess) · 2026-12-03
    - [二维推理：语义图量化推理忠实与效率](../../updates/2026-11-24/#item-67) · 2026-11-24
@@ -147,7 +148,7 @@ toc = true
     - [LEAP：Lean可验证机器人控制](../../updates/2026-12-01/#leap-lean) · 2026-12-01
 15. **符号化逻辑评测**：开放式推理回答不宜仅按文本相似度评分；先规范化为一阶逻辑图，再比较结构与蕴含，才能识别逻辑不等价和结构性错误。
     - [FOLBench：一阶逻辑图语义评测](../../updates/2026-12-01/#folbench) · 2026-12-01
-<!-- experience-seen: 2026-11-28/verilogic 2026-11-29/item-3 2026-11-30/axiomprover 2026-11-30/item-12 2026-11-30/lean 2026-11-30/left-to-solve 2026-11-30/logicevolve 2026-11-30/vp-vnp 2026-12-01/axiom-erh 2026-12-01/claude 2026-12-01/folbench 2026-12-01/formalgen 2026-12-01/leap-lean 2026-12-01/par-for-the-proof 2026-12-02/item-64 2026-12-02/logical-equivariance 2026-12-02/opal 2026-12-03/duet-prm 2026-12-03/e2sg 2026-12-03/item-89 2026-12-03/llm-grcr 2026-12-03/numina-hard-guess 2026-12-03/sedo 2026-12-04/cogentic-aletheia2-lean 2026-12-04/isp 2026-12-05/cair 2026-12-05/cumath 2026-12-05/hy4 2026-12-05/lean 2026-12-05/semcdcl 2026-12-05/sparsecheck 2026-12-05/tracepiler -->
+<!-- experience-seen: 2026-11-28/verilogic 2026-11-29/item-3 2026-11-30/axiomprover 2026-11-30/item-12 2026-11-30/lean 2026-11-30/left-to-solve 2026-11-30/logicevolve 2026-11-30/vp-vnp 2026-12-01/axiom-erh 2026-12-01/claude 2026-12-01/folbench 2026-12-01/formalgen 2026-12-01/leap-lean 2026-12-01/par-for-the-proof 2026-12-02/item-64 2026-12-02/logical-equivariance 2026-12-02/opal 2026-12-03/duet-prm 2026-12-03/e2sg 2026-12-03/item-89 2026-12-03/llm-grcr 2026-12-03/numina-hard-guess 2026-12-03/sedo 2026-12-04/cogentic-aletheia2-lean 2026-12-04/isp 2026-12-05/cair 2026-12-05/cumath 2026-12-05/hy4 2026-12-05/item-123 2026-12-05/lean 2026-12-05/semcdcl 2026-12-05/sparsecheck 2026-12-05/tracepiler -->
 <!-- research-experience:end -->
 
 ## 相关工作
