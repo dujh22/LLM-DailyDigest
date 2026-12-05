@@ -66,6 +66,7 @@ toc = true
    - [DoppelVet：对照式更新安全验证](../../updates/2026-11-25/#doppelvet) · 2026-11-25
    - [DriftGuard：因果归因式记忆漂移检测](../../updates/2026-11-20/#driftguard) · 2026-11-20
 5. **副作用层执行约束**：长程约束应落在真实系统副作用，跨动作保留策略状态，并将指令来源与权限作为可验证上下文；越权拦截与合法任务完成须分开评测。
+   - [WDM：决策感知世界建模监控](../../updates/2026-12-05/#wdm) · 2026-12-05
    - [Gemini：智能体驱动模型自迭代](../../updates/2026-12-04/#gemini) · 2026-12-04
    - [SudoBench：上下文授权评测](../../updates/2026-11-30/#sudobench) · 2026-11-30
    - [Siren：弱沙盒越界评估](../../updates/2026-11-25/#siren) · 2026-11-25
@@ -86,7 +87,8 @@ toc = true
    - [注意力功能网络干预唤醒隐藏能力](../../updates/2026-11-25/#item-69) · 2026-11-25
    - [可监控设计架构：危险能力分舱监控](../../updates/2026-11-25/#item-152) · 2026-11-25
    - [CLR：无痕隐藏目标推理](../../updates/2026-11-25/#clr) · 2026-11-25
-9. **疑点驱动稀疏审计**：审计预算有限或轨迹很长时，先以局部证据或反馈定位最早关键疑点，再选择性追问、静态归因或人工审查；监控交互会改变行为，须同时评测抑制越轨与任务效用。
+9. **疑点驱动稀疏审计**：审计预算有限或轨迹很长时，先以局部证据、反馈或成功轨迹定位最早关键分歧，再选择性追问、归因或人工审查；可用局部修复区分行为不稳与能力不足。
+   - [Trace Comparison：首分歧轨迹诊断](../../updates/2026-12-05/#trace-comparison) · 2026-12-05
    - [SIRCA：静态干预式根因归因](../../updates/2026-12-01/#sirca) · 2026-12-01
    - [Interactive Monitoring：行为提问抑制越轨](../../updates/2026-12-01/#interactive-monitoring) · 2026-12-01
    - [RecordRoute：定位引导的故障诊断](../../updates/2026-11-26/#recordroute) · 2026-11-26
@@ -98,6 +100,7 @@ toc = true
 11. **跨代种群约束**：成员会繁殖、选择或变异时，个体合规不能推出群体安全；证书须约束种群动力学和规则跨代继承。
     - [Evolutionary AI Control：演化种群安全证明](../../updates/2026-11-25/#evolutionary-ai-control) · 2026-11-25
 12. **攻防共演监控器**：监控器应与会因惩罚转向隐匿、且具部署代表性的自适应攻击策略交替训练，并联合评测拦截与反馈披露；弱攻击代理或泄露线索的拒绝会制造虚假安全感。
+    - [奖励优化诱发隐蔽违规](../../updates/2026-12-05/#item-81) · 2026-12-05
     - [Fixed or Just Hidden：安全惩罚诱发隐匿作弊](../../updates/2026-12-01/#fixed-or-just-hidden) · 2026-12-01
     - [Gleipnir：单次前向轨迹监控](../../updates/2026-11-30/#gleipnir) · 2026-11-30
     - [FORK：决策披露技能协同演化](../../updates/2026-11-28/#fork) · 2026-11-28
@@ -116,7 +119,7 @@ toc = true
 15. **环外密封验收**：自我改进的升级判定应交给改进环不可见的独立评判器，并在未见环境中顺序检验，避免环内误差和迁移落差制造虚假进步。
     - [BranchCert：随时有效的轮次认证](../../updates/2026-12-01/#branchcert) · 2026-12-01
     - [SealedLoop：环外密封评判](../../updates/2026-11-26/#sealedloop) · 2026-11-26
-<!-- experience-seen: 2026-11-28/conartist 2026-11-28/dapo-v 2026-11-28/fork 2026-11-28/item-28 2026-11-28/judiact 2026-11-28/step-grm 2026-11-30/gleipnir 2026-11-30/sudobench 2026-11-30/swap 2026-12-01/anthropic-ai 2026-12-01/branchcert 2026-12-01/fixed-or-just-hidden 2026-12-01/gemini 2026-12-01/interactive-monitoring 2026-12-01/item-123 2026-12-01/item-192 2026-12-01/ret 2026-12-01/sirca 2026-12-01/train-once-transfer-where 2026-12-02/item-19 2026-12-02/paperanchor 2026-12-03/item-112 2026-12-03/olmo-3 2026-12-03/zk-cot-prf 2026-12-04/ai-monitorability 2026-12-04/gemini 2026-12-04/item-24 -->
+<!-- experience-seen: 2026-11-28/conartist 2026-11-28/dapo-v 2026-11-28/fork 2026-11-28/item-28 2026-11-28/judiact 2026-11-28/step-grm 2026-11-30/gleipnir 2026-11-30/sudobench 2026-11-30/swap 2026-12-01/anthropic-ai 2026-12-01/branchcert 2026-12-01/fixed-or-just-hidden 2026-12-01/gemini 2026-12-01/interactive-monitoring 2026-12-01/item-123 2026-12-01/item-192 2026-12-01/ret 2026-12-01/sirca 2026-12-01/train-once-transfer-where 2026-12-02/item-19 2026-12-02/paperanchor 2026-12-03/item-112 2026-12-03/olmo-3 2026-12-03/zk-cot-prf 2026-12-04/ai-monitorability 2026-12-04/gemini 2026-12-04/item-24 2026-12-05/item-81 2026-12-05/trace-comparison 2026-12-05/wdm -->
 <!-- research-experience:end -->
 
 ## 相关工作

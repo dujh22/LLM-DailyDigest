@@ -77,6 +77,7 @@ toc = true
 8. **先学技能再压缩**：先在不惩罚长度时学会可靠技能，再以准确率护栏删减指令；从一开始惩罚词元更易牺牲能力。
    - [EfficientSkill：准确率护栏式技能压缩](../../updates/2026-11-17/#efficientskill) · 2026-11-17
 9. **反馈器独立审计**：更强评论器或可追溯门控都不保证更新有益；应以故障注入和隐藏留出集审计影响，并淘汰无效规则。
+   - [PandaProbe：验证式规则自修订](../../updates/2026-12-05/#pandaprobe) · 2026-12-05
    - [Notary门控回顾环：规则准入效用验证](../../updates/2026-11-25/#notary) · 2026-11-25
    - [CRITFAULT：评论器安全审计](../../updates/2026-11-17/#critfault) · 2026-11-17
 10. **脚手架整体演化**：冻结权重时，可协同演化提示、工具、记忆、技能和更新器；对递归自改写须限定深度与可修改范围。
@@ -95,7 +96,7 @@ toc = true
     - [SEPO：演化系统提示集成](../../updates/2026-11-26/#sepo) · 2026-11-26
 15. **证据闭环优化**：优先让优化器围绕错误证据完成评估、反思、改写与复验；评测预算有限时，这比堆叠专用搜索机制更省调用。
     - [ReAPO：ReAct式提示优化](../../updates/2026-11-30/#reapo-react) · 2026-11-30
-<!-- experience-seen: 2026-11-30/prompt-optimization 2026-11-30/reapo-react 2026-12-01/fantasyevo 2026-12-01/item-94 2026-12-01/tame 2026-12-02/tableloop 2026-12-03/dualbo 2026-12-04/race -->
+<!-- experience-seen: 2026-11-30/prompt-optimization 2026-11-30/reapo-react 2026-12-01/fantasyevo 2026-12-01/item-94 2026-12-01/tame 2026-12-02/tableloop 2026-12-03/dualbo 2026-12-04/race 2026-12-05/pandaprobe -->
 <!-- research-experience:end -->
 
 ## 相关工作

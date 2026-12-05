@@ -70,6 +70,8 @@ toc = true
    - [自递归软硬件脚手架驱动自主光学实验](../../updates/2026-11-06/#item-64) · 2026-11-06
    - [EvoSim：自进化多物理场建模系统](../../updates/2026-11-01/#evosim) · 2026-11-01
 2. **多层递归改进**：将策略、训练程序、记忆、验证器及物理本体分层演化；先以外部程序或单层高层动作模块低成本适应，跨回合复现且预测兼容后再扩大权重更新并分域巩固。
+   - [PAT：自举训练本地VLA](../../updates/2026-12-05/#pat-vla) · 2026-12-05
+   - [L2D：语言驱动机器人协同设计](../../updates/2026-12-05/#l2d) · 2026-12-05
    - [Agentic Geometric Perception：按样本搜索推理程序](../../updates/2026-12-05/#agentic-geometric-perception) · 2026-12-05
    - [Motubrain 2.0：世界动作模型与可编辑框架](../../updates/2026-12-04/#motubrain-2-0) · 2026-12-04
    - [单层VLA强化学习：局部更新驱动全局适应](../../updates/2026-12-03/#vla) · 2026-12-03
@@ -105,7 +107,8 @@ toc = true
    - [具身科学智能体：让实验设计具备可学习性](../../updates/2026-11-12/#item-157) · 2026-11-12
    - [自驱动实验室物理测试床：贝叶斯与智能体优化对比](../../updates/2026-11-12/#item-125) · 2026-11-12
    - [CUE：通过自主机器人交互弥合动力学鸿沟](../../updates/2026-11-06/#cue) · 2026-11-06
-4. **实验反馈质控**：真实实验须标准化执行、校准漂移并保留可独立复算的原始证据；否则噪声、违规执行或报告偏差会被固化为奖励。
+4. **实验反馈质控**：真实实验须将操作与结果状态稳定映射，标准化执行、校准漂移并保留可独立复算的原始证据；否则设备歧义、噪声或违规执行会被固化为奖励。
+   - [Physical Coding：物理接口复用旧设备](../../updates/2026-12-05/#physical-coding) · 2026-12-05
    - [Data to Valves：端侧自学习暖通控制](../../updates/2026-11-19/#data-to-valves) · 2026-11-19
    - [世界即测试套件：具身程序可信验证](../../updates/2026-11-18/#item-39) · 2026-11-18
    - [WindPilot：原始证据绑定式仿真验证](../../updates/2026-11-17/#windpilot) · 2026-11-17
@@ -151,7 +154,10 @@ toc = true
    - [LS-MBPO：潜空间子块滚动强化](../../updates/2026-11-23/#ls-mbpo) · 2026-11-23
    - [智能体机器人自学习中的模型、技能、反馈与课程控制研究](../../updates/2026-11-12/#item-202) · 2026-11-12
    - [四足机器人无监督环境设计与课程学习基准](../../updates/2026-10-30/#item-41) · 2026-10-30
-8. **风险约束持续学习**：持续学习要同时检查旧技能与OOD能力，按动力学风险限制可塑性；部署时依错误成本和校准置信度选择执行、追问或拒绝，并固化安全边界。
+8. **风险约束持续学习**：持续学习要同时检查旧技能与OOD能力，按动力学风险限制可塑性；在线强化须约束价值外推和策略偏移，并锚定已有成功行为。部署时依错误成本与置信度执行、追问或拒绝。
+   - [RRL-AC：正则残差动作块强化学习](../../updates/2026-12-05/#rrl-ac) · 2026-12-05
+   - [PONIX：方差感知专家路由](../../updates/2026-12-05/#ponix) · 2026-12-05
+   - [ARISE：成功锚定式残差强化](../../updates/2026-12-05/#arise) · 2026-12-05
    - [MACR：能力保持式世界模型适配](../../updates/2026-12-01/#macr) · 2026-12-01
    - [机器人智能体：受控脚手架递归改进](../../updates/2026-12-01/#item-232) · 2026-12-01
    - [预训练VLA持续学习：分布外遗忘诊断](../../updates/2026-11-25/#vla) · 2026-11-25
@@ -185,6 +191,7 @@ toc = true
     - [PyRUA-DataFarm：LLM 远程操作者驱动的真实场景机器人数据采集](../../updates/2026-11-06/#pyrua-datafarm-llm) · 2026-11-06
     - [CUE：通过自主机器人交互弥合动力学鸿沟](../../updates/2026-11-06/#cue) · 2026-11-06
 11. **分层异步实时控制**：把慢速语言推理与快速控制解耦，按动作步骤的预期边际收益分配高层计算；低层先验证显式可行域，并用蒸馏、并行化或量化满足时限，但安全保证仅覆盖已编码约束。
+    - [NavBrain-VLN：自演化协作式视觉导航](../../updates/2026-12-05/#navbrain-vln) · 2026-12-05
     - [SGE：动态分配测试时计算](../../updates/2026-12-03/#sge) · 2026-12-03
     - [小型VLM：自检式指点决策](../../updates/2026-12-01/#vlm) · 2026-12-01
     - [LEAP：Lean可验证机器人控制](../../updates/2026-12-01/#leap-lean) · 2026-12-01
@@ -200,6 +207,8 @@ toc = true
 12. **经验结构化复用**：把成败轨迹压缩成经证据审查、可检索的记忆或技能，并保留原始观测；环境变化时联动更新经验及依赖关系，用动作读出验执行，长状态分层压缩。
     - [USDCraft v2：物理类型化自改进建模](../../updates/2026-12-05/#usdcraft-v2) · 2026-12-05
     - [PuzzleMixEscape：探索推理行动解耦评测](../../updates/2026-12-05/#puzzlemixescape) · 2026-12-05
+    - [Pass-Critic：阶段语义评判与双记忆](../../updates/2026-12-05/#pass-critic) · 2026-12-05
+    - [ARISE-GS：回放验证式技能演化](../../updates/2026-12-05/#arise-gs) · 2026-12-05
     - [EmbodiEvo：关系感知的经验持续演化](../../updates/2026-12-04/#embodievo) · 2026-12-04
     - [GigaEvo-Robotics：失败轨迹炼成可复用技能](../../updates/2026-12-03/#gigaevo-robotics) · 2026-12-03
     - [T4CT：动作读出激活关联记忆](../../updates/2026-12-02/#t4ct) · 2026-12-02
@@ -227,6 +236,8 @@ toc = true
     - [Auto-Robotist：用可复用经验驱动机器人协同设计](../../updates/2026-11-08/#auto-robotist) · 2026-11-08
     - [HTCE：受同胚启发的跨场景导航经验规范化与复用](../../updates/2026-11-06/#htce) · 2026-11-06
 13. **世界模型服务决策**：世界模型不必完整生成未来；应将隐状态或短程想象对齐动作接口，用于候选重排与安全约束。适应可先用低维快状态，但须分别检查预测误差与控制回报。
+    - [ReKAP：残差反馈式在线适配](../../updates/2026-12-05/#rekap) · 2026-12-05
+    - [HandoffSelect：世界模型引导技能选择](../../updates/2026-12-05/#handoffselect) · 2026-12-05
     - [WAMderer：空间锚定世界动作生成](../../updates/2026-12-04/#wamderer) · 2026-12-04
     - [Motubrain 2.0：世界动作模型与可编辑框架](../../updates/2026-12-04/#motubrain-2-0) · 2026-12-04
     - [LeanWAM：稀疏深度路由想象](../../updates/2026-12-03/#leanwam) · 2026-12-03
@@ -240,7 +251,8 @@ toc = true
     - [BirdDreams：联合透视与 BEV 视频生成的驾驶世界模型](../../updates/2026-11-14/#birddreams-bev) · 2026-11-14
     - [DexForesight：以隐式空间预见增强灵巧操作策略](../../updates/2026-11-12/#dexforesight) · 2026-11-12
     - [Jev-AD：基于语言世界模型的安全自动驾驶](../../updates/2026-11-06/#jev-ad) · 2026-11-06
-14. **可执行仿真验真**：评估或生成仿真任务时，须验证内态、控制与结果的可执行因果闭环，并检查符号可解性和物理可执行性；再用主动干预检验误差是否改变候选排序。
+14. **可执行仿真验真**：评估或生成物理内容时，须以可测物理量为契约，验证内态、控制与结果的可执行因果闭环，并检查符号可解性；再用主动干预检验误差是否改变候选排序。
+    - [PhysVideo：物理自测式视频生成](../../updates/2026-12-05/#physvideo) · 2026-12-05
     - [RoboEscape：可验证机器人密室生成](../../updates/2026-12-03/#roboescape) · 2026-12-03
     - [DominoPlanner：可执行物理动力学规划](../../updates/2026-12-03/#dominoplanner) · 2026-12-03
     - [RIFT：交互世界重建评测](../../updates/2026-12-02/#rift) · 2026-12-02
@@ -252,7 +264,7 @@ toc = true
 15. **检索基线先行**：评估VLA学习或自进化前应先做近邻动作复用基线；高分可能来自演示检索，而非形成了可迁移的新策略。
     - [MXI-MemICL：自检索交互记忆](../../updates/2026-11-25/#mxi-memicl) · 2026-11-25
     - [VLA 有多少能力来自 kNN 检索？](../../updates/2026-11-12/#vla-knn) · 2026-11-12
-<!-- experience-seen: 2026-11-28/forge 2026-11-28/motubrain-2-0 2026-11-28/ruibench 2026-11-28/sft-jepa 2026-11-30/counterfactual-debugging 2026-11-30/memjev 2026-12-01/agentassemble 2026-12-01/argus 2026-12-01/enrealworld-4d 2026-12-01/eponax 2026-12-01/fantasyevo 2026-12-01/formalgen 2026-12-01/gated-rsi 2026-12-01/goalpost 2026-12-01/hardwarersi 2026-12-01/item-232 2026-12-01/leap-lean 2026-12-01/lightdecision-1 2026-12-01/lookout 2026-12-01/loom 2026-12-01/macr 2026-12-01/prep 2026-12-01/scigenesis 2026-12-01/supernav-1-5 2026-12-01/tensororbit 2026-12-01/vla 2026-12-01/vlm 2026-12-02/embodiedexploregym 2026-12-02/eva 2026-12-02/fast-plasticity 2026-12-02/heed 2026-12-02/item-60 2026-12-02/mundo 2026-12-02/rift 2026-12-02/se-jepa 2026-12-02/t4ct 2026-12-03/dominoplanner 2026-12-03/gigaevo-robotics 2026-12-03/leanwam 2026-12-03/mixture-of-policies 2026-12-03/roboescape 2026-12-03/sge 2026-12-03/vla 2026-12-04/embodievo 2026-12-04/embodiverse 2026-12-04/lightnav-0-5 2026-12-04/motubrain-2-0 2026-12-04/neso 2026-12-04/seed-scaling 2026-12-04/wamderer 2026-12-05/agentic-geometric-perception 2026-12-05/evipilot 2026-12-05/passive-vlms 2026-12-05/puzzlemixescape 2026-12-05/swm2 2026-12-05/usdcraft-v2 -->
+<!-- experience-seen: 2026-11-28/forge 2026-11-28/motubrain-2-0 2026-11-28/ruibench 2026-11-28/sft-jepa 2026-11-30/counterfactual-debugging 2026-11-30/memjev 2026-12-01/agentassemble 2026-12-01/argus 2026-12-01/enrealworld-4d 2026-12-01/eponax 2026-12-01/fantasyevo 2026-12-01/formalgen 2026-12-01/gated-rsi 2026-12-01/goalpost 2026-12-01/hardwarersi 2026-12-01/item-232 2026-12-01/leap-lean 2026-12-01/lightdecision-1 2026-12-01/lookout 2026-12-01/loom 2026-12-01/macr 2026-12-01/prep 2026-12-01/scigenesis 2026-12-01/supernav-1-5 2026-12-01/tensororbit 2026-12-01/vla 2026-12-01/vlm 2026-12-02/embodiedexploregym 2026-12-02/eva 2026-12-02/fast-plasticity 2026-12-02/heed 2026-12-02/item-60 2026-12-02/mundo 2026-12-02/rift 2026-12-02/se-jepa 2026-12-02/t4ct 2026-12-03/dominoplanner 2026-12-03/gigaevo-robotics 2026-12-03/leanwam 2026-12-03/mixture-of-policies 2026-12-03/roboescape 2026-12-03/sge 2026-12-03/vla 2026-12-04/embodievo 2026-12-04/embodiverse 2026-12-04/lightnav-0-5 2026-12-04/motubrain-2-0 2026-12-04/neso 2026-12-04/seed-scaling 2026-12-04/wamderer 2026-12-05/agentic-geometric-perception 2026-12-05/arise 2026-12-05/arise-gs 2026-12-05/evipilot 2026-12-05/handoffselect 2026-12-05/l2d 2026-12-05/navbrain-vln 2026-12-05/pass-critic 2026-12-05/passive-vlms 2026-12-05/pat-vla 2026-12-05/physical-coding 2026-12-05/physvideo 2026-12-05/ponix 2026-12-05/puzzlemixescape 2026-12-05/rekap 2026-12-05/rrl-ac 2026-12-05/swm2 2026-12-05/usdcraft-v2 -->
 <!-- research-experience:end -->
 
 ## 相关工作

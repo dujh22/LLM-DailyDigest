@@ -44,6 +44,9 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **混合长上下文架构**：长上下文宜用线性或循环状态管全局、局部注意力保精度；动态Top-k稀疏注意力在有限深度有结构性瓶颈。视觉记忆可独立扩展，循环状态需选择性写入并保护长寿命误差方向。
+   - [PickPack：稀疏注意力扩展百万上下文](../../updates/2026-12-05/#pickpack) · 2026-12-05
+   - [Hybrid-Recast：低成本混合架构改造](../../updates/2026-12-05/#hybrid-recast) · 2026-12-05
+   - [Ark：逐词元注意力核路由](../../updates/2026-12-05/#ark) · 2026-12-05
    - [PheromoneLM：岭回归高阶绑定记忆](../../updates/2026-12-03/#pheromonelm) · 2026-12-03
    - [混合语言模型：循环写键、注意力读值](../../updates/2026-12-03/#item-54) · 2026-12-03
    - [Sparse Transformer：稀疏注意力平均情形下界](../../updates/2026-12-02/#sparse-transformer) · 2026-12-02
@@ -131,7 +134,8 @@ toc = true
    - [LOWN：证书引导视觉路由加速扩散视觉语言模型](../../updates/2026-10-31/#lown) · 2026-10-31
    - [扩散智能发布350亿参数Agent模型Clover-35B-A3B](../../updates/2026-10-30/#350-agent-clover-35b-a3b) · 2026-10-30
    - [GUI-JEPA：基于候选条件潜变量的移动端 GUI 智能体快速动作策略](../../updates/2026-10-29/#gui-jepa-gui) · 2026-10-29
-4. **训练配方分步验证**：大规模训练应分阶段联动容量、数据难度、学习率与通信，并用小模型或早期检查点预测轨迹；后训练反馈须闭环，蒸馏监督须对齐学生实际访问状态。
+4. **训练配方分步验证**：大规模训练应分阶段联动容量、数据难度、学习率与通信，并用小模型或早期检查点预测轨迹；开放交互后训练用整段轨迹奖励，蒸馏监督须对齐学生可访问状态。
+   - [Proact-VL2：开放式主动交互强化学习](../../updates/2026-12-05/#proact-vl2) · 2026-12-05
    - [AnyFlow 2.0：分布轨迹回归蒸馏](../../updates/2026-12-05/#anyflow-2-0) · 2026-12-05
    - [DiffusionPOND：分布匹配式在线强化学习](../../updates/2026-12-04/#diffusionpond) · 2026-12-04
    - [Universal Scaling Law：全程训练轨迹预测](../../updates/2026-12-02/#universal-scaling-law) · 2026-12-02
@@ -215,6 +219,7 @@ toc = true
     - [面壁智能开源 MiniCPM-OCR 高效可信文档解析模型](../../updates/2026-10-30/#minicpm-ocr) · 2026-10-30
     - [文心 Unlimited OCR 2 开源：KV 缓存降低 96%](../../updates/2026-10-29/#unlimited-ocr-2-kv-96) · 2026-10-29
 12. **小模型靠任务化补偿**：边界明确的任务上，专用数据、非生成式评分、置信校准与弃权可让小模型接近大模型并降本；选项任务还须保证格式鲁棒性及克隆不变性。
+    - [Manina-4B-HD-1.0：单次前向移动界面定位](../../updates/2026-12-05/#manina-4b-hd-1-0) · 2026-12-05
     - [Osler：开放医疗决策模型](../../updates/2026-12-01/#osler) · 2026-12-01
     - [LightDecision-1：置换等变概率决策](../../updates/2026-12-01/#lightdecision-1) · 2026-12-01
     - [Clone-Invariant Choice Heads：消除选项拆分偏差](../../updates/2026-12-01/#clone-invariant-choice-heads) · 2026-12-01
@@ -234,8 +239,9 @@ toc = true
     - [OpenAI 发布 GPT-6.1 Terra：电脑操作能力比肩 Astra，成本降至十分之一](../../updates/2026-10-29/#openai-gpt-6-1-terra-astra) · 2026-10-29
     - [Liquid AI 发布 6 款 LFM3 端侧模型，2B 视觉模型追平 12B](../../updates/2026-10-29/#liquid-ai-6-lfm3-2b-12b) · 2026-10-29
     - [GUI-JEPA：基于候选条件潜变量的移动端 GUI 智能体快速动作策略](../../updates/2026-10-29/#gui-jepa-gui) · 2026-10-29
-13. **发布结论分级采信**：仅有厂商基准、限量开放或行为相似时，不应判定能力边界或权重继承；前者须以真实长任务的可验收成品、单位成本和长尾失败复测，后者须用权重度量。
+13. **发布结论分级采信**：仅有厂商基准或行为相似时，不应判定能力边界或权重继承；前者须复测真实任务、成本与长尾失败，推理结论还须开放可审查轨迹并标明未完成，后者须用权重度量。
     - [MiniMax M4：千沙箱真实任务实测](../../updates/2026-12-05/#minimax-m4) · 2026-12-05
+    - [Hy4：开放数学推理全栈](../../updates/2026-12-05/#hy4) · 2026-12-05
     - [Spanner：跨架构权重谱系度量](../../updates/2026-12-02/#spanner) · 2026-12-02
     - [Gemini 4 Neon：长流程智能体优化](../../updates/2026-11-26/#gemini-4-neon) · 2026-11-26
     - [前沿模型安全失控引发停发讨论](../../updates/2026-11-25/#item-29) · 2026-11-25
@@ -257,7 +263,8 @@ toc = true
     - [OpenAI GPT-6.2 Astra与Claude 5.5旗舰模型曝光](../../updates/2026-11-03/#openai-gpt-6-2-astra-claude-5-5) · 2026-11-03
     - [Google DeepMind 发布旗舰模型 Gemini 4 Carbon](../../updates/2026-10-30/#google-deepmind-gemini-4-carbon) · 2026-10-30
     - [Gemini 4 Carbon发布：强化长程编程、安全防御与成本效率](../../updates/2026-10-29/#gemini-4-carbon) · 2026-10-29
-14. **结构化复用模型先验**：新任务应优先复用成熟基座；轻量适配应按结构差异选择更新子空间、可门控模块或冻结骨干后重接计算图，避免能力冲突。
+14. **结构化复用模型先验**：新任务或新架构应优先复用成熟基座；轻量改造按结构差异选择权重迁移、更新子空间或冻结后重接计算图，并安排恢复训练，避免从头预训练与能力冲突。
+    - [Hybrid-Recast：低成本混合架构改造](../../updates/2026-12-05/#hybrid-recast) · 2026-12-05
     - [APT：冻结骨干的架构后训练](../../updates/2026-12-03/#apt) · 2026-12-03
     - [ARS-VLM：视觉对齐增强随机搜索](../../updates/2026-11-28/#ars-vlm) · 2026-11-28
     - [PMOPD：子空间保护式多教师蒸馏](../../updates/2026-11-25/#pmopd) · 2026-11-25
@@ -296,7 +303,7 @@ toc = true
     - [商汤开源循环架构模型 SenseNova Loop-9B-Preview](../../updates/2026-11-03/#sensenova-loop-9b-preview) · 2026-11-03
     - [LARC：统一多模态模型的连续空间潜在推理](../../updates/2026-11-03/#larc) · 2026-11-03
     - [Mistral发布万亿参数开放权重模型Large 4](../../updates/2026-10-31/#mistral-large-4) · 2026-10-31
-<!-- experience-seen: 2026-11-28/ars-vlm 2026-11-28/item-23 2026-11-28/motubrain-2-0 2026-11-28/pixelone 2026-11-28/stable-gated-deltanet-2 2026-11-28/yggdrasil 2026-11-29/801 2026-11-29/xing4-1-preview 2026-12-01/altum 2026-12-01/clone-invariant-choice-heads 2026-12-01/dynamic-duos 2026-12-01/fast-weights-recurrent-transformer-kv 2026-12-01/intern-med 2026-12-01/lightdecision-1 2026-12-01/mindmem 2026-12-01/olmicro 2026-12-01/osler 2026-12-01/step-5-token 2026-12-01/stepquant 2026-12-01/stiefel-tucker-memory 2026-12-01/youtu-vl-2-0 2026-12-02/direct-access-attention 2026-12-02/infix-v1 2026-12-02/looptitan 2026-12-02/met 2026-12-02/mundo 2026-12-02/sampler-drift 2026-12-02/semantic-forcing 2026-12-02/slai-t-rex-v2 2026-12-02/spanner 2026-12-02/sparse-transformer 2026-12-02/step-5-token 2026-12-02/tractus 2026-12-02/universal-scaling-law 2026-12-03/apt 2026-12-03/cudnn-linear-attention 2026-12-03/dla-kv 2026-12-03/ergo 2026-12-03/glm-5-4 2026-12-03/gmoe 2026-12-03/item-54 2026-12-03/leanwam 2026-12-03/lfm3 2026-12-03/life-vlr 2026-12-03/pheromonelm 2026-12-03/sage-interaction 2026-12-04/beers-vlm 2026-12-04/diffusionpond 2026-12-04/driveblox 2026-12-04/fwdit-dit 2026-12-04/lightnav-0-5 2026-12-04/minimax-m4 2026-12-04/motubrain-2-0 2026-12-04/seed-scaling 2026-12-04/wegen2 2026-12-05/anyflow-2-0 2026-12-05/minimax-m4 2026-12-05/recurloop-transformer 2026-12-05/swm2 -->
+<!-- experience-seen: 2026-11-28/ars-vlm 2026-11-28/item-23 2026-11-28/motubrain-2-0 2026-11-28/pixelone 2026-11-28/stable-gated-deltanet-2 2026-11-28/yggdrasil 2026-11-29/801 2026-11-29/xing4-1-preview 2026-12-01/altum 2026-12-01/clone-invariant-choice-heads 2026-12-01/dynamic-duos 2026-12-01/fast-weights-recurrent-transformer-kv 2026-12-01/intern-med 2026-12-01/lightdecision-1 2026-12-01/mindmem 2026-12-01/olmicro 2026-12-01/osler 2026-12-01/step-5-token 2026-12-01/stepquant 2026-12-01/stiefel-tucker-memory 2026-12-01/youtu-vl-2-0 2026-12-02/direct-access-attention 2026-12-02/infix-v1 2026-12-02/looptitan 2026-12-02/met 2026-12-02/mundo 2026-12-02/sampler-drift 2026-12-02/semantic-forcing 2026-12-02/slai-t-rex-v2 2026-12-02/spanner 2026-12-02/sparse-transformer 2026-12-02/step-5-token 2026-12-02/tractus 2026-12-02/universal-scaling-law 2026-12-03/apt 2026-12-03/cudnn-linear-attention 2026-12-03/dla-kv 2026-12-03/ergo 2026-12-03/glm-5-4 2026-12-03/gmoe 2026-12-03/item-54 2026-12-03/leanwam 2026-12-03/lfm3 2026-12-03/life-vlr 2026-12-03/pheromonelm 2026-12-03/sage-interaction 2026-12-04/beers-vlm 2026-12-04/diffusionpond 2026-12-04/driveblox 2026-12-04/fwdit-dit 2026-12-04/lightnav-0-5 2026-12-04/minimax-m4 2026-12-04/motubrain-2-0 2026-12-04/seed-scaling 2026-12-04/wegen2 2026-12-05/anyflow-2-0 2026-12-05/ark 2026-12-05/hy4 2026-12-05/hybrid-recast 2026-12-05/manina-4b-hd-1-0 2026-12-05/minimax-m4 2026-12-05/pickpack 2026-12-05/proact-vl2 2026-12-05/recurloop-transformer 2026-12-05/swm2 -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -86,7 +86,10 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
    - [DART：不确定性引导轨迹改写](../../updates/2026-11-26/#dart) · 2026-11-26
    - [TT-RSI：测试时递归自我改进](../../updates/2026-11-25/#tt-rsi) · 2026-11-25
    - [LCE：失败模式多样性诊断](../../updates/2026-11-25/#lce) · 2026-11-25
-4. **推理资源动态分配**：缓存、注意力及搜索宽深度应按不确定性、状态质量和纠错收益动态配置；限宽保留回溯可使深层搜索近线性扩展，高熵时刷新缓存，长文先压成先验地图再选择性重读。
+4. **推理资源动态分配**：缓存、注意力、搜索与验证应按不确定性、状态质量和纠错收益动态配置；验证优先考虑出错概率与下游影响，稀疏错误递归定位，冲突则学习约束并语义回跳。
+   - [SparseCheck：稀疏错误定位与修复](../../updates/2026-12-05/#sparsecheck) · 2026-12-05
+   - [SemCDCL：冲突驱动语义回跳](../../updates/2026-12-05/#semcdcl) · 2026-12-05
+   - [CAIR：反例感知影响路由](../../updates/2026-12-05/#cair) · 2026-12-05
    - [WLTS：限宽可回溯树搜索](../../updates/2026-12-03/#wlts) · 2026-12-03
    - [QC：段落质检与无快照回退](../../updates/2026-12-03/#item-69) · 2026-12-03
    - [Tractus：温控双模决策](../../updates/2026-12-02/#tractus) · 2026-12-02
@@ -124,6 +127,7 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
 8. **策略多样性维护**：对已会题目继续做离模探索并自蒸馏不同正确解，可将冗余正确奖励转成策略多样性，避免坍缩到单一路径。
    - [ROAM-GRPO：离模策略挖掘](../../updates/2026-11-20/#roam-grpo) · 2026-11-20
 9. **局部信用分配**：奖励应分别归因于规划可靠性与局部步骤，并细化到决策分叉、语义分块或模块；局部正确不等于计划可靠，无逐步标签时可按最终收益边际贡献恢复步骤价值。
+   - [RLVR：胜率提升不等于可靠推理](../../updates/2026-12-05/#rlvr) · 2026-12-05
    - [Duet-PRM：规划与步骤奖励解耦](../../updates/2026-12-03/#duet-prm) · 2026-12-03
    - [SPRM：合作博弈式过程奖励归因](../../updates/2026-12-01/#sprm) · 2026-12-01
    - [RECAST：分块信用驱动递归自改进](../../updates/2026-12-01/#recast) · 2026-12-01
@@ -146,7 +150,10 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
     - [EPRO：不完美预测下的鲁棒策略优化](../../updates/2026-11-25/#epro) · 2026-11-25
     - [ELGO：循环外推自教师强化学习](../../updates/2026-11-25/#elgo) · 2026-11-25
     - [PAIR-MED：策略奖励交替优化](../../updates/2026-11-21/#pair-med) · 2026-11-21
-11. **推理过程忠实性**：答案正确、思维链可读或口述置信度都不能证明过程忠实；应结合预测依赖、内部表征，并对可形式化中间状态作独立语义验证与可弃权检查。
+11. **推理过程忠实性**：答案正确、思维链可读或口述置信度都不能证明过程忠实；应结合预测依赖与内部表征，独立验证每步结论是否由所述理由推出，并审计多轮状态变化。
+    - [Tracepiler：程序语义化推理验证](../../updates/2026-12-05/#tracepiler) · 2026-12-05
+    - [RLVR：胜率提升不等于可靠推理](../../updates/2026-12-05/#rlvr) · 2026-12-05
+    - [CUMath：本科数学逐步推理评测](../../updates/2026-12-05/#cumath) · 2026-12-05
     - [zk-CoT：弱PRF隐藏思维链](../../updates/2026-12-03/#zk-cot-prf) · 2026-12-03
     - [ReGAP：时序证据依赖评测](../../updates/2026-12-02/#regap) · 2026-12-02
     - [Gemini 4 Carbon：阴影边界证明覆盖猜想](../../updates/2026-12-01/#gemini-4-carbon) · 2026-12-01
@@ -187,7 +194,7 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
     - [Online Learning for LLMs：激活保留免重放训练](../../updates/2026-12-01/#online-learning-for-llms) · 2026-12-01
     - [Gemini 4 Neon：低成本高分推理](../../updates/2026-11-25/#gemini-4-neon) · 2026-11-25
     - [Gemini 4 Hydrogen：半量Token高分推理](../../updates/2026-11-21/#gemini-4-hydrogen-token) · 2026-11-21
-<!-- experience-seen: 2026-11-28/ars-vlm 2026-11-28/forge 2026-11-28/item-28 2026-11-28/saepo 2026-11-28/sft-jepa 2026-11-28/solve-vision-with-code 2026-11-28/verilogic 2026-11-30/blade 2026-11-30/bregman-tilting 2026-11-30/item-31 2026-11-30/tt-rsi 2026-12-01/advantage-matching 2026-12-01/axiom-erh 2026-12-01/basersi 2026-12-01/beyond-reach-test 2026-12-01/beyond-sharpening 2026-12-01/forget-faster-think-shorter 2026-12-01/gemini-4-carbon 2026-12-01/item-136 2026-12-01/online-learning-for-llms 2026-12-01/opsd 2026-12-01/opsd-2 2026-12-01/pgm 2026-12-01/pic 2026-12-01/recast 2026-12-01/rfpo 2026-12-01/sampler-replay 2026-12-01/sparserepairer-kv 2026-12-01/sprm 2026-12-01/tra 2026-12-02/epiarb 2026-12-02/item-45 2026-12-02/item-64 2026-12-02/logical-equivariance 2026-12-02/regap 2026-12-02/remvp 2026-12-02/steepest-paths-first-fisher 2026-12-02/tractus 2026-12-03/apt 2026-12-03/budget-forcing 2026-12-03/duet-prm 2026-12-03/e2sg 2026-12-03/item-69 2026-12-03/item-81 2026-12-03/life-vlr 2026-12-03/llm-grcr 2026-12-03/olmo-3 2026-12-03/opse 2026-12-03/pac 2026-12-03/rld 2026-12-03/sc2se 2026-12-03/seder 2026-12-03/sedo 2026-12-03/ssa 2026-12-03/wlts 2026-12-03/zk-cot-prf 2026-12-04/grokking 2026-12-04/math-perturb-rlvr 2026-12-04/quartet4d 2026-12-04/spatialdarwin 2026-12-05/passive-vlms -->
+<!-- experience-seen: 2026-11-28/ars-vlm 2026-11-28/forge 2026-11-28/item-28 2026-11-28/saepo 2026-11-28/sft-jepa 2026-11-28/solve-vision-with-code 2026-11-28/verilogic 2026-11-30/blade 2026-11-30/bregman-tilting 2026-11-30/item-31 2026-11-30/tt-rsi 2026-12-01/advantage-matching 2026-12-01/axiom-erh 2026-12-01/basersi 2026-12-01/beyond-reach-test 2026-12-01/beyond-sharpening 2026-12-01/forget-faster-think-shorter 2026-12-01/gemini-4-carbon 2026-12-01/item-136 2026-12-01/online-learning-for-llms 2026-12-01/opsd 2026-12-01/opsd-2 2026-12-01/pgm 2026-12-01/pic 2026-12-01/recast 2026-12-01/rfpo 2026-12-01/sampler-replay 2026-12-01/sparserepairer-kv 2026-12-01/sprm 2026-12-01/tra 2026-12-02/epiarb 2026-12-02/item-45 2026-12-02/item-64 2026-12-02/logical-equivariance 2026-12-02/regap 2026-12-02/remvp 2026-12-02/steepest-paths-first-fisher 2026-12-02/tractus 2026-12-03/apt 2026-12-03/budget-forcing 2026-12-03/duet-prm 2026-12-03/e2sg 2026-12-03/item-69 2026-12-03/item-81 2026-12-03/life-vlr 2026-12-03/llm-grcr 2026-12-03/olmo-3 2026-12-03/opse 2026-12-03/pac 2026-12-03/rld 2026-12-03/sc2se 2026-12-03/seder 2026-12-03/sedo 2026-12-03/ssa 2026-12-03/wlts 2026-12-03/zk-cot-prf 2026-12-04/grokking 2026-12-04/math-perturb-rlvr 2026-12-04/quartet4d 2026-12-04/spatialdarwin 2026-12-05/cair 2026-12-05/cumath 2026-12-05/passive-vlms 2026-12-05/rlvr 2026-12-05/semcdcl 2026-12-05/sparsecheck 2026-12-05/tracepiler -->
 <!-- research-experience:end -->
 
 ## 相关工作

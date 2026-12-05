@@ -44,6 +44,7 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **双路径自进化**：部署后先改进记忆、评论器与操作脚手架以快速纠错，缺失能力再更新策略、世界模型或训练程序；经验内化须经不退化门控，并将不可观测危险设为不可破坏约束。
+   - [PAT：自举训练本地VLA](../../updates/2026-12-05/#pat-vla) · 2026-12-05
    - [Motubrain 2.0：世界动作模型与可编辑框架](../../updates/2026-12-04/#motubrain-2-0) · 2026-12-04
    - [单层VLA强化学习：局部更新驱动全局适应](../../updates/2026-12-03/#vla) · 2026-12-03
    - [Zetta-RSR：接口引导式真实仿真闭环](../../updates/2026-12-01/#zetta-rsr) · 2026-12-01
@@ -73,6 +74,7 @@ toc = true
    - [PhysicalRSI 1.0通过具身递归自我改进登顶RoboDojo](../../updates/2026-11-01/#physicalrsi-1-0-robodojo) · 2026-11-01
    - [智元 Genie Master 在便利店跑通具身递归自我改进](../../updates/2026-10-29/#genie-master) · 2026-10-29
 2. **潜在未来建模**：规划用视觉或稠密4D几何，控制对齐动作分块，鲁棒表征用未来结构；视觉词元边界锚定、稀疏更新。测试时更新须快慢分治并覆盖反事实候选与长时域，以控制回报门控。
+   - [ReKAP：残差反馈式在线适配](../../updates/2026-12-05/#rekap) · 2026-12-05
    - [WAMderer：空间锚定世界动作生成](../../updates/2026-12-04/#wamderer) · 2026-12-04
    - [MeTAPlan：反事实监督元适应](../../updates/2026-12-04/#metaplan) · 2026-12-04
    - [LeanWAM：稀疏深度路由想象](../../updates/2026-12-03/#leanwam) · 2026-12-03
@@ -86,7 +88,8 @@ toc = true
    - [HiFOR：动作引导世界锚定与分层前瞻的视觉-语言-动作模型](../../updates/2026-11-03/#hifor) · 2026-11-03
    - [PDRVLA：融合物理动力学表征的视觉-语言-动作模型](../../updates/2026-10-29/#pdrvla) · 2026-10-29
    - [视觉语言智能体在自身潜在世界中学习：Dwell框架](../../updates/2026-10-29/#dwell) · 2026-10-29
-3. **反事实经验回溯**：处理失败应以配对执行或反事实续跑定位最早且真正影响结果的关键点；修正须在策略自身分布验证，再沉淀为可组合技能，避免按表面差异归因。
+3. **反事实经验回溯**：失败诊断应先分离可观察事实、原因与认知推断，再用配对执行或反事实续跑定位最早且影响结果的关键点；修正须在策略自身分布验证并沉淀为技能。
+   - [四阶段证据化轨迹诊断](../../updates/2026-12-05/#item-40) · 2026-12-05
    - [GigaEvo-Robotics：失败轨迹炼成可复用技能](../../updates/2026-12-03/#gigaevo-robotics) · 2026-12-03
    - [Counterfactual Debugging：因果定位迁移失效](../../updates/2026-11-30/#counterfactual-debugging) · 2026-11-30
    - [Mind2Act World：心智动作组合诊断](../../updates/2026-11-21/#mind2act-world) · 2026-11-21
@@ -110,6 +113,7 @@ toc = true
    - [优必选发布Thinker-Sim具身智能仿真平台](../../updates/2026-11-03/#thinker-sim) · 2026-11-03
    - [Gym-Anything：用编程智能体规模化构建机器人仿真](../../updates/2026-10-30/#gym-anything) · 2026-10-30
 5. **主动孪生校准**：sim-to-real应以高信息量交互和实机失败持续反校动力学、策略及形态设计；复杂接触可用少量成功轨迹自举，优于固定随机化或单向搜索。
+   - [L2D：语言驱动机器人协同设计](../../updates/2026-12-05/#l2d) · 2026-12-05
    - [RoboPSer：现实引导的模型策略精炼](../../updates/2026-12-01/#robopser) · 2026-12-01
    - [HardwareRSI：机器人硬件递归改进](../../updates/2026-12-01/#hardwarersi) · 2026-12-01
    - [RoboBuilder：实机视频闭环机器人共设计](../../updates/2026-11-19/#robobuilder) · 2026-11-19
@@ -136,6 +140,7 @@ toc = true
    - [经验共享与策略复用干扰](../../updates/2026-12-01/#item-133) · 2026-12-01
    - [清华联合无问芯穹、智元提出机器人群体经验学习范式 CEL](../../updates/2026-10-30/#cel) · 2026-10-30
 10. **结构化经验复用**：经验应核验事实，并按用途与时间尺度选择性更新；环境变化时须联合演化经验内容与依赖关系。技能存为可组合程序或语义动作块，读取须面向动作。
+    - [Pass-Critic：阶段语义评判与双记忆](../../updates/2026-12-05/#pass-critic) · 2026-12-05
     - [EmbodiEvo：关系感知的经验持续演化](../../updates/2026-12-04/#embodievo) · 2026-12-04
     - [PRISM：递归隐式流记忆](../../updates/2026-12-03/#prism) · 2026-12-03
     - [T4CT：动作读出激活关联记忆](../../updates/2026-12-02/#t4ct) · 2026-12-02
@@ -187,7 +192,10 @@ toc = true
 13. **离线代理筛选**：可用感觉—运动几何一致性或局部动作一致性预筛表征与检索器，降低训练成本，但仍须用真实成功率校准。
     - [VLA 有多少能力来自 kNN 检索？](../../updates/2026-11-12/#vla-knn) · 2026-11-12
     - [感觉运动对齐：具身策略成功的低成本代理指标](../../updates/2026-10-30/#item-18) · 2026-10-30
-14. **异步按需路由**：高层推理、低层控制与互补策略应异步可拆卸；按任务能力边界路由通专或自改进路径，并按动作步骤的预期边际收益追加计算，避免全程扩算与错误交接。
+14. **异步按需路由**：高层推理、低层控制与互补策略应异步可拆卸；按能力边界路由通专或自改进路径，以预演后继状态检查交接，仅在高不确定步骤追加复核与计算。
+    - [PONIX：方差感知专家路由](../../updates/2026-12-05/#ponix) · 2026-12-05
+    - [NavBrain-VLN：自演化协作式视觉导航](../../updates/2026-12-05/#navbrain-vln) · 2026-12-05
+    - [HandoffSelect：世界模型引导技能选择](../../updates/2026-12-05/#handoffselect) · 2026-12-05
     - [SGE：动态分配测试时计算](../../updates/2026-12-03/#sge) · 2026-12-03
     - [Mixture of Policies：通专策略与自改进路由](../../updates/2026-12-03/#mixture-of-policies) · 2026-12-03
     - [具亮计划：Agent协同具身开发](../../updates/2026-12-01/#agent) · 2026-12-01
@@ -200,6 +208,8 @@ toc = true
     - [REA：异步脑-小脑控制的路由式具身智能体运行时](../../updates/2026-11-03/#rea) · 2026-11-03
     - [OSWAM：单步动作生成的世界动作模型](../../updates/2026-11-03/#oswam) · 2026-11-03
 15. **策略强化协同**：后训练不应均匀扩数据；应按失败条件与任务进度定位瓶颈，优先合成稀缺场景及连接困难状态到进展路径的可恢复行为，再以价值与动作约束稳健更新。
+    - [RRL-AC：正则残差动作块强化学习](../../updates/2026-12-05/#rrl-ac) · 2026-12-05
+    - [ARISE：成功锚定式残差强化](../../updates/2026-12-05/#arise) · 2026-12-05
     - [WISER-RL：单演示昼夜策略改进](../../updates/2026-12-01/#wiser-rl) · 2026-12-01
     - [失败驱动数据飞轮：失败图引导数据合成](../../updates/2026-11-26/#item-83) · 2026-11-26
     - [Exploratory Midtraining：连接式行为覆盖](../../updates/2026-11-26/#exploratory-midtraining) · 2026-11-26
@@ -207,7 +217,7 @@ toc = true
     - [OVOGO：离线价值引导生成优化](../../updates/2026-11-25/#ovogo) · 2026-11-25
     - [JKO-GRPO：Wasserstein近端更新](../../updates/2026-11-25/#jko-grpo-wasserstein) · 2026-11-25
     - [强化学习扩展通用机器人策略的多任务改进能力](../../updates/2026-11-06/#item-25) · 2026-11-06
-<!-- experience-seen: 2026-11-28/boundary-aware-policy-learning 2026-11-28/motubrain-2-0 2026-11-28/ruibench 2026-11-28/sft-jepa 2026-11-30/counterfactual-debugging 2026-11-30/memjev 2026-12-01/agent 2026-12-01/argus 2026-12-01/gated-rsi 2026-12-01/hardwarersi 2026-12-01/item-1 2026-12-01/item-125 2026-12-01/item-133 2026-12-01/item-217 2026-12-01/item-232 2026-12-01/lblp 2026-12-01/macr 2026-12-01/prep 2026-12-01/recurnav 2026-12-01/reflexmem 2026-12-01/robopser 2026-12-01/scigenesis 2026-12-01/string 2026-12-01/supernav-1-5 2026-12-01/tensororbit 2026-12-01/venture 2026-12-01/vla 2026-12-01/vlm 2026-12-01/wiser-rl 2026-12-01/x-box 2026-12-01/zetta-rsr 2026-12-02/eva 2026-12-02/fast-plasticity 2026-12-02/heed 2026-12-02/mundo 2026-12-02/t4ct 2026-12-03/gigaevo-robotics 2026-12-03/leanwam 2026-12-03/mixture-of-policies 2026-12-03/prism 2026-12-03/roboescape 2026-12-03/robouniverse-10k 2026-12-03/sge 2026-12-03/vla 2026-12-04/embodievo 2026-12-04/embodiverse 2026-12-04/lightnav-0-5 2026-12-04/metaplan 2026-12-04/motubrain-2-0 2026-12-04/neso 2026-12-04/wamderer 2026-12-05/evipilot 2026-12-05/usdcraft-v2 -->
+<!-- experience-seen: 2026-11-28/boundary-aware-policy-learning 2026-11-28/motubrain-2-0 2026-11-28/ruibench 2026-11-28/sft-jepa 2026-11-30/counterfactual-debugging 2026-11-30/memjev 2026-12-01/agent 2026-12-01/argus 2026-12-01/gated-rsi 2026-12-01/hardwarersi 2026-12-01/item-1 2026-12-01/item-125 2026-12-01/item-133 2026-12-01/item-217 2026-12-01/item-232 2026-12-01/lblp 2026-12-01/macr 2026-12-01/prep 2026-12-01/recurnav 2026-12-01/reflexmem 2026-12-01/robopser 2026-12-01/scigenesis 2026-12-01/string 2026-12-01/supernav-1-5 2026-12-01/tensororbit 2026-12-01/venture 2026-12-01/vla 2026-12-01/vlm 2026-12-01/wiser-rl 2026-12-01/x-box 2026-12-01/zetta-rsr 2026-12-02/eva 2026-12-02/fast-plasticity 2026-12-02/heed 2026-12-02/mundo 2026-12-02/t4ct 2026-12-03/gigaevo-robotics 2026-12-03/leanwam 2026-12-03/mixture-of-policies 2026-12-03/prism 2026-12-03/roboescape 2026-12-03/robouniverse-10k 2026-12-03/sge 2026-12-03/vla 2026-12-04/embodievo 2026-12-04/embodiverse 2026-12-04/lightnav-0-5 2026-12-04/metaplan 2026-12-04/motubrain-2-0 2026-12-04/neso 2026-12-04/wamderer 2026-12-05/arise 2026-12-05/evipilot 2026-12-05/handoffselect 2026-12-05/item-40 2026-12-05/l2d 2026-12-05/navbrain-vln 2026-12-05/pass-critic 2026-12-05/pat-vla 2026-12-05/ponix 2026-12-05/rekap 2026-12-05/rrl-ac 2026-12-05/usdcraft-v2 -->
 <!-- research-experience:end -->
 
 ## 相关工作

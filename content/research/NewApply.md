@@ -84,6 +84,7 @@ toc = true
    - [Pandora：模拟心理治疗来访者的个性化表达](../../updates/2026-11-05/#pandora) · 2026-11-05
    - [StreamVibe：面向意图演变的主动式视频智能体](../../updates/2026-10-29/#streamvibe) · 2026-10-29
 6. **反馈闭环归因**：反馈进入改进前应先做因果归因、量规化或可执行验证；改进策略还需随剩余错误与回归风险更新，避免反复放大同类偏差。
+   - [CareHarness：生物心理社会推理脚手架](../../updates/2026-12-05/#careharness) · 2026-12-05
    - [SLAI T-Rex-V2：求解器闭环式运筹后训练](../../updates/2026-12-02/#slai-t-rex-v2) · 2026-12-02
    - [MiniMax内部评估：多智能体逆向重构](../../updates/2026-11-30/#minimax) · 2026-11-30
    - [Fin-RSI：统一金融技能与自改进](../../updates/2026-11-25/#fin-rsi) · 2026-11-25
@@ -101,6 +102,9 @@ toc = true
 7. **主动观察**：长视频任务应先规划观察位置并补取关键证据，再生成或行动；均匀处理全部输入常浪费算力并遗漏重点。
    - [Reviso：面向视频字幕生成的优先级引导主动观察](../../updates/2026-11-04/#reviso) · 2026-11-04
 8. **可审计任务闭环**：高风险智能体应以可执行约束、局部证据、动态验证和权限控制限定搜索，并保留溯源；风险评测须分离模型失误、护栏与恢复能力，优先保证操作可撤销。
+   - [豆包工作AI同事：组织身份式团队协作](../../updates/2026-12-05/#item-20) · 2026-12-05
+   - [DoctorGym：自主诊断与医嘱验证](../../updates/2026-12-05/#doctorgym) · 2026-12-05
+   - [CareHarness：生物心理社会推理脚手架](../../updates/2026-12-05/#careharness) · 2026-12-05
    - [PARSEC：探测协调式安全空管框架](../../updates/2026-12-03/#parsec) · 2026-12-03
    - [OpenShell：可定制权限的智能体安全运行时](../../updates/2026-12-02/#openshell) · 2026-12-02
    - [数据库智能体错误损失分层评测](../../updates/2026-11-28/#item-13) · 2026-11-28
@@ -131,6 +135,7 @@ toc = true
    - [OpenAI 用 Cyber 模型自动挖掘并修补 948 个 Linux 内核提权漏洞](../../updates/2026-11-05/#openai-cyber-948-linux) · 2026-11-05
    - [EpiCoach：面向个体生理建模的智能体贝叶斯实验设计](../../updates/2026-10-30/#epicoach) · 2026-10-30
 9. **人机与组织校准**：部署不能只看使用率或自动化占比；还应校准信任与认知负荷，重构流程和激励，并让领域使用者保有设计、审校和接管权。
+   - [Claude Code：本地配置起草与子智能体干预](../../updates/2026-12-05/#claude-code) · 2026-12-05
    - [Anthropic企业调研：组织流程制约AI价值](../../updates/2026-11-26/#anthropic-ai) · 2026-11-26
    - [教师主导的课堂AI定制](../../updates/2026-11-17/#item-67) · 2026-11-17
    - [结果重于学习？学生使用 AI 编程助手编写单元测试的证据](../../updates/2026-11-13/#item-40) · 2026-11-13
@@ -169,13 +174,14 @@ toc = true
     - [dots：云电脑后台执行](../../updates/2026-11-20/#dots) · 2026-11-20
     - [Gemini 任务：跨应用任务执行](../../updates/2026-11-18/#gemini) · 2026-11-18
     - [Personal Agent 的北极星指标：从活跃度转向事务托管](../../updates/2026-11-13/#personal-agent) · 2026-11-13
-15. **基准产出分离**：高基准分不能替代真实流程产出；上线前还应测试状态、动作与目标变化下的长程完成、可监控性和实际结果。
+15. **基准产出分离**：高基准分不能替代真实流程产出；上线前应在不预置完整证据的可执行环境中，测试取证、长程完成、可监控性与动作实际生效。
+    - [DoctorGym：自主诊断与医嘱验证](../../updates/2026-12-05/#doctorgym) · 2026-12-05
     - [EponaX：轨迹闭环式世界动作建模](../../updates/2026-12-01/#eponax) · 2026-12-01
     - [AgriManager：农业策略模式迁移评测](../../updates/2026-11-24/#agrimanager) · 2026-11-24
     - [Grok Bot：约束验证驱动开发](../../updates/2026-11-23/#grok-bot) · 2026-11-23
     - [编程基准高分不等于实际产出](../../updates/2026-11-19/#item-49) · 2026-11-19
     - [GPT-6.2 Astra：基准满分却实务失灵](../../updates/2026-11-18/#gpt-6-2-astra) · 2026-11-18
-<!-- experience-seen: 2026-11-26/acap 2026-11-26/agnes-harness 2026-11-26/anthropic-ai 2026-11-26/antom 2026-11-26/dots 2026-11-26/lingsante-medguard 2026-11-26/partagent 2026-11-26/pax 2026-11-26/powerfix 2026-11-27/pixelmatte 2026-11-27/vibevideoagent 2026-11-28/item-13 2026-11-30/minimax 2026-12-01/agent 2026-12-01/eponax 2026-12-02/data-isolated-agent-harness 2026-12-02/livecue 2026-12-02/muse-charm 2026-12-02/openshell 2026-12-02/slai-t-rex-v2 2026-12-03/decidesql-2 2026-12-03/dots 2026-12-03/parsec 2026-12-03/sage-interaction -->
+<!-- experience-seen: 2026-11-28/item-13 2026-11-30/minimax 2026-12-01/agent 2026-12-01/eponax 2026-12-02/data-isolated-agent-harness 2026-12-02/livecue 2026-12-02/muse-charm 2026-12-02/openshell 2026-12-02/slai-t-rex-v2 2026-12-03/decidesql-2 2026-12-03/dots 2026-12-03/parsec 2026-12-03/sage-interaction 2026-12-05/careharness 2026-12-05/claude-code 2026-12-05/doctorgym 2026-12-05/item-20 -->
 <!-- research-experience:end -->
 
 ## 相关工作

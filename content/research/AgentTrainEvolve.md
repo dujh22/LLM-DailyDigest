@@ -43,10 +43,12 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **可验证环境闭环**：扩展训练任务前，先保证环境可执行，并用反事实实例、行为探针或执行证据验证语义与判分抗捷径性，自动修复缺陷；否则规模只会放大奖励巧合与噪声。
+1. **可验证环境闭环**：扩展任务前，先保证环境可执行，并以反事实探针、执行证据和提交后状态验证语义与判分；发现捷径应修复奖励或加反作弊，状态型任务还需运行时安全边界。
+   - [TMin：自适应任务池高效后训练](../../updates/2026-12-05/#tmin) · 2026-12-05
    - [Harbor：门禁探针式环境合成](../../updates/2026-12-05/#harbor) · 2026-12-05
    - [GPL：反事实屏幕状态策略学习](../../updates/2026-12-05/#gpl) · 2026-12-05
    - [EviPilot：证据支撑式具身后训练](../../updates/2026-12-05/#evipilot) · 2026-12-05
+   - [EnterpriseSim：并发事务可靠性评测](../../updates/2026-12-05/#enterprisesim) · 2026-12-05
    - [ProgramGen：双向编程环境构造](../../updates/2026-12-04/#programgen) · 2026-12-04
    - [WebRelay：先规划后措辞的可验证任务合成](../../updates/2026-12-03/#webrelay) · 2026-12-03
    - [VideoRSI：程序级四维验证自改进](../../updates/2026-12-03/#videorsi) · 2026-12-03
@@ -118,7 +120,8 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
    - [SWE-Trail：历史引导的编码智能体轨迹收集](../../updates/2026-11-04/#swe-trail) · 2026-11-04
    - [GUI 智能体的高效自适应训练：学习位置与 rollout 范围联合优化](../../updates/2026-10-30/#gui-rollout) · 2026-10-30
    - [ConCal：通过续程共享校准长程智能体动作价值](../../updates/2026-10-29/#concal) · 2026-10-29
-5. **长程信用细化**：终局奖励应借执行反馈、可信里程碑或情境匹配的历史决策对比下沉到关键动作，分开归因进展与合规；历史标签不可直接复用，有偏过程奖励仅宜小预算并保留无偏结果反馈。
+5. **长程信用细化**：终局奖励应借执行反馈、可信里程碑或情境匹配的历史决策对比下沉到关键动作，分开归因跨步规划、步内执行与合规；有偏过程奖励仅宜小预算并保留无偏结果反馈。
+   - [SPACE：任务进度与动作对齐](../../updates/2026-12-05/#space) · 2026-12-05
    - [AgentEvolver：提问导航归因式自进化](../../updates/2026-12-05/#agentevolver) · 2026-12-05
    - [CRISP：历史决策对比信用分配](../../updates/2026-12-04/#crisp) · 2026-12-04
    - [KuaFu-Credit：奖惩解耦逐轮信用分配](../../updates/2026-12-03/#kuafu-credit) · 2026-12-03
@@ -159,6 +162,7 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
    - [WorkRover：递归环境演化扩展长程协同智能体训练](../../updates/2026-10-30/#workrover) · 2026-10-30
    - [ConCal：通过续程共享校准长程智能体动作价值](../../updates/2026-10-29/#concal) · 2026-10-29
 6. **训练要素共演**：开放式任务中，观测、数据、奖励与脚手架应随策略能力共演；分解目标发现与奖励实现，并门控失活信号，避免固定结构耗尽优化空间。
+   - [PAT：自举训练本地VLA](../../updates/2026-12-05/#pat-vla) · 2026-12-05
    - [AgentEvolver：提问导航归因式自进化](../../updates/2026-12-05/#agentevolver) · 2026-12-05
    - [一步记忆：提升自博弈容错](../../updates/2026-12-02/#item-64) · 2026-12-02
    - [TeachRSI²：师导双环视觉关系学习](../../updates/2026-12-01/#teachrsi) · 2026-12-01
@@ -175,7 +179,9 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
    - [ORSD：动态过程准则驱动的特权词元级信用分配](../../updates/2026-11-06/#orsd) · 2026-11-06
    - [Self-Evolving Rubrics：自进化准则驱动强化学习](../../updates/2026-11-02/#self-evolving-rubrics) · 2026-11-02
    - [RACE：策略与评分准则的奖励自适应协同演化](../../updates/2026-10-30/#race) · 2026-10-30
-7. **分工通信共演**：多智能体训练可用共享结果与时限让分工、通信和评审自主涌现；零数据对抗可让异构角色联赛共演，但须联合对手覆盖、外部鲁棒性与内部排名，防止合谋。
+7. **分工通信共演**：高约束任务宜用角色、预算准入与不确定点复核约束分工，以共享结果和时限共演通信评审；对抗训练须联合对手覆盖、外部鲁棒性与内部排名，防止合谋。
+   - [NavBrain-VLN：自演化协作式视觉导航](../../updates/2026-12-05/#navbrain-vln) · 2026-12-05
+   - [AutoCon：多智能体临床后训练](../../updates/2026-12-05/#autocon) · 2026-12-05
    - [Alpha-Kitten：联赛自博弈破解隐信息牌局](../../updates/2026-12-02/#alpha-kitten) · 2026-12-02
    - [PROVE：证据驱动的协议强化](../../updates/2026-11-26/#prove) · 2026-11-26
    - [多玩家社交游戏：可验证社会智能训练](../../updates/2026-11-25/#item-63) · 2026-11-25
@@ -196,7 +202,8 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
    - [Harness-S：从同源脚手架学习实现可泛化智能体训练](../../updates/2026-11-06/#harness-s) · 2026-11-06
    - [多轮强化学习究竟提升了 LLM 智能体的什么能力？](../../updates/2026-11-05/#llm-3) · 2026-11-05
    - [ReTerm：让Code Agent从失败恢复中递归自我改进](../../updates/2026-11-04/#reterm-code-agent) · 2026-11-04
-9. **会话预算混合**：长程或跨域策略要混合交互预算、渐进式rollout范围与无重置连续会话，并按领域和掌握度配额样本；只在重置单题上训练会忽略经验复用与干扰控制。
+9. **会话预算混合**：长程策略要混合交互预算、渐进式rollout、无重置会话及上下文缺失；缺失增强须过滤失去监督依据的动作，并按领域和掌握度配额采样。
+   - [VeilGRPO：观测掩码与响应过滤](../../updates/2026-12-05/#veilgrpo) · 2026-12-05
    - [No Reset：无重置序列强化学习](../../updates/2026-12-01/#no-reset) · 2026-12-01
    - [Maco-RL：配额调度与三缓冲采样](../../updates/2026-11-26/#maco-rl) · 2026-11-26
    - [多轮强化学习究竟提升了 LLM 智能体的什么能力？](../../updates/2026-11-05/#llm-3) · 2026-11-05
@@ -237,7 +244,10 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
     - [HarnessSQL：面向真实数据库的长程交互 SQL Agent 训练框架](../../updates/2026-11-04/#harnesssql-sql-agent) · 2026-11-04
     - [Trajectory2Gym：面向工具智能体的决策接地交互合成](../../updates/2026-11-03/#trajectory2gym) · 2026-11-03
     - [WorkFactory：将职业意图转化为可执行任务以规模化训练智能体](../../updates/2026-10-29/#workfactory) · 2026-10-29
-12. **递归更新审计**：每轮更新前后应以隔离考试审计迁移、骤降、表征多样性、验证器盲区及训练—执行错位；递归自训练还需概率加权与基座锚定，成功样本保留本身不足以防退化，异常时回滚或收缩更新。
+12. **递归更新审计**：每轮更新前后应以隔离考试和轨迹审计检查迁移骤降、证据—动作—状态一致性、验证器盲区及训练—执行错位；离策略校正须匹配序列级权重，异常时回滚或锚定基座。
+    - [SeqSC：序列级分数中心化](../../updates/2026-12-05/#seqsc) · 2026-12-05
+    - [RLVR：胜率提升不等于可靠推理](../../updates/2026-12-05/#rlvr) · 2026-12-05
+    - [AUTOEMBED：编码智能体训练嵌入](../../updates/2026-12-05/#autoembed) · 2026-12-05
     - [CogArch：候选答案选择式自我改进](../../updates/2026-12-03/#cogarch) · 2026-12-03
     - [Sampler Replay：采样器状态重放](../../updates/2026-12-01/#sampler-replay) · 2026-12-01
     - [RFPO：无比率稳健策略优化](../../updates/2026-12-01/#rfpo) · 2026-12-01
@@ -290,7 +300,7 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
     - [NorthCUA：以规模化经验加速计算机操作智能体](../../updates/2026-11-04/#northcua) · 2026-11-04
     - [CUA-Master：开放世界双循环递归改进计算机使用智能体](../../updates/2026-11-04/#cua-master) · 2026-11-04
     - [百度搜索通过在线反馈闭环实现递归自我进化](../../updates/2026-11-01/#item-1) · 2026-11-01
-<!-- experience-seen: 2026-11-28/autorl 2026-11-28/dfpo 2026-11-28/gremlin 2026-11-28/ooas 2026-11-30/item-31 2026-11-30/oear 2026-11-30/repair-witnesses 2026-11-30/sre 2026-12-01/agenticrl-bench 2026-12-01/asft 2026-12-01/atpo 2026-12-01/behaviorpilot 2026-12-01/cot-factory 2026-12-01/envopt 2026-12-01/epga 2026-12-01/fact 2026-12-01/frontiersd 2026-12-01/g-skill 2026-12-01/h-search 2026-12-01/item-175 2026-12-01/item-214 2026-12-01/item-72 2026-12-01/lookaheadopd 2026-12-01/memrsi 2026-12-01/mira 2026-12-01/no-reset 2026-12-01/origent 2026-12-01/procap 2026-12-01/rfpo 2026-12-01/sampler-replay 2026-12-01/seed-evolve-x 2026-12-01/signed-rl-environments 2026-12-01/sleep-time-training 2026-12-01/stateforge 2026-12-01/suffice 2026-12-01/teachrsi 2026-12-01/tensororbit 2026-12-01/venture 2026-12-02/alpha-kitten 2026-12-02/item-64 2026-12-02/slai-t-rex-v2 2026-12-02/tap 2026-12-03/adaopd 2026-12-03/cogarch 2026-12-03/dr-tulu-2 2026-12-03/item-107 2026-12-03/kuafu-credit 2026-12-03/molmoweb-2 2026-12-03/reagent 2026-12-03/releasesynth 2026-12-03/videorsi 2026-12-03/webrelay 2026-12-04/crisp 2026-12-04/neso 2026-12-04/programgen 2026-12-05/agentevolver 2026-12-05/evipilot 2026-12-05/gpl 2026-12-05/harbor -->
+<!-- experience-seen: 2026-11-28/autorl 2026-11-28/dfpo 2026-11-28/gremlin 2026-11-28/ooas 2026-11-30/item-31 2026-11-30/oear 2026-11-30/repair-witnesses 2026-11-30/sre 2026-12-01/agenticrl-bench 2026-12-01/asft 2026-12-01/atpo 2026-12-01/behaviorpilot 2026-12-01/cot-factory 2026-12-01/envopt 2026-12-01/epga 2026-12-01/fact 2026-12-01/frontiersd 2026-12-01/g-skill 2026-12-01/h-search 2026-12-01/item-175 2026-12-01/item-214 2026-12-01/item-72 2026-12-01/lookaheadopd 2026-12-01/memrsi 2026-12-01/mira 2026-12-01/no-reset 2026-12-01/origent 2026-12-01/procap 2026-12-01/rfpo 2026-12-01/sampler-replay 2026-12-01/seed-evolve-x 2026-12-01/signed-rl-environments 2026-12-01/sleep-time-training 2026-12-01/stateforge 2026-12-01/suffice 2026-12-01/teachrsi 2026-12-01/tensororbit 2026-12-01/venture 2026-12-02/alpha-kitten 2026-12-02/item-64 2026-12-02/slai-t-rex-v2 2026-12-02/tap 2026-12-03/adaopd 2026-12-03/cogarch 2026-12-03/dr-tulu-2 2026-12-03/item-107 2026-12-03/kuafu-credit 2026-12-03/molmoweb-2 2026-12-03/reagent 2026-12-03/releasesynth 2026-12-03/videorsi 2026-12-03/webrelay 2026-12-04/crisp 2026-12-04/neso 2026-12-04/programgen 2026-12-05/agentevolver 2026-12-05/autocon 2026-12-05/autoembed 2026-12-05/enterprisesim 2026-12-05/evipilot 2026-12-05/gpl 2026-12-05/harbor 2026-12-05/navbrain-vln 2026-12-05/pat-vla 2026-12-05/rlvr 2026-12-05/seqsc 2026-12-05/space 2026-12-05/tmin 2026-12-05/veilgrpo -->
 <!-- research-experience:end -->
 
 ## 相关工作

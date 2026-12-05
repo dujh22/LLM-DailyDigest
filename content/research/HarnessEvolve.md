@@ -46,6 +46,7 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **模型接口耦合**：固定模型跨Harness比较会混淆接口上限与策略适配；应报告同接口横比、跨接口迁移矩阵及历代配对，并按模型能力校准预设控制强度。
+   - [TerminalWorld Multimodal：视觉终端智能体评测](../../updates/2026-12-05/#terminalworld-multimodal) · 2026-12-05
    - [Terminal-Bench与SWE-bench审计：四格差分验证](../../updates/2026-12-03/#terminal-bench-swe-bench) · 2026-12-03
    - [Freehand：最小预设智能体框架](../../updates/2026-12-03/#freehand) · 2026-12-03
    - [LiveCraft：实时开放世界智能体评测](../../updates/2026-12-02/#livecraft) · 2026-12-02
@@ -76,7 +77,9 @@ toc = true
    - [智能体脚手架显著影响固定 LLM 的银行合规表现](../../updates/2026-11-05/#llm-2) · 2026-11-05
    - [EnvOS：动态环境下计算机使用智能体的审计与证据评估](../../updates/2026-10-30/#envos) · 2026-10-30
    - [智能体接口的决策几何：策略如何内化 Harness 偏好](../../updates/2026-10-29/#harness) · 2026-10-29
-2. **分层故障归因**：分层评分结果、Harness机制与轨迹并审计多视图一致性；用反事实回放、只读替代或反馈锚定干预，区分源头失误、传播效应、信息可见性、操作贡献与执行失真。
+2. **分层故障归因**：分层评分结果、Harness机制与轨迹，并将可观察事实和原因、认知推断分开审计；用反事实回放、只读替代或反馈锚定，区分源头失误、传播效应与执行失真。
+   - [Syllo-Eval：轨迹式事后评测](../../updates/2026-12-05/#syllo-eval) · 2026-12-05
+   - [四阶段证据化轨迹诊断](../../updates/2026-12-05/#item-40) · 2026-12-05
    - [Tool Ablation：操作与感知贡献解耦](../../updates/2026-12-02/#tool-ablation) · 2026-12-02
    - [SIRCA：静态干预式根因归因](../../updates/2026-12-01/#sirca) · 2026-12-01
    - [MultiVerse：跨脚手架可信工具评测](../../updates/2026-12-01/#multiverse) · 2026-12-01
@@ -99,7 +102,10 @@ toc = true
    - [Storage Agent Family：可追溯的持续评测与改进实践](../../updates/2026-11-04/#storage-agent-family) · 2026-11-04
    - [Soei：面向多智能体软件工程的证据与意图结构化可观测性](../../updates/2026-10-30/#soei) · 2026-10-30
    - [TraceTrial-Bench：智能体运行框架可靠性与故障归因基准](../../updates/2026-10-29/#tracetrial-bench) · 2026-10-29
-3. **环境与基准认证**：环境与基准须逐任务认证并隔离跨运行状态；除校验评分器、推断配置、运行时、动作通道、版本资源和测试—规格外，还应跨请求顺序、缓存、设备与服务状态复跑。
+3. **环境与基准认证**：环境与基准须逐任务认证并隔离跨运行状态；除校验评分器、推断配置、动作通道、版本资源和测试—规格，还须验证取消后的资源回收，并跨请求顺序、缓存、设备与服务状态复跑。
+   - [智能体基准构建：五阶段生命周期蓝图](../../updates/2026-12-05/#item-59) · 2026-12-05
+   - [Cancellation Is Not Reclamation：清理权责与资源核算](../../updates/2026-12-05/#cancellation-is-not-reclamation) · 2026-12-05
+   - [Agent Amendments：全流水线基准修复](../../updates/2026-12-05/#agent-amendments) · 2026-12-05
    - [贪心评测噪声源分解](../../updates/2026-12-03/#item-61) · 2026-12-03
    - [监控能力评测：实现细节左右结论](../../updates/2026-12-03/#item-112) · 2026-12-03
    - [SWE-GPU-Bench：仓库级GPU编程评测](../../updates/2026-12-02/#swe-gpu-bench-gpu) · 2026-12-02
@@ -130,6 +136,9 @@ toc = true
    - [VeriCUA：以智能体探索验证计算机操作智能体](../../updates/2026-10-30/#vericua) · 2026-10-30
    - [EnvOS：动态环境下计算机使用智能体的审计与证据评估](../../updates/2026-10-30/#envos) · 2026-10-30
 4. **过程结果双验**：可执行生成或工具任务不能只验最终输出；应分别验证中间状态、流程、权限和证据义务。代码任务须另验合并就绪度，不可逆操作须在隔离副本试运行并以执行证据门控提交。
+   - [MEDSWE-BENCH：生物医学软件智能体评测](../../updates/2026-12-05/#medswe-bench) · 2026-12-05
+   - [EnterpriseSim：并发事务可靠性评测](../../updates/2026-12-05/#enterprisesim) · 2026-12-05
+   - [DoctorGym：自主诊断与医嘱验证](../../updates/2026-12-05/#doctorgym) · 2026-12-05
    - [WITNESS：执行证据门控工具调用](../../updates/2026-12-03/#witness) · 2026-12-03
    - [VideoRSI：程序级四维验证自改进](../../updates/2026-12-03/#videorsi) · 2026-12-03
    - [MergeReady-Bench：超越测试通过的合并评测](../../updates/2026-12-03/#mergeready-bench) · 2026-12-03
@@ -148,7 +157,9 @@ toc = true
    - [Co-Design Bench：智能体多模态协作编码评测](../../updates/2026-10-31/#co-design-bench) · 2026-10-31
    - [VeriCUA：以智能体探索验证计算机操作智能体](../../updates/2026-10-30/#vericua) · 2026-10-30
    - [TauIndianBankBench：银行工具智能体的流程感知评测](../../updates/2026-10-30/#tauindianbankbench) · 2026-10-30
-5. **自演化质量门**：Harness自动改写应定位首个偏离点，并随剩余错误更新策略；用因果回放、置换对照、回归、成本、留出集和序贯检验拒绝伪增益，且以硬约束保护不可观测危险。
+5. **自演化质量门**：Harness自动改写应固定被修改目标，分测系统性能与编辑者的持续改进能力；再定位首偏离点，用因果回放、置换对照、回归、成本、留出集和序贯检验拒绝伪增益，硬约束兜底。
+   - [Waiting for Gödel：编辑者-目标解耦评测](../../updates/2026-12-05/#waiting-for-g-del) · 2026-12-05
+   - [Trace Comparison：首分歧轨迹诊断](../../updates/2026-12-05/#trace-comparison) · 2026-12-05
    - [GUARD：遗憾引导式防退化演进](../../updates/2026-12-04/#guard) · 2026-12-04
    - [VideoCoEvo：诊断策略与脚手架协同演化](../../updates/2026-12-03/#videocoevo) · 2026-12-03
    - [TeachRSI²：师导双环视觉关系学习](../../updates/2026-12-01/#teachrsi) · 2026-12-01
@@ -181,7 +192,8 @@ toc = true
    - [HarnessPro：兼顾性能与成本的智能体脚手架自进化框架](../../updates/2026-11-05/#harnesspro) · 2026-11-05
    - [HarnessEvolve：基于参考轨迹的可靠智能体自我进化](../../updates/2026-11-02/#harnessevolve) · 2026-11-02
    - [Harness 自进化研究进展与趋势盘点](../../updates/2026-10-30/#harness) · 2026-10-30
-6. **外置模块演化**：冻结模型并外置提示、工具、记忆、观察策略和控制流可降低演化成本，单元须模块化可回滚。自主观察仅在补充证据高价值且模型能可靠利用时启用。
+6. **外置模块演化**：优先冻结模型并外置提示、工具、记忆、观察策略和控制流，单元须模块化可回滚；若模型不能可靠调用并利用工具，先补齐工具能力，再启用执行反馈或脚手架级联。
+   - [执行验证式量子代码移植](../../updates/2026-12-05/#item-99) · 2026-12-05
    - [SpatialDarwin：空间推理脚手架演化](../../updates/2026-12-04/#spatialdarwin) · 2026-12-04
    - [JAMS：裁判门控中间件搜索](../../updates/2026-12-03/#jams) · 2026-12-03
    - [LiveCue：免训练主动流媒体交互](../../updates/2026-12-02/#livecue) · 2026-12-02
@@ -230,6 +242,7 @@ toc = true
    - [Evo²：冻结执行器权重，协同进化工作流与演化策略](../../updates/2026-10-29/#evo) · 2026-10-29
 7. **经验策展机制**：自改进经验应拆为可独立归因、估值和淘汰的规则，保留原始轨迹、修改因果、验证证据与适用边界；按后续效用修订删汰，跨环境传播允许证据失效与授权撤销。
    - [USDCraft v2：物理类型化自改进建模](../../updates/2026-12-05/#usdcraft-v2) · 2026-12-05
+   - [CareHarness：生物心理社会推理脚手架](../../updates/2026-12-05/#careharness) · 2026-12-05
    - [SIM：问题分组式自改进记忆](../../updates/2026-12-04/#sim) · 2026-12-04
    - [RACE：规则级演化式上下文工程](../../updates/2026-12-04/#race) · 2026-12-04
    - [智能体技能摄取与转化审计](../../updates/2026-12-03/#item-47) · 2026-12-03
@@ -271,7 +284,8 @@ toc = true
    - [EnzymeRSI：用于酶设计的双循环递归自我改进系统](../../updates/2026-11-05/#enzymersi) · 2026-11-05
    - [CivHarness：以回放反馈训练长程 Freeciv 智能体](../../updates/2026-11-02/#civharness-freeciv) · 2026-11-02
    - [WorkRover：递归环境演化扩展长程协同智能体训练](../../updates/2026-10-30/#workrover) · 2026-10-30
-10. **分层预算与剪枝**：效率优化应以完整执行图计入信息复用、前置条件与反馈分支，避免局部省算反增全程成本；搜索时广筛后集中确认，运行时按状态分配模型与深度，剪枝须验行为等价。
+10. **分层预算与剪枝**：效率优化须按完整执行图核算信息复用、前置条件与反馈分支，避免局部省算反增总成本；工具定义按需检索，搜索先广筛再集中确认，运行时按状态分配模型与深度，剪枝须验行为等价。
+    - [Claude Code：BM25按需工具检索](../../updates/2026-12-05/#claude-code-bm25) · 2026-12-05
     - [HarnessMinusMinus：执行图递归优化](../../updates/2026-12-04/#harnessminusminus) · 2026-12-04
     - [GateAudit：因果包络风险限制审计](../../updates/2026-12-02/#gateaudit) · 2026-12-02
     - [Measure Then Revise：实测修订预算路由](../../updates/2026-12-01/#measure-then-revise) · 2026-12-01
@@ -321,6 +335,7 @@ toc = true
     - [OpenRouter 实测 MCP、CLI 与 Skills 的上下文 Token 成本](../../updates/2026-11-12/#openrouter-mcp-cli-skills-token) · 2026-11-12
     - [RECEIPT：测量并修复智能体工具调用的返回假设](../../updates/2026-11-03/#receipt) · 2026-11-03
 13. **长程运行时架构**：长程或多智能体Harness应分离协调、路由、执行与验收，持久化状态并支持恢复；跨场景先复用协作拓扑再细化节点，扩员前验证可解耦，压缩须单测关键约束。
+    - [Perdura：运行时持久化任务状态](../../updates/2026-12-05/#perdura) · 2026-12-05
     - [ReMAS：跨场景复用工作流拓扑](../../updates/2026-12-04/#remas) · 2026-12-04
     - [Swarm：五层原生多智能体编排](../../updates/2026-12-03/#swarm) · 2026-12-03
     - [openJiuwen：长程桌面操作闭环脚手架](../../updates/2026-12-01/#openjiuwen) · 2026-12-01
@@ -362,7 +377,7 @@ toc = true
     - [智能体恢复审计：公开报告证据评估](../../updates/2026-11-24/#item-60) · 2026-11-24
     - [AgentFaultBench：状态验证式故障恢复评测](../../updates/2026-11-17/#agentfaultbench) · 2026-11-17
     - [ReTrace：以目标导向动作重放评测计算机操作智能体恢复能力](../../updates/2026-11-04/#retrace) · 2026-11-04
-<!-- experience-seen: 2026-11-28/coevo-rsi 2026-11-28/conartist 2026-11-28/item-13 2026-11-28/metaskill 2026-11-28/motubrain-2-0 2026-11-28/os-omni 2026-11-28/rsi-2026 2026-11-28/ruibench 2026-11-30/milo 2026-11-30/sudobench 2026-12-01/biomed-harness 2026-12-01/bots 2026-12-01/clawshiftbench 2026-12-01/compact-moe 2026-12-01/fantasyevo 2026-12-01/h-search 2026-12-01/harness 2026-12-01/item-232 2026-12-01/item-4 2026-12-01/kernelquest 2026-12-01/lookout 2026-12-01/mash 2026-12-01/measure-then-revise 2026-12-01/memrsi 2026-12-01/model-or-scaffold 2026-12-01/multiverse 2026-12-01/openjiuwen 2026-12-01/recurnav 2026-12-01/reinforcement-building 2026-12-01/signed-rl-environments 2026-12-01/sirca 2026-12-01/teachrsi 2026-12-01/vla 2026-12-02/data-isolated-agent-harness 2026-12-02/gameswe 2026-12-02/gateaudit 2026-12-02/livecraft 2026-12-02/livecue 2026-12-02/openshell 2026-12-02/phonebench 2026-12-02/screen2bench 2026-12-02/swe-gpu-bench-gpu 2026-12-02/tool-ablation 2026-12-03/cuanything 2026-12-03/evidencetree 2026-12-03/freehand 2026-12-03/item-112 2026-12-03/item-47 2026-12-03/item-61 2026-12-03/jams 2026-12-03/mergeready-bench 2026-12-03/parsec 2026-12-03/sage-med-harness 2026-12-03/swarm 2026-12-03/terminal-bench-swe-bench 2026-12-03/videocoevo 2026-12-03/videorsi 2026-12-03/witness 2026-12-04/guard 2026-12-04/harnessminusminus 2026-12-04/race 2026-12-04/remas 2026-12-04/sim 2026-12-04/spatialdarwin 2026-12-05/usdcraft-v2 -->
+<!-- experience-seen: 2026-11-28/coevo-rsi 2026-11-28/conartist 2026-11-28/item-13 2026-11-28/metaskill 2026-11-28/motubrain-2-0 2026-11-28/os-omni 2026-11-28/rsi-2026 2026-11-28/ruibench 2026-11-30/milo 2026-11-30/sudobench 2026-12-01/biomed-harness 2026-12-01/bots 2026-12-01/clawshiftbench 2026-12-01/compact-moe 2026-12-01/fantasyevo 2026-12-01/h-search 2026-12-01/harness 2026-12-01/item-232 2026-12-01/item-4 2026-12-01/kernelquest 2026-12-01/lookout 2026-12-01/mash 2026-12-01/measure-then-revise 2026-12-01/memrsi 2026-12-01/model-or-scaffold 2026-12-01/multiverse 2026-12-01/openjiuwen 2026-12-01/recurnav 2026-12-01/reinforcement-building 2026-12-01/signed-rl-environments 2026-12-01/sirca 2026-12-01/teachrsi 2026-12-01/vla 2026-12-02/data-isolated-agent-harness 2026-12-02/gameswe 2026-12-02/gateaudit 2026-12-02/livecraft 2026-12-02/livecue 2026-12-02/openshell 2026-12-02/phonebench 2026-12-02/screen2bench 2026-12-02/swe-gpu-bench-gpu 2026-12-02/tool-ablation 2026-12-03/cuanything 2026-12-03/evidencetree 2026-12-03/freehand 2026-12-03/item-112 2026-12-03/item-47 2026-12-03/item-61 2026-12-03/jams 2026-12-03/mergeready-bench 2026-12-03/parsec 2026-12-03/sage-med-harness 2026-12-03/swarm 2026-12-03/terminal-bench-swe-bench 2026-12-03/videocoevo 2026-12-03/videorsi 2026-12-03/witness 2026-12-04/guard 2026-12-04/harnessminusminus 2026-12-04/race 2026-12-04/remas 2026-12-04/sim 2026-12-04/spatialdarwin 2026-12-05/agent-amendments 2026-12-05/cancellation-is-not-reclamation 2026-12-05/careharness 2026-12-05/claude-code-bm25 2026-12-05/doctorgym 2026-12-05/enterprisesim 2026-12-05/item-40 2026-12-05/item-59 2026-12-05/item-78 2026-12-05/item-99 2026-12-05/medswe-bench 2026-12-05/perdura 2026-12-05/syllo-eval 2026-12-05/terminalworld-multimodal 2026-12-05/trace-comparison 2026-12-05/usdcraft-v2 2026-12-05/waiting-for-g-del -->
 <!-- research-experience:end -->
 
 ## 相关工作

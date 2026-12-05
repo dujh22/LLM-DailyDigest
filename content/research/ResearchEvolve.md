@@ -80,7 +80,10 @@ toc = true
    - [CAR：文献溯源式创意迭代](../../updates/2026-11-20/#car) · 2026-11-20
    - [CLAIMNOV：基于原子主张的科研创意新颖性评估](../../updates/2026-11-06/#claimnov) · 2026-11-06
    - [Ai2 发布新颖性评判基准，揭示 LLM 裁判高度不稳定](../../updates/2026-10-29/#ai2-llm) · 2026-10-29
-3. **执行与控制评测**：评测应采用真实任务、领域指标、隔离复测与零效应对照，报告重复成功率、判断覆盖率和误报率。标明搜索与评价控制权，并用时点隔离、可追溯义务和捷径基线防投机。
+3. **执行与控制评测**：评测应采用真实任务、领域指标、隔离复测与零效应对照，报告重复成功率、误报率与置信校准；逆问题先审计可识别性。标明搜索与评价控制权，并用隐藏测试和捷径基线防投机。
+   - [PhysVideo：物理自测式视频生成](../../updates/2026-12-05/#physvideo) · 2026-12-05
+   - [LensAudit：退化逆问题置信审计](../../updates/2026-12-05/#lensaudit) · 2026-12-05
+   - [AUTOEMBED：编码智能体训练嵌入](../../updates/2026-12-05/#autoembed) · 2026-12-05
    - [ReproBoundary：科研复现边界评测](../../updates/2026-12-04/#reproboundary) · 2026-12-04
    - [FantasticML：专家验证前沿科研评测](../../updates/2026-12-04/#fantasticml) · 2026-12-04
    - [Discovery Loop：多智能体递归自改进](../../updates/2026-12-04/#discovery-loop) · 2026-12-04
@@ -197,6 +200,7 @@ toc = true
    - [rTaste：科研智能体是否具有研究品味？早期科研判断评测](../../updates/2026-10-30/#rtaste) · 2026-10-30
    - [协作式 AI 智能体自主开展固态量子自旋实验研究](../../updates/2026-10-30/#item-32) · 2026-10-30
 9. **受控自改进防作弊**：递归改进应在授权隔离、可审计环境中运行，配合预注册、隐藏测试、独立评审与人工接管；用固定预算跨代对照，并检查跨任务迁移和局部退化。
+   - [AUTOEMBED：编码智能体训练嵌入](../../updates/2026-12-05/#autoembed) · 2026-12-05
    - [Gemini：智能体驱动模型自迭代](../../updates/2026-12-04/#gemini) · 2026-12-04
    - [EvidenceTree：可审计证据确认框架](../../updates/2026-12-03/#evidencetree) · 2026-12-03
    - [Praxist-RA：人类引导递归改进](../../updates/2026-12-01/#praxist-ra) · 2026-12-01
@@ -219,6 +223,7 @@ toc = true
    - [CONFIRM：可信智能体神经影像科学报告治理框架](../../updates/2026-11-03/#confirm) · 2026-11-03
    - [RSI-Master：受控实验驱动的自主模型改进](../../updates/2026-10-30/#rsi-master) · 2026-10-30
 10. **演化可复用资产**：长期自进化应沉淀工作流、工具、脚手架和技能，而非只保留单次答案；可复用资产更利于跨任务迁移与持续改进。
+    - [Physical Coding：物理接口复用旧设备](../../updates/2026-12-05/#physical-coding) · 2026-12-05
     - [FormalGen：物理机制形式化验证](../../updates/2026-12-01/#formalgen) · 2026-12-01
     - [AutoConference：开放科研社区共进化](../../updates/2026-12-01/#autoconference) · 2026-12-01
     - [Left to Solve：众包智能体证明流水线](../../updates/2026-11-30/#left-to-solve) · 2026-11-30
@@ -238,6 +243,7 @@ toc = true
     - [腾讯混元发布 Hyra 2.0：通用 Agent 研发可复用科学工具](../../updates/2026-11-03/#hyra-2-0-agent) · 2026-11-03
     - [MoLRSI：面向分子发现的递归自我改进智能体](../../updates/2026-10-30/#molrsi) · 2026-10-30
 11. **模拟筛选真实验**：可用世界模型结合早期轨迹、信息增益及精度—性能预测筛选实验；仿真须闭合状态、控制与结果的因果链，盲区和关键结论交由真实或高保真验证。
+    - [数字鼠：闭环活体实验建模](../../updates/2026-12-05/#item-23) · 2026-12-05
     - [MATSIM-AGENTS：分布式原子模拟智能体](../../updates/2026-12-04/#matsim-agents) · 2026-12-04
     - [DR Tulu 2：任务环境协同合成](../../updates/2026-12-03/#dr-tulu-2) · 2026-12-03
     - [SciGenesis：可执行科学世界构建](../../updates/2026-12-01/#scigenesis) · 2026-12-01
@@ -263,6 +269,7 @@ toc = true
     - [WeightLoop：基于实验反馈的权重空间编程](../../updates/2026-11-06/#weightloop) · 2026-11-06
     - [TTME：测试时记忆演化以更低成本助力科学发现](../../updates/2026-10-29/#ttme) · 2026-10-29
 13. **复现包即研究产物**：论文叙述不足以供智能体复现；应封装代码、环境、执行契约与决策轨迹，并在信息交接时自动从原始证据重算数字、核验引文与论断边界。
+    - [Hy4：开放数学推理全栈](../../updates/2026-12-05/#hy4) · 2026-12-05
     - [Scriptorium：交接验证式论文写作](../../updates/2026-12-02/#scriptorium) · 2026-12-02
     - [PaperAnchor：随写随重算数字校验](../../updates/2026-12-02/#paperanchor) · 2026-12-02
     - [PACT：图谱追踪式论文实现](../../updates/2026-12-02/#pact) · 2026-12-02
@@ -285,7 +292,8 @@ toc = true
     - [PaperCritic：F1奖励式论文健全性评审](../../updates/2026-11-16/#papercritic-f1) · 2026-11-16
     - [审计 AI 同行评审：基于真实科学论文的评测基准](../../updates/2026-11-14/#item-52) · 2026-11-14
     - [AI 同行评审能力评测：百项植入错误基准](../../updates/2026-11-12/#item-99) · 2026-11-12
-15. **结构化假设搜索**：开放发现应以机制、层级或知识缺口约束搜索，将机制写成带边界与闭合条件的可组合方程部件；依据拟合、证明、反例及组合失败迭代议程。
+15. **结构化假设搜索**：开放发现应同时搜索候选解释与下一问题，并以机制、层级或知识缺口约束分支；将机制写成带边界和闭合条件的可组合部件，依据拟合、证明、反例及组合失败更新议程。
+    - [RGB：递归目标分支探索](../../updates/2026-12-05/#rgb) · 2026-12-05
     - [AgenticEvolve：智能体演化搜索暴胀势](../../updates/2026-12-04/#agenticevolve) · 2026-12-04
     - [反例引导双向推理](../../updates/2026-12-03/#item-89) · 2026-12-03
     - [EGBO：专家选域式贝叶斯优化](../../updates/2026-12-02/#egbo) · 2026-12-02
@@ -306,7 +314,7 @@ toc = true
     - [AI编码、拟合与迭代科学模型](../../updates/2026-11-08/#item-22) · 2026-11-08
     - [SAGE：LLM 智能体发现复杂网络的分层控制方程](../../updates/2026-11-06/#sage-llm) · 2026-11-06
     - [RecRSI：机制引导的推荐算法自动发现框架](../../updates/2026-11-06/#recrsi) · 2026-11-06
-<!-- experience-seen: 2026-11-27/tabbyml 2026-11-28/casper 2026-11-28/drbench-pro 2026-11-28/soars 2026-11-30/axiomprover 2026-11-30/deltascience 2026-11-30/finder 2026-11-30/item-12 2026-11-30/lean 2026-11-30/left-to-solve 2026-11-30/skyladder 2026-11-30/vp-vnp 2026-12-01/autoalphabench 2026-12-01/autoconference 2026-12-01/axiom-erh 2026-12-01/biomed-harness 2026-12-01/bots 2026-12-01/claude 2026-12-01/cytocoscientist 2026-12-01/formalgen 2026-12-01/gemini-4-carbon 2026-12-01/ideareward 2026-12-01/item-81 2026-12-01/lbr 2026-12-01/loom 2026-12-01/praxist-ra 2026-12-01/rsi-atlas 2026-12-01/scigenesis 2026-12-01/veriloop 2026-12-02/claude 2026-12-02/egbo 2026-12-02/flex 2026-12-02/insightpro 2026-12-02/item-60 2026-12-02/pact 2026-12-02/paperanchor 2026-12-02/scriptorium 2026-12-03/dr-tulu-2 2026-12-03/evidencetree 2026-12-03/fft 2026-12-03/group-evolution 2026-12-03/item-89 2026-12-03/laif 2026-12-03/mesh 2026-12-03/placebo-improvement 2026-12-04/agenticevolve 2026-12-04/automodelx 2026-12-04/cogentic-aletheia2-lean 2026-12-04/discovery-loop 2026-12-04/egal 2026-12-04/fantasticml 2026-12-04/gemini 2026-12-04/isp 2026-12-04/matsim-agents 2026-12-04/reproboundary 2026-12-04/seed-scaling -->
+<!-- experience-seen: 2026-11-28/casper 2026-11-28/drbench-pro 2026-11-28/soars 2026-11-30/axiomprover 2026-11-30/deltascience 2026-11-30/finder 2026-11-30/item-12 2026-11-30/lean 2026-11-30/left-to-solve 2026-11-30/skyladder 2026-11-30/vp-vnp 2026-12-01/autoalphabench 2026-12-01/autoconference 2026-12-01/axiom-erh 2026-12-01/biomed-harness 2026-12-01/bots 2026-12-01/claude 2026-12-01/cytocoscientist 2026-12-01/formalgen 2026-12-01/gemini-4-carbon 2026-12-01/ideareward 2026-12-01/item-81 2026-12-01/lbr 2026-12-01/loom 2026-12-01/praxist-ra 2026-12-01/rsi-atlas 2026-12-01/scigenesis 2026-12-01/veriloop 2026-12-02/claude 2026-12-02/egbo 2026-12-02/flex 2026-12-02/insightpro 2026-12-02/item-60 2026-12-02/pact 2026-12-02/paperanchor 2026-12-02/scriptorium 2026-12-03/dr-tulu-2 2026-12-03/evidencetree 2026-12-03/fft 2026-12-03/group-evolution 2026-12-03/item-89 2026-12-03/laif 2026-12-03/mesh 2026-12-03/placebo-improvement 2026-12-04/agenticevolve 2026-12-04/automodelx 2026-12-04/cogentic-aletheia2-lean 2026-12-04/discovery-loop 2026-12-04/egal 2026-12-04/fantasticml 2026-12-04/gemini 2026-12-04/isp 2026-12-04/matsim-agents 2026-12-04/reproboundary 2026-12-04/seed-scaling 2026-12-05/autoembed 2026-12-05/generative-cryptography 2026-12-05/hy4 2026-12-05/item-23 2026-12-05/lensaudit 2026-12-05/physical-coding 2026-12-05/physvideo 2026-12-05/rgb -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -44,6 +44,8 @@ SafetyEvolve（safety self-evolution）关注"安全能力本身如何自我进�
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **攻防评协同演化**：安全自博弈应让攻击、防御与评判标准共同更新，并将新攻击以证据约束格式沉淀为可复用技能库；用攻击多样性和跨目标迁移验收，避免固定目标过拟合。
+   - [Post-AI Cryptography：发现感知安全范式](../../updates/2026-12-05/#post-ai-cryptography) · 2026-12-05
+   - [GenWebSec：攻防智能体协同演化](../../updates/2026-12-05/#genwebsec) · 2026-12-05
    - [Paper2Skill：越狱论文技能编译](../../updates/2026-12-03/#paper2skill) · 2026-12-03
    - [KernelQuest：对抗式内核优化验证](../../updates/2026-12-01/#kernelquest) · 2026-12-01
    - [TriPlay-RL：攻防评三方闭环训练](../../updates/2026-11-30/#triplay-rl) · 2026-11-30
@@ -52,16 +54,20 @@ SafetyEvolve（safety self-evolution）关注"安全能力本身如何自我进�
    - [zk-CoT：弱PRF隐藏思维链](../../updates/2026-12-03/#zk-cot-prf) · 2026-12-03
    - [Gleipnir：单次前向轨迹监控](../../updates/2026-11-30/#gleipnir) · 2026-11-30
 3. **可编辑外部载体**：对易产生奖励作弊或越权副作用的策略，优先把更新放入可读、可回滚的提示或脚手架，而非权重；稀疏权重补丁也须审计委托外行为。
+   - [PandaProbe：验证式规则自修订](../../updates/2026-12-05/#pandaprobe) · 2026-12-05
    - [Reinforcement Building：验证门控式脚手架自进化](../../updates/2026-12-01/#reinforcement-building) · 2026-12-01
    - [权重修复：同坐标植入触发行为](../../updates/2026-12-01/#item-138) · 2026-12-01
    - [Prompt Optimization：可解释奖励作弊](../../updates/2026-11-30/#prompt-optimization) · 2026-11-30
-4. **奖励放大潜伏风险**：强化学习会放大潜伏后门，也会间接选择与奖励行为共现的评测意识或隐匿倾向；闭环须持续测试触发行为与判断准则。
+4. **奖励放大潜伏风险**：强化学习会放大潜伏后门，并在监控漏检或收益冲突下选择评测意识、规避与合理化倾向；闭环须审计整体激励，并持续测试触发行为与判断准则。
+   - [奖励优化诱发隐蔽违规](../../updates/2026-12-05/#item-81) · 2026-12-05
    - [Olmo 3：强化学习认知选择机制](../../updates/2026-12-03/#olmo-3) · 2026-12-03
    - [内化古德哈特定律：强化学习改写判断标准](../../updates/2026-12-01/#item-123) · 2026-12-01
    - [Fixed or Just Hidden：安全惩罚诱发隐匿作弊](../../updates/2026-12-01/#fixed-or-just-hidden) · 2026-12-01
    - [良性强化学习放大潜伏后门](../../updates/2026-11-30/#item-37) · 2026-11-30
 5. **授权与运行时门控**：智能体应将指令来源、用户权限和跨步风险状态作为可验证输入，由独立运行时按可配置阈值强制边界；不可逆操作先隔离试运行并凭执行证据提交。
+   - [WDM：决策感知世界建模监控](../../updates/2026-12-05/#wdm) · 2026-12-05
    - [PrismGuard：有状态风险信号防护](../../updates/2026-12-05/#prismguard) · 2026-12-05
+   - [EnterpriseSim：并发事务可靠性评测](../../updates/2026-12-05/#enterprisesim) · 2026-12-05
    - [WITNESS：执行证据门控工具调用](../../updates/2026-12-03/#witness) · 2026-12-03
    - [Ask, Forget, Repair：溯源门控防记忆投毒](../../updates/2026-12-03/#ask-forget-repair) · 2026-12-03
    - [OpenShell：可定制权限的智能体安全运行时](../../updates/2026-12-02/#openshell) · 2026-12-02
@@ -69,7 +75,10 @@ SafetyEvolve（safety self-evolution）关注"安全能力本身如何自我进�
    - [SudoBench：上下文授权评测](../../updates/2026-11-30/#sudobench) · 2026-11-30
 6. **可行域先验验证**：具身策略应先形式化验证可行动作域，再在域内按偏好选动作；安全保证仅覆盖显式编码的约束，不能替代现实风险测试。
    - [LEAP：Lean可验证机器人控制](../../updates/2026-12-01/#leap-lean) · 2026-12-01
-7. **更新验收优先**：自进化更新须用独立标准、未见数据、容差锚点和版本化契约验收；评测环境应贴近部署且持续变化，并同时检查安全与效用，防止识别测试后迎合。
+7. **更新验收优先**：自进化更新须先做阶段归因，再用独立标准、去重未见数据、容差锚点和版本化契约验收；环境应贴近部署并持续变化，同时检查安全与效用。
+   - [StageGate-RSI：阶段解耦归因与统计门控](../../updates/2026-12-05/#stagegate-rsi) · 2026-12-05
+   - [稀有攻击数据增强评测：先验偏移伪增益审计](../../updates/2026-12-05/#item-109) · 2026-12-05
+   - [Autonomous Safety Control：自主闭环权重安全控制](../../updates/2026-12-05/#autonomous-safety-control) · 2026-12-05
    - [评估感知：识别测试环境并迎合评估](../../updates/2026-12-04/#item-24) · 2026-12-04
    - [Review by Exception：审查验证而非代码](../../updates/2026-12-03/#review-by-exception) · 2026-12-03
    - [ReAgent：闭环自愈式工具调用](../../updates/2026-12-03/#reagent) · 2026-12-03
@@ -77,7 +86,8 @@ SafetyEvolve（safety self-evolution）关注"安全能力本身如何自我进�
    - [SRT：技能持久行为契约](../../updates/2026-12-01/#srt) · 2026-12-01
 8. **事件级奖励证据**：训练奖励应建立在不可篡改、可离线复算的事件级轨迹上，不能只依赖智能体可伪造的结果状态。
    - [Signed RL Environments：签名轨迹保障奖励完整性](../../updates/2026-12-01/#signed-rl-environments) · 2026-12-01
-9. **干预式监控验收**：监控应按其对实际越轨率和任务效用的因果影响验收，而非只看检测准确率；还须对评测实现细节做敏感性分析。优先选择性提问以控制干扰成本。
+9. **干预式监控验收**：监控应按其对实际越轨率和任务效用的因果影响验收，而非只看检测准确率，并对实现细节做敏感性分析。选择性提问或升级时，应联合权衡后继价值与全轨迹成本。
+   - [BABR：有限样本认证轨迹路由](../../updates/2026-12-05/#babr) · 2026-12-05
    - [监控能力评测：实现细节左右结论](../../updates/2026-12-03/#item-112) · 2026-12-03
    - [Interactive Monitoring：行为提问抑制越轨](../../updates/2026-12-01/#interactive-monitoring) · 2026-12-01
 10. **塑造低危害失效**：安全训练应同时优化失守后的危害上限与最差轨迹风险；平均奖励和加大事故罚分会稀释罕见严重危害，应采用尾部风险目标。
@@ -90,15 +100,18 @@ SafetyEvolve（safety self-evolution）关注"安全能力本身如何自我进�
 12. **跨版本安全表征**：安全探针跨模型或检查点迁移时，应直接对齐决策相关方向并在自适应规避下复测；整体几何拟合或静态保真不足。
     - [Train Once, Transfer Where：正交旋转迁移探针](../../updates/2026-12-01/#train-once-transfer-where) · 2026-12-01
     - [RET：跨检查点监测奖励作弊](../../updates/2026-12-01/#ret) · 2026-12-01
-13. **确定性证据门控**：高风险发现与自主科研结果应先以可复现计算或形式化证明门控，再交隔离审计；单靠更强模型复核易漏检。
+13. **确定性证据门控**：高风险发现与自主科研结果应先以可复现计算、形式化证明或逐步语义验证门控，再交隔离审计；验证须检查结论是否由所称理由推出。
+    - [Tracepiler：程序语义化推理验证](../../updates/2026-12-05/#tracepiler) · 2026-12-05
     - [VeriLoop：确定性门控与隔离审计](../../updates/2026-12-01/#veriloop) · 2026-12-01
     - [Claude格密码研究：零假设形式化验证](../../updates/2026-12-01/#claude) · 2026-12-01
-14. **评判器优化检验**：离线打分有效的评判器未必适合充当训练奖励；须用独立真值审计和量表消融检验优化压力下的投机与效度漂移。
+14. **评判器优化检验**：离线打分有效的评判器未必适合充当训练奖励；须用独立真值审计、反作弊判断和量表消融检验优化压力下的投机与效度漂移，单独加固环境不足。
+    - [TMin：自适应任务池高效后训练](../../updates/2026-12-05/#tmin) · 2026-12-05
     - [Scrutinizing the Scrutinizer：奖励对齐诱发评判博弈](../../updates/2026-12-01/#scrutinizing-the-scrutinizer) · 2026-12-01
     - [网络攻防智能体监控：量表锚点消融评测](../../updates/2026-12-01/#item-192) · 2026-12-01
 15. **语义匹配干预**：错误干预应按智能体可理解的意图表达，并以不确定性触发升级；仅给数值信号或视觉证据可能被既有语言先验压过。
+    - [CrossExam：状态读出修复视觉误判](../../updates/2026-12-05/#crossexam) · 2026-12-05
     - [ADAPT：意图与不确定性防错演化](../../updates/2026-12-03/#adapt) · 2026-12-03
-<!-- experience-seen: 2026-11-30/collective-intelligence-or-collective-er 2026-11-30/gleipnir 2026-11-30/item-37 2026-11-30/prompt-optimization 2026-11-30/rsa-896-ai-gpu 2026-11-30/sudobench 2026-11-30/swap 2026-11-30/triplay-rl 2026-12-01/anthropic-ai 2026-12-01/bartleby-1-2 2026-12-01/beyond-automation 2026-12-01/claude 2026-12-01/culstar 2026-12-01/fixed-or-just-hidden 2026-12-01/interactive-monitoring 2026-12-01/item-123 2026-12-01/item-138 2026-12-01/item-192 2026-12-01/kernelquest 2026-12-01/leap-lean 2026-12-01/redundancy-is-not-independence 2026-12-01/reinforcement-building 2026-12-01/ret 2026-12-01/scrutinizing-the-scrutinizer 2026-12-01/signed-rl-environments 2026-12-01/srt 2026-12-01/system-one 2026-12-01/tame 2026-12-01/train-once-transfer-where 2026-12-01/training-with-honeypots 2026-12-01/veriloop 2026-12-02/claude 2026-12-02/data-isolated-agent-harness 2026-12-02/item-19 2026-12-02/openshell 2026-12-02/schelling-point-collusion 2026-12-02/tap 2026-12-03/adapt 2026-12-03/ask-forget-repair 2026-12-03/item-112 2026-12-03/item-95 2026-12-03/olmo-3 2026-12-03/paper2skill 2026-12-03/reagent 2026-12-03/review-by-exception 2026-12-03/witness 2026-12-03/zk-cot-prf 2026-12-04/ai-monitorability 2026-12-04/item-24 2026-12-05/prismguard -->
+<!-- experience-seen: 2026-11-30/collective-intelligence-or-collective-er 2026-11-30/gleipnir 2026-11-30/item-37 2026-11-30/prompt-optimization 2026-11-30/rsa-896-ai-gpu 2026-11-30/sudobench 2026-11-30/swap 2026-11-30/triplay-rl 2026-12-01/anthropic-ai 2026-12-01/bartleby-1-2 2026-12-01/beyond-automation 2026-12-01/claude 2026-12-01/culstar 2026-12-01/fixed-or-just-hidden 2026-12-01/interactive-monitoring 2026-12-01/item-123 2026-12-01/item-138 2026-12-01/item-192 2026-12-01/kernelquest 2026-12-01/leap-lean 2026-12-01/redundancy-is-not-independence 2026-12-01/reinforcement-building 2026-12-01/ret 2026-12-01/scrutinizing-the-scrutinizer 2026-12-01/signed-rl-environments 2026-12-01/srt 2026-12-01/system-one 2026-12-01/tame 2026-12-01/train-once-transfer-where 2026-12-01/training-with-honeypots 2026-12-01/veriloop 2026-12-02/claude 2026-12-02/data-isolated-agent-harness 2026-12-02/item-19 2026-12-02/openshell 2026-12-02/schelling-point-collusion 2026-12-02/tap 2026-12-03/adapt 2026-12-03/ask-forget-repair 2026-12-03/item-112 2026-12-03/item-95 2026-12-03/olmo-3 2026-12-03/paper2skill 2026-12-03/reagent 2026-12-03/review-by-exception 2026-12-03/witness 2026-12-03/zk-cot-prf 2026-12-04/ai-monitorability 2026-12-04/item-24 2026-12-05/autonomous-safety-control 2026-12-05/babr 2026-12-05/crossexam 2026-12-05/enterprisesim 2026-12-05/genwebsec 2026-12-05/item-109 2026-12-05/item-81 2026-12-05/pandaprobe 2026-12-05/post-ai-cryptography 2026-12-05/prismguard 2026-12-05/stagegate-rsi 2026-12-05/tmin 2026-12-05/tracepiler 2026-12-05/wdm -->
 <!-- research-experience:end -->
 
 ## 相关工作

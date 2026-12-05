@@ -71,6 +71,7 @@ toc = true
    - [LARK：用 Lean 形式化验证 LLM 生成的 GPU Kernel](../../updates/2026-11-06/#lark-lean-llm-gpu-kernel) · 2026-11-06
    - [CompressionBench：编码智能体自主压缩 LLM 评测](../../updates/2026-11-06/#compressionbench-llm) · 2026-11-06
 3. **跨栈联合优化**：先建模引擎层级依赖和硬件能力，再联动算法、内核、通信与调度；单层最优常非端到端最优。
+   - [KACoBench：内核算法协同优化评测](../../updates/2026-12-05/#kacobench) · 2026-12-05
    - [cuDNN Linear Attention：持久融合线性注意力](../../updates/2026-12-03/#cudnn-linear-attention) · 2026-12-03
    - [Online Learning for LLMs：激活保留免重放训练](../../updates/2026-12-01/#online-learning-for-llms) · 2026-12-01
    - [Millie 2：驻留偏置流式推理](../../updates/2026-12-01/#millie-2) · 2026-12-01
@@ -94,7 +95,8 @@ toc = true
    - [AutoQS：大语言模型自动设计量化策略](../../updates/2026-11-12/#autoqs) · 2026-11-12
    - [SpecPilot：面向投机解码的自主算法发现与系统优化](../../updates/2026-11-06/#specpilot) · 2026-11-06
    - [Formulaic：智能体驱动的 AI 基础设施软硬件协同设计](../../updates/2026-10-30/#formulaic-ai) · 2026-10-30
-5. **经验持久化**：把成功改写、失败轨迹及其来源和适用边界结构化沉淀；跨模型与后端检索并交叉不同机制，可减少从零试错和经验误用。
+5. **经验持久化**：把成功改写、失败轨迹及来源和适用边界结构化沉淀；按与目标任务共享的算法信息检索，而非堆叠上下文，可减少从零试错和经验误用。
+   - [Agent Memory Scaling Laws：验证代码的课程缩放律](../../updates/2026-12-05/#agent-memory-scaling-laws) · 2026-12-05
    - [MCP：技能内置与自主任务循环](../../updates/2026-12-01/#mcp) · 2026-12-01
    - [EngineTailor：最小完整推理引擎](../../updates/2026-12-01/#enginetailor) · 2026-12-01
    - [801：小闭环驱动前沿预训练](../../updates/2026-11-29/#801) · 2026-11-29
@@ -113,6 +115,7 @@ toc = true
    - [SpecPilot：面向投机解码的自主算法发现与系统优化](../../updates/2026-11-06/#specpilot) · 2026-11-06
    - [Evolving Agent Teams：可演化智能体团队突破优化局部最优](../../updates/2026-10-29/#evolving-agent-teams) · 2026-10-29
 7. **长程预算评测**：固定时间、算力和成本，在真实仓库与负载上回放；长程表现须同时检验模型推理投入与脚手架续航，短测不足以代表持续自改进。
+   - [AscendInfraBench：开放实现式基础设施评测](../../updates/2026-12-05/#ascendinfrabench) · 2026-12-05
    - [GLM-5.4：训练优化能力跃升](../../updates/2026-12-03/#glm-5-4) · 2026-12-03
    - [SWE-GPU-Bench：仓库级GPU编程评测](../../updates/2026-12-02/#swe-gpu-bench-gpu) · 2026-12-02
    - [Singularity-Bench：AI研发设施自主构建](../../updates/2026-11-20/#singularity-bench-ai) · 2026-11-20
@@ -164,11 +167,12 @@ toc = true
 14. **反馈吞吐扩展**：大规模并行搜索扩容前，先用高可信代理筛选，再提升实机正确性验证与稳定测速吞吐；生成快于反馈时，增加智能体只会堆积待测实验。
     - [A2Optimizer：仿真替代GPU评测](../../updates/2026-12-01/#a2optimizer-gpu) · 2026-12-01
     - [CompoundingKernel：谱系归档式内核进化](../../updates/2026-11-17/#compoundingkernel) · 2026-11-17
-15. **安全有状态沙箱**：生产级编程智能体应以最小权限隔离不可信操作，并原生支持状态持久化、回滚、分岔和迁移；无状态执行不足以承载长程任务。
+15. **安全有状态运行时**：生产级编程智能体应以最小权限隔离不可信操作，并将可变代码与常驻加速器状态解耦；更新须具备可验证身份、事务边界、回滚、分岔与迁移。
+    - [RSInfer：契约化热重载推理引擎](../../updates/2026-12-05/#rsinfer) · 2026-12-05
     - [OpenShell：可定制权限的智能体安全运行时](../../updates/2026-12-02/#openshell) · 2026-12-02
     - [Codex 沙箱：跨平台权限隔离](../../updates/2026-11-19/#codex) · 2026-11-19
     - [CubeSandbox：状态化微虚拟机沙箱](../../updates/2026-11-18/#cubesandbox) · 2026-11-18
-<!-- experience-seen: 2026-11-27/real2simlab 2026-11-29/801 2026-11-29/xing4-1-preview 2026-11-30/a-train 2026-12-01/a2optimizer-gpu 2026-12-01/enginetailor 2026-12-01/gpu 2026-12-01/indexserve 2026-12-01/kernelquest 2026-12-01/mcp 2026-12-01/millie-2 2026-12-01/omokage-gpu 2026-12-01/online-learning-for-llms 2026-12-01/pocketrl 2026-12-01/zenmargin-fp4 2026-12-02/openshell 2026-12-02/selfquant 2026-12-02/slai-t-rex-v2 2026-12-02/swe-gpu-bench-gpu 2026-12-03/car-kv-kv 2026-12-03/cudnn-linear-attention 2026-12-03/fft 2026-12-03/glm-5-4 2026-12-03/item-86 2026-12-03/sealkv 2026-12-04/seed-scaling -->
+<!-- experience-seen: 2026-11-29/801 2026-11-29/xing4-1-preview 2026-11-30/a-train 2026-12-01/a2optimizer-gpu 2026-12-01/enginetailor 2026-12-01/gpu 2026-12-01/indexserve 2026-12-01/kernelquest 2026-12-01/mcp 2026-12-01/millie-2 2026-12-01/omokage-gpu 2026-12-01/online-learning-for-llms 2026-12-01/pocketrl 2026-12-01/zenmargin-fp4 2026-12-02/openshell 2026-12-02/selfquant 2026-12-02/slai-t-rex-v2 2026-12-02/swe-gpu-bench-gpu 2026-12-03/car-kv-kv 2026-12-03/cudnn-linear-attention 2026-12-03/fft 2026-12-03/glm-5-4 2026-12-03/item-86 2026-12-03/sealkv 2026-12-04/seed-scaling 2026-12-05/agent-memory-scaling-laws 2026-12-05/ascendinfrabench 2026-12-05/kacobench 2026-12-05/rsinfer -->
 <!-- research-experience:end -->
 
 ## 相关工作

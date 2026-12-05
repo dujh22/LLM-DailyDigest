@@ -59,12 +59,15 @@ toc = true
    - [参数记忆：可控持久与衰减](../../updates/2026-11-20/#item-63) · 2026-11-20
    - [RegimeCouncil：配对证据路由记忆冲突](../../updates/2026-11-18/#regimecouncil) · 2026-11-18
    - [PEARL：部分偏好漂移下的预测误差自适应选择性遗忘](../../updates/2026-11-06/#pearl) · 2026-11-06
-3. **弱证据分层**：零散行为先进入歧义缓冲区，跨会话聚合并经后续交互确认后再升格为画像规则；反馈应按保真度加权。
+3. **弱证据分层**：零散行为与自述先进入歧义缓冲区；自述偏好须证明比人群强默认更有预测力，言行冲突时主动澄清，经跨会话确认后再按保真度升格。
+   - [偏好询问：声明偏好难预测实际评分](../../updates/2026-12-05/#item-100) · 2026-12-05
    - [Learning through Discernment：辨别式反馈学习](../../updates/2026-11-19/#learning-through-discernment) · 2026-11-19
    - [UAPM：从未来交互学习的不确定性感知动态用户画像](../../updates/2026-11-12/#uapm) · 2026-11-12
    - [WeFair：基于反馈保真度的短视频个性化查询改写](../../updates/2026-11-03/#wefair) · 2026-11-03
    - [HABIT-Bench：评估智能体从长期弱证据中归纳用户习惯](../../updates/2026-10-29/#habit-bench) · 2026-10-29
-4. **证据保真记忆**：长期记忆应保留局部语境与原始证据，按共同评价对象串联多视图；留存依权限与错误代价决策。检索时随查询划分证据边界，并比较更新、冲突与互补。
+4. **证据保真记忆**：长期记忆应保留局部语境与原始证据，事实与情感分路保存，按共同对象串联多视图；留存依权限与错误代价决策，检索先判适用边界再比较更新、冲突与互补。
+   - [GAPMem：边界优先的图约束偏好记忆](../../updates/2026-12-05/#gapmem) · 2026-12-05
+   - [EMMA：情感解耦式记忆管理](../../updates/2026-12-05/#emma) · 2026-12-05
    - [Schema-Mem：事实图谱式演化记忆](../../updates/2026-12-04/#schema-mem) · 2026-12-04
    - [Opinion-Target Memory：观点目标式长期记忆](../../updates/2026-12-03/#opinion-target-memory) · 2026-12-03
    - [D-ACR：查询时动态对话检索](../../updates/2026-12-03/#d-acr) · 2026-12-03
@@ -140,7 +143,7 @@ toc = true
 15. **托管导向指标**：Personal Agent应以事务托管量、完成率、长期托管留存和人工接管率衡量进化收益，而非使用时长或活跃度。
     - [Personal Agent：权限与安全拖慢商业化](../../updates/2026-12-05/#personal-agent) · 2026-12-05
     - [Personal Agent 的北极星指标：从活跃度转向事务托管](../../updates/2026-11-13/#personal-agent) · 2026-11-13
-<!-- experience-seen: 2026-11-28/contextfact 2026-11-28/merit 2026-11-30/oear 2026-12-01/autopersona 2026-12-01/btn 2026-12-01/gistpilot 2026-12-01/jarvis-bench 2026-12-01/memrsi 2026-12-01/mindmem 2026-12-01/prism 2026-12-01/situated-memory 2026-12-01/sleep-time-training 2026-12-01/vernier 2026-12-02/lit 2026-12-03/d-acr 2026-12-03/kuafu-credit 2026-12-03/opinion-target-memory 2026-12-04/jev-digital-twin 2026-12-04/llm 2026-12-04/schema-mem 2026-12-05/personal-agent -->
+<!-- experience-seen: 2026-11-28/contextfact 2026-11-28/merit 2026-11-30/oear 2026-12-01/autopersona 2026-12-01/btn 2026-12-01/gistpilot 2026-12-01/jarvis-bench 2026-12-01/memrsi 2026-12-01/mindmem 2026-12-01/prism 2026-12-01/situated-memory 2026-12-01/sleep-time-training 2026-12-01/vernier 2026-12-02/lit 2026-12-03/d-acr 2026-12-03/kuafu-credit 2026-12-03/opinion-target-memory 2026-12-04/jev-digital-twin 2026-12-04/llm 2026-12-04/schema-mem 2026-12-05/emma 2026-12-05/gapmem 2026-12-05/item-100 2026-12-05/personal-agent -->
 <!-- research-experience:end -->
 
 ## 相关工作
