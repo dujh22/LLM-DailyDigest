@@ -72,6 +72,7 @@ toc = true
    - [CompressionBench：编码智能体自主压缩 LLM 评测](../../updates/2026-11-06/#compressionbench-llm) · 2026-11-06
 3. **跨栈联合优化**：先建模引擎层级依赖和硬件能力，再联动算法、内核、通信与调度；单层最优常非端到端最优。
    - [KACoBench：内核算法协同优化评测](../../updates/2026-12-05/#kacobench) · 2026-12-05
+   - [AutoCache：智能体搜索前缀缓存压缩](../../updates/2026-12-05/#autocache) · 2026-12-05
    - [cuDNN Linear Attention：持久融合线性注意力](../../updates/2026-12-03/#cudnn-linear-attention) · 2026-12-03
    - [Online Learning for LLMs：激活保留免重放训练](../../updates/2026-12-01/#online-learning-for-llms) · 2026-12-01
    - [Millie 2：驻留偏置流式推理](../../updates/2026-12-01/#millie-2) · 2026-12-01
@@ -172,7 +173,7 @@ toc = true
     - [OpenShell：可定制权限的智能体安全运行时](../../updates/2026-12-02/#openshell) · 2026-12-02
     - [Codex 沙箱：跨平台权限隔离](../../updates/2026-11-19/#codex) · 2026-11-19
     - [CubeSandbox：状态化微虚拟机沙箱](../../updates/2026-11-18/#cubesandbox) · 2026-11-18
-<!-- experience-seen: 2026-11-29/801 2026-11-29/xing4-1-preview 2026-11-30/a-train 2026-12-01/a2optimizer-gpu 2026-12-01/enginetailor 2026-12-01/gpu 2026-12-01/indexserve 2026-12-01/kernelquest 2026-12-01/mcp 2026-12-01/millie-2 2026-12-01/omokage-gpu 2026-12-01/online-learning-for-llms 2026-12-01/pocketrl 2026-12-01/zenmargin-fp4 2026-12-02/openshell 2026-12-02/selfquant 2026-12-02/slai-t-rex-v2 2026-12-02/swe-gpu-bench-gpu 2026-12-03/car-kv-kv 2026-12-03/cudnn-linear-attention 2026-12-03/fft 2026-12-03/glm-5-4 2026-12-03/item-86 2026-12-03/sealkv 2026-12-04/seed-scaling 2026-12-05/agent-memory-scaling-laws 2026-12-05/ascendinfrabench 2026-12-05/kacobench 2026-12-05/rsinfer -->
+<!-- experience-seen: 2026-11-29/801 2026-11-29/xing4-1-preview 2026-11-30/a-train 2026-12-01/a2optimizer-gpu 2026-12-01/enginetailor 2026-12-01/gpu 2026-12-01/indexserve 2026-12-01/kernelquest 2026-12-01/mcp 2026-12-01/millie-2 2026-12-01/omokage-gpu 2026-12-01/online-learning-for-llms 2026-12-01/pocketrl 2026-12-01/zenmargin-fp4 2026-12-02/openshell 2026-12-02/selfquant 2026-12-02/slai-t-rex-v2 2026-12-02/swe-gpu-bench-gpu 2026-12-03/car-kv-kv 2026-12-03/cudnn-linear-attention 2026-12-03/fft 2026-12-03/glm-5-4 2026-12-03/item-86 2026-12-03/sealkv 2026-12-04/seed-scaling 2026-12-05/agent-memory-scaling-laws 2026-12-05/ascendinfrabench 2026-12-05/autocache 2026-12-05/kacobench 2026-12-05/rsinfer -->
 <!-- research-experience:end -->
 
 ## 相关工作

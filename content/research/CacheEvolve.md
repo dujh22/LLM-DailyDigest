@@ -67,7 +67,8 @@ toc = true
    - [GaugeRoPE：RoPE兼容潜态执行](../../updates/2026-11-17/#gaugerope-rope) · 2026-11-17
    - [Transformer-FSQ：离散潜变量实现极限 KV-Cache 压缩](../../updates/2026-11-12/#transformer-fsq-kv-cache) · 2026-11-12
    - [DCKV：混合语言模型提示词 KV Cache 的学习式变换编码](../../updates/2026-10-29/#dckv-kv-cache) · 2026-10-29
-3. **冗余表示与重建**：免改基础权重时，优先利用跨层、跨请求共享基、低秩、K/V代数或数值编码冗余做重建或无损压缩；部署需核算带宽、通信、编解码与内核开销。
+3. **冗余表示与重建**：免改基础权重时，优先利用跨层、跨请求共享基、低秩、K/V代数或数值冗余做重建。组合压缩应联合搜索架构、工作负载与重建成本，并核算通信及内核开销。
+   - [AutoCache：智能体搜索前缀缓存压缩](../../updates/2026-12-05/#autocache) · 2026-12-05
    - [Gated DeltaNet：共享值基压缩循环状态](../../updates/2026-12-03/#gated-deltanet) · 2026-12-03
    - [cuDNN Linear Attention：持久融合线性注意力](../../updates/2026-12-03/#cudnn-linear-attention) · 2026-12-03
    - [KVSeal：无损压缩常驻KV缓存](../../updates/2026-12-01/#kvseal-kv) · 2026-12-01
@@ -195,7 +196,8 @@ toc = true
     - [PrefixChain：链式低秩前缀缓存](../../updates/2026-12-01/#prefixchain) · 2026-12-01
     - [FrontierReplay：无切分精确前缀缓存](../../updates/2026-11-20/#frontierreplay) · 2026-11-20
     - [HST：混合线性注意力 LLM 的跨模型状态移交](../../updates/2026-11-08/#hst-llm) · 2026-11-08
-14. **快速权重在线学习**：将循环快权重视为在线学习器时，更新与传播需前缀对齐、归一化、内容门控、选择性遗忘及非扩张约束；遗忘率也可调控推理时长，长距召回需定向激活。
+14. **快速权重在线学习**：将循环快权重视为在线学习器时，更新与传播需前缀对齐、归一化、内容门控、选择性遗忘及非扩张约束。删除历史须传播“从未读过”的反事实状态，不能只抵消原始写入。
+    - [Unwrite：无回放线性记忆删除](../../updates/2026-12-05/#unwrite) · 2026-12-05
     - [Forget Faster, Think Shorter：记忆衰减缩短推理](../../updates/2026-12-01/#forget-faster-think-shorter) · 2026-12-01
     - [Fast Weights Recurrent Transformer：门控精炼固定KV记忆](../../updates/2026-12-01/#fast-weights-recurrent-transformer-kv) · 2026-12-01
     - [Stable Gated DeltaNet-2：对称擦除稳定循环状态](../../updates/2026-11-28/#stable-gated-deltanet-2) · 2026-11-28
@@ -210,7 +212,7 @@ toc = true
     - [LoopCache：置信更新与循环KV缓存](../../updates/2026-11-19/#loopcache-kv) · 2026-11-19
     - [KV Replay：跨迭代缓存复用](../../updates/2026-11-17/#kv-replay) · 2026-11-17
     - [Looped CED：零轮次 KV 增长的递归深度架构](../../updates/2026-11-12/#looped-ced-kv) · 2026-11-12
-<!-- experience-seen: 2026-11-28/item-23 2026-11-28/stable-gated-deltanet-2 2026-11-28/yggdrasil 2026-11-30/zenattention 2026-12-01/evicastkv 2026-12-01/fas-kv 2026-12-01/fast-weights-recurrent-transformer-kv 2026-12-01/forget-faster-think-shorter 2026-12-01/headmem 2026-12-01/indexserve 2026-12-01/item-110 2026-12-01/item-132 2026-12-01/item-162 2026-12-01/kvseal-kv 2026-12-01/millie-2 2026-12-01/olmicro 2026-12-01/pic 2026-12-01/pq-mem 2026-12-01/prefixchain 2026-12-01/ravel-kv 2026-12-01/resque 2026-12-01/sparserepairer-kv 2026-12-01/stepquant 2026-12-01/stiefel-tucker-memory 2026-12-01/suffice 2026-12-01/tala-kv 2026-12-01/tesserakv-kv 2026-12-01/weave 2026-12-01/when-less-memory-helps 2026-12-01/zenmargin-fp4 2026-12-02/direct-access-attention 2026-12-02/met 2026-12-02/sparse-transformer 2026-12-03/alignkv 2026-12-03/anchor 2026-12-03/car-kv-kv 2026-12-03/cudnn-linear-attention 2026-12-03/dla-kv 2026-12-03/gated-deltanet 2026-12-03/generic-not-wrong 2026-12-03/item-54 2026-12-03/item-65 2026-12-03/item-68 2026-12-03/local-affine-quantization-kv 2026-12-03/nca-kv 2026-12-03/pheromonelm 2026-12-03/prism 2026-12-03/sealkv 2026-12-04/policy-forcing-kv 2026-12-05/ark 2026-12-05/minimax-m4 2026-12-05/murl 2026-12-05/pickpack -->
+<!-- experience-seen: 2026-11-28/item-23 2026-11-28/stable-gated-deltanet-2 2026-11-28/yggdrasil 2026-11-30/zenattention 2026-12-01/evicastkv 2026-12-01/fas-kv 2026-12-01/fast-weights-recurrent-transformer-kv 2026-12-01/forget-faster-think-shorter 2026-12-01/headmem 2026-12-01/indexserve 2026-12-01/item-110 2026-12-01/item-132 2026-12-01/item-162 2026-12-01/kvseal-kv 2026-12-01/millie-2 2026-12-01/olmicro 2026-12-01/pic 2026-12-01/pq-mem 2026-12-01/prefixchain 2026-12-01/ravel-kv 2026-12-01/resque 2026-12-01/sparserepairer-kv 2026-12-01/stepquant 2026-12-01/stiefel-tucker-memory 2026-12-01/suffice 2026-12-01/tala-kv 2026-12-01/tesserakv-kv 2026-12-01/weave 2026-12-01/when-less-memory-helps 2026-12-01/zenmargin-fp4 2026-12-02/direct-access-attention 2026-12-02/met 2026-12-02/sparse-transformer 2026-12-03/alignkv 2026-12-03/anchor 2026-12-03/car-kv-kv 2026-12-03/cudnn-linear-attention 2026-12-03/dla-kv 2026-12-03/gated-deltanet 2026-12-03/generic-not-wrong 2026-12-03/item-54 2026-12-03/item-65 2026-12-03/item-68 2026-12-03/local-affine-quantization-kv 2026-12-03/nca-kv 2026-12-03/pheromonelm 2026-12-03/prism 2026-12-03/sealkv 2026-12-04/policy-forcing-kv 2026-12-05/ark 2026-12-05/autocache 2026-12-05/minimax-m4 2026-12-05/murl 2026-12-05/pickpack 2026-12-05/unwrite -->
 <!-- research-experience:end -->
 
 ## 相关工作
