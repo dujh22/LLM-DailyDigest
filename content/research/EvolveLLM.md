@@ -52,7 +52,8 @@ EvolveLLM 是关于**大语言模型自我进化 / 自我改进**的通用研究
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **可审计改进闭环**：递归改进应记录知识状态与失败归因，以受控实验和独立锚点评测验收；须隔离答案键、教师与评审者的共因偏差，平均收益不能排除单项或跨周期退化。
+1. **可审计改进闭环**：递归改进应记录知识状态与失败归因，以受控实验和独立锚点评测验收；须审计裁判可见信息与答案键隔离，因为输入边界会改变测量构念，平均收益也不能排除局部退化。
+   - [裁判视野审计：可见答案改变测量构念](../../updates/2026-12-05/#item-77) · 2026-12-05
    - [Gemini：智能体驱动模型自迭代](../../updates/2026-12-04/#gemini) · 2026-12-04
    - [Taught Alike, Graded Alike：共享评测偏差溯源](../../updates/2026-12-03/#taught-alike-graded-alike) · 2026-12-03
    - [TAME：自改进更新的统计验收](../../updates/2026-12-01/#tame) · 2026-12-01
@@ -76,7 +77,9 @@ EvolveLLM 是关于**大语言模型自我进化 / 自我改进**的通用研究
    - [可执行环境持续学习：执行验证式技能积累](../../updates/2026-12-01/#item-72) · 2026-12-01
    - [The Frontier Must Grow：验证前沿扩展训练](../../updates/2026-11-17/#the-frontier-must-grow) · 2026-11-17
    - [A-RSI：零数据多模态递归自我改进的自适应任务刷新](../../updates/2026-10-31/#a-rsi) · 2026-10-31
-3. **奖励准则共演化**：开放任务中固定或仅看结果的奖励容易失真，并放大高回报捷径或潜伏后门；应让准则随策略演化，异质信号先校准到共同概率语义，再用独立标签审计异常。
+3. **奖励与更新校准**：开放任务中固定或仅看结果的奖励易放大捷径与后门；应让准则随策略演化，并区分证据缺失与读出偏置。异质信号和离策略校正须按实际作用粒度对齐。
+   - [SeqSC：序列级分数中心化](../../updates/2026-12-05/#seqsc) · 2026-12-05
+   - [CrossExam：状态读出修复视觉误判](../../updates/2026-12-05/#crossexam) · 2026-12-05
    - [MOPA：概率优势三信号融合](../../updates/2026-12-03/#mopa) · 2026-12-03
    - [Scrutinizing the Scrutinizer：奖励对齐诱发评判博弈](../../updates/2026-12-01/#scrutinizing-the-scrutinizer) · 2026-12-01
    - [良性强化学习放大潜伏后门](../../updates/2026-11-30/#item-37) · 2026-11-30
@@ -100,7 +103,8 @@ EvolveLLM 是关于**大语言模型自我进化 / 自我改进**的通用研究
    - [Recursa：递归自我改进的基础模型系统](../../updates/2026-11-06/#recursa) · 2026-11-06
    - [跨任务耦合驱动无监督 RLVR 策略坍缩](../../updates/2026-10-29/#rlvr) · 2026-10-29
    - [CaLLM：基于非参数适配器路由的持续适应](../../updates/2026-10-29/#callm) · 2026-10-29
-5. **巩固与能力回放**：持续更新要区分读出错配、塑性丧失与真实遗忘；可回放成功轨迹，或用迁移约束强的无语义锚点限制参数与输出漂移，并监测任务切换后的预激活负漂移。
+5. **巩固与能力回放**：持续更新要区分读出错配、塑性丧失与真实遗忘；可用成功轨迹回放、无语义锚点或契约相对残差，维护未来可调用关系并监测任务切换后的漂移。
+   - [GRC：残差闭包统一持续学习](../../updates/2026-12-05/#grc) · 2026-12-05
    - [RETENTION PROBE：后训练鲁棒性的几何选择性](../../updates/2026-12-01/#retention-probe) · 2026-12-01
    - [kunekune：曲率匹配保持塑性](../../updates/2026-12-01/#kunekune) · 2026-12-01
    - [CFA：无内容锚点抗遗忘](../../updates/2026-12-01/#cfa) · 2026-12-01
@@ -209,7 +213,7 @@ EvolveLLM 是关于**大语言模型自我进化 / 自我改进**的通用研究
     - [CoEvoBench：模型与脚手架协同演化](../../updates/2026-11-23/#coevobench) · 2026-11-23
     - [Piccolo：模型数据协同自进化](../../updates/2026-11-20/#piccolo) · 2026-11-20
     - [Evo²：权重与Harness协同进化](../../updates/2026-11-20/#evo-harness) · 2026-11-20
-<!-- experience-seen: 2026-11-28/item-21 2026-11-28/item-23 2026-11-28/item-28 2026-11-28/stable-gated-deltanet-2 2026-11-28/step-grm 2026-11-29/801 2026-11-30/bregman-tilting 2026-11-30/deepmind-rsi 2026-11-30/endogenous-forgetting 2026-11-30/it-rft 2026-11-30/item-37 2026-12-01/altum 2026-12-01/asft 2026-12-01/cfa 2026-12-01/crossfeed 2026-12-01/gemini 2026-12-01/item-138 2026-12-01/item-72 2026-12-01/kunekune 2026-12-01/mllm-as-an-annotator 2026-12-01/online-learning-for-llms 2026-12-01/opsd 2026-12-01/opsd-2 2026-12-01/recast 2026-12-01/resolution-blind-spot 2026-12-01/retention-probe 2026-12-01/rfpo 2026-12-01/scrutinizing-the-scrutinizer 2026-12-01/tame 2026-12-01/wsp 2026-12-02/infix-v1 2026-12-02/item-45 2026-12-02/item-49 2026-12-02/lit 2026-12-02/remvp 2026-12-02/sampler-drift 2026-12-02/selfquant 2026-12-03/apt 2026-12-03/cogarch 2026-12-03/gc-llm 2026-12-03/item-69 2026-12-03/mopa 2026-12-03/opse 2026-12-03/ssa 2026-12-03/taught-alike-graded-alike 2026-12-04/gemini 2026-12-05/recurloop-transformer -->
+<!-- experience-seen: 2026-11-28/item-21 2026-11-28/item-23 2026-11-28/item-28 2026-11-28/stable-gated-deltanet-2 2026-11-28/step-grm 2026-11-29/801 2026-11-30/bregman-tilting 2026-11-30/deepmind-rsi 2026-11-30/endogenous-forgetting 2026-11-30/it-rft 2026-11-30/item-37 2026-12-01/altum 2026-12-01/asft 2026-12-01/cfa 2026-12-01/crossfeed 2026-12-01/gemini 2026-12-01/item-138 2026-12-01/item-72 2026-12-01/kunekune 2026-12-01/mllm-as-an-annotator 2026-12-01/online-learning-for-llms 2026-12-01/opsd 2026-12-01/opsd-2 2026-12-01/recast 2026-12-01/resolution-blind-spot 2026-12-01/retention-probe 2026-12-01/rfpo 2026-12-01/scrutinizing-the-scrutinizer 2026-12-01/tame 2026-12-01/wsp 2026-12-02/infix-v1 2026-12-02/item-45 2026-12-02/item-49 2026-12-02/lit 2026-12-02/remvp 2026-12-02/sampler-drift 2026-12-02/selfquant 2026-12-03/apt 2026-12-03/cogarch 2026-12-03/gc-llm 2026-12-03/item-69 2026-12-03/mopa 2026-12-03/opse 2026-12-03/ssa 2026-12-03/taught-alike-graded-alike 2026-12-04/gemini 2026-12-05/crossexam 2026-12-05/grc 2026-12-05/item-77 2026-12-05/recurloop-transformer 2026-12-05/seqsc -->
 <!-- research-experience:end -->
 
 ## 相关工作

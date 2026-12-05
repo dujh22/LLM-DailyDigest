@@ -82,7 +82,10 @@ toc = true
    - [表面之下：智能体演化中被忽视的可靠性、成本与迁移问题](../../updates/2026-11-08/#item-41) · 2026-11-08
    - [智能体脚手架显著影响固定 LLM 的银行合规表现](../../updates/2026-11-05/#llm-2) · 2026-11-05
    - [TraceTrial-Bench：智能体运行框架可靠性与故障归因基准](../../updates/2026-10-29/#tracetrial-bench) · 2026-10-29
-3. **全链路证据留痕**：过程归因应记录会话、决策、工具调用、状态与产物的可验证关联，并声明证据边界；服务方自报Token或推理强度不可信时，应以随机配对和序贯检验外部审计。
+3. **全链路证据留痕**：过程归因应记录会话、决策、工具、状态与产物的可验证关联，将事实与原因推断分层，并以行动前可见证据约束推理主张；自报不可信时用随机配对和序贯检验外审。
+   - [TraceWitness：执行证据锚定评测](../../updates/2026-12-05/#tracewitness) · 2026-12-05
+   - [Syllo-Eval：轨迹式事后评测](../../updates/2026-12-05/#syllo-eval) · 2026-12-05
+   - [四阶段证据化轨迹诊断](../../updates/2026-12-05/#item-40) · 2026-12-05
    - [PrevisWorld：多层3D预演评测](../../updates/2026-12-04/#previsworld-3d) · 2026-12-04
    - [智能体技能摄取与转化审计](../../updates/2026-12-03/#item-47) · 2026-12-03
    - [openJiuwen：长程桌面操作闭环脚手架](../../updates/2026-12-01/#openjiuwen) · 2026-12-01
@@ -103,7 +106,8 @@ toc = true
    - [AgentFaultBench：状态验证式故障恢复评测](../../updates/2026-11-17/#agentfaultbench) · 2026-11-17
    - [长程智能体失败归因需执行反事实：迈向报告标准](../../updates/2026-11-06/#item-46) · 2026-11-06
    - [EnvOS：动态环境下计算机使用智能体的审计与证据评估](../../updates/2026-10-30/#envos) · 2026-10-30
-5. **前缀定位故障传播**：逐前缀定位最早关键错误，再用其局部证据诊断传播、反证忽略与恢复，比整段轨迹审读更准确且少受无关信息干扰。
+5. **前缀定位故障传播**：逐前缀或对照成功轨迹定位首个关键分歧，再以局部修改能否恢复区分行为不稳与能力缺口；这比整段轨迹审读更准确。
+   - [Trace Comparison：首分歧轨迹诊断](../../updates/2026-12-05/#trace-comparison) · 2026-12-05
    - [失败成本：错误历史的持续代价](../../updates/2026-12-01/#item-214) · 2026-12-01
    - [RecordRoute：定位引导的故障诊断](../../updates/2026-11-26/#recordroute) · 2026-11-26
    - [Instrumenting Failure：逐决策节点评测](../../updates/2026-11-17/#instrumenting-failure) · 2026-11-17
@@ -175,7 +179,7 @@ toc = true
     - [Transport-Safe Evaluation：轨迹感知的随时有效审计](../../updates/2026-11-25/#transport-safe-evaluation) · 2026-11-25
     - [Verification Transport：抽象边界验证迁移](../../updates/2026-11-16/#verification-transport) · 2026-11-16
     - [EnvOS：动态环境下计算机使用智能体的审计与证据评估](../../updates/2026-10-30/#envos) · 2026-10-30
-<!-- experience-seen: 2026-11-30/swap 2026-12-01/flashevolve 2026-12-01/harness 2026-12-01/item-214 2026-12-01/jev 2026-12-01/lookout 2026-12-01/model-or-scaffold 2026-12-01/multiverse 2026-12-01/omokage-gpu 2026-12-01/openjiuwen 2026-12-01/sirca 2026-12-01/tae-bench 2026-12-02/redundant-checks-before-action 2026-12-03/bac-77 2026-12-03/item-47 2026-12-03/pse 2026-12-03/terminal-bench-swe-bench 2026-12-03/witness 2026-12-04/harnessminusminus 2026-12-04/previsworld-3d 2026-12-05/screenspot-efficiency-gui -->
+<!-- experience-seen: 2026-11-30/swap 2026-12-01/flashevolve 2026-12-01/harness 2026-12-01/item-214 2026-12-01/jev 2026-12-01/lookout 2026-12-01/model-or-scaffold 2026-12-01/multiverse 2026-12-01/omokage-gpu 2026-12-01/openjiuwen 2026-12-01/sirca 2026-12-01/tae-bench 2026-12-02/redundant-checks-before-action 2026-12-03/bac-77 2026-12-03/item-47 2026-12-03/pse 2026-12-03/terminal-bench-swe-bench 2026-12-03/witness 2026-12-04/harnessminusminus 2026-12-04/previsworld-3d 2026-12-05/item-40 2026-12-05/screenspot-efficiency-gui 2026-12-05/syllo-eval 2026-12-05/trace-comparison 2026-12-05/tracewitness -->
 <!-- research-experience:end -->
 
 ## 相关工作

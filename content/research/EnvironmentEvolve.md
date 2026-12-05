@@ -120,7 +120,8 @@ toc = true
 9. **可控多样性缩放**：应分别控制世界结构、工具、任务和数据库多样性，以归因环境规模的泛化收益并规划预算；导航中扩展结构分布通常优于固定世界重复采样。
    - [LightNav-0.5：程序化世界扩展导航](../../updates/2026-12-04/#lightnav-0-5) · 2026-12-04
    - [可控环境合成揭示工具使用智能体缩放定律](../../updates/2026-10-29/#item-58) · 2026-10-29
-10. **动态证据验证**：动态环境中应组合 GUI 探索、代码检查和领域规则收集证据，并区分智能体失误、环境漂移与评分器错误。
+10. **动态证据验证**：动态环境中应组合界面探索、代码检查、数据库状态与领域规则取证，并区分智能体失误、环境漂移和评分器错误；并发写入还需由事务锁与提交前安全门兜底。
+    - [EnterpriseSim：并发事务可靠性评测](../../updates/2026-12-05/#enterprisesim) · 2026-12-05
     - [CUA-SEE：任务验证器协同演化](../../updates/2026-11-25/#cua-see) · 2026-11-25
     - [BenchMint：任务与评分联合构建](../../updates/2026-11-25/#benchmint) · 2026-11-25
     - [Gandalf：量规驱动的环境对齐验证](../../updates/2026-11-19/#gandalf) · 2026-11-19
@@ -174,7 +175,7 @@ toc = true
     - [MobileGym-Lite：完整覆盖与功能裁剪](../../updates/2026-11-19/#mobilegym-lite) · 2026-11-19
     - [RISE：全图交互环境扩展](../../updates/2026-11-17/#rise) · 2026-11-17
     - [EnvOpt：自动优化智能体的固定环境](../../updates/2026-11-06/#envopt) · 2026-11-06
-<!-- experience-seen: 2026-11-28/gremlin 2026-11-28/memphis 2026-11-30/counterfactual-debugging 2026-12-01/agentassemble 2026-12-01/argus 2026-12-01/behaviorpilot 2026-12-01/enrealworld-4d 2026-12-01/envopt 2026-12-01/item-175 2026-12-01/item-72 2026-12-01/origent 2026-12-01/scigenesis 2026-12-01/seed-evolve-x 2026-12-01/signed-rl-environments 2026-12-01/stateforge 2026-12-01/string 2026-12-01/tensororbit 2026-12-02/eva 2026-12-02/rift 2026-12-02/se-jepa 2026-12-03/cohereworld 2026-12-03/cuanything 2026-12-03/dr-tulu-2 2026-12-03/loop2scenic 2026-12-03/roboescape 2026-12-03/robouniverse-10k 2026-12-03/webrelay 2026-12-04/lightnav-0-5 2026-12-04/programgen 2026-12-05/harbor 2026-12-05/usdcraft-v2 -->
+<!-- experience-seen: 2026-11-28/gremlin 2026-11-28/memphis 2026-11-30/counterfactual-debugging 2026-12-01/agentassemble 2026-12-01/argus 2026-12-01/behaviorpilot 2026-12-01/enrealworld-4d 2026-12-01/envopt 2026-12-01/item-175 2026-12-01/item-72 2026-12-01/origent 2026-12-01/scigenesis 2026-12-01/seed-evolve-x 2026-12-01/signed-rl-environments 2026-12-01/stateforge 2026-12-01/string 2026-12-01/tensororbit 2026-12-02/eva 2026-12-02/rift 2026-12-02/se-jepa 2026-12-03/cohereworld 2026-12-03/cuanything 2026-12-03/dr-tulu-2 2026-12-03/loop2scenic 2026-12-03/roboescape 2026-12-03/robouniverse-10k 2026-12-03/webrelay 2026-12-04/lightnav-0-5 2026-12-04/programgen 2026-12-05/enterprisesim 2026-12-05/harbor 2026-12-05/usdcraft-v2 -->
 <!-- research-experience:end -->
 
 ## 相关工作

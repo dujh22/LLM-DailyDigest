@@ -45,6 +45,7 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **混合记忆分工**：长上下文用滑窗保局部、快慢循环状态承载全局，并以锚点或内容记忆补检索；训练须防局部循环捷径截走跨层检索信号。大容量循环用树路由解耦容量与延迟，跨层状态控制重置。
+   - [Ark：逐词元注意力核路由](../../updates/2026-12-05/#ark) · 2026-12-05
    - [PRISM：递归隐式流记忆](../../updates/2026-12-03/#prism) · 2026-12-03
    - [混合语言模型：循环写键、注意力读值](../../updates/2026-12-03/#item-54) · 2026-12-03
    - [MeT：独立扩展视觉记忆](../../updates/2026-12-02/#met) · 2026-12-02
@@ -116,6 +117,7 @@ toc = true
    - [递归稀疏注意力：以对数成本外推至百万词元](../../updates/2026-11-06/#item-22) · 2026-11-06
    - [CISA：用分块索引稀疏注意力改造稠密注意力模型](../../updates/2026-11-06/#cisa) · 2026-11-06
 6. **自适应压缩决策**：按任务语义、请求风险及条件增益决定压缩与保留；未知查询用代理查询或未来注意力前瞻，并连续保留低冗余证据块。以反馈联合优化成本与行为漂移，另测精确召回和随机对照。
+   - [MURL：强化学习式视觉记忆更新](../../updates/2026-12-05/#murl) · 2026-12-05
    - [Policy Forcing：学习式KV缓存掩码](../../updates/2026-12-04/#policy-forcing-kv) · 2026-12-04
    - [Generic, Not Wrong：视觉缓存剪枝行为漂移](../../updates/2026-12-03/#generic-not-wrong) · 2026-12-03
    - [CAR-KV：条件式视觉KV增量传输](../../updates/2026-12-03/#car-kv-kv) · 2026-12-03
@@ -139,7 +141,8 @@ toc = true
    - [TruSuCo：局部续写驱动的状态压缩](../../updates/2026-11-25/#trusuco) · 2026-11-25
    - [MaxIM：基于强化学习的最大信息增量摘要](../../updates/2026-11-12/#maxim) · 2026-11-12
    - [KV Cache 淘汰的门控机制](../../updates/2026-11-08/#kv-cache) · 2026-11-08
-8. **层头稀疏配置**：稀疏与压缩预算应随词元、层、头和生成阶段动态配置，并以覆盖率修复失效头、高熵时刷新；但动态Top-k无法消除有限深度的信息通路瓶颈，关键层需保留全局通路。
+8. **层头稀疏配置**：稀疏预算应随词元、层、头和阶段动态配置；窗口外推配合相对位置重映射，并以覆盖率修复失效头、高熵刷新。动态Top-k仍受有限深度通路瓶颈约束，关键层保留全局通路。
+   - [PickPack：稀疏注意力扩展百万上下文](../../updates/2026-12-05/#pickpack) · 2026-12-05
    - [NCA：非均匀KV压缩注意力](../../updates/2026-12-03/#nca-kv) · 2026-12-03
    - [Sparse Transformer：稀疏注意力平均情形下界](../../updates/2026-12-02/#sparse-transformer) · 2026-12-02
    - [SparseRepairer：熵触发KV刷新](../../updates/2026-12-01/#sparserepairer-kv) · 2026-12-01
@@ -207,7 +210,7 @@ toc = true
     - [LoopCache：置信更新与循环KV缓存](../../updates/2026-11-19/#loopcache-kv) · 2026-11-19
     - [KV Replay：跨迭代缓存复用](../../updates/2026-11-17/#kv-replay) · 2026-11-17
     - [Looped CED：零轮次 KV 增长的递归深度架构](../../updates/2026-11-12/#looped-ced-kv) · 2026-11-12
-<!-- experience-seen: 2026-11-27/molt-kv 2026-11-28/item-23 2026-11-28/stable-gated-deltanet-2 2026-11-28/yggdrasil 2026-11-30/zenattention 2026-12-01/evicastkv 2026-12-01/fas-kv 2026-12-01/fast-weights-recurrent-transformer-kv 2026-12-01/forget-faster-think-shorter 2026-12-01/headmem 2026-12-01/indexserve 2026-12-01/item-110 2026-12-01/item-132 2026-12-01/item-162 2026-12-01/kvseal-kv 2026-12-01/millie-2 2026-12-01/olmicro 2026-12-01/pic 2026-12-01/pq-mem 2026-12-01/prefixchain 2026-12-01/ravel-kv 2026-12-01/resque 2026-12-01/sparserepairer-kv 2026-12-01/stepquant 2026-12-01/stiefel-tucker-memory 2026-12-01/suffice 2026-12-01/tala-kv 2026-12-01/tesserakv-kv 2026-12-01/weave 2026-12-01/when-less-memory-helps 2026-12-01/zenmargin-fp4 2026-12-02/direct-access-attention 2026-12-02/met 2026-12-02/sparse-transformer 2026-12-03/alignkv 2026-12-03/anchor 2026-12-03/car-kv-kv 2026-12-03/cudnn-linear-attention 2026-12-03/dla-kv 2026-12-03/gated-deltanet 2026-12-03/generic-not-wrong 2026-12-03/item-54 2026-12-03/item-65 2026-12-03/item-68 2026-12-03/local-affine-quantization-kv 2026-12-03/nca-kv 2026-12-03/pheromonelm 2026-12-03/prism 2026-12-03/sealkv 2026-12-04/policy-forcing-kv -->
+<!-- experience-seen: 2026-11-28/item-23 2026-11-28/stable-gated-deltanet-2 2026-11-28/yggdrasil 2026-11-30/zenattention 2026-12-01/evicastkv 2026-12-01/fas-kv 2026-12-01/fast-weights-recurrent-transformer-kv 2026-12-01/forget-faster-think-shorter 2026-12-01/headmem 2026-12-01/indexserve 2026-12-01/item-110 2026-12-01/item-132 2026-12-01/item-162 2026-12-01/kvseal-kv 2026-12-01/millie-2 2026-12-01/olmicro 2026-12-01/pic 2026-12-01/pq-mem 2026-12-01/prefixchain 2026-12-01/ravel-kv 2026-12-01/resque 2026-12-01/sparserepairer-kv 2026-12-01/stepquant 2026-12-01/stiefel-tucker-memory 2026-12-01/suffice 2026-12-01/tala-kv 2026-12-01/tesserakv-kv 2026-12-01/weave 2026-12-01/when-less-memory-helps 2026-12-01/zenmargin-fp4 2026-12-02/direct-access-attention 2026-12-02/met 2026-12-02/sparse-transformer 2026-12-03/alignkv 2026-12-03/anchor 2026-12-03/car-kv-kv 2026-12-03/cudnn-linear-attention 2026-12-03/dla-kv 2026-12-03/gated-deltanet 2026-12-03/generic-not-wrong 2026-12-03/item-54 2026-12-03/item-65 2026-12-03/item-68 2026-12-03/local-affine-quantization-kv 2026-12-03/nca-kv 2026-12-03/pheromonelm 2026-12-03/prism 2026-12-03/sealkv 2026-12-04/policy-forcing-kv 2026-12-05/ark 2026-12-05/minimax-m4 2026-12-05/murl 2026-12-05/pickpack -->
 <!-- research-experience:end -->
 
 ## 相关工作

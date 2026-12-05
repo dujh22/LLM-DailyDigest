@@ -44,7 +44,9 @@ toc = true
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **可执行验证优先**：自进化优先用于可自动执行验证的任务；分布变化时还应在部署前缀上复验候选。验证器须与生成器权限分离，只门控任务级义务，代码在无密钥隔离环境运行。
+1. **可执行验证优先**：自进化优先用于可自动执行验证且模型具备工具能力的任务；分布漂移时按验证结果级联微调与脚手架。验证器须权限分离、只门控任务义务，代码在无密钥隔离环境运行。
+   - [VeriPower：设计验证螺旋协同](../../updates/2026-12-05/#veripower) · 2026-12-05
+   - [执行验证式量子代码移植](../../updates/2026-12-05/#item-99) · 2026-12-05
    - [AgenticEvolve：智能体演化搜索暴胀势](../../updates/2026-12-04/#agenticevolve) · 2026-12-04
    - [Self-Validating Heuristics：前缀回放式运行时验证](../../updates/2026-12-03/#self-validating-heuristics) · 2026-12-03
    - [Review by Exception：审查验证而非代码](../../updates/2026-12-03/#review-by-exception) · 2026-12-03
@@ -64,7 +66,8 @@ toc = true
    - [EvoTrias：智能体程序进化的权力分立架构](../../updates/2026-11-13/#evotrias) · 2026-11-13
    - [AI 智能体自主优化原子模拟数值算法](../../updates/2026-11-12/#item-94) · 2026-11-12
    - [ServerBench：编码智能体设计专用 LLM 服务系统的评测基准](../../updates/2026-11-06/#serverbench-llm) · 2026-11-06
-2. **证据边界校准**：代码评判不能只看单一参考、模型分、可执行性或最终外观；应联合检查规格、测试、可执行中间状态与产品质量，并排查误过、泄漏、越权和隐蔽捷径。
+2. **证据边界校准**：代码评判不能只看单一参考、模型分、可执行性或验证器奖励；应联合规格、测试、中间状态与产品质量，并用独立反作弊或任务标准排查误过、泄漏、越权和捷径。
+   - [TMin：自适应任务池高效后训练](../../updates/2026-12-05/#tmin) · 2026-12-05
    - [ReproBoundary：科研复现边界评测](../../updates/2026-12-04/#reproboundary) · 2026-12-04
    - [VideoRSI：程序级四维验证自改进](../../updates/2026-12-03/#videorsi) · 2026-12-03
    - [MergeReady-Bench：超越测试通过的合并评测](../../updates/2026-12-03/#mergeready-bench) · 2026-12-03
@@ -83,6 +86,7 @@ toc = true
    - [AutoRefine：基于工作流结果自动校准代码评判器](../../updates/2026-11-12/#autorefine) · 2026-11-12
    - [不可能代码，评分几乎不变：代码评判模型复现实验](../../updates/2026-11-03/#item-39) · 2026-11-03
 3. **目标硬件闭环**：系统性能搜索须闭环到目标硬件实测；跨后端迁移还需显式建模硬件能力、栈级依赖与成本。
+   - [AscendInfraBench：开放实现式基础设施评测](../../updates/2026-12-05/#ascendinfrabench) · 2026-12-05
    - [可移植FFT：智能体驱动跨平台优化](../../updates/2026-12-03/#fft) · 2026-12-03
    - [Omokage：GPU内核优化轨迹审计](../../updates/2026-12-01/#omokage-gpu) · 2026-12-01
    - [最小二乘算法发现：语言模型引导演化搜索](../../updates/2026-12-01/#item-81) · 2026-12-01
@@ -111,7 +115,8 @@ toc = true
    - [腾讯混元发布终端智能体递归自我改进框架 Terminal-RSI](../../updates/2026-11-12/#terminal-rsi) · 2026-11-12
    - [VISTA：机器人通过自编程实现不动权重的具身自进化](../../updates/2026-11-08/#vista) · 2026-11-08
    - [HEMO：面向多目标组合优化的脚手架自演化](../../updates/2026-10-30/#hemo) · 2026-10-30
-5. **持久记忆复用**：开放式演化应只保存带来源、采纳状态和实测结果的结构化经验、轨迹与工具，并按任务检索；在留出任务持续证伪，及时回滚泄漏或无效规则。
+5. **持久记忆复用**：开放式演化只保存带来源、采纳状态和实测结果的结构化经验、轨迹与工具；按共享算法信息检索而非堆大上下文，并在留出任务证伪、回滚泄漏或无效规则。
+   - [Agent Memory Scaling Laws：验证代码的课程缩放律](../../updates/2026-12-05/#agent-memory-scaling-laws) · 2026-12-05
    - [ChipArc：验证器门控共享记忆](../../updates/2026-12-01/#chiparc) · 2026-12-01
    - [BECOS：溯源式会话证据记忆](../../updates/2026-12-01/#becos) · 2026-12-01
    - [GameAnything：灵感驱动可玩世界生成](../../updates/2026-11-28/#gameanything) · 2026-11-28
@@ -154,7 +159,8 @@ toc = true
    - [DFPO：单轨迹直接反馈优化](../../updates/2026-11-28/#dfpo) · 2026-11-28
    - [SWE-Trail：历史引导的编码智能体轨迹收集](../../updates/2026-11-04/#swe-trail) · 2026-11-04
    - [ReTerm：让Code Agent从失败恢复中递归自我改进](../../updates/2026-11-04/#reterm-code-agent) · 2026-11-04
-9. **持续演化防漂移**：长程执行、上下文压缩与脚手架连续改写都会漂移或遗忘；压缩须保留既有决策及行动痕迹，并用独立监控、历史回归集和非退化档案约束更新。
+9. **持续演化防漂移**：长程执行、上下文压缩与脚手架改写会漂移或遗忘；压缩须保留决策与行动痕迹，高噪声更新须做阶段归因，并由统计门控、独立监控和历史回归约束。
+   - [StageGate-RSI：阶段解耦归因与统计门控](../../updates/2026-12-05/#stagegate-rsi) · 2026-12-05
    - [TC：保持元认知连续性的上下文压缩](../../updates/2026-12-01/#item-132) · 2026-12-01
    - [OOAS：聚合反馈驱动的动态转向](../../updates/2026-11-28/#ooas) · 2026-11-28
    - [Wactorz：自编写边缘智能体运行时](../../updates/2026-11-25/#wactorz) · 2026-11-25
@@ -210,7 +216,9 @@ toc = true
     - [EngineAgent：感知推理栈层级与硬件能力的端侧推理引擎智能体](../../updates/2026-11-12/#engineagent) · 2026-11-12
     - [RecRSI：机制引导的推荐算法自动发现框架](../../updates/2026-11-06/#recrsi) · 2026-11-06
     - [KernelSeek：问题驱动的 GPU 内核优化智能体](../../updates/2026-11-06/#kernelseek-gpu) · 2026-11-06
-13. **端到端收益核算**：比较模型、上下文或工具时，应固定其余脚手架与强基线，报告逐题重合与跨智能体方差，并按有效状态变化核算词元和执行成本；可用随时有效检验与历史复用提前止评。
+13. **端到端收益核算**：比较模型、搜索策略或自改写时，应固定其余脚手架与强基线，在统一有效计算口径下比较能力增益而非结构变化。报告逐题重合、跨智能体方差与边际收益。
+    - [SFPG：强弱模型接力程序搜索](../../updates/2026-12-05/#sfpg) · 2026-12-05
+    - [Self-Applying Improvers：同预算检验递归自改进](../../updates/2026-12-05/#self-applying-improvers) · 2026-12-05
     - [TS-RSI：等结构基线审计递归改进](../../updates/2026-12-01/#ts-rsi) · 2026-12-01
     - [FlashEvolve：词元公平的短程精炼](../../updates/2026-12-01/#flashevolve) · 2026-12-01
     - [Compact MoE：编码脚手架协作差异](../../updates/2026-12-01/#compact-moe) · 2026-12-01
@@ -237,7 +245,7 @@ toc = true
 15. **义务驱动终止**：补丁满足全部任务义务后应触发独立终止判定；无上限的继续探索会浪费预算，甚至撤销已正确的解。
     - [Evidence Interpretation：检查证据边界判定](../../updates/2026-11-19/#evidence-interpretation) · 2026-11-19
     - [终止滞后：编程智能体早已解题却迟迟不停](../../updates/2026-11-13/#item-32) · 2026-11-13
-<!-- experience-seen: 2026-11-28/dfpo 2026-11-28/gameanything 2026-11-28/kolpona 2026-11-28/ooas 2026-11-30/evoscore 2026-11-30/llm-aad 2026-11-30/minimax 2026-11-30/repair-witnesses 2026-11-30/rsa-896-ai-gpu 2026-11-30/skyladder 2026-12-01/atpo 2026-12-01/becos 2026-12-01/branchcert 2026-12-01/brapo 2026-12-01/chiparc 2026-12-01/compact-moe 2026-12-01/flashevolve 2026-12-01/item-132 2026-12-01/item-202 2026-12-01/item-4 2026-12-01/item-81 2026-12-01/ldv-rsi 2026-12-01/omokage-gpu 2026-12-01/origent 2026-12-01/par-for-the-proof 2026-12-01/playcompass 2026-12-01/playsmith 2026-12-01/shapevo-fe-shap 2026-12-01/solution-factory 2026-12-01/ts-rsi 2026-12-02/gameswe 2026-12-02/opal 2026-12-03/beyond-equivalence 2026-12-03/fft 2026-12-03/gigaevo-robotics 2026-12-03/mergeready-bench 2026-12-03/releasesynth 2026-12-03/review-by-exception 2026-12-03/self-validating-heuristics 2026-12-03/videorsi 2026-12-03/when-does-feedback-help 2026-12-04/agenticevolve 2026-12-04/programgen 2026-12-04/reproboundary 2026-12-05/agentic-geometric-perception -->
+<!-- experience-seen: 2026-11-28/dfpo 2026-11-28/gameanything 2026-11-28/kolpona 2026-11-28/ooas 2026-11-30/evoscore 2026-11-30/llm-aad 2026-11-30/minimax 2026-11-30/repair-witnesses 2026-11-30/rsa-896-ai-gpu 2026-11-30/skyladder 2026-12-01/atpo 2026-12-01/becos 2026-12-01/branchcert 2026-12-01/brapo 2026-12-01/chiparc 2026-12-01/compact-moe 2026-12-01/flashevolve 2026-12-01/item-132 2026-12-01/item-202 2026-12-01/item-4 2026-12-01/item-81 2026-12-01/ldv-rsi 2026-12-01/omokage-gpu 2026-12-01/origent 2026-12-01/par-for-the-proof 2026-12-01/playcompass 2026-12-01/playsmith 2026-12-01/shapevo-fe-shap 2026-12-01/solution-factory 2026-12-01/ts-rsi 2026-12-02/gameswe 2026-12-02/opal 2026-12-03/beyond-equivalence 2026-12-03/fft 2026-12-03/gigaevo-robotics 2026-12-03/mergeready-bench 2026-12-03/releasesynth 2026-12-03/review-by-exception 2026-12-03/self-validating-heuristics 2026-12-03/videorsi 2026-12-03/when-does-feedback-help 2026-12-04/agenticevolve 2026-12-04/programgen 2026-12-04/reproboundary 2026-12-05/agent-memory-scaling-laws 2026-12-05/agentic-geometric-perception 2026-12-05/ascendinfrabench 2026-12-05/generative-cryptography 2026-12-05/item-99 2026-12-05/self-applying-improvers 2026-12-05/sfpg 2026-12-05/stagegate-rsi 2026-12-05/tmin 2026-12-05/veripower -->
 <!-- research-experience:end -->
 
 ## 相关工作

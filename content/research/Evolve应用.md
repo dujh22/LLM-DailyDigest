@@ -45,12 +45,15 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **科研协作闭环**：科研与模型研发应把智能体、专家判断、实验资源和可接续记录纳入同一闭环；专家优先限定搜索空间、解释反馈，优化器负责噪声下精搜。
+   - [数字鼠：闭环活体实验建模](../../updates/2026-12-05/#item-23) · 2026-12-05
+   - [AutoCon：多智能体临床后训练](../../updates/2026-12-05/#autocon) · 2026-12-05
    - [FLEX：专家引导的闭环添加剂发现](../../updates/2026-12-02/#flex) · 2026-12-02
    - [EGBO：专家选域式贝叶斯优化](../../updates/2026-12-02/#egbo) · 2026-12-02
    - [Praxist-RA：人类引导递归改进](../../updates/2026-12-01/#praxist-ra) · 2026-12-01
    - [Gemini：研发流水线递归自改进](../../updates/2026-12-01/#gemini) · 2026-12-01
    - [HFM：开放式自主科研协作](../../updates/2026-11-25/#hfm) · 2026-11-25
 2. **组件工具闭环**：工具或组件密集场景应统一描述、接口与兼容关系，沉淀已验证工作流，并检查可执行中间状态；仅评判最终输出会漏掉结构错误。
+   - [Physical Coding：物理接口复用旧设备](../../updates/2026-12-05/#physical-coding) · 2026-12-05
    - [VideoRSI：程序级四维验证自改进](../../updates/2026-12-03/#videorsi) · 2026-12-03
    - [Sage-Med-Harness：协同演进医疗组件生态](../../updates/2026-12-03/#sage-med-harness) · 2026-12-03
    - [Fin-RSI：统一金融技能与自改进](../../updates/2026-11-25/#fin-rsi) · 2026-11-25
@@ -58,6 +61,7 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
    - [智能体辅助气候模型权重编辑](../../updates/2026-12-02/#item-60) · 2026-12-02
    - [Weight Coding：智能体直接编辑模型权重](../../updates/2026-11-25/#weight-coding) · 2026-11-25
 4. **数学证明可信链**：AI生成、搜索或重构形式证明时，应以可执行契约锁定最终数学语义，并核查上游依赖、人类可读解释、独立复现与多内核结果；搜索证书须可独立检查，可编译不等于语义正确。
+   - [Hy4：开放数学推理全栈](../../updates/2026-12-05/#hy4) · 2026-12-05
    - [希尔伯特ISP：微扰耦合构造反例](../../updates/2026-12-04/#isp) · 2026-12-04
    - [OPAL：指标驱动的库级证明优化](../../updates/2026-12-02/#opal) · 2026-12-02
    - [Gemini 4 Carbon：阴影边界证明覆盖猜想](../../updates/2026-12-01/#gemini-4-carbon) · 2026-12-01
@@ -108,7 +112,7 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
     - [EvoScore：进化装箱评分规则](../../updates/2026-11-30/#evoscore) · 2026-11-30
 15. **稀缺评测校准**：真实评测稀缺时，可用持续校准的本地代理维持递归改进；人类应解释稀缺反馈并纠偏代理，而非逐步代做方法设计。
     - [Praxist-RA：人类引导递归改进](../../updates/2026-12-01/#praxist-ra) · 2026-12-01
-<!-- experience-seen: 2026-11-27/i2vt 2026-11-27/play2evolve 2026-11-28/casper 2026-11-28/gameanything 2026-11-28/stateweaver 2026-11-29/item-3 2026-11-30/axiomprover 2026-11-30/coe-agent 2026-11-30/deepmind-rsi 2026-11-30/evoscore 2026-11-30/item-12 2026-11-30/lean 2026-11-30/left-to-solve 2026-11-30/oear 2026-11-30/rsa-896-ai-gpu 2026-11-30/skyladder 2026-11-30/vp-vnp 2026-12-01/axiom-erh 2026-12-01/beyond-automation 2026-12-01/biomed-harness 2026-12-01/claude 2026-12-01/cytocoscientist 2026-12-01/gemini 2026-12-01/gemini-4-carbon 2026-12-01/hope 2026-12-01/item-221 2026-12-01/loom 2026-12-01/playcompass 2026-12-01/praxist-ra 2026-12-02/egbo 2026-12-02/flex 2026-12-02/item-60 2026-12-02/muse-charm 2026-12-02/opal 2026-12-03/dots 2026-12-03/item-89 2026-12-03/item-94 2026-12-03/parsec 2026-12-03/sage-med-harness 2026-12-03/videorsi 2026-12-04/agenticevolve 2026-12-04/cogentic-aletheia2-lean 2026-12-04/driveblox 2026-12-04/isp -->
+<!-- experience-seen: 2026-11-28/casper 2026-11-28/gameanything 2026-11-28/stateweaver 2026-11-29/item-3 2026-11-30/axiomprover 2026-11-30/coe-agent 2026-11-30/deepmind-rsi 2026-11-30/evoscore 2026-11-30/item-12 2026-11-30/lean 2026-11-30/left-to-solve 2026-11-30/oear 2026-11-30/rsa-896-ai-gpu 2026-11-30/skyladder 2026-11-30/vp-vnp 2026-12-01/axiom-erh 2026-12-01/beyond-automation 2026-12-01/biomed-harness 2026-12-01/claude 2026-12-01/cytocoscientist 2026-12-01/gemini 2026-12-01/gemini-4-carbon 2026-12-01/hope 2026-12-01/item-221 2026-12-01/loom 2026-12-01/playcompass 2026-12-01/praxist-ra 2026-12-02/egbo 2026-12-02/flex 2026-12-02/item-60 2026-12-02/muse-charm 2026-12-02/opal 2026-12-03/dots 2026-12-03/item-89 2026-12-03/item-94 2026-12-03/parsec 2026-12-03/sage-med-harness 2026-12-03/videorsi 2026-12-04/agenticevolve 2026-12-04/cogentic-aletheia2-lean 2026-12-04/driveblox 2026-12-04/isp 2026-12-05/autocon 2026-12-05/hy4 2026-12-05/item-23 2026-12-05/not-worth-the-effort-ai 2026-12-05/physical-coding 2026-12-05/post-ai-cryptography -->
 <!-- research-experience:end -->
 
 ## 相关工作

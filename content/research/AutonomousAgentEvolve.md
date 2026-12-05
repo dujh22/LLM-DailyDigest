@@ -75,7 +75,8 @@ toc = true
 11. **任务状态即协作接口**：后台 Agent 应提供可快速恢复的任务表征，让用户间歇检查、调整和接管，而非要求持续监督执行过程。
     - [QBot：云端常驻多智能体协作](../../updates/2026-12-03/#qbot) · 2026-12-03
     - [Calm Agent：间歇注意式交互](../../updates/2026-11-25/#calm-agent) · 2026-11-25
-12. **知识能力分层演化**：持久状态只保证连续性，不代表自我演化；知识更新、能力形成与经验干扰应分开评估，并在无重置任务流中检验复用与遗忘。
+12. **无重置任务流评测**：持续性与演化应在无重置、职责相互依赖的任务流中评测，并分测知识更新、能力形成、经验干扰与协作；孤立任务会高估可靠性。
+    - [ORGWorld：全日组织协作评测](../../updates/2026-12-05/#orgworld) · 2026-12-05
     - [No Reset：无重置序列强化学习](../../updates/2026-12-01/#no-reset) · 2026-12-01
     - [EvoLink-Bench：长程依赖任务流评测](../../updates/2026-11-26/#evolink-bench) · 2026-11-26
 13. **工具技能共封装**：插件不应只暴露工具接口，还应封装可定制的操作技能，并让技能随接口共同演进，减少后台自主循环中的调用漂移。
@@ -83,9 +84,11 @@ toc = true
 14. **验证驱动沉淀**：经验写入或策略内化前应经环境与证据验证；失败轨迹可转为局部修复信号，新证据也应能追溯改写既有研究状态。
     - [Sleep-Time Training：睡眠期经验内化](../../updates/2026-12-01/#sleep-time-training) · 2026-12-01
     - [CytoCoScientist：任务内递归自我改进](../../updates/2026-12-01/#cytocoscientist) · 2026-12-01
-15. **流式条件评测**：持续监控 Agent 应在因果流中评测用户条件识别与告警时机；静态场景理解不能证明其可可靠触发。
+15. **主动性交互评测**：应以连续因果流中的目标发现、介入时机和人机协调为单位训练与评测；显式指令或预设答案会掩盖主动性缺陷。
+    - [Proact-VL2：开放式主动交互强化学习](../../updates/2026-12-05/#proact-vl2) · 2026-12-05
+    - [ρ-bench：角色智能体主动性评测](../../updates/2026-12-05/#bench) · 2026-12-05
     - [DriveStreamBench：用户条件驾驶流告警评测](../../updates/2026-12-02/#drivestreambench) · 2026-12-02
-<!-- experience-seen: 2026-11-26/evolink-bench 2026-11-28/autorl 2026-11-30/2026-ai-rsi 2026-11-30/ai-rsi 2026-12-01/bots 2026-12-01/cytocoscientist 2026-12-01/mcp 2026-12-01/no-reset 2026-12-01/sleep-time-training 2026-12-02/drivestreambench 2026-12-03/item-79 2026-12-03/memtab 2026-12-03/proactive-compute 2026-12-03/qbot -->
+<!-- experience-seen: 2026-11-28/autorl 2026-11-30/2026-ai-rsi 2026-11-30/ai-rsi 2026-12-01/bots 2026-12-01/cytocoscientist 2026-12-01/mcp 2026-12-01/no-reset 2026-12-01/sleep-time-training 2026-12-02/drivestreambench 2026-12-03/item-79 2026-12-03/memtab 2026-12-03/proactive-compute 2026-12-03/qbot 2026-12-05/bench 2026-12-05/orgworld 2026-12-05/proact-vl2 -->
 <!-- research-experience:end -->
 
 ## 相关工作
