@@ -88,6 +88,7 @@ toc = true
    - [ETAMem：面向长期对话智能体的异构记忆解耦与对齐](../../updates/2026-10-29/#etamem) · 2026-10-29
 5. **历史自监督**：无标注或失败轨迹应经环境验证，转成带证据问答、局部修复对比或可迁移经验。终局反馈须逐步、逐用户且奖惩分轴归因，先优化记忆再谨慎蒸馏。
    - [DoubtMem：操作级忠实度奖励](../../updates/2026-12-08/#doubtmem) · 2026-12-08
+   - [AgentCR：经验驱动决策能力演化](../../updates/2026-12-08/#agentcr) · 2026-12-08
    - [KuaFu-Credit：奖惩解耦逐轮信用分配](../../updates/2026-12-03/#kuafu-credit) · 2026-12-03
    - [Sleep-Time Training：睡眠期经验内化](../../updates/2026-12-01/#sleep-time-training) · 2026-12-01
    - [OEAR：在策略经验蒸馏](../../updates/2026-11-30/#oear) · 2026-11-30
@@ -150,7 +151,7 @@ toc = true
 15. **托管导向指标**：Personal Agent应以事务托管量、完成率、长期托管留存和人工接管率衡量进化收益，而非使用时长或活跃度。
     - [Personal Agent：权限与安全拖慢商业化](../../updates/2026-12-05/#personal-agent) · 2026-12-05
     - [Personal Agent 的北极星指标：从活跃度转向事务托管](../../updates/2026-11-13/#personal-agent) · 2026-11-13
-<!-- experience-seen: 2026-12-01/autopersona 2026-12-01/btn 2026-12-01/gistpilot 2026-12-01/jarvis-bench 2026-12-01/memrsi 2026-12-01/mindmem 2026-12-01/prism 2026-12-01/situated-memory 2026-12-01/sleep-time-training 2026-12-01/vernier 2026-12-02/lit 2026-12-03/d-acr 2026-12-03/kuafu-credit 2026-12-03/opinion-target-memory 2026-12-04/jev-digital-twin 2026-12-04/llm 2026-12-04/schema-mem 2026-12-05/emma 2026-12-05/gapmem 2026-12-05/item-100 2026-12-05/personal-agent 2026-12-08/doubtmem 2026-12-08/item-30 2026-12-08/item-63 2026-12-08/lifetrail 2026-12-08/remmi -->
+<!-- experience-seen: 2026-12-01/autopersona 2026-12-01/btn 2026-12-01/gistpilot 2026-12-01/jarvis-bench 2026-12-01/memrsi 2026-12-01/mindmem 2026-12-01/prism 2026-12-01/situated-memory 2026-12-01/sleep-time-training 2026-12-01/vernier 2026-12-02/lit 2026-12-03/d-acr 2026-12-03/kuafu-credit 2026-12-03/opinion-target-memory 2026-12-04/jev-digital-twin 2026-12-04/llm 2026-12-04/schema-mem 2026-12-05/emma 2026-12-05/gapmem 2026-12-05/item-100 2026-12-05/personal-agent 2026-12-08/agentcr 2026-12-08/doubtmem 2026-12-08/item-30 2026-12-08/item-63 2026-12-08/lifetrail 2026-12-08/remmi -->
 <!-- research-experience:end -->
 
 ## 相关工作

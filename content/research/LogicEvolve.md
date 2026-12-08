@@ -61,7 +61,8 @@ toc = true
    - [能证明多少就证明多少：混合神经符号逻辑自然语言推理](../../updates/2026-11-12/#item-165) · 2026-11-12
    - [BiVerify：双向验证闭环驱动数学自我纠错](../../updates/2026-11-12/#biverify) · 2026-11-12
    - [ALBI：LLM 引导的迭代式归纳逻辑编程](../../updates/2026-11-06/#albi-llm) · 2026-11-06
-2. **分层过程奖励**：长链强化学习在终局信号稀疏时，应按子问题设置检查点分配信用；若结果可严格验证，应与成功轨迹模仿等预算比较，精细逐步奖励未必更优。
+2. **分层过程奖励**：长链强化学习在终局信号稀疏时，应以可形式化的中间结构作检查点并由求解器验真；结果可严格验证时，仍须与成功轨迹模仿等预算比较，逐步奖励未必更优。
+   - [VERST：可验证结构过程监督](../../updates/2026-12-08/#verst) · 2026-12-08
    - [4B Lean Prover：等预算比较EI与GRPO](../../updates/2026-12-08/#4b-lean-prover-ei-grpo) · 2026-12-08
    - [VeriLogic：可验证逻辑轨迹强化学习](../../updates/2026-11-28/#verilogic) · 2026-11-28
    - [CREDO：面向时序推理智能体的证据条件信用分配](../../updates/2026-11-03/#credo) · 2026-11-03
@@ -85,7 +86,8 @@ toc = true
 5. **验证引导采样**：测试时推理不宜只选验证器最高分轨迹；结合局部步骤正确性、全局规划可靠性、未来结果估计与多轨迹一致性，兼顾正确率和搜索多样性。
    - [Duet-PRM：规划与步骤奖励解耦](../../updates/2026-12-03/#duet-prm) · 2026-12-03
    - [验证器引导的自一致性：不完美生成器与验证器下的测试时推理](../../updates/2026-11-06/#item-32) · 2026-11-06
-6. **首错定位修复**：多步自纠应以“出错概率×下游影响”排序核验；依赖图可能漏边，宜用概率依赖传播修复风险，错误稀疏时再区间定位首错并局部重生成。
+6. **首错定位修复**：多步自纠应以“出错概率×下游影响”排序核验，并按数据依赖而非生成时序划定重做范围；依赖不确定时用概率传播，错误稀疏时再定位首错。
+   - [Splice：依赖保持式推理修复](../../updates/2026-12-08/#splice) · 2026-12-08
    - [Hedge：概率依赖式推理修复](../../updates/2026-12-08/#hedge) · 2026-12-08
    - [Tracepiler：程序语义化推理验证](../../updates/2026-12-05/#tracepiler) · 2026-12-05
    - [SparseCheck：稀疏错误定位与修复](../../updates/2026-12-05/#sparsecheck) · 2026-12-05
@@ -128,6 +130,7 @@ toc = true
    - [AxiomProver 多智能体形式化有限单群分类定理](../../updates/2026-10-31/#axiomprover) · 2026-10-31
    - [数十个 AI Agent 24 天形式化有限单群分类定理](../../updates/2026-10-29/#ai-agent-24) · 2026-10-29
 9. **形式化驱动发现**：形式化不应只作事后验收；将失败引理与可检验规格反馈给搜索，在实测昂贵时以证明替代实验评价，可发现反例、替代方案与更紧界。
+   - [Prompt, Prove, Patch：反例驱动策略合成](../../updates/2026-12-08/#prompt-prove-patch) · 2026-12-08
    - [希尔伯特ISP：微扰耦合构造反例](../../updates/2026-12-04/#isp) · 2026-12-04
    - [反例引导双向推理](../../updates/2026-12-03/#item-89) · 2026-12-03
    - [FormalGen：物理机制形式化验证](../../updates/2026-12-01/#formalgen) · 2026-12-01
@@ -159,7 +162,7 @@ toc = true
     - [LEAP：Lean可验证机器人控制](../../updates/2026-12-01/#leap-lean) · 2026-12-01
 15. **符号化逻辑评测**：开放式推理回答不宜仅按文本相似度评分；先规范化为一阶逻辑图，再比较结构与蕴含，才能识别逻辑不等价和结构性错误。
     - [FOLBench：一阶逻辑图语义评测](../../updates/2026-12-01/#folbench) · 2026-12-01
-<!-- experience-seen: 2026-12-01/axiom-erh 2026-12-01/claude 2026-12-01/folbench 2026-12-01/formalgen 2026-12-01/leap-lean 2026-12-01/par-for-the-proof 2026-12-02/item-64 2026-12-02/logical-equivariance 2026-12-02/opal 2026-12-03/duet-prm 2026-12-03/e2sg 2026-12-03/item-89 2026-12-03/llm-grcr 2026-12-03/numina-hard-guess 2026-12-03/sedo 2026-12-04/cogentic-aletheia2-lean 2026-12-04/isp 2026-12-05/cair 2026-12-05/cumath 2026-12-05/hy4 2026-12-05/item-123 2026-12-05/lean 2026-12-05/semcdcl 2026-12-05/sparsecheck 2026-12-05/tracepiler 2026-12-08/4b-lean-prover-ei-grpo 2026-12-08/cogentic 2026-12-08/formal-papers 2026-12-08/hedge 2026-12-08/item-22 2026-12-08/item-64 2026-12-08/riemann-proof-atlas 2026-12-08/stencil 2026-12-08/tandem-training 2026-12-08/vista -->
+<!-- experience-seen: 2026-12-01/axiom-erh 2026-12-01/claude 2026-12-01/folbench 2026-12-01/formalgen 2026-12-01/leap-lean 2026-12-01/par-for-the-proof 2026-12-02/item-64 2026-12-02/logical-equivariance 2026-12-02/opal 2026-12-03/duet-prm 2026-12-03/e2sg 2026-12-03/item-89 2026-12-03/llm-grcr 2026-12-03/numina-hard-guess 2026-12-03/sedo 2026-12-04/cogentic-aletheia2-lean 2026-12-04/isp 2026-12-05/cair 2026-12-05/cumath 2026-12-05/hy4 2026-12-05/item-123 2026-12-05/lean 2026-12-05/semcdcl 2026-12-05/sparsecheck 2026-12-05/tracepiler 2026-12-08/4b-lean-prover-ei-grpo 2026-12-08/cogentic 2026-12-08/formal-papers 2026-12-08/hedge 2026-12-08/item-22 2026-12-08/item-64 2026-12-08/prompt-prove-patch 2026-12-08/riemann-proof-atlas 2026-12-08/splice 2026-12-08/stencil 2026-12-08/tandem-training 2026-12-08/verst 2026-12-08/vista -->
 <!-- research-experience:end -->
 
 ## 相关工作

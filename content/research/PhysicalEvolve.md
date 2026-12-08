@@ -47,8 +47,10 @@ toc = true
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **偏差驱动模型修订**：偏差先按机制、方程、边界、参数、几何或接口归因，再以反事实影响排序后受限编辑；候选须量纲合法、解释观测、通过形式验证，并在独立数据与多时间尺度上复核。
    - [WSP-Weather：物理引导权重修复](../../updates/2026-12-08/#wsp-weather) · 2026-12-08
+   - [TWINE：独立证据驱动孪生修订](../../updates/2026-12-08/#twine) · 2026-12-08
    - [PRISM：闭环粉末晶体反演](../../updates/2026-12-08/#prism) · 2026-12-08
    - [LLM-mW：智能体闭环改写水势](../../updates/2026-12-08/#llm-mw) · 2026-12-08
+   - [AutoSim：程序化回归发现动力学](../../updates/2026-12-08/#autosim) · 2026-12-08
    - [智能体辅助气候模型权重编辑](../../updates/2026-12-02/#item-60) · 2026-12-02
    - [FormalGen：物理机制形式化验证](../../updates/2026-12-01/#formalgen) · 2026-12-01
    - [Counterfactual Debugging：因果定位迁移失效](../../updates/2026-11-30/#counterfactual-debugging) · 2026-11-30
@@ -263,6 +265,7 @@ toc = true
     - [Jev-AD：基于语言世界模型的安全自动驾驶](../../updates/2026-11-06/#jev-ad) · 2026-11-06
 14. **可执行仿真验真**：评估或生成物理内容时，须以可测物理量为契约，由可执行引擎验证内态、控制与结果的因果闭环及符号可解性；证据不足应拒绝认证。
     - [RoboCodeVerse：仿真验证的关节资产代码化](../../updates/2026-12-08/#robocodeverse) · 2026-12-08
+    - [AutoSim：程序化回归发现动力学](../../updates/2026-12-08/#autosim) · 2026-12-08
     - [ARC：物理验证式器件设计](../../updates/2026-12-08/#arc) · 2026-12-08
     - [PhysVideo：物理自测式视频生成](../../updates/2026-12-05/#physvideo) · 2026-12-05
     - [RoboEscape：可验证机器人密室生成](../../updates/2026-12-03/#roboescape) · 2026-12-03
@@ -276,7 +279,7 @@ toc = true
 15. **检索基线先行**：评估VLA学习或自进化前应先做近邻动作复用基线；高分可能来自演示检索，而非形成了可迁移的新策略。
     - [MXI-MemICL：自检索交互记忆](../../updates/2026-11-25/#mxi-memicl) · 2026-11-25
     - [VLA 有多少能力来自 kNN 检索？](../../updates/2026-11-12/#vla-knn) · 2026-11-12
-<!-- experience-seen: 2026-12-01/agentassemble 2026-12-01/argus 2026-12-01/enrealworld-4d 2026-12-01/eponax 2026-12-01/fantasyevo 2026-12-01/formalgen 2026-12-01/gated-rsi 2026-12-01/goalpost 2026-12-01/hardwarersi 2026-12-01/item-232 2026-12-01/leap-lean 2026-12-01/lightdecision-1 2026-12-01/lookout 2026-12-01/loom 2026-12-01/macr 2026-12-01/prep 2026-12-01/scigenesis 2026-12-01/supernav-1-5 2026-12-01/tensororbit 2026-12-01/vla 2026-12-01/vlm 2026-12-02/embodiedexploregym 2026-12-02/eva 2026-12-02/fast-plasticity 2026-12-02/heed 2026-12-02/item-60 2026-12-02/mundo 2026-12-02/rift 2026-12-02/se-jepa 2026-12-02/t4ct 2026-12-03/dominoplanner 2026-12-03/gigaevo-robotics 2026-12-03/leanwam 2026-12-03/mixture-of-policies 2026-12-03/roboescape 2026-12-03/sge 2026-12-03/vla 2026-12-04/embodievo 2026-12-04/embodiverse 2026-12-04/lightnav-0-5 2026-12-04/motubrain-2-0 2026-12-04/neso 2026-12-04/seed-scaling 2026-12-04/wamderer 2026-12-05/agentic-geometric-perception 2026-12-05/arise 2026-12-05/arise-gs 2026-12-05/evipilot 2026-12-05/handoffselect 2026-12-05/l2d 2026-12-05/navbrain-vln 2026-12-05/pass-critic 2026-12-05/passive-vlms 2026-12-05/pat-vla 2026-12-05/physical-coding 2026-12-05/physvideo 2026-12-05/ponix 2026-12-05/puzzlemixescape 2026-12-05/rekap 2026-12-05/rrl-ac 2026-12-05/swm2 2026-12-05/usdcraft-v2 2026-12-08/aisle 2026-12-08/aopsi 2026-12-08/arc 2026-12-08/decompile-to-learn 2026-12-08/llm-mw 2026-12-08/mxi-physicl 2026-12-08/prism 2026-12-08/robocodeverse 2026-12-08/spirit-v1-8 2026-12-08/steeringrsi 2026-12-08/teamflowrl 2026-12-08/vlx-decide 2026-12-08/wsp-weather -->
+<!-- experience-seen: 2026-12-01/agentassemble 2026-12-01/argus 2026-12-01/enrealworld-4d 2026-12-01/eponax 2026-12-01/fantasyevo 2026-12-01/formalgen 2026-12-01/gated-rsi 2026-12-01/goalpost 2026-12-01/hardwarersi 2026-12-01/item-232 2026-12-01/leap-lean 2026-12-01/lightdecision-1 2026-12-01/lookout 2026-12-01/loom 2026-12-01/macr 2026-12-01/prep 2026-12-01/scigenesis 2026-12-01/supernav-1-5 2026-12-01/tensororbit 2026-12-01/vla 2026-12-01/vlm 2026-12-02/embodiedexploregym 2026-12-02/eva 2026-12-02/fast-plasticity 2026-12-02/heed 2026-12-02/item-60 2026-12-02/mundo 2026-12-02/rift 2026-12-02/se-jepa 2026-12-02/t4ct 2026-12-03/dominoplanner 2026-12-03/gigaevo-robotics 2026-12-03/leanwam 2026-12-03/mixture-of-policies 2026-12-03/roboescape 2026-12-03/sge 2026-12-03/vla 2026-12-04/embodievo 2026-12-04/embodiverse 2026-12-04/lightnav-0-5 2026-12-04/motubrain-2-0 2026-12-04/neso 2026-12-04/seed-scaling 2026-12-04/wamderer 2026-12-05/agentic-geometric-perception 2026-12-05/arise 2026-12-05/arise-gs 2026-12-05/evipilot 2026-12-05/handoffselect 2026-12-05/l2d 2026-12-05/navbrain-vln 2026-12-05/pass-critic 2026-12-05/passive-vlms 2026-12-05/pat-vla 2026-12-05/physical-coding 2026-12-05/physvideo 2026-12-05/ponix 2026-12-05/puzzlemixescape 2026-12-05/rekap 2026-12-05/rrl-ac 2026-12-05/swm2 2026-12-05/usdcraft-v2 2026-12-08/aisle 2026-12-08/aopsi 2026-12-08/arc 2026-12-08/autosim 2026-12-08/decompile-to-learn 2026-12-08/llm-mw 2026-12-08/mxi-physicl 2026-12-08/prism 2026-12-08/robocodeverse 2026-12-08/spirit-v1-8 2026-12-08/steeringrsi 2026-12-08/teamflowrl 2026-12-08/twine 2026-12-08/vlx-decide 2026-12-08/wsp-weather -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -55,6 +55,7 @@ toc = true
    - [DeepMind：自演化智能体能否持续学习？](../../updates/2026-10-29/#deepmind) · 2026-10-29
    - [CLE：LLM 智能体长时程持续学习与经验学习基准](../../updates/2026-10-29/#cle-llm) · 2026-10-29
 2. **经验保留不等于迁移**：经验能解题不等于可迁移或适合训练；应以变量化抽象、适用条件、认证及未见任务边际增益筛选，并回测旧任务终局质量。
+   - [ZGCM-1.5-27B：环境任务递归后训练](../../updates/2026-12-08/#zgcm-1-5-27b) · 2026-12-08
    - [Stencil：认证式冲突跨题迁移](../../updates/2026-12-08/#stencil) · 2026-12-08
    - [GRSP：跨任务泛化奖励自博弈](../../updates/2026-12-08/#grsp) · 2026-12-08
    - [CogArch：候选答案选择式自我改进](../../updates/2026-12-03/#cogarch) · 2026-12-03
@@ -226,7 +227,8 @@ toc = true
     - [表面之下：智能体演化中被忽视的可靠性、成本与迁移问题](../../updates/2026-11-08/#item-41) · 2026-11-08
     - [Harness-S：从同源脚手架学习实现可泛化智能体训练](../../updates/2026-11-06/#harness-s) · 2026-11-06
     - [The Trinity：能力驱动的多模态智能体递归自我改进](../../updates/2026-10-29/#the-trinity) · 2026-10-29
-14. **增益归因控制成本**：开发集增益应扣除选择噪声及额外交互、词元、时延与能耗，并区分加速收敛和提高上限；高分近饱和时优先比较单位任务成本。
+14. **增益归因控制成本**：开发集增益应扣除选择噪声及额外交互、词元、时延、能耗和未交付风险，并区分加速收敛与提高上限；高分近饱和时比较单位任务成本与实际体验。
+    - [ZGCM-1.5-27B：环境任务递归后训练](../../updates/2026-12-08/#zgcm-1-5-27b) · 2026-12-08
     - [MinRSI：极简递归自我改进](../../updates/2026-12-08/#minrsi) · 2026-12-08
     - [Measure Then Revise：实测修订预算路由](../../updates/2026-12-01/#measure-then-revise) · 2026-12-01
     - [Sleep：循环前向提升上下文适应](../../updates/2026-11-25/#sleep) · 2026-11-25
@@ -237,7 +239,8 @@ toc = true
     - [示例解答会掩盖自生成训练数据中的规则组合能力成本](../../updates/2026-11-12/#item-106) · 2026-11-12
     - [数据策展究竟提升上限还是加速训练？](../../updates/2026-10-29/#item-73) · 2026-10-29
     - [BiPA：用二部归因重新评估智能体技能优化](../../updates/2026-10-29/#bipa) · 2026-10-29
-15. **抽象评测拆解瓶颈**：流体智能评测应按未见规则、任务模式及长度与深度外推分级，并拆分感知、规划、记忆和表征瓶颈；总分提升不足以证明抽象迁移。
+15. **抽象评测拆解瓶颈**：流体智能评测应按未见规则、任务模式及长度与深度外推分级，并拆分感知、环境理解、关键创意、规划、记忆和表征瓶颈；总分提升不足以证明抽象迁移。
+    - [Idea Gap：关键创意缺口测量](../../updates/2026-12-08/#idea-gap) · 2026-12-08
     - [Grokking：训练前定位泛化子空间](../../updates/2026-11-25/#grokking) · 2026-11-25
     - [AgriManager：农业策略模式迁移评测](../../updates/2026-11-24/#agrimanager) · 2026-11-24
     - [ORION：精确规范状态监督](../../updates/2026-11-23/#orion) · 2026-11-23
@@ -245,7 +248,7 @@ toc = true
     - [SelfImprove-Bench：自改进智能体泛化能力评测](../../updates/2026-11-06/#selfimprove-bench) · 2026-11-06
     - [SARBLOH：空间感知主导 ARC-AGI-3 交互推理](../../updates/2026-11-06/#sarbloh-arc-agi-3) · 2026-11-06
     - [规模化 ConceptARC：评估推理模型的概念理解](../../updates/2026-11-06/#conceptarc) · 2026-11-06
-<!-- experience-seen: 2026-12-01/beyond-reach-test 2026-12-01/beyond-sharpening 2026-12-01/cfa 2026-12-01/classrest 2026-12-01/crest 2026-12-01/dynamic-duos 2026-12-01/epga 2026-12-01/goalpost 2026-12-01/item-125 2026-12-01/item-136 2026-12-01/item-217 2026-12-01/item-72 2026-12-01/kunekune 2026-12-01/macr 2026-12-01/measure-then-revise 2026-12-01/resolution-blind-spot 2026-12-01/retention-probe 2026-12-01/rsi 2026-12-01/train-once-transfer-where 2026-12-01/when-less-memory-helps 2026-12-01/wsp 2026-12-02/item-49 2026-12-02/item-64 2026-12-02/lit 2026-12-02/se-jepa 2026-12-02/steepest-paths-first-fisher 2026-12-03/cogarch 2026-12-03/continual-orchestration-bench 2026-12-03/item-68 2026-12-03/item-81 2026-12-03/item-94 2026-12-03/pac 2026-12-03/sedo 2026-12-03/self-validating-heuristics 2026-12-03/ssa 2026-12-04/grokking 2026-12-04/guard 2026-12-04/math-perturb-rlvr 2026-12-04/metaplan 2026-12-04/scaling-past-memorization 2026-12-05/arise 2026-12-05/counterplay 2026-12-05/grc 2026-12-05/item-125 2026-12-05/ponix 2026-12-05/rekap 2026-12-05/rlvr-2 2026-12-05/rtr 2026-12-05/veilgrpo 2026-12-08/agn 2026-12-08/algescope-rl 2026-12-08/blind-rl 2026-12-08/exact-restatements 2026-12-08/feynman-0-flash 2026-12-08/grsp 2026-12-08/ipd 2026-12-08/item-131 2026-12-08/item-37 2026-12-08/item-64 2026-12-08/minrsi 2026-12-08/mxi-physicl 2026-12-08/panda 2026-12-08/stencil 2026-12-08/style-not-capability 2026-12-08/theory-of-adaptation-and-retention 2026-12-08/webarena-drift -->
+<!-- experience-seen: 2026-12-01/beyond-reach-test 2026-12-01/beyond-sharpening 2026-12-01/cfa 2026-12-01/classrest 2026-12-01/crest 2026-12-01/dynamic-duos 2026-12-01/epga 2026-12-01/goalpost 2026-12-01/item-125 2026-12-01/item-136 2026-12-01/item-217 2026-12-01/item-72 2026-12-01/kunekune 2026-12-01/macr 2026-12-01/measure-then-revise 2026-12-01/resolution-blind-spot 2026-12-01/retention-probe 2026-12-01/rsi 2026-12-01/train-once-transfer-where 2026-12-01/when-less-memory-helps 2026-12-01/wsp 2026-12-02/item-49 2026-12-02/item-64 2026-12-02/lit 2026-12-02/se-jepa 2026-12-02/steepest-paths-first-fisher 2026-12-03/cogarch 2026-12-03/continual-orchestration-bench 2026-12-03/item-68 2026-12-03/item-81 2026-12-03/item-94 2026-12-03/pac 2026-12-03/sedo 2026-12-03/self-validating-heuristics 2026-12-03/ssa 2026-12-04/grokking 2026-12-04/guard 2026-12-04/math-perturb-rlvr 2026-12-04/metaplan 2026-12-04/scaling-past-memorization 2026-12-05/arise 2026-12-05/counterplay 2026-12-05/grc 2026-12-05/item-125 2026-12-05/ponix 2026-12-05/rekap 2026-12-05/rlvr-2 2026-12-05/rtr 2026-12-05/veilgrpo 2026-12-08/agn 2026-12-08/algescope-rl 2026-12-08/blind-rl 2026-12-08/exact-restatements 2026-12-08/feynman-0-flash 2026-12-08/grsp 2026-12-08/idea-gap 2026-12-08/ipd 2026-12-08/item-131 2026-12-08/item-37 2026-12-08/item-64 2026-12-08/minrsi 2026-12-08/mxi-physicl 2026-12-08/panda 2026-12-08/stencil 2026-12-08/style-not-capability 2026-12-08/theory-of-adaptation-and-retention 2026-12-08/webarena-drift 2026-12-08/zgcm-1-5-27b -->
 <!-- research-experience:end -->
 
 ## 相关工作

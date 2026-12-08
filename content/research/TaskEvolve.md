@@ -72,7 +72,8 @@ toc = true
    - [SIGame：代码策略自我改进](../../updates/2026-11-20/#sigame) · 2026-11-20
 7. **成功裕度评估**：二元成功率会掩盖脆弱方案；应记录成功轨迹的剩余预算或容错余量，以预测跨场景失败并优先修复。
    - [MARGIN：近失裕度驱动程序修复](../../updates/2026-11-25/#margin) · 2026-11-25
-8. **前沿自适应刷新**：任务提出与求解应协同演化，并按能力缺口、互补性、正确率和证据覆盖刷新题池；只增加难度或数量会产生冗余、错误监督。
+8. **前沿自适应刷新**：任务提出与求解应协同演化，并按能力缺口、底层技能覆盖、正确率和证据覆盖刷新题池；题面相似或只增难度不能保证迁移。
+   - [ZGCM-1.5-27B：环境任务递归后训练](../../updates/2026-12-08/#zgcm-1-5-27b) · 2026-12-08
    - [RTE：学习者引导的递归任务构造](../../updates/2026-12-08/#rte) · 2026-12-08
    - [Seed-Evolve-X：多策略演化任务合成](../../updates/2026-12-01/#seed-evolve-x) · 2026-12-01
    - [Search-RSI：能力前沿驱动搜索扩展](../../updates/2026-11-23/#search-rsi) · 2026-11-23
@@ -94,7 +95,7 @@ toc = true
     - [AgentAssemble：双循环技能自进化](../../updates/2026-12-01/#agentassemble) · 2026-12-01
 14. **持久状态归因**：长程交互应从同一持久状态分支执行备选动作并续跑，以终局差异归因早期决策；不要将终局反馈笼统传播给整条轨迹。
     - [FACT：受控轨迹动作归因](../../updates/2026-12-01/#fact) · 2026-12-01
-<!-- experience-seen: 2026-12-01/aaaworld 2026-12-01/agentassemble 2026-12-01/fact 2026-12-01/playcompass 2026-12-01/seed-evolve-x 2026-12-01/stateforge 2026-12-03/loop2scenic 2026-12-03/videorsi 2026-12-03/webrelay 2026-12-04/3agamefactory-gamebench 2026-12-05/arise-gs 2026-12-05/biscuit 2026-12-05/usdcraft-v2 2026-12-08/rte -->
+<!-- experience-seen: 2026-12-01/aaaworld 2026-12-01/agentassemble 2026-12-01/fact 2026-12-01/playcompass 2026-12-01/seed-evolve-x 2026-12-01/stateforge 2026-12-03/loop2scenic 2026-12-03/videorsi 2026-12-03/webrelay 2026-12-04/3agamefactory-gamebench 2026-12-05/arise-gs 2026-12-05/biscuit 2026-12-05/usdcraft-v2 2026-12-08/rte 2026-12-08/zgcm-1-5-27b -->
 <!-- research-experience:end -->
 
 ## 相关工作

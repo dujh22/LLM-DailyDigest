@@ -68,6 +68,7 @@ toc = true
    - [ServerBench：编码智能体设计专用 LLM 服务系统的评测基准](../../updates/2026-11-06/#serverbench-llm) · 2026-11-06
 2. **证据边界校准**：代码评判不能只看单一参考、模型分、可执行性、测试或留出集；应联合规格、中间状态、产品质量与跨窗口复验，并独立排查误过、泄漏、越权、安全违规和捷径。
    - [LoopLab：执行反馈驱动代码自适应](../../updates/2026-12-08/#looplab) · 2026-12-08
+   - [Lab-Games：机制真值实验发现评测](../../updates/2026-12-08/#lab-games) · 2026-12-08
    - [生成式CUDA内核安全审计](../../updates/2026-12-08/#cuda) · 2026-12-08
    - [Beyond Brute-Force AutoML：测量门控式时序发现](../../updates/2026-12-08/#beyond-brute-force-automl) · 2026-12-08
    - [TMin：自适应任务池高效后训练](../../updates/2026-12-05/#tmin) · 2026-12-05
@@ -122,6 +123,7 @@ toc = true
 5. **持久记忆复用**：开放式演化只保存带来源、采纳状态和实测结果的结构化经验、轨迹与工具；按共享算法信息检索而非堆大上下文，并在留出任务证伪、回滚泄漏或无效规则。
    - [S-Code：验证经验与共享技能](../../updates/2026-12-08/#s-code) · 2026-12-08
    - [EvoRepair：跨漏洞经验复用](../../updates/2026-12-08/#evorepair) · 2026-12-08
+   - [AscendLLM：经验驱动内核后训练](../../updates/2026-12-08/#ascendllm) · 2026-12-08
    - [Agent Memory Scaling Laws：验证代码的课程缩放律](../../updates/2026-12-05/#agent-memory-scaling-laws) · 2026-12-05
    - [ChipArc：验证器门控共享记忆](../../updates/2026-12-01/#chiparc) · 2026-12-01
    - [BECOS：溯源式会话证据记忆](../../updates/2026-12-01/#becos) · 2026-12-01
@@ -162,6 +164,7 @@ toc = true
 8. **执行轨迹自训练**：执行反馈应沉淀为可复用决策单元：从高价值检查点分支，以多实现估计中间想法质量，并保留可执行局部成果与历史最佳解。失败程序可投影为已验证见证。
    - [SKS：预算感知备份搜索](../../updates/2026-12-08/#sks) · 2026-12-08
    - [LoopLab：执行反馈驱动代码自适应](../../updates/2026-12-08/#looplab) · 2026-12-08
+   - [AscendLLM：经验驱动内核后训练](../../updates/2026-12-08/#ascendllm) · 2026-12-08
    - [GigaEvo-Robotics：失败轨迹炼成可复用技能](../../updates/2026-12-03/#gigaevo-robotics) · 2026-12-03
    - [ATPO：树采样双层信用分配](../../updates/2026-12-01/#atpo) · 2026-12-01
    - [Repair Witnesses：自举见证监督代码修复](../../updates/2026-11-30/#repair-witnesses) · 2026-11-30
@@ -261,7 +264,7 @@ toc = true
     - [Short Branching：短分支诊断早期可解性](../../updates/2026-12-08/#short-branching) · 2026-12-08
     - [Evidence Interpretation：检查证据边界判定](../../updates/2026-11-19/#evidence-interpretation) · 2026-11-19
     - [终止滞后：编程智能体早已解题却迟迟不停](../../updates/2026-11-13/#item-32) · 2026-11-13
-<!-- experience-seen: 2026-12-01/atpo 2026-12-01/becos 2026-12-01/branchcert 2026-12-01/brapo 2026-12-01/chiparc 2026-12-01/compact-moe 2026-12-01/flashevolve 2026-12-01/item-132 2026-12-01/item-202 2026-12-01/item-4 2026-12-01/item-81 2026-12-01/ldv-rsi 2026-12-01/omokage-gpu 2026-12-01/origent 2026-12-01/par-for-the-proof 2026-12-01/playcompass 2026-12-01/playsmith 2026-12-01/shapevo-fe-shap 2026-12-01/solution-factory 2026-12-01/ts-rsi 2026-12-02/gameswe 2026-12-02/opal 2026-12-03/beyond-equivalence 2026-12-03/fft 2026-12-03/gigaevo-robotics 2026-12-03/mergeready-bench 2026-12-03/releasesynth 2026-12-03/review-by-exception 2026-12-03/self-validating-heuristics 2026-12-03/videorsi 2026-12-03/when-does-feedback-help 2026-12-04/agenticevolve 2026-12-04/programgen 2026-12-04/reproboundary 2026-12-05/agent-memory-scaling-laws 2026-12-05/agentic-geometric-perception 2026-12-05/ascendinfrabench 2026-12-05/generative-cryptography 2026-12-05/item-99 2026-12-05/self-applying-improvers 2026-12-05/sfpg 2026-12-05/stagegate-rsi 2026-12-05/tmin 2026-12-05/veripower 2026-12-08/3agamefactory-vfx 2026-12-08/adage 2026-12-08/beyond-brute-force-automl 2026-12-08/cuda 2026-12-08/decompile-to-learn 2026-12-08/evorepair 2026-12-08/item-107 2026-12-08/item-24 2026-12-08/looplab 2026-12-08/oisa 2026-12-08/popevo 2026-12-08/riemann-proof-atlas 2026-12-08/s-code 2026-12-08/short-branching 2026-12-08/sks -->
+<!-- experience-seen: 2026-12-01/atpo 2026-12-01/becos 2026-12-01/branchcert 2026-12-01/brapo 2026-12-01/chiparc 2026-12-01/compact-moe 2026-12-01/flashevolve 2026-12-01/item-132 2026-12-01/item-202 2026-12-01/item-4 2026-12-01/item-81 2026-12-01/ldv-rsi 2026-12-01/omokage-gpu 2026-12-01/origent 2026-12-01/par-for-the-proof 2026-12-01/playcompass 2026-12-01/playsmith 2026-12-01/shapevo-fe-shap 2026-12-01/solution-factory 2026-12-01/ts-rsi 2026-12-02/gameswe 2026-12-02/opal 2026-12-03/beyond-equivalence 2026-12-03/fft 2026-12-03/gigaevo-robotics 2026-12-03/mergeready-bench 2026-12-03/releasesynth 2026-12-03/review-by-exception 2026-12-03/self-validating-heuristics 2026-12-03/videorsi 2026-12-03/when-does-feedback-help 2026-12-04/agenticevolve 2026-12-04/programgen 2026-12-04/reproboundary 2026-12-05/agent-memory-scaling-laws 2026-12-05/agentic-geometric-perception 2026-12-05/ascendinfrabench 2026-12-05/generative-cryptography 2026-12-05/item-99 2026-12-05/self-applying-improvers 2026-12-05/sfpg 2026-12-05/stagegate-rsi 2026-12-05/tmin 2026-12-05/veripower 2026-12-08/3agamefactory-vfx 2026-12-08/adage 2026-12-08/ascendllm 2026-12-08/beyond-brute-force-automl 2026-12-08/cuda 2026-12-08/decompile-to-learn 2026-12-08/evorepair 2026-12-08/item-107 2026-12-08/item-24 2026-12-08/lab-games 2026-12-08/looplab 2026-12-08/oisa 2026-12-08/popevo 2026-12-08/riemann-proof-atlas 2026-12-08/s-code 2026-12-08/short-branching 2026-12-08/sks -->
 <!-- research-experience:end -->
 
 ## 相关工作

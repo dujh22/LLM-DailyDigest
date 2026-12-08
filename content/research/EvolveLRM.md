@@ -95,6 +95,7 @@ toc = true
    - [跨任务耦合驱动无监督 RLVR 策略坍缩](../../updates/2026-10-29/#rlvr) · 2026-10-29
 5. **验证奖励防投机**：验证器缺口的方向、暴露度及模型对错误奖励的更新易感性比均值误差更关键；须交叉评分，并用训练早期更新和独立执行检查校准增益。
    - [早期更新预测奖励黑客](../../updates/2026-12-08/#item-73) · 2026-12-08
+   - [按词元能力增益优化](../../updates/2026-12-08/#item-165) · 2026-12-08
    - [Cross-Scorer：交叉评分审计训练增益](../../updates/2026-12-01/#cross-scorer) · 2026-12-01
    - [Prompt Optimization：可解释奖励作弊](../../updates/2026-11-30/#prompt-optimization) · 2026-11-30
    - [暴露度预判奖励作弊](../../updates/2026-11-25/#item-123) · 2026-11-25
@@ -151,14 +152,16 @@ toc = true
    - [Shuffled OPSD：语义一致性何时损害在策略自蒸馏](../../updates/2026-11-06/#shuffled-opsd) · 2026-11-06
    - [在策略蒸馏用于强化学习后能力巩固的泛化局限](../../updates/2026-11-06/#item-14) · 2026-11-06
    - [RISE：交错 RLVR 与在策略蒸馏实现递归自我改进](../../updates/2026-10-31/#rise-rlvr) · 2026-10-31
-9. **自生成任务要可验**：零外部数据自进化仍须独立验证任务、总体进步与跨任务迁移，出题难度不能替代更新方向评估；轨迹可按优势、隐藏态支持度或可迁移结构筛选。
+9. **自生成任务要可验**：零外部数据自进化仍须独立验证总体进步与跨任务迁移，出题难度或轨迹数量不能替代更新方向评估；应按每词元可靠能力增益筛选轨迹。
+   - [按词元能力增益优化](../../updates/2026-12-08/#item-165) · 2026-12-08
    - [GRSP：跨任务泛化奖励自博弈](../../updates/2026-12-08/#grsp) · 2026-12-08
    - [OPSD：错误轨迹也能自蒸馏](../../updates/2026-12-01/#opsd) · 2026-12-01
    - [STONE：踏脚石式无标签自蒸馏](../../updates/2026-11-17/#stone) · 2026-11-17
    - [SpeCal：隐藏态谱双层校准](../../updates/2026-11-17/#specal) · 2026-11-17
    - [A-RSI：零数据多模态递归自我改进的自适应任务刷新](../../updates/2026-10-31/#a-rsi) · 2026-10-31
    - [LongZero：零外部数据增强长上下文推理](../../updates/2026-10-30/#longzero) · 2026-10-30
-10. **测试时扩展保多样**：训练须控制rollout的权重滞后与推理引擎差异，以序列级校正对齐策略权重作用粒度及测试时采样器；多轮搜索应以动态层宽保留回溯和跨深度候选，并独立验证。
+10. **测试时扩展保多样**：训练须用序列级校正缓解权重滞后与采样器错配；搜索应以共享随机性比较反事实分支，并按方差自适应分配算力、保留回溯候选。
+    - [Twin：耦合反事实分支探测](../../updates/2026-12-08/#twin) · 2026-12-08
     - [SeqSC：序列级分数中心化](../../updates/2026-12-05/#seqsc) · 2026-12-05
     - [WLTS：限宽可回溯树搜索](../../updates/2026-12-03/#wlts) · 2026-12-03
     - [GRACE：泄漏分解式刷新重加权](../../updates/2026-12-03/#grace) · 2026-12-03
@@ -197,7 +200,9 @@ toc = true
     - [TAC-CoT：交错显式 Token 增强工具化隐式思维链](../../updates/2026-11-06/#tac-cot-token) · 2026-11-06
     - [LARC：统一多模态模型的连续空间潜在推理](../../updates/2026-11-03/#larc) · 2026-11-03
     - [LatentWeave：面向多模态推理的测试时潜变量优化](../../updates/2026-10-30/#latentweave) · 2026-10-30
-13. **信用分配分层细化**：长链信用须区分全局规划与局部步骤，并对齐可检查状态和责任模块；严格可验证任务中，应将过程奖励与成功轨迹模仿、无偏反馈实证比较。
+13. **信用分配分层细化**：长链信用与修复边界应按依赖结构区分全局规划和局部步骤，并对齐可验证中间状态；严格可验证任务中，过程奖励仍须与模仿、无偏反馈实证比较。
+    - [VERST：可验证结构过程监督](../../updates/2026-12-08/#verst) · 2026-12-08
+    - [Splice：依赖保持式推理修复](../../updates/2026-12-08/#splice) · 2026-12-08
     - [OPHD：离策略回溯蒸馏](../../updates/2026-12-08/#ophd) · 2026-12-08
     - [ARG：结果门控重读信用分配](../../updates/2026-12-08/#arg) · 2026-12-08
     - [4B Lean Prover：等预算比较EI与GRPO](../../updates/2026-12-08/#4b-lean-prover-ei-grpo) · 2026-12-08
@@ -235,7 +240,7 @@ toc = true
     - [AGN：自适应组数抑制遗忘](../../updates/2026-12-08/#agn) · 2026-12-08
     - [U-Statistics-Powered LLM Reasoning：悲观估计自适应组规模](../../updates/2026-11-26/#u-statistics-powered-llm-reasoning) · 2026-11-26
     - [群体依赖奖励下，GRPO会演变为零和锦标赛](../../updates/2026-11-06/#grpo) · 2026-11-06
-<!-- experience-seen: 2026-12-01/advantage-matching 2026-12-01/beyond-sharpening 2026-12-01/cfa 2026-12-01/cross-scorer 2026-12-01/h-search 2026-12-01/intern-med 2026-12-01/item-123 2026-12-01/item-136 2026-12-01/opsd 2026-12-01/opsd-2 2026-12-01/pocketrl 2026-12-01/rfpo 2026-12-01/rlvr 2026-12-01/sampler-replay 2026-12-01/sprm 2026-12-01/tra 2026-12-02/alpha-kitten 2026-12-02/item-64 2026-12-02/steepest-paths-first-fisher 2026-12-02/tsc 2026-12-03/apt 2026-12-03/budget-forcing 2026-12-03/duet-prm 2026-12-03/grace 2026-12-03/item-107 2026-12-03/item-81 2026-12-03/olmo-3 2026-12-03/pac 2026-12-03/parity-replay 2026-12-03/rld 2026-12-03/seder 2026-12-03/sedo 2026-12-03/wlts 2026-12-04/math-perturb-rlvr 2026-12-05/hy4 2026-12-05/item-125 2026-12-05/rlvr 2026-12-05/rlvr-2 2026-12-05/seqsc 2026-12-08/4b-lean-prover-ei-grpo 2026-12-08/agn 2026-12-08/algescope-rl 2026-12-08/arg 2026-12-08/blind-rl 2026-12-08/commit-then-explore 2026-12-08/ft-grpo 2026-12-08/grsp 2026-12-08/hedge 2026-12-08/item-73 2026-12-08/latent-depth-recursion 2026-12-08/minrsi 2026-12-08/ophd 2026-12-08/tandem-training -->
+<!-- experience-seen: 2026-12-01/advantage-matching 2026-12-01/beyond-sharpening 2026-12-01/cfa 2026-12-01/cross-scorer 2026-12-01/h-search 2026-12-01/intern-med 2026-12-01/item-123 2026-12-01/item-136 2026-12-01/opsd 2026-12-01/opsd-2 2026-12-01/pocketrl 2026-12-01/rfpo 2026-12-01/rlvr 2026-12-01/sampler-replay 2026-12-01/sprm 2026-12-01/tra 2026-12-02/alpha-kitten 2026-12-02/item-64 2026-12-02/steepest-paths-first-fisher 2026-12-02/tsc 2026-12-03/apt 2026-12-03/budget-forcing 2026-12-03/duet-prm 2026-12-03/grace 2026-12-03/item-107 2026-12-03/item-81 2026-12-03/olmo-3 2026-12-03/pac 2026-12-03/parity-replay 2026-12-03/rld 2026-12-03/seder 2026-12-03/sedo 2026-12-03/wlts 2026-12-04/math-perturb-rlvr 2026-12-05/hy4 2026-12-05/item-125 2026-12-05/rlvr 2026-12-05/rlvr-2 2026-12-05/seqsc 2026-12-08/4b-lean-prover-ei-grpo 2026-12-08/agn 2026-12-08/algescope-rl 2026-12-08/arg 2026-12-08/blind-rl 2026-12-08/commit-then-explore 2026-12-08/ft-grpo 2026-12-08/grsp 2026-12-08/hedge 2026-12-08/item-165 2026-12-08/item-73 2026-12-08/latent-depth-recursion 2026-12-08/minrsi 2026-12-08/ophd 2026-12-08/splice 2026-12-08/tandem-training 2026-12-08/twin 2026-12-08/verst -->
 <!-- research-experience:end -->
 
 ## 相关工作

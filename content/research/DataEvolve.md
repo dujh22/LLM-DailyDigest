@@ -100,6 +100,7 @@ toc = true
    - [LongZero：零外部数据增强长上下文推理](../../updates/2026-10-30/#longzero) · 2026-10-30
    - [OXR 1.3B 开源：文档解析三榜第一并引入 RSI 训练](../../updates/2026-10-29/#oxr-1-3b-rsi) · 2026-10-29
 6. **轨迹策展重于堆量**：自改进不能等量吸收历史轨迹，也不能只按成功筛选；应按决策质量、优化边际价值和解法新颖性策展，并贴近目标模型状态分布补入专家监督。
+   - [按词元能力增益优化](../../updates/2026-12-08/#item-165) · 2026-12-08
    - [OPSD：错误轨迹也能自蒸馏](../../updates/2026-12-01/#opsd) · 2026-12-01
    - [E2L：梯度对齐经验演化](../../updates/2026-11-25/#e2l) · 2026-11-25
    - [THRIFTY：预算约束推理数据合成](../../updates/2026-11-24/#thrifty) · 2026-11-24
@@ -177,7 +178,7 @@ toc = true
     - [PhysLoop：以 LLM 物理认知驱动视频生成模型自我改进](../../updates/2026-11-14/#physloop-llm) · 2026-11-14
     - [EDGAR：以合成失败样本高效优化高斯化身](../../updates/2026-11-08/#edgar) · 2026-11-08
     - [PROVE：自博弈视觉-语言验证器的组合理解训练](../../updates/2026-11-06/#prove) · 2026-11-06
-<!-- experience-seen: 2026-12-01/asft 2026-12-01/behaviorpilot 2026-12-01/cot-factory 2026-12-01/crossfeed 2026-12-01/envopt 2026-12-01/guide 2026-12-01/item-136 2026-12-01/item-72 2026-12-01/mllm-as-an-annotator 2026-12-01/opsd 2026-12-01/seed-evolve-x 2026-12-01/shapevo-fe-shap 2026-12-01/stateforge 2026-12-01/zetta-rsr 2026-12-02/item-49 2026-12-02/sampler-drift 2026-12-02/tableloop 2026-12-03/gc-llm 2026-12-03/item-98 2026-12-03/jev 2026-12-03/mopa 2026-12-03/opse 2026-12-03/parity-replay 2026-12-03/releasesynth 2026-12-03/ssa 2026-12-05/item-109 2026-12-05/item-77 2026-12-08/blip-3d 2026-12-08/case 2026-12-08/echo-distillation 2026-12-08/reagent 2026-12-08/robocodeverse 2026-12-08/spirit-v1-8 2026-12-08/style-not-capability -->
+<!-- experience-seen: 2026-12-01/asft 2026-12-01/behaviorpilot 2026-12-01/cot-factory 2026-12-01/crossfeed 2026-12-01/envopt 2026-12-01/guide 2026-12-01/item-136 2026-12-01/item-72 2026-12-01/mllm-as-an-annotator 2026-12-01/opsd 2026-12-01/seed-evolve-x 2026-12-01/shapevo-fe-shap 2026-12-01/stateforge 2026-12-01/zetta-rsr 2026-12-02/item-49 2026-12-02/sampler-drift 2026-12-02/tableloop 2026-12-03/gc-llm 2026-12-03/item-98 2026-12-03/jev 2026-12-03/mopa 2026-12-03/opse 2026-12-03/parity-replay 2026-12-03/releasesynth 2026-12-03/ssa 2026-12-05/item-109 2026-12-05/item-77 2026-12-08/blip-3d 2026-12-08/case 2026-12-08/echo-distillation 2026-12-08/item-165 2026-12-08/reagent 2026-12-08/robocodeverse 2026-12-08/spirit-v1-8 2026-12-08/style-not-capability -->
 <!-- research-experience:end -->
 
 ## 相关工作

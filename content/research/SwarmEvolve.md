@@ -44,6 +44,7 @@ toc = true
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **协作结构联合演化**：跨场景设计时，应先搜索任务族可复用的抽象协作拓扑，再按场景联合演化团队组成、模型路由、通信协议与交互规则；影响力须匹配实测能力，并警惕局部惯例的路径依赖。
    - [NOVA：预算选择驱动群体进化](../../updates/2026-12-08/#nova) · 2026-12-08
+   - [MorphFlow：有效性感知拓扑优化](../../updates/2026-12-08/#morphflow) · 2026-12-08
    - [人工别针工厂：群体选择演化分工](../../updates/2026-12-08/#item-35) · 2026-12-08
    - [共享词汇自发涌现](../../updates/2026-12-08/#item-150) · 2026-12-08
    - [EvoMap：自组织蜂群继承经验](../../updates/2026-12-05/#evomap) · 2026-12-05
@@ -167,7 +168,7 @@ toc = true
     - [多准则攻防种群竞争共演化](../../updates/2026-11-17/#item-83) · 2026-11-17
 15. **异构能力分层委派**：保留强模型负责规划与验收，将低难度、可验证子任务委派给本地小模型；按难度路由可降成本而不损害质量。
     - [Delegent：小模型子任务委派](../../updates/2026-11-26/#delegent) · 2026-11-26
-<!-- experience-seen: 2026-12-01/autoconference 2026-12-01/chiparc 2026-12-01/crt 2026-12-01/enrealworld-4d 2026-12-01/formalgen 2026-12-01/frontier-llm-agents 2026-12-01/item-133 2026-12-01/mash 2026-12-01/redundancy-is-not-independence 2026-12-01/sopivot 2026-12-02/masa 2026-12-02/schelling-point-collusion 2026-12-02/scriptorium 2026-12-03/arkbench 2026-12-03/cogarch 2026-12-03/group-evolution 2026-12-03/swarm 2026-12-04/discovery-loop 2026-12-04/egal 2026-12-04/remas 2026-12-05/esta-mem 2026-12-05/evomap 2026-12-05/genwebsec 2026-12-05/hy4 2026-12-08/ai-agents-can-self-govern 2026-12-08/cogentic 2026-12-08/como 2026-12-08/councilattack 2026-12-08/hive 2026-12-08/item-150 2026-12-08/item-35 2026-12-08/item-72 2026-12-08/nova 2026-12-08/teamflowrl 2026-12-08/zoooo-wm -->
+<!-- experience-seen: 2026-12-01/autoconference 2026-12-01/chiparc 2026-12-01/crt 2026-12-01/enrealworld-4d 2026-12-01/formalgen 2026-12-01/frontier-llm-agents 2026-12-01/item-133 2026-12-01/mash 2026-12-01/redundancy-is-not-independence 2026-12-01/sopivot 2026-12-02/masa 2026-12-02/schelling-point-collusion 2026-12-02/scriptorium 2026-12-03/arkbench 2026-12-03/cogarch 2026-12-03/group-evolution 2026-12-03/swarm 2026-12-04/discovery-loop 2026-12-04/egal 2026-12-04/remas 2026-12-05/esta-mem 2026-12-05/evomap 2026-12-05/genwebsec 2026-12-05/hy4 2026-12-08/ai-agents-can-self-govern 2026-12-08/cogentic 2026-12-08/como 2026-12-08/councilattack 2026-12-08/hive 2026-12-08/item-150 2026-12-08/item-35 2026-12-08/item-72 2026-12-08/morphflow 2026-12-08/nova 2026-12-08/teamflowrl 2026-12-08/zoooo-wm -->
 <!-- research-experience:end -->
 
 ## 相关工作
