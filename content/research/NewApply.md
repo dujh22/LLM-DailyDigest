@@ -65,7 +65,8 @@ toc = true
    - [3AGameFactory-Motion：参数程序驱动动作生成](../../updates/2026-11-25/#3agamefactory-motion) · 2026-11-25
    - [AutoPILOT：实时游戏控制脚手架](../../updates/2026-11-24/#autopilot) · 2026-11-24
    - [TaskFrame：连接任务级规划与帧级控制的游戏智能体框架](../../updates/2026-10-30/#taskframe) · 2026-10-30
-3. **分级模型路由**：高频边界明确任务优先用小型专用模型，并按校准置信度将复杂长尾升级旗舰模型；窄域微调需混入通用语料以防能力坍缩。
+3. **分级模型路由**：固定、高频任务优先用小型专用模型；任务频繁变化时用自然语言条件化统一接口，并按校准置信度将长尾升级旗舰模型。窄域微调需混入通用语料防坍缩。
+   - [多模态决策模型：统一接口工业分类](../../updates/2026-12-08/#item-111) · 2026-12-08
    - [DecideSQL：决策模型驱动概率语义查询](../../updates/2026-12-03/#decidesql-2) · 2026-12-03
    - [WeMM-Ecom：电商多模态混合思考](../../updates/2026-11-25/#wemm-ecom) · 2026-11-25
    - [System 1决策模型：冻结编码器对比答题](../../updates/2026-11-19/#system-1) · 2026-11-19
@@ -177,14 +178,15 @@ toc = true
     - [dots：云电脑后台执行](../../updates/2026-11-20/#dots) · 2026-11-20
     - [Gemini 任务：跨应用任务执行](../../updates/2026-11-18/#gemini) · 2026-11-18
     - [Personal Agent 的北极星指标：从活跃度转向事务托管](../../updates/2026-11-13/#personal-agent) · 2026-11-13
-15. **基准产出分离**：高基准分不能替代真实流程产出；上线前应在不预置完整证据的可执行环境中，测试取证、长程完成、可监控性与动作实际生效。
+15. **基准产出分离**：高基准分或局部活动提升不能替代真实流程产出；上线前应在不预置完整证据的可执行环境中，检验取证、长程完成、可监控性、动作生效与最终结果。
+    - [Claude Code：随机试验评估科研提效](../../updates/2026-12-08/#claude-code) · 2026-12-08
     - [DoctorGym：自主诊断与医嘱验证](../../updates/2026-12-05/#doctorgym) · 2026-12-05
     - [EponaX：轨迹闭环式世界动作建模](../../updates/2026-12-01/#eponax) · 2026-12-01
     - [AgriManager：农业策略模式迁移评测](../../updates/2026-11-24/#agrimanager) · 2026-11-24
     - [Grok Bot：约束验证驱动开发](../../updates/2026-11-23/#grok-bot) · 2026-11-23
     - [编程基准高分不等于实际产出](../../updates/2026-11-19/#item-49) · 2026-11-19
     - [GPT-6.2 Astra：基准满分却实务失灵](../../updates/2026-11-18/#gpt-6-2-astra) · 2026-11-18
-<!-- experience-seen: 2026-12-01/agent 2026-12-01/eponax 2026-12-02/data-isolated-agent-harness 2026-12-02/livecue 2026-12-02/muse-charm 2026-12-02/openshell 2026-12-02/slai-t-rex-v2 2026-12-03/decidesql-2 2026-12-03/dots 2026-12-03/parsec 2026-12-03/sage-interaction 2026-12-05/careharness 2026-12-05/claude-code 2026-12-05/doctorgym 2026-12-05/item-20 2026-12-08/3agamefactory-vfx 2026-12-08/codev 2026-12-08/ewokos-kuda-gpu -->
+<!-- experience-seen: 2026-12-01/agent 2026-12-01/eponax 2026-12-02/data-isolated-agent-harness 2026-12-02/livecue 2026-12-02/muse-charm 2026-12-02/openshell 2026-12-02/slai-t-rex-v2 2026-12-03/decidesql-2 2026-12-03/dots 2026-12-03/parsec 2026-12-03/sage-interaction 2026-12-05/careharness 2026-12-05/claude-code 2026-12-05/doctorgym 2026-12-05/item-20 2026-12-08/3agamefactory-vfx 2026-12-08/claude-code 2026-12-08/codev 2026-12-08/ewokos-kuda-gpu 2026-12-08/item-111 -->
 <!-- research-experience:end -->
 
 ## 相关工作

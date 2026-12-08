@@ -45,6 +45,7 @@ AI 辅助的人类进化（AI-augmented human evolution）关注"人这一侧"�
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **建议暴露效应**：AI对判断的实际影响取决于建议效力与自然使用中的暴露机会；高风险协作应记录暴露，并用真实结果校准风险。
+   - [Human Influence：五维评估AI影响力](../../updates/2026-12-08/#human-influence-ai) · 2026-12-08
    - [隐性AI劝服的八周实地实验](../../updates/2026-12-03/#item-95) · 2026-12-03
    - [Anthropic实验：AI建议显著影响专家决策与自我归因](../../updates/2026-10-29/#anthropic-ai) · 2026-10-29
 2. **行动边界互补**：选择AI决策支持不能只看单体准确率或预测增益；应同时测人机证据相关性，以及人类信号能否跨越奖励诱导的最优行动边界。
@@ -92,16 +93,18 @@ AI 辅助的人类进化（AI-augmented human evolution）关注"人这一侧"�
     - [AI-Assisted Programming：编程助手重塑技术招聘](../../updates/2026-11-25/#ai-assisted-programming) · 2026-11-25
     - [模型一代：AI重塑大学秩序](../../updates/2026-11-20/#item-5) · 2026-11-20
 13. **科研闭环瓶颈**：评估AI科研加速不能用平均成功率外推；稀缺真实反馈下可校准本地代理，但端到端收益仍受最弱环节、实验闭环与人类监督制约。
+    - [Claude Code：随机试验评估科研提效](../../updates/2026-12-08/#claude-code) · 2026-12-08
     - [Praxist-RA：人类引导递归改进](../../updates/2026-12-01/#praxist-ra) · 2026-12-01
     - [研究加速报告：量化智能体研发效能](../../updates/2026-11-19/#item-15) · 2026-11-19
 14. **机器证明分层验真**：超长AI证明应先审计命题语义与关键证书，再用独立内核交叉复现；形式正确不能替代编码和可解释性审查。
+    - [Riemann Proof Atlas：分布式形式证明审计](../../updates/2026-12-08/#riemann-proof-atlas) · 2026-12-08
     - [黎曼猜想：形式化证明独立验证](../../updates/2026-11-29/#item-3) · 2026-11-29
     - [Navier–Stokes爆破证明：Claude协作与Lean核验](../../updates/2026-11-23/#navier-stokes-claude-lean) · 2026-11-23
     - [黎曼猜想形式化证明：多内核交叉验真](../../updates/2026-11-23/#item-7) · 2026-11-23
 15. **双目标任务分配**：人机分工要同时优化绩效与体验；声明的任务偏好须相对强默认用行为校验，言行冲突时先澄清，再按风险与决策主体调权。
     - [偏好询问：声明偏好难预测实际评分](../../updates/2026-12-05/#item-100) · 2026-12-05
     - [人机任务分配：绩效与体验协同权衡](../../updates/2026-11-25/#item-83) · 2026-11-25
-<!-- experience-seen: 2026-11-29/item-3 2026-12-01/beyond-automation 2026-12-01/item-221 2026-12-01/item-4 2026-12-01/praxist-ra 2026-12-01/quantifying-human-ai-synergy 2026-12-02/boundary-regret 2026-12-02/vibe-check-ai 2026-12-03/evalopt 2026-12-03/item-95 2026-12-03/review-by-exception 2026-12-05/beyond-the-implant 2026-12-05/item-100 2026-12-05/item-22 2026-12-05/not-worth-the-effort-ai -->
+<!-- experience-seen: 2026-12-01/beyond-automation 2026-12-01/item-221 2026-12-01/item-4 2026-12-01/praxist-ra 2026-12-01/quantifying-human-ai-synergy 2026-12-02/boundary-regret 2026-12-02/vibe-check-ai 2026-12-03/evalopt 2026-12-03/item-95 2026-12-03/review-by-exception 2026-12-05/beyond-the-implant 2026-12-05/item-100 2026-12-05/item-22 2026-12-05/not-worth-the-effort-ai 2026-12-08/claude-code 2026-12-08/human-influence-ai 2026-12-08/item-30 2026-12-08/riemann-proof-atlas -->
 <!-- research-experience:end -->
 
 ## 相关工作

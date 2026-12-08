@@ -51,6 +51,8 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **终局成功不等于有效**：成功率会掩盖中间失效、冗余动作和偶然恢复；应联合评估终态、步骤合法性与轨迹质量，并检验过程分数相对结果、成本和行为统计的增量信息。
+   - [When Do Agents Go Wrong：执行轨迹故障诊断](../../updates/2026-12-08/#when-do-agents-go-wrong) · 2026-12-08
+   - [TradeCraft：对比轨迹生成交易评测准则](../../updates/2026-12-08/#tradecraft) · 2026-12-08
    - [AgOS：遥测驱动端侧智能体评测](../../updates/2026-12-05/#agos) · 2026-12-05
    - [BaC-77：信息效率式博弈评测](../../updates/2026-12-03/#bac-77) · 2026-12-03
    - [Redundant Checks Before Action：无关对话抑制冗余检查](../../updates/2026-12-02/#redundant-checks-before-action) · 2026-12-02
@@ -71,6 +73,7 @@ toc = true
    - [TauIndianBankBench：银行工具智能体的流程感知评测](../../updates/2026-10-30/#tauindianbankbench) · 2026-10-30
    - [前缀可执行性：超越最终成功的工具智能体评估](../../updates/2026-10-30/#item-38) · 2026-10-30
 2. **组合体是验证单元**：同一模型会因提示、工具、记忆和审查流程而改变合规、成本乃至排名；横评应锁定组合，能力归因则需模型与脚手架充分交叉。
+   - [HSA：脚手架敏感性审计](../../updates/2026-12-08/#hsa) · 2026-12-08
    - [HarnessTax：量化编码脚手架税](../../updates/2026-12-05/#harnesstax) · 2026-12-05
    - [Terminal-Bench与SWE-bench审计：四格差分验证](../../updates/2026-12-03/#terminal-bench-swe-bench) · 2026-12-03
    - [MultiVerse：跨脚手架可信工具评测](../../updates/2026-12-01/#multiverse) · 2026-12-01
@@ -85,6 +88,7 @@ toc = true
    - [智能体脚手架显著影响固定 LLM 的银行合规表现](../../updates/2026-11-05/#llm-2) · 2026-11-05
    - [TraceTrial-Bench：智能体运行框架可靠性与故障归因基准](../../updates/2026-10-29/#tracetrial-bench) · 2026-10-29
 3. **全链路证据留痕**：过程归因应记录会话、决策、工具、状态与产物的可验证关联，将事实与原因推断分层，并以行动前可见证据约束推理主张；自报不可信时用随机配对和序贯检验外审。
+   - [AgentDecept：压力诱导的成功谎报评测](../../updates/2026-12-08/#agentdecept) · 2026-12-08
    - [TraceWitness：执行证据锚定评测](../../updates/2026-12-05/#tracewitness) · 2026-12-05
    - [Syllo-Eval：轨迹式事后评测](../../updates/2026-12-05/#syllo-eval) · 2026-12-05
    - [四阶段证据化轨迹诊断](../../updates/2026-12-05/#item-40) · 2026-12-05
@@ -102,6 +106,7 @@ toc = true
    - [APE：面向软件开发智能体的过程证据](../../updates/2026-10-30/#ape) · 2026-10-30
    - [TraceTrial-Bench：智能体运行框架可靠性与故障归因基准](../../updates/2026-10-29/#tracetrial-bench) · 2026-10-29
 4. **归因需要反事实**：失败原因和模块瓶颈不能由事后轨迹直接判定；优先在可恢复状态干预回放或逐模块替换，无法重放时再用静态干预图提出假设并以对照验证。
+   - [Short Branching：短分支诊断早期可解性](../../updates/2026-12-08/#short-branching) · 2026-12-08
    - [PSE：工具使用分解定位规划瓶颈](../../updates/2026-12-03/#pse) · 2026-12-03
    - [SIRCA：静态干预式根因归因](../../updates/2026-12-01/#sirca) · 2026-12-01
    - [预算配对反事实审计](../../updates/2026-11-21/#item-24) · 2026-11-21
@@ -127,6 +132,7 @@ toc = true
    - [AI 智能体如何浪费 Token 成本？](../../updates/2026-11-06/#ai-token) · 2026-11-06
    - [MemUse：在使用点评估智能体记忆](../../updates/2026-11-03/#memuse) · 2026-11-03
 7. **反事实删减测冗余**：以剪枝或压缩后任务质量是否保持来判定Token冗余，比按文本长度或推理自述分类更可靠。
+   - [Commit Then Explore：推理早承诺晚探索](../../updates/2026-12-08/#commit-then-explore) · 2026-12-08
    - [CoACT：面向 Coding Agent 的动作保持式上下文压缩](../../updates/2026-11-14/#coact-coding-agent) · 2026-11-14
    - [推理历史压缩对后续生成与智能体成本的因果影响](../../updates/2026-11-06/#item-82) · 2026-11-06
    - [AI 智能体如何浪费 Token 成本？](../../updates/2026-11-06/#ai-token) · 2026-11-06
@@ -145,7 +151,9 @@ toc = true
 10. **返回协议决定可靠性**：工具接口须显式声明交互与返回语义，否则假成功、超时和无效Token会被误算为推理失败。
     - [Beyond Plain MCP：代码模式压缩工具上下文](../../updates/2026-11-17/#beyond-plain-mcp) · 2026-11-17
     - [RECEIPT：测量并修复智能体工具调用的返回假设](../../updates/2026-11-03/#receipt) · 2026-11-03
-11. **首次解题到终止**：应回放定位首次满足任务状态与实际停止；早停和续跑都须验证，因停止可能是上下文诱发的假边界，续跑也可能破坏结果。
+11. **首次解题到终止**：应回放定位首次满足任务状态与实际停止，并在预算耗尽时验证遗留产物而非只看提交；早停和续跑都须验证，因续跑可能无益甚至破坏结果。
+    - [Short Branching：短分支诊断早期可解性](../../updates/2026-12-08/#short-branching) · 2026-12-08
+    - [CURVE：停止状态校正步限排名](../../updates/2026-12-08/#curve) · 2026-12-08
     - [SCoRe：停机突发式上下文压缩](../../updates/2026-11-19/#score) · 2026-11-19
     - [Done, But Still Working：编程智能体早停评测](../../updates/2026-11-19/#done-but-still-working) · 2026-11-19
     - [终止滞后：编程智能体早已解题却迟迟不停](../../updates/2026-11-13/#item-32) · 2026-11-13
@@ -159,6 +167,7 @@ toc = true
     - [CAREFUL-Bench：面向调用效果的多轮函数调用无评判器评测](../../updates/2026-11-06/#careful-bench) · 2026-11-06
     - [TauIndianBankBench：银行工具智能体的流程感知评测](../../updates/2026-10-30/#tauindianbankbench) · 2026-10-30
 13. **质量成本联合优化**：脚手架优化应以完整执行图为单元，联合考虑提示、上下文、工具控制流与运行资源；仅保留能改变可解边界的功能，并比较质量—成本帕累托面。
+    - [Commit Then Explore：推理早承诺晚探索](../../updates/2026-12-08/#commit-then-explore) · 2026-12-08
     - [HarnessTax：量化编码脚手架税](../../updates/2026-12-05/#harnesstax) · 2026-12-05
     - [AgOS：遥测驱动端侧智能体评测](../../updates/2026-12-05/#agos) · 2026-12-05
     - [HarnessMinusMinus：执行图递归优化](../../updates/2026-12-04/#harnessminusminus) · 2026-12-04
@@ -183,7 +192,7 @@ toc = true
     - [Transport-Safe Evaluation：轨迹感知的随时有效审计](../../updates/2026-11-25/#transport-safe-evaluation) · 2026-11-25
     - [Verification Transport：抽象边界验证迁移](../../updates/2026-11-16/#verification-transport) · 2026-11-16
     - [EnvOS：动态环境下计算机使用智能体的审计与证据评估](../../updates/2026-10-30/#envos) · 2026-10-30
-<!-- experience-seen: 2026-11-30/swap 2026-12-01/flashevolve 2026-12-01/harness 2026-12-01/item-214 2026-12-01/jev 2026-12-01/lookout 2026-12-01/model-or-scaffold 2026-12-01/multiverse 2026-12-01/omokage-gpu 2026-12-01/openjiuwen 2026-12-01/sirca 2026-12-01/tae-bench 2026-12-02/redundant-checks-before-action 2026-12-03/bac-77 2026-12-03/item-47 2026-12-03/pse 2026-12-03/terminal-bench-swe-bench 2026-12-03/witness 2026-12-04/harnessminusminus 2026-12-04/previsworld-3d 2026-12-05/agos 2026-12-05/harnesstax 2026-12-05/item-40 2026-12-05/screenspot-efficiency-gui 2026-12-05/syllo-eval 2026-12-05/trace-comparison 2026-12-05/tracewitness -->
+<!-- experience-seen: 2026-12-01/flashevolve 2026-12-01/harness 2026-12-01/item-214 2026-12-01/jev 2026-12-01/lookout 2026-12-01/model-or-scaffold 2026-12-01/multiverse 2026-12-01/omokage-gpu 2026-12-01/openjiuwen 2026-12-01/sirca 2026-12-01/tae-bench 2026-12-02/redundant-checks-before-action 2026-12-03/bac-77 2026-12-03/item-47 2026-12-03/pse 2026-12-03/terminal-bench-swe-bench 2026-12-03/witness 2026-12-04/harnessminusminus 2026-12-04/previsworld-3d 2026-12-05/agos 2026-12-05/harnesstax 2026-12-05/item-40 2026-12-05/screenspot-efficiency-gui 2026-12-05/syllo-eval 2026-12-05/trace-comparison 2026-12-05/tracewitness 2026-12-08/agentdecept 2026-12-08/commit-then-explore 2026-12-08/curve 2026-12-08/hsa 2026-12-08/short-branching 2026-12-08/tradecraft 2026-12-08/when-do-agents-go-wrong -->
 <!-- research-experience:end -->
 
 ## 相关工作

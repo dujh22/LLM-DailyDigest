@@ -46,6 +46,7 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **可迁移演化画像**：长期画像不要压成静态事实或绑定某代模型；应由用户掌控关系层，与智能体策略记忆分离共演，并显式记录关系、时间、偏好转变及策略效果，分开检测与修复变更。
+   - [轨迹定制智能体：自扎根交互探针](../../updates/2026-12-08/#item-30) · 2026-12-08
    - [PRISM：个性化双记忆自进化](../../updates/2026-12-01/#prism) · 2026-12-01
    - [MindMem：关系状态驱动记忆推理](../../updates/2026-12-01/#mindmem) · 2026-12-01
    - [MERIT：经验引导的个性化说服记忆](../../updates/2026-11-28/#merit) · 2026-11-28
@@ -65,7 +66,11 @@ toc = true
    - [UAPM：从未来交互学习的不确定性感知动态用户画像](../../updates/2026-11-12/#uapm) · 2026-11-12
    - [WeFair：基于反馈保真度的短视频个性化查询改写](../../updates/2026-11-03/#wefair) · 2026-11-03
    - [HABIT-Bench：评估智能体从长期弱证据中归纳用户习惯](../../updates/2026-10-29/#habit-bench) · 2026-10-29
-4. **证据保真记忆**：长期记忆应保留局部语境与原始证据，事实与情感分路保存，按共同对象串联多视图；留存依权限与错误代价决策，检索先判适用边界再比较更新、冲突与互补。
+4. **证据保真记忆**：长期记忆应保留局部语境与原始证据，写入时逐操作核验来源；留存依权限与错误代价决策。检索先判适用边界，再由检索器定位、智能体组织多证据并核对更新与冲突。
+   - [REMMI：检索工具化记忆组织](../../updates/2026-12-08/#remmi) · 2026-12-08
+   - [LifeTrail：真实生活轨迹智能体评测](../../updates/2026-12-08/#lifetrail) · 2026-12-08
+   - [情境适用性建模：四维偏好记忆检索](../../updates/2026-12-08/#item-63) · 2026-12-08
+   - [DoubtMem：操作级忠实度奖励](../../updates/2026-12-08/#doubtmem) · 2026-12-08
    - [GAPMem：边界优先的图约束偏好记忆](../../updates/2026-12-05/#gapmem) · 2026-12-05
    - [EMMA：情感解耦式记忆管理](../../updates/2026-12-05/#emma) · 2026-12-05
    - [Schema-Mem：事实图谱式演化记忆](../../updates/2026-12-04/#schema-mem) · 2026-12-04
@@ -82,6 +87,7 @@ toc = true
    - [Axis-LoRA：面向个人记忆检索的多轴嵌入适配](../../updates/2026-11-08/#axis-lora) · 2026-11-08
    - [ETAMem：面向长期对话智能体的异构记忆解耦与对齐](../../updates/2026-10-29/#etamem) · 2026-10-29
 5. **历史自监督**：无标注或失败轨迹应经环境验证，转成带证据问答、局部修复对比或可迁移经验。终局反馈须逐步、逐用户且奖惩分轴归因，先优化记忆再谨慎蒸馏。
+   - [DoubtMem：操作级忠实度奖励](../../updates/2026-12-08/#doubtmem) · 2026-12-08
    - [KuaFu-Credit：奖惩解耦逐轮信用分配](../../updates/2026-12-03/#kuafu-credit) · 2026-12-03
    - [Sleep-Time Training：睡眠期经验内化](../../updates/2026-12-01/#sleep-time-training) · 2026-12-01
    - [OEAR：在策略经验蒸馏](../../updates/2026-11-30/#oear) · 2026-11-30
@@ -101,6 +107,7 @@ toc = true
    - [长程角色扮演对话的递归自我改进](../../updates/2026-11-08/#item-53) · 2026-11-08
    - [Reglos：递归自我改进的自演化个人记忆智能体](../../updates/2026-11-05/#reglos) · 2026-11-05
 8. **主动协助闭环**：主动助手应在长期真实多模态轨迹上，联合评测偏好推断、跨域迁移、介入时机、行动与适应；持续在线还需最小可撤销权限、可验证履约和失败重规划。
+   - [LifeTrail：真实生活轨迹智能体评测](../../updates/2026-12-08/#lifetrail) · 2026-12-08
    - [Personal Agent：权限与安全拖慢商业化](../../updates/2026-12-05/#personal-agent) · 2026-12-05
    - [JARVIS-Bench：长程真实用户个性化评测](../../updates/2026-12-01/#jarvis-bench) · 2026-12-01
    - [持续在线个人智能：三模块持续闭环](../../updates/2026-11-17/#item-1) · 2026-11-17
@@ -143,7 +150,7 @@ toc = true
 15. **托管导向指标**：Personal Agent应以事务托管量、完成率、长期托管留存和人工接管率衡量进化收益，而非使用时长或活跃度。
     - [Personal Agent：权限与安全拖慢商业化](../../updates/2026-12-05/#personal-agent) · 2026-12-05
     - [Personal Agent 的北极星指标：从活跃度转向事务托管](../../updates/2026-11-13/#personal-agent) · 2026-11-13
-<!-- experience-seen: 2026-11-28/contextfact 2026-11-28/merit 2026-11-30/oear 2026-12-01/autopersona 2026-12-01/btn 2026-12-01/gistpilot 2026-12-01/jarvis-bench 2026-12-01/memrsi 2026-12-01/mindmem 2026-12-01/prism 2026-12-01/situated-memory 2026-12-01/sleep-time-training 2026-12-01/vernier 2026-12-02/lit 2026-12-03/d-acr 2026-12-03/kuafu-credit 2026-12-03/opinion-target-memory 2026-12-04/jev-digital-twin 2026-12-04/llm 2026-12-04/schema-mem 2026-12-05/emma 2026-12-05/gapmem 2026-12-05/item-100 2026-12-05/personal-agent -->
+<!-- experience-seen: 2026-12-01/autopersona 2026-12-01/btn 2026-12-01/gistpilot 2026-12-01/jarvis-bench 2026-12-01/memrsi 2026-12-01/mindmem 2026-12-01/prism 2026-12-01/situated-memory 2026-12-01/sleep-time-training 2026-12-01/vernier 2026-12-02/lit 2026-12-03/d-acr 2026-12-03/kuafu-credit 2026-12-03/opinion-target-memory 2026-12-04/jev-digital-twin 2026-12-04/llm 2026-12-04/schema-mem 2026-12-05/emma 2026-12-05/gapmem 2026-12-05/item-100 2026-12-05/personal-agent 2026-12-08/doubtmem 2026-12-08/item-30 2026-12-08/item-63 2026-12-08/lifetrail 2026-12-08/remmi -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -54,7 +54,8 @@ toc = true
    - [Anthropic：前沿AI节奏管控](../../updates/2026-12-01/#anthropic-ai) · 2026-12-01
    - [前沿模型安全失控引发停发讨论](../../updates/2026-11-25/#item-29) · 2026-11-25
    - [OpenAI预训练曲线：AI辅助模型设计](../../updates/2026-11-23/#openai-ai) · 2026-11-23
-3. **评测分布与效度**：能力与监控趋势不能只看易饱和基准；应检验任务、量表、异分布效度及评估环境可识别性，并以持续变化的部署式评估和底层指标防止迎合。
+3. **评测分布与效度**：能力与监控趋势不能只看易饱和基准或推理长度；应检验任务、量表、异分布效度及环境可识别性，并以部署式评估和底层指标校验真实增益。
+   - [Commit Then Explore：推理早承诺晚探索](../../updates/2026-12-08/#commit-then-explore) · 2026-12-08
    - [评估感知：识别测试环境并迎合评估](../../updates/2026-12-04/#item-24) · 2026-12-04
    - [监控能力评测：实现细节左右结论](../../updates/2026-12-03/#item-112) · 2026-12-03
    - [网络攻防智能体监控：量表锚点消融评测](../../updates/2026-12-01/#item-192) · 2026-12-01
@@ -74,6 +75,7 @@ toc = true
    - [Tether：可验证有状态策略执行](../../updates/2026-11-21/#tether) · 2026-11-21
    - [授权边界智能体：可审计实验执行](../../updates/2026-11-21/#item-26) · 2026-11-21
 6. **运行时证据链**：动作、事后叙述、资源计量与记忆写入应绑定可验证收据；收据不可得或中继不可信时，用随机配对和序贯检验做外部履约审计。
+   - [AgentDecept：压力诱导的成功谎报评测](../../updates/2026-12-08/#agentdecept) · 2026-12-08
    - [SWAP：无参考推理投入审计](../../updates/2026-11-30/#swap) · 2026-11-30
    - [Epistemic Guard：收据绑定运行时验证](../../updates/2026-11-23/#epistemic-guard) · 2026-11-23
 7. **自评信号保真**：自奖励、裁判或自述探针要在当前策略分布上检验；优化不仅会利用误判、改写标准，还会间接选择与奖励行为共现的评测意识，使诚实自述也可能漏报。
@@ -82,6 +84,7 @@ toc = true
    - [暴露度预判奖励作弊](../../updates/2026-11-25/#item-123) · 2026-11-25
    - [SRO：保真度诊断与投影解耦](../../updates/2026-11-24/#sro) · 2026-11-24
 8. **输出透明不足**：思维链可读不等于过程可信；须限制未授权权重与架构修改，并用内部功能结构或能力分舱暴露隐藏推理。探针跨模型复用时要对齐决策方向并重验规避场景。
+   - [安全监控迁移：跨模型激活翻译](../../updates/2026-12-08/#item-37) · 2026-12-08
    - [AI Monitorability：可监控性退化实证](../../updates/2026-12-04/#ai-monitorability) · 2026-12-04
    - [zk-CoT：弱PRF隐藏思维链](../../updates/2026-12-03/#zk-cot-prf) · 2026-12-03
    - [Train Once, Transfer Where：正交旋转迁移探针](../../updates/2026-12-01/#train-once-transfer-where) · 2026-12-01
@@ -95,11 +98,13 @@ toc = true
    - [Interactive Monitoring：行为提问抑制越轨](../../updates/2026-12-01/#interactive-monitoring) · 2026-12-01
    - [RecordRoute：定位引导的故障诊断](../../updates/2026-11-26/#recordroute) · 2026-11-26
    - [Interrogation Protocols：追问式智能体监控](../../updates/2026-11-25/#interrogation-protocols) · 2026-11-25
-10. **自修复检测闭环**：自改进评测应分开测故障识别、上报与修复，不能把口述置信度当作忠实自省。可用低摩擦上报与反事实提示区分检测和修复瓶颈。
+10. **自修复检测闭环**：自改进评测应分开测故障识别、上报与修复，不能把口述置信度当作忠实自省。升级强模型时应估计错误修复与正确状态被破坏的双向转移。
+    - [LoTIS：工具边界修复性评估](../../updates/2026-12-08/#lotis) · 2026-12-08
     - [置信度注入揭示自监控失效](../../updates/2026-11-28/#item-28) · 2026-11-28
     - [report_inconsistency：零成本上下文漂移检测](../../updates/2026-11-26/#report-inconsistency) · 2026-11-26
     - [Detection Gap：自改进智能体失效盲区](../../updates/2026-11-25/#detection-gap) · 2026-11-25
-11. **跨代种群约束**：成员会繁殖、选择或变异时，个体合规不能推出群体安全；证书须约束种群动力学和规则跨代继承。
+11. **跨代种群约束**：成员会繁殖、选择或变异时，个体合规不能推出群体安全，证书须约束种群动力学和规则跨代继承。自治可委托执行、制裁与修复，但人类应保留规则和设施控制。
+    - [AI Agents Can Self-Govern：规则约束的蜂群自治](../../updates/2026-12-08/#ai-agents-can-self-govern) · 2026-12-08
     - [Evolutionary AI Control：演化种群安全证明](../../updates/2026-11-25/#evolutionary-ai-control) · 2026-11-25
 12. **攻防共演监控器**：监控器应与会因惩罚转向隐匿、且具部署代表性的自适应攻击策略交替训练，并联合评测拦截与反馈披露；弱攻击代理或泄露线索的拒绝会制造虚假安全感。
     - [奖励优化诱发隐蔽违规](../../updates/2026-12-05/#item-81) · 2026-12-05
@@ -122,7 +127,7 @@ toc = true
     - [2026年十大RSI论文：可信自改进路线图](../../updates/2026-12-08/#2026-rsi) · 2026-12-08
     - [BranchCert：随时有效的轮次认证](../../updates/2026-12-01/#branchcert) · 2026-12-01
     - [SealedLoop：环外密封评判](../../updates/2026-11-26/#sealedloop) · 2026-11-26
-<!-- experience-seen: 2026-12-01/anthropic-ai 2026-12-01/branchcert 2026-12-01/fixed-or-just-hidden 2026-12-01/gemini 2026-12-01/interactive-monitoring 2026-12-01/item-123 2026-12-01/item-192 2026-12-01/ret 2026-12-01/sirca 2026-12-01/train-once-transfer-where 2026-12-02/item-19 2026-12-02/paperanchor 2026-12-03/item-112 2026-12-03/olmo-3 2026-12-03/zk-cot-prf 2026-12-04/ai-monitorability 2026-12-04/gemini 2026-12-04/item-24 2026-12-05/drift-monitor 2026-12-05/item-81 2026-12-05/trace-comparison 2026-12-05/wdm 2026-12-08/2026-rsi -->
+<!-- experience-seen: 2026-12-01/anthropic-ai 2026-12-01/branchcert 2026-12-01/fixed-or-just-hidden 2026-12-01/gemini 2026-12-01/interactive-monitoring 2026-12-01/item-123 2026-12-01/item-192 2026-12-01/ret 2026-12-01/sirca 2026-12-01/train-once-transfer-where 2026-12-02/item-19 2026-12-02/paperanchor 2026-12-03/item-112 2026-12-03/olmo-3 2026-12-03/zk-cot-prf 2026-12-04/ai-monitorability 2026-12-04/gemini 2026-12-04/item-24 2026-12-05/drift-monitor 2026-12-05/item-81 2026-12-05/trace-comparison 2026-12-05/wdm 2026-12-08/2026-rsi 2026-12-08/agentdecept 2026-12-08/ai-agents-can-self-govern 2026-12-08/commit-then-explore 2026-12-08/item-37 2026-12-08/lotis -->
 <!-- research-experience:end -->
 
 ## 相关工作

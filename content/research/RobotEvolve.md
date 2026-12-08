@@ -44,6 +44,8 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **双路径自进化**：部署后先改进记忆、评论器与操作脚手架以快速纠错，缺失能力再更新策略、世界模型或训练程序；经验内化须经不退化门控，并将不可观测危险设为不可破坏约束。
+   - [SteeringRSI：可复用转向技能进化](../../updates/2026-12-08/#steeringrsi) · 2026-12-08
+   - [Social Harness：交互监督式脚手架演化](../../updates/2026-12-08/#social-harness) · 2026-12-08
    - [PAT：自举训练本地VLA](../../updates/2026-12-05/#pat-vla) · 2026-12-05
    - [LoEI：具身智能六级演化框架](../../updates/2026-12-05/#loei) · 2026-12-05
    - [Motubrain 2.0：世界动作模型与可编辑框架](../../updates/2026-12-04/#motubrain-2-0) · 2026-12-04
@@ -90,6 +92,7 @@ toc = true
    - [PDRVLA：融合物理动力学表征的视觉-语言-动作模型](../../updates/2026-10-29/#pdrvla) · 2026-10-29
    - [视觉语言智能体在自身潜在世界中学习：Dwell框架](../../updates/2026-10-29/#dwell) · 2026-10-29
 3. **反事实经验回溯**：失败诊断应先分离可观察事实、原因与认知推断，再用配对执行或反事实续跑定位最早且影响结果的关键点；修正须在策略自身分布验证并沉淀为技能。
+   - [Social Harness：交互监督式脚手架演化](../../updates/2026-12-08/#social-harness) · 2026-12-08
    - [四阶段证据化轨迹诊断](../../updates/2026-12-05/#item-40) · 2026-12-05
    - [GigaEvo-Robotics：失败轨迹炼成可复用技能](../../updates/2026-12-03/#gigaevo-robotics) · 2026-12-03
    - [Counterfactual Debugging：因果定位迁移失效](../../updates/2026-11-30/#counterfactual-debugging) · 2026-11-30
@@ -98,6 +101,7 @@ toc = true
    - [智能体机器人自学习中的模型、技能、反馈与课程控制研究](../../updates/2026-11-12/#item-202) · 2026-11-12
    - [Rollback：世界模型中的经验回溯与策略改进](../../updates/2026-10-29/#rollback) · 2026-10-29
 4. **自动仿真审计**：自动生成环境与轨迹不能只扩采样量；应优先扩展空间结构分布，并审计去重、可解性、物理执行与接触时序；资产失败修复应沉淀为物理类型化规则。
+   - [RoboCodeVerse：仿真验证的关节资产代码化](../../updates/2026-12-08/#robocodeverse) · 2026-12-08
    - [USDCraft v2：物理类型化自改进建模](../../updates/2026-12-05/#usdcraft-v2) · 2026-12-05
    - [LightNav-0.5：程序化世界扩展导航](../../updates/2026-12-04/#lightnav-0-5) · 2026-12-04
    - [RoboUniverse-10K：真实视频生成万级环境](../../updates/2026-12-03/#robouniverse-10k) · 2026-12-03
@@ -113,7 +117,8 @@ toc = true
    - [PyRUA-DataFarm：LLM 远程操作者驱动的真实场景机器人数据采集](../../updates/2026-11-06/#pyrua-datafarm-llm) · 2026-11-06
    - [优必选发布Thinker-Sim具身智能仿真平台](../../updates/2026-11-03/#thinker-sim) · 2026-11-03
    - [Gym-Anything：用编程智能体规模化构建机器人仿真](../../updates/2026-10-30/#gym-anything) · 2026-10-30
-5. **主动孪生校准**：sim-to-real应以高信息量交互和实机失败持续反校动力学、策略及形态设计；复杂接触可用少量成功轨迹自举，优于固定随机化或单向搜索。
+5. **主动孪生校准**：sim-to-real应利用常规交互或主动试探中的状态响应，持续反校动力学、策略及形态设计；复杂接触可用少量成功轨迹自举。
+   - [MXI-PhysICL：常规交互物理适应](../../updates/2026-12-08/#mxi-physicl) · 2026-12-08
    - [L2D：语言驱动机器人协同设计](../../updates/2026-12-05/#l2d) · 2026-12-05
    - [RoboPSer：现实引导的模型策略精炼](../../updates/2026-12-01/#robopser) · 2026-12-01
    - [HardwareRSI：机器人硬件递归改进](../../updates/2026-12-01/#hardwarersi) · 2026-12-01
@@ -141,6 +146,7 @@ toc = true
    - [经验共享与策略复用干扰](../../updates/2026-12-01/#item-133) · 2026-12-01
    - [清华联合无问芯穹、智元提出机器人群体经验学习范式 CEL](../../updates/2026-10-30/#cel) · 2026-10-30
 10. **结构化经验复用**：经验应核验事实，并按用途与时间尺度选择性更新；环境变化时须联合演化经验内容与依赖关系。技能存为可组合程序或语义动作块，读取须面向动作。
+    - [SteeringRSI：可复用转向技能进化](../../updates/2026-12-08/#steeringrsi) · 2026-12-08
     - [SnowBall：执行经验递归复用](../../updates/2026-12-08/#snowball) · 2026-12-08
     - [Pass-Critic：阶段语义评判与双记忆](../../updates/2026-12-05/#pass-critic) · 2026-12-05
     - [EmbodiEvo：关系感知的经验持续演化](../../updates/2026-12-04/#embodievo) · 2026-12-04
@@ -210,7 +216,9 @@ toc = true
     - [JustRUA：GPT-6 机器人操作智能体的受控研究](../../updates/2026-11-14/#justrua-gpt-6) · 2026-11-14
     - [REA：异步脑-小脑控制的路由式具身智能体运行时](../../updates/2026-11-03/#rea) · 2026-11-03
     - [OSWAM：单步动作生成的世界动作模型](../../updates/2026-11-03/#oswam) · 2026-11-03
-15. **策略强化协同**：后训练不应均匀扩数据；应按失败条件与任务进度定位瓶颈，优先合成稀缺场景及连接困难状态到进展路径的可恢复行为，再以价值与动作约束稳健更新。
+15. **策略强化协同**：训练不应按时长均匀扩数据；预训练先优化质量、多样性与配比，后训练按失败条件定位瓶颈，补齐稀缺场景与可恢复行为，再以价值和动作约束更新。
+    - [Spirit v1.8：数据增效改写具身缩放](../../updates/2026-12-08/#spirit-v1-8) · 2026-12-08
+    - [AOPSI：辅助式在策略自我改进](../../updates/2026-12-08/#aopsi) · 2026-12-08
     - [RRL-AC：正则残差动作块强化学习](../../updates/2026-12-05/#rrl-ac) · 2026-12-05
     - [ARISE：成功锚定式残差强化](../../updates/2026-12-05/#arise) · 2026-12-05
     - [WISER-RL：单演示昼夜策略改进](../../updates/2026-12-01/#wiser-rl) · 2026-12-01
@@ -220,7 +228,7 @@ toc = true
     - [OVOGO：离线价值引导生成优化](../../updates/2026-11-25/#ovogo) · 2026-11-25
     - [JKO-GRPO：Wasserstein近端更新](../../updates/2026-11-25/#jko-grpo-wasserstein) · 2026-11-25
     - [强化学习扩展通用机器人策略的多任务改进能力](../../updates/2026-11-06/#item-25) · 2026-11-06
-<!-- experience-seen: 2026-12-01/agent 2026-12-01/argus 2026-12-01/gated-rsi 2026-12-01/hardwarersi 2026-12-01/item-1 2026-12-01/item-125 2026-12-01/item-133 2026-12-01/item-217 2026-12-01/item-232 2026-12-01/lblp 2026-12-01/macr 2026-12-01/prep 2026-12-01/recurnav 2026-12-01/reflexmem 2026-12-01/robopser 2026-12-01/scigenesis 2026-12-01/string 2026-12-01/supernav-1-5 2026-12-01/tensororbit 2026-12-01/venture 2026-12-01/vla 2026-12-01/vlm 2026-12-01/wiser-rl 2026-12-01/x-box 2026-12-01/zetta-rsr 2026-12-02/eva 2026-12-02/fast-plasticity 2026-12-02/heed 2026-12-02/mundo 2026-12-02/t4ct 2026-12-03/gigaevo-robotics 2026-12-03/leanwam 2026-12-03/mixture-of-policies 2026-12-03/prism 2026-12-03/roboescape 2026-12-03/robouniverse-10k 2026-12-03/sge 2026-12-03/vla 2026-12-04/embodievo 2026-12-04/embodiverse 2026-12-04/lightnav-0-5 2026-12-04/metaplan 2026-12-04/motubrain-2-0 2026-12-04/neso 2026-12-04/wamderer 2026-12-05/arise 2026-12-05/evipilot 2026-12-05/handoffselect 2026-12-05/item-40 2026-12-05/l2d 2026-12-05/loei 2026-12-05/navbrain-vln 2026-12-05/pass-critic 2026-12-05/pat-vla 2026-12-05/ponix 2026-12-05/rekap 2026-12-05/rrl-ac 2026-12-05/usdcraft-v2 2026-12-08/snowball -->
+<!-- experience-seen: 2026-12-01/agent 2026-12-01/argus 2026-12-01/gated-rsi 2026-12-01/hardwarersi 2026-12-01/item-1 2026-12-01/item-125 2026-12-01/item-133 2026-12-01/item-217 2026-12-01/item-232 2026-12-01/lblp 2026-12-01/macr 2026-12-01/prep 2026-12-01/recurnav 2026-12-01/reflexmem 2026-12-01/robopser 2026-12-01/scigenesis 2026-12-01/string 2026-12-01/supernav-1-5 2026-12-01/tensororbit 2026-12-01/venture 2026-12-01/vla 2026-12-01/vlm 2026-12-01/wiser-rl 2026-12-01/x-box 2026-12-01/zetta-rsr 2026-12-02/eva 2026-12-02/fast-plasticity 2026-12-02/heed 2026-12-02/mundo 2026-12-02/t4ct 2026-12-03/gigaevo-robotics 2026-12-03/leanwam 2026-12-03/mixture-of-policies 2026-12-03/prism 2026-12-03/roboescape 2026-12-03/robouniverse-10k 2026-12-03/sge 2026-12-03/vla 2026-12-04/embodievo 2026-12-04/embodiverse 2026-12-04/lightnav-0-5 2026-12-04/metaplan 2026-12-04/motubrain-2-0 2026-12-04/neso 2026-12-04/wamderer 2026-12-05/arise 2026-12-05/evipilot 2026-12-05/handoffselect 2026-12-05/item-40 2026-12-05/l2d 2026-12-05/loei 2026-12-05/navbrain-vln 2026-12-05/pass-critic 2026-12-05/pat-vla 2026-12-05/ponix 2026-12-05/rekap 2026-12-05/rrl-ac 2026-12-05/usdcraft-v2 2026-12-08/aopsi 2026-12-08/mxi-physicl 2026-12-08/robocodeverse 2026-12-08/snowball 2026-12-08/social-harness 2026-12-08/spirit-v1-8 2026-12-08/steeringrsi 2026-12-08/teamflowrl -->
 <!-- research-experience:end -->
 
 ## 相关工作

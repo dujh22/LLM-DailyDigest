@@ -54,7 +54,9 @@ toc = true
    - [Continual-ARC：衡量智能体终身技能习得](../../updates/2026-11-12/#continual-arc) · 2026-11-12
    - [DeepMind：自演化智能体能否持续学习？](../../updates/2026-10-29/#deepmind) · 2026-10-29
    - [CLE：LLM 智能体长时程持续学习与经验学习基准](../../updates/2026-10-29/#cle-llm) · 2026-10-29
-2. **经验保留不等于迁移**：经验能解题不等于可迁移或适合训练；应以重置、未见任务及对当前优化的边际贡献筛选，并回测旧任务终局质量。
+2. **经验保留不等于迁移**：经验能解题不等于可迁移或适合训练；应以变量化抽象、适用条件、认证及未见任务边际增益筛选，并回测旧任务终局质量。
+   - [Stencil：认证式冲突跨题迁移](../../updates/2026-12-08/#stencil) · 2026-12-08
+   - [GRSP：跨任务泛化奖励自博弈](../../updates/2026-12-08/#grsp) · 2026-12-08
    - [CogArch：候选答案选择式自我改进](../../updates/2026-12-03/#cogarch) · 2026-12-03
    - [可执行环境持续学习：执行验证式技能积累](../../updates/2026-12-01/#item-72) · 2026-12-01
    - [机器人学习迁移综述：双轴分类与证据分级](../../updates/2026-12-01/#item-217) · 2026-12-01
@@ -85,7 +87,11 @@ toc = true
    - [Meta提出路由式持续学习架构Routed CL](../../updates/2026-11-03/#meta-routed-cl) · 2026-11-03
    - [CaRE：扩展至300+任务的持续学习架构](../../updates/2026-11-03/#care-300) · 2026-11-03
    - [CaLLM：基于非参数适配器路由的持续适应](../../updates/2026-10-29/#callm) · 2026-10-29
-4. **更新前控险后巩固**：持续更新前先界定行为变化及覆盖风险；更新中锚定已验证决策、约束漂移，并让有限反馈覆盖反事实候选；更新后回放巩固并验域外累积能力。
+4. **更新前控险后巩固**：持续更新前先界定行为变化、分布重叠及覆盖风险；更新中按可信度锚定旧能力、抑制平台期噪声但保留必要动力学，更新后回放并验域外累积能力。
+   - [Theory of Adaptation and Retention：输入依赖式遗忘抑制](../../updates/2026-12-08/#theory-of-adaptation-and-retention) · 2026-12-08
+   - [PANDA：源后验锚定开放集适应](../../updates/2026-12-08/#panda) · 2026-12-08
+   - [严格稳定性：可靠计数能力上限](../../updates/2026-12-08/#item-64) · 2026-12-08
+   - [AGN：自适应组数抑制遗忘](../../updates/2026-12-08/#agn) · 2026-12-08
    - [ARISE：成功锚定式残差强化](../../updates/2026-12-05/#arise) · 2026-12-05
    - [MeTAPlan：反事实监督元适应](../../updates/2026-12-04/#metaplan) · 2026-12-04
    - [GUARD：遗憾引导式防退化演进](../../updates/2026-12-04/#guard) · 2026-12-04
@@ -126,6 +132,7 @@ toc = true
    - [Timbre：面向无标签多模态测试时强化学习的可靠性感知调和共识](../../updates/2026-10-30/#timbre) · 2026-10-30
    - [PORTAL：何时应在测试时干预？](../../updates/2026-10-29/#portal) · 2026-10-29
 6. **相关记忆选择修订**：在线记忆应按任务状态、效用及误差复现性决定写入层级、强度和持久性，并用结果或反事实修订；诊断须绑定失效阶段并转为动作纠正，且管理版本、期限与衰减。
+   - [WebArena-Drift：漂移记忆评测与修复](../../updates/2026-12-08/#webarena-drift) · 2026-12-08
    - [Continual Orchestration Bench：策略变更下持续编排评测](../../updates/2026-12-03/#continual-orchestration-bench) · 2026-12-03
    - [一步记忆：提升自博弈容错](../../updates/2026-12-02/#item-64) · 2026-12-02
    - [EPGA：像素驱动开放世界策略学习](../../updates/2026-12-01/#epga) · 2026-12-01
@@ -142,7 +149,9 @@ toc = true
    - [Anchor：跨层循环状态增强长上下文检索](../../updates/2026-11-06/#anchor) · 2026-11-06
    - [Falcon快速权重注意力实现持续学习](../../updates/2026-11-02/#falcon) · 2026-11-02
    - [Select-TTT：查询条件化的选择性快速权重更新](../../updates/2026-10-29/#select-ttt) · 2026-10-29
-7. **先测可恢复能力边界**：RLVR常先释放基座已有模式，后期再正交精炼；训练前应测完整解支持度、原子技能覆盖、正确行为可观测量及策略承载力，并防成功饱和耗尽相对优势信号。
+7. **先测可恢复能力边界**：RLVR潜力不由偶然成功轨迹决定；训练前应测完整解、原子技能、步骤协调及策略承载力。诱导未见能力时须同步累积兼容约束，并防成功饱和耗尽优势信号。
+   - [兼容约束池：诱导未见能力形成](../../updates/2026-12-08/#item-131) · 2026-12-08
+   - [AlgeScope：协调质量决定RL潜力](../../updates/2026-12-08/#algescope-rl) · 2026-12-08
    - [Grokking：关系重叠与容量双条件](../../updates/2026-12-04/#grokking) · 2026-12-04
    - [PAC后训练理论：刻画可学性边界](../../updates/2026-12-03/#pac) · 2026-12-03
    - [解耦基座与强化学习贡献](../../updates/2026-12-03/#item-81) · 2026-12-03
@@ -162,6 +171,10 @@ toc = true
    - [KAPPO：控制 LLM 后训练中的策略锐化](../../updates/2026-11-06/#kappo-llm) · 2026-11-06
    - [RLVR 无免费午餐：pass@1 提升必付出 pass@k 代价](../../updates/2026-10-30/#rlvr-pass-1-pass-k) · 2026-10-30
 9. **核验推理机制泛化**：高分可能来自污染、旧答案先验、验证器暴露、文本捷径、检索复用或解除输出障碍；应以全新题对照扰动题、控制训练时间与重复暴露，并结合过程核验、消融和难度外推确认机制迁移。
+   - [Style, Not Capability：蒸馏风格迁移审计](../../updates/2026-12-08/#style-not-capability) · 2026-12-08
+   - [MXI-PhysICL：常规交互物理适应](../../updates/2026-12-08/#mxi-physicl) · 2026-12-08
+   - [Exact Restatements：等价重述与独立验算](../../updates/2026-12-08/#exact-restatements) · 2026-12-08
+   - [Blind RL：无视觉训练检验视觉接地](../../updates/2026-12-08/#blind-rl) · 2026-12-08
    - [CounterPlay：反事实游戏适应评测](../../updates/2026-12-05/#counterplay) · 2026-12-05
    - [Scaling Past Memorization：数据扩展难消记忆偏差](../../updates/2026-12-04/#scaling-past-memorization) · 2026-12-04
    - [MATH-Perturb：RLVR放大旧答案偏置](../../updates/2026-12-04/#math-perturb-rlvr) · 2026-12-04
@@ -181,6 +194,8 @@ toc = true
    - [RLVR 推理策略并非都能泛化：可控方程求解案例](../../updates/2026-11-06/#rlvr-2) · 2026-11-06
    - [视频 RLVR 中的捷径放大与感知不确定性坍缩](../../updates/2026-10-29/#rlvr-2) · 2026-10-29
 10. **后训练泛化看数据**：“SFT记忆、RL泛化”并非定律；对齐预算并确认优化目标已学会后再判断迁移，数据来源、解法结构及评判器偏差更关键，窄域优化还须回放未奖励能力。
+    - [MinRSI：极简递归自我改进](../../updates/2026-12-08/#minrsi) · 2026-12-08
+    - [Feynman-0 Flash：物理强化学习跨域迁移](../../updates/2026-12-08/#feynman-0-flash) · 2026-12-08
     - [偏好信号消融：欠优化掩盖推理迁移](../../updates/2026-12-05/#item-125) · 2026-12-05
     - [SeDo：步骤丢弃增强隐式推理](../../updates/2026-12-03/#sedo) · 2026-12-03
     - [不可约监督驱动组合泛化](../../updates/2026-12-01/#item-136) · 2026-12-01
@@ -204,6 +219,7 @@ toc = true
 12. **按交互预算训练**：多轮RL主要增强错误恢复和长程韧性，且收益依赖交互预算；训练时混合预算，并按预算分层报告表现。
     - [多轮强化学习究竟提升了 LLM 智能体的什么能力？](../../updates/2026-11-05/#llm-3) · 2026-11-05
 13. **脚手架能力回迁**：脚手架演化应对比成功与失败轨迹，使干预锚定当前执行证据；部署前还须将其诱发的能力回迁到无辅助策略。
+    - [IPD：迭代提示蒸馏域适配](../../updates/2026-12-08/#ipd) · 2026-12-08
     - [TransHarness：可迁移脚手架演化](../../updates/2026-11-26/#transharness) · 2026-11-26
     - [RLM-27B：脚手架组合泛化](../../updates/2026-11-24/#rlm-27b) · 2026-11-24
     - [自进化多模态智能体的跨场景综述与迁移分析](../../updates/2026-11-12/#item-68) · 2026-11-12
@@ -211,6 +227,7 @@ toc = true
     - [Harness-S：从同源脚手架学习实现可泛化智能体训练](../../updates/2026-11-06/#harness-s) · 2026-11-06
     - [The Trinity：能力驱动的多模态智能体递归自我改进](../../updates/2026-10-29/#the-trinity) · 2026-10-29
 14. **增益归因控制成本**：开发集增益应扣除选择噪声及额外交互、词元、时延与能耗，并区分加速收敛和提高上限；高分近饱和时优先比较单位任务成本。
+    - [MinRSI：极简递归自我改进](../../updates/2026-12-08/#minrsi) · 2026-12-08
     - [Measure Then Revise：实测修订预算路由](../../updates/2026-12-01/#measure-then-revise) · 2026-12-01
     - [Sleep：循环前向提升上下文适应](../../updates/2026-11-25/#sleep) · 2026-11-25
     - [Gemini 4 Neon：低成本高分推理](../../updates/2026-11-25/#gemini-4-neon) · 2026-11-25
@@ -228,7 +245,7 @@ toc = true
     - [SelfImprove-Bench：自改进智能体泛化能力评测](../../updates/2026-11-06/#selfimprove-bench) · 2026-11-06
     - [SARBLOH：空间感知主导 ARC-AGI-3 交互推理](../../updates/2026-11-06/#sarbloh-arc-agi-3) · 2026-11-06
     - [规模化 ConceptARC：评估推理模型的概念理解](../../updates/2026-11-06/#conceptarc) · 2026-11-06
-<!-- experience-seen: 2026-11-28/adaptrouter 2026-11-28/dose 2026-11-28/item-21 2026-11-28/rsi-2026 2026-11-28/sft-jepa 2026-11-30/endogenous-forgetting 2026-11-30/finder 2026-11-30/it-rft 2026-11-30/llm-aad 2026-11-30/sre 2026-12-01/beyond-reach-test 2026-12-01/beyond-sharpening 2026-12-01/cfa 2026-12-01/classrest 2026-12-01/crest 2026-12-01/dynamic-duos 2026-12-01/epga 2026-12-01/goalpost 2026-12-01/item-125 2026-12-01/item-136 2026-12-01/item-217 2026-12-01/item-72 2026-12-01/kunekune 2026-12-01/macr 2026-12-01/measure-then-revise 2026-12-01/resolution-blind-spot 2026-12-01/retention-probe 2026-12-01/rsi 2026-12-01/train-once-transfer-where 2026-12-01/when-less-memory-helps 2026-12-01/wsp 2026-12-02/item-49 2026-12-02/item-64 2026-12-02/lit 2026-12-02/se-jepa 2026-12-02/steepest-paths-first-fisher 2026-12-03/cogarch 2026-12-03/continual-orchestration-bench 2026-12-03/item-68 2026-12-03/item-81 2026-12-03/item-94 2026-12-03/pac 2026-12-03/sedo 2026-12-03/self-validating-heuristics 2026-12-03/ssa 2026-12-04/grokking 2026-12-04/guard 2026-12-04/math-perturb-rlvr 2026-12-04/metaplan 2026-12-04/scaling-past-memorization 2026-12-05/arise 2026-12-05/counterplay 2026-12-05/grc 2026-12-05/item-125 2026-12-05/ponix 2026-12-05/rekap 2026-12-05/rlvr-2 2026-12-05/rtr 2026-12-05/veilgrpo -->
+<!-- experience-seen: 2026-12-01/beyond-reach-test 2026-12-01/beyond-sharpening 2026-12-01/cfa 2026-12-01/classrest 2026-12-01/crest 2026-12-01/dynamic-duos 2026-12-01/epga 2026-12-01/goalpost 2026-12-01/item-125 2026-12-01/item-136 2026-12-01/item-217 2026-12-01/item-72 2026-12-01/kunekune 2026-12-01/macr 2026-12-01/measure-then-revise 2026-12-01/resolution-blind-spot 2026-12-01/retention-probe 2026-12-01/rsi 2026-12-01/train-once-transfer-where 2026-12-01/when-less-memory-helps 2026-12-01/wsp 2026-12-02/item-49 2026-12-02/item-64 2026-12-02/lit 2026-12-02/se-jepa 2026-12-02/steepest-paths-first-fisher 2026-12-03/cogarch 2026-12-03/continual-orchestration-bench 2026-12-03/item-68 2026-12-03/item-81 2026-12-03/item-94 2026-12-03/pac 2026-12-03/sedo 2026-12-03/self-validating-heuristics 2026-12-03/ssa 2026-12-04/grokking 2026-12-04/guard 2026-12-04/math-perturb-rlvr 2026-12-04/metaplan 2026-12-04/scaling-past-memorization 2026-12-05/arise 2026-12-05/counterplay 2026-12-05/grc 2026-12-05/item-125 2026-12-05/ponix 2026-12-05/rekap 2026-12-05/rlvr-2 2026-12-05/rtr 2026-12-05/veilgrpo 2026-12-08/agn 2026-12-08/algescope-rl 2026-12-08/blind-rl 2026-12-08/exact-restatements 2026-12-08/feynman-0-flash 2026-12-08/grsp 2026-12-08/ipd 2026-12-08/item-131 2026-12-08/item-37 2026-12-08/item-64 2026-12-08/minrsi 2026-12-08/mxi-physicl 2026-12-08/panda 2026-12-08/stencil 2026-12-08/style-not-capability 2026-12-08/theory-of-adaptation-and-retention 2026-12-08/webarena-drift -->
 <!-- research-experience:end -->
 
 ## 相关工作

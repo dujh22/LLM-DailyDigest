@@ -57,7 +57,10 @@ toc = true
    - [ForgeKernel零样本自进化生成算子，性能超越DeepSeek FlashMLA 9.8%](../../updates/2026-10-31/#forgekernel-deepseek-flashmla-9-8) · 2026-10-31
    - [ForgeKernel 登顶华为与英伟达算子评测榜](../../updates/2026-10-29/#forgekernel) · 2026-10-29
    - [无问芯穹算子优化Agent斩获SOL-ExecBench 88项第一](../../updates/2026-10-29/#agent-sol-execbench-88) · 2026-10-29
-2. **独立验证门控**：候选须由独立评判器执行数值、内存与领域约束测试，并主动覆盖降精度、重放等奖励漏洞；固定容差不足以保证模型行为，须做目标任务端到端门控。
+2. **独立验证门控**：候选须由独立评判器执行数值、内存安全与领域约束测试，并主动覆盖降精度、数据复用和运行时篡改等漏洞；固定容差不足以保证端到端行为。
+   - [OAK-Forge：裁决误差审计与治理](../../updates/2026-12-08/#oak-forge) · 2026-12-08
+   - [生成式CUDA内核安全审计](../../updates/2026-12-08/#cuda) · 2026-12-08
+   - [Armil：可验证递归基础设施自改进](../../updates/2026-12-08/#armil) · 2026-12-08
    - [KernelQuest：对抗式内核优化验证](../../updates/2026-12-01/#kernelquest) · 2026-12-01
    - [GPU内核容差的推理影响评估](../../updates/2026-12-01/#gpu) · 2026-12-01
    - [Real2SimLab：真实到仿真统一评测](../../updates/2026-11-27/#real2simlab) · 2026-11-27
@@ -70,7 +73,8 @@ toc = true
    - [ServerBench：编码智能体设计专用 LLM 服务系统的评测基准](../../updates/2026-11-06/#serverbench-llm) · 2026-11-06
    - [LARK：用 Lean 形式化验证 LLM 生成的 GPU Kernel](../../updates/2026-11-06/#lark-lean-llm-gpu-kernel) · 2026-11-06
    - [CompressionBench：编码智能体自主压缩 LLM 评测](../../updates/2026-11-06/#compressionbench-llm) · 2026-11-06
-3. **跨栈联合优化**：先建模引擎层级依赖和硬件能力，再联动算法、内核、通信与调度；单层最优常非端到端最优。
+3. **跨栈联合优化**：先建模引擎层级依赖和硬件能力，再联动模型、算法、内核、存储、通信与调度；单层最优常非端到端最优。
+   - [MFlashKV：SSD分层KV缓存](../../updates/2026-12-08/#mflashkv-ssd-kv) · 2026-12-08
    - [KACoBench：内核算法协同优化评测](../../updates/2026-12-05/#kacobench) · 2026-12-05
    - [AutoCache：智能体搜索前缀缓存压缩](../../updates/2026-12-05/#autocache) · 2026-12-05
    - [cuDNN Linear Attention：持久融合线性注意力](../../updates/2026-12-03/#cudnn-linear-attention) · 2026-12-03
@@ -96,7 +100,8 @@ toc = true
    - [AutoQS：大语言模型自动设计量化策略](../../updates/2026-11-12/#autoqs) · 2026-11-12
    - [SpecPilot：面向投机解码的自主算法发现与系统优化](../../updates/2026-11-06/#specpilot) · 2026-11-06
    - [Formulaic：智能体驱动的 AI 基础设施软硬件协同设计](../../updates/2026-10-30/#formulaic-ai) · 2026-10-30
-5. **经验持久化**：把成功改写、失败轨迹及来源和适用边界结构化沉淀；按与目标任务共享的算法信息检索，而非堆叠上下文，可减少从零试错和经验误用。
+5. **经验持久化**：把成功改写、失败轨迹及可执行局部成果连同来源和边界结构化沉淀；按共享算法信息与剩余预算检索，而非堆叠上下文，可减少重复试错。
+   - [SKS：预算感知备份搜索](../../updates/2026-12-08/#sks) · 2026-12-08
    - [Agent Memory Scaling Laws：验证代码的课程缩放律](../../updates/2026-12-05/#agent-memory-scaling-laws) · 2026-12-05
    - [MCP：技能内置与自主任务循环](../../updates/2026-12-01/#mcp) · 2026-12-01
    - [EngineTailor：最小完整推理引擎](../../updates/2026-12-01/#enginetailor) · 2026-12-01
@@ -142,7 +147,8 @@ toc = true
 9. **状态分叉复用**：树状决策和并行 rollout 应精确分叉执行状态并共享公共前缀，避免复制工作区与重复预填充。
    - [Flide：以精确状态分叉加速决策推理](../../updates/2026-11-12/#flide) · 2026-11-12
    - [BunshinRL：面向智能体强化学习的低内存工作空间分叉系统](../../updates/2026-11-12/#bunshinrl) · 2026-11-12
-10. **免训练配置搜索**：先搜索逐层稀疏、量化与缓存近似并设置精度门控；冻结权重常能换取显著推理收益。
+10. **免训练配置搜索**：先按状态生命周期搜索逐层稀疏、量化与缓存近似并设精度门控；持续改写状态宜保高精度，静态快照可激进量化，冻结权重常能换取显著收益。
+    - [StateTier：动静态分精度缓存](../../updates/2026-12-08/#statetier) · 2026-12-08
     - [SelfQuant：固定预算自量化](../../updates/2026-12-02/#selfquant) · 2026-12-02
     - [QDA：智能体闭环量化设计](../../updates/2026-11-19/#qda) · 2026-11-19
     - [RidgeFill：免训练后层缓存填充加速 Prefill](../../updates/2026-11-12/#ridgefill-prefill) · 2026-11-12
@@ -155,7 +161,8 @@ toc = true
     - [Hopper 4-bit KV解码：访存计算重叠](../../updates/2026-11-25/#hopper-4-bit-kv) · 2026-11-25
     - [FOSCAR：通过仿射折叠加速 2/4-bit KV Cache 解码注意力](../../updates/2026-11-12/#foscar-2-4-bit-kv-cache) · 2026-11-12
     - [BitDecoding-FP4：原生 FP4 KV 缓存解码](../../updates/2026-11-12/#bitdecoding-fp4-fp4-kv) · 2026-11-12
-12. **算法系统共搜索**：对投机解码等部署敏感技术，应联合搜索算法参数、验证粒度与批处理策略，而非只调单个内核。
+12. **算法系统共搜索**：对投机解码等部署敏感技术，应以实测端到端速度而非接受率作目标，联合搜索算法参数、验证粒度与批处理策略。
+    - [SPIRIT：速度驱动在线适配](../../updates/2026-12-08/#spirit) · 2026-12-08
     - [DFly2：共享目标稀疏性的推测解码](../../updates/2026-11-26/#dfly2) · 2026-11-26
     - [DisSparse：流水化Top-p稀疏注意力](../../updates/2026-11-24/#dissparse-top-p) · 2026-11-24
     - [LoopCache：置信更新与循环KV缓存](../../updates/2026-11-19/#loopcache-kv) · 2026-11-19
@@ -168,13 +175,15 @@ toc = true
 14. **反馈吞吐扩展**：大规模并行搜索扩容前，先用高可信代理筛选，再提升实机正确性验证与稳定测速吞吐；生成快于反馈时，增加智能体只会堆积待测实验。
     - [A2Optimizer：仿真替代GPU评测](../../updates/2026-12-01/#a2optimizer-gpu) · 2026-12-01
     - [CompoundingKernel：谱系归档式内核进化](../../updates/2026-11-17/#compoundingkernel) · 2026-11-17
-15. **安全有状态运行时**：生产级编程智能体应以最小权限隔离不可信操作，并将可变代码与常驻加速器状态解耦；更新须具备可验证身份、事务边界、回滚、分岔与迁移。
+15. **安全有状态运行时**：生产级编程智能体应以最小权限隔离不可信操作，并将可变代码与常驻状态解耦；执行状态、失败语义、权限和任务版本须可追溯重建，更新可回滚迁移。
+    - [Nacra：确定性智能体评测控制面](../../updates/2026-12-08/#nacra) · 2026-12-08
+    - [智能体集成的契约审计](../../updates/2026-12-08/#item-57) · 2026-12-08
     - [EwokOS/KUDA：跨GPU兼容微内核](../../updates/2026-12-08/#ewokos-kuda-gpu) · 2026-12-08
     - [RSInfer：契约化热重载推理引擎](../../updates/2026-12-05/#rsinfer) · 2026-12-05
     - [OpenShell：可定制权限的智能体安全运行时](../../updates/2026-12-02/#openshell) · 2026-12-02
     - [Codex 沙箱：跨平台权限隔离](../../updates/2026-11-19/#codex) · 2026-11-19
     - [CubeSandbox：状态化微虚拟机沙箱](../../updates/2026-11-18/#cubesandbox) · 2026-11-18
-<!-- experience-seen: 2026-12-01/a2optimizer-gpu 2026-12-01/enginetailor 2026-12-01/gpu 2026-12-01/indexserve 2026-12-01/kernelquest 2026-12-01/mcp 2026-12-01/millie-2 2026-12-01/omokage-gpu 2026-12-01/online-learning-for-llms 2026-12-01/pocketrl 2026-12-01/zenmargin-fp4 2026-12-02/openshell 2026-12-02/selfquant 2026-12-02/slai-t-rex-v2 2026-12-02/swe-gpu-bench-gpu 2026-12-03/car-kv-kv 2026-12-03/cudnn-linear-attention 2026-12-03/fft 2026-12-03/glm-5-4 2026-12-03/item-86 2026-12-03/sealkv 2026-12-04/seed-scaling 2026-12-05/agent-memory-scaling-laws 2026-12-05/ascendinfrabench 2026-12-05/autocache 2026-12-05/kacobench 2026-12-05/rsinfer 2026-12-08/ewokos-kuda-gpu -->
+<!-- experience-seen: 2026-12-01/a2optimizer-gpu 2026-12-01/enginetailor 2026-12-01/gpu 2026-12-01/indexserve 2026-12-01/kernelquest 2026-12-01/mcp 2026-12-01/millie-2 2026-12-01/omokage-gpu 2026-12-01/online-learning-for-llms 2026-12-01/pocketrl 2026-12-01/zenmargin-fp4 2026-12-02/openshell 2026-12-02/selfquant 2026-12-02/slai-t-rex-v2 2026-12-02/swe-gpu-bench-gpu 2026-12-03/car-kv-kv 2026-12-03/cudnn-linear-attention 2026-12-03/fft 2026-12-03/glm-5-4 2026-12-03/item-86 2026-12-03/sealkv 2026-12-04/seed-scaling 2026-12-05/agent-memory-scaling-laws 2026-12-05/ascendinfrabench 2026-12-05/autocache 2026-12-05/kacobench 2026-12-05/rsinfer 2026-12-08/armil 2026-12-08/cuda 2026-12-08/ewokos-kuda-gpu 2026-12-08/item-57 2026-12-08/mflashkv-ssd-kv 2026-12-08/nacra 2026-12-08/oak-forge 2026-12-08/sks 2026-12-08/spirit 2026-12-08/statetier -->
 <!-- research-experience:end -->
 
 ## 相关工作
