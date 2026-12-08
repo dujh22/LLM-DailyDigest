@@ -45,6 +45,7 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **执行验证共设计**：规模化合成任务时应同步保证环境可执行、结果可验证，并预编码可追踪的信息依赖，以必要状态变化而非预设轨迹定义成功。生成任务上的进步还需隔离考试验证迁移。
+   - [RoboCodeVerse：仿真验证的关节资产代码化](../../updates/2026-12-08/#robocodeverse) · 2026-12-08
    - [ProgramGen：双向编程环境构造](../../updates/2026-12-04/#programgen) · 2026-12-04
    - [WebRelay：先规划后措辞的可验证任务合成](../../updates/2026-12-03/#webrelay) · 2026-12-03
    - [RoboUniverse-10K：真实视频生成万级环境](../../updates/2026-12-03/#robouniverse-10k) · 2026-12-03
@@ -75,11 +76,13 @@ toc = true
    - [Trajectory2Gym：面向工具智能体的决策接地交互合成](../../updates/2026-11-03/#trajectory2gym) · 2026-11-03
    - [Trajectory2Gym：面向工具使用智能体的决策驱动交互合成](../../updates/2026-10-29/#trajectory2gym) · 2026-10-29
 3. **组件化环境重组**：将意图、规则、数据、服务与工具拆成可复用原子，通过重组扩展环境，比逐任务手工搭建更易维护和演化。
+   - [DayAfter：组合式网络靶场合成](../../updates/2026-12-08/#dayafter) · 2026-12-08
    - [CUAnything：语义契约式界面合成](../../updates/2026-12-03/#cuanything) · 2026-12-03
    - [OriGent：可执行硬件环境合成](../../updates/2026-12-01/#origent) · 2026-12-01
    - [LegoEnv：通过模块化重组实现智能体环境自演化](../../updates/2026-11-03/#legoenv) · 2026-11-03
    - [从手工到自进化：Agent 环境扩展五篇论文](../../updates/2026-10-30/#agent) · 2026-10-30
 4. **闭环环境修复**：环境上线前应用探测执行、质量锚点和对抗审计排查缺陷；按错误的反事实影响排序修复，并将修复沉淀为可复用规则，训练中异步修补验证器。
+   - [RoboCodeVerse：仿真验证的关节资产代码化](../../updates/2026-12-08/#robocodeverse) · 2026-12-08
    - [USDCraft v2：物理类型化自改进建模](../../updates/2026-12-05/#usdcraft-v2) · 2026-12-05
    - [Harbor：门禁探针式环境合成](../../updates/2026-12-05/#harbor) · 2026-12-05
    - [Loop2Scenic：闭环视觉反馈场景生成](../../updates/2026-12-03/#loop2scenic) · 2026-12-03
@@ -93,7 +96,8 @@ toc = true
    - [WorkRover：递归环境演化扩展长程协同智能体训练](../../updates/2026-10-30/#workrover) · 2026-10-30
    - [Gym-Anything：用编程智能体规模化构建机器人仿真](../../updates/2026-10-30/#gym-anything) · 2026-10-30
    - [WorkFactory：将职业意图转化为可执行任务以规模化训练智能体](../../updates/2026-10-29/#workfactory) · 2026-10-29
-5. **生成求解协同演化**：让任务提出者、求解器、验证器与演化器分工，并用执行反馈同步更新任务分布和证据边界，可在少标注下持续扩展能力边界。
+5. **生成求解协同演化**：让任务提出者、求解器、验证器与演化器分工，以执行反馈同步更新任务分布和证据边界；协同更新会固化接口偏差，须审计跨组件传播。
+   - [BadCoEvo：环境接口操纵植入后门](../../updates/2026-12-08/#badcoevo) · 2026-12-08
    - [EVA：虚实环境递归自我改进](../../updates/2026-12-02/#eva) · 2026-12-02
    - [Seed-Evolve-X：多策略演化任务合成](../../updates/2026-12-01/#seed-evolve-x) · 2026-12-01
    - [CUA-SEE：任务验证器协同演化](../../updates/2026-11-25/#cua-see) · 2026-11-25
@@ -103,7 +107,9 @@ toc = true
    - [CUA-Master：开放世界双循环递归改进计算机使用智能体](../../updates/2026-11-04/#cua-master) · 2026-11-04
    - [ZEST-Search：零标签异构协同演化训练工具高效搜索智能体](../../updates/2026-10-30/#zest-search) · 2026-10-30
    - [The Trinity：能力驱动的多模态智能体递归自我改进](../../updates/2026-10-29/#the-trinity) · 2026-10-29
-6. **学习信号驱动课程**：课程应按细粒度行为覆盖、失败率和优势变化动态选题，而非追求场景数量；优先补齐低覆盖高信息行为，收益停滞时刷新题池。
+6. **学习信号驱动课程**：课程应按行为覆盖、失败率和优势变化动态选题；把失败操作与中间状态转成能力边界附近的可验证练习，收益停滞时刷新题池。
+   - [RTE：学习者引导的递归任务构造](../../updates/2026-12-08/#rte) · 2026-12-08
+   - [CASE：能力边界靶向课程生成](../../updates/2026-12-08/#case) · 2026-12-08
    - [BehaviorPilot：行为引导式工具数据合成](../../updates/2026-12-01/#behaviorpilot) · 2026-12-01
    - [SPG-Select：潜在画像引导任务选择](../../updates/2026-11-17/#spg-select) · 2026-11-17
    - [A-RSI：零数据多模态递归自我改进的自适应任务刷新](../../updates/2026-10-31/#a-rsi) · 2026-10-31
@@ -112,6 +118,7 @@ toc = true
    - [自适应课程下的强化学习训练稳定性](../../updates/2026-11-12/#item-209) · 2026-11-12
    - [四足机器人无监督环境设计与课程学习基准](../../updates/2026-10-30/#item-41) · 2026-10-30
 8. **内在结构度量难度**：长程任务难度宜用必要工作量、实现范围、结构耦合和最短顺序交互深度等内在指标度量；这些即时代理可减少昂贵求解反馈。
+   - [DayAfter：组合式网络靶场合成](../../updates/2026-12-08/#dayafter) · 2026-12-08
    - [RepoFactory：低成本代理指标驱动环境进化](../../updates/2026-11-27/#repofactory) · 2026-11-27
    - [BuggyMLE：可控注错扩展工程难度](../../updates/2026-11-20/#buggymle) · 2026-11-20
    - [RepoFactory：代码训练环境演化](../../updates/2026-11-18/#repofactory) · 2026-11-18
@@ -143,7 +150,8 @@ toc = true
     - [Agent-R²：基于真实来源数据合成扩展生产力智能体](../../updates/2026-11-08/#agent-r) · 2026-11-08
     - [ToolSpace：面向长程智能体的工具中心环境合成](../../updates/2026-11-05/#toolspace) · 2026-11-05
     - [WorkFactory：将职业意图转化为可执行任务以规模化训练智能体](../../updates/2026-10-29/#workfactory) · 2026-10-29
-12. **状态化服务底座**：用容器或微虚拟机解耦任务、训练与评测，并统一管理隔离、持久化、分岔、回滚和迁移；状态生命周期与预算都需显式约束。
+12. **状态化服务底座**：用确定性控制面调度容器或微虚拟机，统一管理隔离、持久化、分岔与回滚；状态、权限、奖励资格和任务版本须可追溯重建。
+    - [Nacra：确定性智能体评测控制面](../../updates/2026-12-08/#nacra) · 2026-12-08
     - [γ-Scape：智能体中心具身世界](../../updates/2026-11-24/#scape) · 2026-11-24
     - [SiliconGym：跨工具链EDA强化学习环境](../../updates/2026-11-21/#silicongym-eda) · 2026-11-21
     - [CubeSandbox：状态化微虚拟机沙箱](../../updates/2026-11-18/#cubesandbox) · 2026-11-18
@@ -175,7 +183,7 @@ toc = true
     - [MobileGym-Lite：完整覆盖与功能裁剪](../../updates/2026-11-19/#mobilegym-lite) · 2026-11-19
     - [RISE：全图交互环境扩展](../../updates/2026-11-17/#rise) · 2026-11-17
     - [EnvOpt：自动优化智能体的固定环境](../../updates/2026-11-06/#envopt) · 2026-11-06
-<!-- experience-seen: 2026-11-28/gremlin 2026-11-28/memphis 2026-11-30/counterfactual-debugging 2026-12-01/agentassemble 2026-12-01/argus 2026-12-01/behaviorpilot 2026-12-01/enrealworld-4d 2026-12-01/envopt 2026-12-01/item-175 2026-12-01/item-72 2026-12-01/origent 2026-12-01/scigenesis 2026-12-01/seed-evolve-x 2026-12-01/signed-rl-environments 2026-12-01/stateforge 2026-12-01/string 2026-12-01/tensororbit 2026-12-02/eva 2026-12-02/rift 2026-12-02/se-jepa 2026-12-03/cohereworld 2026-12-03/cuanything 2026-12-03/dr-tulu-2 2026-12-03/loop2scenic 2026-12-03/roboescape 2026-12-03/robouniverse-10k 2026-12-03/webrelay 2026-12-04/lightnav-0-5 2026-12-04/programgen 2026-12-05/enterprisesim 2026-12-05/harbor 2026-12-05/usdcraft-v2 -->
+<!-- experience-seen: 2026-12-01/agentassemble 2026-12-01/argus 2026-12-01/behaviorpilot 2026-12-01/enrealworld-4d 2026-12-01/envopt 2026-12-01/item-175 2026-12-01/item-72 2026-12-01/origent 2026-12-01/scigenesis 2026-12-01/seed-evolve-x 2026-12-01/signed-rl-environments 2026-12-01/stateforge 2026-12-01/string 2026-12-01/tensororbit 2026-12-02/eva 2026-12-02/rift 2026-12-02/se-jepa 2026-12-03/cohereworld 2026-12-03/cuanything 2026-12-03/dr-tulu-2 2026-12-03/loop2scenic 2026-12-03/roboescape 2026-12-03/robouniverse-10k 2026-12-03/webrelay 2026-12-04/lightnav-0-5 2026-12-04/programgen 2026-12-05/enterprisesim 2026-12-05/harbor 2026-12-05/usdcraft-v2 2026-12-08/badcoevo 2026-12-08/case 2026-12-08/dayafter 2026-12-08/nacra 2026-12-08/robocodeverse 2026-12-08/rte -->
 <!-- research-experience:end -->
 
 ## 相关工作

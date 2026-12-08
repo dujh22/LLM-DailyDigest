@@ -43,6 +43,7 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **覆盖优先于难度**：微调选数应先覆盖输入、组合依赖、解法及可恢复行为，再追求难度；尤其要补齐能将困难状态重新连接到任务进展路径的行为。
+   - [Spirit v1.8：数据增效改写具身缩放](../../updates/2026-12-08/#spirit-v1-8) · 2026-12-08
    - [Seed-Evolve-X：多策略演化任务合成](../../updates/2026-12-01/#seed-evolve-x) · 2026-12-01
    - [不可约监督驱动组合泛化](../../updates/2026-12-01/#item-136) · 2026-12-01
    - [BehaviorPilot：行为引导式工具数据合成](../../updates/2026-12-01/#behaviorpilot) · 2026-12-01
@@ -58,6 +59,7 @@ toc = true
    - [BuggyMLE：可控注错扩展工程难度](../../updates/2026-11-20/#buggymle) · 2026-11-20
    - [终端长程任务的真实深度测量与合成](../../updates/2026-11-03/#item-30) · 2026-11-03
 3. **真实证据接地合成**：从真实职业需求、API或协作会话反推任务，并经探测执行或模拟器验证，可兼顾规模、真实性与可复现性。
+   - [RoboCodeVerse：仿真验证的关节资产代码化](../../updates/2026-12-08/#robocodeverse) · 2026-12-08
    - [ReleaseSynth：版本演化任务合成](../../updates/2026-12-03/#releasesynth) · 2026-12-03
    - [VADE：专业源可验证任务合成](../../updates/2026-11-25/#vade) · 2026-11-25
    - [LogT：逻辑链引导视觉搜索](../../updates/2026-11-20/#logt) · 2026-11-20
@@ -88,6 +90,7 @@ toc = true
    - [CUA-Master：开放世界双循环递归改进计算机使用智能体](../../updates/2026-11-04/#cua-master) · 2026-11-04
    - [A-RSI：零数据多模态递归自我改进的自适应任务刷新](../../updates/2026-10-31/#a-rsi) · 2026-10-31
 5. **靶向合成并刷新题池**：零外部数据时可围绕目标能力及当前未知边界自合成任务，再按有效优势、正确率变化、模型分歧或风险预测刷新，避免静态题池失效。
+   - [CASE：能力边界靶向课程生成](../../updates/2026-12-08/#case) · 2026-12-08
    - [OPSE：零数据在策略自进化](../../updates/2026-12-03/#opse) · 2026-12-03
    - [MLLM-as-an-Annotator：在线闭环视频标注](../../updates/2026-12-01/#mllm-as-an-annotator) · 2026-12-01
    - [The Frontier Must Grow：验证前沿扩展训练](../../updates/2026-11-17/#the-frontier-must-grow) · 2026-11-17
@@ -156,6 +159,7 @@ toc = true
     - [BOPD：自举式在策略蒸馏](../../updates/2026-11-12/#bopd) · 2026-11-12
     - [TOPSD：从可教前缀进行多语言推理蒸馏](../../updates/2026-11-08/#topsd) · 2026-11-08
 14. **训练样本归因审计**：数据审计不能只看难度、正确率或裁判一致性：先核验标签及裁判信息集对应的测量构念，再结合梯度归因、过程探测与跨模型副作用回溯责任样本。
+    - [Style, Not Capability：蒸馏风格迁移审计](../../updates/2026-12-08/#style-not-capability) · 2026-12-08
     - [裁判视野审计：可见答案改变测量构念](../../updates/2026-12-05/#item-77) · 2026-12-05
     - [SWE-Gym-Verified：执行证据式数据审计](../../updates/2026-11-25/#swe-gym-verified) · 2026-11-25
     - [自幻觉记忆：后训练固化错误事实](../../updates/2026-11-23/#item-49) · 2026-11-23
@@ -163,6 +167,7 @@ toc = true
     - [批量生成具有意外副作用的训练数据](../../updates/2026-11-08/#item-46) · 2026-11-08
     - [SimpleLoRIF：沿梯度追溯安全性退化的训练数据](../../updates/2026-11-03/#simplelorif) · 2026-11-03
 15. **失败驱动反向供数**：把可诊断弱项或失败步骤转成定向分叉、扰动样本或修复轨迹；回灌前核验标签与捷径，回灌后用独立分布检查真实修复和跨任务退化。
+    - [ReAgent：反馈闭环数据自演化](../../updates/2026-12-08/#reagent) · 2026-12-08
     - [Zetta-RSR：接口引导式真实仿真闭环](../../updates/2026-12-01/#zetta-rsr) · 2026-12-01
     - [VFR：验证式失败驱动修复](../../updates/2026-11-26/#vfr) · 2026-11-26
     - [失败驱动数据飞轮：失败图引导数据合成](../../updates/2026-11-26/#item-83) · 2026-11-26
@@ -172,7 +177,7 @@ toc = true
     - [PhysLoop：以 LLM 物理认知驱动视频生成模型自我改进](../../updates/2026-11-14/#physloop-llm) · 2026-11-14
     - [EDGAR：以合成失败样本高效优化高斯化身](../../updates/2026-11-08/#edgar) · 2026-11-08
     - [PROVE：自博弈视觉-语言验证器的组合理解训练](../../updates/2026-11-06/#prove) · 2026-11-06
-<!-- experience-seen: 2026-12-01/asft 2026-12-01/behaviorpilot 2026-12-01/cot-factory 2026-12-01/crossfeed 2026-12-01/envopt 2026-12-01/guide 2026-12-01/item-136 2026-12-01/item-72 2026-12-01/mllm-as-an-annotator 2026-12-01/opsd 2026-12-01/seed-evolve-x 2026-12-01/shapevo-fe-shap 2026-12-01/stateforge 2026-12-01/zetta-rsr 2026-12-02/item-49 2026-12-02/sampler-drift 2026-12-02/tableloop 2026-12-03/gc-llm 2026-12-03/item-98 2026-12-03/jev 2026-12-03/mopa 2026-12-03/opse 2026-12-03/parity-replay 2026-12-03/releasesynth 2026-12-03/ssa 2026-12-05/item-109 2026-12-05/item-77 2026-12-08/blip-3d -->
+<!-- experience-seen: 2026-12-01/asft 2026-12-01/behaviorpilot 2026-12-01/cot-factory 2026-12-01/crossfeed 2026-12-01/envopt 2026-12-01/guide 2026-12-01/item-136 2026-12-01/item-72 2026-12-01/mllm-as-an-annotator 2026-12-01/opsd 2026-12-01/seed-evolve-x 2026-12-01/shapevo-fe-shap 2026-12-01/stateforge 2026-12-01/zetta-rsr 2026-12-02/item-49 2026-12-02/sampler-drift 2026-12-02/tableloop 2026-12-03/gc-llm 2026-12-03/item-98 2026-12-03/jev 2026-12-03/mopa 2026-12-03/opse 2026-12-03/parity-replay 2026-12-03/releasesynth 2026-12-03/ssa 2026-12-05/item-109 2026-12-05/item-77 2026-12-08/blip-3d 2026-12-08/case 2026-12-08/echo-distillation 2026-12-08/reagent 2026-12-08/robocodeverse 2026-12-08/spirit-v1-8 2026-12-08/style-not-capability -->
 <!-- research-experience:end -->
 
 ## 相关工作

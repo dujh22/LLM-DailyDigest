@@ -62,9 +62,11 @@ toc = true
    - [dots：云电脑后台执行](../../updates/2026-11-20/#dots) · 2026-11-20
 6. **上下文资源化**：并发常驻任务应隔离、调度并验证合并上下文，而非依赖追加路由层；这能减少任务串扰与排队阻塞。
    - [ClonAct：无路由上下文虚拟化](../../updates/2026-11-20/#clonact) · 2026-11-20
-7. **副作用状态化约束**：安全策略应观测实际系统副作用并跨动作保留状态，而非只检查表面命令，才能约束多步信息传播与攻击。
+7. **副作用状态化约束**：安全策略应同时约束实际系统副作用与记忆复用作用域，并跨动作保留状态；只检查命令或提示声明无法阻断多步泄露。
+   - [行为权限隔离：策略标签约束记忆迁移](../../updates/2026-12-08/#item-116) · 2026-12-08
    - [Tether：可验证有状态策略执行](../../updates/2026-11-21/#tether) · 2026-11-21
 8. **证据链贯通记忆**：工具动作、事后叙述和长期记忆应绑定同一可验证收据；未获证据的信息不得作为已执行事实写入记忆。
+   - [Vendor Onboarding：长程状态正确性评测](../../updates/2026-12-08/#vendor-onboarding) · 2026-12-08
    - [Epistemic Guard：收据绑定运行时验证](../../updates/2026-11-23/#epistemic-guard) · 2026-11-23
 9. **持久化可执行状态**：长程运行应优先保存结构化任务状态与环境事实；若工具结果已完整外化，会话快照也可无损续跑，关键是明确持久化边界。
    - [智能体会话恢复：对话快照无损续跑](../../updates/2026-12-03/#item-79) · 2026-12-03
@@ -76,7 +78,9 @@ toc = true
     - [DeepSeek Super-agent：工单驱动持续跟进](../../updates/2026-12-08/#deepseek-super-agent) · 2026-12-08
     - [QBot：云端常驻多智能体协作](../../updates/2026-12-03/#qbot) · 2026-12-03
     - [Calm Agent：间歇注意式交互](../../updates/2026-11-25/#calm-agent) · 2026-11-25
-12. **无重置任务流评测**：持续性与演化应在无重置、职责相互依赖的任务流中评测，并分测知识更新、能力形成、经验干扰与协作；孤立任务会高估可靠性。
+12. **无重置任务流评测**：持续性与演化应在无重置的依赖任务流或真实纵向轨迹中评测，并分测状态正确性、证据检索、能力形成与干扰；孤立任务会高估可靠性。
+    - [Vendor Onboarding：长程状态正确性评测](../../updates/2026-12-08/#vendor-onboarding) · 2026-12-08
+    - [LifeTrail：真实生活轨迹智能体评测](../../updates/2026-12-08/#lifetrail) · 2026-12-08
     - [ORGWorld：全日组织协作评测](../../updates/2026-12-05/#orgworld) · 2026-12-05
     - [No Reset：无重置序列强化学习](../../updates/2026-12-01/#no-reset) · 2026-12-01
     - [EvoLink-Bench：长程依赖任务流评测](../../updates/2026-11-26/#evolink-bench) · 2026-11-26
@@ -89,7 +93,7 @@ toc = true
     - [Proact-VL2：开放式主动交互强化学习](../../updates/2026-12-05/#proact-vl2) · 2026-12-05
     - [ρ-bench：角色智能体主动性评测](../../updates/2026-12-05/#bench) · 2026-12-05
     - [DriveStreamBench：用户条件驾驶流告警评测](../../updates/2026-12-02/#drivestreambench) · 2026-12-02
-<!-- experience-seen: 2026-12-01/bots 2026-12-01/cytocoscientist 2026-12-01/mcp 2026-12-01/no-reset 2026-12-01/sleep-time-training 2026-12-02/drivestreambench 2026-12-03/item-79 2026-12-03/memtab 2026-12-03/proactive-compute 2026-12-03/qbot 2026-12-05/bench 2026-12-05/orgworld 2026-12-05/proact-vl2 2026-12-08/deepseek-super-agent -->
+<!-- experience-seen: 2026-12-01/bots 2026-12-01/cytocoscientist 2026-12-01/mcp 2026-12-01/no-reset 2026-12-01/sleep-time-training 2026-12-02/drivestreambench 2026-12-03/item-79 2026-12-03/memtab 2026-12-03/proactive-compute 2026-12-03/qbot 2026-12-05/bench 2026-12-05/orgworld 2026-12-05/proact-vl2 2026-12-08/deepseek-super-agent 2026-12-08/item-116 2026-12-08/lifetrail 2026-12-08/vendor-onboarding -->
 <!-- research-experience:end -->
 
 ## 相关工作

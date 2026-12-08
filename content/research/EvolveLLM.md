@@ -72,7 +72,9 @@ EvolveLLM 是关于**大语言模型自我进化 / 自我改进**的通用研究
    - [CARE：面向生产客服智能体的证据驱动递归自我改进](../../updates/2026-11-06/#care) · 2026-11-06
    - [RSI-Master：受控实验驱动的自主模型改进](../../updates/2026-10-30/#rsi-master) · 2026-10-30
    - [RKI：状态感知的递归知识改进框架](../../updates/2026-10-29/#rki) · 2026-10-29
-2. **自适应任务刷新**：零数据自训练宜生成可独立验证且位于当前未知边界的任务，并按有效优势与正确率刷新题池；只增加同质样本容易耗尽信号。
+2. **自适应任务刷新**：零数据自训练宜在当前未知边界生成可独立验证任务，并按未见任务迁移增益与正确率刷新题池；难度只调节更新强度，只增加同质样本会耗尽信号。
+   - [GRSP：跨任务泛化奖励自博弈](../../updates/2026-12-08/#grsp) · 2026-12-08
+   - [CASE：能力边界靶向课程生成](../../updates/2026-12-08/#case) · 2026-12-08
    - [OPSE：零数据在策略自进化](../../updates/2026-12-03/#opse) · 2026-12-03
    - [可执行环境持续学习：执行验证式技能积累](../../updates/2026-12-01/#item-72) · 2026-12-01
    - [The Frontier Must Grow：验证前沿扩展训练](../../updates/2026-11-17/#the-frontier-must-grow) · 2026-11-17
@@ -134,6 +136,7 @@ EvolveLLM 是关于**大语言模型自我进化 / 自我改进**的通用研究
    - [谁为模型复制的知识买单？Rogers 悖论下的模型坍缩](../../updates/2026-11-05/#rogers) · 2026-11-05
    - [重新审视合成数据预预训练](../../updates/2026-10-30/#item-52) · 2026-10-30
 7. **选择性轨迹蒸馏**：蒸馏应按学生收益选择轨迹与词元，而非只看答案；错误轨迹结构与训练期行为特质仍可内化，长轨迹宜分块回传证据并让教师随学生更新。
+   - [Echo Distillation：重复提示自蒸馏](../../updates/2026-12-08/#echo-distillation) · 2026-12-08
    - [SSA：选择性自锚定蒸馏](../../updates/2026-12-03/#ssa) · 2026-12-03
    - [RECAST：分块信用驱动递归自改进](../../updates/2026-12-01/#recast) · 2026-12-01
    - [τ-OPSD：行为特质特权蒸馏](../../updates/2026-12-01/#opsd-2) · 2026-12-01
@@ -207,13 +210,14 @@ EvolveLLM 是关于**大语言模型自我进化 / 自我改进**的通用研究
 14. **生命周期可监控性**：能力提升、架构变更和自生成数据蒸馏会改变思维链与特征的可观测性；不能沿用旧监控器，须跨版本重测规避与解释失效。
     - [自消费训练：稀疏特征解释性退化](../../updates/2026-11-18/#item-59) · 2026-11-18
     - [OpenAI：模型生命周期因素如何影响 CoT 可监控性](../../updates/2026-11-12/#openai-cot) · 2026-11-12
-15. **模型脚手架共演化**：智能体改进不应只更新权重或固定脚手架；应联合迭代模型、训练数据与执行框架，并用升级后系统的反馈继续评估，稳定增益再内化。
+15. **模型脚手架共演化**：模型与脚手架应联合迭代，并按更新效应与历史干预动态归因经验，避免噪声错配；用升级后系统反馈验收，稳定增益再内化。
+    - [CoEvo-RSI：干预归因式模型脚手架共演化](../../updates/2026-12-08/#coevo-rsi) · 2026-12-08
     - [ReMVP：轨迹反馈递归技能生成](../../updates/2026-12-02/#remvp) · 2026-12-02
     - [MLLM-as-an-Annotator：在线闭环视频标注](../../updates/2026-12-01/#mllm-as-an-annotator) · 2026-12-01
     - [CoEvoBench：模型与脚手架协同演化](../../updates/2026-11-23/#coevobench) · 2026-11-23
     - [Piccolo：模型数据协同自进化](../../updates/2026-11-20/#piccolo) · 2026-11-20
     - [Evo²：权重与Harness协同进化](../../updates/2026-11-20/#evo-harness) · 2026-11-20
-<!-- experience-seen: 2026-11-28/item-21 2026-11-28/item-23 2026-11-28/item-28 2026-11-28/stable-gated-deltanet-2 2026-11-28/step-grm 2026-11-29/801 2026-11-30/bregman-tilting 2026-11-30/deepmind-rsi 2026-11-30/endogenous-forgetting 2026-11-30/it-rft 2026-11-30/item-37 2026-12-01/altum 2026-12-01/asft 2026-12-01/cfa 2026-12-01/crossfeed 2026-12-01/gemini 2026-12-01/item-138 2026-12-01/item-72 2026-12-01/kunekune 2026-12-01/mllm-as-an-annotator 2026-12-01/online-learning-for-llms 2026-12-01/opsd 2026-12-01/opsd-2 2026-12-01/recast 2026-12-01/resolution-blind-spot 2026-12-01/retention-probe 2026-12-01/rfpo 2026-12-01/scrutinizing-the-scrutinizer 2026-12-01/tame 2026-12-01/wsp 2026-12-02/infix-v1 2026-12-02/item-45 2026-12-02/item-49 2026-12-02/lit 2026-12-02/remvp 2026-12-02/sampler-drift 2026-12-02/selfquant 2026-12-03/apt 2026-12-03/cogarch 2026-12-03/gc-llm 2026-12-03/item-69 2026-12-03/mopa 2026-12-03/opse 2026-12-03/ssa 2026-12-03/taught-alike-graded-alike 2026-12-04/gemini 2026-12-05/crossexam 2026-12-05/grc 2026-12-05/item-77 2026-12-05/recurloop-transformer 2026-12-05/seqsc -->
+<!-- experience-seen: 2026-12-01/altum 2026-12-01/asft 2026-12-01/cfa 2026-12-01/crossfeed 2026-12-01/gemini 2026-12-01/item-138 2026-12-01/item-72 2026-12-01/kunekune 2026-12-01/mllm-as-an-annotator 2026-12-01/online-learning-for-llms 2026-12-01/opsd 2026-12-01/opsd-2 2026-12-01/recast 2026-12-01/resolution-blind-spot 2026-12-01/retention-probe 2026-12-01/rfpo 2026-12-01/scrutinizing-the-scrutinizer 2026-12-01/tame 2026-12-01/wsp 2026-12-02/infix-v1 2026-12-02/item-45 2026-12-02/item-49 2026-12-02/lit 2026-12-02/remvp 2026-12-02/sampler-drift 2026-12-02/selfquant 2026-12-03/apt 2026-12-03/cogarch 2026-12-03/gc-llm 2026-12-03/item-69 2026-12-03/mopa 2026-12-03/opse 2026-12-03/ssa 2026-12-03/taught-alike-graded-alike 2026-12-04/gemini 2026-12-05/crossexam 2026-12-05/grc 2026-12-05/item-77 2026-12-05/recurloop-transformer 2026-12-05/seqsc 2026-12-08/case 2026-12-08/coevo-rsi 2026-12-08/echo-distillation 2026-12-08/grsp -->
 <!-- research-experience:end -->
 
 ## 相关工作
