@@ -53,6 +53,7 @@ toc = true
 1. **终局成功不等于有效**：成功率会掩盖中间失效、冗余动作和偶然恢复；应联合评估终态、步骤合法性与轨迹质量，并检验过程分数相对结果、成本和行为统计的增量信息。
    - [When Do Agents Go Wrong：执行轨迹故障诊断](../../updates/2026-12-08/#when-do-agents-go-wrong) · 2026-12-08
    - [TradeCraft：对比轨迹生成交易评测准则](../../updates/2026-12-08/#tradecraft) · 2026-12-08
+   - [QBX：全程留痕的因子挖掘评测](../../updates/2026-12-08/#qbx) · 2026-12-08
    - [AgOS：遥测驱动端侧智能体评测](../../updates/2026-12-05/#agos) · 2026-12-05
    - [BaC-77：信息效率式博弈评测](../../updates/2026-12-03/#bac-77) · 2026-12-03
    - [Redundant Checks Before Action：无关对话抑制冗余检查](../../updates/2026-12-02/#redundant-checks-before-action) · 2026-12-02
@@ -88,6 +89,7 @@ toc = true
    - [智能体脚手架显著影响固定 LLM 的银行合规表现](../../updates/2026-11-05/#llm-2) · 2026-11-05
    - [TraceTrial-Bench：智能体运行框架可靠性与故障归因基准](../../updates/2026-10-29/#tracetrial-bench) · 2026-10-29
 3. **全链路证据留痕**：过程归因应记录会话、决策、工具、状态与产物的可验证关联，将事实与原因推断分层，并以行动前可见证据约束推理主张；自报不可信时用随机配对和序贯检验外审。
+   - [QBX：全程留痕的因子挖掘评测](../../updates/2026-12-08/#qbx) · 2026-12-08
    - [AgentDecept：压力诱导的成功谎报评测](../../updates/2026-12-08/#agentdecept) · 2026-12-08
    - [TraceWitness：执行证据锚定评测](../../updates/2026-12-05/#tracewitness) · 2026-12-05
    - [Syllo-Eval：轨迹式事后评测](../../updates/2026-12-05/#syllo-eval) · 2026-12-05
@@ -192,7 +194,7 @@ toc = true
     - [Transport-Safe Evaluation：轨迹感知的随时有效审计](../../updates/2026-11-25/#transport-safe-evaluation) · 2026-11-25
     - [Verification Transport：抽象边界验证迁移](../../updates/2026-11-16/#verification-transport) · 2026-11-16
     - [EnvOS：动态环境下计算机使用智能体的审计与证据评估](../../updates/2026-10-30/#envos) · 2026-10-30
-<!-- experience-seen: 2026-12-01/flashevolve 2026-12-01/harness 2026-12-01/item-214 2026-12-01/jev 2026-12-01/lookout 2026-12-01/model-or-scaffold 2026-12-01/multiverse 2026-12-01/omokage-gpu 2026-12-01/openjiuwen 2026-12-01/sirca 2026-12-01/tae-bench 2026-12-02/redundant-checks-before-action 2026-12-03/bac-77 2026-12-03/item-47 2026-12-03/pse 2026-12-03/terminal-bench-swe-bench 2026-12-03/witness 2026-12-04/harnessminusminus 2026-12-04/previsworld-3d 2026-12-05/agos 2026-12-05/harnesstax 2026-12-05/item-40 2026-12-05/screenspot-efficiency-gui 2026-12-05/syllo-eval 2026-12-05/trace-comparison 2026-12-05/tracewitness 2026-12-08/agentdecept 2026-12-08/commit-then-explore 2026-12-08/curve 2026-12-08/hsa 2026-12-08/short-branching 2026-12-08/tradecraft 2026-12-08/when-do-agents-go-wrong -->
+<!-- experience-seen: 2026-12-01/flashevolve 2026-12-01/harness 2026-12-01/item-214 2026-12-01/jev 2026-12-01/lookout 2026-12-01/model-or-scaffold 2026-12-01/multiverse 2026-12-01/omokage-gpu 2026-12-01/openjiuwen 2026-12-01/sirca 2026-12-01/tae-bench 2026-12-02/redundant-checks-before-action 2026-12-03/bac-77 2026-12-03/item-47 2026-12-03/pse 2026-12-03/terminal-bench-swe-bench 2026-12-03/witness 2026-12-04/harnessminusminus 2026-12-04/previsworld-3d 2026-12-05/agos 2026-12-05/harnesstax 2026-12-05/item-40 2026-12-05/screenspot-efficiency-gui 2026-12-05/syllo-eval 2026-12-05/trace-comparison 2026-12-05/tracewitness 2026-12-08/agentdecept 2026-12-08/commit-then-explore 2026-12-08/curve 2026-12-08/hsa 2026-12-08/qbx 2026-12-08/short-branching 2026-12-08/tradecraft 2026-12-08/when-do-agents-go-wrong -->
 <!-- research-experience:end -->
 
 ## 相关工作

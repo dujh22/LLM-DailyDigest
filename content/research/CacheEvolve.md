@@ -44,7 +44,8 @@ toc = true
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **混合记忆分工**：长上下文用滑窗保局部、快慢循环状态承载全局，并以锚点或内容记忆补检索；训练须防局部循环捷径截走跨层检索信号。大容量循环用树路由解耦容量与延迟，跨层状态控制重置。
+1. **混合记忆分工**：长上下文用滑窗保局部、快慢循环承载全局，以结构锚点或内容记忆补检索；须防局部捷径，以因果干预和服务测量核验恒定记忆收益。树路由解耦容量与延迟，跨层状态须可重置。
+   - [EdgeRock-4B：恒定记忆混合推理审计](../../updates/2026-12-08/#edgerock-4b) · 2026-12-08
    - [Ark：逐词元注意力核路由](../../updates/2026-12-05/#ark) · 2026-12-05
    - [PRISM：递归隐式流记忆](../../updates/2026-12-03/#prism) · 2026-12-03
    - [混合语言模型：循环写键、注意力读值](../../updates/2026-12-03/#item-54) · 2026-12-03
@@ -119,9 +120,10 @@ toc = true
    - [粗粒度语义块实现免训练稀疏注意力加速](../../updates/2026-11-06/#item-69) · 2026-11-06
    - [递归稀疏注意力：以对数成本外推至百万词元](../../updates/2026-11-06/#item-22) · 2026-11-06
    - [CISA：用分块索引稀疏注意力改造稠密注意力模型](../../updates/2026-11-06/#cisa) · 2026-11-06
-6. **自适应压缩决策**：按查询分布下K/V联合有效读出、风险与条件增益决定保留、刷新或压缩，勿单看键或值；未知查询用代理查询或注意力前瞻，并连续保留低冗余证据块。反馈优化须计入算力与行为漂移。
+6. **自适应压缩决策**：按K/V联合读出、风险与条件增益决定保留、刷新或压缩，未知查询用代理或注意力前瞻。低冗余证据须连续保留，几何任务还须保留完整稳定锚帧；反馈优化计入算力与行为漂移。
    - [RefMem：可刷新自适应KV记忆](../../updates/2026-12-08/#refmem-kv) · 2026-12-08
    - [QUILL：查询诱导读出缓存淘汰](../../updates/2026-12-08/#quill) · 2026-12-08
+   - [OVGGT++：帧锚协同缓存保留](../../updates/2026-12-08/#ovggt) · 2026-12-08
    - [MEMENTO：重读式无查询缓存压缩](../../updates/2026-12-08/#memento) · 2026-12-08
    - [EffiMem：保真与缓存联合优化](../../updates/2026-12-08/#effimem) · 2026-12-08
    - [MURL：强化学习式视觉记忆更新](../../updates/2026-12-05/#murl) · 2026-12-05
@@ -222,7 +224,7 @@ toc = true
     - [LoopCache：置信更新与循环KV缓存](../../updates/2026-11-19/#loopcache-kv) · 2026-11-19
     - [KV Replay：跨迭代缓存复用](../../updates/2026-11-17/#kv-replay) · 2026-11-17
     - [Looped CED：零轮次 KV 增长的递归深度架构](../../updates/2026-11-12/#looped-ced-kv) · 2026-11-12
-<!-- experience-seen: 2026-12-01/evicastkv 2026-12-01/fas-kv 2026-12-01/fast-weights-recurrent-transformer-kv 2026-12-01/forget-faster-think-shorter 2026-12-01/headmem 2026-12-01/indexserve 2026-12-01/item-110 2026-12-01/item-132 2026-12-01/item-162 2026-12-01/kvseal-kv 2026-12-01/millie-2 2026-12-01/olmicro 2026-12-01/pic 2026-12-01/pq-mem 2026-12-01/prefixchain 2026-12-01/ravel-kv 2026-12-01/resque 2026-12-01/sparserepairer-kv 2026-12-01/stepquant 2026-12-01/stiefel-tucker-memory 2026-12-01/suffice 2026-12-01/tala-kv 2026-12-01/tesserakv-kv 2026-12-01/weave 2026-12-01/when-less-memory-helps 2026-12-01/zenmargin-fp4 2026-12-02/direct-access-attention 2026-12-02/met 2026-12-02/sparse-transformer 2026-12-03/alignkv 2026-12-03/anchor 2026-12-03/car-kv-kv 2026-12-03/cudnn-linear-attention 2026-12-03/dla-kv 2026-12-03/gated-deltanet 2026-12-03/generic-not-wrong 2026-12-03/item-54 2026-12-03/item-65 2026-12-03/item-68 2026-12-03/local-affine-quantization-kv 2026-12-03/nca-kv 2026-12-03/pheromonelm 2026-12-03/prism 2026-12-03/sealkv 2026-12-04/policy-forcing-kv 2026-12-05/ark 2026-12-05/autocache 2026-12-05/minimax-m4 2026-12-05/murl 2026-12-05/pickpack 2026-12-05/unwrite 2026-12-08/calkv 2026-12-08/crossreplay 2026-12-08/effimem 2026-12-08/gala-kv 2026-12-08/memento 2026-12-08/mflashkv-ssd-kv 2026-12-08/msa2 2026-12-08/quill 2026-12-08/refmem-kv 2026-12-08/statetier -->
+<!-- experience-seen: 2026-12-01/evicastkv 2026-12-01/fas-kv 2026-12-01/fast-weights-recurrent-transformer-kv 2026-12-01/forget-faster-think-shorter 2026-12-01/headmem 2026-12-01/indexserve 2026-12-01/item-110 2026-12-01/item-132 2026-12-01/item-162 2026-12-01/kvseal-kv 2026-12-01/millie-2 2026-12-01/olmicro 2026-12-01/pic 2026-12-01/pq-mem 2026-12-01/prefixchain 2026-12-01/ravel-kv 2026-12-01/resque 2026-12-01/sparserepairer-kv 2026-12-01/stepquant 2026-12-01/stiefel-tucker-memory 2026-12-01/suffice 2026-12-01/tala-kv 2026-12-01/tesserakv-kv 2026-12-01/weave 2026-12-01/when-less-memory-helps 2026-12-01/zenmargin-fp4 2026-12-02/direct-access-attention 2026-12-02/met 2026-12-02/sparse-transformer 2026-12-03/alignkv 2026-12-03/anchor 2026-12-03/car-kv-kv 2026-12-03/cudnn-linear-attention 2026-12-03/dla-kv 2026-12-03/gated-deltanet 2026-12-03/generic-not-wrong 2026-12-03/item-54 2026-12-03/item-65 2026-12-03/item-68 2026-12-03/local-affine-quantization-kv 2026-12-03/nca-kv 2026-12-03/pheromonelm 2026-12-03/prism 2026-12-03/sealkv 2026-12-04/policy-forcing-kv 2026-12-05/ark 2026-12-05/autocache 2026-12-05/minimax-m4 2026-12-05/murl 2026-12-05/pickpack 2026-12-05/unwrite 2026-12-08/calkv 2026-12-08/crossreplay 2026-12-08/edgerock-4b 2026-12-08/effimem 2026-12-08/gala-kv 2026-12-08/memento 2026-12-08/mflashkv-ssd-kv 2026-12-08/msa2 2026-12-08/ovggt 2026-12-08/quill 2026-12-08/refmem-kv 2026-12-08/statetier -->
 <!-- research-experience:end -->
 
 ## 相关工作

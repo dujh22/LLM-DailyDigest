@@ -63,6 +63,7 @@ toc = true
    - [Evolving Agent Teams：可演化智能体团队突破优化局部最优](../../updates/2026-10-29/#evolving-agent-teams) · 2026-10-29
    - [DynaFlow：学习自由形式的多智能体编排](../../updates/2026-10-29/#dynaflow) · 2026-10-29
 2. **经验筛选与适配**：跨代经验应保留失败、证据与适用条件，实体群还需异步容错；策略提炼宜比较同一决策点的分支结果，共享前验证并匹配接收者状态，避免负迁移。
+   - [EvoSVA：验证轨迹技能演化](../../updates/2026-12-08/#evosva) · 2026-12-08
    - [EvoMap：自组织蜂群继承经验](../../updates/2026-12-05/#evomap) · 2026-12-05
    - [Group Evolution：证据盲审式群体演化](../../updates/2026-12-03/#group-evolution) · 2026-12-03
    - [CogArch：候选答案选择式自我改进](../../updates/2026-12-03/#cogarch) · 2026-12-03
@@ -92,6 +93,7 @@ toc = true
    - [共享记忆触发 LLM 智能体无提示协调：双实现锁定复现](../../updates/2026-11-12/#llm-3) · 2026-11-12
    - [s³：通过协作式多智能体强化学习扩展智能体群体](../../updates/2026-11-12/#item-215) · 2026-11-12
 5. **可执行验证闭环**：长程科学或可执行世界任务应将动态外部证据、形式化接口、证明筛选、反驳实验与规格测试嵌入循环；文本质量、视觉效果或单次回放不能替代验收。
+   - [EvoSVA：验证轨迹技能演化](../../updates/2026-12-08/#evosva) · 2026-12-08
    - [Cogentic：多智能体定理证明](../../updates/2026-12-08/#cogentic) · 2026-12-08
    - [Hy4：开放数学推理全栈](../../updates/2026-12-05/#hy4) · 2026-12-05
    - [GenWebSec：攻防智能体协同演化](../../updates/2026-12-05/#genwebsec) · 2026-12-05
@@ -168,7 +170,7 @@ toc = true
     - [多准则攻防种群竞争共演化](../../updates/2026-11-17/#item-83) · 2026-11-17
 15. **异构能力分层委派**：保留强模型负责规划与验收，将低难度、可验证子任务委派给本地小模型；按难度路由可降成本而不损害质量。
     - [Delegent：小模型子任务委派](../../updates/2026-11-26/#delegent) · 2026-11-26
-<!-- experience-seen: 2026-12-01/autoconference 2026-12-01/chiparc 2026-12-01/crt 2026-12-01/enrealworld-4d 2026-12-01/formalgen 2026-12-01/frontier-llm-agents 2026-12-01/item-133 2026-12-01/mash 2026-12-01/redundancy-is-not-independence 2026-12-01/sopivot 2026-12-02/masa 2026-12-02/schelling-point-collusion 2026-12-02/scriptorium 2026-12-03/arkbench 2026-12-03/cogarch 2026-12-03/group-evolution 2026-12-03/swarm 2026-12-04/discovery-loop 2026-12-04/egal 2026-12-04/remas 2026-12-05/esta-mem 2026-12-05/evomap 2026-12-05/genwebsec 2026-12-05/hy4 2026-12-08/ai-agents-can-self-govern 2026-12-08/cogentic 2026-12-08/como 2026-12-08/councilattack 2026-12-08/hive 2026-12-08/item-150 2026-12-08/item-35 2026-12-08/item-72 2026-12-08/morphflow 2026-12-08/nova 2026-12-08/teamflowrl 2026-12-08/zoooo-wm -->
+<!-- experience-seen: 2026-12-01/autoconference 2026-12-01/chiparc 2026-12-01/crt 2026-12-01/enrealworld-4d 2026-12-01/formalgen 2026-12-01/frontier-llm-agents 2026-12-01/item-133 2026-12-01/mash 2026-12-01/redundancy-is-not-independence 2026-12-01/sopivot 2026-12-02/masa 2026-12-02/schelling-point-collusion 2026-12-02/scriptorium 2026-12-03/arkbench 2026-12-03/cogarch 2026-12-03/group-evolution 2026-12-03/swarm 2026-12-04/discovery-loop 2026-12-04/egal 2026-12-04/remas 2026-12-05/esta-mem 2026-12-05/evomap 2026-12-05/genwebsec 2026-12-05/hy4 2026-12-08/ai-agents-can-self-govern 2026-12-08/cogentic 2026-12-08/como 2026-12-08/councilattack 2026-12-08/evosva 2026-12-08/hive 2026-12-08/item-150 2026-12-08/item-35 2026-12-08/item-72 2026-12-08/morphflow 2026-12-08/nova 2026-12-08/teamflowrl 2026-12-08/zoooo-wm -->
 <!-- research-experience:end -->
 
 ## 相关工作

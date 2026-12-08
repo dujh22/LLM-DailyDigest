@@ -75,6 +75,7 @@ toc = true
    - [Tether：可验证有状态策略执行](../../updates/2026-11-21/#tether) · 2026-11-21
    - [授权边界智能体：可审计实验执行](../../updates/2026-11-21/#item-26) · 2026-11-21
 6. **运行时证据链**：动作、事后叙述、资源计量与记忆写入应绑定可验证收据；收据不可得或中继不可信时，用随机配对和序贯检验做外部履约审计。
+   - [QBX：全程留痕的因子挖掘评测](../../updates/2026-12-08/#qbx) · 2026-12-08
    - [AgentDecept：压力诱导的成功谎报评测](../../updates/2026-12-08/#agentdecept) · 2026-12-08
    - [SWAP：无参考推理投入审计](../../updates/2026-11-30/#swap) · 2026-11-30
    - [Epistemic Guard：收据绑定运行时验证](../../updates/2026-11-23/#epistemic-guard) · 2026-11-23
@@ -127,7 +128,7 @@ toc = true
     - [2026年十大RSI论文：可信自改进路线图](../../updates/2026-12-08/#2026-rsi) · 2026-12-08
     - [BranchCert：随时有效的轮次认证](../../updates/2026-12-01/#branchcert) · 2026-12-01
     - [SealedLoop：环外密封评判](../../updates/2026-11-26/#sealedloop) · 2026-11-26
-<!-- experience-seen: 2026-12-01/anthropic-ai 2026-12-01/branchcert 2026-12-01/fixed-or-just-hidden 2026-12-01/gemini 2026-12-01/interactive-monitoring 2026-12-01/item-123 2026-12-01/item-192 2026-12-01/ret 2026-12-01/sirca 2026-12-01/train-once-transfer-where 2026-12-02/item-19 2026-12-02/paperanchor 2026-12-03/item-112 2026-12-03/olmo-3 2026-12-03/zk-cot-prf 2026-12-04/ai-monitorability 2026-12-04/gemini 2026-12-04/item-24 2026-12-05/drift-monitor 2026-12-05/item-81 2026-12-05/trace-comparison 2026-12-05/wdm 2026-12-08/2026-rsi 2026-12-08/agentdecept 2026-12-08/ai-agents-can-self-govern 2026-12-08/commit-then-explore 2026-12-08/item-37 2026-12-08/lotis -->
+<!-- experience-seen: 2026-12-01/anthropic-ai 2026-12-01/branchcert 2026-12-01/fixed-or-just-hidden 2026-12-01/gemini 2026-12-01/interactive-monitoring 2026-12-01/item-123 2026-12-01/item-192 2026-12-01/ret 2026-12-01/sirca 2026-12-01/train-once-transfer-where 2026-12-02/item-19 2026-12-02/paperanchor 2026-12-03/item-112 2026-12-03/olmo-3 2026-12-03/zk-cot-prf 2026-12-04/ai-monitorability 2026-12-04/gemini 2026-12-04/item-24 2026-12-05/drift-monitor 2026-12-05/item-81 2026-12-05/trace-comparison 2026-12-05/wdm 2026-12-08/2026-rsi 2026-12-08/agentdecept 2026-12-08/ai-agents-can-self-govern 2026-12-08/commit-then-explore 2026-12-08/item-37 2026-12-08/lotis 2026-12-08/qbx -->
 <!-- research-experience:end -->
 
 ## 相关工作
