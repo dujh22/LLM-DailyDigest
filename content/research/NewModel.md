@@ -82,6 +82,7 @@ toc = true
    - [长上下文混合架构：线性注意力与滑窗注意力的协同机制](../../updates/2026-11-01/#item-11) · 2026-11-01
    - [文心 Unlimited OCR 2 开源：KV 缓存降低 96%](../../updates/2026-10-29/#unlimited-ocr-2-kv-96) · 2026-10-29
 2. **模型看有效算力**：评估大模型应看激活参数、每Token计算、通信、缓存与全任务成本；模型结构、分片和算子须适配硬件，纸面规模只有转化为稳定吞吐才有价值。
+   - [MSA2：软硬件协同稀疏注意力](../../updates/2026-12-08/#msa2) · 2026-12-08
    - [MiniMax M4：国产芯软硬协同扩展](../../updates/2026-12-04/#minimax-m4) · 2026-12-04
    - [LFM3：硬件协同原生多模态](../../updates/2026-12-03/#lfm3) · 2026-12-03
    - [GMoE：分组路由专家混合](../../updates/2026-12-03/#gmoe) · 2026-12-03
@@ -151,7 +152,10 @@ toc = true
    - [金融小型决策模型：专业化坍缩与混合语料修复](../../updates/2026-11-06/#item-102) · 2026-11-06
    - [单一算法统一训练基础模型](../../updates/2026-11-01/#item-13) · 2026-11-01
    - [Mid-Training 综述：大模型中期训练的统一框架](../../updates/2026-10-30/#mid-training) · 2026-10-30
-5. **显式状态维持一致性**：长程交互与迭代生成应把历史沉淀为可更新、可追溯的显式状态；空间任务外显几何物理，视频按对象或事件组织记忆，扩散跨步转发深层特征。
+5. **显式状态维持一致性**：长程交互与迭代生成应把身份、关系、事件后果等历史沉淀为可更新、可追溯的显式状态；持久写入与条件读取应分离，并分别约束记忆与调用。
+   - [Zoooo-WM：可玩社会世界建模](../../updates/2026-12-08/#zoooo-wm) · 2026-12-08
+   - [PokéWorld：状态延续与成对滚动训练](../../updates/2026-12-08/#pok-world) · 2026-12-08
+   - [EasySwitch：持久记忆式参考切换](../../updates/2026-12-08/#easyswitch) · 2026-12-08
    - [SWM2：地空一体城市智能体仿真](../../updates/2026-12-05/#swm2) · 2026-12-05
    - [fwDiT：跨步特征转发增强DiT](../../updates/2026-12-04/#fwdit-dit) · 2026-12-04
    - [DriveBlox：代码积木与实例级记忆](../../updates/2026-12-04/#driveblox) · 2026-12-04
@@ -194,6 +198,7 @@ toc = true
    - [JEPA 证明并改进柏拉图式表征假说](../../updates/2026-10-31/#jepa) · 2026-10-31
    - [GUI-JEPA：基于候选条件潜变量的移动端 GUI 智能体快速动作策略](../../updates/2026-10-29/#gui-jepa-gui) · 2026-10-29
 10. **多模态统一共享接口**：统一多模态模型应共享骨干、潜空间或输出模式，并保留模态专用接口；仅把独立模块拼接难形成跨任务协同。
+    - [BLIP-3D：统一多输入三维生成](../../updates/2026-12-08/#blip-3d) · 2026-12-08
     - [WeGen2：原生像素统一创作](../../updates/2026-12-04/#wegen2) · 2026-12-04
     - [Beers：原生VLM像素生成](../../updates/2026-12-04/#beers-vlm) · 2026-12-04
     - [Youtu-VL 2.0：模态感知路由与记忆](../../updates/2026-12-01/#youtu-vl-2-0) · 2026-12-01
@@ -304,7 +309,7 @@ toc = true
     - [商汤开源循环架构模型 SenseNova Loop-9B-Preview](../../updates/2026-11-03/#sensenova-loop-9b-preview) · 2026-11-03
     - [LARC：统一多模态模型的连续空间潜在推理](../../updates/2026-11-03/#larc) · 2026-11-03
     - [Mistral发布万亿参数开放权重模型Large 4](../../updates/2026-10-31/#mistral-large-4) · 2026-10-31
-<!-- experience-seen: 2026-11-28/ars-vlm 2026-11-28/item-23 2026-11-28/motubrain-2-0 2026-11-28/pixelone 2026-11-28/stable-gated-deltanet-2 2026-11-28/yggdrasil 2026-11-29/801 2026-11-29/xing4-1-preview 2026-12-01/altum 2026-12-01/clone-invariant-choice-heads 2026-12-01/dynamic-duos 2026-12-01/fast-weights-recurrent-transformer-kv 2026-12-01/intern-med 2026-12-01/lightdecision-1 2026-12-01/mindmem 2026-12-01/olmicro 2026-12-01/osler 2026-12-01/step-5-token 2026-12-01/stepquant 2026-12-01/stiefel-tucker-memory 2026-12-01/youtu-vl-2-0 2026-12-02/direct-access-attention 2026-12-02/infix-v1 2026-12-02/looptitan 2026-12-02/met 2026-12-02/mundo 2026-12-02/sampler-drift 2026-12-02/semantic-forcing 2026-12-02/slai-t-rex-v2 2026-12-02/spanner 2026-12-02/sparse-transformer 2026-12-02/step-5-token 2026-12-02/tractus 2026-12-02/universal-scaling-law 2026-12-03/apt 2026-12-03/cudnn-linear-attention 2026-12-03/dla-kv 2026-12-03/ergo 2026-12-03/glm-5-4 2026-12-03/gmoe 2026-12-03/item-54 2026-12-03/leanwam 2026-12-03/lfm3 2026-12-03/life-vlr 2026-12-03/pheromonelm 2026-12-03/sage-interaction 2026-12-04/beers-vlm 2026-12-04/diffusionpond 2026-12-04/driveblox 2026-12-04/fwdit-dit 2026-12-04/lightnav-0-5 2026-12-04/minimax-m4 2026-12-04/motubrain-2-0 2026-12-04/seed-scaling 2026-12-04/wegen2 2026-12-05/anyflow-2-0 2026-12-05/ark 2026-12-05/flung 2026-12-05/hy4 2026-12-05/hybrid-recast 2026-12-05/manina-4b-hd-1-0 2026-12-05/minimax-m4 2026-12-05/pickpack 2026-12-05/proact-vl2 2026-12-05/recurloop-transformer 2026-12-05/swm2 -->
+<!-- experience-seen: 2026-12-01/altum 2026-12-01/clone-invariant-choice-heads 2026-12-01/dynamic-duos 2026-12-01/fast-weights-recurrent-transformer-kv 2026-12-01/intern-med 2026-12-01/lightdecision-1 2026-12-01/mindmem 2026-12-01/olmicro 2026-12-01/osler 2026-12-01/step-5-token 2026-12-01/stepquant 2026-12-01/stiefel-tucker-memory 2026-12-01/youtu-vl-2-0 2026-12-02/direct-access-attention 2026-12-02/infix-v1 2026-12-02/looptitan 2026-12-02/met 2026-12-02/mundo 2026-12-02/sampler-drift 2026-12-02/semantic-forcing 2026-12-02/slai-t-rex-v2 2026-12-02/spanner 2026-12-02/sparse-transformer 2026-12-02/step-5-token 2026-12-02/tractus 2026-12-02/universal-scaling-law 2026-12-03/apt 2026-12-03/cudnn-linear-attention 2026-12-03/dla-kv 2026-12-03/ergo 2026-12-03/glm-5-4 2026-12-03/gmoe 2026-12-03/item-54 2026-12-03/leanwam 2026-12-03/lfm3 2026-12-03/life-vlr 2026-12-03/pheromonelm 2026-12-03/sage-interaction 2026-12-04/beers-vlm 2026-12-04/diffusionpond 2026-12-04/driveblox 2026-12-04/fwdit-dit 2026-12-04/lightnav-0-5 2026-12-04/minimax-m4 2026-12-04/motubrain-2-0 2026-12-04/seed-scaling 2026-12-04/wegen2 2026-12-05/anyflow-2-0 2026-12-05/ark 2026-12-05/flung 2026-12-05/hy4 2026-12-05/hybrid-recast 2026-12-05/manina-4b-hd-1-0 2026-12-05/minimax-m4 2026-12-05/pickpack 2026-12-05/proact-vl2 2026-12-05/recurloop-transformer 2026-12-05/swm2 2026-12-08/blip-3d 2026-12-08/easyswitch 2026-12-08/msa2 2026-12-08/pok-world 2026-12-08/zoooo-wm -->
 <!-- research-experience:end -->
 
 ## 相关工作

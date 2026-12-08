@@ -118,10 +118,11 @@ toc = true
     - [JudiAct：证据驱动的分级干预](../../updates/2026-11-28/#judiact) · 2026-11-28
     - [DAPO-V：可验证风险约束强化学习](../../updates/2026-11-28/#dapo-v) · 2026-11-28
     - [PROVE：证据驱动的协议强化](../../updates/2026-11-26/#prove) · 2026-11-26
-15. **环外密封验收**：自我改进的升级判定应交给改进环不可见的独立评判器，并在未见环境中顺序检验，避免环内误差和迁移落差制造虚假进步。
+15. **环外密封验收**：自我改进的升级判定应交给改进环不可见的独立评判器，在未见环境中顺序检验并归因增益，排除选择噪声、算力堆叠和基准过拟合。
+    - [2026年十大RSI论文：可信自改进路线图](../../updates/2026-12-08/#2026-rsi) · 2026-12-08
     - [BranchCert：随时有效的轮次认证](../../updates/2026-12-01/#branchcert) · 2026-12-01
     - [SealedLoop：环外密封评判](../../updates/2026-11-26/#sealedloop) · 2026-11-26
-<!-- experience-seen: 2026-11-28/conartist 2026-11-28/dapo-v 2026-11-28/fork 2026-11-28/item-28 2026-11-28/judiact 2026-11-28/step-grm 2026-11-30/gleipnir 2026-11-30/sudobench 2026-11-30/swap 2026-12-01/anthropic-ai 2026-12-01/branchcert 2026-12-01/fixed-or-just-hidden 2026-12-01/gemini 2026-12-01/interactive-monitoring 2026-12-01/item-123 2026-12-01/item-192 2026-12-01/ret 2026-12-01/sirca 2026-12-01/train-once-transfer-where 2026-12-02/item-19 2026-12-02/paperanchor 2026-12-03/item-112 2026-12-03/olmo-3 2026-12-03/zk-cot-prf 2026-12-04/ai-monitorability 2026-12-04/gemini 2026-12-04/item-24 2026-12-05/drift-monitor 2026-12-05/item-81 2026-12-05/trace-comparison 2026-12-05/wdm -->
+<!-- experience-seen: 2026-12-01/anthropic-ai 2026-12-01/branchcert 2026-12-01/fixed-or-just-hidden 2026-12-01/gemini 2026-12-01/interactive-monitoring 2026-12-01/item-123 2026-12-01/item-192 2026-12-01/ret 2026-12-01/sirca 2026-12-01/train-once-transfer-where 2026-12-02/item-19 2026-12-02/paperanchor 2026-12-03/item-112 2026-12-03/olmo-3 2026-12-03/zk-cot-prf 2026-12-04/ai-monitorability 2026-12-04/gemini 2026-12-04/item-24 2026-12-05/drift-monitor 2026-12-05/item-81 2026-12-05/trace-comparison 2026-12-05/wdm 2026-12-08/2026-rsi -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -44,7 +44,9 @@ toc = true
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **生产级运行底座**：智能体落地应以可替换运行底座统一工具、沙箱、持久状态与评测，并支持回滚、分岔和迁移，避免业务逻辑绑定单一模型。
+1. **生产级运行底座**：智能体落地应以可替换运行底座统一工具、沙箱、持久状态与评测，并用兼容层或受约束的可执行中间表示隔离硬件与引擎差异，避免绑定单一平台。
+   - [EwokOS/KUDA：跨GPU兼容微内核](../../updates/2026-12-08/#ewokos-kuda-gpu) · 2026-12-08
+   - [3AGameFactory-VFX：逆向生成可执行特效树](../../updates/2026-12-08/#3agamefactory-vfx) · 2026-12-08
    - [OpenShell：可定制权限的智能体安全运行时](../../updates/2026-12-02/#openshell) · 2026-12-02
    - [Data-Isolated Agent Harness：冻结流水线本地执行](../../updates/2026-12-02/#data-isolated-agent-harness) · 2026-12-02
    - [具亮计划：Agent协同具身开发](../../updates/2026-12-01/#agent) · 2026-12-01
@@ -181,7 +183,7 @@ toc = true
     - [Grok Bot：约束验证驱动开发](../../updates/2026-11-23/#grok-bot) · 2026-11-23
     - [编程基准高分不等于实际产出](../../updates/2026-11-19/#item-49) · 2026-11-19
     - [GPT-6.2 Astra：基准满分却实务失灵](../../updates/2026-11-18/#gpt-6-2-astra) · 2026-11-18
-<!-- experience-seen: 2026-11-28/item-13 2026-11-30/minimax 2026-12-01/agent 2026-12-01/eponax 2026-12-02/data-isolated-agent-harness 2026-12-02/livecue 2026-12-02/muse-charm 2026-12-02/openshell 2026-12-02/slai-t-rex-v2 2026-12-03/decidesql-2 2026-12-03/dots 2026-12-03/parsec 2026-12-03/sage-interaction 2026-12-05/careharness 2026-12-05/claude-code 2026-12-05/doctorgym 2026-12-05/item-20 -->
+<!-- experience-seen: 2026-12-01/agent 2026-12-01/eponax 2026-12-02/data-isolated-agent-harness 2026-12-02/livecue 2026-12-02/muse-charm 2026-12-02/openshell 2026-12-02/slai-t-rex-v2 2026-12-03/decidesql-2 2026-12-03/dots 2026-12-03/parsec 2026-12-03/sage-interaction 2026-12-05/careharness 2026-12-05/claude-code 2026-12-05/doctorgym 2026-12-05/item-20 2026-12-08/3agamefactory-vfx 2026-12-08/ewokos-kuda-gpu -->
 <!-- research-experience:end -->
 
 ## 相关工作

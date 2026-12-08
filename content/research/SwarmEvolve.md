@@ -71,6 +71,7 @@ toc = true
    - [Group-Evolving Agents：经验共享驱动的开放式群体自进化](../../updates/2026-11-04/#group-evolving-agents) · 2026-11-04
    - [清华联合无问芯穹、智元提出机器人群体经验学习范式 CEL](../../updates/2026-10-30/#cel) · 2026-10-30
 3. **记忆源索引分离**：长期记忆应分离不可变事实源与可压缩索引，记录来源和适用条件；冲突写入用确定性、可拒绝的证据规则仲裁，并按权限共享。
+   - [Zoooo-WM：可玩社会世界建模](../../updates/2026-12-08/#zoooo-wm) · 2026-12-08
    - [ESTA-Mem：轨迹编译式可审计记忆](../../updates/2026-12-05/#esta-mem) · 2026-12-05
    - [CRT：确定性共享记忆仲裁](../../updates/2026-12-01/#crt) · 2026-12-01
    - [OpenKAGE：知识共享式群体演化](../../updates/2026-11-19/#openkage) · 2026-11-19
@@ -157,7 +158,7 @@ toc = true
     - [多准则攻防种群竞争共演化](../../updates/2026-11-17/#item-83) · 2026-11-17
 15. **异构能力分层委派**：保留强模型负责规划与验收，将低难度、可验证子任务委派给本地小模型；按难度路由可降成本而不损害质量。
     - [Delegent：小模型子任务委派](../../updates/2026-11-26/#delegent) · 2026-11-26
-<!-- experience-seen: 2026-11-28/autorl 2026-11-28/fork 2026-11-28/item-27 2026-11-28/stateweaver 2026-11-30/ai-rsi 2026-11-30/coe-agent 2026-11-30/collective-intelligence-or-collective-er 2026-11-30/left-to-solve 2026-11-30/minimax 2026-12-01/autoconference 2026-12-01/chiparc 2026-12-01/crt 2026-12-01/enrealworld-4d 2026-12-01/formalgen 2026-12-01/frontier-llm-agents 2026-12-01/item-133 2026-12-01/mash 2026-12-01/redundancy-is-not-independence 2026-12-01/sopivot 2026-12-02/masa 2026-12-02/schelling-point-collusion 2026-12-02/scriptorium 2026-12-03/arkbench 2026-12-03/cogarch 2026-12-03/group-evolution 2026-12-03/swarm 2026-12-04/discovery-loop 2026-12-04/egal 2026-12-04/remas 2026-12-05/esta-mem 2026-12-05/evomap 2026-12-05/genwebsec 2026-12-05/hy4 -->
+<!-- experience-seen: 2026-12-01/autoconference 2026-12-01/chiparc 2026-12-01/crt 2026-12-01/enrealworld-4d 2026-12-01/formalgen 2026-12-01/frontier-llm-agents 2026-12-01/item-133 2026-12-01/mash 2026-12-01/redundancy-is-not-independence 2026-12-01/sopivot 2026-12-02/masa 2026-12-02/schelling-point-collusion 2026-12-02/scriptorium 2026-12-03/arkbench 2026-12-03/cogarch 2026-12-03/group-evolution 2026-12-03/swarm 2026-12-04/discovery-loop 2026-12-04/egal 2026-12-04/remas 2026-12-05/esta-mem 2026-12-05/evomap 2026-12-05/genwebsec 2026-12-05/hy4 2026-12-08/zoooo-wm -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -49,6 +49,7 @@ NewAgent（new agent product watch）是本站的横向跟踪方向，与 [NewMo
 2. **独立终端闭环**：可穿戴个人 Agent 要成为独立终端，应打通持续联网、身份验证与交易权限；仅把对话界面缩小到挂件难以替代手机。
    - [Muse Charm：独立联网的可穿戴智能体](../../updates/2026-12-02/#muse-charm) · 2026-12-02
 3. **前后台任务解耦**：长任务 Agent 应拆分实时交互与后台常驻执行，保持任务状态并支持异步分工与验收，把用户注意力留给授权和高价值判断。
+   - [DeepSeek Super-agent：工单驱动持续跟进](../../updates/2026-12-08/#deepseek-super-agent) · 2026-12-08
    - [Gemini Tasks：免费后台任务智能体](../../updates/2026-12-05/#gemini-tasks) · 2026-12-05
    - [Sage-Interaction：异步前后台任务委派](../../updates/2026-12-03/#sage-interaction) · 2026-12-03
    - [QBot：云端常驻多智能体协作](../../updates/2026-12-03/#qbot) · 2026-12-03
@@ -57,7 +58,7 @@ NewAgent（new agent product watch）是本站的横向跟踪方向，与 [NewMo
    - [Dots：万款插件与虚拟执行](../../updates/2026-12-03/#dots) · 2026-12-03
 5. **企业责任闭环**：企业 Agent 应从单次内容生成转向持续负责、结果可验证的岗位级任务，并嵌入既有工作流与 IT 预算。
    - [Cognition：企业级编程智能体扩张](../../updates/2026-12-05/#cognition) · 2026-12-05
-<!-- experience-seen: 2026-11-30/workbuddy 2026-12-01/playsmith 2026-12-02/livecue 2026-12-02/muse-charm 2026-12-03/dots 2026-12-03/molmoweb-2 2026-12-03/qbot 2026-12-03/sage-interaction 2026-12-05/cognition 2026-12-05/gemini-tasks 2026-12-05/item-20 2026-12-05/manina-4b-hd-1-0 2026-12-05/personal-agent 2026-12-05/physvideo -->
+<!-- experience-seen: 2026-12-01/playsmith 2026-12-02/livecue 2026-12-02/muse-charm 2026-12-03/dots 2026-12-03/molmoweb-2 2026-12-03/qbot 2026-12-03/sage-interaction 2026-12-05/cognition 2026-12-05/gemini-tasks 2026-12-05/item-20 2026-12-05/manina-4b-hd-1-0 2026-12-05/personal-agent 2026-12-05/physvideo 2026-12-08/deepseek-super-agent -->
 <!-- research-experience:end -->
 
 ## 相关工作

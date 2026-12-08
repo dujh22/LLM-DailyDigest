@@ -73,6 +73,7 @@ toc = true
 10. **演员级故障隔离**：边缘常驻 Agent 应将状态与执行单元解耦，通过演员级重启、迁移和修复延续任务，避免整套系统重启。
     - [Wactorz：自编写边缘智能体运行时](../../updates/2026-11-25/#wactorz) · 2026-11-25
 11. **任务状态即协作接口**：后台 Agent 应提供可快速恢复的任务表征，让用户间歇检查、调整和接管，而非要求持续监督执行过程。
+    - [DeepSeek Super-agent：工单驱动持续跟进](../../updates/2026-12-08/#deepseek-super-agent) · 2026-12-08
     - [QBot：云端常驻多智能体协作](../../updates/2026-12-03/#qbot) · 2026-12-03
     - [Calm Agent：间歇注意式交互](../../updates/2026-11-25/#calm-agent) · 2026-11-25
 12. **无重置任务流评测**：持续性与演化应在无重置、职责相互依赖的任务流中评测，并分测知识更新、能力形成、经验干扰与协作；孤立任务会高估可靠性。
@@ -88,7 +89,7 @@ toc = true
     - [Proact-VL2：开放式主动交互强化学习](../../updates/2026-12-05/#proact-vl2) · 2026-12-05
     - [ρ-bench：角色智能体主动性评测](../../updates/2026-12-05/#bench) · 2026-12-05
     - [DriveStreamBench：用户条件驾驶流告警评测](../../updates/2026-12-02/#drivestreambench) · 2026-12-02
-<!-- experience-seen: 2026-11-28/autorl 2026-11-30/2026-ai-rsi 2026-11-30/ai-rsi 2026-12-01/bots 2026-12-01/cytocoscientist 2026-12-01/mcp 2026-12-01/no-reset 2026-12-01/sleep-time-training 2026-12-02/drivestreambench 2026-12-03/item-79 2026-12-03/memtab 2026-12-03/proactive-compute 2026-12-03/qbot 2026-12-05/bench 2026-12-05/orgworld 2026-12-05/proact-vl2 -->
+<!-- experience-seen: 2026-12-01/bots 2026-12-01/cytocoscientist 2026-12-01/mcp 2026-12-01/no-reset 2026-12-01/sleep-time-training 2026-12-02/drivestreambench 2026-12-03/item-79 2026-12-03/memtab 2026-12-03/proactive-compute 2026-12-03/qbot 2026-12-05/bench 2026-12-05/orgworld 2026-12-05/proact-vl2 2026-12-08/deepseek-super-agent -->
 <!-- research-experience:end -->
 
 ## 相关工作
