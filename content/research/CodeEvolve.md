@@ -144,6 +144,7 @@ toc = true
    - [HEMO：面向多目标组合优化的脚手架自演化](../../updates/2026-10-30/#hemo) · 2026-10-30
    - [Evolving Agent Teams：可演化智能体团队突破优化局部最优](../../updates/2026-10-29/#evolving-agent-teams) · 2026-10-29
 6. **群体保多样性**：固定单智能体或只按平均分筛选容易陷入局部最优；并行群体、历史与当前候选比较及动态重组可识别互补和退化，维持候选多样性。
+   - [BayesianAgent：贝叶斯优化引导演化](../../updates/2026-12-09/#bayesianagent) · 2026-12-09
    - [PopEvo：群体反馈式评估](../../updates/2026-12-08/#popevo) · 2026-12-08
    - [AgenticEvolve：智能体演化搜索暴胀势](../../updates/2026-12-04/#agenticevolve) · 2026-12-04
    - [When Does Feedback Help：难度感知反馈评测](../../updates/2026-12-03/#when-does-feedback-help) · 2026-12-03
@@ -207,6 +208,7 @@ toc = true
     - [Multi-step SWE：编码智能体的长程持续开发评测](../../updates/2026-11-06/#multi-step-swe) · 2026-11-06
     - [CompressionBench：编码智能体自主压缩 LLM 评测](../../updates/2026-11-06/#compressionbench-llm) · 2026-11-06
 11. **全链路可观测**：多智能体长程开发需分离记录代码事实与任务决策，并追踪事件、归属、证据和状态变更；用防篡改账本与溯源图核验轨迹和产物。
+    - [Search Pathology Diagnosis：溯源超图诊断搜索病态](../../updates/2026-12-09/#search-pathology-diagnosis) · 2026-12-09
     - [AutoRLBench：真实RL故障诊修评测](../../updates/2026-11-26/#autorlbench-rl) · 2026-11-26
     - [HoH：双状态长程编码代理](../../updates/2026-11-24/#hoh) · 2026-11-24
     - [Claude Docs：混沌循环压测自修复](../../updates/2026-11-18/#claude-docs) · 2026-11-18
@@ -214,6 +216,8 @@ toc = true
     - [Harness-of-Harness：证据驱动持续开发](../../updates/2026-11-17/#harness-of-harness) · 2026-11-17
     - [Soei：面向多智能体软件工程的证据与意图结构化可观测性](../../updates/2026-10-30/#soei) · 2026-10-30
 12. **机制引导搜索**：先把机制假设和设计意图编码为可编辑中间表示，再以领域语言、方向性问题或结构化反例约束搜索，比直接改任意代码更省预算且便于跨分支复用。
+    - [CF-AHD：反事实反馈式启发式进化](../../updates/2026-12-09/#cf-ahd) · 2026-12-09
+    - [AI-Math-AI：数学分解式视觉令牌筛选](../../updates/2026-12-09/#ai-math-ai) · 2026-12-09
     - [ADAGE：蓝图图演化竞价发现](../../updates/2026-12-08/#adage) · 2026-12-08
     - [3AGameFactory-VFX：逆向生成可执行特效树](../../updates/2026-12-08/#3agamefactory-vfx) · 2026-12-08
     - [SHAPEvo-FE：SHAP反馈引导特征演化](../../updates/2026-12-01/#shapevo-fe-shap) · 2026-12-01
@@ -265,7 +269,7 @@ toc = true
     - [Short Branching：短分支诊断早期可解性](../../updates/2026-12-08/#short-branching) · 2026-12-08
     - [Evidence Interpretation：检查证据边界判定](../../updates/2026-11-19/#evidence-interpretation) · 2026-11-19
     - [终止滞后：编程智能体早已解题却迟迟不停](../../updates/2026-11-13/#item-32) · 2026-11-13
-<!-- experience-seen: 2026-12-01/atpo 2026-12-01/becos 2026-12-01/branchcert 2026-12-01/brapo 2026-12-01/chiparc 2026-12-01/compact-moe 2026-12-01/flashevolve 2026-12-01/item-132 2026-12-01/item-202 2026-12-01/item-4 2026-12-01/item-81 2026-12-01/ldv-rsi 2026-12-01/omokage-gpu 2026-12-01/origent 2026-12-01/par-for-the-proof 2026-12-01/playcompass 2026-12-01/playsmith 2026-12-01/shapevo-fe-shap 2026-12-01/solution-factory 2026-12-01/ts-rsi 2026-12-02/gameswe 2026-12-02/opal 2026-12-03/beyond-equivalence 2026-12-03/fft 2026-12-03/gigaevo-robotics 2026-12-03/mergeready-bench 2026-12-03/releasesynth 2026-12-03/review-by-exception 2026-12-03/self-validating-heuristics 2026-12-03/videorsi 2026-12-03/when-does-feedback-help 2026-12-04/agenticevolve 2026-12-04/programgen 2026-12-04/reproboundary 2026-12-05/agent-memory-scaling-laws 2026-12-05/agentic-geometric-perception 2026-12-05/ascendinfrabench 2026-12-05/generative-cryptography 2026-12-05/item-99 2026-12-05/self-applying-improvers 2026-12-05/sfpg 2026-12-05/stagegate-rsi 2026-12-05/tmin 2026-12-05/veripower 2026-12-08/3agamefactory-vfx 2026-12-08/adage 2026-12-08/ascendllm 2026-12-08/beyond-brute-force-automl 2026-12-08/cuda 2026-12-08/decompile-to-learn 2026-12-08/evorepair 2026-12-08/evosva 2026-12-08/item-107 2026-12-08/item-24 2026-12-08/lab-games 2026-12-08/looplab 2026-12-08/oisa 2026-12-08/popevo 2026-12-08/riemann-proof-atlas 2026-12-08/s-code 2026-12-08/short-branching 2026-12-08/sks -->
+<!-- experience-seen: 2026-12-02/gameswe 2026-12-02/opal 2026-12-03/beyond-equivalence 2026-12-03/fft 2026-12-03/gigaevo-robotics 2026-12-03/mergeready-bench 2026-12-03/releasesynth 2026-12-03/review-by-exception 2026-12-03/self-validating-heuristics 2026-12-03/videorsi 2026-12-03/when-does-feedback-help 2026-12-04/agenticevolve 2026-12-04/programgen 2026-12-04/reproboundary 2026-12-05/agent-memory-scaling-laws 2026-12-05/agentic-geometric-perception 2026-12-05/ascendinfrabench 2026-12-05/generative-cryptography 2026-12-05/item-99 2026-12-05/self-applying-improvers 2026-12-05/sfpg 2026-12-05/stagegate-rsi 2026-12-05/tmin 2026-12-05/veripower 2026-12-08/3agamefactory-vfx 2026-12-08/adage 2026-12-08/ascendllm 2026-12-08/beyond-brute-force-automl 2026-12-08/cuda 2026-12-08/decompile-to-learn 2026-12-08/evorepair 2026-12-08/evosva 2026-12-08/item-107 2026-12-08/item-24 2026-12-08/lab-games 2026-12-08/looplab 2026-12-08/oisa 2026-12-08/popevo 2026-12-08/riemann-proof-atlas 2026-12-08/s-code 2026-12-08/short-branching 2026-12-08/sks 2026-12-09/ai-math-ai 2026-12-09/bayesianagent 2026-12-09/cf-ahd 2026-12-09/search-pathology-diagnosis -->
 <!-- research-experience:end -->
 
 ## 相关工作

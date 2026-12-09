@@ -107,7 +107,9 @@ toc = true
    - [循环语言模型量化比想象中更容易：LoReS 状态量化](../../updates/2026-11-03/#lores) · 2026-11-03
    - [扩散语言模型的 KV Cache 量化](../../updates/2026-10-30/#kv-cache) · 2026-10-30
    - [低比特 GDN 循环状态量化：全局梯度感知分配与纯写滑动窗口](../../updates/2026-10-30/#gdn) · 2026-10-30
-5. **分层检索验证**：百万级上下文先以语义块、树或分页索引筛选，再按误差界补漏；能学得稳定离散地址时可直接访问，但须约束键宽与指数级地址表。
+5. **分层检索验证**：百万级上下文先以语义块、树或按表征差异自适应拆并的分页索引筛选，再按误差界补漏；少量远距键常已承载主要增益。离散寻址须约束键宽与地址表。
+   - [SCALE：分数自适应稀疏索引](../../updates/2026-12-09/#scale) · 2026-12-09
+   - [少量远距键解释上下文增益](../../updates/2026-12-09/#item-27) · 2026-12-09
    - [Direct Access Attention：整数寻址式注意力](../../updates/2026-12-02/#direct-access-attention) · 2026-12-02
    - [TesseraKV：协同检索式KV分页](../../updates/2026-12-01/#tesserakv-kv) · 2026-12-01
    - [IndexServe：索引器服务化解耦](../../updates/2026-12-01/#indexserve) · 2026-12-01
@@ -166,6 +168,7 @@ toc = true
    - [多层索引器：重叠执行 DeepSeek 稀疏注意力的选择与计算](../../updates/2026-11-06/#deepseek) · 2026-11-06
    - [无需重训练的大规模混合 LLM 长上下文解码加速](../../updates/2026-11-05/#llm) · 2026-11-05
 9. **可恢复智能体检查点**：长程智能体应分离紧凑可执行状态与可寻址证据，显式保留计划、既有决策及行动痕迹以维持续行意图；按依赖读取并保留溯源，评测任务续行与行为成本。
+   - [FlashMEM：按需取证与KV复用](../../updates/2026-12-09/#flashmem-kv) · 2026-12-09
    - [TC：保持元认知连续性的上下文压缩](../../updates/2026-12-01/#item-132) · 2026-12-01
    - [DMC-5：双模型缓存感知压缩](../../updates/2026-11-25/#dmc-5) · 2026-11-25
    - [Markovian Reasoning LLM：结构化状态缓存压缩](../../updates/2026-11-24/#markovian-reasoning-llm) · 2026-11-24
@@ -191,7 +194,8 @@ toc = true
 10. **规则记忆隔离**：摘要保留规则不等于保留授权边界；规则、权限及共享系统或工具提示应设不可淘汰区，按实际释放的物理内存决策，并在真实工具链评测违规率与格式合规。
     - [共享系统提示免驱逐](../../updates/2026-12-03/#item-65) · 2026-12-03
     - [ARCBench：智能体上下文压缩后的规则遵循评测](../../updates/2026-11-06/#arcbench) · 2026-11-06
-11. **非前缀复用修复**：非前缀或失效KV有位置与上下文不兼容；共享位移优先离线校正，在线只重算答案承载块或用于投机后精确验证，并以完整请求完成效率评估。
+11. **非前缀复用修复**：非前缀、回滚或失效KV须先判定位置与上下文兼容性；稳定位置可复用，修订区按需刷新或投机后精确验证，并以完整请求效率评估。
+    - [Rider：回滚感知缓存加速](../../updates/2026-12-09/#rider) · 2026-12-09
     - [PIC重访：位移校正式缓存复用](../../updates/2026-12-01/#pic) · 2026-12-01
     - [Callo：失效KV投机解码](../../updates/2026-11-16/#callo-kv) · 2026-11-16
     - [非前缀 KV-Cache 复用中的修复预算分配](../../updates/2026-11-06/#kv-cache) · 2026-11-06
@@ -207,7 +211,9 @@ toc = true
     - [PrefixChain：链式低秩前缀缓存](../../updates/2026-12-01/#prefixchain) · 2026-12-01
     - [FrontierReplay：无切分精确前缀缓存](../../updates/2026-11-20/#frontierreplay) · 2026-11-20
     - [HST：混合线性注意力 LLM 的跨模型状态移交](../../updates/2026-11-08/#hst-llm) · 2026-11-08
-14. **快速权重在线学习**：将循环快权重视为在线学习器时，更新与传播需前缀对齐、归一化、内容门控、选择性遗忘及非扩张约束。删除历史须传播“从未读过”的反事实状态，不能只抵消原始写入。
+14. **快速权重在线学习**：将循环快权重视为在线学习器时，更新须前缀对齐、归一化并受非扩张约束；反复编辑应解耦写入与擦除，按硬件粒度分组衰减。删除历史须传播反事实状态。
+    - [SDA：通道分组衰减门控](../../updates/2026-12-09/#sda) · 2026-12-09
+    - [Exact-Diff：解耦擦写扩展记忆容量](../../updates/2026-12-09/#exact-diff) · 2026-12-09
     - [Unwrite：无回放线性记忆删除](../../updates/2026-12-05/#unwrite) · 2026-12-05
     - [Forget Faster, Think Shorter：记忆衰减缩短推理](../../updates/2026-12-01/#forget-faster-think-shorter) · 2026-12-01
     - [Fast Weights Recurrent Transformer：门控精炼固定KV记忆](../../updates/2026-12-01/#fast-weights-recurrent-transformer-kv) · 2026-12-01
@@ -224,7 +230,7 @@ toc = true
     - [LoopCache：置信更新与循环KV缓存](../../updates/2026-11-19/#loopcache-kv) · 2026-11-19
     - [KV Replay：跨迭代缓存复用](../../updates/2026-11-17/#kv-replay) · 2026-11-17
     - [Looped CED：零轮次 KV 增长的递归深度架构](../../updates/2026-11-12/#looped-ced-kv) · 2026-11-12
-<!-- experience-seen: 2026-12-01/evicastkv 2026-12-01/fas-kv 2026-12-01/fast-weights-recurrent-transformer-kv 2026-12-01/forget-faster-think-shorter 2026-12-01/headmem 2026-12-01/indexserve 2026-12-01/item-110 2026-12-01/item-132 2026-12-01/item-162 2026-12-01/kvseal-kv 2026-12-01/millie-2 2026-12-01/olmicro 2026-12-01/pic 2026-12-01/pq-mem 2026-12-01/prefixchain 2026-12-01/ravel-kv 2026-12-01/resque 2026-12-01/sparserepairer-kv 2026-12-01/stepquant 2026-12-01/stiefel-tucker-memory 2026-12-01/suffice 2026-12-01/tala-kv 2026-12-01/tesserakv-kv 2026-12-01/weave 2026-12-01/when-less-memory-helps 2026-12-01/zenmargin-fp4 2026-12-02/direct-access-attention 2026-12-02/met 2026-12-02/sparse-transformer 2026-12-03/alignkv 2026-12-03/anchor 2026-12-03/car-kv-kv 2026-12-03/cudnn-linear-attention 2026-12-03/dla-kv 2026-12-03/gated-deltanet 2026-12-03/generic-not-wrong 2026-12-03/item-54 2026-12-03/item-65 2026-12-03/item-68 2026-12-03/local-affine-quantization-kv 2026-12-03/nca-kv 2026-12-03/pheromonelm 2026-12-03/prism 2026-12-03/sealkv 2026-12-04/policy-forcing-kv 2026-12-05/ark 2026-12-05/autocache 2026-12-05/minimax-m4 2026-12-05/murl 2026-12-05/pickpack 2026-12-05/unwrite 2026-12-08/calkv 2026-12-08/crossreplay 2026-12-08/edgerock-4b 2026-12-08/effimem 2026-12-08/gala-kv 2026-12-08/memento 2026-12-08/mflashkv-ssd-kv 2026-12-08/msa2 2026-12-08/ovggt 2026-12-08/quill 2026-12-08/refmem-kv 2026-12-08/statetier -->
+<!-- experience-seen: 2026-12-02/direct-access-attention 2026-12-02/met 2026-12-02/sparse-transformer 2026-12-03/alignkv 2026-12-03/anchor 2026-12-03/car-kv-kv 2026-12-03/cudnn-linear-attention 2026-12-03/dla-kv 2026-12-03/gated-deltanet 2026-12-03/generic-not-wrong 2026-12-03/item-54 2026-12-03/item-65 2026-12-03/item-68 2026-12-03/local-affine-quantization-kv 2026-12-03/nca-kv 2026-12-03/pheromonelm 2026-12-03/prism 2026-12-03/sealkv 2026-12-04/policy-forcing-kv 2026-12-05/ark 2026-12-05/autocache 2026-12-05/minimax-m4 2026-12-05/murl 2026-12-05/pickpack 2026-12-05/unwrite 2026-12-08/calkv 2026-12-08/crossreplay 2026-12-08/edgerock-4b 2026-12-08/effimem 2026-12-08/gala-kv 2026-12-08/memento 2026-12-08/mflashkv-ssd-kv 2026-12-08/msa2 2026-12-08/ovggt 2026-12-08/quill 2026-12-08/refmem-kv 2026-12-08/statetier 2026-12-09/exact-diff 2026-12-09/flashmem-kv 2026-12-09/item-27 2026-12-09/rider 2026-12-09/scale 2026-12-09/sda -->
 <!-- research-experience:end -->
 
 ## 相关工作

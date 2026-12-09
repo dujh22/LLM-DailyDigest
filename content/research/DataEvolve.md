@@ -58,8 +58,9 @@ toc = true
 2. **模型无关的任务深度**：合成长程或工程任务时，用工作量、必要顺序交互深度和结构复杂度定义难度，避免依赖特定模型的轮数或成功率。
    - [BuggyMLE：可控注错扩展工程难度](../../updates/2026-11-20/#buggymle) · 2026-11-20
    - [终端长程任务的真实深度测量与合成](../../updates/2026-11-03/#item-30) · 2026-11-03
-3. **真实证据接地合成**：从真实职业需求、API、协作会话或源端演示反推任务，保留关系、接触与时序证据，再经执行或模拟验证，可兼顾迁移规模、真实性与可复现性。
+3. **真实证据接地合成**：从真实需求、API、演示或目标分布反推任务，以可执行、可组合生成器保留关系与结构证据，再经执行或模拟验证，可兼顾规模、真实性与复现性。
    - [ReEmbody：零样本跨本体数据迁移](../../updates/2026-12-09/#reembody) · 2026-12-09
+   - [MIGAR：基元图智能体精炼](../../updates/2026-12-09/#migar) · 2026-12-09
    - [RoboCodeVerse：仿真验证的关节资产代码化](../../updates/2026-12-08/#robocodeverse) · 2026-12-08
    - [ReleaseSynth：版本演化任务合成](../../updates/2026-12-03/#releasesynth) · 2026-12-03
    - [VADE：专业源可验证任务合成](../../updates/2026-11-25/#vade) · 2026-11-25
@@ -73,7 +74,9 @@ toc = true
    - [SessionFarmer：从真实 Vibe Coding 会话构建 SWE 评测基准](../../updates/2026-11-06/#sessionfarmer-vibe-coding-swe) · 2026-11-06
    - [PyRUA-DataFarm：LLM 远程操作者驱动的真实场景机器人数据采集](../../updates/2026-11-06/#pyrua-datafarm-llm) · 2026-11-06
    - [WorkFactory：将职业意图转化为可执行任务以规模化训练智能体](../../updates/2026-10-29/#workfactory) · 2026-10-29
-4. **可验证闭环供数**：递归训练应优先生成答案可独立验证、可修复的任务；验证闭环能在无教师场景下减少错误信号累积。
+4. **可验证闭环供数**：递归训练应优先生成答案可由执行规则或独立逆向观测验证、且可修复的任务；这类闭环能在无教师场景下减少错误累积。
+   - [PixelProof：正逆一致视觉题合成](../../updates/2026-12-09/#pixelproof) · 2026-12-09
+   - [OfficeRL：可验证任务合成训练](../../updates/2026-12-09/#officerl) · 2026-12-09
    - [StateForge：状态变化监督合成长程数据](../../updates/2026-12-01/#stateforge) · 2026-12-01
    - [Seed-Evolve-X：多策略演化任务合成](../../updates/2026-12-01/#seed-evolve-x) · 2026-12-01
    - [可执行环境持续学习：执行验证式技能积累](../../updates/2026-12-01/#item-72) · 2026-12-01
@@ -118,6 +121,7 @@ toc = true
    - [GUIDE：下游任务驱动评估](../../updates/2026-12-01/#guide) · 2026-12-01
    - [数据策展究竟提升上限还是加速训练？](../../updates/2026-10-29/#item-73) · 2026-10-29
 8. **真实与基座双锚定**：递归自消费的退化来自模型、采样器与训练规则的耦合，不只训练误差；应保留真实或基座锚点，并联合审计单轮分布映射、覆盖与特征漂移。
+   - [DRAFT：分布感知推荐自改进](../../updates/2026-12-09/#draft) · 2026-12-09
    - [Sampler Drift：解耦采样漂移与学习误差](../../updates/2026-12-02/#sampler-drift) · 2026-12-02
    - [反向自训练：熵几何判定采样补偿](../../updates/2026-12-02/#item-49) · 2026-12-02
    - [ASFT：加权锚定递归自训练](../../updates/2026-12-01/#asft) · 2026-12-01
@@ -179,7 +183,7 @@ toc = true
     - [PhysLoop：以 LLM 物理认知驱动视频生成模型自我改进](../../updates/2026-11-14/#physloop-llm) · 2026-11-14
     - [EDGAR：以合成失败样本高效优化高斯化身](../../updates/2026-11-08/#edgar) · 2026-11-08
     - [PROVE：自博弈视觉-语言验证器的组合理解训练](../../updates/2026-11-06/#prove) · 2026-11-06
-<!-- experience-seen: 2026-12-02/item-49 2026-12-02/sampler-drift 2026-12-02/tableloop 2026-12-03/gc-llm 2026-12-03/item-98 2026-12-03/jev 2026-12-03/mopa 2026-12-03/opse 2026-12-03/parity-replay 2026-12-03/releasesynth 2026-12-03/ssa 2026-12-05/item-109 2026-12-05/item-77 2026-12-08/blip-3d 2026-12-08/case 2026-12-08/echo-distillation 2026-12-08/item-165 2026-12-08/reagent 2026-12-08/robocodeverse 2026-12-08/spirit-v1-8 2026-12-08/style-not-capability 2026-12-09/reembody -->
+<!-- experience-seen: 2026-12-02/item-49 2026-12-02/sampler-drift 2026-12-02/tableloop 2026-12-03/gc-llm 2026-12-03/item-98 2026-12-03/jev 2026-12-03/mopa 2026-12-03/opse 2026-12-03/parity-replay 2026-12-03/releasesynth 2026-12-03/ssa 2026-12-05/item-109 2026-12-05/item-77 2026-12-08/blip-3d 2026-12-08/case 2026-12-08/echo-distillation 2026-12-08/item-165 2026-12-08/reagent 2026-12-08/robocodeverse 2026-12-08/spirit-v1-8 2026-12-08/style-not-capability 2026-12-09/draft 2026-12-09/migar 2026-12-09/officerl 2026-12-09/pixelproof 2026-12-09/reembody -->
 <!-- research-experience:end -->
 
 ## 相关工作

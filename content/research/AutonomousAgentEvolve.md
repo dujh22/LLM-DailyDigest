@@ -79,6 +79,7 @@ toc = true
     - [QBot：云端常驻多智能体协作](../../updates/2026-12-03/#qbot) · 2026-12-03
     - [Calm Agent：间歇注意式交互](../../updates/2026-11-25/#calm-agent) · 2026-11-25
 12. **无重置任务流评测**：持续性与演化应在无重置的依赖任务流或真实纵向轨迹中评测，并分测状态正确性、证据检索、能力形成与干扰；孤立任务会高估可靠性。
+    - [Make No Mistakes：自主公司实战验证](../../updates/2026-12-09/#make-no-mistakes) · 2026-12-09
     - [Vendor Onboarding：长程状态正确性评测](../../updates/2026-12-08/#vendor-onboarding) · 2026-12-08
     - [LifeTrail：真实生活轨迹智能体评测](../../updates/2026-12-08/#lifetrail) · 2026-12-08
     - [ORGWorld：全日组织协作评测](../../updates/2026-12-05/#orgworld) · 2026-12-05
@@ -89,11 +90,12 @@ toc = true
 14. **验证驱动沉淀**：经验写入或策略内化前应经环境与证据验证；失败轨迹可转为局部修复信号，新证据也应能追溯改写既有研究状态。
     - [Sleep-Time Training：睡眠期经验内化](../../updates/2026-12-01/#sleep-time-training) · 2026-12-01
     - [CytoCoScientist：任务内递归自我改进](../../updates/2026-12-01/#cytocoscientist) · 2026-12-01
-15. **主动性交互评测**：应以连续因果流中的目标发现、介入时机和人机协调为单位训练与评测；显式指令或预设答案会掩盖主动性缺陷。
+15. **主动性交互评测**：应以连续因果流中的目标发现、介入时机和人机协调为单位训练与评测，并建模个体接受度及其不确定性；群体偏好或预设答案会掩盖主动性缺陷。
+    - [PIPA：画像推断式主动适配](../../updates/2026-12-09/#pipa) · 2026-12-09
     - [Proact-VL2：开放式主动交互强化学习](../../updates/2026-12-05/#proact-vl2) · 2026-12-05
     - [ρ-bench：角色智能体主动性评测](../../updates/2026-12-05/#bench) · 2026-12-05
     - [DriveStreamBench：用户条件驾驶流告警评测](../../updates/2026-12-02/#drivestreambench) · 2026-12-02
-<!-- experience-seen: 2026-12-01/bots 2026-12-01/cytocoscientist 2026-12-01/mcp 2026-12-01/no-reset 2026-12-01/sleep-time-training 2026-12-02/drivestreambench 2026-12-03/item-79 2026-12-03/memtab 2026-12-03/proactive-compute 2026-12-03/qbot 2026-12-05/bench 2026-12-05/orgworld 2026-12-05/proact-vl2 2026-12-08/deepseek-super-agent 2026-12-08/item-116 2026-12-08/lifetrail 2026-12-08/vendor-onboarding -->
+<!-- experience-seen: 2026-12-02/drivestreambench 2026-12-03/item-79 2026-12-03/memtab 2026-12-03/proactive-compute 2026-12-03/qbot 2026-12-05/bench 2026-12-05/orgworld 2026-12-05/proact-vl2 2026-12-08/deepseek-super-agent 2026-12-08/item-116 2026-12-08/lifetrail 2026-12-08/vendor-onboarding 2026-12-09/make-no-mistakes 2026-12-09/pipa -->
 <!-- research-experience:end -->
 
 ## 相关工作
