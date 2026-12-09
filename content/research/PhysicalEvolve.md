@@ -74,7 +74,9 @@ toc = true
    - [LLM 智能体改进地球系统模型参数化](../../updates/2026-11-06/#llm-4) · 2026-11-06
    - [自递归软硬件脚手架驱动自主光学实验](../../updates/2026-11-06/#item-64) · 2026-11-06
    - [EvoSim：自进化多物理场建模系统](../../updates/2026-11-01/#evosim) · 2026-11-01
-2. **多层递归改进**：将策略、训练程序、记忆、验证器及物理本体分层演化；跨具身先改接口或高层动作模块，复现且预测兼容后再扩大权重更新并分域巩固。
+2. **多层递归改进**：将策略、训练程序、记忆、验证器及物理本体分层演化；跨具身先改接口或高层技能，权重修补只重校已有能力，新技能须改训练程序，验证兼容后再扩大更新。
+   - [Patch, Don't Retrain：无梯度权重修补](../../updates/2026-12-09/#patch-don-t-retrain) · 2026-12-09
+   - [Kinex：自改进机器人脚手架](../../updates/2026-12-09/#kinex) · 2026-12-09
    - [Game2Bot：游戏化具身对齐](../../updates/2026-12-09/#game2bot) · 2026-12-09
    - [EmbRSI-Bench：预算化具身递归自改进](../../updates/2026-12-08/#embrsi-bench) · 2026-12-08
    - [PAT：自举训练本地VLA](../../updates/2026-12-05/#pat-vla) · 2026-12-05
@@ -220,7 +222,9 @@ toc = true
     - [VFlash：闪光基元解码加速精准视觉规划](../../updates/2026-11-08/#vflash) · 2026-11-08
     - [REA：异步脑-小脑控制的路由式具身智能体运行时](../../updates/2026-11-03/#rea) · 2026-11-03
     - [OSWAM：单步动作生成的世界动作模型](../../updates/2026-11-03/#oswam) · 2026-11-03
-12. **经验结构化复用**：把成败轨迹压缩成经证据审查、可检索的记忆或技能，并保留原始观测；环境变化时联动更新经验及依赖关系，用动作读出验执行，长状态分层压缩。
+12. **经验结构化复用**：把成败轨迹编译成经证据审查、可检索的记忆、任务程序或技能，并保留原始观测；环境变化时联动更新经验及依赖，用动作读出验执行，长状态分层压缩。
+    - [Kinex：自改进机器人脚手架](../../updates/2026-12-09/#kinex) · 2026-12-09
+    - [数字孪生验证驱动自进化](../../updates/2026-12-09/#item-108) · 2026-12-09
     - [SteeringRSI：可复用转向技能进化](../../updates/2026-12-08/#steeringrsi) · 2026-12-08
     - [Decompile to Learn：长轨迹技能蒸馏](../../updates/2026-12-08/#decompile-to-learn) · 2026-12-08
     - [USDCraft v2：物理类型化自改进建模](../../updates/2026-12-05/#usdcraft-v2) · 2026-12-05
@@ -272,6 +276,7 @@ toc = true
     - [Jev-AD：基于语言世界模型的安全自动驾驶](../../updates/2026-11-06/#jev-ad) · 2026-11-06
 14. **可执行仿真验真**：评估或生成物理内容时，须以可测物理量为契约，由可执行引擎验证内态、控制与结果的因果闭环及符号可解性；证据不足应拒绝认证。
     - [Seoul Drive Model：可编程真实交通世界](../../updates/2026-12-09/#seoul-drive-model) · 2026-12-09
+    - [数字孪生验证驱动自进化](../../updates/2026-12-09/#item-108) · 2026-12-09
     - [RoboCodeVerse：仿真验证的关节资产代码化](../../updates/2026-12-08/#robocodeverse) · 2026-12-08
     - [AutoSim：程序化回归发现动力学](../../updates/2026-12-08/#autosim) · 2026-12-08
     - [ARC：物理验证式器件设计](../../updates/2026-12-08/#arc) · 2026-12-08
@@ -287,7 +292,7 @@ toc = true
 15. **检索基线先行**：评估VLA学习或自进化前应先做近邻动作复用基线；高分可能来自演示检索，而非形成了可迁移的新策略。
     - [MXI-MemICL：自检索交互记忆](../../updates/2026-11-25/#mxi-memicl) · 2026-11-25
     - [VLA 有多少能力来自 kNN 检索？](../../updates/2026-11-12/#vla-knn) · 2026-11-12
-<!-- experience-seen: 2026-12-02/embodiedexploregym 2026-12-02/eva 2026-12-02/fast-plasticity 2026-12-02/heed 2026-12-02/item-60 2026-12-02/mundo 2026-12-02/rift 2026-12-02/se-jepa 2026-12-02/t4ct 2026-12-03/dominoplanner 2026-12-03/gigaevo-robotics 2026-12-03/leanwam 2026-12-03/mixture-of-policies 2026-12-03/roboescape 2026-12-03/sge 2026-12-03/vla 2026-12-04/embodievo 2026-12-04/embodiverse 2026-12-04/lightnav-0-5 2026-12-04/motubrain-2-0 2026-12-04/neso 2026-12-04/seed-scaling 2026-12-04/wamderer 2026-12-05/agentic-geometric-perception 2026-12-05/arise 2026-12-05/arise-gs 2026-12-05/evipilot 2026-12-05/handoffselect 2026-12-05/l2d 2026-12-05/navbrain-vln 2026-12-05/pass-critic 2026-12-05/passive-vlms 2026-12-05/pat-vla 2026-12-05/physical-coding 2026-12-05/physvideo 2026-12-05/ponix 2026-12-05/puzzlemixescape 2026-12-05/rekap 2026-12-05/rrl-ac 2026-12-05/swm2 2026-12-05/usdcraft-v2 2026-12-08/aisle 2026-12-08/aopsi 2026-12-08/arc 2026-12-08/autosim 2026-12-08/decompile-to-learn 2026-12-08/embrsi-bench 2026-12-08/llm-mw 2026-12-08/mxi-physicl 2026-12-08/prism 2026-12-08/robocodeverse 2026-12-08/spirit-v1-8 2026-12-08/steeringrsi 2026-12-08/teamflowrl 2026-12-08/twine 2026-12-08/vlx-decide 2026-12-08/what-if-weights 2026-12-08/wsp-weather 2026-12-09/game2bot 2026-12-09/glancedrive 2026-12-09/regic 2026-12-09/robocommons 2026-12-09/seoul-drive-model 2026-12-09/weld -->
+<!-- experience-seen: 2026-12-02/embodiedexploregym 2026-12-02/eva 2026-12-02/fast-plasticity 2026-12-02/heed 2026-12-02/item-60 2026-12-02/mundo 2026-12-02/rift 2026-12-02/se-jepa 2026-12-02/t4ct 2026-12-03/dominoplanner 2026-12-03/gigaevo-robotics 2026-12-03/leanwam 2026-12-03/mixture-of-policies 2026-12-03/roboescape 2026-12-03/sge 2026-12-03/vla 2026-12-04/embodievo 2026-12-04/embodiverse 2026-12-04/lightnav-0-5 2026-12-04/motubrain-2-0 2026-12-04/neso 2026-12-04/seed-scaling 2026-12-04/wamderer 2026-12-05/agentic-geometric-perception 2026-12-05/arise 2026-12-05/arise-gs 2026-12-05/evipilot 2026-12-05/handoffselect 2026-12-05/l2d 2026-12-05/navbrain-vln 2026-12-05/pass-critic 2026-12-05/passive-vlms 2026-12-05/pat-vla 2026-12-05/physical-coding 2026-12-05/physvideo 2026-12-05/ponix 2026-12-05/puzzlemixescape 2026-12-05/rekap 2026-12-05/rrl-ac 2026-12-05/swm2 2026-12-05/usdcraft-v2 2026-12-08/aisle 2026-12-08/aopsi 2026-12-08/arc 2026-12-08/autosim 2026-12-08/decompile-to-learn 2026-12-08/embrsi-bench 2026-12-08/llm-mw 2026-12-08/mxi-physicl 2026-12-08/prism 2026-12-08/robocodeverse 2026-12-08/spirit-v1-8 2026-12-08/steeringrsi 2026-12-08/teamflowrl 2026-12-08/twine 2026-12-08/vlx-decide 2026-12-08/what-if-weights 2026-12-08/wsp-weather 2026-12-09/game2bot 2026-12-09/glancedrive 2026-12-09/item-108 2026-12-09/kinex 2026-12-09/patch-don-t-retrain 2026-12-09/regic 2026-12-09/robocommons 2026-12-09/seoul-drive-model 2026-12-09/weld -->
 <!-- research-experience:end -->
 
 ## 相关工作

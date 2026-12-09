@@ -110,6 +110,7 @@ toc = true
 5. **分层检索验证**：百万级上下文先以语义块、树或按表征差异自适应拆并的分页索引筛选，再按误差界补漏；少量远距键常已承载主要增益。离散寻址须约束键宽与地址表。
    - [SCALE：分数自适应稀疏索引](../../updates/2026-12-09/#scale) · 2026-12-09
    - [少量远距键解释上下文增益](../../updates/2026-12-09/#item-27) · 2026-12-09
+   - [少数关键记忆解释远程增益](../../updates/2026-12-09/#item-123) · 2026-12-09
    - [Direct Access Attention：整数寻址式注意力](../../updates/2026-12-02/#direct-access-attention) · 2026-12-02
    - [TesseraKV：协同检索式KV分页](../../updates/2026-12-01/#tesserakv-kv) · 2026-12-01
    - [IndexServe：索引器服务化解耦](../../updates/2026-12-01/#indexserve) · 2026-12-01
@@ -122,7 +123,8 @@ toc = true
    - [粗粒度语义块实现免训练稀疏注意力加速](../../updates/2026-11-06/#item-69) · 2026-11-06
    - [递归稀疏注意力：以对数成本外推至百万词元](../../updates/2026-11-06/#item-22) · 2026-11-06
    - [CISA：用分块索引稀疏注意力改造稠密注意力模型](../../updates/2026-11-06/#cisa) · 2026-11-06
-6. **自适应压缩决策**：按K/V联合读出、风险与条件增益决定保留、刷新或压缩，未知查询用代理或注意力前瞻。低冗余证据须连续保留，几何任务还须保留完整稳定锚帧；反馈优化计入算力与行为漂移。
+6. **自适应压缩决策**：按联合读出、风险与条件增益决定保留、刷新或压缩，未知查询用代理前瞻；校准跨度须匹配目标记忆长度。低冗余证据连续保留，几何任务保留稳定锚帧，优化计入算力与漂移。
+   - [Corrected Fisher：记忆长度感知状态剪枝](../../updates/2026-12-09/#corrected-fisher) · 2026-12-09
    - [RefMem：可刷新自适应KV记忆](../../updates/2026-12-08/#refmem-kv) · 2026-12-08
    - [QUILL：查询诱导读出缓存淘汰](../../updates/2026-12-08/#quill) · 2026-12-08
    - [OVGGT++：帧锚协同缓存保留](../../updates/2026-12-08/#ovggt) · 2026-12-08
@@ -222,7 +224,8 @@ toc = true
     - [Toaster：目标传播式非线性记忆](../../updates/2026-11-19/#toaster) · 2026-11-19
     - [KRA：协方差引导选择性遗忘](../../updates/2026-11-19/#kra) · 2026-11-19
     - [Falcon快速权重注意力实现持续学习](../../updates/2026-11-02/#falcon) · 2026-11-02
-15. **递归深度共享缓存**：增加测试时计算深度时，可让同词元以共享潜变量或同组KV跨层、跨轮复用；训练应匹配共享拓扑并随机深度，验证调度贴合缓存轮转以免跨循环搬运。
+15. **递归深度共享缓存**：深度递归可跨层、跨轮共享潜变量或同组KV，但冻结原始KV会限制多步状态通信。训练匹配共享拓扑并随机深度，调度贴合轮转；按任务权衡预上下文化与逐轮刷新。
+    - [LT/FLT：跨循环更新揭示冻结KV瓶颈](../../updates/2026-12-09/#lt-flt-kv) · 2026-12-09
     - [GALA：跨循环共享式KV压缩](../../updates/2026-12-08/#gala-kv) · 2026-12-08
     - [DLA：跨循环KV分解压缩](../../updates/2026-12-03/#dla-kv) · 2026-12-03
     - [TALA：共享词元潜变量压缩KV缓存](../../updates/2026-12-01/#tala-kv) · 2026-12-01
@@ -230,7 +233,7 @@ toc = true
     - [LoopCache：置信更新与循环KV缓存](../../updates/2026-11-19/#loopcache-kv) · 2026-11-19
     - [KV Replay：跨迭代缓存复用](../../updates/2026-11-17/#kv-replay) · 2026-11-17
     - [Looped CED：零轮次 KV 增长的递归深度架构](../../updates/2026-11-12/#looped-ced-kv) · 2026-11-12
-<!-- experience-seen: 2026-12-02/direct-access-attention 2026-12-02/met 2026-12-02/sparse-transformer 2026-12-03/alignkv 2026-12-03/anchor 2026-12-03/car-kv-kv 2026-12-03/cudnn-linear-attention 2026-12-03/dla-kv 2026-12-03/gated-deltanet 2026-12-03/generic-not-wrong 2026-12-03/item-54 2026-12-03/item-65 2026-12-03/item-68 2026-12-03/local-affine-quantization-kv 2026-12-03/nca-kv 2026-12-03/pheromonelm 2026-12-03/prism 2026-12-03/sealkv 2026-12-04/policy-forcing-kv 2026-12-05/ark 2026-12-05/autocache 2026-12-05/minimax-m4 2026-12-05/murl 2026-12-05/pickpack 2026-12-05/unwrite 2026-12-08/calkv 2026-12-08/crossreplay 2026-12-08/edgerock-4b 2026-12-08/effimem 2026-12-08/gala-kv 2026-12-08/memento 2026-12-08/mflashkv-ssd-kv 2026-12-08/msa2 2026-12-08/ovggt 2026-12-08/quill 2026-12-08/refmem-kv 2026-12-08/statetier 2026-12-09/exact-diff 2026-12-09/flashmem-kv 2026-12-09/item-27 2026-12-09/rider 2026-12-09/scale 2026-12-09/sda -->
+<!-- experience-seen: 2026-12-02/direct-access-attention 2026-12-02/met 2026-12-02/sparse-transformer 2026-12-03/alignkv 2026-12-03/anchor 2026-12-03/car-kv-kv 2026-12-03/cudnn-linear-attention 2026-12-03/dla-kv 2026-12-03/gated-deltanet 2026-12-03/generic-not-wrong 2026-12-03/item-54 2026-12-03/item-65 2026-12-03/item-68 2026-12-03/local-affine-quantization-kv 2026-12-03/nca-kv 2026-12-03/pheromonelm 2026-12-03/prism 2026-12-03/sealkv 2026-12-04/policy-forcing-kv 2026-12-05/ark 2026-12-05/autocache 2026-12-05/minimax-m4 2026-12-05/murl 2026-12-05/pickpack 2026-12-05/unwrite 2026-12-08/calkv 2026-12-08/crossreplay 2026-12-08/edgerock-4b 2026-12-08/effimem 2026-12-08/gala-kv 2026-12-08/memento 2026-12-08/mflashkv-ssd-kv 2026-12-08/msa2 2026-12-08/ovggt 2026-12-08/quill 2026-12-08/refmem-kv 2026-12-08/statetier 2026-12-09/corrected-fisher 2026-12-09/exact-diff 2026-12-09/flashmem-kv 2026-12-09/item-123 2026-12-09/item-27 2026-12-09/lt-flt-kv 2026-12-09/rider 2026-12-09/scale 2026-12-09/sda -->
 <!-- research-experience:end -->
 
 ## 相关工作

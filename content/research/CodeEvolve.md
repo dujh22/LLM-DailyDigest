@@ -67,6 +67,7 @@ toc = true
    - [AI 智能体自主优化原子模拟数值算法](../../updates/2026-11-12/#item-94) · 2026-11-12
    - [ServerBench：编码智能体设计专用 LLM 服务系统的评测基准](../../updates/2026-11-06/#serverbench-llm) · 2026-11-06
 2. **证据边界校准**：代码评判不能只看单一参考、模型分、可执行性、测试或留出集；应联合规格、中间状态、产品质量与跨窗口复验，并独立排查误过、泄漏、越权、安全违规和捷径。
+   - [编程智能体自诊断验证：区分性执行验证补丁](../../updates/2026-12-09/#item-119) · 2026-12-09
    - [LoopLab：执行反馈驱动代码自适应](../../updates/2026-12-08/#looplab) · 2026-12-08
    - [Lab-Games：机制真值实验发现评测](../../updates/2026-12-08/#lab-games) · 2026-12-08
    - [生成式CUDA内核安全审计](../../updates/2026-12-08/#cuda) · 2026-12-08
@@ -269,7 +270,7 @@ toc = true
     - [Short Branching：短分支诊断早期可解性](../../updates/2026-12-08/#short-branching) · 2026-12-08
     - [Evidence Interpretation：检查证据边界判定](../../updates/2026-11-19/#evidence-interpretation) · 2026-11-19
     - [终止滞后：编程智能体早已解题却迟迟不停](../../updates/2026-11-13/#item-32) · 2026-11-13
-<!-- experience-seen: 2026-12-02/gameswe 2026-12-02/opal 2026-12-03/beyond-equivalence 2026-12-03/fft 2026-12-03/gigaevo-robotics 2026-12-03/mergeready-bench 2026-12-03/releasesynth 2026-12-03/review-by-exception 2026-12-03/self-validating-heuristics 2026-12-03/videorsi 2026-12-03/when-does-feedback-help 2026-12-04/agenticevolve 2026-12-04/programgen 2026-12-04/reproboundary 2026-12-05/agent-memory-scaling-laws 2026-12-05/agentic-geometric-perception 2026-12-05/ascendinfrabench 2026-12-05/generative-cryptography 2026-12-05/item-99 2026-12-05/self-applying-improvers 2026-12-05/sfpg 2026-12-05/stagegate-rsi 2026-12-05/tmin 2026-12-05/veripower 2026-12-08/3agamefactory-vfx 2026-12-08/adage 2026-12-08/ascendllm 2026-12-08/beyond-brute-force-automl 2026-12-08/cuda 2026-12-08/decompile-to-learn 2026-12-08/evorepair 2026-12-08/evosva 2026-12-08/item-107 2026-12-08/item-24 2026-12-08/lab-games 2026-12-08/looplab 2026-12-08/oisa 2026-12-08/popevo 2026-12-08/riemann-proof-atlas 2026-12-08/s-code 2026-12-08/short-branching 2026-12-08/sks 2026-12-09/ai-math-ai 2026-12-09/bayesianagent 2026-12-09/cf-ahd 2026-12-09/search-pathology-diagnosis -->
+<!-- experience-seen: 2026-12-02/gameswe 2026-12-02/opal 2026-12-03/beyond-equivalence 2026-12-03/fft 2026-12-03/gigaevo-robotics 2026-12-03/mergeready-bench 2026-12-03/releasesynth 2026-12-03/review-by-exception 2026-12-03/self-validating-heuristics 2026-12-03/videorsi 2026-12-03/when-does-feedback-help 2026-12-04/agenticevolve 2026-12-04/programgen 2026-12-04/reproboundary 2026-12-05/agent-memory-scaling-laws 2026-12-05/agentic-geometric-perception 2026-12-05/ascendinfrabench 2026-12-05/generative-cryptography 2026-12-05/item-99 2026-12-05/self-applying-improvers 2026-12-05/sfpg 2026-12-05/stagegate-rsi 2026-12-05/tmin 2026-12-05/veripower 2026-12-08/3agamefactory-vfx 2026-12-08/adage 2026-12-08/ascendllm 2026-12-08/beyond-brute-force-automl 2026-12-08/cuda 2026-12-08/decompile-to-learn 2026-12-08/evorepair 2026-12-08/evosva 2026-12-08/item-107 2026-12-08/item-24 2026-12-08/lab-games 2026-12-08/looplab 2026-12-08/oisa 2026-12-08/popevo 2026-12-08/riemann-proof-atlas 2026-12-08/s-code 2026-12-08/short-branching 2026-12-08/sks 2026-12-09/ai-math-ai 2026-12-09/bayesianagent 2026-12-09/cf-ahd 2026-12-09/item-119 2026-12-09/patch-don-t-retrain 2026-12-09/search-pathology-diagnosis -->
 <!-- research-experience:end -->
 
 ## 相关工作

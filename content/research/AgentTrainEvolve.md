@@ -45,6 +45,7 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **可验证环境闭环**：扩展任务前，先保证环境可执行、状态权限与版本可追溯重建，并以反事实探针、执行证据和提交后状态验证判分；发现捷径应修复奖励或加反作弊，并设运行时安全边界。
    - [OfficeRL：可验证任务合成训练](../../updates/2026-12-09/#officerl) · 2026-12-09
+   - [数字孪生验证驱动自进化](../../updates/2026-12-09/#item-108) · 2026-12-09
    - [Nacra：确定性智能体评测控制面](../../updates/2026-12-08/#nacra) · 2026-12-08
    - [TMin：自适应任务池高效后训练](../../updates/2026-12-05/#tmin) · 2026-12-05
    - [Harbor：门禁探针式环境合成](../../updates/2026-12-05/#harbor) · 2026-12-05
@@ -229,7 +230,9 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
    - [Maco-RL：配额调度与三缓冲采样](../../updates/2026-11-26/#maco-rl) · 2026-11-26
    - [多轮强化学习究竟提升了 LLM 智能体的什么能力？](../../updates/2026-11-05/#llm-3) · 2026-11-05
    - [GUI 智能体的高效自适应训练：学习位置与 rollout 范围联合优化](../../updates/2026-10-30/#gui-rollout) · 2026-10-30
-10. **在策略经验蒸馏**：蒸馏应在学生实际访问的状态上，以执行证据和下游进展校准监督；前缀回放须校正历史可达性与当前生成的一致性，且只用部署可见信息，无需复制隐藏思维链。
+10. **在策略经验蒸馏**：蒸馏应在学生实际访问的状态上，以执行证据和下游进展校准监督；外推目标须限制探索熵过快收缩，前缀回放须校正可达性与生成一致性。只用部署可见信息，不复制隐藏思维链。
+    - [ECOS：探索校准式在策略自蒸馏](../../updates/2026-12-09/#ecos) · 2026-12-09
+    - [ADM：前瞻偏好动作决策](../../updates/2026-12-09/#adm) · 2026-12-09
     - [ReActOPSD：重思标记恢复动作蒸馏](../../updates/2026-12-08/#reactopsd) · 2026-12-08
     - [OPHD：离策略回溯蒸馏](../../updates/2026-12-08/#ophd) · 2026-12-08
     - [AdaOPD：自适应前缀回放蒸馏](../../updates/2026-12-03/#adaopd) · 2026-12-03
@@ -328,7 +331,7 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
     - [NorthCUA：以规模化经验加速计算机操作智能体](../../updates/2026-11-04/#northcua) · 2026-11-04
     - [CUA-Master：开放世界双循环递归改进计算机使用智能体](../../updates/2026-11-04/#cua-master) · 2026-11-04
     - [百度搜索通过在线反馈闭环实现递归自我进化](../../updates/2026-11-01/#item-1) · 2026-11-01
-<!-- experience-seen: 2026-12-02/alpha-kitten 2026-12-02/item-64 2026-12-02/slai-t-rex-v2 2026-12-02/tap 2026-12-03/adaopd 2026-12-03/cogarch 2026-12-03/dr-tulu-2 2026-12-03/item-107 2026-12-03/kuafu-credit 2026-12-03/molmoweb-2 2026-12-03/reagent 2026-12-03/releasesynth 2026-12-03/videorsi 2026-12-03/webrelay 2026-12-04/crisp 2026-12-04/neso 2026-12-04/programgen 2026-12-05/agentevolver 2026-12-05/autocon 2026-12-05/autoembed 2026-12-05/enterprisesim 2026-12-05/evipilot 2026-12-05/gpl 2026-12-05/harbor 2026-12-05/navbrain-vln 2026-12-05/pat-vla 2026-12-05/rlvr 2026-12-05/seqsc 2026-12-05/space 2026-12-05/tmin 2026-12-05/veilgrpo 2026-12-08/arg 2026-12-08/ascendllm 2026-12-08/b-skill 2026-12-08/biomedeureka 2026-12-08/case 2026-12-08/como 2026-12-08/cotap 2026-12-08/feynman-0-flash 2026-12-08/item-90 2026-12-08/lhca 2026-12-08/nacra 2026-12-08/ophd 2026-12-08/pac 2026-12-08/pare 2026-12-08/reactopsd 2026-12-08/rte 2026-12-08/skill-adherence 2026-12-08/teamflowrl 2026-12-08/videopkg 2026-12-08/vlx-decide 2026-12-09/anytool-agent-api 2026-12-09/ehp-bench 2026-12-09/harness-adapters-agent 2026-12-09/lore 2026-12-09/officerl 2026-12-09/rlvr 2026-12-09/solly 2026-12-09/spm -->
+<!-- experience-seen: 2026-12-02/alpha-kitten 2026-12-02/item-64 2026-12-02/slai-t-rex-v2 2026-12-02/tap 2026-12-03/adaopd 2026-12-03/cogarch 2026-12-03/dr-tulu-2 2026-12-03/item-107 2026-12-03/kuafu-credit 2026-12-03/molmoweb-2 2026-12-03/reagent 2026-12-03/releasesynth 2026-12-03/videorsi 2026-12-03/webrelay 2026-12-04/crisp 2026-12-04/neso 2026-12-04/programgen 2026-12-05/agentevolver 2026-12-05/autocon 2026-12-05/autoembed 2026-12-05/enterprisesim 2026-12-05/evipilot 2026-12-05/gpl 2026-12-05/harbor 2026-12-05/navbrain-vln 2026-12-05/pat-vla 2026-12-05/rlvr 2026-12-05/seqsc 2026-12-05/space 2026-12-05/tmin 2026-12-05/veilgrpo 2026-12-08/arg 2026-12-08/ascendllm 2026-12-08/b-skill 2026-12-08/biomedeureka 2026-12-08/case 2026-12-08/como 2026-12-08/cotap 2026-12-08/feynman-0-flash 2026-12-08/item-90 2026-12-08/lhca 2026-12-08/nacra 2026-12-08/ophd 2026-12-08/pac 2026-12-08/pare 2026-12-08/reactopsd 2026-12-08/rte 2026-12-08/skill-adherence 2026-12-08/teamflowrl 2026-12-08/videopkg 2026-12-08/vlx-decide 2026-12-09/adm 2026-12-09/anytool-agent-api 2026-12-09/ecos 2026-12-09/ehp-bench 2026-12-09/harness-adapters-agent 2026-12-09/item-108 2026-12-09/lore 2026-12-09/officerl 2026-12-09/rlvr 2026-12-09/solly 2026-12-09/spm -->
 <!-- research-experience:end -->
 
 ## 相关工作

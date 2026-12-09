@@ -234,7 +234,8 @@ toc = true
     - [MLLM 检索头的跨模态机制与优化](../../updates/2026-10-31/#mllm) · 2026-10-31
     - [面壁智能开源 MiniCPM-OCR 高效可信文档解析模型](../../updates/2026-10-30/#minicpm-ocr) · 2026-10-30
     - [文心 Unlimited OCR 2 开源：KV 缓存降低 96%](../../updates/2026-10-29/#unlimited-ocr-2-kv-96) · 2026-10-29
-12. **小模型靠任务化补偿**：边界明确的任务上，专用数据、非生成式评分、置信校准与弃权可让小模型接近大模型并降本；选项任务还须保证格式鲁棒性及克隆不变性。
+12. **小模型靠任务化补偿**：边界明确的任务上，专用数据、非生成式评分、置信校准与弃权可让小模型接近大模型；少类别任务可只编辑输出词表行。选项任务仍须检查格式、克隆不变性与跨数据稳定性。
+    - [RV-WSP：仅编辑类别词表行](../../updates/2026-12-09/#rv-wsp) · 2026-12-09
     - [Nullspan：零生成单遍结构提取](../../updates/2026-12-09/#nullspan) · 2026-12-09
     - [Manina-4B-HD-1.0：单次前向移动界面定位](../../updates/2026-12-05/#manina-4b-hd-1-0) · 2026-12-05
     - [Osler：开放医疗决策模型](../../updates/2026-12-01/#osler) · 2026-12-01
@@ -298,7 +299,8 @@ toc = true
     - [Zuse：面向欧洲语言的决策模型](../../updates/2026-11-05/#zuse) · 2026-11-05
     - [ReLift：将稠密三维跟踪转化为轨迹修复](../../updates/2026-11-03/#relift) · 2026-11-03
     - [FrameForge：借助视频基础模型先验统一图像生成](../../updates/2026-11-03/#frameforge) · 2026-11-03
-15. **推理预算应可调**：循环模型应把递归作为训练偏置，按输入调节深度并复用缓存；评估时须控制网络形状、优化器与计算，区分后训练内化与测试时扩展。
+15. **推理预算应可调**：循环模型应把递归作为训练偏置，按输入调节深度；缓存复用须允许跨轮更新上下文，冻结原始KV会限制多步推理。评估须控制网络形状、优化器与计算，区分内化与测试时扩展。
+    - [LT/FLT：跨循环更新揭示冻结KV瓶颈](../../updates/2026-12-09/#lt-flt-kv) · 2026-12-09
     - [Latent Depth Recursion：递归感知后训练](../../updates/2026-12-08/#latent-depth-recursion) · 2026-12-08
     - [Recurloop Transformer：深度词元双循环](../../updates/2026-12-05/#recurloop-transformer) · 2026-12-05
     - [DLA：跨循环KV分解压缩](../../updates/2026-12-03/#dla-kv) · 2026-12-03
@@ -322,7 +324,7 @@ toc = true
     - [商汤开源循环架构模型 SenseNova Loop-9B-Preview](../../updates/2026-11-03/#sensenova-loop-9b-preview) · 2026-11-03
     - [LARC：统一多模态模型的连续空间潜在推理](../../updates/2026-11-03/#larc) · 2026-11-03
     - [Mistral发布万亿参数开放权重模型Large 4](../../updates/2026-10-31/#mistral-large-4) · 2026-10-31
-<!-- experience-seen: 2026-12-02/direct-access-attention 2026-12-02/infix-v1 2026-12-02/looptitan 2026-12-02/met 2026-12-02/mundo 2026-12-02/sampler-drift 2026-12-02/semantic-forcing 2026-12-02/slai-t-rex-v2 2026-12-02/spanner 2026-12-02/sparse-transformer 2026-12-02/step-5-token 2026-12-02/tractus 2026-12-02/universal-scaling-law 2026-12-03/apt 2026-12-03/cudnn-linear-attention 2026-12-03/dla-kv 2026-12-03/ergo 2026-12-03/glm-5-4 2026-12-03/gmoe 2026-12-03/item-54 2026-12-03/leanwam 2026-12-03/lfm3 2026-12-03/life-vlr 2026-12-03/pheromonelm 2026-12-03/sage-interaction 2026-12-04/beers-vlm 2026-12-04/diffusionpond 2026-12-04/driveblox 2026-12-04/fwdit-dit 2026-12-04/lightnav-0-5 2026-12-04/minimax-m4 2026-12-04/motubrain-2-0 2026-12-04/seed-scaling 2026-12-04/wegen2 2026-12-05/anyflow-2-0 2026-12-05/ark 2026-12-05/flung 2026-12-05/hy4 2026-12-05/hybrid-recast 2026-12-05/manina-4b-hd-1-0 2026-12-05/minimax-m4 2026-12-05/pickpack 2026-12-05/proact-vl2 2026-12-05/recurloop-transformer 2026-12-05/swm2 2026-12-08/blip-3d 2026-12-08/easyswitch 2026-12-08/edgerock-4b 2026-12-08/latent-depth-recursion 2026-12-08/minimax-m4 2026-12-08/msa2 2026-12-08/pok-world 2026-12-08/spirit-v1-8 2026-12-08/vlx-decide 2026-12-08/zoooo-wm 2026-12-09/causilo-1-5 2026-12-09/manyup 2026-12-09/nullspan 2026-12-09/relpo 2026-12-09/scale 2026-12-09/sda 2026-12-09/unified-continuous-diffusion 2026-12-09/unigaussiangpt 2026-12-09/vidu-s3 -->
+<!-- experience-seen: 2026-12-02/direct-access-attention 2026-12-02/infix-v1 2026-12-02/looptitan 2026-12-02/met 2026-12-02/mundo 2026-12-02/sampler-drift 2026-12-02/semantic-forcing 2026-12-02/slai-t-rex-v2 2026-12-02/spanner 2026-12-02/sparse-transformer 2026-12-02/step-5-token 2026-12-02/tractus 2026-12-02/universal-scaling-law 2026-12-03/apt 2026-12-03/cudnn-linear-attention 2026-12-03/dla-kv 2026-12-03/ergo 2026-12-03/glm-5-4 2026-12-03/gmoe 2026-12-03/item-54 2026-12-03/leanwam 2026-12-03/lfm3 2026-12-03/life-vlr 2026-12-03/pheromonelm 2026-12-03/sage-interaction 2026-12-04/beers-vlm 2026-12-04/diffusionpond 2026-12-04/driveblox 2026-12-04/fwdit-dit 2026-12-04/lightnav-0-5 2026-12-04/minimax-m4 2026-12-04/motubrain-2-0 2026-12-04/seed-scaling 2026-12-04/wegen2 2026-12-05/anyflow-2-0 2026-12-05/ark 2026-12-05/flung 2026-12-05/hy4 2026-12-05/hybrid-recast 2026-12-05/manina-4b-hd-1-0 2026-12-05/minimax-m4 2026-12-05/pickpack 2026-12-05/proact-vl2 2026-12-05/recurloop-transformer 2026-12-05/swm2 2026-12-08/blip-3d 2026-12-08/easyswitch 2026-12-08/edgerock-4b 2026-12-08/latent-depth-recursion 2026-12-08/minimax-m4 2026-12-08/msa2 2026-12-08/pok-world 2026-12-08/spirit-v1-8 2026-12-08/vlx-decide 2026-12-08/zoooo-wm 2026-12-09/causilo-1-5 2026-12-09/lt-flt-kv 2026-12-09/manyup 2026-12-09/nullspan 2026-12-09/relpo 2026-12-09/rv-wsp 2026-12-09/scale 2026-12-09/sda 2026-12-09/unified-continuous-diffusion 2026-12-09/unigaussiangpt 2026-12-09/vidu-s3 -->
 <!-- research-experience:end -->
 
 ## 相关工作

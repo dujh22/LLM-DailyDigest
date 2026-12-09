@@ -129,6 +129,7 @@ toc = true
     - [个性化评测中的错误用户对照混淆](../../updates/2026-11-12/#item-187) · 2026-11-12
     - [ProcessPrefBench：个体过程偏好的跨任务迁移评测](../../updates/2026-11-05/#processprefbench) · 2026-11-05
 11. **轻量适配优先**：单用户数据少时，先用共享模型推断偏好并动态注入提示、记忆或技能；联邦知识须验证与本地模型、私有上下文和执行环境兼容；改参须胜过简单基线并用稀疏分散更新减遗忘。
+    - [OCAP：梯度协作式适配器个性化](../../updates/2026-12-09/#ocap) · 2026-12-09
     - [联邦LLM个性化：参数与非参数协同适配](../../updates/2026-12-04/#llm) · 2026-12-04
     - [Jev Digital Twin：选择驱动的心智理论](../../updates/2026-12-04/#jev-digital-twin) · 2026-12-04
     - [LiT：随机权重坐标训练](../../updates/2026-12-02/#lit) · 2026-12-02
@@ -153,7 +154,7 @@ toc = true
 15. **托管导向指标**：Personal Agent应以事务托管量、完成率、长期托管留存和人工接管率衡量进化收益，而非使用时长或活跃度。
     - [Personal Agent：权限与安全拖慢商业化](../../updates/2026-12-05/#personal-agent) · 2026-12-05
     - [Personal Agent 的北极星指标：从活跃度转向事务托管](../../updates/2026-11-13/#personal-agent) · 2026-11-13
-<!-- experience-seen: 2026-12-02/lit 2026-12-03/d-acr 2026-12-03/kuafu-credit 2026-12-03/opinion-target-memory 2026-12-04/jev-digital-twin 2026-12-04/llm 2026-12-04/schema-mem 2026-12-05/emma 2026-12-05/gapmem 2026-12-05/item-100 2026-12-05/personal-agent 2026-12-08/agentcr 2026-12-08/doubtmem 2026-12-08/item-30 2026-12-08/item-63 2026-12-08/lifetrail 2026-12-08/remmi 2026-12-09/dualmem 2026-12-09/pipa -->
+<!-- experience-seen: 2026-12-02/lit 2026-12-03/d-acr 2026-12-03/kuafu-credit 2026-12-03/opinion-target-memory 2026-12-04/jev-digital-twin 2026-12-04/llm 2026-12-04/schema-mem 2026-12-05/emma 2026-12-05/gapmem 2026-12-05/item-100 2026-12-05/personal-agent 2026-12-08/agentcr 2026-12-08/doubtmem 2026-12-08/item-30 2026-12-08/item-63 2026-12-08/lifetrail 2026-12-08/remmi 2026-12-09/dualmem 2026-12-09/ocap 2026-12-09/pipa -->
 <!-- research-experience:end -->
 
 ## 相关工作

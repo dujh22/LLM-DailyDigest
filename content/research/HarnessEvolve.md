@@ -213,6 +213,7 @@ toc = true
    - [HarnessEvolve：基于参考轨迹的可靠智能体自我进化](../../updates/2026-11-02/#harnessevolve) · 2026-11-02
    - [Harness 自进化研究进展与趋势盘点](../../updates/2026-10-30/#harness) · 2026-10-30
 6. **外置模块演化**：优先冻结模型并外置提示、工具、记忆、观察策略和控制流，单元须模块化可回滚；若模型不能可靠调用并利用工具，先补齐工具能力，再启用执行反馈或脚手架级联。
+   - [Kinex：自改进机器人脚手架](../../updates/2026-12-09/#kinex) · 2026-12-09
    - [HarnessNet：统一神经反馈控制](../../updates/2026-12-09/#harnessnet) · 2026-12-09
    - [VideoPkg：代码即行动视频工具包](../../updates/2026-12-08/#videopkg) · 2026-12-08
    - [执行验证式量子代码移植](../../updates/2026-12-05/#item-99) · 2026-12-05
@@ -300,6 +301,7 @@ toc = true
    - [OpenAI：智能体安全评测与生产行为存在显著差距](../../updates/2026-11-04/#openai) · 2026-11-04
    - [RuHarness：评判准则与智能体脚手架协同演化](../../updates/2026-10-29/#ruharness) · 2026-10-29
 9. **环境修复闭环**：长程训练及现实实验应把环境缺陷和测量反馈纳入闭环，用质量控制、确定性验证或回放将终局结果归因到具体回合。
+   - [数字孪生验证驱动自进化](../../updates/2026-12-09/#item-108) · 2026-12-09
    - [Social Harness：交互监督式脚手架演化](../../updates/2026-12-08/#social-harness) · 2026-12-08
    - [Online Environment Repair：在线修复验证环境](../../updates/2026-11-25/#online-environment-repair) · 2026-11-25
    - [EmbedGym：虚拟硬件闭环调试](../../updates/2026-11-18/#embedgym) · 2026-11-18
@@ -309,6 +311,7 @@ toc = true
    - [CivHarness：以回放反馈训练长程 Freeciv 智能体](../../updates/2026-11-02/#civharness-freeciv) · 2026-11-02
    - [WorkRover：递归环境演化扩展长程协同智能体训练](../../updates/2026-10-30/#workrover) · 2026-10-30
 10. **分层预算与剪枝**：效率优化须按完整执行图核算信息复用、前置条件与反馈分支，避免局部省算反增总成本；按需检索工具，搜索先广筛再确认，按状态分配深度且剪枝须验等价。步限耗尽按遗留可用成果计分。
+    - [puq code：决策模型驱动成本优化](../../updates/2026-12-09/#puq-code) · 2026-12-09
     - [HarnessTax：编程框架成本税评测](../../updates/2026-12-09/#harnesstax) · 2026-12-09
     - [harness-audit：过时脚手架自动审计](../../updates/2026-12-09/#harness-audit) · 2026-12-09
     - [Short Branching：短分支诊断早期可解性](../../updates/2026-12-08/#short-branching) · 2026-12-08
@@ -414,7 +417,7 @@ toc = true
     - [智能体恢复审计：公开报告证据评估](../../updates/2026-11-24/#item-60) · 2026-11-24
     - [AgentFaultBench：状态验证式故障恢复评测](../../updates/2026-11-17/#agentfaultbench) · 2026-11-17
     - [ReTrace：以目标导向动作重放评测计算机操作智能体恢复能力](../../updates/2026-11-04/#retrace) · 2026-11-04
-<!-- experience-seen: 2026-12-02/data-isolated-agent-harness 2026-12-02/gameswe 2026-12-02/gateaudit 2026-12-02/livecraft 2026-12-02/livecue 2026-12-02/openshell 2026-12-02/phonebench 2026-12-02/screen2bench 2026-12-02/swe-gpu-bench-gpu 2026-12-02/tool-ablation 2026-12-03/cuanything 2026-12-03/evidencetree 2026-12-03/freehand 2026-12-03/item-112 2026-12-03/item-47 2026-12-03/item-61 2026-12-03/jams 2026-12-03/mergeready-bench 2026-12-03/parsec 2026-12-03/sage-med-harness 2026-12-03/swarm 2026-12-03/terminal-bench-swe-bench 2026-12-03/videocoevo 2026-12-03/videorsi 2026-12-03/witness 2026-12-04/guard 2026-12-04/harnessminusminus 2026-12-04/race 2026-12-04/remas 2026-12-04/sim 2026-12-04/spatialdarwin 2026-12-05/agent-amendments 2026-12-05/agos 2026-12-05/cancellation-is-not-reclamation 2026-12-05/careharness 2026-12-05/claude-code-bm25 2026-12-05/doctorgym 2026-12-05/enterprisesim 2026-12-05/harnesstax 2026-12-05/item-40 2026-12-05/item-59 2026-12-05/item-78 2026-12-05/item-99 2026-12-05/medswe-bench 2026-12-05/perdura 2026-12-05/syllo-eval 2026-12-05/terminalworld-multimodal 2026-12-05/trace-comparison 2026-12-05/usdcraft-v2 2026-12-05/waiting-for-g-del 2026-12-08/anydev-auto 2026-12-08/autoresearch-arena 2026-12-08/coevo-rsi 2026-12-08/curve 2026-12-08/deepseek-super-agent 2026-12-08/harness-shift 2026-12-08/her-bench 2026-12-08/hsa 2026-12-08/item-57 2026-12-08/item-77 2026-12-08/looplab 2026-12-08/morphflow 2026-12-08/nacra 2026-12-08/researchworld 2026-12-08/semantic-floors 2026-12-08/short-branching 2026-12-08/social-harness 2026-12-08/tradecraft 2026-12-08/videopkg 2026-12-08/when-do-agents-go-wrong 2026-12-09/arc 2026-12-09/d-mtd 2026-12-09/evalspec 2026-12-09/harness-adapters-agent 2026-12-09/harness-audit 2026-12-09/harnessnet 2026-12-09/harnesstax 2026-12-09/item-32 2026-12-09/office-98 2026-12-09/retry-repeat-or-quit -->
+<!-- experience-seen: 2026-12-02/data-isolated-agent-harness 2026-12-02/gameswe 2026-12-02/gateaudit 2026-12-02/livecraft 2026-12-02/livecue 2026-12-02/openshell 2026-12-02/phonebench 2026-12-02/screen2bench 2026-12-02/swe-gpu-bench-gpu 2026-12-02/tool-ablation 2026-12-03/cuanything 2026-12-03/evidencetree 2026-12-03/freehand 2026-12-03/item-112 2026-12-03/item-47 2026-12-03/item-61 2026-12-03/jams 2026-12-03/mergeready-bench 2026-12-03/parsec 2026-12-03/sage-med-harness 2026-12-03/swarm 2026-12-03/terminal-bench-swe-bench 2026-12-03/videocoevo 2026-12-03/videorsi 2026-12-03/witness 2026-12-04/guard 2026-12-04/harnessminusminus 2026-12-04/race 2026-12-04/remas 2026-12-04/sim 2026-12-04/spatialdarwin 2026-12-05/agent-amendments 2026-12-05/agos 2026-12-05/cancellation-is-not-reclamation 2026-12-05/careharness 2026-12-05/claude-code-bm25 2026-12-05/doctorgym 2026-12-05/enterprisesim 2026-12-05/harnesstax 2026-12-05/item-40 2026-12-05/item-59 2026-12-05/item-78 2026-12-05/item-99 2026-12-05/medswe-bench 2026-12-05/perdura 2026-12-05/syllo-eval 2026-12-05/terminalworld-multimodal 2026-12-05/trace-comparison 2026-12-05/usdcraft-v2 2026-12-05/waiting-for-g-del 2026-12-08/anydev-auto 2026-12-08/autoresearch-arena 2026-12-08/coevo-rsi 2026-12-08/curve 2026-12-08/deepseek-super-agent 2026-12-08/harness-shift 2026-12-08/her-bench 2026-12-08/hsa 2026-12-08/item-57 2026-12-08/item-77 2026-12-08/looplab 2026-12-08/morphflow 2026-12-08/nacra 2026-12-08/researchworld 2026-12-08/semantic-floors 2026-12-08/short-branching 2026-12-08/social-harness 2026-12-08/tradecraft 2026-12-08/videopkg 2026-12-08/when-do-agents-go-wrong 2026-12-09/arc 2026-12-09/d-mtd 2026-12-09/evalspec 2026-12-09/harness-adapters-agent 2026-12-09/harness-audit 2026-12-09/harnessnet 2026-12-09/harnesstax 2026-12-09/item-108 2026-12-09/item-32 2026-12-09/kinex 2026-12-09/office-98 2026-12-09/puq-code 2026-12-09/retry-repeat-or-quit -->
 <!-- research-experience:end -->
 
 ## 相关工作

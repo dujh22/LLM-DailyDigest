@@ -61,6 +61,7 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **无梯度能力写入**：无梯度写入应以激活、表示代数或任务不变性约束局部改写，上限取决于目标子空间可分性与冻结表征覆盖度。新增能力须通过解码可达性审计。
+   - [RV-WSP：仅编辑类别词表行](../../updates/2026-12-09/#rv-wsp) · 2026-12-09
    - [Recentering：推理时激活再中心化](../../updates/2026-12-09/#recentering) · 2026-12-09
    - [Beyond-Reach Test：解码可达性审计](../../updates/2026-12-01/#beyond-reach-test) · 2026-12-01
    - [BaseRSI：免训练框架内化](../../updates/2026-12-01/#basersi) · 2026-12-01
@@ -113,8 +114,9 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
    - [层级执行控制：中间状态驱动计算分配](../../updates/2026-11-25/#item-128) · 2026-11-25
    - [Turnout：自适应注意力切换](../../updates/2026-11-23/#turnout) · 2026-11-23
    - [RoCoKV：置信冗余感知缓存压缩](../../updates/2026-11-20/#rocokv) · 2026-11-20
-5. **最小充分推理状态**：视觉推理状态应保持任务相关注意并打通答案读取；长链压缩须保持局部续写与执行语义。循环纠错可用近期答案记忆释放已有判别力，而非重训完整求解能力。
+5. **最小充分推理状态**：视觉与长链状态应保持任务注意、答案可读性及局部续写与执行语义。循环纠错可用近期答案记忆，但须保留跨轮全上下文更新；冻结原始KV会限制多步能力。
    - [Push：记忆驱动循环纠错](../../updates/2026-12-09/#push) · 2026-12-09
+   - [LT/FLT：跨循环更新揭示冻结KV瓶颈](../../updates/2026-12-09/#lt-flt-kv) · 2026-12-09
    - [LIFE-VLR：视觉潜态全周期优化](../../updates/2026-12-03/#life-vlr) · 2026-12-03
    - [一步记忆：提升自博弈容错](../../updates/2026-12-02/#item-64) · 2026-12-02
    - [TruSuCo：局部续写驱动的状态压缩](../../updates/2026-11-25/#trusuco) · 2026-11-25
@@ -178,6 +180,7 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
     - [ELGO：循环外推自教师强化学习](../../updates/2026-11-25/#elgo) · 2026-11-25
     - [PAIR-MED：策略奖励交替优化](../../updates/2026-11-21/#pair-med) · 2026-11-21
 11. **推理过程忠实性**：答案正确、可读思维链或形式核验都不能单独证明过程忠实；须审计前提编码与验证覆盖，并结合预测依赖、内部表征及弱验证者可利用性，确认结论确由所述理由推出。
+    - [思维链错误自激级联诊断](../../updates/2026-12-09/#item-116) · 2026-12-09
     - [Tandem Training：弱伙伴协同训练](../../updates/2026-12-08/#tandem-training) · 2026-12-08
     - [光滑四维庞加莱猜想：AI辅助形式化反证](../../updates/2026-12-08/#item-22) · 2026-12-08
     - [Tracepiler：程序语义化推理验证](../../updates/2026-12-05/#tracepiler) · 2026-12-05
@@ -233,7 +236,7 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
     - [Online Learning for LLMs：激活保留免重放训练](../../updates/2026-12-01/#online-learning-for-llms) · 2026-12-01
     - [Gemini 4 Neon：低成本高分推理](../../updates/2026-11-25/#gemini-4-neon) · 2026-11-25
     - [Gemini 4 Hydrogen：半量Token高分推理](../../updates/2026-11-21/#gemini-4-hydrogen-token) · 2026-11-21
-<!-- experience-seen: 2026-12-02/epiarb 2026-12-02/item-45 2026-12-02/item-64 2026-12-02/logical-equivariance 2026-12-02/regap 2026-12-02/remvp 2026-12-02/steepest-paths-first-fisher 2026-12-02/tractus 2026-12-03/apt 2026-12-03/budget-forcing 2026-12-03/duet-prm 2026-12-03/e2sg 2026-12-03/item-69 2026-12-03/item-81 2026-12-03/life-vlr 2026-12-03/llm-grcr 2026-12-03/olmo-3 2026-12-03/opse 2026-12-03/pac 2026-12-03/rld 2026-12-03/sc2se 2026-12-03/seder 2026-12-03/sedo 2026-12-03/ssa 2026-12-03/wlts 2026-12-03/zk-cot-prf 2026-12-04/grokking 2026-12-04/math-perturb-rlvr 2026-12-04/quartet4d 2026-12-04/spatialdarwin 2026-12-05/cair 2026-12-05/cumath 2026-12-05/item-123 2026-12-05/item-125 2026-12-05/passive-vlms 2026-12-05/rlvr 2026-12-05/rlvr-2 2026-12-05/semcdcl 2026-12-05/sparsecheck 2026-12-05/tracepiler 2026-12-08/4b-lean-prover-ei-grpo 2026-12-08/agn 2026-12-08/algescope-rl 2026-12-08/arg 2026-12-08/blind-rl 2026-12-08/commit-then-explore 2026-12-08/echo-distillation 2026-12-08/ft-grpo 2026-12-08/grsp 2026-12-08/hedge 2026-12-08/ipd 2026-12-08/item-153 2026-12-08/item-165 2026-12-08/item-22 2026-12-08/item-64 2026-12-08/item-90 2026-12-08/latent-depth-recursion 2026-12-08/minrsi 2026-12-08/nogo 2026-12-08/pac 2026-12-08/splice 2026-12-08/stencil 2026-12-08/tandem-training 2026-12-08/twin 2026-12-08/verst 2026-12-08/vista 2026-12-09/ager 2026-12-09/carat 2026-12-09/item-71 2026-12-09/loopmax 2026-12-09/lore 2026-12-09/pairs 2026-12-09/push 2026-12-09/recentering 2026-12-09/relpo 2026-12-09/valuebranch 2026-12-09/visor -->
+<!-- experience-seen: 2026-12-02/epiarb 2026-12-02/item-45 2026-12-02/item-64 2026-12-02/logical-equivariance 2026-12-02/regap 2026-12-02/remvp 2026-12-02/steepest-paths-first-fisher 2026-12-02/tractus 2026-12-03/apt 2026-12-03/budget-forcing 2026-12-03/duet-prm 2026-12-03/e2sg 2026-12-03/item-69 2026-12-03/item-81 2026-12-03/life-vlr 2026-12-03/llm-grcr 2026-12-03/olmo-3 2026-12-03/opse 2026-12-03/pac 2026-12-03/rld 2026-12-03/sc2se 2026-12-03/seder 2026-12-03/sedo 2026-12-03/ssa 2026-12-03/wlts 2026-12-03/zk-cot-prf 2026-12-04/grokking 2026-12-04/math-perturb-rlvr 2026-12-04/quartet4d 2026-12-04/spatialdarwin 2026-12-05/cair 2026-12-05/cumath 2026-12-05/item-123 2026-12-05/item-125 2026-12-05/passive-vlms 2026-12-05/rlvr 2026-12-05/rlvr-2 2026-12-05/semcdcl 2026-12-05/sparsecheck 2026-12-05/tracepiler 2026-12-08/4b-lean-prover-ei-grpo 2026-12-08/agn 2026-12-08/algescope-rl 2026-12-08/arg 2026-12-08/blind-rl 2026-12-08/commit-then-explore 2026-12-08/echo-distillation 2026-12-08/ft-grpo 2026-12-08/grsp 2026-12-08/hedge 2026-12-08/ipd 2026-12-08/item-153 2026-12-08/item-165 2026-12-08/item-22 2026-12-08/item-64 2026-12-08/item-90 2026-12-08/latent-depth-recursion 2026-12-08/minrsi 2026-12-08/nogo 2026-12-08/pac 2026-12-08/splice 2026-12-08/stencil 2026-12-08/tandem-training 2026-12-08/twin 2026-12-08/verst 2026-12-08/vista 2026-12-09/ager 2026-12-09/carat 2026-12-09/item-116 2026-12-09/item-71 2026-12-09/loopmax 2026-12-09/lore 2026-12-09/lt-flt-kv 2026-12-09/pairs 2026-12-09/push 2026-12-09/recentering 2026-12-09/relpo 2026-12-09/rv-wsp 2026-12-09/valuebranch 2026-12-09/visor -->
 <!-- research-experience:end -->
 
 ## 相关工作

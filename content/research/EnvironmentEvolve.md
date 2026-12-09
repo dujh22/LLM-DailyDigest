@@ -84,6 +84,7 @@ toc = true
    - [LegoEnv：通过模块化重组实现智能体环境自演化](../../updates/2026-11-03/#legoenv) · 2026-11-03
    - [从手工到自进化：Agent 环境扩展五篇论文](../../updates/2026-10-30/#agent) · 2026-10-30
 4. **闭环环境修复**：环境上线前应用探测执行、质量锚点和对抗审计排查缺陷；按错误的反事实影响排序修复，并将修复沉淀为可复用规则，训练中异步修补验证器。
+   - [数字孪生验证驱动自进化](../../updates/2026-12-09/#item-108) · 2026-12-09
    - [RoboCodeVerse：仿真验证的关节资产代码化](../../updates/2026-12-08/#robocodeverse) · 2026-12-08
    - [USDCraft v2：物理类型化自改进建模](../../updates/2026-12-05/#usdcraft-v2) · 2026-12-05
    - [Harbor：门禁探针式环境合成](../../updates/2026-12-05/#harbor) · 2026-12-05
@@ -190,7 +191,7 @@ toc = true
     - [MobileGym-Lite：完整覆盖与功能裁剪](../../updates/2026-11-19/#mobilegym-lite) · 2026-11-19
     - [RISE：全图交互环境扩展](../../updates/2026-11-17/#rise) · 2026-11-17
     - [EnvOpt：自动优化智能体的固定环境](../../updates/2026-11-06/#envopt) · 2026-11-06
-<!-- experience-seen: 2026-12-02/eva 2026-12-02/rift 2026-12-02/se-jepa 2026-12-03/cohereworld 2026-12-03/cuanything 2026-12-03/dr-tulu-2 2026-12-03/loop2scenic 2026-12-03/roboescape 2026-12-03/robouniverse-10k 2026-12-03/webrelay 2026-12-04/lightnav-0-5 2026-12-04/programgen 2026-12-05/enterprisesim 2026-12-05/harbor 2026-12-05/usdcraft-v2 2026-12-08/badcoevo 2026-12-08/case 2026-12-08/dayafter 2026-12-08/nacra 2026-12-08/prompt-prove-patch 2026-12-08/robocodeverse 2026-12-08/rte 2026-12-08/zgcm-1-5-27b 2026-12-09/migar 2026-12-09/officerl 2026-12-09/seoul-drive-model -->
+<!-- experience-seen: 2026-12-02/eva 2026-12-02/rift 2026-12-02/se-jepa 2026-12-03/cohereworld 2026-12-03/cuanything 2026-12-03/dr-tulu-2 2026-12-03/loop2scenic 2026-12-03/roboescape 2026-12-03/robouniverse-10k 2026-12-03/webrelay 2026-12-04/lightnav-0-5 2026-12-04/programgen 2026-12-05/enterprisesim 2026-12-05/harbor 2026-12-05/usdcraft-v2 2026-12-08/badcoevo 2026-12-08/case 2026-12-08/dayafter 2026-12-08/nacra 2026-12-08/prompt-prove-patch 2026-12-08/robocodeverse 2026-12-08/rte 2026-12-08/zgcm-1-5-27b 2026-12-09/item-108 2026-12-09/migar 2026-12-09/officerl 2026-12-09/seoul-drive-model -->
 <!-- research-experience:end -->
 
 ## 相关工作
