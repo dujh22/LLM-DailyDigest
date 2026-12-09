@@ -57,8 +57,10 @@ NewAgent（new agent product watch）是本站的横向跟踪方向，与 [NewMo
    - [Personal Agent：权限与安全拖慢商业化](../../updates/2026-12-05/#personal-agent) · 2026-12-05
    - [Dots：万款插件与虚拟执行](../../updates/2026-12-03/#dots) · 2026-12-03
 5. **企业责任闭环**：企业 Agent 应从单次内容生成转向持续负责、结果可验证的岗位级任务，并嵌入既有工作流与 IT 预算。
+   - [Make No Mistakes：自主公司实战验证](../../updates/2026-12-09/#make-no-mistakes) · 2026-12-09
+   - [字节大数据智能体：契约引导的验证执行](../../updates/2026-12-09/#item-63) · 2026-12-09
    - [Cognition：企业级编程智能体扩张](../../updates/2026-12-05/#cognition) · 2026-12-05
-<!-- experience-seen: 2026-12-01/playsmith 2026-12-02/livecue 2026-12-02/muse-charm 2026-12-03/dots 2026-12-03/molmoweb-2 2026-12-03/qbot 2026-12-03/sage-interaction 2026-12-05/cognition 2026-12-05/gemini-tasks 2026-12-05/item-20 2026-12-05/manina-4b-hd-1-0 2026-12-05/personal-agent 2026-12-05/physvideo 2026-12-08/deepseek-super-agent -->
+<!-- experience-seen: 2026-12-02/livecue 2026-12-02/muse-charm 2026-12-03/dots 2026-12-03/molmoweb-2 2026-12-03/qbot 2026-12-03/sage-interaction 2026-12-05/cognition 2026-12-05/gemini-tasks 2026-12-05/item-20 2026-12-05/manina-4b-hd-1-0 2026-12-05/personal-agent 2026-12-05/physvideo 2026-12-08/deepseek-super-agent 2026-12-09/arc 2026-12-09/item-63 2026-12-09/make-no-mistakes 2026-12-09/minimax-code -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -71,6 +71,7 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
    - [DeepMind：自演化智能体能否持续学习？](../../updates/2026-10-29/#deepmind) · 2026-10-29
    - [CLE：LLM 智能体长时程持续学习与经验学习基准](../../updates/2026-10-29/#cle-llm) · 2026-10-29
 2. **外部状态优先演化**：参数冻结时优先更新外部记忆与Harness；在可验证任务上可比测试时训练更省算力且更易部署。
+   - [EnMem：显隐分离式直觉记忆](../../updates/2026-12-09/#enmem) · 2026-12-09
    - [SteeringRSI：可复用转向技能进化](../../updates/2026-12-08/#steeringrsi) · 2026-12-08
    - [Agentic Geometric Perception：按样本搜索推理程序](../../updates/2026-12-05/#agentic-geometric-perception) · 2026-12-05
    - [RecurNav：递归演化时空记忆](../../updates/2026-12-01/#recurnav) · 2026-12-01
@@ -95,6 +96,9 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
    - [CMU开源Hermit：统一Harness层RSI与持续学习框架](../../updates/2026-10-30/#cmu-hermit-harness-rsi) · 2026-10-30
    - [TTME：测试时记忆演化以更低成本助力科学发现](../../updates/2026-10-29/#ttme) · 2026-10-29
 3. **经验验真再入库**：经验入库须区分已验证资产与绑定证据的可修订假设：前者经执行、溯源、留出证伪与对照核验，后者隔离使用。按后续效用分配信用，并保留原轨迹和旧版。
+   - [SkillOpt-GDP：无参考技能自进化](../../updates/2026-12-09/#skillopt-gdp) · 2026-12-09
+   - [Forth-and-Back：反向失败归因](../../updates/2026-12-09/#forth-and-back) · 2026-12-09
+   - [EvoSkillQA：回归门控技能演化](../../updates/2026-12-09/#evoskillqa) · 2026-12-09
    - [Stencil：认证式冲突跨题迁移](../../updates/2026-12-08/#stencil) · 2026-12-08
    - [S-Code：验证经验与共享技能](../../updates/2026-12-08/#s-code) · 2026-12-08
    - [EvoRepair：跨漏洞经验复用](../../updates/2026-12-08/#evorepair) · 2026-12-08
@@ -146,6 +150,7 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
    - [ProactMem：面向事件驱动 LLM 智能体的主动记忆](../../updates/2026-10-29/#proactmem-llm) · 2026-10-29
    - [GEPA-Curator：面向自改进智能体的经验策展学习](../../updates/2026-10-29/#gepa-curator) · 2026-10-29
 4. **经验需要结构化**：将经验表示为任务状态、抽象解题结构、动作前置条件与效果、定量干预关系及失败冲突约束，比自由文本更利于跨任务复用、搜索剪枝和组合。
+   - [PAIRS：配对动作因果适应](../../updates/2026-12-09/#pairs) · 2026-12-09
    - [Stencil：认证式冲突跨题迁移](../../updates/2026-12-08/#stencil) · 2026-12-08
    - [SnowBall：执行经验递归复用](../../updates/2026-12-08/#snowball) · 2026-12-08
    - [NoGo：冲突驱动式失败约束](../../updates/2026-12-08/#nogo) · 2026-12-08
@@ -176,6 +181,11 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
    - [CausGround：基于因果交互定位的自适应具身规划](../../updates/2026-10-30/#causground) · 2026-10-30
    - [TAM：以任务推进状态与监督增强 GUI 智能体能力](../../updates/2026-10-29/#tam-gui) · 2026-10-29
 5. **按状态路由资源**：按任务、进度、环境动力学和可接管边界路由记忆、技能、模型与规划并控制注入量；远期计划可作动作先验融合近期反馈，边界外不交接以降低失败与成本。
+   - [Trace Triage：失败轨迹恢复路由](../../updates/2026-12-09/#trace-triage) · 2026-12-09
+   - [PIPA：画像推断式主动适配](../../updates/2026-12-09/#pipa) · 2026-12-09
+   - [LLM Poker Agents：分层记忆与置信门控](../../updates/2026-12-09/#llm-poker-agents) · 2026-12-09
+   - [gwskills：低成本Jev技能路由](../../updates/2026-12-09/#gwskills-jev) · 2026-12-09
+   - [Claude Skills：三级按需加载省Token](../../updates/2026-12-09/#claude-skills-token) · 2026-12-09
    - [MemRx：探针感知的记忆路由](../../updates/2026-12-08/#memrx) · 2026-12-08
    - [Pass-Critic：阶段语义评判与双记忆](../../updates/2026-12-05/#pass-critic) · 2026-12-05
    - [TapMem：边界感知式流程路由](../../updates/2026-12-03/#tapmem) · 2026-12-03
@@ -211,7 +221,11 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
    - [JitSkill：基于长程状态追踪的即时技能检索](../../updates/2026-11-03/#jitskill) · 2026-11-03
    - [检索即遍历：面向有状态长上下文智能体的价值索引记忆](../../updates/2026-10-30/#item-68) · 2026-10-30
 6. **经验系统联合演化**：内容趋于饱和时，应联合搜索表示、写入、组织、检索、遗忘与变换，并区分成败维护；脚手架控制应匹配模型能力，强模型少预设、弱模型多约束。
+   - [SOMem：模式与内容联合维护](../../updates/2026-12-09/#somem) · 2026-12-09
+   - [Seed Agent：持久状态自我改进](../../updates/2026-12-09/#seed-agent) · 2026-12-09
    - [RSI 2026：递归改进机制年度综述](../../updates/2026-12-09/#rsi-2026) · 2026-12-09
+   - [Retry, Repeat or Quit：工具失败后的重复倾向](../../updates/2026-12-09/#retry-repeat-or-quit) · 2026-12-09
+   - [Nomi-Mem：稀疏稠密记忆自组织](../../updates/2026-12-09/#nomi-mem) · 2026-12-09
    - [Ouroboros：智能体资产生命周期管理](../../updates/2026-12-08/#ouroboros) · 2026-12-08
    - [Anydev-Auto：验证脚手架递归自改进](../../updates/2026-12-08/#anydev-auto) · 2026-12-08
    - [Mem-∞：测试时演化记忆嵌入](../../updates/2026-12-05/#mem) · 2026-12-05
@@ -260,7 +274,9 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
    - [SeaFlow：基于语义任务分解的自演化智能体工作流](../../updates/2026-11-03/#seaflow) · 2026-11-03
    - [腾讯混元发布 Hyra 2.0：通用 Agent 研发可复用科学工具](../../updates/2026-11-03/#hyra-2-0-agent) · 2026-11-03
    - [SkillCompiler：以程序化编译降低自演化智能体技能的不确定性](../../updates/2026-10-30/#skillcompiler) · 2026-10-30
-8. **组件配对协同演化**：固定评分或独立升级易固化盲点并造成接口错配；组件协同演化时须校验环境接口完整性，归档历史版本搜索最佳配对，防止局部偏差跨组件固化。
+8. **组件与组织协同演化**：固定评分或独立升级易固化盲点并造成接口错配；组件、角色与协作结构应协同演化，并校验接口、归档历史版本搜索最佳配对。
+   - [RVD：事后证据蒸馏验证器](../../updates/2026-12-09/#rvd) · 2026-12-09
+   - [ASGM：多智能体组织自进化](../../updates/2026-12-09/#asgm) · 2026-12-09
    - [BadCoEvo：环境接口操纵植入后门](../../updates/2026-12-08/#badcoevo) · 2026-12-08
    - [B-Skill：贝叶斯更新式技能生成](../../updates/2026-12-08/#b-skill) · 2026-12-08
    - [I2S：干预转可复用技能](../../updates/2026-12-05/#i2s) · 2026-12-05
@@ -285,6 +301,9 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
    - [LegalEvolver：量规引导自进化的法律判决预测智能体](../../updates/2026-11-05/#legalevolver) · 2026-11-05
    - [RuHarness：评判准则与智能体脚手架协同演化](../../updates/2026-10-29/#ruharness) · 2026-10-29
 9. **闭环必须可验证**：自进化闭环须用反事实重放拆分理解、创意等故障维度，并由执行器、硬件或独立审计器提供可复核反馈；验证反例应扩充回归集，搜索饱和仅作有界停止信号，验证器须独测。
+   - [RVD：事后证据蒸馏验证器](../../updates/2026-12-09/#rvd) · 2026-12-09
+   - [PESCO-RSI：统计门控式递归自改进](../../updates/2026-12-09/#pesco-rsi) · 2026-12-09
+   - [AgentBlackBox：反事实世界模型修复](../../updates/2026-12-09/#agentblackbox) · 2026-12-09
    - [Skill Adherence：技能遵循度奖励](../../updates/2026-12-08/#skill-adherence) · 2026-12-08
    - [Prompt, Prove, Patch：反例驱动策略合成](../../updates/2026-12-08/#prompt-prove-patch) · 2026-12-08
    - [Idea Gap：关键创意缺口测量](../../updates/2026-12-08/#idea-gap) · 2026-12-08
@@ -325,6 +344,7 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
    - [The Trinity：能力驱动的多模态智能体递归自我改进](../../updates/2026-10-29/#the-trinity) · 2026-10-29
    - [无问芯穹算子优化Agent斩获SOL-ExecBench 88项第一](../../updates/2026-10-29/#agent-sol-execbench-88) · 2026-10-29
 10. **长程上下文分段**：长程执行应分离可寻址的完整记录与决策用紧凑状态，按语义和预算选择压缩时机、范围、模态与保真度；用检查点和重置控长，不让失败噪声覆盖当前证据。
+    - [Retry, Repeat or Quit：工具失败后的重复倾向](../../updates/2026-12-09/#retry-repeat-or-quit) · 2026-12-09
     - [CompactSkills：压缩技能的潜层操控](../../updates/2026-12-08/#compactskills) · 2026-12-08
     - [E2Mem：语义边界驱动记忆演化](../../updates/2026-12-05/#e2mem) · 2026-12-05
     - [Self-Context：图式上下文自管理](../../updates/2026-12-03/#self-context) · 2026-12-03
@@ -347,6 +367,8 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
     - [CoworkOS：面向真实世界自动化的长程智能体协作框架](../../updates/2026-11-04/#coworkos) · 2026-11-04
     - [CORAL：面向长程智能体的认知资源自分配](../../updates/2026-10-30/#coral) · 2026-10-30
 11. **增益归因控制噪声**：评估更新须用配对重复、并行采样上限、置换对照与样本外验证校准方差；分别测自主/引导执行及技能发现到执行的转化，统一基线与成本，分解组件边际贡献。
+    - [Seed Agent：持久状态自我改进](../../updates/2026-12-09/#seed-agent) · 2026-12-09
+    - [PAIRS：配对动作因果适应](../../updates/2026-12-09/#pairs) · 2026-12-09
     - [单动作屏蔽未改善技能学习](../../updates/2026-12-08/#item-62) · 2026-12-08
     - [编码智能体技能优化：简单重写胜过智能体搜索](../../updates/2026-12-08/#item-107) · 2026-12-08
     - [EmbRSI-Bench：预算化具身递归自改进](../../updates/2026-12-08/#embrsi-bench) · 2026-12-08
@@ -390,6 +412,9 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
     - [Group-Evolving Agents：经验共享驱动的开放式群体自进化](../../updates/2026-11-04/#group-evolving-agents) · 2026-11-04
     - [EvoTeam：通过团队演化增强多智能体协作](../../updates/2026-10-30/#evoteam) · 2026-10-30
 13. **版本化原子更新**：生产系统应将经验改动拆成可回滚的局部编辑，绑定环境、接口版本与失效条件；把执行历史转为更新信号与可重放回归集，并测试跨任务演化后的延迟退化。
+    - [SOMem：模式与内容联合维护](../../updates/2026-12-09/#somem) · 2026-12-09
+    - [PESCO-RSI：统计门控式递归自改进](../../updates/2026-12-09/#pesco-rsi) · 2026-12-09
+    - [EvoSkillQA：回归门控技能演化](../../updates/2026-12-09/#evoskillqa) · 2026-12-09
     - [Asynchronous Agentic Poisoning：记忆演化延迟投毒](../../updates/2026-12-08/#asynchronous-agentic-poisoning) · 2026-12-08
     - [SKILLTIDE：生产反馈驱动技能演化](../../updates/2026-12-05/#skilltide) · 2026-12-05
     - [RACE：规则级演化式上下文工程](../../updates/2026-12-04/#race) · 2026-12-04
@@ -416,7 +441,9 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
     - [Meta²：为长程智能体在线脚手架演化预计算可复用知识](../../updates/2026-11-06/#meta) · 2026-11-06
     - [面向 LLM 智能体安全的累积式可审计护栏工具演化](../../updates/2026-11-06/#llm-3) · 2026-11-06
     - [KARMA：工业广告智能体的免训练知识原子化脚手架演化](../../updates/2026-10-30/#karma) · 2026-10-30
-14. **世界模型预筛搜索**：真实执行或状态更新风险高时，可先用世界模型预测后果、报错和得分以筛选候选，再把执行预算留给高价值方案。
+14. **代理模型预筛搜索**：真实执行或状态更新成本、风险高时，先用世界模型或统计代理预测后果、收益与不确定性，再按价值分配执行预算。
+    - [BayesianAgent：贝叶斯优化引导演化](../../updates/2026-12-09/#bayesianagent) · 2026-12-09
+    - [AgentBlackBox：反事实世界模型修复](../../updates/2026-12-09/#agentblackbox) · 2026-12-09
     - [HandoffSelect：世界模型引导技能选择](../../updates/2026-12-05/#handoffselect) · 2026-12-05
     - [WMem：世界模型驱动记忆更新](../../updates/2026-12-01/#wmem) · 2026-12-01
     - [WICL：面向智能体机器人操作的世界上下文学习](../../updates/2026-11-12/#wicl) · 2026-11-12
@@ -432,7 +459,7 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
     - [智能体机器人自学习中的模型、技能、反馈与课程控制研究](../../updates/2026-11-12/#item-202) · 2026-11-12
     - [SARBLOH：空间感知主导 ARC-AGI-3 交互推理](../../updates/2026-11-06/#sarbloh-arc-agi-3) · 2026-11-06
     - [Reviso：面向视频字幕生成的优先级引导主动观察](../../updates/2026-11-04/#reviso) · 2026-11-04
-<!-- experience-seen: 2026-12-02/alpha-kitten 2026-12-02/ctrlb-recall 2026-12-02/eva 2026-12-02/paperanchor 2026-12-02/remvp 2026-12-03/adapt 2026-12-03/anchor 2026-12-03/ask-forget-repair 2026-12-03/continual-orchestration-bench 2026-12-03/e2sg 2026-12-03/freehand 2026-12-03/gigaevo-robotics 2026-12-03/item-47 2026-12-03/mov-evol 2026-12-03/proactive-compute 2026-12-03/reagent 2026-12-03/rebranch 2026-12-03/sc2se 2026-12-03/self-context 2026-12-03/tapmem 2026-12-03/tierflow 2026-12-03/when-does-feedback-help 2026-12-04/agenticevolve 2026-12-04/embodievo 2026-12-04/race 2026-12-05/agentevolver 2026-12-05/agentic-geometric-perception 2026-12-05/arise-gs 2026-12-05/autonomous-safety-control 2026-12-05/counterplay 2026-12-05/e2mem 2026-12-05/esta-mem 2026-12-05/evomap 2026-12-05/handoffselect 2026-12-05/i2s 2026-12-05/mem 2026-12-05/notetaker 2026-12-05/pandaprobe 2026-12-05/pass-critic 2026-12-05/skilltide 2026-12-05/stagegate-rsi 2026-12-05/usdcraft-v2 2026-12-08/agentcr 2026-12-08/anydev-auto 2026-12-08/asynchronous-agentic-poisoning 2026-12-08/b-skill 2026-12-08/badcoevo 2026-12-08/compactskills 2026-12-08/decompile-to-learn 2026-12-08/dejavubench 2026-12-08/ebm 2026-12-08/embrsi-bench 2026-12-08/evorepair 2026-12-08/idea-gap 2026-12-08/item-107 2026-12-08/item-116 2026-12-08/item-30 2026-12-08/item-62 2026-12-08/memrx 2026-12-08/nogo 2026-12-08/ouroboros 2026-12-08/prompt-prove-patch 2026-12-08/s-code 2026-12-08/skill-adherence 2026-12-08/skillrsi 2026-12-08/snowball 2026-12-08/steeringrsi 2026-12-08/stencil 2026-12-09/rsi-2026 -->
+<!-- experience-seen: 2026-12-02/alpha-kitten 2026-12-02/ctrlb-recall 2026-12-02/eva 2026-12-02/paperanchor 2026-12-02/remvp 2026-12-03/adapt 2026-12-03/anchor 2026-12-03/ask-forget-repair 2026-12-03/continual-orchestration-bench 2026-12-03/e2sg 2026-12-03/freehand 2026-12-03/gigaevo-robotics 2026-12-03/item-47 2026-12-03/mov-evol 2026-12-03/proactive-compute 2026-12-03/reagent 2026-12-03/rebranch 2026-12-03/sc2se 2026-12-03/self-context 2026-12-03/tapmem 2026-12-03/tierflow 2026-12-03/when-does-feedback-help 2026-12-04/agenticevolve 2026-12-04/embodievo 2026-12-04/race 2026-12-05/agentevolver 2026-12-05/agentic-geometric-perception 2026-12-05/arise-gs 2026-12-05/autonomous-safety-control 2026-12-05/counterplay 2026-12-05/e2mem 2026-12-05/esta-mem 2026-12-05/evomap 2026-12-05/handoffselect 2026-12-05/i2s 2026-12-05/mem 2026-12-05/notetaker 2026-12-05/pandaprobe 2026-12-05/pass-critic 2026-12-05/skilltide 2026-12-05/stagegate-rsi 2026-12-05/usdcraft-v2 2026-12-08/agentcr 2026-12-08/anydev-auto 2026-12-08/asynchronous-agentic-poisoning 2026-12-08/b-skill 2026-12-08/badcoevo 2026-12-08/compactskills 2026-12-08/decompile-to-learn 2026-12-08/dejavubench 2026-12-08/ebm 2026-12-08/embrsi-bench 2026-12-08/evorepair 2026-12-08/idea-gap 2026-12-08/item-107 2026-12-08/item-116 2026-12-08/item-30 2026-12-08/item-62 2026-12-08/memrx 2026-12-08/nogo 2026-12-08/ouroboros 2026-12-08/prompt-prove-patch 2026-12-08/s-code 2026-12-08/skill-adherence 2026-12-08/skillrsi 2026-12-08/snowball 2026-12-08/steeringrsi 2026-12-08/stencil 2026-12-09/agentblackbox 2026-12-09/asgm 2026-12-09/bayesianagent 2026-12-09/claude-skills-token 2026-12-09/enmem 2026-12-09/evoskillqa 2026-12-09/forth-and-back 2026-12-09/gwskills-jev 2026-12-09/llm-poker-agents 2026-12-09/migar 2026-12-09/nomi-mem 2026-12-09/pairs 2026-12-09/pesco-rsi 2026-12-09/pipa 2026-12-09/retry-repeat-or-quit 2026-12-09/rsi-2026 2026-12-09/rvd 2026-12-09/seed-agent 2026-12-09/selas 2026-12-09/skillopt-gdp 2026-12-09/somem 2026-12-09/trace-triage -->
 <!-- research-experience:end -->
 
 ## 相关工作

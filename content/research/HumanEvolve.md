@@ -61,7 +61,8 @@ AI 辅助的人类进化（AI-augmented human evolution）关注"人这一侧"�
    - [Beyond Automation：人机协同渗透测试](../../updates/2026-12-01/#beyond-automation) · 2026-12-01
    - [人机任务分配：绩效与体验协同权衡](../../updates/2026-11-25/#item-83) · 2026-11-25
    - [RealCLI：统一评估 CLI 智能体的人机协作](../../updates/2026-10-30/#realcli-cli) · 2026-10-30
-5. **主动生成脚手架**：学习和初级工作中应先让人提出假设、草案与验收标准，再由AI补充；用阶段奖励和协商权抑制代答，并以脱离AI后的重构、辨错和解释检验技能保持。
+5. **主动生成脚手架**：学习和初级工作中应先让人提出假设、草案与验收标准，再由AI补充；但交互顺序本身不足以保持能力，还需阶段奖励与协商权，并以脱离AI后的重构、辨错和解释检验留存。
+   - [先判断后建议不提升后续核验](../../updates/2026-12-09/#item-96) · 2026-12-09
    - [Vibe-Check：AI编程认知卸载量化](../../updates/2026-12-02/#vibe-check-ai) · 2026-12-02
    - [ChatWise：学习者能动性协商](../../updates/2026-11-25/#chatwise) · 2026-11-25
    - [结果重于学习？学生使用 AI 编程助手编写单元测试的证据](../../updates/2026-11-13/#item-40) · 2026-11-13
@@ -104,7 +105,7 @@ AI 辅助的人类进化（AI-augmented human evolution）关注"人这一侧"�
 15. **双目标任务分配**：人机分工要同时优化绩效与体验；声明的任务偏好须相对强默认用行为校验，言行冲突时先澄清，再按风险与决策主体调权。
     - [偏好询问：声明偏好难预测实际评分](../../updates/2026-12-05/#item-100) · 2026-12-05
     - [人机任务分配：绩效与体验协同权衡](../../updates/2026-11-25/#item-83) · 2026-11-25
-<!-- experience-seen: 2026-12-01/beyond-automation 2026-12-01/item-221 2026-12-01/item-4 2026-12-01/praxist-ra 2026-12-01/quantifying-human-ai-synergy 2026-12-02/boundary-regret 2026-12-02/vibe-check-ai 2026-12-03/evalopt 2026-12-03/item-95 2026-12-03/review-by-exception 2026-12-05/beyond-the-implant 2026-12-05/item-100 2026-12-05/item-22 2026-12-05/not-worth-the-effort-ai 2026-12-08/claude-code 2026-12-08/human-influence-ai 2026-12-08/item-30 2026-12-08/riemann-proof-atlas -->
+<!-- experience-seen: 2026-12-02/boundary-regret 2026-12-02/vibe-check-ai 2026-12-03/evalopt 2026-12-03/item-95 2026-12-03/review-by-exception 2026-12-05/beyond-the-implant 2026-12-05/item-100 2026-12-05/item-22 2026-12-05/not-worth-the-effort-ai 2026-12-08/claude-code 2026-12-08/human-influence-ai 2026-12-08/item-30 2026-12-08/riemann-proof-atlas 2026-12-09/item-96 -->
 <!-- research-experience:end -->
 
 ## 相关工作

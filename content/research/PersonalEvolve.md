@@ -46,6 +46,7 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **可迁移演化画像**：长期画像不要压成静态事实或绑定某代模型；应由用户掌控关系层，与智能体策略记忆分离共演，并显式记录关系、时间、偏好转变及策略效果，分开检测与修复变更。
+   - [DualMem：角色条件化双重记忆](../../updates/2026-12-09/#dualmem) · 2026-12-09
    - [轨迹定制智能体：自扎根交互探针](../../updates/2026-12-08/#item-30) · 2026-12-08
    - [PRISM：个性化双记忆自进化](../../updates/2026-12-01/#prism) · 2026-12-01
    - [MindMem：关系状态驱动记忆推理](../../updates/2026-12-01/#mindmem) · 2026-12-01
@@ -107,7 +108,8 @@ toc = true
    - [Safe Personal RSI：回滚修复式安全更新](../../updates/2026-11-19/#safe-personal-rsi) · 2026-11-19
    - [长程角色扮演对话的递归自我改进](../../updates/2026-11-08/#item-53) · 2026-11-08
    - [Reglos：递归自我改进的自演化个人记忆智能体](../../updates/2026-11-05/#reglos) · 2026-11-05
-8. **主动协助闭环**：主动助手应在长期真实多模态轨迹上，联合评测偏好推断、跨域迁移、介入时机、行动与适应；持续在线还需最小可撤销权限、可验证履约和失败重规划。
+8. **主动协助闭环**：主动助手应在长期真实多模态轨迹上联合评测偏好推断、跨域迁移、介入时机、行动与适应；介入须建模个体接受度及不确定性，并保留最小可撤销权限、履约验证和失败重规划。
+   - [PIPA：画像推断式主动适配](../../updates/2026-12-09/#pipa) · 2026-12-09
    - [LifeTrail：真实生活轨迹智能体评测](../../updates/2026-12-08/#lifetrail) · 2026-12-08
    - [Personal Agent：权限与安全拖慢商业化](../../updates/2026-12-05/#personal-agent) · 2026-12-05
    - [JARVIS-Bench：长程真实用户个性化评测](../../updates/2026-12-01/#jarvis-bench) · 2026-12-01
@@ -151,7 +153,7 @@ toc = true
 15. **托管导向指标**：Personal Agent应以事务托管量、完成率、长期托管留存和人工接管率衡量进化收益，而非使用时长或活跃度。
     - [Personal Agent：权限与安全拖慢商业化](../../updates/2026-12-05/#personal-agent) · 2026-12-05
     - [Personal Agent 的北极星指标：从活跃度转向事务托管](../../updates/2026-11-13/#personal-agent) · 2026-11-13
-<!-- experience-seen: 2026-12-01/autopersona 2026-12-01/btn 2026-12-01/gistpilot 2026-12-01/jarvis-bench 2026-12-01/memrsi 2026-12-01/mindmem 2026-12-01/prism 2026-12-01/situated-memory 2026-12-01/sleep-time-training 2026-12-01/vernier 2026-12-02/lit 2026-12-03/d-acr 2026-12-03/kuafu-credit 2026-12-03/opinion-target-memory 2026-12-04/jev-digital-twin 2026-12-04/llm 2026-12-04/schema-mem 2026-12-05/emma 2026-12-05/gapmem 2026-12-05/item-100 2026-12-05/personal-agent 2026-12-08/agentcr 2026-12-08/doubtmem 2026-12-08/item-30 2026-12-08/item-63 2026-12-08/lifetrail 2026-12-08/remmi -->
+<!-- experience-seen: 2026-12-02/lit 2026-12-03/d-acr 2026-12-03/kuafu-credit 2026-12-03/opinion-target-memory 2026-12-04/jev-digital-twin 2026-12-04/llm 2026-12-04/schema-mem 2026-12-05/emma 2026-12-05/gapmem 2026-12-05/item-100 2026-12-05/personal-agent 2026-12-08/agentcr 2026-12-08/doubtmem 2026-12-08/item-30 2026-12-08/item-63 2026-12-08/lifetrail 2026-12-08/remmi 2026-12-09/dualmem 2026-12-09/pipa -->
 <!-- research-experience:end -->
 
 ## 相关工作

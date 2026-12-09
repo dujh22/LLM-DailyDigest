@@ -111,7 +111,8 @@ toc = true
    - [Storage Agent Family：可追溯的持续评测与改进实践](../../updates/2026-11-04/#storage-agent-family) · 2026-11-04
    - [Soei：面向多智能体软件工程的证据与意图结构化可观测性](../../updates/2026-10-30/#soei) · 2026-10-30
    - [TraceTrial-Bench：智能体运行框架可靠性与故障归因基准](../../updates/2026-10-29/#tracetrial-bench) · 2026-10-29
-3. **环境与基准认证**：环境与基准须逐任务认证并隔离跨运行状态；除校验评分器、推断配置、动作通道、版本资源和测试—规格，还须验证取消后的资源回收，并跨请求顺序、缓存、设备与服务状态复跑。
+3. **环境与基准认证**：环境与基准须逐任务认证并隔离跨运行状态，校验评分器、动作通道、版本资源及取消后的资源回收；计分模式、工具链和提示协议须随分数披露，并跨缓存、设备与服务状态复跑。
+   - [EvalSpec：基准评测程序规范化](../../updates/2026-12-09/#evalspec) · 2026-12-09
    - [Nacra：确定性智能体评测控制面](../../updates/2026-12-08/#nacra) · 2026-12-08
    - [智能体基准构建：五阶段生命周期蓝图](../../updates/2026-12-05/#item-59) · 2026-12-05
    - [Cancellation Is Not Reclamation：清理权责与资源核算](../../updates/2026-12-05/#cancellation-is-not-reclamation) · 2026-12-05
@@ -146,6 +147,7 @@ toc = true
    - [VeriCUA：以智能体探索验证计算机操作智能体](../../updates/2026-10-30/#vericua) · 2026-10-30
    - [EnvOS：动态环境下计算机使用智能体的审计与证据评估](../../updates/2026-10-30/#envos) · 2026-10-30
 4. **过程结果双验**：可执行生成或工具任务不能只验最终输出；应分别验证中间状态、流程、权限和证据义务。代码任务须另验合并就绪度，不可逆操作须在隔离副本试运行并以执行证据门控提交。
+   - [Office浏览器测试：纯视觉操作达98%](../../updates/2026-12-09/#office-98) · 2026-12-09
    - [LoopLab：执行反馈驱动代码自适应](../../updates/2026-12-08/#looplab) · 2026-12-08
    - [AutoResearch Arena：证据关联科研评测](../../updates/2026-12-08/#autoresearch-arena) · 2026-12-08
    - [MEDSWE-BENCH：生物医学软件智能体评测](../../updates/2026-12-05/#medswe-bench) · 2026-12-05
@@ -170,6 +172,7 @@ toc = true
    - [VeriCUA：以智能体探索验证计算机操作智能体](../../updates/2026-10-30/#vericua) · 2026-10-30
    - [TauIndianBankBench：银行工具智能体的流程感知评测](../../updates/2026-10-30/#tauindianbankbench) · 2026-10-30
 5. **自演化质量门**：自动改写应固定目标，分测系统性能与编辑者改进能力；定位首偏离点，以因果回放、置换、回归、成本、留出集和序贯检验拒绝伪增益，并用覆盖式行为底线与稳定区回退兜底。
+   - [守卫式评估策略自重写](../../updates/2026-12-09/#item-32) · 2026-12-09
    - [Semantic Floors：门控行为语义底线](../../updates/2026-12-08/#semantic-floors) · 2026-12-08
    - [LoopLab：执行反馈驱动代码自适应](../../updates/2026-12-08/#looplab) · 2026-12-08
    - [HER-Bench：科研脚手架演化评测](../../updates/2026-12-08/#her-bench) · 2026-12-08
@@ -210,6 +213,7 @@ toc = true
    - [HarnessEvolve：基于参考轨迹的可靠智能体自我进化](../../updates/2026-11-02/#harnessevolve) · 2026-11-02
    - [Harness 自进化研究进展与趋势盘点](../../updates/2026-10-30/#harness) · 2026-10-30
 6. **外置模块演化**：优先冻结模型并外置提示、工具、记忆、观察策略和控制流，单元须模块化可回滚；若模型不能可靠调用并利用工具，先补齐工具能力，再启用执行反馈或脚手架级联。
+   - [HarnessNet：统一神经反馈控制](../../updates/2026-12-09/#harnessnet) · 2026-12-09
    - [VideoPkg：代码即行动视频工具包](../../updates/2026-12-08/#videopkg) · 2026-12-08
    - [执行验证式量子代码移植](../../updates/2026-12-05/#item-99) · 2026-12-05
    - [SpatialDarwin：空间推理脚手架演化](../../updates/2026-12-04/#spatialdarwin) · 2026-12-04
@@ -305,6 +309,8 @@ toc = true
    - [CivHarness：以回放反馈训练长程 Freeciv 智能体](../../updates/2026-11-02/#civharness-freeciv) · 2026-11-02
    - [WorkRover：递归环境演化扩展长程协同智能体训练](../../updates/2026-10-30/#workrover) · 2026-10-30
 10. **分层预算与剪枝**：效率优化须按完整执行图核算信息复用、前置条件与反馈分支，避免局部省算反增总成本；按需检索工具，搜索先广筛再确认，按状态分配深度且剪枝须验等价。步限耗尽按遗留可用成果计分。
+    - [HarnessTax：编程框架成本税评测](../../updates/2026-12-09/#harnesstax) · 2026-12-09
+    - [harness-audit：过时脚手架自动审计](../../updates/2026-12-09/#harness-audit) · 2026-12-09
     - [Short Branching：短分支诊断早期可解性](../../updates/2026-12-08/#short-branching) · 2026-12-08
     - [CURVE：停止状态校正步限排名](../../updates/2026-12-08/#curve) · 2026-12-08
     - [HarnessTax：量化编码脚手架税](../../updates/2026-12-05/#harnesstax) · 2026-12-05
@@ -358,7 +364,9 @@ toc = true
     - [终止滞后：编程智能体早已解题却迟迟不停](../../updates/2026-11-13/#item-32) · 2026-11-13
     - [OpenRouter 实测 MCP、CLI 与 Skills 的上下文 Token 成本](../../updates/2026-11-12/#openrouter-mcp-cli-skills-token) · 2026-11-12
     - [RECEIPT：测量并修复智能体工具调用的返回假设](../../updates/2026-11-03/#receipt) · 2026-11-03
-13. **长程运行时架构**：长程或多智能体Harness应分离协调、路由、执行与验收，持久化状态并支持恢复；跨场景先复用协作拓扑再细化节点，扩员前验证可解耦，压缩须单测关键约束。
+13. **长程运行时架构**：长程运行时应分离协调、路由、执行与验收，持久化状态并可恢复；外部验证须设停滞检测、通道轮换和退出条件。多智能体先复用拓扑，扩员前验可解耦，压缩须单测关键约束。
+    - [D-MTD：委托通道轮换防活锁](../../updates/2026-12-09/#d-mtd) · 2026-12-09
+    - [ARC智能体：多组件协同解题](../../updates/2026-12-09/#arc) · 2026-12-09
     - [ResearchWorld：角色解耦式科研评测](../../updates/2026-12-08/#researchworld) · 2026-12-08
     - [MorphFlow：有效性感知拓扑优化](../../updates/2026-12-08/#morphflow) · 2026-12-08
     - [DeepSeek Super-agent：工单驱动持续跟进](../../updates/2026-12-08/#deepseek-super-agent) · 2026-12-08
@@ -400,12 +408,13 @@ toc = true
     - [Interactive Visual Gym：模拟用户驱动的视觉交互闭环评测](../../updates/2026-11-13/#interactive-visual-gym) · 2026-11-13
     - [LiveAsset：从纠正性交互学习意图资产以控制智能体运行](../../updates/2026-11-12/#liveasset) · 2026-11-12
     - [RealCLI：统一评估 CLI 智能体的人机协作](../../updates/2026-10-30/#realcli-cli) · 2026-10-30
-15. **故障恢复评测**：受控注入故障并设置中性对照后，应以最终状态、残余损失与关键过程判定恢复，重点衡量错误可撤销性，避免把无效建议误记为韧性。
+15. **故障恢复评测**：受控注入故障并设中性对照后，应按模型家族与错误呈现分层，以最终状态、残余损失和关键过程判定恢复；重点衡量错误可撤销性，避免把重复错误或无效建议误记为韧性。
+    - [Retry, Repeat or Quit：工具失败后的重复倾向](../../updates/2026-12-09/#retry-repeat-or-quit) · 2026-12-09
     - [数据库智能体错误损失分层评测](../../updates/2026-11-28/#item-13) · 2026-11-28
     - [智能体恢复审计：公开报告证据评估](../../updates/2026-11-24/#item-60) · 2026-11-24
     - [AgentFaultBench：状态验证式故障恢复评测](../../updates/2026-11-17/#agentfaultbench) · 2026-11-17
     - [ReTrace：以目标导向动作重放评测计算机操作智能体恢复能力](../../updates/2026-11-04/#retrace) · 2026-11-04
-<!-- experience-seen: 2026-12-02/data-isolated-agent-harness 2026-12-02/gameswe 2026-12-02/gateaudit 2026-12-02/livecraft 2026-12-02/livecue 2026-12-02/openshell 2026-12-02/phonebench 2026-12-02/screen2bench 2026-12-02/swe-gpu-bench-gpu 2026-12-02/tool-ablation 2026-12-03/cuanything 2026-12-03/evidencetree 2026-12-03/freehand 2026-12-03/item-112 2026-12-03/item-47 2026-12-03/item-61 2026-12-03/jams 2026-12-03/mergeready-bench 2026-12-03/parsec 2026-12-03/sage-med-harness 2026-12-03/swarm 2026-12-03/terminal-bench-swe-bench 2026-12-03/videocoevo 2026-12-03/videorsi 2026-12-03/witness 2026-12-04/guard 2026-12-04/harnessminusminus 2026-12-04/race 2026-12-04/remas 2026-12-04/sim 2026-12-04/spatialdarwin 2026-12-05/agent-amendments 2026-12-05/agos 2026-12-05/cancellation-is-not-reclamation 2026-12-05/careharness 2026-12-05/claude-code-bm25 2026-12-05/doctorgym 2026-12-05/enterprisesim 2026-12-05/harnesstax 2026-12-05/item-40 2026-12-05/item-59 2026-12-05/item-78 2026-12-05/item-99 2026-12-05/medswe-bench 2026-12-05/perdura 2026-12-05/syllo-eval 2026-12-05/terminalworld-multimodal 2026-12-05/trace-comparison 2026-12-05/usdcraft-v2 2026-12-05/waiting-for-g-del 2026-12-08/anydev-auto 2026-12-08/autoresearch-arena 2026-12-08/coevo-rsi 2026-12-08/curve 2026-12-08/deepseek-super-agent 2026-12-08/harness-shift 2026-12-08/her-bench 2026-12-08/hsa 2026-12-08/item-57 2026-12-08/item-77 2026-12-08/looplab 2026-12-08/morphflow 2026-12-08/nacra 2026-12-08/researchworld 2026-12-08/semantic-floors 2026-12-08/short-branching 2026-12-08/social-harness 2026-12-08/tradecraft 2026-12-08/videopkg 2026-12-08/when-do-agents-go-wrong 2026-12-09/harness-adapters-agent -->
+<!-- experience-seen: 2026-12-02/data-isolated-agent-harness 2026-12-02/gameswe 2026-12-02/gateaudit 2026-12-02/livecraft 2026-12-02/livecue 2026-12-02/openshell 2026-12-02/phonebench 2026-12-02/screen2bench 2026-12-02/swe-gpu-bench-gpu 2026-12-02/tool-ablation 2026-12-03/cuanything 2026-12-03/evidencetree 2026-12-03/freehand 2026-12-03/item-112 2026-12-03/item-47 2026-12-03/item-61 2026-12-03/jams 2026-12-03/mergeready-bench 2026-12-03/parsec 2026-12-03/sage-med-harness 2026-12-03/swarm 2026-12-03/terminal-bench-swe-bench 2026-12-03/videocoevo 2026-12-03/videorsi 2026-12-03/witness 2026-12-04/guard 2026-12-04/harnessminusminus 2026-12-04/race 2026-12-04/remas 2026-12-04/sim 2026-12-04/spatialdarwin 2026-12-05/agent-amendments 2026-12-05/agos 2026-12-05/cancellation-is-not-reclamation 2026-12-05/careharness 2026-12-05/claude-code-bm25 2026-12-05/doctorgym 2026-12-05/enterprisesim 2026-12-05/harnesstax 2026-12-05/item-40 2026-12-05/item-59 2026-12-05/item-78 2026-12-05/item-99 2026-12-05/medswe-bench 2026-12-05/perdura 2026-12-05/syllo-eval 2026-12-05/terminalworld-multimodal 2026-12-05/trace-comparison 2026-12-05/usdcraft-v2 2026-12-05/waiting-for-g-del 2026-12-08/anydev-auto 2026-12-08/autoresearch-arena 2026-12-08/coevo-rsi 2026-12-08/curve 2026-12-08/deepseek-super-agent 2026-12-08/harness-shift 2026-12-08/her-bench 2026-12-08/hsa 2026-12-08/item-57 2026-12-08/item-77 2026-12-08/looplab 2026-12-08/morphflow 2026-12-08/nacra 2026-12-08/researchworld 2026-12-08/semantic-floors 2026-12-08/short-branching 2026-12-08/social-harness 2026-12-08/tradecraft 2026-12-08/videopkg 2026-12-08/when-do-agents-go-wrong 2026-12-09/arc 2026-12-09/d-mtd 2026-12-09/evalspec 2026-12-09/harness-adapters-agent 2026-12-09/harness-audit 2026-12-09/harnessnet 2026-12-09/harnesstax 2026-12-09/item-32 2026-12-09/office-98 2026-12-09/retry-repeat-or-quit -->
 <!-- research-experience:end -->
 
 ## 相关工作

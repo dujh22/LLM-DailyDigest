@@ -43,7 +43,9 @@ toc = true
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **持续学习四维评测**：持续学习不能只看末轮均值；应分时测行为与表征，沿过程评估可塑性、保持、干扰和迁移，并用充足样本、顺序互换、域外任务及多读出区分真遗忘与错配。
+1. **持续学习四维评测**：持续学习不能只看末轮均值；应分时测行为与表征，沿过程评估可塑性、保持、干扰和迁移，并用特征可分性、顺序互换、域外任务及多读出排除路由捷径、真遗忘与错配。
+   - [SPM：诊断驱动的定向可塑性维护](../../updates/2026-12-09/#spm) · 2026-12-09
+   - [RouteDumb：困难任务重现稳定可塑困境](../../updates/2026-12-09/#routedumb) · 2026-12-09
    - [ReKAP：残差反馈式在线适配](../../updates/2026-12-05/#rekap) · 2026-12-05
    - [Resolution Blind Spot：代理评测盲区审计](../../updates/2026-12-01/#resolution-blind-spot) · 2026-12-01
    - [双时间尺度遗忘：行为快抑制、表征慢漂移](../../updates/2026-11-28/#item-21) · 2026-11-28
@@ -56,6 +58,7 @@ toc = true
    - [CLE：LLM 智能体长时程持续学习与经验学习基准](../../updates/2026-10-29/#cle-llm) · 2026-10-29
 2. **经验保留不等于迁移**：经验能解题不等于可迁移或适合训练；应以变量化抽象、适用条件、认证及未见任务边际增益筛选，并回测旧任务终局质量。
    - [ReEmbody：零样本跨本体数据迁移](../../updates/2026-12-09/#reembody) · 2026-12-09
+   - [Game2Bot：游戏化具身对齐](../../updates/2026-12-09/#game2bot) · 2026-12-09
    - [ZGCM-1.5-27B：环境任务递归后训练](../../updates/2026-12-08/#zgcm-1-5-27b) · 2026-12-08
    - [Stencil：认证式冲突跨题迁移](../../updates/2026-12-08/#stencil) · 2026-12-08
    - [GRSP：跨任务泛化奖励自博弈](../../updates/2026-12-08/#grsp) · 2026-12-08
@@ -74,6 +77,7 @@ toc = true
    - [编程智能体能否在持续演化中避免遗忘？](../../updates/2026-11-06/#item-94) · 2026-11-06
    - [Continual AutoResearch：智能体能否跨任务持续学习](../../updates/2026-11-06/#continual-autoresearch) · 2026-11-06
 3. **路由隔离任务干扰**：任务规模扩大或域漂移时，按原型、任务簇、域归属或在线可靠性路由隔离适配器、提示、记忆与统计，比共享状态更新更稳；须验接口兼容，并在不确定时回退基座。
+   - [SLED-LoRA：无元数据流式专家发现](../../updates/2026-12-09/#sled-lora) · 2026-12-09
    - [RtR：冻结路由与适配识别解耦](../../updates/2026-12-05/#rtr) · 2026-12-05
    - [PONIX：方差感知专家路由](../../updates/2026-12-05/#ponix) · 2026-12-05
    - [SE-JEPA：分域巩固式世界模型自进化](../../updates/2026-12-02/#se-jepa) · 2026-12-02
@@ -90,6 +94,10 @@ toc = true
    - [CaRE：扩展至300+任务的持续学习架构](../../updates/2026-11-03/#care-300) · 2026-11-03
    - [CaLLM：基于非参数适配器路由的持续适应](../../updates/2026-10-29/#callm) · 2026-10-29
 4. **更新前控险后巩固**：持续更新前先界定行为变化、分布重叠及覆盖风险；更新中按可信度锚定旧能力、抑制平台期噪声但保留必要动力学，更新后回放并验域外累积能力。
+   - [TRSD：信赖域约束自蒸馏](../../updates/2026-12-09/#trsd) · 2026-12-09
+   - [TPSDA：文本锚点抑制双适配](../../updates/2026-12-09/#tpsda) · 2026-12-09
+   - [Seed Agent：持久状态自我改进](../../updates/2026-12-09/#seed-agent) · 2026-12-09
+   - [EWC-IA3：适配器几何抑制遗忘](../../updates/2026-12-09/#ewc-ia3) · 2026-12-09
    - [Theory of Adaptation and Retention：输入依赖式遗忘抑制](../../updates/2026-12-08/#theory-of-adaptation-and-retention) · 2026-12-08
    - [PANDA：源后验锚定开放集适应](../../updates/2026-12-08/#panda) · 2026-12-08
    - [严格稳定性：可靠计数能力上限](../../updates/2026-12-08/#item-64) · 2026-12-08
@@ -134,6 +142,7 @@ toc = true
    - [Timbre：面向无标签多模态测试时强化学习的可靠性感知调和共识](../../updates/2026-10-30/#timbre) · 2026-10-30
    - [PORTAL：何时应在测试时干预？](../../updates/2026-10-29/#portal) · 2026-10-29
 6. **相关记忆选择修订**：在线记忆应按任务状态、效用及误差复现性决定写入层级、强度和持久性，并用结果或反事实修订；诊断须绑定失效阶段并转为动作纠正，且管理版本、期限与衰减。
+   - [PAIRS：配对动作因果适应](../../updates/2026-12-09/#pairs) · 2026-12-09
    - [WebArena-Drift：漂移记忆评测与修复](../../updates/2026-12-08/#webarena-drift) · 2026-12-08
    - [Continual Orchestration Bench：策略变更下持续编排评测](../../updates/2026-12-03/#continual-orchestration-bench) · 2026-12-03
    - [一步记忆：提升自博弈容错](../../updates/2026-12-02/#item-64) · 2026-12-02
@@ -249,7 +258,7 @@ toc = true
     - [SelfImprove-Bench：自改进智能体泛化能力评测](../../updates/2026-11-06/#selfimprove-bench) · 2026-11-06
     - [SARBLOH：空间感知主导 ARC-AGI-3 交互推理](../../updates/2026-11-06/#sarbloh-arc-agi-3) · 2026-11-06
     - [规模化 ConceptARC：评估推理模型的概念理解](../../updates/2026-11-06/#conceptarc) · 2026-11-06
-<!-- experience-seen: 2026-12-02/item-49 2026-12-02/item-64 2026-12-02/lit 2026-12-02/se-jepa 2026-12-02/steepest-paths-first-fisher 2026-12-03/cogarch 2026-12-03/continual-orchestration-bench 2026-12-03/item-68 2026-12-03/item-81 2026-12-03/item-94 2026-12-03/pac 2026-12-03/sedo 2026-12-03/self-validating-heuristics 2026-12-03/ssa 2026-12-04/grokking 2026-12-04/guard 2026-12-04/math-perturb-rlvr 2026-12-04/metaplan 2026-12-04/scaling-past-memorization 2026-12-05/arise 2026-12-05/counterplay 2026-12-05/grc 2026-12-05/item-125 2026-12-05/ponix 2026-12-05/rekap 2026-12-05/rlvr-2 2026-12-05/rtr 2026-12-05/veilgrpo 2026-12-08/agn 2026-12-08/algescope-rl 2026-12-08/blind-rl 2026-12-08/exact-restatements 2026-12-08/feynman-0-flash 2026-12-08/grsp 2026-12-08/idea-gap 2026-12-08/ipd 2026-12-08/item-131 2026-12-08/item-37 2026-12-08/item-64 2026-12-08/minrsi 2026-12-08/mxi-physicl 2026-12-08/panda 2026-12-08/stencil 2026-12-08/style-not-capability 2026-12-08/theory-of-adaptation-and-retention 2026-12-08/webarena-drift 2026-12-08/zgcm-1-5-27b 2026-12-09/reembody -->
+<!-- experience-seen: 2026-12-02/item-49 2026-12-02/item-64 2026-12-02/lit 2026-12-02/se-jepa 2026-12-02/steepest-paths-first-fisher 2026-12-03/cogarch 2026-12-03/continual-orchestration-bench 2026-12-03/item-68 2026-12-03/item-81 2026-12-03/item-94 2026-12-03/pac 2026-12-03/sedo 2026-12-03/self-validating-heuristics 2026-12-03/ssa 2026-12-04/grokking 2026-12-04/guard 2026-12-04/math-perturb-rlvr 2026-12-04/metaplan 2026-12-04/scaling-past-memorization 2026-12-05/arise 2026-12-05/counterplay 2026-12-05/grc 2026-12-05/item-125 2026-12-05/ponix 2026-12-05/rekap 2026-12-05/rlvr-2 2026-12-05/rtr 2026-12-05/veilgrpo 2026-12-08/agn 2026-12-08/algescope-rl 2026-12-08/blind-rl 2026-12-08/exact-restatements 2026-12-08/feynman-0-flash 2026-12-08/grsp 2026-12-08/idea-gap 2026-12-08/ipd 2026-12-08/item-131 2026-12-08/item-37 2026-12-08/item-64 2026-12-08/minrsi 2026-12-08/mxi-physicl 2026-12-08/panda 2026-12-08/stencil 2026-12-08/style-not-capability 2026-12-08/theory-of-adaptation-and-retention 2026-12-08/webarena-drift 2026-12-08/zgcm-1-5-27b 2026-12-09/arc 2026-12-09/ewc-ia3 2026-12-09/game2bot 2026-12-09/pairs 2026-12-09/reembody 2026-12-09/routedumb 2026-12-09/seed-agent 2026-12-09/sled-lora 2026-12-09/spm 2026-12-09/tpsda 2026-12-09/trsd 2026-12-09/weld -->
 <!-- research-experience:end -->
 
 ## 相关工作

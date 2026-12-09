@@ -44,6 +44,7 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **混合长上下文架构**：长上下文宜用线性或循环状态管全局、局部注意力保精度；动态Top-k稀疏注意力在有限深度有结构性瓶颈。视觉记忆可独立扩展，循环状态需选择性写入并保护长寿命误差方向。
+   - [SCALE：分数自适应稀疏索引](../../updates/2026-12-09/#scale) · 2026-12-09
    - [PickPack：稀疏注意力扩展百万上下文](../../updates/2026-12-05/#pickpack) · 2026-12-05
    - [Hybrid-Recast：低成本混合架构改造](../../updates/2026-12-05/#hybrid-recast) · 2026-12-05
    - [Ark：逐词元注意力核路由](../../updates/2026-12-05/#ark) · 2026-12-05
@@ -82,6 +83,7 @@ toc = true
    - [长上下文混合架构：线性注意力与滑窗注意力的协同机制](../../updates/2026-11-01/#item-11) · 2026-11-01
    - [文心 Unlimited OCR 2 开源：KV 缓存降低 96%](../../updates/2026-10-29/#unlimited-ocr-2-kv-96) · 2026-10-29
 2. **模型看有效算力**：评估大模型应看激活参数、每Token计算、通信、缓存与全任务成本；模型结构、分片和算子须适配硬件，纸面规模只有转化为稳定吞吐才有价值。
+   - [SDA：通道分组衰减门控](../../updates/2026-12-09/#sda) · 2026-12-09
    - [MSA2：软硬件协同稀疏注意力](../../updates/2026-12-08/#msa2) · 2026-12-08
    - [MiniMax-M4：受限算力下协同扩展](../../updates/2026-12-08/#minimax-m4) · 2026-12-08
    - [MiniMax M4：国产芯软硬协同扩展](../../updates/2026-12-04/#minimax-m4) · 2026-12-04
@@ -136,7 +138,8 @@ toc = true
    - [LOWN：证书引导视觉路由加速扩散视觉语言模型](../../updates/2026-10-31/#lown) · 2026-10-31
    - [扩散智能发布350亿参数Agent模型Clover-35B-A3B](../../updates/2026-10-30/#350-agent-clover-35b-a3b) · 2026-10-30
    - [GUI-JEPA：基于候选条件潜变量的移动端 GUI 智能体快速动作策略](../../updates/2026-10-29/#gui-jepa-gui) · 2026-10-29
-4. **训练配方分步验证**：规模训练应联动容量、数据难度、学习率与通信，并用早期检查点预测轨迹；连续生成离散词元时，噪声设计须对齐词元可辨认临界点。
+4. **训练配方分步验证**：规模训练应联动容量、数据难度、学习率与通信，并用早期检查点预测轨迹；连续生成离散词元时，噪声须对齐可辨认临界点，混合细化与提交应共享结果价值。
+   - [ReLPO：共享势能信用分配](../../updates/2026-12-09/#relpo) · 2026-12-09
    - [Proact-VL2：开放式主动交互强化学习](../../updates/2026-12-05/#proact-vl2) · 2026-12-05
    - [FLUNG：离散感知语言流训练](../../updates/2026-12-05/#flung) · 2026-12-05
    - [AnyFlow 2.0：分布轨迹回归蒸馏](../../updates/2026-12-05/#anyflow-2-0) · 2026-12-05
@@ -232,6 +235,7 @@ toc = true
     - [面壁智能开源 MiniCPM-OCR 高效可信文档解析模型](../../updates/2026-10-30/#minicpm-ocr) · 2026-10-30
     - [文心 Unlimited OCR 2 开源：KV 缓存降低 96%](../../updates/2026-10-29/#unlimited-ocr-2-kv-96) · 2026-10-29
 12. **小模型靠任务化补偿**：边界明确的任务上，专用数据、非生成式评分、置信校准与弃权可让小模型接近大模型并降本；选项任务还须保证格式鲁棒性及克隆不变性。
+    - [Nullspan：零生成单遍结构提取](../../updates/2026-12-09/#nullspan) · 2026-12-09
     - [Manina-4B-HD-1.0：单次前向移动界面定位](../../updates/2026-12-05/#manina-4b-hd-1-0) · 2026-12-05
     - [Osler：开放医疗决策模型](../../updates/2026-12-01/#osler) · 2026-12-01
     - [LightDecision-1：置换等变概率决策](../../updates/2026-12-01/#lightdecision-1) · 2026-12-01
@@ -318,7 +322,7 @@ toc = true
     - [商汤开源循环架构模型 SenseNova Loop-9B-Preview](../../updates/2026-11-03/#sensenova-loop-9b-preview) · 2026-11-03
     - [LARC：统一多模态模型的连续空间潜在推理](../../updates/2026-11-03/#larc) · 2026-11-03
     - [Mistral发布万亿参数开放权重模型Large 4](../../updates/2026-10-31/#mistral-large-4) · 2026-10-31
-<!-- experience-seen: 2026-12-02/direct-access-attention 2026-12-02/infix-v1 2026-12-02/looptitan 2026-12-02/met 2026-12-02/mundo 2026-12-02/sampler-drift 2026-12-02/semantic-forcing 2026-12-02/slai-t-rex-v2 2026-12-02/spanner 2026-12-02/sparse-transformer 2026-12-02/step-5-token 2026-12-02/tractus 2026-12-02/universal-scaling-law 2026-12-03/apt 2026-12-03/cudnn-linear-attention 2026-12-03/dla-kv 2026-12-03/ergo 2026-12-03/glm-5-4 2026-12-03/gmoe 2026-12-03/item-54 2026-12-03/leanwam 2026-12-03/lfm3 2026-12-03/life-vlr 2026-12-03/pheromonelm 2026-12-03/sage-interaction 2026-12-04/beers-vlm 2026-12-04/diffusionpond 2026-12-04/driveblox 2026-12-04/fwdit-dit 2026-12-04/lightnav-0-5 2026-12-04/minimax-m4 2026-12-04/motubrain-2-0 2026-12-04/seed-scaling 2026-12-04/wegen2 2026-12-05/anyflow-2-0 2026-12-05/ark 2026-12-05/flung 2026-12-05/hy4 2026-12-05/hybrid-recast 2026-12-05/manina-4b-hd-1-0 2026-12-05/minimax-m4 2026-12-05/pickpack 2026-12-05/proact-vl2 2026-12-05/recurloop-transformer 2026-12-05/swm2 2026-12-08/blip-3d 2026-12-08/easyswitch 2026-12-08/edgerock-4b 2026-12-08/latent-depth-recursion 2026-12-08/minimax-m4 2026-12-08/msa2 2026-12-08/pok-world 2026-12-08/spirit-v1-8 2026-12-08/vlx-decide 2026-12-08/zoooo-wm 2026-12-09/manyup 2026-12-09/unified-continuous-diffusion 2026-12-09/unigaussiangpt 2026-12-09/vidu-s3 -->
+<!-- experience-seen: 2026-12-02/direct-access-attention 2026-12-02/infix-v1 2026-12-02/looptitan 2026-12-02/met 2026-12-02/mundo 2026-12-02/sampler-drift 2026-12-02/semantic-forcing 2026-12-02/slai-t-rex-v2 2026-12-02/spanner 2026-12-02/sparse-transformer 2026-12-02/step-5-token 2026-12-02/tractus 2026-12-02/universal-scaling-law 2026-12-03/apt 2026-12-03/cudnn-linear-attention 2026-12-03/dla-kv 2026-12-03/ergo 2026-12-03/glm-5-4 2026-12-03/gmoe 2026-12-03/item-54 2026-12-03/leanwam 2026-12-03/lfm3 2026-12-03/life-vlr 2026-12-03/pheromonelm 2026-12-03/sage-interaction 2026-12-04/beers-vlm 2026-12-04/diffusionpond 2026-12-04/driveblox 2026-12-04/fwdit-dit 2026-12-04/lightnav-0-5 2026-12-04/minimax-m4 2026-12-04/motubrain-2-0 2026-12-04/seed-scaling 2026-12-04/wegen2 2026-12-05/anyflow-2-0 2026-12-05/ark 2026-12-05/flung 2026-12-05/hy4 2026-12-05/hybrid-recast 2026-12-05/manina-4b-hd-1-0 2026-12-05/minimax-m4 2026-12-05/pickpack 2026-12-05/proact-vl2 2026-12-05/recurloop-transformer 2026-12-05/swm2 2026-12-08/blip-3d 2026-12-08/easyswitch 2026-12-08/edgerock-4b 2026-12-08/latent-depth-recursion 2026-12-08/minimax-m4 2026-12-08/msa2 2026-12-08/pok-world 2026-12-08/spirit-v1-8 2026-12-08/vlx-decide 2026-12-08/zoooo-wm 2026-12-09/causilo-1-5 2026-12-09/manyup 2026-12-09/nullspan 2026-12-09/relpo 2026-12-09/scale 2026-12-09/sda 2026-12-09/unified-continuous-diffusion 2026-12-09/unigaussiangpt 2026-12-09/vidu-s3 -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -75,6 +75,8 @@ toc = true
    - [LARK：用 Lean 形式化验证 LLM 生成的 GPU Kernel](../../updates/2026-11-06/#lark-lean-llm-gpu-kernel) · 2026-11-06
    - [CompressionBench：编码智能体自主压缩 LLM 评测](../../updates/2026-11-06/#compressionbench-llm) · 2026-11-06
 3. **跨栈联合优化**：先建模引擎层级依赖和硬件能力，再联动模型、算法、内核、存储、通信与调度；单层最优常非端到端最优。
+   - [SDA：通道分组衰减门控](../../updates/2026-12-09/#sda) · 2026-12-09
+   - [QScientist：智能体搜索部署量化方案](../../updates/2026-12-09/#qscientist) · 2026-12-09
    - [MFlashKV：SSD分层KV缓存](../../updates/2026-12-08/#mflashkv-ssd-kv) · 2026-12-08
    - [KACoBench：内核算法协同优化评测](../../updates/2026-12-05/#kacobench) · 2026-12-05
    - [AutoCache：智能体搜索前缀缓存压缩](../../updates/2026-12-05/#autocache) · 2026-12-05
@@ -150,7 +152,8 @@ toc = true
 9. **状态分叉复用**：树状决策和并行 rollout 应精确分叉执行状态并共享公共前缀，避免复制工作区与重复预填充。
    - [Flide：以精确状态分叉加速决策推理](../../updates/2026-11-12/#flide) · 2026-11-12
    - [BunshinRL：面向智能体强化学习的低内存工作空间分叉系统](../../updates/2026-11-12/#bunshinrl) · 2026-11-12
-10. **免训练配置搜索**：先按状态生命周期搜索逐层稀疏、量化与缓存近似并设精度门控；持续改写状态宜保高精度，静态快照可激进量化，冻结权重常能换取显著收益。
+10. **免训练配置搜索**：按状态生命周期与跨轮稳定性搜索稀疏、量化、缓存近似和复用：频繁改写状态保高精度，稳定位置可复用或激进量化，并以周期刷新保留修订能力。
+    - [Rider：回滚感知缓存加速](../../updates/2026-12-09/#rider) · 2026-12-09
     - [StateTier：动静态分精度缓存](../../updates/2026-12-08/#statetier) · 2026-12-08
     - [SelfQuant：固定预算自量化](../../updates/2026-12-02/#selfquant) · 2026-12-02
     - [QDA：智能体闭环量化设计](../../updates/2026-11-19/#qda) · 2026-11-19
@@ -186,7 +189,7 @@ toc = true
     - [OpenShell：可定制权限的智能体安全运行时](../../updates/2026-12-02/#openshell) · 2026-12-02
     - [Codex 沙箱：跨平台权限隔离](../../updates/2026-11-19/#codex) · 2026-11-19
     - [CubeSandbox：状态化微虚拟机沙箱](../../updates/2026-11-18/#cubesandbox) · 2026-11-18
-<!-- experience-seen: 2026-12-01/a2optimizer-gpu 2026-12-01/enginetailor 2026-12-01/gpu 2026-12-01/indexserve 2026-12-01/kernelquest 2026-12-01/mcp 2026-12-01/millie-2 2026-12-01/omokage-gpu 2026-12-01/online-learning-for-llms 2026-12-01/pocketrl 2026-12-01/zenmargin-fp4 2026-12-02/openshell 2026-12-02/selfquant 2026-12-02/slai-t-rex-v2 2026-12-02/swe-gpu-bench-gpu 2026-12-03/car-kv-kv 2026-12-03/cudnn-linear-attention 2026-12-03/fft 2026-12-03/glm-5-4 2026-12-03/item-86 2026-12-03/sealkv 2026-12-04/seed-scaling 2026-12-05/agent-memory-scaling-laws 2026-12-05/ascendinfrabench 2026-12-05/autocache 2026-12-05/kacobench 2026-12-05/rsinfer 2026-12-08/anydev-auto 2026-12-08/armil 2026-12-08/ascendllm 2026-12-08/cuda 2026-12-08/ewokos-kuda-gpu 2026-12-08/item-57 2026-12-08/mflashkv-ssd-kv 2026-12-08/nacra 2026-12-08/oak-forge 2026-12-08/sks 2026-12-08/spirit 2026-12-08/statetier -->
+<!-- experience-seen: 2026-12-02/openshell 2026-12-02/selfquant 2026-12-02/slai-t-rex-v2 2026-12-02/swe-gpu-bench-gpu 2026-12-03/car-kv-kv 2026-12-03/cudnn-linear-attention 2026-12-03/fft 2026-12-03/glm-5-4 2026-12-03/item-86 2026-12-03/sealkv 2026-12-04/seed-scaling 2026-12-05/agent-memory-scaling-laws 2026-12-05/ascendinfrabench 2026-12-05/autocache 2026-12-05/kacobench 2026-12-05/rsinfer 2026-12-08/anydev-auto 2026-12-08/armil 2026-12-08/ascendllm 2026-12-08/cuda 2026-12-08/ewokos-kuda-gpu 2026-12-08/item-57 2026-12-08/mflashkv-ssd-kv 2026-12-08/nacra 2026-12-08/oak-forge 2026-12-08/sks 2026-12-08/spirit 2026-12-08/statetier 2026-12-09/qscientist 2026-12-09/rider 2026-12-09/sda -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -47,8 +47,11 @@ NewHarness（new harness product watch）是本站的横向跟踪方向。与 [H
 1. **运行时可控性**：开发者型 Harness 应提供运行中介入、子智能体干预与失败原因展示，避免自主执行成为不可控黑箱。
    - [Claude Code：本地配置起草与子智能体干预](../../updates/2026-12-05/#claude-code) · 2026-12-05
 2. **结构化工具边界**：面向小模型的 Harness 宜用封装工具与有状态环境约束行动空间，同时保留代码扩展性，以提高工作流可靠性与迁移性。
+   - [DeciderGraph：程序图约束的低成本执行](../../updates/2026-12-09/#decidergraph) · 2026-12-09
    - [VideoPkg：代码即行动视频工具包](../../updates/2026-12-08/#videopkg) · 2026-12-08
-<!-- experience-seen: 2026-12-05/autocon 2026-12-05/careharness 2026-12-05/claude-code 2026-12-05/item-99 2026-12-05/veripower 2026-12-08/videopkg -->
+3. **技能渐进披露**：大规模技能库应按任务分级加载，而非让技能常驻提示词；路由描述须具体，否则上下文节省会转化为技能误选。
+   - [Claude Skills：三级按需加载省Token](../../updates/2026-12-09/#claude-skills-token) · 2026-12-09
+<!-- experience-seen: 2026-12-05/autocon 2026-12-05/careharness 2026-12-05/claude-code 2026-12-05/item-99 2026-12-05/veripower 2026-12-08/videopkg 2026-12-09/claude-skills-token 2026-12-09/decidergraph 2026-12-09/minimax-code -->
 <!-- research-experience:end -->
 
 ## 相关工作

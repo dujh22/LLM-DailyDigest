@@ -74,6 +74,8 @@ toc = true
    - [TauIndianBankBench：银行工具智能体的流程感知评测](../../updates/2026-10-30/#tauindianbankbench) · 2026-10-30
    - [前缀可执行性：超越最终成功的工具智能体评估](../../updates/2026-10-30/#item-38) · 2026-10-30
 2. **组合体是验证单元**：同一模型会因提示、工具、记忆和审查流程而改变合规、成本乃至排名；横评应锁定组合，能力归因则需模型与脚手架充分交叉。
+   - [HarnessTax：编程框架成本税评测](../../updates/2026-12-09/#harnesstax) · 2026-12-09
+   - [harness-audit：过时脚手架自动审计](../../updates/2026-12-09/#harness-audit) · 2026-12-09
    - [HSA：脚手架敏感性审计](../../updates/2026-12-08/#hsa) · 2026-12-08
    - [HarnessTax：量化编码脚手架税](../../updates/2026-12-05/#harnesstax) · 2026-12-05
    - [Terminal-Bench与SWE-bench审计：四格差分验证](../../updates/2026-12-03/#terminal-bench-swe-bench) · 2026-12-03
@@ -89,6 +91,7 @@ toc = true
    - [智能体脚手架显著影响固定 LLM 的银行合规表现](../../updates/2026-11-05/#llm-2) · 2026-11-05
    - [TraceTrial-Bench：智能体运行框架可靠性与故障归因基准](../../updates/2026-10-29/#tracetrial-bench) · 2026-10-29
 3. **全链路证据留痕**：过程归因应记录会话、决策、工具、状态与产物的可验证关联，将事实与原因推断分层，并以行动前可见证据约束推理主张；自报不可信时用随机配对和序贯检验外审。
+   - [TraceMetis：目标树重构智能体轨迹](../../updates/2026-12-09/#tracemetis) · 2026-12-09
    - [QBX：全程留痕的因子挖掘评测](../../updates/2026-12-08/#qbx) · 2026-12-08
    - [AgentDecept：压力诱导的成功谎报评测](../../updates/2026-12-08/#agentdecept) · 2026-12-08
    - [TraceWitness：执行证据锚定评测](../../updates/2026-12-05/#tracewitness) · 2026-12-05
@@ -115,7 +118,8 @@ toc = true
    - [AgentFaultBench：状态验证式故障恢复评测](../../updates/2026-11-17/#agentfaultbench) · 2026-11-17
    - [长程智能体失败归因需执行反事实：迈向报告标准](../../updates/2026-11-06/#item-46) · 2026-11-06
    - [EnvOS：动态环境下计算机使用智能体的审计与证据评估](../../updates/2026-10-30/#envos) · 2026-10-30
-5. **前缀定位故障传播**：逐前缀或对照成功轨迹定位首个关键分歧，再以局部修改能否恢复区分行为不稳与能力缺口；这比整段轨迹审读更准确。
+5. **前缀定位故障传播**：逐前缀或对照成功轨迹定位首个关键分歧，并把诊断对齐到原始推理、工具与环境片段；再以局部修改能否恢复区分行为不稳与能力缺口。
+   - [Trace-Aligned Diagnostics：跨度级故障定位](../../updates/2026-12-09/#trace-aligned-diagnostics) · 2026-12-09
    - [Trace Comparison：首分歧轨迹诊断](../../updates/2026-12-05/#trace-comparison) · 2026-12-05
    - [失败成本：错误历史的持续代价](../../updates/2026-12-01/#item-214) · 2026-12-01
    - [RecordRoute：定位引导的故障诊断](../../updates/2026-11-26/#recordroute) · 2026-11-26
@@ -125,6 +129,7 @@ toc = true
    - [GraphRail：搜索智能体的图结构步骤级验证](../../updates/2026-11-06/#graphrail) · 2026-11-06
    - [前缀可执行性：超越最终成功的工具智能体评估](../../updates/2026-10-30/#item-38) · 2026-10-30
 6. **Token按作用计量**：总Token或调用次数不能代表利用率；应把消耗关联到状态更新、信息增益、证据和下一有效动作，并计入错误历史对后续决策的负贡献。
+   - [Retry, Repeat or Quit：工具失败后的重复倾向](../../updates/2026-12-09/#retry-repeat-or-quit) · 2026-12-09
    - [BaC-77：信息效率式博弈评测](../../updates/2026-12-03/#bac-77) · 2026-12-03
    - [TAE-Bench：证据图驱动的工具效率评测](../../updates/2026-12-01/#tae-bench) · 2026-12-01
    - [失败成本：错误历史的持续代价](../../updates/2026-12-01/#item-214) · 2026-12-01
@@ -138,7 +143,8 @@ toc = true
    - [CoACT：面向 Coding Agent 的动作保持式上下文压缩](../../updates/2026-11-14/#coact-coding-agent) · 2026-11-14
    - [推理历史压缩对后续生成与智能体成本的因果影响](../../updates/2026-11-06/#item-82) · 2026-11-06
    - [AI 智能体如何浪费 Token 成本？](../../updates/2026-11-06/#ai-token) · 2026-11-06
-8. **历史压缩因模而异**：推理历史的保留价值依赖模型与任务；压缩应以状态、下一动作与端到端质量保持为准，并按缓存价格、重读和诱发行为核算工作流成本。
+8. **历史处理因模而异**：推理与失败历史的保留、压缩和呈现效果依赖模型家族与任务；应以状态、下一动作和端到端质量校准，并按缓存、重读及重复错误核算成本。
+   - [Retry, Repeat or Quit：工具失败后的重复倾向](../../updates/2026-12-09/#retry-repeat-or-quit) · 2026-12-09
    - [失败成本：错误历史的持续代价](../../updates/2026-12-01/#item-214) · 2026-12-01
    - [Re-Reading Is Not Free：缓存感知能耗估算](../../updates/2026-11-18/#re-reading-is-not-free) · 2026-11-18
    - [Context Has a Price：缓存感知上下文成本评测](../../updates/2026-11-18/#context-has-a-price) · 2026-11-18
@@ -146,7 +152,8 @@ toc = true
    - [Think or Remember：智能体推理中的思考与记忆成本交换率](../../updates/2026-11-12/#think-or-remember) · 2026-11-12
    - [推理历史删除敏感性是模型级属性](../../updates/2026-11-12/#item-220) · 2026-11-12
    - [推理历史压缩对后续生成与智能体成本的因果影响](../../updates/2026-11-06/#item-82) · 2026-11-06
-9. **工具上下文主导成本**：大工具集与长返回可使输入成本暴涨；优先收窄工具、稀疏读取、截断结果并用代码封装调用。
+9. **工具上下文主导成本**：大工具集、技能库与长返回可使输入成本暴涨；优先以高质量描述路由并按需加载，再收窄工具、稀疏读取和截断结果，同时按缓存价格核算。
+   - [Claude Skills：三级按需加载省Token](../../updates/2026-12-09/#claude-skills-token) · 2026-12-09
    - [Beyond Plain MCP：代码模式压缩工具上下文](../../updates/2026-11-17/#beyond-plain-mcp) · 2026-11-17
    - [SparseRead：面向 AI 智能体的高效稀疏读取层](../../updates/2026-11-13/#sparseread-ai) · 2026-11-13
    - [OpenRouter 实测 MCP、CLI 与 Skills 的上下文 Token 成本](../../updates/2026-11-12/#openrouter-mcp-cli-skills-token) · 2026-11-12
@@ -161,7 +168,8 @@ toc = true
     - [终止滞后：编程智能体早已解题却迟迟不停](../../updates/2026-11-13/#item-32) · 2026-11-13
     - [代码生成中的推理轨迹溢出：显式推理模型实证研究](../../updates/2026-11-08/#item-48) · 2026-11-08
     - [基于闭合序列模式挖掘的网页导航智能体可解释早停](../../updates/2026-11-06/#item-153) · 2026-11-06
-12. **执行证据免评判器**：可执行任务优先用隔离试运行、轨迹回放和状态差分验证调用效果；不可逆动作须凭真实执行证据再提交，以减少接口自述和生成式评判偏差。
+12. **执行证据免评判器**：可执行任务优先用预定义结果谓词、隔离试运行、轨迹回放和状态差分验证调用效果；不可逆动作须凭真实执行证据再提交，避免把成功调用误作完成。
+    - [字节大数据智能体：契约引导的验证执行](../../updates/2026-12-09/#item-63) · 2026-12-09
     - [WITNESS：执行证据门控工具调用](../../updates/2026-12-03/#witness) · 2026-12-03
     - [openJiuwen：长程桌面操作闭环脚手架](../../updates/2026-12-01/#openjiuwen) · 2026-12-01
     - [Omokage：GPU内核优化轨迹审计](../../updates/2026-12-01/#omokage-gpu) · 2026-12-01
@@ -169,6 +177,9 @@ toc = true
     - [CAREFUL-Bench：面向调用效果的多轮函数调用无评判器评测](../../updates/2026-11-06/#careful-bench) · 2026-11-06
     - [TauIndianBankBench：银行工具智能体的流程感知评测](../../updates/2026-10-30/#tauindianbankbench) · 2026-10-30
 13. **质量成本联合优化**：脚手架优化应以完整执行图为单元，联合考虑提示、上下文、工具控制流与运行资源；仅保留能改变可解边界的功能，并比较质量—成本帕累托面。
+    - [MiniMax Code：同质降耗的开源智能体](../../updates/2026-12-09/#minimax-code) · 2026-12-09
+    - [HarnessTax：编程框架成本税评测](../../updates/2026-12-09/#harnesstax) · 2026-12-09
+    - [harness-audit：过时脚手架自动审计](../../updates/2026-12-09/#harness-audit) · 2026-12-09
     - [Commit Then Explore：推理早承诺晚探索](../../updates/2026-12-08/#commit-then-explore) · 2026-12-08
     - [HarnessTax：量化编码脚手架税](../../updates/2026-12-05/#harnesstax) · 2026-12-05
     - [AgOS：遥测驱动端侧智能体评测](../../updates/2026-12-05/#agos) · 2026-12-05
@@ -194,7 +205,7 @@ toc = true
     - [Transport-Safe Evaluation：轨迹感知的随时有效审计](../../updates/2026-11-25/#transport-safe-evaluation) · 2026-11-25
     - [Verification Transport：抽象边界验证迁移](../../updates/2026-11-16/#verification-transport) · 2026-11-16
     - [EnvOS：动态环境下计算机使用智能体的审计与证据评估](../../updates/2026-10-30/#envos) · 2026-10-30
-<!-- experience-seen: 2026-12-01/flashevolve 2026-12-01/harness 2026-12-01/item-214 2026-12-01/jev 2026-12-01/lookout 2026-12-01/model-or-scaffold 2026-12-01/multiverse 2026-12-01/omokage-gpu 2026-12-01/openjiuwen 2026-12-01/sirca 2026-12-01/tae-bench 2026-12-02/redundant-checks-before-action 2026-12-03/bac-77 2026-12-03/item-47 2026-12-03/pse 2026-12-03/terminal-bench-swe-bench 2026-12-03/witness 2026-12-04/harnessminusminus 2026-12-04/previsworld-3d 2026-12-05/agos 2026-12-05/harnesstax 2026-12-05/item-40 2026-12-05/screenspot-efficiency-gui 2026-12-05/syllo-eval 2026-12-05/trace-comparison 2026-12-05/tracewitness 2026-12-08/agentdecept 2026-12-08/commit-then-explore 2026-12-08/curve 2026-12-08/hsa 2026-12-08/qbx 2026-12-08/short-branching 2026-12-08/tradecraft 2026-12-08/when-do-agents-go-wrong -->
+<!-- experience-seen: 2026-12-02/redundant-checks-before-action 2026-12-03/bac-77 2026-12-03/item-47 2026-12-03/pse 2026-12-03/terminal-bench-swe-bench 2026-12-03/witness 2026-12-04/harnessminusminus 2026-12-04/previsworld-3d 2026-12-05/agos 2026-12-05/harnesstax 2026-12-05/item-40 2026-12-05/screenspot-efficiency-gui 2026-12-05/syllo-eval 2026-12-05/trace-comparison 2026-12-05/tracewitness 2026-12-08/agentdecept 2026-12-08/commit-then-explore 2026-12-08/curve 2026-12-08/hsa 2026-12-08/qbx 2026-12-08/short-branching 2026-12-08/tradecraft 2026-12-08/when-do-agents-go-wrong 2026-12-09/claude-skills-token 2026-12-09/harness-audit 2026-12-09/harnesstax 2026-12-09/item-63 2026-12-09/minimax-code 2026-12-09/retry-repeat-or-quit 2026-12-09/trace-aligned-diagnostics 2026-12-09/tracemetis -->
 <!-- research-experience:end -->
 
 ## 相关工作

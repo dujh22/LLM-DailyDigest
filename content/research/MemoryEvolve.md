@@ -43,6 +43,8 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **决策效用选忆**：固定预算下应按决策边际贡献筛选，联合评估更新、冲突、互补、不确定性降低及未来可访问性；逐轮信用用反事实估计，并分开归因质量收益与违规代价。
+   - [RAEM：后见归因式情景记忆](../../updates/2026-12-09/#raem) · 2026-12-09
+   - [CORE-MAS：反事实可恢复记忆](../../updates/2026-12-09/#core-mas) · 2026-12-09
    - [Ouroboros：智能体资产生命周期管理](../../updates/2026-12-08/#ouroboros) · 2026-12-08
    - [MEMENTO：重读式无查询缓存压缩](../../updates/2026-12-08/#memento) · 2026-12-08
    - [DejaVuBench：超长程经验学习评测](../../updates/2026-12-08/#dejavubench) · 2026-12-08
@@ -80,6 +82,8 @@ toc = true
    - [检索即遍历：面向有状态长上下文智能体的价值索引记忆](../../updates/2026-10-30/#item-68) · 2026-10-30
    - [Select-TTT：查询条件化的选择性快速权重更新](../../updates/2026-10-29/#select-ttt) · 2026-10-29
 2. **写入期结构化**：写入时完成事件绑定、层级切分与跨模态对齐并保留原文；检索边界可随查询沿共同对象或已发现证据动态扩展，避免固定单元和预摘要丢失细节。
+   - [Nomi-Mem：稀疏稠密记忆自组织](../../updates/2026-12-09/#nomi-mem) · 2026-12-09
+   - [DualMem：角色条件化双重记忆](../../updates/2026-12-09/#dualmem) · 2026-12-09
    - [REMMI：检索工具化记忆组织](../../updates/2026-12-08/#remmi) · 2026-12-08
    - [E2Mem：语义边界驱动记忆演化](../../updates/2026-12-05/#e2mem) · 2026-12-05
    - [Schema-Mem：事实图谱式演化记忆](../../updates/2026-12-04/#schema-mem) · 2026-12-04
@@ -135,6 +139,8 @@ toc = true
    - [MemSteer：从用户历史生成监督信号以优化智能体记忆](../../updates/2026-10-30/#memsteer) · 2026-10-30
    - [ProactMem：面向事件驱动 LLM 智能体的主动记忆](../../updates/2026-10-29/#proactmem-llm) · 2026-10-29
 4. **可恢复记忆压缩**：压缩应分离不可变原始证据与可恢复的多分辨率索引；固定容量状态须按多时间尺度联合上下文与既有记忆更新，抑制写入干扰、保留组合结构并约束递归一致性。
+   - [少量远距键解释上下文增益](../../updates/2026-12-09/#item-27) · 2026-12-09
+   - [Context Bookmarking：可恢复上下文压缩](../../updates/2026-12-09/#context-bookmarking) · 2026-12-09
    - [RefMem：可刷新自适应KV记忆](../../updates/2026-12-08/#refmem-kv) · 2026-12-08
    - [MEMENTO：重读式无查询缓存压缩](../../updates/2026-12-08/#memento) · 2026-12-08
    - [EffiMem：保真与缓存联合优化](../../updates/2026-12-08/#effimem) · 2026-12-08
@@ -170,7 +176,10 @@ toc = true
    - [无需长上下文：频繁压缩与语义状态空间模型](../../updates/2026-11-06/#item-50) · 2026-11-06
    - [Anchor：跨层循环状态增强长上下文检索](../../updates/2026-11-06/#anchor) · 2026-11-06
    - [Falcon快速权重注意力实现持续学习](../../updates/2026-11-02/#falcon) · 2026-11-02
-5. **版本感知更新**：记忆更新须管理版本、适用边界、强度与期限，并在写前预测损伤、调用前重验关键前提；变化时沿依赖图选择性失效并局部修复。
+5. **版本感知更新**：记忆更新须管理版本、适用边界、强度与期限，并让结构模式与内容双向校验；变化时写前预测损伤、调用前重验前提，沿依赖图选择性失效并局部修复。
+   - [The Hegel Machine：假设谱系式递归改进](../../updates/2026-12-09/#the-hegel-machine) · 2026-12-09
+   - [SOMem：模式与内容联合维护](../../updates/2026-12-09/#somem) · 2026-12-09
+   - [Exact-Diff：解耦擦写扩展记忆容量](../../updates/2026-12-09/#exact-diff) · 2026-12-09
    - [WebArena-Drift：漂移记忆评测与修复](../../updates/2026-12-08/#webarena-drift) · 2026-12-08
    - [Ouroboros：智能体资产生命周期管理](../../updates/2026-12-08/#ouroboros) · 2026-12-08
    - [情境适用性建模：四维偏好记忆检索](../../updates/2026-12-08/#item-63) · 2026-12-08
@@ -205,7 +214,8 @@ toc = true
    - [TrackMem：追踪长程金融对话中的动态信念](../../updates/2026-11-03/#trackmem) · 2026-11-03
    - [StreamVibe：面向意图演变的主动式视频智能体](../../updates/2026-10-29/#streamvibe) · 2026-10-29
    - [HABIT-Bench：评估智能体从长期弱证据中归纳用户习惯](../../updates/2026-10-29/#habit-bench) · 2026-10-29
-6. **技能化经验复用**：可复用经验应组织为带执行顺序、纠错类别、入口退出与交接条件、来源及验证证据的技能；检索与介入须随任务进度校准，更新后验收受保护能力并允许回退。
+6. **技能化经验复用**：可复用经验应组织为带执行顺序、纠错类别、入口退出与交接条件、来源及验证证据的技能；失败须反向归因到步骤，更新后验收受保护能力并允许回退。
+   - [Forth-and-Back：反向失败归因](../../updates/2026-12-09/#forth-and-back) · 2026-12-09
    - [SnowBall：执行经验递归复用](../../updates/2026-12-08/#snowball) · 2026-12-08
    - [SkillRSI：技能编排预编译](../../updates/2026-12-08/#skillrsi) · 2026-12-08
    - [S-Code：验证经验与共享技能](../../updates/2026-12-08/#s-code) · 2026-12-08
@@ -265,6 +275,7 @@ toc = true
    - [ReScopeBench：演化环境中的智能体经验生命周期评测](../../updates/2026-11-06/#rescopebench) · 2026-11-06
    - [Meta提出路由式持续学习架构Routed CL](../../updates/2026-11-03/#meta-routed-cl) · 2026-11-03
 8. **双形态记忆协同**：保真情景证据宜留在外部记忆，隐含规律可固化为随轨迹更新的潜在状态或模块化参数；调用时须仲裁冲突，并约束内化更新的迁移稳定性。
+   - [EnMem：显隐分离式直觉记忆](../../updates/2026-12-09/#enmem) · 2026-12-09
    - [CompactSkills：压缩技能的潜层操控](../../updates/2026-12-08/#compactskills) · 2026-12-08
    - [Mem-∞：测试时演化记忆嵌入](../../updates/2026-12-05/#mem) · 2026-12-05
    - [MeT：独立扩展视觉记忆](../../updates/2026-12-02/#met) · 2026-12-02
@@ -319,6 +330,8 @@ toc = true
    - [MoLRSI：面向分子发现的递归自我改进智能体](../../updates/2026-10-30/#molrsi) · 2026-10-30
    - [MemSteer：从用户历史生成监督信号以优化智能体记忆](../../updates/2026-10-30/#memsteer) · 2026-10-30
 10. **成本内化决策**：记忆策略应联合优化成功率、步骤、词元和服务成本；检索前可用紧凑全局状态决定是否及如何访问历史，并以同环境经验持续校准资源调度。
+    - [Threshold-able Hybrid Search：稀有元数据加权拒答](../../updates/2026-12-09/#threshold-able-hybrid-search) · 2026-12-09
+    - [FlashMEM：按需取证与KV复用](../../updates/2026-12-09/#flashmem-kv) · 2026-12-09
     - [RefMem：可刷新自适应KV记忆](../../updates/2026-12-08/#refmem-kv) · 2026-12-08
     - [EffiMem：保真与缓存联合优化](../../updates/2026-12-08/#effimem) · 2026-12-08
     - [SQE：低置信查询选择性扩展](../../updates/2026-12-01/#sqe) · 2026-12-01
@@ -370,7 +383,8 @@ toc = true
     - [SimplEvo：通过文本记忆演化提升具身智能体](../../updates/2026-11-12/#simplevo) · 2026-11-12
     - [SUMONE：即插即用智能体记忆摘要器](../../updates/2026-11-06/#sumone) · 2026-11-06
     - [ModelBlaster：跨模型、内核与硬件后端的学习增强优化智能体](../../updates/2026-11-06/#modelblaster) · 2026-11-06
-12. **评测链路校准**：记忆评测应固定证据，分解写入—保留—检索—使用，并用显式语义轴及覆盖、复杂度指标约束题集；具身任务再分离探索—推理—执行，以反事实和长间隔重访验真。
+12. **评测链路校准**：记忆评测应固定证据，分解写入—保留—检索—使用，并以语义轴、覆盖和复杂度约束题集；具身任务须排除当前观察捷径，以反事实和长间隔重访验真。
+    - [S²Mem：稀疏线索决策记忆](../../updates/2026-12-09/#s-mem) · 2026-12-09
     - [WebArena-Drift：漂移记忆评测与修复](../../updates/2026-12-08/#webarena-drift) · 2026-12-08
     - [Vendor Onboarding：长程状态正确性评测](../../updates/2026-12-08/#vendor-onboarding) · 2026-12-08
     - [PokéWorld：状态延续与成对滚动训练](../../updates/2026-12-08/#pok-world) · 2026-12-08
@@ -429,6 +443,7 @@ toc = true
     - [记忆陷阱：语言智能体从良性交互中过度泛化](../../updates/2026-11-08/#item-44) · 2026-11-08
     - [智能体自写交接摘要何时变成无依据指令？](../../updates/2026-11-06/#item-33) · 2026-11-06
 14. **状态证据分离**：长程交互应以紧凑结构维护目标、关系与行动痕迹，原始证据和工具结果独立持久化、按需重读；以判断、动作及崩溃续跑验收记忆是否被正确使用。
+    - [FlashMEM：按需取证与KV复用](../../updates/2026-12-09/#flashmem-kv) · 2026-12-09
     - [Vendor Onboarding：长程状态正确性评测](../../updates/2026-12-08/#vendor-onboarding) · 2026-12-08
     - [Perdura：运行时持久化任务状态](../../updates/2026-12-05/#perdura) · 2026-12-05
     - [LongMemOS：零模型写入的确定性记忆](../../updates/2026-12-05/#longmemos) · 2026-12-05
@@ -461,6 +476,7 @@ toc = true
     - [CORAL：面向长程智能体的认知资源自分配](../../updates/2026-10-30/#coral) · 2026-10-30
     - [TAM：以任务推进状态与监督增强 GUI 智能体能力](../../updates/2026-10-29/#tam-gui) · 2026-10-29
 15. **验收后再巩固**：失败反思、规则或技能修复不应直接固化；须逐项用留出任务或真实执行验收，并检查非目标回归，未通过则回滚隔离。
+    - [EvoSkillQA：回归门控技能演化](../../updates/2026-12-09/#evoskillqa) · 2026-12-09
     - [S-Code：验证经验与共享技能](../../updates/2026-12-08/#s-code) · 2026-12-08
     - [EvoRepair：跨漏洞经验复用](../../updates/2026-12-08/#evorepair) · 2026-12-08
     - [AscendLLM：经验驱动内核后训练](../../updates/2026-12-08/#ascendllm) · 2026-12-08
@@ -483,7 +499,7 @@ toc = true
     - [智能体需要睡眠吗？睡眠启发的记忆巩固](../../updates/2026-11-06/#item-129) · 2026-11-06
     - [Reglos：递归自我改进的自演化个人记忆智能体](../../updates/2026-11-05/#reglos) · 2026-11-05
     - [EvoGuard：缓解在线技能演化中的性能退化](../../updates/2026-11-05/#evoguard) · 2026-11-05
-<!-- experience-seen: 2026-12-02/ctrlb-recall 2026-12-02/embodiedexploregym 2026-12-02/h-mem 2026-12-02/heed 2026-12-02/insightpro 2026-12-02/met 2026-12-02/paintress 2026-12-02/se-jepa 2026-12-02/t4ct 2026-12-03/ask-forget-repair 2026-12-03/bayesian-graphical-memory 2026-12-03/continual-orchestration-bench 2026-12-03/d-acr 2026-12-03/dc-bench 2026-12-03/e2sg 2026-12-03/item-79 2026-12-03/kuafu-credit 2026-12-03/memtab 2026-12-03/mov-evol 2026-12-03/opinion-target-memory 2026-12-03/pheromonelm 2026-12-03/prism 2026-12-03/self-context 2026-12-03/tapmem 2026-12-04/agent-memory 2026-12-04/driveblox 2026-12-04/embodievo 2026-12-04/schema-mem 2026-12-04/sim 2026-12-05/agent-memory-scaling-laws 2026-12-05/dune 2026-12-05/e2mem 2026-12-05/emma 2026-12-05/esta-mem 2026-12-05/gapmem 2026-12-05/grc 2026-12-05/longmemos 2026-12-05/mem 2026-12-05/murl 2026-12-05/notetaker 2026-12-05/pantrybenchgen 2026-12-05/pass-critic 2026-12-05/perdura 2026-12-05/puzzlemixescape 2026-12-05/unwrite 2026-12-05/wbench-long 2026-12-08/ascendllm 2026-12-08/asynchronous-agentic-poisoning 2026-12-08/beyond-source-records 2026-12-08/compactskills 2026-12-08/dejavubench 2026-12-08/doubtmem 2026-12-08/ebm 2026-12-08/edgerock-4b 2026-12-08/effimem 2026-12-08/evorepair 2026-12-08/hive 2026-12-08/item-116 2026-12-08/item-63 2026-12-08/lifetrail 2026-12-08/memento 2026-12-08/memrx 2026-12-08/ouroboros 2026-12-08/pok-world 2026-12-08/refmem-kv 2026-12-08/remmi 2026-12-08/s-code 2026-12-08/skillrsi 2026-12-08/snowball 2026-12-08/vendor-onboarding 2026-12-08/webarena-drift 2026-12-09/rsi-2026 -->
+<!-- experience-seen: 2026-12-02/ctrlb-recall 2026-12-02/embodiedexploregym 2026-12-02/h-mem 2026-12-02/heed 2026-12-02/insightpro 2026-12-02/met 2026-12-02/paintress 2026-12-02/se-jepa 2026-12-02/t4ct 2026-12-03/ask-forget-repair 2026-12-03/bayesian-graphical-memory 2026-12-03/continual-orchestration-bench 2026-12-03/d-acr 2026-12-03/dc-bench 2026-12-03/e2sg 2026-12-03/item-79 2026-12-03/kuafu-credit 2026-12-03/memtab 2026-12-03/mov-evol 2026-12-03/opinion-target-memory 2026-12-03/pheromonelm 2026-12-03/prism 2026-12-03/self-context 2026-12-03/tapmem 2026-12-04/agent-memory 2026-12-04/driveblox 2026-12-04/embodievo 2026-12-04/schema-mem 2026-12-04/sim 2026-12-05/agent-memory-scaling-laws 2026-12-05/dune 2026-12-05/e2mem 2026-12-05/emma 2026-12-05/esta-mem 2026-12-05/gapmem 2026-12-05/grc 2026-12-05/longmemos 2026-12-05/mem 2026-12-05/murl 2026-12-05/notetaker 2026-12-05/pantrybenchgen 2026-12-05/pass-critic 2026-12-05/perdura 2026-12-05/puzzlemixescape 2026-12-05/unwrite 2026-12-05/wbench-long 2026-12-08/ascendllm 2026-12-08/asynchronous-agentic-poisoning 2026-12-08/beyond-source-records 2026-12-08/compactskills 2026-12-08/dejavubench 2026-12-08/doubtmem 2026-12-08/ebm 2026-12-08/edgerock-4b 2026-12-08/effimem 2026-12-08/evorepair 2026-12-08/hive 2026-12-08/item-116 2026-12-08/item-63 2026-12-08/lifetrail 2026-12-08/memento 2026-12-08/memrx 2026-12-08/ouroboros 2026-12-08/pok-world 2026-12-08/refmem-kv 2026-12-08/remmi 2026-12-08/s-code 2026-12-08/skillrsi 2026-12-08/snowball 2026-12-08/vendor-onboarding 2026-12-08/webarena-drift 2026-12-09/context-bookmarking 2026-12-09/core-mas 2026-12-09/dualmem 2026-12-09/enmem 2026-12-09/evoskillqa 2026-12-09/exact-diff 2026-12-09/flashmem-kv 2026-12-09/forth-and-back 2026-12-09/item-27 2026-12-09/llm-poker-agents 2026-12-09/nomi-mem 2026-12-09/push 2026-12-09/raem 2026-12-09/rsi-2026 2026-12-09/s-mem 2026-12-09/somem 2026-12-09/the-hegel-machine 2026-12-09/threshold-able-hybrid-search -->
 <!-- research-experience:end -->
 
 ## 相关工作

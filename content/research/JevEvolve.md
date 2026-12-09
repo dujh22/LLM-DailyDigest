@@ -43,7 +43,9 @@ toc = true
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **闭集直接评分**：输出可结构化时优先单次前向直接评分；大候选集可按证据收缩以降低延迟和成本，但须评估召回并设置“候选缺失”出口。
+1. **约束空间直接评分**：输出可约束时，优先把合法动作、原文跨度等候选空间外置并单次前向评分；仍须评估候选召回，并为缺失或无证据设置出口。
+   - [Nullspan：零生成单遍结构提取](../../updates/2026-12-09/#nullspan) · 2026-12-09
+   - [DeciderGraph：程序图约束的低成本执行](../../updates/2026-12-09/#decidergraph) · 2026-12-09
    - [TabJEV：类型化决策模型表格评测](../../updates/2026-12-08/#tabjev) · 2026-12-08
    - [System One：低成本临床量规评分](../../updates/2026-12-08/#system-one) · 2026-12-08
    - [Manina-4B-HD-1.0：单次前向移动界面定位](../../updates/2026-12-05/#manina-4b-hd-1-0) · 2026-12-05
@@ -132,6 +134,7 @@ toc = true
    - [Decision 与 System One 模型的风湿病学准确率和校准评测](../../updates/2026-10-30/#decision-system-one) · 2026-10-30
    - [决策模型作为幻觉检测评判器](../../updates/2026-10-29/#item-65) · 2026-10-29
 5. **按需路由与程序搜索**：路由前先审计候选互补性、宿主能力与工作流结构；升级应按整条后继轨迹的续推净收益，在风险、覆盖和按题上限约束下更新边界。
+   - [gwskills：低成本Jev技能路由](../../updates/2026-12-09/#gwskills-jev) · 2026-12-09
    - [LoTIS：工具边界修复性评估](../../updates/2026-12-08/#lotis) · 2026-12-08
    - [JASCO：误差受控在线级联评判](../../updates/2026-12-08/#jasco) · 2026-12-08
    - [BABR：有限样本认证轨迹路由](../../updates/2026-12-05/#babr) · 2026-12-05
@@ -252,7 +255,8 @@ toc = true
     - [PolyRoute：十二语言及代码混合文本的类型化决策路由基准](../../updates/2026-11-12/#polyroute) · 2026-11-12
     - [MMDM：大规模多任务决策能力评测基准](../../updates/2026-11-12/#mmdm) · 2026-11-12
     - [TandemBench：多智能体协作决策模型评测基准](../../updates/2026-11-06/#tandembench) · 2026-11-06
-14. **自适应计算深度**：计算深度应按续推净收益分配；可用浅层信号先淘汰易分候选，仅对难例深算，并联合核算校准、成本和尾延迟。
+14. **观测与计算自适应**：实时环境中应按状态变化与续推净收益分配观测和计算：复用增量状态、浅层淘汰易例，仅对显著变化或难例深算，并核算校准与尾延迟。
+    - [GlanceDrive：增量视觉与单遍决策](../../updates/2026-12-09/#glancedrive) · 2026-12-09
     - [JeVLM：快慢思考闭环调度](../../updates/2026-12-04/#jevlm) · 2026-12-04
     - [SGE：动态分配测试时计算](../../updates/2026-12-03/#sge) · 2026-12-03
     - [Tractus：温控双模决策](../../updates/2026-12-02/#tractus) · 2026-12-02
@@ -265,7 +269,7 @@ toc = true
     - [RELOAD：通过层循环扩展类型化决策模型推理](../../updates/2026-11-08/#reload) · 2026-11-08
 15. **日志反馈校准**：只有已选动作反馈时，应采用适合日志化Bandit的评分规则训练决策头，避免把未观测候选当负例，并同步监控校准与选择性风险。
     - [基于日志化 Bandit 反馈学习校准决策头](../../updates/2026-11-13/#bandit) · 2026-11-13
-<!-- experience-seen: 2026-12-01/actis 2026-12-01/bartleby-1-2 2026-12-01/biarbiter 2026-12-01/clone-invariant-choice-heads 2026-12-01/delegate-or-pay 2026-12-01/item-65 2026-12-01/item-94 2026-12-01/jev 2026-12-01/jev-2 2026-12-01/jev-gr-id 2026-12-01/jevidence 2026-12-01/lightdecision-1 2026-12-01/nlp 2026-12-01/osler 2026-12-01/ree-bon 2026-12-01/system-one 2026-12-01/vlm 2026-12-02/epiarb 2026-12-02/tractus 2026-12-03/bac-77 2026-12-03/decidesql 2026-12-03/decidesql-2 2026-12-03/jams 2026-12-03/jev 2026-12-03/laya 2026-12-03/mobsys1-bench 2026-12-03/sge 2026-12-04/jev-digital-twin 2026-12-04/jevlm 2026-12-04/optio-audio-jev 2026-12-04/visual-jev 2026-12-05/babr 2026-12-05/drift-monitor 2026-12-05/i2s 2026-12-05/manina-4b-hd-1-0 2026-12-05/writer-not-reader 2026-12-08/finjev 2026-12-08/item-111 2026-12-08/item-75 2026-12-08/jasco 2026-12-08/jev 2026-12-08/jev-2 2026-12-08/jev-brier 2026-12-08/jev-medical 2026-12-08/lotis 2026-12-08/system-one 2026-12-08/tabjev 2026-12-08/vlx-decide -->
+<!-- experience-seen: 2026-12-02/epiarb 2026-12-02/tractus 2026-12-03/bac-77 2026-12-03/decidesql 2026-12-03/decidesql-2 2026-12-03/jams 2026-12-03/jev 2026-12-03/laya 2026-12-03/mobsys1-bench 2026-12-03/sge 2026-12-04/jev-digital-twin 2026-12-04/jevlm 2026-12-04/optio-audio-jev 2026-12-04/visual-jev 2026-12-05/babr 2026-12-05/drift-monitor 2026-12-05/i2s 2026-12-05/manina-4b-hd-1-0 2026-12-05/writer-not-reader 2026-12-08/finjev 2026-12-08/item-111 2026-12-08/item-75 2026-12-08/jasco 2026-12-08/jev 2026-12-08/jev-2 2026-12-08/jev-brier 2026-12-08/jev-medical 2026-12-08/lotis 2026-12-08/system-one 2026-12-08/tabjev 2026-12-08/vlx-decide 2026-12-09/decidergraph 2026-12-09/glancedrive 2026-12-09/gwskills-jev 2026-12-09/nullspan -->
 <!-- research-experience:end -->
 
 ## 相关工作
