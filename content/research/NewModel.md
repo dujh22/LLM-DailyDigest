@@ -153,7 +153,8 @@ toc = true
    - [金融小型决策模型：专业化坍缩与混合语料修复](../../updates/2026-11-06/#item-102) · 2026-11-06
    - [单一算法统一训练基础模型](../../updates/2026-11-01/#item-13) · 2026-11-01
    - [Mid-Training 综述：大模型中期训练的统一框架](../../updates/2026-10-30/#mid-training) · 2026-10-30
-5. **显式状态维持一致性**：长程交互与迭代生成应把身份、关系、事件后果等历史沉淀为可更新、可追溯的显式状态；持久写入与条件读取应分离，并分别约束记忆与调用。
+5. **显式状态维持一致性**：长程交互与迭代生成应把身份、规则、关系、事件后果沉淀为可更新、可追溯或可执行的显式状态；持久写入与条件读取应分离约束。
+   - [Vidu S3：实时交互式视频生成](../../updates/2026-12-09/#vidu-s3) · 2026-12-09
    - [Zoooo-WM：可玩社会世界建模](../../updates/2026-12-08/#zoooo-wm) · 2026-12-08
    - [PokéWorld：状态延续与成对滚动训练](../../updates/2026-12-08/#pok-world) · 2026-12-08
    - [EasySwitch：持久记忆式参考切换](../../updates/2026-12-08/#easyswitch) · 2026-12-08
@@ -194,13 +195,16 @@ toc = true
    - [dNaViT：离散编码作为通用视觉表征](../../updates/2026-11-12/#dnavit) · 2026-11-12
    - [SpecSlot：像素空间生成式 Transformer 的角色耦合分词](../../updates/2026-10-31/#specslot-transformer) · 2026-10-31
    - [离散视觉词元可实现语义无损的视觉表示](../../updates/2026-10-29/#item-28) · 2026-10-29
-9. **潜态重在有效读取**：潜空间含有任务信息或跨步持续变化，不等于下游会有效读取；应保持关键视觉关注，并用反事实监督或显式读出优化打通决策瓶颈。
+9. **潜态重在有效读取**：潜空间含有任务信息或跨视图结构，不等于下游会有效读取；应保持关键关注，并用显式几何聚合、逐单元语义读出或反事实监督打通任务瓶颈。
+   - [UniGaussianGPT：语义感知的高斯场景续写](../../updates/2026-12-09/#unigaussiangpt) · 2026-12-09
+   - [ManyUp：多视图三维特征上采样](../../updates/2026-12-09/#manyup) · 2026-12-09
    - [VLX-Decide：混合读出候选决策](../../updates/2026-12-08/#vlx-decide) · 2026-12-08
    - [LIFE-VLR：视觉潜态全周期优化](../../updates/2026-12-03/#life-vlr) · 2026-12-03
    - [V-JEPA-LM：反事实监督读取视频动态](../../updates/2026-11-17/#v-jepa-lm) · 2026-11-17
    - [JEPA 证明并改进柏拉图式表征假说](../../updates/2026-10-31/#jepa) · 2026-10-31
    - [GUI-JEPA：基于候选条件潜变量的移动端 GUI 智能体快速动作策略](../../updates/2026-10-29/#gui-jepa-gui) · 2026-10-29
-10. **多模态统一共享接口**：统一多模态模型应共享骨干、潜空间或输出模式，并保留模态专用接口；仅把独立模块拼接难形成跨任务协同。
+10. **多模态统一共享接口**：统一多模态模型应共享骨干、潜空间或训练目标，并保留模态专用接口与解码偏置；统一目标可减冲突，但不意味着各模态适合同一种生成机制。
+    - [Unified Continuous Diffusion：统一多模态扩散](../../updates/2026-12-09/#unified-continuous-diffusion) · 2026-12-09
     - [BLIP-3D：统一多输入三维生成](../../updates/2026-12-08/#blip-3d) · 2026-12-08
     - [WeGen2：原生像素统一创作](../../updates/2026-12-04/#wegen2) · 2026-12-04
     - [Beers：原生VLM像素生成](../../updates/2026-12-04/#beers-vlm) · 2026-12-04
@@ -314,7 +318,7 @@ toc = true
     - [商汤开源循环架构模型 SenseNova Loop-9B-Preview](../../updates/2026-11-03/#sensenova-loop-9b-preview) · 2026-11-03
     - [LARC：统一多模态模型的连续空间潜在推理](../../updates/2026-11-03/#larc) · 2026-11-03
     - [Mistral发布万亿参数开放权重模型Large 4](../../updates/2026-10-31/#mistral-large-4) · 2026-10-31
-<!-- experience-seen: 2026-12-01/altum 2026-12-01/clone-invariant-choice-heads 2026-12-01/dynamic-duos 2026-12-01/fast-weights-recurrent-transformer-kv 2026-12-01/intern-med 2026-12-01/lightdecision-1 2026-12-01/mindmem 2026-12-01/olmicro 2026-12-01/osler 2026-12-01/step-5-token 2026-12-01/stepquant 2026-12-01/stiefel-tucker-memory 2026-12-01/youtu-vl-2-0 2026-12-02/direct-access-attention 2026-12-02/infix-v1 2026-12-02/looptitan 2026-12-02/met 2026-12-02/mundo 2026-12-02/sampler-drift 2026-12-02/semantic-forcing 2026-12-02/slai-t-rex-v2 2026-12-02/spanner 2026-12-02/sparse-transformer 2026-12-02/step-5-token 2026-12-02/tractus 2026-12-02/universal-scaling-law 2026-12-03/apt 2026-12-03/cudnn-linear-attention 2026-12-03/dla-kv 2026-12-03/ergo 2026-12-03/glm-5-4 2026-12-03/gmoe 2026-12-03/item-54 2026-12-03/leanwam 2026-12-03/lfm3 2026-12-03/life-vlr 2026-12-03/pheromonelm 2026-12-03/sage-interaction 2026-12-04/beers-vlm 2026-12-04/diffusionpond 2026-12-04/driveblox 2026-12-04/fwdit-dit 2026-12-04/lightnav-0-5 2026-12-04/minimax-m4 2026-12-04/motubrain-2-0 2026-12-04/seed-scaling 2026-12-04/wegen2 2026-12-05/anyflow-2-0 2026-12-05/ark 2026-12-05/flung 2026-12-05/hy4 2026-12-05/hybrid-recast 2026-12-05/manina-4b-hd-1-0 2026-12-05/minimax-m4 2026-12-05/pickpack 2026-12-05/proact-vl2 2026-12-05/recurloop-transformer 2026-12-05/swm2 2026-12-08/blip-3d 2026-12-08/easyswitch 2026-12-08/edgerock-4b 2026-12-08/latent-depth-recursion 2026-12-08/minimax-m4 2026-12-08/msa2 2026-12-08/pok-world 2026-12-08/spirit-v1-8 2026-12-08/vlx-decide 2026-12-08/zoooo-wm -->
+<!-- experience-seen: 2026-12-02/direct-access-attention 2026-12-02/infix-v1 2026-12-02/looptitan 2026-12-02/met 2026-12-02/mundo 2026-12-02/sampler-drift 2026-12-02/semantic-forcing 2026-12-02/slai-t-rex-v2 2026-12-02/spanner 2026-12-02/sparse-transformer 2026-12-02/step-5-token 2026-12-02/tractus 2026-12-02/universal-scaling-law 2026-12-03/apt 2026-12-03/cudnn-linear-attention 2026-12-03/dla-kv 2026-12-03/ergo 2026-12-03/glm-5-4 2026-12-03/gmoe 2026-12-03/item-54 2026-12-03/leanwam 2026-12-03/lfm3 2026-12-03/life-vlr 2026-12-03/pheromonelm 2026-12-03/sage-interaction 2026-12-04/beers-vlm 2026-12-04/diffusionpond 2026-12-04/driveblox 2026-12-04/fwdit-dit 2026-12-04/lightnav-0-5 2026-12-04/minimax-m4 2026-12-04/motubrain-2-0 2026-12-04/seed-scaling 2026-12-04/wegen2 2026-12-05/anyflow-2-0 2026-12-05/ark 2026-12-05/flung 2026-12-05/hy4 2026-12-05/hybrid-recast 2026-12-05/manina-4b-hd-1-0 2026-12-05/minimax-m4 2026-12-05/pickpack 2026-12-05/proact-vl2 2026-12-05/recurloop-transformer 2026-12-05/swm2 2026-12-08/blip-3d 2026-12-08/easyswitch 2026-12-08/edgerock-4b 2026-12-08/latent-depth-recursion 2026-12-08/minimax-m4 2026-12-08/msa2 2026-12-08/pok-world 2026-12-08/spirit-v1-8 2026-12-08/vlx-decide 2026-12-08/zoooo-wm 2026-12-09/manyup 2026-12-09/unified-continuous-diffusion 2026-12-09/unigaussiangpt 2026-12-09/vidu-s3 -->
 <!-- research-experience:end -->
 
 ## 相关工作

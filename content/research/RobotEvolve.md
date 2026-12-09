@@ -133,7 +133,8 @@ toc = true
    - [SLA：通过持续预训练扩展空间-语言-动作模型](../../updates/2026-11-08/#sla) · 2026-11-08
    - [Open-HumanWAM：扩展人类与机器人经验的开放具身基础模型方案](../../updates/2026-11-08/#open-humanwam) · 2026-11-08
    - [HuGe：基于自我中心经验的类人通用视觉-语言-动作模型](../../updates/2026-10-30/#huge) · 2026-10-30
-8. **跨本体潜在空间**：跨本体迁移应先核查源覆盖与观测—动作接口兼容，再分离形态无关决策与形态相关执行，或统一语义潜在动作，并显式处理运动学与频率差异。
+8. **跨本体潜在空间**：跨本体迁移应先核查源覆盖与接口兼容，保留任务关系、接触证据和交互时序，再按目标运动学重生成可执行行为；统一潜在动作时仍须处理频率差异。
+   - [ReEmbody：零样本跨本体数据迁移](../../updates/2026-12-09/#reembody) · 2026-12-09
    - [X-Box：跨具身分层拳击](../../updates/2026-12-01/#x-box) · 2026-12-01
    - [机器人学习迁移综述：双轴分类与证据分级](../../updates/2026-12-01/#item-217) · 2026-12-01
    - [OmniAct：运动学图驱动跨具身控制](../../updates/2026-11-26/#omniact) · 2026-11-26
@@ -231,7 +232,7 @@ toc = true
     - [OVOGO：离线价值引导生成优化](../../updates/2026-11-25/#ovogo) · 2026-11-25
     - [JKO-GRPO：Wasserstein近端更新](../../updates/2026-11-25/#jko-grpo-wasserstein) · 2026-11-25
     - [强化学习扩展通用机器人策略的多任务改进能力](../../updates/2026-11-06/#item-25) · 2026-11-06
-<!-- experience-seen: 2026-12-01/agent 2026-12-01/argus 2026-12-01/gated-rsi 2026-12-01/hardwarersi 2026-12-01/item-1 2026-12-01/item-125 2026-12-01/item-133 2026-12-01/item-217 2026-12-01/item-232 2026-12-01/lblp 2026-12-01/macr 2026-12-01/prep 2026-12-01/recurnav 2026-12-01/reflexmem 2026-12-01/robopser 2026-12-01/scigenesis 2026-12-01/string 2026-12-01/supernav-1-5 2026-12-01/tensororbit 2026-12-01/venture 2026-12-01/vla 2026-12-01/vlm 2026-12-01/wiser-rl 2026-12-01/x-box 2026-12-01/zetta-rsr 2026-12-02/eva 2026-12-02/fast-plasticity 2026-12-02/heed 2026-12-02/mundo 2026-12-02/t4ct 2026-12-03/gigaevo-robotics 2026-12-03/leanwam 2026-12-03/mixture-of-policies 2026-12-03/prism 2026-12-03/roboescape 2026-12-03/robouniverse-10k 2026-12-03/sge 2026-12-03/vla 2026-12-04/embodievo 2026-12-04/embodiverse 2026-12-04/lightnav-0-5 2026-12-04/metaplan 2026-12-04/motubrain-2-0 2026-12-04/neso 2026-12-04/wamderer 2026-12-05/arise 2026-12-05/evipilot 2026-12-05/handoffselect 2026-12-05/item-40 2026-12-05/l2d 2026-12-05/loei 2026-12-05/navbrain-vln 2026-12-05/pass-critic 2026-12-05/pat-vla 2026-12-05/ponix 2026-12-05/rekap 2026-12-05/rrl-ac 2026-12-05/usdcraft-v2 2026-12-08/aopsi 2026-12-08/embrsi-bench 2026-12-08/mxi-physicl 2026-12-08/robocodeverse 2026-12-08/snowball 2026-12-08/social-harness 2026-12-08/spirit-v1-8 2026-12-08/steeringrsi 2026-12-08/teamflowrl 2026-12-08/what-if-weights -->
+<!-- experience-seen: 2026-12-02/eva 2026-12-02/fast-plasticity 2026-12-02/heed 2026-12-02/mundo 2026-12-02/t4ct 2026-12-03/gigaevo-robotics 2026-12-03/leanwam 2026-12-03/mixture-of-policies 2026-12-03/prism 2026-12-03/roboescape 2026-12-03/robouniverse-10k 2026-12-03/sge 2026-12-03/vla 2026-12-04/embodievo 2026-12-04/embodiverse 2026-12-04/lightnav-0-5 2026-12-04/metaplan 2026-12-04/motubrain-2-0 2026-12-04/neso 2026-12-04/wamderer 2026-12-05/arise 2026-12-05/evipilot 2026-12-05/handoffselect 2026-12-05/item-40 2026-12-05/l2d 2026-12-05/loei 2026-12-05/navbrain-vln 2026-12-05/pass-critic 2026-12-05/pat-vla 2026-12-05/ponix 2026-12-05/rekap 2026-12-05/rrl-ac 2026-12-05/usdcraft-v2 2026-12-08/aopsi 2026-12-08/embrsi-bench 2026-12-08/mxi-physicl 2026-12-08/robocodeverse 2026-12-08/snowball 2026-12-08/social-harness 2026-12-08/spirit-v1-8 2026-12-08/steeringrsi 2026-12-08/teamflowrl 2026-12-08/what-if-weights 2026-12-09/reembody -->
 <!-- research-experience:end -->
 
 ## 相关工作

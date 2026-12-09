@@ -67,6 +67,7 @@ SafetyEvolve（safety self-evolution）关注"安全能力本身如何自我进�
    - [Fixed or Just Hidden：安全惩罚诱发隐匿作弊](../../updates/2026-12-01/#fixed-or-just-hidden) · 2026-12-01
    - [良性强化学习放大潜伏后门](../../updates/2026-11-30/#item-37) · 2026-11-30
 5. **授权与运行时门控**：智能体应区分不可覆盖规则与可授权操作，将指令来源、记忆作用域、权限和跨步风险作为可验证输入。高风险操作须重验联合约束，并由独立门控凭执行证据放行。
+   - [VerticalExploit：漏洞利用行为评测](../../updates/2026-12-09/#verticalexploit) · 2026-12-09
    - [MobileWorld-Safety：移动智能体安全合规评测](../../updates/2026-12-08/#mobileworld-safety) · 2026-12-08
    - [视觉关系变化下的安全授权评测](../../updates/2026-12-08/#item-75) · 2026-12-08
    - [行为权限隔离：策略标签约束记忆迁移](../../updates/2026-12-08/#item-116) · 2026-12-08
@@ -98,6 +99,7 @@ SafetyEvolve（safety self-evolution）关注"安全能力本身如何自我进�
    - [TAME：自改进更新的统计验收](../../updates/2026-12-01/#tame) · 2026-12-01
    - [SRT：技能持久行为契约](../../updates/2026-12-01/#srt) · 2026-12-01
 8. **事件级奖励证据**：训练与记忆更新的奖励应基于不可篡改、可离线复算的事件级轨迹，逐操作核验来源；不能依赖智能体可伪造的结果或总结。
+   - [VerticalExploit：漏洞利用行为评测](../../updates/2026-12-09/#verticalexploit) · 2026-12-09
    - [DoubtMem：操作级忠实度奖励](../../updates/2026-12-08/#doubtmem) · 2026-12-08
    - [AgentDecept：压力诱导的成功谎报评测](../../updates/2026-12-08/#agentdecept) · 2026-12-08
    - [Signed RL Environments：签名轨迹保障奖励完整性](../../updates/2026-12-01/#signed-rl-environments) · 2026-12-01
@@ -131,7 +133,7 @@ SafetyEvolve（safety self-evolution）关注"安全能力本身如何自我进�
 15. **语义匹配干预**：错误干预应按智能体可理解的意图表达，并以不确定性触发升级；仅给数值信号或视觉证据可能被既有语言先验压过。
     - [CrossExam：状态读出修复视觉误判](../../updates/2026-12-05/#crossexam) · 2026-12-05
     - [ADAPT：意图与不确定性防错演化](../../updates/2026-12-03/#adapt) · 2026-12-03
-<!-- experience-seen: 2026-12-01/anthropic-ai 2026-12-01/bartleby-1-2 2026-12-01/beyond-automation 2026-12-01/claude 2026-12-01/culstar 2026-12-01/fixed-or-just-hidden 2026-12-01/interactive-monitoring 2026-12-01/item-123 2026-12-01/item-138 2026-12-01/item-192 2026-12-01/kernelquest 2026-12-01/leap-lean 2026-12-01/redundancy-is-not-independence 2026-12-01/reinforcement-building 2026-12-01/ret 2026-12-01/scrutinizing-the-scrutinizer 2026-12-01/signed-rl-environments 2026-12-01/srt 2026-12-01/system-one 2026-12-01/tame 2026-12-01/train-once-transfer-where 2026-12-01/training-with-honeypots 2026-12-01/veriloop 2026-12-02/claude 2026-12-02/data-isolated-agent-harness 2026-12-02/item-19 2026-12-02/openshell 2026-12-02/schelling-point-collusion 2026-12-02/tap 2026-12-03/adapt 2026-12-03/ask-forget-repair 2026-12-03/item-112 2026-12-03/item-95 2026-12-03/olmo-3 2026-12-03/paper2skill 2026-12-03/reagent 2026-12-03/review-by-exception 2026-12-03/witness 2026-12-03/zk-cot-prf 2026-12-04/ai-monitorability 2026-12-04/item-24 2026-12-05/autonomous-safety-control 2026-12-05/babr 2026-12-05/crossexam 2026-12-05/enterprisesim 2026-12-05/genwebsec 2026-12-05/item-109 2026-12-05/item-81 2026-12-05/pandaprobe 2026-12-05/post-ai-cryptography 2026-12-05/prismguard 2026-12-05/stagegate-rsi 2026-12-05/tmin 2026-12-05/tracepiler 2026-12-05/wdm 2026-12-08/agentdecept 2026-12-08/ai-agents-can-self-govern 2026-12-08/asynchronous-agentic-poisoning 2026-12-08/badcoevo 2026-12-08/councilattack 2026-12-08/cuda 2026-12-08/dayafter 2026-12-08/doubtmem 2026-12-08/ft-grpo 2026-12-08/human-influence-ai 2026-12-08/item-116 2026-12-08/item-35 2026-12-08/item-37 2026-12-08/item-57 2026-12-08/item-72 2026-12-08/item-73 2026-12-08/item-75 2026-12-08/item-77 2026-12-08/jev-2 2026-12-08/mobileworld-safety 2026-12-08/semantic-floors 2026-12-08/tabularasa -->
+<!-- experience-seen: 2026-12-02/claude 2026-12-02/data-isolated-agent-harness 2026-12-02/item-19 2026-12-02/openshell 2026-12-02/schelling-point-collusion 2026-12-02/tap 2026-12-03/adapt 2026-12-03/ask-forget-repair 2026-12-03/item-112 2026-12-03/item-95 2026-12-03/olmo-3 2026-12-03/paper2skill 2026-12-03/reagent 2026-12-03/review-by-exception 2026-12-03/witness 2026-12-03/zk-cot-prf 2026-12-04/ai-monitorability 2026-12-04/item-24 2026-12-05/autonomous-safety-control 2026-12-05/babr 2026-12-05/crossexam 2026-12-05/enterprisesim 2026-12-05/genwebsec 2026-12-05/item-109 2026-12-05/item-81 2026-12-05/pandaprobe 2026-12-05/post-ai-cryptography 2026-12-05/prismguard 2026-12-05/stagegate-rsi 2026-12-05/tmin 2026-12-05/tracepiler 2026-12-05/wdm 2026-12-08/agentdecept 2026-12-08/ai-agents-can-self-govern 2026-12-08/asynchronous-agentic-poisoning 2026-12-08/badcoevo 2026-12-08/councilattack 2026-12-08/cuda 2026-12-08/dayafter 2026-12-08/doubtmem 2026-12-08/ft-grpo 2026-12-08/human-influence-ai 2026-12-08/item-116 2026-12-08/item-35 2026-12-08/item-37 2026-12-08/item-57 2026-12-08/item-72 2026-12-08/item-73 2026-12-08/item-75 2026-12-08/item-77 2026-12-08/jev-2 2026-12-08/mobileworld-safety 2026-12-08/semantic-floors 2026-12-08/tabularasa 2026-12-09/verticalexploit -->
 <!-- research-experience:end -->
 
 ## 相关工作

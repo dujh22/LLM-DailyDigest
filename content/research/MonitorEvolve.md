@@ -45,7 +45,8 @@ toc = true
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **嵌入式持续审查**：AI参与模型研发时，应把独立审查嵌入训练与内部模型访问并连续运行；可从早期检查点学习安全表征，但须跨代重验。
+1. **嵌入式持续审查**：AI参与模型研发时，应把独立审查嵌入训练与内部模型访问并连续运行；评测器应沉淀每轮发现以更新参数、标准和核查流程，但须跨任务、跨代重验。
+   - [评测器自进化：参数标准流程迭代](../../updates/2026-12-09/#item-2) · 2026-12-09
    - [AI Monitorability：可监控性退化实证](../../updates/2026-12-04/#ai-monitorability) · 2026-12-04
    - [RET：跨检查点监测奖励作弊](../../updates/2026-12-01/#ret) · 2026-12-01
    - [Gemini：研发流水线递归自改进](../../updates/2026-12-01/#gemini) · 2026-12-01
@@ -128,7 +129,7 @@ toc = true
     - [2026年十大RSI论文：可信自改进路线图](../../updates/2026-12-08/#2026-rsi) · 2026-12-08
     - [BranchCert：随时有效的轮次认证](../../updates/2026-12-01/#branchcert) · 2026-12-01
     - [SealedLoop：环外密封评判](../../updates/2026-11-26/#sealedloop) · 2026-11-26
-<!-- experience-seen: 2026-12-01/anthropic-ai 2026-12-01/branchcert 2026-12-01/fixed-or-just-hidden 2026-12-01/gemini 2026-12-01/interactive-monitoring 2026-12-01/item-123 2026-12-01/item-192 2026-12-01/ret 2026-12-01/sirca 2026-12-01/train-once-transfer-where 2026-12-02/item-19 2026-12-02/paperanchor 2026-12-03/item-112 2026-12-03/olmo-3 2026-12-03/zk-cot-prf 2026-12-04/ai-monitorability 2026-12-04/gemini 2026-12-04/item-24 2026-12-05/drift-monitor 2026-12-05/item-81 2026-12-05/trace-comparison 2026-12-05/wdm 2026-12-08/2026-rsi 2026-12-08/agentdecept 2026-12-08/ai-agents-can-self-govern 2026-12-08/commit-then-explore 2026-12-08/item-37 2026-12-08/lotis 2026-12-08/qbx -->
+<!-- experience-seen: 2026-12-02/item-19 2026-12-02/paperanchor 2026-12-03/item-112 2026-12-03/olmo-3 2026-12-03/zk-cot-prf 2026-12-04/ai-monitorability 2026-12-04/gemini 2026-12-04/item-24 2026-12-05/drift-monitor 2026-12-05/item-81 2026-12-05/trace-comparison 2026-12-05/wdm 2026-12-08/2026-rsi 2026-12-08/agentdecept 2026-12-08/ai-agents-can-self-govern 2026-12-08/commit-then-explore 2026-12-08/item-37 2026-12-08/lotis 2026-12-08/qbx 2026-12-09/item-2 -->
 <!-- research-experience:end -->
 
 ## 相关工作

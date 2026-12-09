@@ -58,7 +58,8 @@ toc = true
 2. **模型无关的任务深度**：合成长程或工程任务时，用工作量、必要顺序交互深度和结构复杂度定义难度，避免依赖特定模型的轮数或成功率。
    - [BuggyMLE：可控注错扩展工程难度](../../updates/2026-11-20/#buggymle) · 2026-11-20
    - [终端长程任务的真实深度测量与合成](../../updates/2026-11-03/#item-30) · 2026-11-03
-3. **真实证据接地合成**：从真实职业需求、API或协作会话反推任务，并经探测执行或模拟器验证，可兼顾规模、真实性与可复现性。
+3. **真实证据接地合成**：从真实职业需求、API、协作会话或源端演示反推任务，保留关系、接触与时序证据，再经执行或模拟验证，可兼顾迁移规模、真实性与可复现性。
+   - [ReEmbody：零样本跨本体数据迁移](../../updates/2026-12-09/#reembody) · 2026-12-09
    - [RoboCodeVerse：仿真验证的关节资产代码化](../../updates/2026-12-08/#robocodeverse) · 2026-12-08
    - [ReleaseSynth：版本演化任务合成](../../updates/2026-12-03/#releasesynth) · 2026-12-03
    - [VADE：专业源可验证任务合成](../../updates/2026-11-25/#vade) · 2026-11-25
@@ -178,7 +179,7 @@ toc = true
     - [PhysLoop：以 LLM 物理认知驱动视频生成模型自我改进](../../updates/2026-11-14/#physloop-llm) · 2026-11-14
     - [EDGAR：以合成失败样本高效优化高斯化身](../../updates/2026-11-08/#edgar) · 2026-11-08
     - [PROVE：自博弈视觉-语言验证器的组合理解训练](../../updates/2026-11-06/#prove) · 2026-11-06
-<!-- experience-seen: 2026-12-01/asft 2026-12-01/behaviorpilot 2026-12-01/cot-factory 2026-12-01/crossfeed 2026-12-01/envopt 2026-12-01/guide 2026-12-01/item-136 2026-12-01/item-72 2026-12-01/mllm-as-an-annotator 2026-12-01/opsd 2026-12-01/seed-evolve-x 2026-12-01/shapevo-fe-shap 2026-12-01/stateforge 2026-12-01/zetta-rsr 2026-12-02/item-49 2026-12-02/sampler-drift 2026-12-02/tableloop 2026-12-03/gc-llm 2026-12-03/item-98 2026-12-03/jev 2026-12-03/mopa 2026-12-03/opse 2026-12-03/parity-replay 2026-12-03/releasesynth 2026-12-03/ssa 2026-12-05/item-109 2026-12-05/item-77 2026-12-08/blip-3d 2026-12-08/case 2026-12-08/echo-distillation 2026-12-08/item-165 2026-12-08/reagent 2026-12-08/robocodeverse 2026-12-08/spirit-v1-8 2026-12-08/style-not-capability -->
+<!-- experience-seen: 2026-12-02/item-49 2026-12-02/sampler-drift 2026-12-02/tableloop 2026-12-03/gc-llm 2026-12-03/item-98 2026-12-03/jev 2026-12-03/mopa 2026-12-03/opse 2026-12-03/parity-replay 2026-12-03/releasesynth 2026-12-03/ssa 2026-12-05/item-109 2026-12-05/item-77 2026-12-08/blip-3d 2026-12-08/case 2026-12-08/echo-distillation 2026-12-08/item-165 2026-12-08/reagent 2026-12-08/robocodeverse 2026-12-08/spirit-v1-8 2026-12-08/style-not-capability 2026-12-09/reembody -->
 <!-- research-experience:end -->
 
 ## 相关工作
