@@ -169,6 +169,7 @@ toc = true
     - [奖励驱动的对撞机物理挑战：强化学习推动科研智能体自我改进](../../updates/2026-11-14/#item-42) · 2026-11-14
     - [WorkRover：递归环境演化扩展长程协同智能体训练](../../updates/2026-10-30/#workrover) · 2026-10-30
 14. **持续状态评测**：静态终态任务不足以评估适应性；应让前序动作持续影响后续状态，并用跨动作分支一致性与闭环重访约束检验环境记忆和动态改计划能力。
+    - [Seoul Drive Model：可编程真实交通世界](../../updates/2026-12-09/#seoul-drive-model) · 2026-12-09
     - [CohereWorld：双重奖励强化时空一致性](../../updates/2026-12-03/#cohereworld) · 2026-12-03
     - [γ-Scape：智能体中心具身世界](../../updates/2026-11-24/#scape) · 2026-11-24
     - [TuringSpace：交互验证码训练空间行动](../../updates/2026-11-21/#turingspace) · 2026-11-21
@@ -185,7 +186,7 @@ toc = true
     - [MobileGym-Lite：完整覆盖与功能裁剪](../../updates/2026-11-19/#mobilegym-lite) · 2026-11-19
     - [RISE：全图交互环境扩展](../../updates/2026-11-17/#rise) · 2026-11-17
     - [EnvOpt：自动优化智能体的固定环境](../../updates/2026-11-06/#envopt) · 2026-11-06
-<!-- experience-seen: 2026-12-01/agentassemble 2026-12-01/argus 2026-12-01/behaviorpilot 2026-12-01/enrealworld-4d 2026-12-01/envopt 2026-12-01/item-175 2026-12-01/item-72 2026-12-01/origent 2026-12-01/scigenesis 2026-12-01/seed-evolve-x 2026-12-01/signed-rl-environments 2026-12-01/stateforge 2026-12-01/string 2026-12-01/tensororbit 2026-12-02/eva 2026-12-02/rift 2026-12-02/se-jepa 2026-12-03/cohereworld 2026-12-03/cuanything 2026-12-03/dr-tulu-2 2026-12-03/loop2scenic 2026-12-03/roboescape 2026-12-03/robouniverse-10k 2026-12-03/webrelay 2026-12-04/lightnav-0-5 2026-12-04/programgen 2026-12-05/enterprisesim 2026-12-05/harbor 2026-12-05/usdcraft-v2 2026-12-08/badcoevo 2026-12-08/case 2026-12-08/dayafter 2026-12-08/nacra 2026-12-08/prompt-prove-patch 2026-12-08/robocodeverse 2026-12-08/rte 2026-12-08/zgcm-1-5-27b -->
+<!-- experience-seen: 2026-12-02/eva 2026-12-02/rift 2026-12-02/se-jepa 2026-12-03/cohereworld 2026-12-03/cuanything 2026-12-03/dr-tulu-2 2026-12-03/loop2scenic 2026-12-03/roboescape 2026-12-03/robouniverse-10k 2026-12-03/webrelay 2026-12-04/lightnav-0-5 2026-12-04/programgen 2026-12-05/enterprisesim 2026-12-05/harbor 2026-12-05/usdcraft-v2 2026-12-08/badcoevo 2026-12-08/case 2026-12-08/dayafter 2026-12-08/nacra 2026-12-08/prompt-prove-patch 2026-12-08/robocodeverse 2026-12-08/rte 2026-12-08/zgcm-1-5-27b 2026-12-09/seoul-drive-model -->
 <!-- research-experience:end -->
 
 ## 相关工作
