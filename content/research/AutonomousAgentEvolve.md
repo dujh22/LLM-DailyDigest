@@ -91,7 +91,8 @@ toc = true
     - [EvoLink-Bench：长程依赖任务流评测](../../updates/2026-11-26/#evolink-bench) · 2026-11-26
 13. **工具技能共封装**：插件不应只暴露工具接口，还应封装可定制的操作技能，并让技能随接口共同演进，减少后台自主循环中的调用漂移。
     - [MCP：技能内置与自主任务循环](../../updates/2026-12-01/#mcp) · 2026-12-01
-14. **验证驱动沉淀**：经验写入或策略内化前应经环境与证据验证；失败轨迹可转为局部修复信号，新证据也应能追溯改写既有研究状态。
+14. **记忆全周期验证**：经验写入或策略内化前应经环境与证据验证，写入后还需支持时间衰减、可逆撤回与审计重验，防止过时记忆持续污染决策。
+    - [post-graph-rag：持续衰减式记忆治理](../../updates/2026-12-10/#post-graph-rag) · 2026-12-10
     - [Sleep-Time Training：睡眠期经验内化](../../updates/2026-12-01/#sleep-time-training) · 2026-12-01
     - [CytoCoScientist：任务内递归自我改进](../../updates/2026-12-01/#cytocoscientist) · 2026-12-01
 15. **主动性交互评测**：应以连续因果流中的目标发现、介入时机和人机协调为单位训练与评测，并建模个体接受度及其不确定性；群体偏好或预设答案会掩盖主动性缺陷。
@@ -99,7 +100,7 @@ toc = true
     - [Proact-VL2：开放式主动交互强化学习](../../updates/2026-12-05/#proact-vl2) · 2026-12-05
     - [ρ-bench：角色智能体主动性评测](../../updates/2026-12-05/#bench) · 2026-12-05
     - [DriveStreamBench：用户条件驾驶流告警评测](../../updates/2026-12-02/#drivestreambench) · 2026-12-02
-<!-- experience-seen: 2026-12-03/item-79 2026-12-03/memtab 2026-12-03/proactive-compute 2026-12-03/qbot 2026-12-05/bench 2026-12-05/orgworld 2026-12-05/proact-vl2 2026-12-08/deepseek-super-agent 2026-12-08/item-116 2026-12-08/lifetrail 2026-12-08/vendor-onboarding 2026-12-09/make-no-mistakes 2026-12-09/pipa 2026-12-10/claude-code 2026-12-10/gemini-agent-for-business 2026-12-10/hy-embodied-apexio-1-0 -->
+<!-- experience-seen: 2026-12-03/item-79 2026-12-03/memtab 2026-12-03/proactive-compute 2026-12-03/qbot 2026-12-05/bench 2026-12-05/orgworld 2026-12-05/proact-vl2 2026-12-08/deepseek-super-agent 2026-12-08/item-116 2026-12-08/lifetrail 2026-12-08/vendor-onboarding 2026-12-09/make-no-mistakes 2026-12-09/pipa 2026-12-10/claude-code 2026-12-10/gemini-agent-for-business 2026-12-10/hy-embodied-apexio-1-0 2026-12-10/post-graph-rag -->
 <!-- research-experience:end -->
 
 ## 相关工作

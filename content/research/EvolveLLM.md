@@ -144,6 +144,7 @@ EvolveLLM 是关于**大语言模型自我进化 / 自我改进**的通用研究
    - [谁为模型复制的知识买单？Rogers 悖论下的模型坍缩](../../updates/2026-11-05/#rogers) · 2026-11-05
    - [重新审视合成数据预预训练](../../updates/2026-10-30/#item-52) · 2026-10-30
 7. **选择性轨迹蒸馏**：蒸馏应按学生收益选择轨迹与词元，并校准外推目标，避免探索熵降得快于教师支持；错误轨迹与行为特质仍可内化，长轨迹宜分块回传并让教师随学生更新。
+   - [Knack：异步教师在线蒸馏](../../updates/2026-12-10/#knack) · 2026-12-10
    - [ECOS：探索校准式在策略自蒸馏](../../updates/2026-12-09/#ecos) · 2026-12-09
    - [按词元能力增益优化](../../updates/2026-12-08/#item-165) · 2026-12-08
    - [Echo Distillation：重复提示自蒸馏](../../updates/2026-12-08/#echo-distillation) · 2026-12-08
@@ -228,7 +229,7 @@ EvolveLLM 是关于**大语言模型自我进化 / 自我改进**的通用研究
     - [CoEvoBench：模型与脚手架协同演化](../../updates/2026-11-23/#coevobench) · 2026-11-23
     - [Piccolo：模型数据协同自进化](../../updates/2026-11-20/#piccolo) · 2026-11-20
     - [Evo²：权重与Harness协同进化](../../updates/2026-11-20/#evo-harness) · 2026-11-20
-<!-- experience-seen: 2026-12-03/apt 2026-12-03/cogarch 2026-12-03/gc-llm 2026-12-03/item-69 2026-12-03/mopa 2026-12-03/opse 2026-12-03/ssa 2026-12-03/taught-alike-graded-alike 2026-12-04/gemini 2026-12-05/crossexam 2026-12-05/grc 2026-12-05/item-77 2026-12-05/recurloop-transformer 2026-12-05/seqsc 2026-12-08/ascendllm 2026-12-08/case 2026-12-08/coevo-rsi 2026-12-08/echo-distillation 2026-12-08/grsp 2026-12-08/item-165 2026-12-08/zgcm-1-5-27b 2026-12-09/ecos 2026-12-09/item-71 2026-12-09/recentering 2026-12-09/sled-lora 2026-12-09/trsd 2026-12-10/double-take-grpo -->
+<!-- experience-seen: 2026-12-03/apt 2026-12-03/cogarch 2026-12-03/gc-llm 2026-12-03/item-69 2026-12-03/mopa 2026-12-03/opse 2026-12-03/ssa 2026-12-03/taught-alike-graded-alike 2026-12-04/gemini 2026-12-05/crossexam 2026-12-05/grc 2026-12-05/item-77 2026-12-05/recurloop-transformer 2026-12-05/seqsc 2026-12-08/ascendllm 2026-12-08/case 2026-12-08/coevo-rsi 2026-12-08/echo-distillation 2026-12-08/grsp 2026-12-08/item-165 2026-12-08/zgcm-1-5-27b 2026-12-09/ecos 2026-12-09/item-71 2026-12-09/recentering 2026-12-09/sled-lora 2026-12-09/trsd 2026-12-10/double-take-grpo 2026-12-10/knack -->
 <!-- research-experience:end -->
 
 ## 相关工作

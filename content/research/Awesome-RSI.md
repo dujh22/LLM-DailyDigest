@@ -154,6 +154,7 @@ toc = true
    - [RISE：交错 RLVR 与在策略蒸馏实现递归自我改进](../../updates/2026-10-31/#rise-rlvr) · 2026-10-31
    - [跨任务耦合驱动无监督 RLVR 策略坍缩](../../updates/2026-10-29/#rlvr) · 2026-10-29
 8. **多维轨迹评估**：即时分数、工具调用或策略频率上升不等于持续进步；应同预算分测任务能力与改进器能力，并报告未见任务、领域退化、安全、成本及人类可验证性。
+   - [RHI：逐代评测脚手架协同演化](../../updates/2026-12-10/#rhi) · 2026-12-10
    - [RSI4S-Bench：科学递归自改进评测](../../updates/2026-12-08/#rsi4s-bench) · 2026-12-08
    - [MinRSI：极简递归自我改进](../../updates/2026-12-08/#minrsi) · 2026-12-08
    - [EmbRSI-Bench：预算化具身递归自改进](../../updates/2026-12-08/#embrsi-bench) · 2026-12-08
@@ -316,7 +317,7 @@ toc = true
     - [Sage-Evolve-Preview：自适应观测驱动持续改进](../../updates/2026-11-20/#sage-evolve-preview) · 2026-11-20
     - [Resolution Hypothesis：评测分辨率瓶颈](../../updates/2026-11-19/#resolution-hypothesis) · 2026-11-19
     - [EVA-RSI：代理考试驱动视频评估自改进](../../updates/2026-11-19/#eva-rsi) · 2026-11-19
-<!-- experience-seen: 2026-12-03/adapt 2026-12-03/mesh 2026-12-03/rebranch 2026-12-03/sc2se 2026-12-03/taught-alike-graded-alike 2026-12-04/discovery-loop 2026-12-04/gemini 2026-12-04/guard 2026-12-05/autonomous-safety-control 2026-12-05/biscuit 2026-12-05/grc 2026-12-05/rsinfer 2026-12-05/self-applying-improvers 2026-12-05/spikersi 2026-12-05/stagegate-rsi 2026-12-05/waiting-for-g-del 2026-12-08/2026-rsi 2026-12-08/anydev-auto 2026-12-08/armil 2026-12-08/awe-bench 2026-12-08/coevo-rsi 2026-12-08/decompile-to-learn 2026-12-08/embrsi-bench 2026-12-08/grsp 2026-12-08/item-73 2026-12-08/minrsi 2026-12-08/rsi4s-bench 2026-12-09/asgm 2026-12-09/draft 2026-12-09/item-15 2026-12-09/item-32 2026-12-09/pesco-rsi 2026-12-09/rsi 2026-12-09/rsi-2 2026-12-09/rsi-2026 2026-12-09/rsi-exam-1-0 2026-12-09/seed-agent 2026-12-09/the-hegel-machine 2026-12-10/adarsi -->
+<!-- experience-seen: 2026-12-03/adapt 2026-12-03/mesh 2026-12-03/rebranch 2026-12-03/sc2se 2026-12-03/taught-alike-graded-alike 2026-12-04/discovery-loop 2026-12-04/gemini 2026-12-04/guard 2026-12-05/autonomous-safety-control 2026-12-05/biscuit 2026-12-05/grc 2026-12-05/rsinfer 2026-12-05/self-applying-improvers 2026-12-05/spikersi 2026-12-05/stagegate-rsi 2026-12-05/waiting-for-g-del 2026-12-08/2026-rsi 2026-12-08/anydev-auto 2026-12-08/armil 2026-12-08/awe-bench 2026-12-08/coevo-rsi 2026-12-08/decompile-to-learn 2026-12-08/embrsi-bench 2026-12-08/grsp 2026-12-08/item-73 2026-12-08/minrsi 2026-12-08/rsi4s-bench 2026-12-09/asgm 2026-12-09/draft 2026-12-09/item-15 2026-12-09/item-32 2026-12-09/pesco-rsi 2026-12-09/rsi 2026-12-09/rsi-2 2026-12-09/rsi-2026 2026-12-09/rsi-exam-1-0 2026-12-09/seed-agent 2026-12-09/the-hegel-machine 2026-12-10/adarsi 2026-12-10/rhi -->
 <!-- research-experience:end -->
 
 ## 相关工作

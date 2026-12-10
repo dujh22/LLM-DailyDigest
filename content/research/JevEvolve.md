@@ -162,7 +162,8 @@ toc = true
    - [实时全双工语音模型的后训练专家路由](../../updates/2026-11-03/#item-41) · 2026-11-03
    - [System-1 门控 System-2：以条件交互提升 AGI 扩展效率](../../updates/2026-10-30/#system-1-system-2-agi) · 2026-10-30
    - [单一紧凑解码器联合决策辅助时机与记忆提示生成](../../updates/2026-10-30/#item-31) · 2026-10-30
-6. **异步分层控制**：实时智能体应让低延迟控制持续运行，仅在边界事件触发高层干预，避免等待慢推理；将验证有效的干预蒸馏为可复用技能，使快层随交互增强。
+6. **异步分层控制**：实时智能体应让低延迟控制持续运行，仅异步调用高层模型处理边界样本并回传监督；将有效干预在线蒸馏为快层能力，避免慢模型阻塞服务。
+   - [Knack：异步教师在线蒸馏](../../updates/2026-12-10/#knack) · 2026-12-10
    - [I2S：干预转可复用技能](../../updates/2026-12-05/#i2s) · 2026-12-05
    - [Delegate or Pay：决策模型代理图导航](../../updates/2026-12-01/#delegate-or-pay) · 2026-12-01
    - [BLaDe：贝叶斯计划引导决策](../../updates/2026-11-30/#blade) · 2026-11-30
@@ -271,7 +272,7 @@ toc = true
     - [RELOAD：通过层循环扩展类型化决策模型推理](../../updates/2026-11-08/#reload) · 2026-11-08
 15. **日志反馈校准**：只有已选动作反馈时，应采用适合日志化Bandit的评分规则训练决策头，避免把未观测候选当负例，并同步监控校准与选择性风险。
     - [基于日志化 Bandit 反馈学习校准决策头](../../updates/2026-11-13/#bandit) · 2026-11-13
-<!-- experience-seen: 2026-12-03/bac-77 2026-12-03/decidesql 2026-12-03/decidesql-2 2026-12-03/jams 2026-12-03/jev 2026-12-03/laya 2026-12-03/mobsys1-bench 2026-12-03/sge 2026-12-04/jev-digital-twin 2026-12-04/jevlm 2026-12-04/optio-audio-jev 2026-12-04/visual-jev 2026-12-05/babr 2026-12-05/drift-monitor 2026-12-05/i2s 2026-12-05/manina-4b-hd-1-0 2026-12-05/writer-not-reader 2026-12-08/finjev 2026-12-08/item-111 2026-12-08/item-75 2026-12-08/jasco 2026-12-08/jev 2026-12-08/jev-2 2026-12-08/jev-brier 2026-12-08/jev-medical 2026-12-08/lotis 2026-12-08/system-one 2026-12-08/tabjev 2026-12-08/vlx-decide 2026-12-09/adm 2026-12-09/decidergraph 2026-12-09/glancedrive 2026-12-09/gwskills-jev 2026-12-09/nullspan 2026-12-10/safety-gates -->
+<!-- experience-seen: 2026-12-03/bac-77 2026-12-03/decidesql 2026-12-03/decidesql-2 2026-12-03/jams 2026-12-03/jev 2026-12-03/laya 2026-12-03/mobsys1-bench 2026-12-03/sge 2026-12-04/jev-digital-twin 2026-12-04/jevlm 2026-12-04/optio-audio-jev 2026-12-04/visual-jev 2026-12-05/babr 2026-12-05/drift-monitor 2026-12-05/i2s 2026-12-05/manina-4b-hd-1-0 2026-12-05/writer-not-reader 2026-12-08/finjev 2026-12-08/item-111 2026-12-08/item-75 2026-12-08/jasco 2026-12-08/jev 2026-12-08/jev-2 2026-12-08/jev-brier 2026-12-08/jev-medical 2026-12-08/lotis 2026-12-08/system-one 2026-12-08/tabjev 2026-12-08/vlx-decide 2026-12-09/adm 2026-12-09/decidergraph 2026-12-09/glancedrive 2026-12-09/gwskills-jev 2026-12-09/nullspan 2026-12-10/knack 2026-12-10/safety-gates -->
 <!-- research-experience:end -->
 
 ## 相关工作
