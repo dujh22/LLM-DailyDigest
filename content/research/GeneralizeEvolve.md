@@ -162,7 +162,8 @@ toc = true
    - [Anchor：跨层循环状态增强长上下文检索](../../updates/2026-11-06/#anchor) · 2026-11-06
    - [Falcon快速权重注意力实现持续学习](../../updates/2026-11-02/#falcon) · 2026-11-02
    - [Select-TTT：查询条件化的选择性快速权重更新](../../updates/2026-10-29/#select-ttt) · 2026-10-29
-7. **先测可恢复能力边界**：RLVR潜力不由偶然成功轨迹决定；训练前应测完整解、原子技能、步骤协调及策略承载力。诱导未见能力时须同步累积兼容约束，并防成功饱和耗尽优势信号。
+7. **先测可恢复能力边界**：RLVR潜力不由偶然成功轨迹决定；训练前应测完整解、原子技能、步骤协调及策略承载力。诱导未见能力时须证明行为超出专家技能组合闭包，并施加兼容约束。
+   - [Skill Discovery：专家闭包外技能发现](../../updates/2026-12-10/#skill-discovery) · 2026-12-10
    - [兼容约束池：诱导未见能力形成](../../updates/2026-12-08/#item-131) · 2026-12-08
    - [AlgeScope：协调质量决定RL潜力](../../updates/2026-12-08/#algescope-rl) · 2026-12-08
    - [Grokking：关系重叠与容量双条件](../../updates/2026-12-04/#grokking) · 2026-12-04
@@ -261,7 +262,7 @@ toc = true
     - [SelfImprove-Bench：自改进智能体泛化能力评测](../../updates/2026-11-06/#selfimprove-bench) · 2026-11-06
     - [SARBLOH：空间感知主导 ARC-AGI-3 交互推理](../../updates/2026-11-06/#sarbloh-arc-agi-3) · 2026-11-06
     - [规模化 ConceptARC：评估推理模型的概念理解](../../updates/2026-11-06/#conceptarc) · 2026-11-06
-<!-- experience-seen: 2026-12-03/cogarch 2026-12-03/continual-orchestration-bench 2026-12-03/item-68 2026-12-03/item-81 2026-12-03/item-94 2026-12-03/pac 2026-12-03/sedo 2026-12-03/self-validating-heuristics 2026-12-03/ssa 2026-12-04/grokking 2026-12-04/guard 2026-12-04/math-perturb-rlvr 2026-12-04/metaplan 2026-12-04/scaling-past-memorization 2026-12-05/arise 2026-12-05/counterplay 2026-12-05/grc 2026-12-05/item-125 2026-12-05/ponix 2026-12-05/rekap 2026-12-05/rlvr-2 2026-12-05/rtr 2026-12-05/veilgrpo 2026-12-08/agn 2026-12-08/algescope-rl 2026-12-08/blind-rl 2026-12-08/exact-restatements 2026-12-08/feynman-0-flash 2026-12-08/grsp 2026-12-08/idea-gap 2026-12-08/ipd 2026-12-08/item-131 2026-12-08/item-37 2026-12-08/item-64 2026-12-08/minrsi 2026-12-08/mxi-physicl 2026-12-08/panda 2026-12-08/stencil 2026-12-08/style-not-capability 2026-12-08/theory-of-adaptation-and-retention 2026-12-08/webarena-drift 2026-12-08/zgcm-1-5-27b 2026-12-09/arc 2026-12-09/ewc-ia3 2026-12-09/game2bot 2026-12-09/pairs 2026-12-09/reembody 2026-12-09/routedumb 2026-12-09/seed-agent 2026-12-09/sled-lora 2026-12-09/spm 2026-12-09/tpsda 2026-12-09/trsd 2026-12-09/weld 2026-12-10/the-factorization-was-the-circuit-crt 2026-12-10/vac 2026-12-10/vec-tta -->
+<!-- experience-seen: 2026-12-03/cogarch 2026-12-03/continual-orchestration-bench 2026-12-03/item-68 2026-12-03/item-81 2026-12-03/item-94 2026-12-03/pac 2026-12-03/sedo 2026-12-03/self-validating-heuristics 2026-12-03/ssa 2026-12-04/grokking 2026-12-04/guard 2026-12-04/math-perturb-rlvr 2026-12-04/metaplan 2026-12-04/scaling-past-memorization 2026-12-05/arise 2026-12-05/counterplay 2026-12-05/grc 2026-12-05/item-125 2026-12-05/ponix 2026-12-05/rekap 2026-12-05/rlvr-2 2026-12-05/rtr 2026-12-05/veilgrpo 2026-12-08/agn 2026-12-08/algescope-rl 2026-12-08/blind-rl 2026-12-08/exact-restatements 2026-12-08/feynman-0-flash 2026-12-08/grsp 2026-12-08/idea-gap 2026-12-08/ipd 2026-12-08/item-131 2026-12-08/item-37 2026-12-08/item-64 2026-12-08/minrsi 2026-12-08/mxi-physicl 2026-12-08/panda 2026-12-08/stencil 2026-12-08/style-not-capability 2026-12-08/theory-of-adaptation-and-retention 2026-12-08/webarena-drift 2026-12-08/zgcm-1-5-27b 2026-12-09/arc 2026-12-09/ewc-ia3 2026-12-09/game2bot 2026-12-09/pairs 2026-12-09/reembody 2026-12-09/routedumb 2026-12-09/seed-agent 2026-12-09/sled-lora 2026-12-09/spm 2026-12-09/tpsda 2026-12-09/trsd 2026-12-09/weld 2026-12-10/skill-discovery 2026-12-10/the-factorization-was-the-circuit-crt 2026-12-10/vac 2026-12-10/vec-tta -->
 <!-- research-experience:end -->
 
 ## 相关工作
