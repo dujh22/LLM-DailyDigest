@@ -115,7 +115,8 @@ toc = true
    - [Mistral 开放 1T 参数旗舰模型 Large 4 权重](../../updates/2026-10-30/#mistral-1t-large-4) · 2026-10-30
    - [扩散智能发布350亿参数Agent模型Clover-35B-A3B](../../updates/2026-10-30/#350-agent-clover-35b-a3b) · 2026-10-30
    - [蚂蚁百灵开源面向 Personal Agent 的 Ling-3.1-flash-1019](../../updates/2026-10-29/#personal-agent-ling-3-1-flash-1019) · 2026-10-29
-3. **动态分配推理计算**：低延迟模型应按输入、词元、步骤或任务阶段分配计算，交互型长任务可拆成实时前台与异步后台；分布偏移下用成员可靠性差异门控。
+3. **动态分配推理计算**：低延迟模型应按输入、词元、步骤或任务阶段分配计算；交互型长任务可拆成实时前台与异步后台，前台只输出安全过渡内容，最终承诺须等证据确认。分布偏移下用成员可靠性差异门控。
+   - [Sophon-Realtime v2：主播—制片人边想边说](../../updates/2026-12-10/#sophon-realtime-v2) · 2026-12-10
    - [Sage-Interaction：异步前后台任务委派](../../updates/2026-12-03/#sage-interaction) · 2026-12-03
    - [LeanWAM：稀疏深度路由想象](../../updates/2026-12-03/#leanwam) · 2026-12-03
    - [Tractus：温控双模决策](../../updates/2026-12-02/#tractus) · 2026-12-02
@@ -327,7 +328,7 @@ toc = true
     - [商汤开源循环架构模型 SenseNova Loop-9B-Preview](../../updates/2026-11-03/#sensenova-loop-9b-preview) · 2026-11-03
     - [LARC：统一多模态模型的连续空间潜在推理](../../updates/2026-11-03/#larc) · 2026-11-03
     - [Mistral发布万亿参数开放权重模型Large 4](../../updates/2026-10-31/#mistral-large-4) · 2026-10-31
-<!-- experience-seen: 2026-12-03/apt 2026-12-03/cudnn-linear-attention 2026-12-03/dla-kv 2026-12-03/ergo 2026-12-03/glm-5-4 2026-12-03/gmoe 2026-12-03/item-54 2026-12-03/leanwam 2026-12-03/lfm3 2026-12-03/life-vlr 2026-12-03/pheromonelm 2026-12-03/sage-interaction 2026-12-04/beers-vlm 2026-12-04/diffusionpond 2026-12-04/driveblox 2026-12-04/fwdit-dit 2026-12-04/lightnav-0-5 2026-12-04/minimax-m4 2026-12-04/motubrain-2-0 2026-12-04/seed-scaling 2026-12-04/wegen2 2026-12-05/anyflow-2-0 2026-12-05/ark 2026-12-05/flung 2026-12-05/hy4 2026-12-05/hybrid-recast 2026-12-05/manina-4b-hd-1-0 2026-12-05/minimax-m4 2026-12-05/pickpack 2026-12-05/proact-vl2 2026-12-05/recurloop-transformer 2026-12-05/swm2 2026-12-08/blip-3d 2026-12-08/easyswitch 2026-12-08/edgerock-4b 2026-12-08/latent-depth-recursion 2026-12-08/minimax-m4 2026-12-08/msa2 2026-12-08/pok-world 2026-12-08/spirit-v1-8 2026-12-08/vlx-decide 2026-12-08/zoooo-wm 2026-12-09/causilo-1-5 2026-12-09/lt-flt-kv 2026-12-09/manyup 2026-12-09/nullspan 2026-12-09/relpo 2026-12-09/rv-wsp 2026-12-09/scale 2026-12-09/sda 2026-12-09/unified-continuous-diffusion 2026-12-09/unigaussiangpt 2026-12-09/vidu-s3 2026-12-10/edenlive 2026-12-10/fuxi 2026-12-10/rfs -->
+<!-- experience-seen: 2026-12-03/apt 2026-12-03/cudnn-linear-attention 2026-12-03/dla-kv 2026-12-03/ergo 2026-12-03/glm-5-4 2026-12-03/gmoe 2026-12-03/item-54 2026-12-03/leanwam 2026-12-03/lfm3 2026-12-03/life-vlr 2026-12-03/pheromonelm 2026-12-03/sage-interaction 2026-12-04/beers-vlm 2026-12-04/diffusionpond 2026-12-04/driveblox 2026-12-04/fwdit-dit 2026-12-04/lightnav-0-5 2026-12-04/minimax-m4 2026-12-04/motubrain-2-0 2026-12-04/seed-scaling 2026-12-04/wegen2 2026-12-05/anyflow-2-0 2026-12-05/ark 2026-12-05/flung 2026-12-05/hy4 2026-12-05/hybrid-recast 2026-12-05/manina-4b-hd-1-0 2026-12-05/minimax-m4 2026-12-05/pickpack 2026-12-05/proact-vl2 2026-12-05/recurloop-transformer 2026-12-05/swm2 2026-12-08/blip-3d 2026-12-08/easyswitch 2026-12-08/edgerock-4b 2026-12-08/latent-depth-recursion 2026-12-08/minimax-m4 2026-12-08/msa2 2026-12-08/pok-world 2026-12-08/spirit-v1-8 2026-12-08/vlx-decide 2026-12-08/zoooo-wm 2026-12-09/causilo-1-5 2026-12-09/lt-flt-kv 2026-12-09/manyup 2026-12-09/nullspan 2026-12-09/relpo 2026-12-09/rv-wsp 2026-12-09/scale 2026-12-09/sda 2026-12-09/unified-continuous-diffusion 2026-12-09/unigaussiangpt 2026-12-09/vidu-s3 2026-12-10/edenlive 2026-12-10/fuxi 2026-12-10/rfs 2026-12-10/sophon-realtime-v2 -->
 <!-- research-experience:end -->
 
 ## 相关工作
