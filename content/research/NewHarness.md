@@ -55,7 +55,11 @@ NewHarness（new harness product watch）是本站的横向跟踪方向。与 [H
    - [Swarm：五层原生多智能体编排](../../updates/2026-12-10/#swarm) · 2026-12-10
 5. **上下文生命周期管理**：Harness 应结合上下文冻结、历史压缩与程序化工具调用优化交互拓扑，避免靠堆叠功能换取效率。
    - [MiniMax Code：上下文拓扑优化](../../updates/2026-12-10/#minimax-code) · 2026-12-10
-<!-- experience-seen: 2026-12-05/autocon 2026-12-05/careharness 2026-12-05/claude-code 2026-12-05/item-99 2026-12-05/veripower 2026-12-08/videopkg 2026-12-09/claude-skills-token 2026-12-09/decidergraph 2026-12-09/minimax-code 2026-12-10/minimax-code 2026-12-10/swarm -->
+6. **触发载荷隔离**：事件驱动型 Harness 应将外部载荷视为不可信数据，并仅允许预存流程显式授权其用途，降低自动执行中的提示注入风险。
+   - [Claude Code：云端多触发定时任务](../../updates/2026-12-10/#claude-code) · 2026-12-10
+7. **模型与治理解耦**：企业 Harness 应将业务上下文、持续执行与审计治理置于模型层之上，以便灵活选模而不破坏流程连续性。
+   - [Gemini agent for business：企业多模型通用智能体](../../updates/2026-12-10/#gemini-agent-for-business) · 2026-12-10
+<!-- experience-seen: 2026-12-05/autocon 2026-12-05/careharness 2026-12-05/claude-code 2026-12-05/item-99 2026-12-05/veripower 2026-12-08/videopkg 2026-12-09/claude-skills-token 2026-12-09/decidergraph 2026-12-09/minimax-code 2026-12-10/claude-code 2026-12-10/gemini-agent-for-business 2026-12-10/minimax-code 2026-12-10/swarm -->
 <!-- research-experience:end -->
 
 ## 相关工作

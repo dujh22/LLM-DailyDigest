@@ -56,11 +56,12 @@ NewAgent（new agent product watch）是本站的横向跟踪方向，与 [NewMo
 4. **个人执行闭环**：个人 Agent 代办跨应用任务时，应整合长期记忆、服务连接与可监控执行环境，并采用可撤销的最小权限和可验证履约；仅靠对话和推理难以稳定交付。
    - [Personal Agent：权限与安全拖慢商业化](../../updates/2026-12-05/#personal-agent) · 2026-12-05
    - [Dots：万款插件与虚拟执行](../../updates/2026-12-03/#dots) · 2026-12-03
-5. **企业责任闭环**：企业 Agent 应从单次内容生成转向持续负责、结果可验证的岗位级任务，并嵌入既有工作流与 IT 预算。
+5. **企业责任闭环**：企业 Agent 应从单次内容生成转向持续负责、结果可验证的岗位级任务，将业务上下文、执行状态与治理层独立于底层模型，并嵌入既有工作流与 IT 预算。
+   - [Gemini agent for business：企业多模型通用智能体](../../updates/2026-12-10/#gemini-agent-for-business) · 2026-12-10
    - [Make No Mistakes：自主公司实战验证](../../updates/2026-12-09/#make-no-mistakes) · 2026-12-09
    - [字节大数据智能体：契约引导的验证执行](../../updates/2026-12-09/#item-63) · 2026-12-09
    - [Cognition：企业级编程智能体扩张](../../updates/2026-12-05/#cognition) · 2026-12-05
-<!-- experience-seen: 2026-12-02/livecue 2026-12-02/muse-charm 2026-12-03/dots 2026-12-03/molmoweb-2 2026-12-03/qbot 2026-12-03/sage-interaction 2026-12-05/cognition 2026-12-05/gemini-tasks 2026-12-05/item-20 2026-12-05/manina-4b-hd-1-0 2026-12-05/personal-agent 2026-12-05/physvideo 2026-12-08/deepseek-super-agent 2026-12-09/arc 2026-12-09/item-63 2026-12-09/make-no-mistakes 2026-12-09/minimax-code -->
+<!-- experience-seen: 2026-12-03/dots 2026-12-03/molmoweb-2 2026-12-03/qbot 2026-12-03/sage-interaction 2026-12-05/cognition 2026-12-05/gemini-tasks 2026-12-05/item-20 2026-12-05/manina-4b-hd-1-0 2026-12-05/personal-agent 2026-12-05/physvideo 2026-12-08/deepseek-super-agent 2026-12-09/arc 2026-12-09/item-63 2026-12-09/make-no-mistakes 2026-12-09/minimax-code 2026-12-10/gemini-agent-for-business -->
 <!-- research-experience:end -->
 
 ## 相关工作

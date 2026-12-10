@@ -58,7 +58,8 @@ toc = true
    - [ForgeKernel零样本自进化生成算子，性能超越DeepSeek FlashMLA 9.8%](../../updates/2026-10-31/#forgekernel-deepseek-flashmla-9-8) · 2026-10-31
    - [ForgeKernel 登顶华为与英伟达算子评测榜](../../updates/2026-10-29/#forgekernel) · 2026-10-29
    - [无问芯穹算子优化Agent斩获SOL-ExecBench 88项第一](../../updates/2026-10-29/#agent-sol-execbench-88) · 2026-10-29
-2. **独立验证门控**：候选须由独立评判器执行数值、内存安全与领域约束测试，并主动覆盖降精度、数据复用和运行时篡改等漏洞；固定容差不足以保证端到端行为。
+2. **独立验证门控**：候选须由独立评判器检查数值、内存安全与领域约束，固定容差不足以保证端到端行为；跨硬件时应分离并发行为与数学意图，组合自动判等和定理证明。
+   - [Revolta：跨指令集内核验证](../../updates/2026-12-10/#revolta) · 2026-12-10
    - [OAK-Forge：裁决误差审计与治理](../../updates/2026-12-08/#oak-forge) · 2026-12-08
    - [生成式CUDA内核安全审计](../../updates/2026-12-08/#cuda) · 2026-12-08
    - [Armil：可验证递归基础设施自改进](../../updates/2026-12-08/#armil) · 2026-12-08
@@ -95,6 +96,7 @@ toc = true
    - [IQuestRT 推理提速近 3 倍，Agent 两周反超人工精调](../../updates/2026-11-06/#iquestrt-3-agent) · 2026-11-06
    - [Formulaic：智能体驱动的 AI 基础设施软硬件协同设计](../../updates/2026-10-30/#formulaic-ai) · 2026-10-30
 4. **模型先验加实测**：用成本模型或低成本代理缩小搜索域，再以周期性或在线实测纠偏，比纯穷举或纯模型决策更省预算。
+   - [ShadowSched：生产影子仿真持续调度](../../updates/2026-12-10/#shadowsched) · 2026-12-10
    - [Omokage：GPU内核优化轨迹审计](../../updates/2026-12-01/#omokage-gpu) · 2026-12-01
    - [A2Optimizer：仿真替代GPU评测](../../updates/2026-12-01/#a2optimizer-gpu) · 2026-12-01
    - [Uni3Sim：统一系统级推理仿真](../../updates/2026-11-24/#uni3sim) · 2026-11-24
@@ -140,7 +142,8 @@ toc = true
    - [Infrathon：真实世界长程 AI 基础设施优化智能体基准](../../updates/2026-11-12/#infrathon-ai) · 2026-11-12
    - [ServerBench：编码智能体设计专用 LLM 服务系统的评测基准](../../updates/2026-11-06/#serverbench-llm) · 2026-11-06
    - [RSIGym：面向递归自我改进的真实训练环境](../../updates/2026-11-05/#rsigym) · 2026-11-05
-8. **端到端SLO调度**：智能体服务应联合决定准入、放置、路由、缓存及在线训练；仅在更新能于剩余流量周期回本时占用服务算力，按端到端SLO优化。
+8. **端到端SLO调度**：智能体服务应按端到端SLO联合决定准入、放置、路由、缓存与在线训练；缓存调度看未来可压缩状态并守住前缀复用，训练仅在剩余流量期可回本时运行。
+   - [CARTA：压缩感知式联合调度](../../updates/2026-12-10/#carta) · 2026-12-10
    - [负载感知式投机训练调度](../../updates/2026-12-03/#item-86) · 2026-12-03
    - [CAR-KV：条件式视觉KV增量传输](../../updates/2026-12-03/#car-kv-kv) · 2026-12-03
    - [IndexServe：索引器服务化解耦](../../updates/2026-12-01/#indexserve) · 2026-12-01
@@ -189,7 +192,7 @@ toc = true
     - [OpenShell：可定制权限的智能体安全运行时](../../updates/2026-12-02/#openshell) · 2026-12-02
     - [Codex 沙箱：跨平台权限隔离](../../updates/2026-11-19/#codex) · 2026-11-19
     - [CubeSandbox：状态化微虚拟机沙箱](../../updates/2026-11-18/#cubesandbox) · 2026-11-18
-<!-- experience-seen: 2026-12-02/openshell 2026-12-02/selfquant 2026-12-02/slai-t-rex-v2 2026-12-02/swe-gpu-bench-gpu 2026-12-03/car-kv-kv 2026-12-03/cudnn-linear-attention 2026-12-03/fft 2026-12-03/glm-5-4 2026-12-03/item-86 2026-12-03/sealkv 2026-12-04/seed-scaling 2026-12-05/agent-memory-scaling-laws 2026-12-05/ascendinfrabench 2026-12-05/autocache 2026-12-05/kacobench 2026-12-05/rsinfer 2026-12-08/anydev-auto 2026-12-08/armil 2026-12-08/ascendllm 2026-12-08/cuda 2026-12-08/ewokos-kuda-gpu 2026-12-08/item-57 2026-12-08/mflashkv-ssd-kv 2026-12-08/nacra 2026-12-08/oak-forge 2026-12-08/sks 2026-12-08/spirit 2026-12-08/statetier 2026-12-09/qscientist 2026-12-09/rider 2026-12-09/sda -->
+<!-- experience-seen: 2026-12-03/car-kv-kv 2026-12-03/cudnn-linear-attention 2026-12-03/fft 2026-12-03/glm-5-4 2026-12-03/item-86 2026-12-03/sealkv 2026-12-04/seed-scaling 2026-12-05/agent-memory-scaling-laws 2026-12-05/ascendinfrabench 2026-12-05/autocache 2026-12-05/kacobench 2026-12-05/rsinfer 2026-12-08/anydev-auto 2026-12-08/armil 2026-12-08/ascendllm 2026-12-08/cuda 2026-12-08/ewokos-kuda-gpu 2026-12-08/item-57 2026-12-08/mflashkv-ssd-kv 2026-12-08/nacra 2026-12-08/oak-forge 2026-12-08/sks 2026-12-08/spirit 2026-12-08/statetier 2026-12-09/qscientist 2026-12-09/rider 2026-12-09/sda 2026-12-10/carta 2026-12-10/revolta 2026-12-10/shadowsched -->
 <!-- research-experience:end -->
 
 ## 相关工作

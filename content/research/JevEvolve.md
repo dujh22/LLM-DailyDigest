@@ -211,6 +211,7 @@ toc = true
     - [Piccolo：模型数据协同自进化](../../updates/2026-11-20/#piccolo) · 2026-11-20
     - [金融小型决策模型：专业化坍缩与混合语料修复](../../updates/2026-11-06/#item-102) · 2026-11-06
 11. **显式边界与拒答**：运行时按真实错误成本设阈值，把执行、追问和拒答建模为可比较动作；多目标冲突时分离事实判断与规范优先级，并保留硬性拒绝底线。
+    - [Safety Gates：风险校准的两阶段点击验证](../../updates/2026-12-10/#safety-gates) · 2026-12-10
     - [MobSys1-Bench：下一位置决策评测](../../updates/2026-12-03/#mobsys1-bench) · 2026-12-03
     - [bartleby-1.2：生存底线驱动的拒绝决策](../../updates/2026-12-01/#bartleby-1-2) · 2026-12-01
     - [Jev分诊评测：概率式急诊早识别](../../updates/2026-11-25/#jev-2) · 2026-11-25
@@ -270,7 +271,7 @@ toc = true
     - [RELOAD：通过层循环扩展类型化决策模型推理](../../updates/2026-11-08/#reload) · 2026-11-08
 15. **日志反馈校准**：只有已选动作反馈时，应采用适合日志化Bandit的评分规则训练决策头，避免把未观测候选当负例，并同步监控校准与选择性风险。
     - [基于日志化 Bandit 反馈学习校准决策头](../../updates/2026-11-13/#bandit) · 2026-11-13
-<!-- experience-seen: 2026-12-02/epiarb 2026-12-02/tractus 2026-12-03/bac-77 2026-12-03/decidesql 2026-12-03/decidesql-2 2026-12-03/jams 2026-12-03/jev 2026-12-03/laya 2026-12-03/mobsys1-bench 2026-12-03/sge 2026-12-04/jev-digital-twin 2026-12-04/jevlm 2026-12-04/optio-audio-jev 2026-12-04/visual-jev 2026-12-05/babr 2026-12-05/drift-monitor 2026-12-05/i2s 2026-12-05/manina-4b-hd-1-0 2026-12-05/writer-not-reader 2026-12-08/finjev 2026-12-08/item-111 2026-12-08/item-75 2026-12-08/jasco 2026-12-08/jev 2026-12-08/jev-2 2026-12-08/jev-brier 2026-12-08/jev-medical 2026-12-08/lotis 2026-12-08/system-one 2026-12-08/tabjev 2026-12-08/vlx-decide 2026-12-09/adm 2026-12-09/decidergraph 2026-12-09/glancedrive 2026-12-09/gwskills-jev 2026-12-09/nullspan -->
+<!-- experience-seen: 2026-12-03/bac-77 2026-12-03/decidesql 2026-12-03/decidesql-2 2026-12-03/jams 2026-12-03/jev 2026-12-03/laya 2026-12-03/mobsys1-bench 2026-12-03/sge 2026-12-04/jev-digital-twin 2026-12-04/jevlm 2026-12-04/optio-audio-jev 2026-12-04/visual-jev 2026-12-05/babr 2026-12-05/drift-monitor 2026-12-05/i2s 2026-12-05/manina-4b-hd-1-0 2026-12-05/writer-not-reader 2026-12-08/finjev 2026-12-08/item-111 2026-12-08/item-75 2026-12-08/jasco 2026-12-08/jev 2026-12-08/jev-2 2026-12-08/jev-brier 2026-12-08/jev-medical 2026-12-08/lotis 2026-12-08/system-one 2026-12-08/tabjev 2026-12-08/vlx-decide 2026-12-09/adm 2026-12-09/decidergraph 2026-12-09/glancedrive 2026-12-09/gwskills-jev 2026-12-09/nullspan 2026-12-10/safety-gates -->
 <!-- research-experience:end -->
 
 ## 相关工作

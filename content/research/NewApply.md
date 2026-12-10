@@ -45,6 +45,7 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **生产级运行底座**：智能体落地应以可替换运行底座统一工具、沙箱、持久状态与评测；复杂约束先编译为可执行、可校验的中间表示，以隔离模型、硬件与引擎差异。
+   - [Gemini agent for business：企业多模型通用智能体](../../updates/2026-12-10/#gemini-agent-for-business) · 2026-12-10
    - [Vidu S3：实时交互式视频生成](../../updates/2026-12-09/#vidu-s3) · 2026-12-09
    - [EwokOS/KUDA：跨GPU兼容微内核](../../updates/2026-12-08/#ewokos-kuda-gpu) · 2026-12-08
    - [CodeV：智能体编码驱动视频精控](../../updates/2026-12-08/#codev) · 2026-12-08
@@ -173,6 +174,7 @@ toc = true
     - [uni-robot-agent：面向开源机器人智能体的统一 Harness](../../updates/2026-11-04/#uni-robot-agent-harness) · 2026-11-04
     - [优必选发布Thinker-Sim具身智能仿真平台](../../updates/2026-11-03/#thinker-sim) · 2026-11-03
 14. **可信事务托管**：个人智能体需打通私有上下文、跨应用连接与细粒度授权；长程事务宜由定时或变化事件按需唤醒，并以托管完成率、留存和接管率评估。
+    - [Claude Code：云端多触发定时任务](../../updates/2026-12-10/#claude-code) · 2026-12-10
     - [Dots：万款插件与虚拟执行](../../updates/2026-12-03/#dots) · 2026-12-03
     - [Muse Charm：独立联网的可穿戴智能体](../../updates/2026-12-02/#muse-charm) · 2026-12-02
     - [dots：常驻智能体自建系统](../../updates/2026-11-26/#dots) · 2026-11-26
@@ -191,7 +193,7 @@ toc = true
     - [Grok Bot：约束验证驱动开发](../../updates/2026-11-23/#grok-bot) · 2026-11-23
     - [编程基准高分不等于实际产出](../../updates/2026-11-19/#item-49) · 2026-11-19
     - [GPT-6.2 Astra：基准满分却实务失灵](../../updates/2026-11-18/#gpt-6-2-astra) · 2026-11-18
-<!-- experience-seen: 2026-12-03/decidesql-2 2026-12-03/dots 2026-12-03/parsec 2026-12-03/sage-interaction 2026-12-05/careharness 2026-12-05/claude-code 2026-12-05/doctorgym 2026-12-05/item-20 2026-12-08/3agamefactory-vfx 2026-12-08/claude-code 2026-12-08/codev 2026-12-08/ewokos-kuda-gpu 2026-12-08/item-111 2026-12-09/item-63 2026-12-09/make-no-mistakes 2026-12-09/vidu-s3 2026-12-10/sophon-realtime-v2 -->
+<!-- experience-seen: 2026-12-03/decidesql-2 2026-12-03/dots 2026-12-03/parsec 2026-12-03/sage-interaction 2026-12-05/careharness 2026-12-05/claude-code 2026-12-05/doctorgym 2026-12-05/item-20 2026-12-08/3agamefactory-vfx 2026-12-08/claude-code 2026-12-08/codev 2026-12-08/ewokos-kuda-gpu 2026-12-08/item-111 2026-12-09/item-63 2026-12-09/make-no-mistakes 2026-12-09/vidu-s3 2026-12-10/claude-code 2026-12-10/gemini-agent-for-business 2026-12-10/sophon-realtime-v2 -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -79,6 +79,7 @@ toc = true
    - [后训练如何影响语言模型的显式算法推理](../../updates/2026-11-12/#item-80) · 2026-11-12
    - [Chain of Faith：策略内部奖励增强推理依赖](../../updates/2026-11-06/#chain-of-faith) · 2026-11-06
 4. **组合外推评测**：思维链外推依赖复用可靠的原子状态转移；训练可随机隐藏步骤以增强缺失状态恢复，评测应改变规则组合、深度及等价表述，并检查中间状态一致性。
+   - [The Factorization Was the Circuit：CRT分流式模幂电路](../../updates/2026-12-10/#the-factorization-was-the-circuit-crt) · 2026-12-10
    - [SeDo：步骤丢弃增强隐式推理](../../updates/2026-12-03/#sedo) · 2026-12-03
    - [Logical Equivariance：等价表述一致性训练](../../updates/2026-12-02/#logical-equivariance) · 2026-12-02
    - [ORION：精确规范状态监督](../../updates/2026-11-23/#orion) · 2026-11-23
@@ -164,7 +165,7 @@ toc = true
     - [LEAP：Lean可验证机器人控制](../../updates/2026-12-01/#leap-lean) · 2026-12-01
 15. **符号化逻辑评测**：开放式推理回答不宜仅按文本相似度评分；先规范化为一阶逻辑图，再比较结构与蕴含，才能识别逻辑不等价和结构性错误。
     - [FOLBench：一阶逻辑图语义评测](../../updates/2026-12-01/#folbench) · 2026-12-01
-<!-- experience-seen: 2026-12-02/item-64 2026-12-02/logical-equivariance 2026-12-02/opal 2026-12-03/duet-prm 2026-12-03/e2sg 2026-12-03/item-89 2026-12-03/llm-grcr 2026-12-03/numina-hard-guess 2026-12-03/sedo 2026-12-04/cogentic-aletheia2-lean 2026-12-04/isp 2026-12-05/cair 2026-12-05/cumath 2026-12-05/hy4 2026-12-05/item-123 2026-12-05/lean 2026-12-05/semcdcl 2026-12-05/sparsecheck 2026-12-05/tracepiler 2026-12-08/4b-lean-prover-ei-grpo 2026-12-08/cogentic 2026-12-08/formal-papers 2026-12-08/hedge 2026-12-08/item-22 2026-12-08/item-64 2026-12-08/prompt-prove-patch 2026-12-08/riemann-proof-atlas 2026-12-08/splice 2026-12-08/stencil 2026-12-08/tandem-training 2026-12-08/verst 2026-12-08/vista 2026-12-09/ager 2026-12-09/item-116 -->
+<!-- experience-seen: 2026-12-03/duet-prm 2026-12-03/e2sg 2026-12-03/item-89 2026-12-03/llm-grcr 2026-12-03/numina-hard-guess 2026-12-03/sedo 2026-12-04/cogentic-aletheia2-lean 2026-12-04/isp 2026-12-05/cair 2026-12-05/cumath 2026-12-05/hy4 2026-12-05/item-123 2026-12-05/lean 2026-12-05/semcdcl 2026-12-05/sparsecheck 2026-12-05/tracepiler 2026-12-08/4b-lean-prover-ei-grpo 2026-12-08/cogentic 2026-12-08/formal-papers 2026-12-08/hedge 2026-12-08/item-22 2026-12-08/item-64 2026-12-08/prompt-prove-patch 2026-12-08/riemann-proof-atlas 2026-12-08/splice 2026-12-08/stencil 2026-12-08/tandem-training 2026-12-08/verst 2026-12-08/vista 2026-12-09/ager 2026-12-09/item-116 2026-12-10/revolta 2026-12-10/the-factorization-was-the-circuit-crt -->
 <!-- research-experience:end -->
 
 ## 相关工作

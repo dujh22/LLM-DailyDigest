@@ -44,7 +44,8 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **全流程结果闭环**：自主系统应先定位全流程瓶颈；局部提速未必改善最终成果。把智能体、专家判断、真实资源与结果记录纳入闭环，并预算人类注意力。
+1. **全流程结果闭环**：自主系统应以系统级指标定位全流程瓶颈；局部或单部件最优未必改善最终成果。把智能体、专家、真实资源与结果纳入闭环，按成本切换代理与高保真验证，并预算人类注意力。
+   - [Astra：仿真闭环汽车设计优化](../../updates/2026-12-10/#astra) · 2026-12-10
    - [Make No Mistakes：自主公司实战验证](../../updates/2026-12-09/#make-no-mistakes) · 2026-12-09
    - [NOVA：预算选择驱动群体进化](../../updates/2026-12-08/#nova) · 2026-12-08
    - [Claude Code：随机试验评估科研提效](../../updates/2026-12-08/#claude-code) · 2026-12-08
@@ -137,7 +138,7 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
     - [EvoScore：进化装箱评分规则](../../updates/2026-11-30/#evoscore) · 2026-11-30
 15. **稀缺评测校准**：真实评测稀缺时，可用持续校准的本地代理维持递归改进；人类应解释稀缺反馈并纠偏代理，而非逐步代做方法设计。
     - [Praxist-RA：人类引导递归改进](../../updates/2026-12-01/#praxist-ra) · 2026-12-01
-<!-- experience-seen: 2026-12-03/dots 2026-12-03/item-89 2026-12-03/item-94 2026-12-03/parsec 2026-12-03/sage-med-harness 2026-12-03/videorsi 2026-12-04/agenticevolve 2026-12-04/cogentic-aletheia2-lean 2026-12-04/driveblox 2026-12-04/isp 2026-12-05/autocon 2026-12-05/beyond-the-implant 2026-12-05/hy4 2026-12-05/item-23 2026-12-05/not-worth-the-effort-ai 2026-12-05/physical-coding 2026-12-05/post-ai-cryptography 2026-12-05/skilltide 2026-12-08/3agamefactory-vfx 2026-12-08/adage 2026-12-08/agentcr 2026-12-08/arc 2026-12-08/biomedeureka 2026-12-08/claude-code 2026-12-08/cogentic 2026-12-08/cotap 2026-12-08/dot 2026-12-08/evosva 2026-12-08/formal-papers 2026-12-08/item-153 2026-12-08/item-22 2026-12-08/llm-mw 2026-12-08/nova 2026-12-08/popevo 2026-12-08/prism 2026-12-08/qbx 2026-12-08/riemann-proof-atlas 2026-12-09/draft 2026-12-09/gwskills-jev 2026-12-09/item-15 2026-12-09/item-96 2026-12-09/make-no-mistakes 2026-12-09/selas 2026-12-09/vidu-s3 2026-12-10/wearact -->
+<!-- experience-seen: 2026-12-03/dots 2026-12-03/item-89 2026-12-03/item-94 2026-12-03/parsec 2026-12-03/sage-med-harness 2026-12-03/videorsi 2026-12-04/agenticevolve 2026-12-04/cogentic-aletheia2-lean 2026-12-04/driveblox 2026-12-04/isp 2026-12-05/autocon 2026-12-05/beyond-the-implant 2026-12-05/hy4 2026-12-05/item-23 2026-12-05/not-worth-the-effort-ai 2026-12-05/physical-coding 2026-12-05/post-ai-cryptography 2026-12-05/skilltide 2026-12-08/3agamefactory-vfx 2026-12-08/adage 2026-12-08/agentcr 2026-12-08/arc 2026-12-08/biomedeureka 2026-12-08/claude-code 2026-12-08/cogentic 2026-12-08/cotap 2026-12-08/dot 2026-12-08/evosva 2026-12-08/formal-papers 2026-12-08/item-153 2026-12-08/item-22 2026-12-08/llm-mw 2026-12-08/nova 2026-12-08/popevo 2026-12-08/prism 2026-12-08/qbx 2026-12-08/riemann-proof-atlas 2026-12-09/draft 2026-12-09/gwskills-jev 2026-12-09/item-15 2026-12-09/item-96 2026-12-09/make-no-mistakes 2026-12-09/selas 2026-12-09/vidu-s3 2026-12-10/astra 2026-12-10/wearact -->
 <!-- research-experience:end -->
 
 ## 相关工作

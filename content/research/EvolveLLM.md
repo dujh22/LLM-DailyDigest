@@ -82,6 +82,7 @@ EvolveLLM 是关于**大语言模型自我进化 / 自我改进**的通用研究
    - [The Frontier Must Grow：验证前沿扩展训练](../../updates/2026-11-17/#the-frontier-must-grow) · 2026-11-17
    - [A-RSI：零数据多模态递归自我改进的自适应任务刷新](../../updates/2026-10-31/#a-rsi) · 2026-10-31
 3. **奖励与更新校准**：开放任务中固定或仅看结果的奖励易放大捷径与后门；应让准则随策略演化，并区分证据缺失与读出偏置。融合异质信号前须审计误差相关性，并按作用粒度校正。
+   - [Double Take：可验证感知与多轮GRPO](../../updates/2026-12-10/#double-take-grpo) · 2026-12-10
    - [按词元能力增益优化](../../updates/2026-12-08/#item-165) · 2026-12-08
    - [SeqSC：序列级分数中心化](../../updates/2026-12-05/#seqsc) · 2026-12-05
    - [CrossExam：状态读出修复视觉误判](../../updates/2026-12-05/#crossexam) · 2026-12-05
@@ -227,7 +228,7 @@ EvolveLLM 是关于**大语言模型自我进化 / 自我改进**的通用研究
     - [CoEvoBench：模型与脚手架协同演化](../../updates/2026-11-23/#coevobench) · 2026-11-23
     - [Piccolo：模型数据协同自进化](../../updates/2026-11-20/#piccolo) · 2026-11-20
     - [Evo²：权重与Harness协同进化](../../updates/2026-11-20/#evo-harness) · 2026-11-20
-<!-- experience-seen: 2026-12-02/infix-v1 2026-12-02/item-45 2026-12-02/item-49 2026-12-02/lit 2026-12-02/remvp 2026-12-02/sampler-drift 2026-12-02/selfquant 2026-12-03/apt 2026-12-03/cogarch 2026-12-03/gc-llm 2026-12-03/item-69 2026-12-03/mopa 2026-12-03/opse 2026-12-03/ssa 2026-12-03/taught-alike-graded-alike 2026-12-04/gemini 2026-12-05/crossexam 2026-12-05/grc 2026-12-05/item-77 2026-12-05/recurloop-transformer 2026-12-05/seqsc 2026-12-08/ascendllm 2026-12-08/case 2026-12-08/coevo-rsi 2026-12-08/echo-distillation 2026-12-08/grsp 2026-12-08/item-165 2026-12-08/zgcm-1-5-27b 2026-12-09/ecos 2026-12-09/item-71 2026-12-09/recentering 2026-12-09/sled-lora 2026-12-09/trsd -->
+<!-- experience-seen: 2026-12-03/apt 2026-12-03/cogarch 2026-12-03/gc-llm 2026-12-03/item-69 2026-12-03/mopa 2026-12-03/opse 2026-12-03/ssa 2026-12-03/taught-alike-graded-alike 2026-12-04/gemini 2026-12-05/crossexam 2026-12-05/grc 2026-12-05/item-77 2026-12-05/recurloop-transformer 2026-12-05/seqsc 2026-12-08/ascendllm 2026-12-08/case 2026-12-08/coevo-rsi 2026-12-08/echo-distillation 2026-12-08/grsp 2026-12-08/item-165 2026-12-08/zgcm-1-5-27b 2026-12-09/ecos 2026-12-09/item-71 2026-12-09/recentering 2026-12-09/sled-lora 2026-12-09/trsd 2026-12-10/double-take-grpo -->
 <!-- research-experience:end -->
 
 ## 相关工作
