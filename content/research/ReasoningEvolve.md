@@ -60,7 +60,8 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **无梯度能力写入**：无梯度写入应以激活、表示代数或任务不变性约束局部改写，上限取决于目标子空间可分性与冻结表征覆盖度。新增能力须通过解码可达性审计。
+1. **无梯度能力写入**：无梯度写入可局部改写激活或表示，也可由可诊断交互轨迹直接生成参数补丁；上限取决于目标子空间可分性与冻结表征覆盖度，新增能力须审计解码可达性。
+   - [EDIT：大模型直接编辑策略权重](../../updates/2026-12-10/#edit) · 2026-12-10
    - [RV-WSP：仅编辑类别词表行](../../updates/2026-12-09/#rv-wsp) · 2026-12-09
    - [Recentering：推理时激活再中心化](../../updates/2026-12-09/#recentering) · 2026-12-09
    - [Beyond-Reach Test：解码可达性审计](../../updates/2026-12-01/#beyond-reach-test) · 2026-12-01
@@ -72,7 +73,8 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
    - [Don't Train It, Write It：智能体直写模型能力](../../updates/2026-11-24/#don-t-train-it-write-it) · 2026-11-24
    - [Weight-Space Programming：无梯度写入ICL](../../updates/2026-11-23/#weight-space-programming-icl) · 2026-11-23
    - [Forward-Only Passes：角度集中度引导降秩](../../updates/2026-11-21/#forward-only-passes) · 2026-11-21
-2. **测试时更新安全**：测试时参数可作离窗记忆；更新持久性应按误差的跨回合复现性分层，监督优先用确定标签，用户驱动通道须隔离审计。
+2. **测试时更新安全**：测试时参数可作离窗记忆；更新持久性应按误差跨回合复现性分层。监督优先用确定或反事实接地标签，用户驱动通道须隔离审计。
+   - [VEC-TTA：视觉证据校准式测试时适应](../../updates/2026-12-10/#vec-tta) · 2026-12-10
    - [sft-JEPA：快慢分治测试时训练](../../updates/2026-11-28/#sft-jepa) · 2026-11-28
    - [P-TAP：会话适配器渐进投毒](../../updates/2026-11-25/#p-tap) · 2026-11-25
    - [RoTTT：旋转监督式测试时训练](../../updates/2026-11-24/#rottt) · 2026-11-24
@@ -114,7 +116,8 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
    - [层级执行控制：中间状态驱动计算分配](../../updates/2026-11-25/#item-128) · 2026-11-25
    - [Turnout：自适应注意力切换](../../updates/2026-11-23/#turnout) · 2026-11-23
    - [RoCoKV：置信冗余感知缓存压缩](../../updates/2026-11-20/#rocokv) · 2026-11-20
-5. **最小充分推理状态**：视觉与长链状态应保持任务注意、答案可读性及局部续写与执行语义。循环纠错可用近期答案记忆，但须保留跨轮全上下文更新；冻结原始KV会限制多步能力。
+5. **最小充分推理状态**：视觉与长链状态应保持任务注意、答案可读性、局部续写或执行语义及推理依赖闭包。循环纠错须跨轮更新全上下文；冻结原始KV会限制多步能力。
+   - [ProofKV：完整证据链KV记忆](../../updates/2026-12-10/#proofkv-kv) · 2026-12-10
    - [Push：记忆驱动循环纠错](../../updates/2026-12-09/#push) · 2026-12-09
    - [LT/FLT：跨循环更新揭示冻结KV瓶颈](../../updates/2026-12-09/#lt-flt-kv) · 2026-12-09
    - [LIFE-VLR：视觉潜态全周期优化](../../updates/2026-12-03/#life-vlr) · 2026-12-03
@@ -131,7 +134,8 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
    - [Forget Faster, Think Shorter：记忆衰减缩短推理](../../updates/2026-12-01/#forget-faster-think-shorter) · 2026-12-01
    - [推理强度训练：密集目标分离强度层级](../../updates/2026-11-25/#item-56) · 2026-11-25
    - [Budget Internalization：固定预算内化约束](../../updates/2026-11-20/#budget-internalization) · 2026-11-20
-7. **强化学习起飞条件**：SFT应建立输出结构并排除捷径；RL起飞还须形成稳定步骤依赖。采样按词元成本与梯度不确定性或对比收益分配，平台期抑制噪声遗忘。
+7. **强化学习起飞条件**：SFT须建好输出结构、排除捷径，并按任务配比领域数据与轨迹长度；小模型配比可作扩模先验。RL起飞还须稳定步骤依赖，采样按成本、梯度不确定性或对比收益分配。
+   - [ReaDMi：任务感知推理数据配比](../../updates/2026-12-10/#readmi) · 2026-12-10
    - [CARAT：对比感知逐词元分配](../../updates/2026-12-09/#carat) · 2026-12-09
    - [AlgeScope：协调质量决定RL潜力](../../updates/2026-12-08/#algescope-rl) · 2026-12-08
    - [AGN：自适应组数抑制遗忘](../../updates/2026-12-08/#agn) · 2026-12-08
@@ -145,7 +149,8 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
    - [成功组数预测强化学习起飞](../../updates/2026-11-20/#item-44) · 2026-11-20
 8. **策略多样性维护**：对已会题目继续做离模探索并自蒸馏不同正确解，可将冗余正确奖励转成策略多样性，避免坍缩到单一路径。
    - [ROAM-GRPO：离模策略挖掘](../../updates/2026-11-20/#roam-grpo) · 2026-11-20
-9. **局部信用分配**：奖励应对齐规划、风险语义段、步骤与决策分叉；终局监督下比较同状态兄弟动作，混合潜变量与词元生成共享结果势能。结果可严格验证时，过程奖励未必优于成功模仿。
+9. **局部信用分配**：奖励应对齐规划、风险语义段、步骤与决策分叉，并区分语义纠错与格式合规；终局监督下比较同状态兄弟动作。结果可严格验证时，过程奖励未必优于成功模仿。
+   - [Double Take：可验证感知与多轮GRPO](../../updates/2026-12-10/#double-take-grpo) · 2026-12-10
    - [VISOR：分段强化与自反思蒸馏](../../updates/2026-12-09/#visor) · 2026-12-09
    - [ReLPO：共享势能信用分配](../../updates/2026-12-09/#relpo) · 2026-12-09
    - [PAIRS：配对动作因果适应](../../updates/2026-12-09/#pairs) · 2026-12-09
@@ -164,7 +169,8 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
    - [MSPO：模块特定信用分配](../../updates/2026-11-25/#mspo) · 2026-11-25
    - [AnchorCredit：输出锚定式信用分配](../../updates/2026-11-25/#anchorcredit) · 2026-11-25
    - [CreditFilter：熵秩校准的词元信用分配](../../updates/2026-11-23/#creditfilter) · 2026-11-23
-10. **优化信号共适应**：优化对象应对齐测试时采样器并随轨迹校准；策略漂移时偏向低方差稳健目标，正确性与锐化解耦。不完美内部信号只作平局裁决，局部生成须受全局轨迹约束。
+10. **优化信号共适应**：优化对象应对齐测试时采样器；采样偏置由保留概率与条件梯度共同决定，频率偏向不等于目标改变。策略漂移时用低方差稳健目标，内部信号仅作平局裁决。
+    - [Stopped-Sum：自适应采样目标控制](../../updates/2026-12-10/#stopped-sum) · 2026-12-10
     - [VISTA：约束轨迹逻辑恢复](../../updates/2026-12-08/#vista) · 2026-12-08
     - [PAC：预训练对齐价值建模](../../updates/2026-12-08/#pac) · 2026-12-08
     - [FT-GRPO：平局奖励注意力探针](../../updates/2026-12-08/#ft-grpo) · 2026-12-08
@@ -211,6 +217,7 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
     - [Tool-to-Self：视觉工具能力内化](../../updates/2026-11-24/#tool-to-self) · 2026-11-24
     - [GLiDE：推理蒸馏单遍决策](../../updates/2026-11-20/#glide) · 2026-11-20
 13. **领域推理脚手架**：领域推理不会仅靠规模自动迁移；冻结骨干时可搜索证据组合，或显式预测证据与动作结果。神经符号系统应以决策证书定位关键证据误读，并按证据充分性停止复查。
+    - [Vectaix C1：双语化学推理融合](../../updates/2026-12-10/#vectaix-c1) · 2026-12-10
     - [AGER：证书引导证据复查](../../updates/2026-12-09/#ager) · 2026-12-09
     - [Passive VLMs：证据预测式主动感知](../../updates/2026-12-05/#passive-vlms) · 2026-12-05
     - [SpatialDarwin：空间推理脚手架演化](../../updates/2026-12-04/#spatialdarwin) · 2026-12-04
@@ -237,7 +244,7 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
     - [Online Learning for LLMs：激活保留免重放训练](../../updates/2026-12-01/#online-learning-for-llms) · 2026-12-01
     - [Gemini 4 Neon：低成本高分推理](../../updates/2026-11-25/#gemini-4-neon) · 2026-11-25
     - [Gemini 4 Hydrogen：半量Token高分推理](../../updates/2026-11-21/#gemini-4-hydrogen-token) · 2026-11-21
-<!-- experience-seen: 2026-12-03/apt 2026-12-03/budget-forcing 2026-12-03/duet-prm 2026-12-03/e2sg 2026-12-03/item-69 2026-12-03/item-81 2026-12-03/life-vlr 2026-12-03/llm-grcr 2026-12-03/olmo-3 2026-12-03/opse 2026-12-03/pac 2026-12-03/rld 2026-12-03/sc2se 2026-12-03/seder 2026-12-03/sedo 2026-12-03/ssa 2026-12-03/wlts 2026-12-03/zk-cot-prf 2026-12-04/grokking 2026-12-04/math-perturb-rlvr 2026-12-04/quartet4d 2026-12-04/spatialdarwin 2026-12-05/cair 2026-12-05/cumath 2026-12-05/item-123 2026-12-05/item-125 2026-12-05/passive-vlms 2026-12-05/rlvr 2026-12-05/rlvr-2 2026-12-05/semcdcl 2026-12-05/sparsecheck 2026-12-05/tracepiler 2026-12-08/4b-lean-prover-ei-grpo 2026-12-08/agn 2026-12-08/algescope-rl 2026-12-08/arg 2026-12-08/blind-rl 2026-12-08/commit-then-explore 2026-12-08/echo-distillation 2026-12-08/ft-grpo 2026-12-08/grsp 2026-12-08/hedge 2026-12-08/ipd 2026-12-08/item-153 2026-12-08/item-165 2026-12-08/item-22 2026-12-08/item-64 2026-12-08/item-90 2026-12-08/latent-depth-recursion 2026-12-08/minrsi 2026-12-08/nogo 2026-12-08/pac 2026-12-08/splice 2026-12-08/stencil 2026-12-08/tandem-training 2026-12-08/twin 2026-12-08/verst 2026-12-08/vista 2026-12-09/ager 2026-12-09/carat 2026-12-09/item-116 2026-12-09/item-71 2026-12-09/loopmax 2026-12-09/lore 2026-12-09/lt-flt-kv 2026-12-09/pairs 2026-12-09/push 2026-12-09/recentering 2026-12-09/relpo 2026-12-09/rv-wsp 2026-12-09/valuebranch 2026-12-09/visor 2026-12-10/sophon-realtime-v2 -->
+<!-- experience-seen: 2026-12-03/apt 2026-12-03/budget-forcing 2026-12-03/duet-prm 2026-12-03/e2sg 2026-12-03/item-69 2026-12-03/item-81 2026-12-03/life-vlr 2026-12-03/llm-grcr 2026-12-03/olmo-3 2026-12-03/opse 2026-12-03/pac 2026-12-03/rld 2026-12-03/sc2se 2026-12-03/seder 2026-12-03/sedo 2026-12-03/ssa 2026-12-03/wlts 2026-12-03/zk-cot-prf 2026-12-04/grokking 2026-12-04/math-perturb-rlvr 2026-12-04/quartet4d 2026-12-04/spatialdarwin 2026-12-05/cair 2026-12-05/cumath 2026-12-05/item-123 2026-12-05/item-125 2026-12-05/passive-vlms 2026-12-05/rlvr 2026-12-05/rlvr-2 2026-12-05/semcdcl 2026-12-05/sparsecheck 2026-12-05/tracepiler 2026-12-08/4b-lean-prover-ei-grpo 2026-12-08/agn 2026-12-08/algescope-rl 2026-12-08/arg 2026-12-08/blind-rl 2026-12-08/commit-then-explore 2026-12-08/echo-distillation 2026-12-08/ft-grpo 2026-12-08/grsp 2026-12-08/hedge 2026-12-08/ipd 2026-12-08/item-153 2026-12-08/item-165 2026-12-08/item-22 2026-12-08/item-64 2026-12-08/item-90 2026-12-08/latent-depth-recursion 2026-12-08/minrsi 2026-12-08/nogo 2026-12-08/pac 2026-12-08/splice 2026-12-08/stencil 2026-12-08/tandem-training 2026-12-08/twin 2026-12-08/verst 2026-12-08/vista 2026-12-09/ager 2026-12-09/carat 2026-12-09/item-116 2026-12-09/item-71 2026-12-09/loopmax 2026-12-09/lore 2026-12-09/lt-flt-kv 2026-12-09/pairs 2026-12-09/push 2026-12-09/recentering 2026-12-09/relpo 2026-12-09/rv-wsp 2026-12-09/valuebranch 2026-12-09/visor 2026-12-10/double-take-grpo 2026-12-10/edit 2026-12-10/proofkv-kv 2026-12-10/readmi 2026-12-10/sophon-realtime-v2 2026-12-10/stopped-sum 2026-12-10/vec-tta 2026-12-10/vectaix-c1 -->
 <!-- research-experience:end -->
 
 ## 相关工作

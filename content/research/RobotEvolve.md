@@ -44,6 +44,7 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **双路径自进化**：部署后先改进记忆、评论器与操作脚手架，或无梯度修补已有权重以快速纠错；分布外缺失能力再训练策略或世界模型。内化须经不退化门控，危险约束不可破坏。
+   - [EDIT：大模型直接编辑策略权重](../../updates/2026-12-10/#edit) · 2026-12-10
    - [AdaRSI：按需递归自我改进](../../updates/2026-12-10/#adarsi) · 2026-12-10
    - [Patch, Don't Retrain：无梯度权重修补](../../updates/2026-12-09/#patch-don-t-retrain) · 2026-12-09
    - [SteeringRSI：可复用转向技能进化](../../updates/2026-12-08/#steeringrsi) · 2026-12-08
@@ -152,7 +153,9 @@ toc = true
 9. **群体经验共享**：多机器人持续学习可异步汇聚同伴经验，但须按接收方控制状态与策略版本做兼容门控，并用失败条件引导检索；无筛选共享可能造成负迁移。
    - [经验共享与策略复用干扰](../../updates/2026-12-01/#item-133) · 2026-12-01
    - [清华联合无问芯穹、智元提出机器人群体经验学习范式 CEL](../../updates/2026-10-30/#cel) · 2026-10-30
-10. **结构化经验复用**：经验须核验事实并联合演化内容与依赖；情景记忆以后见决策效用筛选关键事件，并用历史重建迫使策略读取。技能存为可组合程序或语义动作块。
+10. **结构化经验复用**：经验须核验事实并联合演化内容与依赖；长程记忆用紧凑工作状态维持连续性，仅在可验证语义变化时写入可检索证据，并以后见效用筛选。技能存为可组合程序或语义动作块。
+    - [RoboMemo：语义引导式在线记忆](../../updates/2026-12-10/#robomemo) · 2026-12-10
+    - [HERM-VLA：情景递归混合记忆](../../updates/2026-12-10/#herm-vla) · 2026-12-10
     - [S²Mem：稀疏线索决策记忆](../../updates/2026-12-09/#s-mem) · 2026-12-09
     - [RAEM：后见归因式情景记忆](../../updates/2026-12-09/#raem) · 2026-12-09
     - [Kinex：自改进机器人脚手架](../../updates/2026-12-09/#kinex) · 2026-12-09
@@ -214,6 +217,7 @@ toc = true
     - [VLA 有多少能力来自 kNN 检索？](../../updates/2026-11-12/#vla-knn) · 2026-11-12
     - [感觉运动对齐：具身策略成功的低成本代理指标](../../updates/2026-10-30/#item-18) · 2026-10-30
 14. **异步按需路由**：高层推理、低层控制与互补策略应异步可拆卸；按能力边界路由通专或自改进路径，以预演后继状态检查交接，仅在高不确定步骤追加复核与计算。
+    - [Hy-Embodied-Apexio-1.0：分层常驻感知行动](../../updates/2026-12-10/#hy-embodied-apexio-1-0) · 2026-12-10
     - [PONIX：方差感知专家路由](../../updates/2026-12-05/#ponix) · 2026-12-05
     - [NavBrain-VLN：自演化协作式视觉导航](../../updates/2026-12-05/#navbrain-vln) · 2026-12-05
     - [HandoffSelect：世界模型引导技能选择](../../updates/2026-12-05/#handoffselect) · 2026-12-05
@@ -241,7 +245,7 @@ toc = true
     - [OVOGO：离线价值引导生成优化](../../updates/2026-11-25/#ovogo) · 2026-11-25
     - [JKO-GRPO：Wasserstein近端更新](../../updates/2026-11-25/#jko-grpo-wasserstein) · 2026-11-25
     - [强化学习扩展通用机器人策略的多任务改进能力](../../updates/2026-11-06/#item-25) · 2026-11-06
-<!-- experience-seen: 2026-12-03/gigaevo-robotics 2026-12-03/leanwam 2026-12-03/mixture-of-policies 2026-12-03/prism 2026-12-03/roboescape 2026-12-03/robouniverse-10k 2026-12-03/sge 2026-12-03/vla 2026-12-04/embodievo 2026-12-04/embodiverse 2026-12-04/lightnav-0-5 2026-12-04/metaplan 2026-12-04/motubrain-2-0 2026-12-04/neso 2026-12-04/wamderer 2026-12-05/arise 2026-12-05/evipilot 2026-12-05/handoffselect 2026-12-05/item-40 2026-12-05/l2d 2026-12-05/loei 2026-12-05/navbrain-vln 2026-12-05/pass-critic 2026-12-05/pat-vla 2026-12-05/ponix 2026-12-05/rekap 2026-12-05/rrl-ac 2026-12-05/usdcraft-v2 2026-12-08/aopsi 2026-12-08/embrsi-bench 2026-12-08/mxi-physicl 2026-12-08/robocodeverse 2026-12-08/snowball 2026-12-08/social-harness 2026-12-08/spirit-v1-8 2026-12-08/steeringrsi 2026-12-08/teamflowrl 2026-12-08/what-if-weights 2026-12-09/game2bot 2026-12-09/kinex 2026-12-09/patch-don-t-retrain 2026-12-09/pivot 2026-12-09/raem 2026-12-09/reembody 2026-12-09/robocommons 2026-12-09/s-mem 2026-12-10/adarsi 2026-12-10/dexwam -->
+<!-- experience-seen: 2026-12-03/gigaevo-robotics 2026-12-03/leanwam 2026-12-03/mixture-of-policies 2026-12-03/prism 2026-12-03/roboescape 2026-12-03/robouniverse-10k 2026-12-03/sge 2026-12-03/vla 2026-12-04/embodievo 2026-12-04/embodiverse 2026-12-04/lightnav-0-5 2026-12-04/metaplan 2026-12-04/motubrain-2-0 2026-12-04/neso 2026-12-04/wamderer 2026-12-05/arise 2026-12-05/evipilot 2026-12-05/handoffselect 2026-12-05/item-40 2026-12-05/l2d 2026-12-05/loei 2026-12-05/navbrain-vln 2026-12-05/pass-critic 2026-12-05/pat-vla 2026-12-05/ponix 2026-12-05/rekap 2026-12-05/rrl-ac 2026-12-05/usdcraft-v2 2026-12-08/aopsi 2026-12-08/embrsi-bench 2026-12-08/mxi-physicl 2026-12-08/robocodeverse 2026-12-08/snowball 2026-12-08/social-harness 2026-12-08/spirit-v1-8 2026-12-08/steeringrsi 2026-12-08/teamflowrl 2026-12-08/what-if-weights 2026-12-09/game2bot 2026-12-09/kinex 2026-12-09/patch-don-t-retrain 2026-12-09/pivot 2026-12-09/raem 2026-12-09/reembody 2026-12-09/robocommons 2026-12-09/s-mem 2026-12-10/adarsi 2026-12-10/dexwam 2026-12-10/edit 2026-12-10/herm-vla 2026-12-10/hy-embodied-apexio-1-0 2026-12-10/robomemo -->
 <!-- research-experience:end -->
 
 ## 相关工作

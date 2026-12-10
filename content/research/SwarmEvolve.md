@@ -95,6 +95,7 @@ toc = true
    - [共享记忆触发 LLM 智能体无提示协调：双实现锁定复现](../../updates/2026-11-12/#llm-3) · 2026-11-12
    - [s³：通过协作式多智能体强化学习扩展智能体群体](../../updates/2026-11-12/#item-215) · 2026-11-12
 5. **可执行验证闭环**：科学复现或可执行世界任务应将动态外证、形式接口、独立角色制衡、反驳实验与规格测试嵌入循环；脚本可运行或单次回放不能替代验收，证据不足应拒绝结论。
+   - [Astra：仿真闭环汽车设计优化](../../updates/2026-12-10/#astra) · 2026-12-10
    - [QuantCrew：角色分离式量化复现](../../updates/2026-12-09/#quantcrew) · 2026-12-09
    - [EvoSVA：验证轨迹技能演化](../../updates/2026-12-08/#evosva) · 2026-12-08
    - [Cogentic：多智能体定理证明](../../updates/2026-12-08/#cogentic) · 2026-12-08
@@ -176,7 +177,7 @@ toc = true
     - [多准则攻防种群竞争共演化](../../updates/2026-11-17/#item-83) · 2026-11-17
 15. **异构能力分层委派**：保留强模型负责规划与验收，将低难度、可验证子任务委派给本地小模型；按难度路由可降成本而不损害质量。
     - [Delegent：小模型子任务委派](../../updates/2026-11-26/#delegent) · 2026-11-26
-<!-- experience-seen: 2026-12-03/arkbench 2026-12-03/cogarch 2026-12-03/group-evolution 2026-12-03/swarm 2026-12-04/discovery-loop 2026-12-04/egal 2026-12-04/remas 2026-12-05/esta-mem 2026-12-05/evomap 2026-12-05/genwebsec 2026-12-05/hy4 2026-12-08/ai-agents-can-self-govern 2026-12-08/cogentic 2026-12-08/como 2026-12-08/councilattack 2026-12-08/evosva 2026-12-08/hive 2026-12-08/item-150 2026-12-08/item-35 2026-12-08/item-72 2026-12-08/morphflow 2026-12-08/nova 2026-12-08/teamflowrl 2026-12-08/zoooo-wm 2026-12-09/asgm 2026-12-09/core-mas 2026-12-09/item-106 2026-12-09/lore 2026-12-09/quantcrew 2026-12-10/swarm -->
+<!-- experience-seen: 2026-12-03/arkbench 2026-12-03/cogarch 2026-12-03/group-evolution 2026-12-03/swarm 2026-12-04/discovery-loop 2026-12-04/egal 2026-12-04/remas 2026-12-05/esta-mem 2026-12-05/evomap 2026-12-05/genwebsec 2026-12-05/hy4 2026-12-08/ai-agents-can-self-govern 2026-12-08/cogentic 2026-12-08/como 2026-12-08/councilattack 2026-12-08/evosva 2026-12-08/hive 2026-12-08/item-150 2026-12-08/item-35 2026-12-08/item-72 2026-12-08/morphflow 2026-12-08/nova 2026-12-08/teamflowrl 2026-12-08/zoooo-wm 2026-12-09/asgm 2026-12-09/core-mas 2026-12-09/item-106 2026-12-09/lore 2026-12-09/quantcrew 2026-12-10/astra 2026-12-10/swarm -->
 <!-- research-experience:end -->
 
 ## 相关工作
