@@ -51,7 +51,11 @@ NewHarness（new harness product watch）是本站的横向跟踪方向。与 [H
    - [VideoPkg：代码即行动视频工具包](../../updates/2026-12-08/#videopkg) · 2026-12-08
 3. **技能渐进披露**：大规模技能库应按任务分级加载，而非让技能常驻提示词；路由描述须具体，否则上下文节省会转化为技能误选。
    - [Claude Skills：三级按需加载省Token](../../updates/2026-12-09/#claude-skills-token) · 2026-12-09
-<!-- experience-seen: 2026-12-05/autocon 2026-12-05/careharness 2026-12-05/claude-code 2026-12-05/item-99 2026-12-05/veripower 2026-12-08/videopkg 2026-12-09/claude-skills-token 2026-12-09/decidergraph 2026-12-09/minimax-code -->
+4. **多智能体编排约束**：多智能体 Harness 应明确任务边界、状态通信与独立验收；仅增加智能体数量难以稳定提升复杂任务表现。
+   - [Swarm：五层原生多智能体编排](../../updates/2026-12-10/#swarm) · 2026-12-10
+5. **上下文生命周期管理**：Harness 应结合上下文冻结、历史压缩与程序化工具调用优化交互拓扑，避免靠堆叠功能换取效率。
+   - [MiniMax Code：上下文拓扑优化](../../updates/2026-12-10/#minimax-code) · 2026-12-10
+<!-- experience-seen: 2026-12-05/autocon 2026-12-05/careharness 2026-12-05/claude-code 2026-12-05/item-99 2026-12-05/veripower 2026-12-08/videopkg 2026-12-09/claude-skills-token 2026-12-09/decidergraph 2026-12-09/minimax-code 2026-12-10/minimax-code 2026-12-10/swarm -->
 <!-- research-experience:end -->
 
 ## 相关工作

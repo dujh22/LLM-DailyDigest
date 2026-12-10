@@ -130,6 +130,7 @@ toc = true
    - [TandemBench：多智能体协作决策模型评测基准](../../updates/2026-11-06/#tandembench) · 2026-11-06
    - [CLASHarness：多智能体冲突场景评测与数据合成框架](../../updates/2026-11-01/#clasharness) · 2026-11-01
 7. **集中协调强基线**：共享资源和强耦合动作场景先以单协调器作强基线；规模扩大后若汇聚判断成瓶颈，应在任务可解耦、独立验收时转向去中心化组队。
+   - [Swarm：五层原生多智能体编排](../../updates/2026-12-10/#swarm) · 2026-12-10
    - [EvoMap：自组织蜂群继承经验](../../updates/2026-12-05/#evomap) · 2026-12-05
    - [Swarm：五层原生多智能体编排](../../updates/2026-12-03/#swarm) · 2026-12-03
    - [Anthropic 发布 MAMUBench：多智能体协作失灵评测](../../updates/2026-11-12/#anthropic-mamubench) · 2026-11-12
@@ -175,7 +176,7 @@ toc = true
     - [多准则攻防种群竞争共演化](../../updates/2026-11-17/#item-83) · 2026-11-17
 15. **异构能力分层委派**：保留强模型负责规划与验收，将低难度、可验证子任务委派给本地小模型；按难度路由可降成本而不损害质量。
     - [Delegent：小模型子任务委派](../../updates/2026-11-26/#delegent) · 2026-11-26
-<!-- experience-seen: 2026-12-02/masa 2026-12-02/schelling-point-collusion 2026-12-02/scriptorium 2026-12-03/arkbench 2026-12-03/cogarch 2026-12-03/group-evolution 2026-12-03/swarm 2026-12-04/discovery-loop 2026-12-04/egal 2026-12-04/remas 2026-12-05/esta-mem 2026-12-05/evomap 2026-12-05/genwebsec 2026-12-05/hy4 2026-12-08/ai-agents-can-self-govern 2026-12-08/cogentic 2026-12-08/como 2026-12-08/councilattack 2026-12-08/evosva 2026-12-08/hive 2026-12-08/item-150 2026-12-08/item-35 2026-12-08/item-72 2026-12-08/morphflow 2026-12-08/nova 2026-12-08/teamflowrl 2026-12-08/zoooo-wm 2026-12-09/asgm 2026-12-09/core-mas 2026-12-09/item-106 2026-12-09/lore 2026-12-09/quantcrew -->
+<!-- experience-seen: 2026-12-03/arkbench 2026-12-03/cogarch 2026-12-03/group-evolution 2026-12-03/swarm 2026-12-04/discovery-loop 2026-12-04/egal 2026-12-04/remas 2026-12-05/esta-mem 2026-12-05/evomap 2026-12-05/genwebsec 2026-12-05/hy4 2026-12-08/ai-agents-can-self-govern 2026-12-08/cogentic 2026-12-08/como 2026-12-08/councilattack 2026-12-08/evosva 2026-12-08/hive 2026-12-08/item-150 2026-12-08/item-35 2026-12-08/item-72 2026-12-08/morphflow 2026-12-08/nova 2026-12-08/teamflowrl 2026-12-08/zoooo-wm 2026-12-09/asgm 2026-12-09/core-mas 2026-12-09/item-106 2026-12-09/lore 2026-12-09/quantcrew 2026-12-10/swarm -->
 <!-- research-experience:end -->
 
 ## 相关工作
