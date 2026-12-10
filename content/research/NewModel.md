@@ -160,6 +160,7 @@ toc = true
    - [Mid-Training 综述：大模型中期训练的统一框架](../../updates/2026-10-30/#mid-training) · 2026-10-30
 5. **显式状态维持一致性**：长程交互与迭代生成应把身份、规则、关系、事件后果沉淀为可更新、可追溯或可执行的显式状态；持久写入与条件读取应分离约束。
    - [EdenLive：任意参考实时生成渲染](../../updates/2026-12-10/#edenlive) · 2026-12-10
+   - [Code-Any-Shape：单图前馈三维程序生成](../../updates/2026-12-10/#code-any-shape) · 2026-12-10
    - [Vidu S3：实时交互式视频生成](../../updates/2026-12-09/#vidu-s3) · 2026-12-09
    - [Zoooo-WM：可玩社会世界建模](../../updates/2026-12-08/#zoooo-wm) · 2026-12-08
    - [PokéWorld：状态延续与成对滚动训练](../../updates/2026-12-08/#pok-world) · 2026-12-08
@@ -202,6 +203,7 @@ toc = true
    - [SpecSlot：像素空间生成式 Transformer 的角色耦合分词](../../updates/2026-10-31/#specslot-transformer) · 2026-10-31
    - [离散视觉词元可实现语义无损的视觉表示](../../updates/2026-10-29/#item-28) · 2026-10-29
 9. **潜态重在有效读取**：潜空间含有任务信息或跨视图结构，不等于下游会有效读取；应保持关键关注，并用显式几何聚合、逐单元语义读出或反事实监督打通任务瓶颈。
+   - [MetroMesh：几何锚定体素补全](../../updates/2026-12-10/#metromesh) · 2026-12-10
    - [UniGaussianGPT：语义感知的高斯场景续写](../../updates/2026-12-09/#unigaussiangpt) · 2026-12-09
    - [ManyUp：多视图三维特征上采样](../../updates/2026-12-09/#manyup) · 2026-12-09
    - [VLX-Decide：混合读出候选决策](../../updates/2026-12-08/#vlx-decide) · 2026-12-08
@@ -328,7 +330,7 @@ toc = true
     - [商汤开源循环架构模型 SenseNova Loop-9B-Preview](../../updates/2026-11-03/#sensenova-loop-9b-preview) · 2026-11-03
     - [LARC：统一多模态模型的连续空间潜在推理](../../updates/2026-11-03/#larc) · 2026-11-03
     - [Mistral发布万亿参数开放权重模型Large 4](../../updates/2026-10-31/#mistral-large-4) · 2026-10-31
-<!-- experience-seen: 2026-12-03/apt 2026-12-03/cudnn-linear-attention 2026-12-03/dla-kv 2026-12-03/ergo 2026-12-03/glm-5-4 2026-12-03/gmoe 2026-12-03/item-54 2026-12-03/leanwam 2026-12-03/lfm3 2026-12-03/life-vlr 2026-12-03/pheromonelm 2026-12-03/sage-interaction 2026-12-04/beers-vlm 2026-12-04/diffusionpond 2026-12-04/driveblox 2026-12-04/fwdit-dit 2026-12-04/lightnav-0-5 2026-12-04/minimax-m4 2026-12-04/motubrain-2-0 2026-12-04/seed-scaling 2026-12-04/wegen2 2026-12-05/anyflow-2-0 2026-12-05/ark 2026-12-05/flung 2026-12-05/hy4 2026-12-05/hybrid-recast 2026-12-05/manina-4b-hd-1-0 2026-12-05/minimax-m4 2026-12-05/pickpack 2026-12-05/proact-vl2 2026-12-05/recurloop-transformer 2026-12-05/swm2 2026-12-08/blip-3d 2026-12-08/easyswitch 2026-12-08/edgerock-4b 2026-12-08/latent-depth-recursion 2026-12-08/minimax-m4 2026-12-08/msa2 2026-12-08/pok-world 2026-12-08/spirit-v1-8 2026-12-08/vlx-decide 2026-12-08/zoooo-wm 2026-12-09/causilo-1-5 2026-12-09/lt-flt-kv 2026-12-09/manyup 2026-12-09/nullspan 2026-12-09/relpo 2026-12-09/rv-wsp 2026-12-09/scale 2026-12-09/sda 2026-12-09/unified-continuous-diffusion 2026-12-09/unigaussiangpt 2026-12-09/vidu-s3 2026-12-10/edenlive 2026-12-10/fuxi 2026-12-10/rfs 2026-12-10/sophon-realtime-v2 -->
+<!-- experience-seen: 2026-12-03/apt 2026-12-03/cudnn-linear-attention 2026-12-03/dla-kv 2026-12-03/ergo 2026-12-03/glm-5-4 2026-12-03/gmoe 2026-12-03/item-54 2026-12-03/leanwam 2026-12-03/lfm3 2026-12-03/life-vlr 2026-12-03/pheromonelm 2026-12-03/sage-interaction 2026-12-04/beers-vlm 2026-12-04/diffusionpond 2026-12-04/driveblox 2026-12-04/fwdit-dit 2026-12-04/lightnav-0-5 2026-12-04/minimax-m4 2026-12-04/motubrain-2-0 2026-12-04/seed-scaling 2026-12-04/wegen2 2026-12-05/anyflow-2-0 2026-12-05/ark 2026-12-05/flung 2026-12-05/hy4 2026-12-05/hybrid-recast 2026-12-05/manina-4b-hd-1-0 2026-12-05/minimax-m4 2026-12-05/pickpack 2026-12-05/proact-vl2 2026-12-05/recurloop-transformer 2026-12-05/swm2 2026-12-08/blip-3d 2026-12-08/easyswitch 2026-12-08/edgerock-4b 2026-12-08/latent-depth-recursion 2026-12-08/minimax-m4 2026-12-08/msa2 2026-12-08/pok-world 2026-12-08/spirit-v1-8 2026-12-08/vlx-decide 2026-12-08/zoooo-wm 2026-12-09/causilo-1-5 2026-12-09/lt-flt-kv 2026-12-09/manyup 2026-12-09/nullspan 2026-12-09/relpo 2026-12-09/rv-wsp 2026-12-09/scale 2026-12-09/sda 2026-12-09/unified-continuous-diffusion 2026-12-09/unigaussiangpt 2026-12-09/vidu-s3 2026-12-10/code-any-shape 2026-12-10/edenlive 2026-12-10/fuxi 2026-12-10/metromesh 2026-12-10/rfs 2026-12-10/sophon-realtime-v2 -->
 <!-- research-experience:end -->
 
 ## 相关工作
