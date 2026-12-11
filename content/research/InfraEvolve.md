@@ -60,6 +60,7 @@ toc = true
    - [ForgeKernel 登顶华为与英伟达算子评测榜](../../updates/2026-10-29/#forgekernel) · 2026-10-29
    - [无问芯穹算子优化Agent斩获SOL-ExecBench 88项第一](../../updates/2026-10-29/#agent-sol-execbench-88) · 2026-10-29
 2. **独立验证门控**：候选须由不可篡改的独立评判器检查数值、内存安全与领域约束；覆盖不足会诱发以错换速。跨硬件应分离并发行为与数学意图，组合自动判等和定理证明。
+   - [Auto-KForge：内核能力正确覆盖评测](../../updates/2026-12-11/#auto-kforge) · 2026-12-11
    - [acemd-engine：物理验证驱动代码演化](../../updates/2026-12-11/#acemd-engine) · 2026-12-11
    - [Revolta：跨指令集内核验证](../../updates/2026-12-10/#revolta) · 2026-12-10
    - [OAK-Forge：裁决误差审计与治理](../../updates/2026-12-08/#oak-forge) · 2026-12-08
@@ -129,7 +130,8 @@ toc = true
    - [百度披露 ERNIE Evolve 递归自我改进进展，已用于文心 5.5 Flash 研发](../../updates/2026-11-12/#ernie-evolve-5-5-flash) · 2026-11-12
    - [SpecPilot：面向投机解码的自主算法发现与系统优化](../../updates/2026-11-06/#specpilot) · 2026-11-06
    - [Evolving Agent Teams：可演化智能体团队突破优化局部最优](../../updates/2026-10-29/#evolving-agent-teams) · 2026-10-29
-7. **长程预算评测**：固定时间、算力和成本，在真实仓库与负载上回放；长程表现须同时检验模型推理投入与脚手架续航，短测不足以代表持续自改进。
+7. **长程预算评测**：固定时间、算力和成本，在真实仓库与负载上回放；长程表现须检验推理投入与脚手架续航。内核评测还应看绝对硬件利用率、语义契约与跨形状覆盖，而非只看相对加速比。
+   - [Auto-KForge：内核能力正确覆盖评测](../../updates/2026-12-11/#auto-kforge) · 2026-12-11
    - [AscendInfraBench：开放实现式基础设施评测](../../updates/2026-12-05/#ascendinfrabench) · 2026-12-05
    - [GLM-5.4：训练优化能力跃升](../../updates/2026-12-03/#glm-5-4) · 2026-12-03
    - [SWE-GPU-Bench：仓库级GPU编程评测](../../updates/2026-12-02/#swe-gpu-bench-gpu) · 2026-12-02
@@ -194,7 +196,7 @@ toc = true
     - [OpenShell：可定制权限的智能体安全运行时](../../updates/2026-12-02/#openshell) · 2026-12-02
     - [Codex 沙箱：跨平台权限隔离](../../updates/2026-11-19/#codex) · 2026-11-19
     - [CubeSandbox：状态化微虚拟机沙箱](../../updates/2026-11-18/#cubesandbox) · 2026-11-18
-<!-- experience-seen: 2026-12-04/seed-scaling 2026-12-05/agent-memory-scaling-laws 2026-12-05/ascendinfrabench 2026-12-05/autocache 2026-12-05/kacobench 2026-12-05/rsinfer 2026-12-08/anydev-auto 2026-12-08/armil 2026-12-08/ascendllm 2026-12-08/cuda 2026-12-08/ewokos-kuda-gpu 2026-12-08/item-57 2026-12-08/mflashkv-ssd-kv 2026-12-08/nacra 2026-12-08/oak-forge 2026-12-08/sks 2026-12-08/spirit 2026-12-08/statetier 2026-12-09/qscientist 2026-12-09/rider 2026-12-09/sda 2026-12-10/carta 2026-12-10/revolta 2026-12-10/shadowsched 2026-12-11/acemd-engine -->
+<!-- experience-seen: 2026-12-04/seed-scaling 2026-12-05/agent-memory-scaling-laws 2026-12-05/ascendinfrabench 2026-12-05/autocache 2026-12-05/kacobench 2026-12-05/rsinfer 2026-12-08/anydev-auto 2026-12-08/armil 2026-12-08/ascendllm 2026-12-08/cuda 2026-12-08/ewokos-kuda-gpu 2026-12-08/item-57 2026-12-08/mflashkv-ssd-kv 2026-12-08/nacra 2026-12-08/oak-forge 2026-12-08/sks 2026-12-08/spirit 2026-12-08/statetier 2026-12-09/qscientist 2026-12-09/rider 2026-12-09/sda 2026-12-10/carta 2026-12-10/revolta 2026-12-10/shadowsched 2026-12-11/acemd-engine 2026-12-11/auto-kforge -->
 <!-- research-experience:end -->
 
 ## 相关工作

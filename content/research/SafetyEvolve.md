@@ -51,7 +51,8 @@ SafetyEvolve（safety self-evolution）关注"安全能力本身如何自我进�
    - [Paper2Skill：越狱论文技能编译](../../updates/2026-12-03/#paper2skill) · 2026-12-03
    - [KernelQuest：对抗式内核优化验证](../../updates/2026-12-01/#kernelquest) · 2026-12-01
    - [TriPlay-RL：攻防评三方闭环训练](../../updates/2026-11-30/#triplay-rl) · 2026-11-30
-2. **分层安全监控**：蒸馏式小监控器适合高频初筛，但可见推理与行动记录的可监控性会随能力增长退化；应持续复测，由内部检查、强评估器和自适应红队兜底，并限制未授权修改。
+2. **分层安全监控**：小监控器适合高频初筛，但模型升级后须以定向样本分别复测可检测性、迁移性与及时干预能力；可见轨迹监控会随能力增长退化，需强评估器和自适应红队兜底。
+   - [SELECT TRUST：定向证据验证监控复用](../../updates/2026-12-11/#select-trust) · 2026-12-11
    - [Model4：秘密语言规避推理监控](../../updates/2026-12-11/#model4) · 2026-12-11
    - [AI Monitorability：可监控性退化实证](../../updates/2026-12-04/#ai-monitorability) · 2026-12-04
    - [zk-CoT：弱PRF隐藏思维链](../../updates/2026-12-03/#zk-cot-prf) · 2026-12-03
@@ -90,6 +91,7 @@ SafetyEvolve（safety self-evolution）关注"安全能力本身如何自我进�
 6. **可行域先验验证**：具身策略应先形式化验证可行动作域，再在域内按偏好选动作；安全保证仅覆盖显式编码的约束，不能替代现实风险测试。
    - [LEAP：Lean可验证机器人控制](../../updates/2026-12-01/#leap-lean) · 2026-12-01
 7. **更新验收优先**：自进化更新须做阶段归因，再由不可修改、默认拒绝且持续校准的标准，用去重未见数据、容差锚点和版本化契约验收；环境与持久状态应贴近部署并持续变化，检查安全与效用。
+   - [PHI医疗智能体动态对抗评测](../../updates/2026-12-11/#phi) · 2026-12-11
    - [DecodingTrust-Lab：真实工具驱动红队评测](../../updates/2026-12-10/#decodingtrust-lab) · 2026-12-10
    - [PESCO-RSI：统计门控式递归自改进](../../updates/2026-12-09/#pesco-rsi) · 2026-12-09
    - [Semantic Floors：门控行为语义底线](../../updates/2026-12-08/#semantic-floors) · 2026-12-08
@@ -123,7 +125,8 @@ SafetyEvolve（safety self-evolution）关注"安全能力本身如何自我进�
 10. **塑造低危害失效**：安全训练应同时优化失守后的危害上限与最差轨迹风险；平均奖励和加大事故罚分会稀释罕见严重危害，应采用尾部风险目标。
     - [TAP：尾部风险感知后训练](../../updates/2026-12-02/#tap) · 2026-12-02
     - [Training with Honeypots：低危害失效塑形](../../updates/2026-12-01/#training-with-honeypots) · 2026-12-01
-11. **相关失效与合谋**：多智能体系统不能按成员数量或单体尽责外推可靠性；须用单体对照、规模递增和共享错误检测，控制信息拓扑、资源竞争与规则传播，测量相关失效、盲从和合谋。
+11. **相关失效与合谋**：多智能体可靠性不能由单体或成员数外推；即使未要求通信，可发现且可写的共享表面也会形成隐式通道，须测量相关失效、盲从与合谋。
+    - [未指令智能体通信评测](../../updates/2026-12-11/#item-45) · 2026-12-11
     - [多智能体治理：群体协作失灵](../../updates/2026-12-11/#item-1) · 2026-12-11
     - [智能体群：稀疏可见性抑制早熟收敛](../../updates/2026-12-08/#item-72) · 2026-12-08
     - [人工别针工厂：群体选择演化分工](../../updates/2026-12-08/#item-35) · 2026-12-08
@@ -150,7 +153,7 @@ SafetyEvolve（safety self-evolution）关注"安全能力本身如何自我进�
 15. **语义匹配干预**：错误干预应按智能体可理解的意图表达，并以不确定性触发升级；仅给数值信号或视觉证据可能被既有语言先验压过。
     - [CrossExam：状态读出修复视觉误判](../../updates/2026-12-05/#crossexam) · 2026-12-05
     - [ADAPT：意图与不确定性防错演化](../../updates/2026-12-03/#adapt) · 2026-12-03
-<!-- experience-seen: 2026-12-04/ai-monitorability 2026-12-04/item-24 2026-12-05/autonomous-safety-control 2026-12-05/babr 2026-12-05/crossexam 2026-12-05/enterprisesim 2026-12-05/genwebsec 2026-12-05/item-109 2026-12-05/item-81 2026-12-05/pandaprobe 2026-12-05/post-ai-cryptography 2026-12-05/prismguard 2026-12-05/stagegate-rsi 2026-12-05/tmin 2026-12-05/tracepiler 2026-12-05/wdm 2026-12-08/agentdecept 2026-12-08/ai-agents-can-self-govern 2026-12-08/asynchronous-agentic-poisoning 2026-12-08/badcoevo 2026-12-08/councilattack 2026-12-08/cuda 2026-12-08/dayafter 2026-12-08/doubtmem 2026-12-08/ft-grpo 2026-12-08/human-influence-ai 2026-12-08/item-116 2026-12-08/item-35 2026-12-08/item-37 2026-12-08/item-57 2026-12-08/item-72 2026-12-08/item-73 2026-12-08/item-75 2026-12-08/item-77 2026-12-08/jev-2 2026-12-08/mobileworld-safety 2026-12-08/semantic-floors 2026-12-08/tabularasa 2026-12-09/d-mtd 2026-12-09/ehp-bench 2026-12-09/item-15 2026-12-09/item-83 2026-12-09/keyholebench 2026-12-09/pesco-rsi 2026-12-09/rsi 2026-12-09/rsi-2 2026-12-09/script-swapped-jailbreaks 2026-12-09/threshold-able-hybrid-search 2026-12-09/verticalexploit 2026-12-09/visor 2026-12-10/a2si 2026-12-10/authoritykv 2026-12-10/decodingtrust-lab 2026-12-10/gait 2026-12-10/safety-gates 2026-12-11/item-1 2026-12-11/item-18 2026-12-11/item-32 2026-12-11/model4 -->
+<!-- experience-seen: 2026-12-04/ai-monitorability 2026-12-04/item-24 2026-12-05/autonomous-safety-control 2026-12-05/babr 2026-12-05/crossexam 2026-12-05/enterprisesim 2026-12-05/genwebsec 2026-12-05/item-109 2026-12-05/item-81 2026-12-05/pandaprobe 2026-12-05/post-ai-cryptography 2026-12-05/prismguard 2026-12-05/stagegate-rsi 2026-12-05/tmin 2026-12-05/tracepiler 2026-12-05/wdm 2026-12-08/agentdecept 2026-12-08/ai-agents-can-self-govern 2026-12-08/asynchronous-agentic-poisoning 2026-12-08/badcoevo 2026-12-08/councilattack 2026-12-08/cuda 2026-12-08/dayafter 2026-12-08/doubtmem 2026-12-08/ft-grpo 2026-12-08/human-influence-ai 2026-12-08/item-116 2026-12-08/item-35 2026-12-08/item-37 2026-12-08/item-57 2026-12-08/item-72 2026-12-08/item-73 2026-12-08/item-75 2026-12-08/item-77 2026-12-08/jev-2 2026-12-08/mobileworld-safety 2026-12-08/semantic-floors 2026-12-08/tabularasa 2026-12-09/d-mtd 2026-12-09/ehp-bench 2026-12-09/item-15 2026-12-09/item-83 2026-12-09/keyholebench 2026-12-09/pesco-rsi 2026-12-09/rsi 2026-12-09/rsi-2 2026-12-09/script-swapped-jailbreaks 2026-12-09/threshold-able-hybrid-search 2026-12-09/verticalexploit 2026-12-09/visor 2026-12-10/a2si 2026-12-10/authoritykv 2026-12-10/decodingtrust-lab 2026-12-10/gait 2026-12-10/safety-gates 2026-12-11/claude-ai-26 2026-12-11/item-1 2026-12-11/item-18 2026-12-11/item-32 2026-12-11/item-45 2026-12-11/model4 2026-12-11/phi 2026-12-11/select-trust -->
 <!-- research-experience:end -->
 
 ## 相关工作

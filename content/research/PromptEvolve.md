@@ -69,6 +69,7 @@ toc = true
    - [PromptOps：LLM 评判系统的迭代提示优化](../../updates/2026-11-06/#promptops-llm) · 2026-11-06
 6. **量规化优化接口**：将目标拆成量规或专用误差信号，并按影响强度筛选、跨样本累积文本反馈，比单一总分或等权批处理更稳；评测昂贵时可用世界模型预筛编辑。
    - [STextGrad：文本梯度加权累积](../../updates/2026-12-11/#stextgrad) · 2026-12-11
+   - [MEMO：误差记忆驱动提示优化](../../updates/2026-12-11/#memo) · 2026-12-11
    - [TableLoop：量表演化式多模态表格化](../../updates/2026-12-02/#tableloop) · 2026-12-02
    - [教育AI提示精炼：情感认知双反馈](../../updates/2026-11-24/#item-47) · 2026-11-24
    - [LegalEvolver：量规引导自进化的法律判决预测智能体](../../updates/2026-11-05/#legalevolver) · 2026-11-05
@@ -102,7 +103,7 @@ toc = true
     - [SEPO：演化系统提示集成](../../updates/2026-11-26/#sepo) · 2026-11-26
 15. **证据闭环优化**：优先让优化器围绕错误证据完成评估、反思、改写与复验；评测预算有限时，这比堆叠专用搜索机制更省调用。
     - [ReAPO：ReAct式提示优化](../../updates/2026-11-30/#reapo-react) · 2026-11-30
-<!-- experience-seen: 2026-12-04/race 2026-12-05/pandaprobe 2026-12-08/ipd 2026-12-08/item-107 2026-12-08/item-128 2026-12-08/past-the-plateau 2026-12-08/upo 2026-12-11/stextgrad -->
+<!-- experience-seen: 2026-12-04/race 2026-12-05/pandaprobe 2026-12-08/ipd 2026-12-08/item-107 2026-12-08/item-128 2026-12-08/past-the-plateau 2026-12-08/upo 2026-12-11/memo 2026-12-11/stextgrad -->
 <!-- research-experience:end -->
 
 ## 相关工作

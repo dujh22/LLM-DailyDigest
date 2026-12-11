@@ -45,7 +45,8 @@ toc = true
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **嵌入式持续审查**：AI参与模型研发时，应把独立审查嵌入训练与内部模型访问并连续运行；评测器应沉淀每轮发现以更新参数、标准和核查流程，但须跨任务、跨代重验。
+1. **嵌入式持续审查**：AI参与研发时，应把独立审查嵌入训练与内部访问并连续运行，沉淀发现以更新流程。监控器跨配置复用须分别重验可检测、可迁移与及时干预，不能以能力或环境相似替代。
+   - [SELECT TRUST：定向证据验证监控复用](../../updates/2026-12-11/#select-trust) · 2026-12-11
    - [评测器自进化：参数标准流程迭代](../../updates/2026-12-09/#item-2) · 2026-12-09
    - [AI Monitorability：可监控性退化实证](../../updates/2026-12-04/#ai-monitorability) · 2026-12-04
    - [RET：跨检查点监测奖励作弊](../../updates/2026-12-01/#ret) · 2026-12-01
@@ -141,7 +142,7 @@ toc = true
     - [2026年十大RSI论文：可信自改进路线图](../../updates/2026-12-08/#2026-rsi) · 2026-12-08
     - [BranchCert：随时有效的轮次认证](../../updates/2026-12-01/#branchcert) · 2026-12-01
     - [SealedLoop：环外密封评判](../../updates/2026-11-26/#sealedloop) · 2026-11-26
-<!-- experience-seen: 2026-12-04/ai-monitorability 2026-12-04/gemini 2026-12-04/item-24 2026-12-05/drift-monitor 2026-12-05/item-81 2026-12-05/trace-comparison 2026-12-05/wdm 2026-12-08/2026-rsi 2026-12-08/agentdecept 2026-12-08/ai-agents-can-self-govern 2026-12-08/commit-then-explore 2026-12-08/item-37 2026-12-08/lotis 2026-12-08/qbx 2026-12-09/ehp-bench 2026-12-09/item-15 2026-12-09/item-2 2026-12-09/item-83 2026-12-09/keyholebench 2026-12-09/rsi 2026-12-09/rsi-2 2026-12-09/trace-aligned-diagnostics 2026-12-09/tracemetis 2026-12-10/gait 2026-12-11/item-32 2026-12-11/model4 -->
+<!-- experience-seen: 2026-12-04/ai-monitorability 2026-12-04/gemini 2026-12-04/item-24 2026-12-05/drift-monitor 2026-12-05/item-81 2026-12-05/trace-comparison 2026-12-05/wdm 2026-12-08/2026-rsi 2026-12-08/agentdecept 2026-12-08/ai-agents-can-self-govern 2026-12-08/commit-then-explore 2026-12-08/item-37 2026-12-08/lotis 2026-12-08/qbx 2026-12-09/ehp-bench 2026-12-09/item-15 2026-12-09/item-2 2026-12-09/item-83 2026-12-09/keyholebench 2026-12-09/rsi 2026-12-09/rsi-2 2026-12-09/trace-aligned-diagnostics 2026-12-09/tracemetis 2026-12-10/gait 2026-12-11/item-32 2026-12-11/model4 2026-12-11/select-trust -->
 <!-- research-experience:end -->
 
 ## 相关工作
