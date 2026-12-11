@@ -188,6 +188,7 @@ toc = true
    - [DRAP：面向物理 AI 持续学习的动力学风险自适应可塑性](../../updates/2026-11-06/#drap-ai) · 2026-11-06
    - [智元发布具身智能模型 GO-3 Preview](../../updates/2026-11-02/#go-3-preview) · 2026-11-02
 9. **人机经验联合预训**：用第一人称人类操作视频扩大语义覆盖并学习操作先验；机器人数据扩展应优先优化质量、多样性与自动配比。跨本体共享表征须显式编码运动学及其与场景的关系。
+   - [Kairos 3.2：可操控世界动作预训练](../../updates/2026-12-11/#kairos-3-2) · 2026-12-11
    - [DexWAM：第一人称预训练灵巧操作](../../updates/2026-12-10/#dexwam) · 2026-12-10
    - [Spirit v1.8：数据增效改写具身缩放](../../updates/2026-12-08/#spirit-v1-8) · 2026-12-08
    - [OmniAct：运动学图驱动跨具身控制](../../updates/2026-11-26/#omniact) · 2026-11-26
@@ -279,6 +280,7 @@ toc = true
     - [DexForesight：以隐式空间预见增强灵巧操作策略](../../updates/2026-11-12/#dexforesight) · 2026-11-12
     - [Jev-AD：基于语言世界模型的安全自动驾驶](../../updates/2026-11-06/#jev-ad) · 2026-11-06
 14. **可执行仿真验真**：评估或生成物理内容时，须以可测物理量为契约，由可执行引擎验证内态、控制与结果的因果闭环及符号可解性；证据不足应拒绝认证。
+    - [Phycoder：代码化物理世界推演](../../updates/2026-12-11/#phycoder) · 2026-12-11
     - [Seoul Drive Model：可编程真实交通世界](../../updates/2026-12-09/#seoul-drive-model) · 2026-12-09
     - [数字孪生验证驱动自进化](../../updates/2026-12-09/#item-108) · 2026-12-09
     - [RoboCodeVerse：仿真验证的关节资产代码化](../../updates/2026-12-08/#robocodeverse) · 2026-12-08
@@ -296,7 +298,7 @@ toc = true
 15. **检索基线先行**：评估VLA学习或自进化前应先做近邻动作复用基线；高分可能来自演示检索，而非形成了可迁移的新策略。
     - [MXI-MemICL：自检索交互记忆](../../updates/2026-11-25/#mxi-memicl) · 2026-11-25
     - [VLA 有多少能力来自 kNN 检索？](../../updates/2026-11-12/#vla-knn) · 2026-11-12
-<!-- experience-seen: 2026-12-03/dominoplanner 2026-12-03/gigaevo-robotics 2026-12-03/leanwam 2026-12-03/mixture-of-policies 2026-12-03/roboescape 2026-12-03/sge 2026-12-03/vla 2026-12-04/embodievo 2026-12-04/embodiverse 2026-12-04/lightnav-0-5 2026-12-04/motubrain-2-0 2026-12-04/neso 2026-12-04/seed-scaling 2026-12-04/wamderer 2026-12-05/agentic-geometric-perception 2026-12-05/arise 2026-12-05/arise-gs 2026-12-05/evipilot 2026-12-05/handoffselect 2026-12-05/l2d 2026-12-05/navbrain-vln 2026-12-05/pass-critic 2026-12-05/passive-vlms 2026-12-05/pat-vla 2026-12-05/physical-coding 2026-12-05/physvideo 2026-12-05/ponix 2026-12-05/puzzlemixescape 2026-12-05/rekap 2026-12-05/rrl-ac 2026-12-05/swm2 2026-12-05/usdcraft-v2 2026-12-08/aisle 2026-12-08/aopsi 2026-12-08/arc 2026-12-08/autosim 2026-12-08/decompile-to-learn 2026-12-08/embrsi-bench 2026-12-08/llm-mw 2026-12-08/mxi-physicl 2026-12-08/prism 2026-12-08/robocodeverse 2026-12-08/spirit-v1-8 2026-12-08/steeringrsi 2026-12-08/teamflowrl 2026-12-08/twine 2026-12-08/vlx-decide 2026-12-08/what-if-weights 2026-12-08/wsp-weather 2026-12-09/game2bot 2026-12-09/glancedrive 2026-12-09/item-108 2026-12-09/kinex 2026-12-09/patch-don-t-retrain 2026-12-09/regic 2026-12-09/robocommons 2026-12-09/seoul-drive-model 2026-12-09/weld 2026-12-10/dexwam 2026-12-10/edit 2026-12-10/hy-embodied-apexio-1-0 2026-12-10/robomemo -->
+<!-- experience-seen: 2026-12-04/embodievo 2026-12-04/embodiverse 2026-12-04/lightnav-0-5 2026-12-04/motubrain-2-0 2026-12-04/neso 2026-12-04/seed-scaling 2026-12-04/wamderer 2026-12-05/agentic-geometric-perception 2026-12-05/arise 2026-12-05/arise-gs 2026-12-05/evipilot 2026-12-05/handoffselect 2026-12-05/l2d 2026-12-05/navbrain-vln 2026-12-05/pass-critic 2026-12-05/passive-vlms 2026-12-05/pat-vla 2026-12-05/physical-coding 2026-12-05/physvideo 2026-12-05/ponix 2026-12-05/puzzlemixescape 2026-12-05/rekap 2026-12-05/rrl-ac 2026-12-05/swm2 2026-12-05/usdcraft-v2 2026-12-08/aisle 2026-12-08/aopsi 2026-12-08/arc 2026-12-08/autosim 2026-12-08/decompile-to-learn 2026-12-08/embrsi-bench 2026-12-08/llm-mw 2026-12-08/mxi-physicl 2026-12-08/prism 2026-12-08/robocodeverse 2026-12-08/spirit-v1-8 2026-12-08/steeringrsi 2026-12-08/teamflowrl 2026-12-08/twine 2026-12-08/vlx-decide 2026-12-08/what-if-weights 2026-12-08/wsp-weather 2026-12-09/game2bot 2026-12-09/glancedrive 2026-12-09/item-108 2026-12-09/kinex 2026-12-09/patch-don-t-retrain 2026-12-09/regic 2026-12-09/robocommons 2026-12-09/seoul-drive-model 2026-12-09/weld 2026-12-10/dexwam 2026-12-10/edit 2026-12-10/hy-embodied-apexio-1-0 2026-12-10/robomemo 2026-12-11/crossbow 2026-12-11/kairos-3-2 2026-12-11/phycoder -->
 <!-- research-experience:end -->
 
 ## 相关工作

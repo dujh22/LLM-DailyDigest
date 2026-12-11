@@ -108,6 +108,7 @@ toc = true
 7. **主动观察**：长视频任务应先规划观察位置并补取关键证据，再生成或行动；均匀处理全部输入常浪费算力并遗漏重点。
    - [Reviso：面向视频字幕生成的优先级引导主动观察](../../updates/2026-11-04/#reviso) · 2026-11-04
 8. **可审计任务闭环**：高风险智能体应以可执行约束、局部证据、动态验证和权限控制限定搜索，并保留溯源；风险评测须分离模型失误、护栏与恢复能力，优先保证操作可撤销。
+   - [ClickWise：可操作性感知GUI定位](../../updates/2026-12-11/#clickwise-gui) · 2026-12-11
    - [字节大数据智能体：契约引导的验证执行](../../updates/2026-12-09/#item-63) · 2026-12-09
    - [豆包工作AI同事：组织身份式团队协作](../../updates/2026-12-05/#item-20) · 2026-12-05
    - [DoctorGym：自主诊断与医嘱验证](../../updates/2026-12-05/#doctorgym) · 2026-12-05
@@ -193,7 +194,7 @@ toc = true
     - [Grok Bot：约束验证驱动开发](../../updates/2026-11-23/#grok-bot) · 2026-11-23
     - [编程基准高分不等于实际产出](../../updates/2026-11-19/#item-49) · 2026-11-19
     - [GPT-6.2 Astra：基准满分却实务失灵](../../updates/2026-11-18/#gpt-6-2-astra) · 2026-11-18
-<!-- experience-seen: 2026-12-03/decidesql-2 2026-12-03/dots 2026-12-03/parsec 2026-12-03/sage-interaction 2026-12-05/careharness 2026-12-05/claude-code 2026-12-05/doctorgym 2026-12-05/item-20 2026-12-08/3agamefactory-vfx 2026-12-08/claude-code 2026-12-08/codev 2026-12-08/ewokos-kuda-gpu 2026-12-08/item-111 2026-12-09/item-63 2026-12-09/make-no-mistakes 2026-12-09/vidu-s3 2026-12-10/claude-code 2026-12-10/gemini-agent-for-business 2026-12-10/sophon-realtime-v2 -->
+<!-- experience-seen: 2026-12-05/careharness 2026-12-05/claude-code 2026-12-05/doctorgym 2026-12-05/item-20 2026-12-08/3agamefactory-vfx 2026-12-08/claude-code 2026-12-08/codev 2026-12-08/ewokos-kuda-gpu 2026-12-08/item-111 2026-12-09/item-63 2026-12-09/make-no-mistakes 2026-12-09/vidu-s3 2026-12-10/claude-code 2026-12-10/gemini-agent-for-business 2026-12-10/sophon-realtime-v2 2026-12-11/clickwise-gui -->
 <!-- research-experience:end -->
 
 ## 相关工作

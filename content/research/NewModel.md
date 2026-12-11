@@ -44,6 +44,7 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **混合长上下文架构**：长上下文宜用线性或循环状态管全局、局部注意力保精度；动态Top-k稀疏注意力在有限深度有结构性瓶颈。视觉记忆可独立扩展，循环状态需选择性写入并保护长寿命误差方向。
+   - [CausalViT：恒定记忆因果视觉编码](../../updates/2026-12-11/#causalvit) · 2026-12-11
    - [SCALE：分数自适应稀疏索引](../../updates/2026-12-09/#scale) · 2026-12-09
    - [PickPack：稀疏注意力扩展百万上下文](../../updates/2026-12-05/#pickpack) · 2026-12-05
    - [Hybrid-Recast：低成本混合架构改造](../../updates/2026-12-05/#hybrid-recast) · 2026-12-05
@@ -185,7 +186,8 @@ toc = true
    - [OSWAM：单步动作生成的世界动作模型](../../updates/2026-11-03/#oswam) · 2026-11-03
    - [HiFOR：动作引导世界锚定与分层前瞻的视觉-语言-动作模型](../../updates/2026-11-03/#hifor) · 2026-11-03
    - [PDRVLA：融合物理动力学表征的视觉-语言-动作模型](../../updates/2026-10-29/#pdrvla) · 2026-10-29
-7. **具身训练需要闭环**：具身泛化应串联多世界、跨具身或虚实训练、真机评测与部署反馈；数据扩展优先质量、多样性和跨任务复用，而非只堆时长。
+7. **具身训练需要闭环**：具身泛化应串联多世界、跨具身或虚实训练、真机评测与部署反馈；数据扩展优先质量、多样性、跨任务复用及分层动态指令覆盖，而非只堆时长。
+   - [Kairos 3.2：可操控世界动作预训练](../../updates/2026-12-11/#kairos-3-2) · 2026-12-11
    - [Spirit v1.8：数据增效改写具身缩放](../../updates/2026-12-08/#spirit-v1-8) · 2026-12-08
    - [Motubrain 2.0：世界动作模型与可编辑框架](../../updates/2026-12-04/#motubrain-2-0) · 2026-12-04
    - [LightNav-0.5：程序化世界扩展导航](../../updates/2026-12-04/#lightnav-0-5) · 2026-12-04
@@ -211,7 +213,9 @@ toc = true
    - [V-JEPA-LM：反事实监督读取视频动态](../../updates/2026-11-17/#v-jepa-lm) · 2026-11-17
    - [JEPA 证明并改进柏拉图式表征假说](../../updates/2026-10-31/#jepa) · 2026-10-31
    - [GUI-JEPA：基于候选条件潜变量的移动端 GUI 智能体快速动作策略](../../updates/2026-10-29/#gui-jepa-gui) · 2026-10-29
-10. **多模态统一共享接口**：统一多模态模型可共享骨干、潜空间或目标，但须协调任务间的深度、宽度与表征容量；共享目标不能消除结构性容量竞争。
+10. **多模态统一共享接口**：统一多模态模型可共享骨干、潜空间、嵌入或对象接口，并统一检索、决策与生成；仍须协调任务间深宽与容量，避免结构性竞争。
+    - [WeMM-Embedding-Omni：全模态统一嵌入](../../updates/2026-12-11/#wemm-embedding-omni) · 2026-12-11
+    - [SAMTok-v2：灵活提示对象分词器](../../updates/2026-12-11/#samtok-v2) · 2026-12-11
     - [Fuxi：冲突感知三级协调](../../updates/2026-12-10/#fuxi) · 2026-12-10
     - [Unified Continuous Diffusion：统一多模态扩散](../../updates/2026-12-09/#unified-continuous-diffusion) · 2026-12-09
     - [BLIP-3D：统一多输入三维生成](../../updates/2026-12-08/#blip-3d) · 2026-12-08
@@ -290,6 +294,7 @@ toc = true
     - [Google DeepMind 发布旗舰模型 Gemini 4 Carbon](../../updates/2026-10-30/#google-deepmind-gemini-4-carbon) · 2026-10-30
     - [Gemini 4 Carbon发布：强化长程编程、安全防御与成本效率](../../updates/2026-10-29/#gemini-4-carbon) · 2026-10-29
 14. **结构化复用模型先验**：新任务或新架构应优先复用成熟基座；轻量改造按结构差异选择权重迁移、更新子空间或冻结后重接计算图，并安排恢复训练，避免从头预训练与能力冲突。
+    - [CROSSBOW：冻结权重交叉门控精炼](../../updates/2026-12-11/#crossbow) · 2026-12-11
     - [Hybrid-Recast：低成本混合架构改造](../../updates/2026-12-05/#hybrid-recast) · 2026-12-05
     - [APT：冻结骨干的架构后训练](../../updates/2026-12-03/#apt) · 2026-12-03
     - [ARS-VLM：视觉对齐增强随机搜索](../../updates/2026-11-28/#ars-vlm) · 2026-11-28
@@ -331,7 +336,7 @@ toc = true
     - [商汤开源循环架构模型 SenseNova Loop-9B-Preview](../../updates/2026-11-03/#sensenova-loop-9b-preview) · 2026-11-03
     - [LARC：统一多模态模型的连续空间潜在推理](../../updates/2026-11-03/#larc) · 2026-11-03
     - [Mistral发布万亿参数开放权重模型Large 4](../../updates/2026-10-31/#mistral-large-4) · 2026-10-31
-<!-- experience-seen: 2026-12-03/apt 2026-12-03/cudnn-linear-attention 2026-12-03/dla-kv 2026-12-03/ergo 2026-12-03/glm-5-4 2026-12-03/gmoe 2026-12-03/item-54 2026-12-03/leanwam 2026-12-03/lfm3 2026-12-03/life-vlr 2026-12-03/pheromonelm 2026-12-03/sage-interaction 2026-12-04/beers-vlm 2026-12-04/diffusionpond 2026-12-04/driveblox 2026-12-04/fwdit-dit 2026-12-04/lightnav-0-5 2026-12-04/minimax-m4 2026-12-04/motubrain-2-0 2026-12-04/seed-scaling 2026-12-04/wegen2 2026-12-05/anyflow-2-0 2026-12-05/ark 2026-12-05/flung 2026-12-05/hy4 2026-12-05/hybrid-recast 2026-12-05/manina-4b-hd-1-0 2026-12-05/minimax-m4 2026-12-05/pickpack 2026-12-05/proact-vl2 2026-12-05/recurloop-transformer 2026-12-05/swm2 2026-12-08/blip-3d 2026-12-08/easyswitch 2026-12-08/edgerock-4b 2026-12-08/latent-depth-recursion 2026-12-08/minimax-m4 2026-12-08/msa2 2026-12-08/pok-world 2026-12-08/spirit-v1-8 2026-12-08/vlx-decide 2026-12-08/zoooo-wm 2026-12-09/causilo-1-5 2026-12-09/lt-flt-kv 2026-12-09/manyup 2026-12-09/nullspan 2026-12-09/relpo 2026-12-09/rv-wsp 2026-12-09/scale 2026-12-09/sda 2026-12-09/unified-continuous-diffusion 2026-12-09/unigaussiangpt 2026-12-09/vidu-s3 2026-12-10/code-any-shape 2026-12-10/edenlive 2026-12-10/fuxi 2026-12-10/metromesh 2026-12-10/rfs 2026-12-10/sophon-realtime-v2 2026-12-10/vectaix-c1 -->
+<!-- experience-seen: 2026-12-04/beers-vlm 2026-12-04/diffusionpond 2026-12-04/driveblox 2026-12-04/fwdit-dit 2026-12-04/lightnav-0-5 2026-12-04/minimax-m4 2026-12-04/motubrain-2-0 2026-12-04/seed-scaling 2026-12-04/wegen2 2026-12-05/anyflow-2-0 2026-12-05/ark 2026-12-05/flung 2026-12-05/hy4 2026-12-05/hybrid-recast 2026-12-05/manina-4b-hd-1-0 2026-12-05/minimax-m4 2026-12-05/pickpack 2026-12-05/proact-vl2 2026-12-05/recurloop-transformer 2026-12-05/swm2 2026-12-08/blip-3d 2026-12-08/easyswitch 2026-12-08/edgerock-4b 2026-12-08/latent-depth-recursion 2026-12-08/minimax-m4 2026-12-08/msa2 2026-12-08/pok-world 2026-12-08/spirit-v1-8 2026-12-08/vlx-decide 2026-12-08/zoooo-wm 2026-12-09/causilo-1-5 2026-12-09/lt-flt-kv 2026-12-09/manyup 2026-12-09/nullspan 2026-12-09/relpo 2026-12-09/rv-wsp 2026-12-09/scale 2026-12-09/sda 2026-12-09/unified-continuous-diffusion 2026-12-09/unigaussiangpt 2026-12-09/vidu-s3 2026-12-10/code-any-shape 2026-12-10/edenlive 2026-12-10/fuxi 2026-12-10/metromesh 2026-12-10/rfs 2026-12-10/sophon-realtime-v2 2026-12-10/vectaix-c1 2026-12-11/causalvit 2026-12-11/crossbow 2026-12-11/kairos-3-2 2026-12-11/samtok-v2 2026-12-11/wemm-embedding-omni -->
 <!-- research-experience:end -->
 
 ## 相关工作

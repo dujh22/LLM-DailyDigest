@@ -187,7 +187,7 @@ toc = true
     - [PhysLoop：以 LLM 物理认知驱动视频生成模型自我改进](../../updates/2026-11-14/#physloop-llm) · 2026-11-14
     - [EDGAR：以合成失败样本高效优化高斯化身](../../updates/2026-11-08/#edgar) · 2026-11-08
     - [PROVE：自博弈视觉-语言验证器的组合理解训练](../../updates/2026-11-06/#prove) · 2026-11-06
-<!-- experience-seen: 2026-12-03/gc-llm 2026-12-03/item-98 2026-12-03/jev 2026-12-03/mopa 2026-12-03/opse 2026-12-03/parity-replay 2026-12-03/releasesynth 2026-12-03/ssa 2026-12-05/item-109 2026-12-05/item-77 2026-12-08/blip-3d 2026-12-08/case 2026-12-08/echo-distillation 2026-12-08/item-165 2026-12-08/reagent 2026-12-08/robocodeverse 2026-12-08/spirit-v1-8 2026-12-08/style-not-capability 2026-12-09/draft 2026-12-09/migar 2026-12-09/officerl 2026-12-09/pixelproof 2026-12-09/reembody 2026-12-10/dexwam 2026-12-10/double-take-grpo 2026-12-10/g-rft 2026-12-10/readmi -->
+<!-- experience-seen: 2026-12-05/item-109 2026-12-05/item-77 2026-12-08/blip-3d 2026-12-08/case 2026-12-08/echo-distillation 2026-12-08/item-165 2026-12-08/reagent 2026-12-08/robocodeverse 2026-12-08/spirit-v1-8 2026-12-08/style-not-capability 2026-12-09/draft 2026-12-09/migar 2026-12-09/officerl 2026-12-09/pixelproof 2026-12-09/reembody 2026-12-10/dexwam 2026-12-10/double-take-grpo 2026-12-10/g-rft 2026-12-10/readmi 2026-12-11/samtok-v2 -->
 <!-- research-experience:end -->
 
 ## 相关工作
