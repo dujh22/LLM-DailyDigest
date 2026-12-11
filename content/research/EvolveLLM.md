@@ -110,7 +110,8 @@ EvolveLLM 是关于**大语言模型自我进化 / 自我改进**的通用研究
    - [Recursa：递归自我改进的基础模型系统](../../updates/2026-11-06/#recursa) · 2026-11-06
    - [跨任务耦合驱动无监督 RLVR 策略坍缩](../../updates/2026-10-29/#rlvr) · 2026-10-29
    - [CaLLM：基于非参数适配器路由的持续适应](../../updates/2026-10-29/#callm) · 2026-10-29
-5. **巩固与能力回放**：持续更新要区分表征平移、读出错配、塑性丧失与真实遗忘。用回放或锚定巩固旧能力；自蒸馏还应逐样本约束高散度教师，共享偏移可尝试激活再中心化修复。
+5. **巩固与能力回放**：持续更新要区分表征平移、读出错配、塑性丧失与真实遗忘；停止回答不等于擦除，重学成本须结合生成完整性与多种子对照审计，并用回放或锚定巩固旧能力。
+   - [Erasure Index：以重学成本审计机器遗忘](../../updates/2026-12-11/#erasure-index) · 2026-12-11
    - [RGSP：原则保持式递归自博弈](../../updates/2026-12-10/#rgsp) · 2026-12-10
    - [TRSD：信赖域约束自蒸馏](../../updates/2026-12-09/#trsd) · 2026-12-09
    - [Recentering：推理时激活再中心化](../../updates/2026-12-09/#recentering) · 2026-12-09
@@ -230,7 +231,7 @@ EvolveLLM 是关于**大语言模型自我进化 / 自我改进**的通用研究
     - [CoEvoBench：模型与脚手架协同演化](../../updates/2026-11-23/#coevobench) · 2026-11-23
     - [Piccolo：模型数据协同自进化](../../updates/2026-11-20/#piccolo) · 2026-11-20
     - [Evo²：权重与Harness协同进化](../../updates/2026-11-20/#evo-harness) · 2026-11-20
-<!-- experience-seen: 2026-12-03/apt 2026-12-03/cogarch 2026-12-03/gc-llm 2026-12-03/item-69 2026-12-03/mopa 2026-12-03/opse 2026-12-03/ssa 2026-12-03/taught-alike-graded-alike 2026-12-04/gemini 2026-12-05/crossexam 2026-12-05/grc 2026-12-05/item-77 2026-12-05/recurloop-transformer 2026-12-05/seqsc 2026-12-08/ascendllm 2026-12-08/case 2026-12-08/coevo-rsi 2026-12-08/echo-distillation 2026-12-08/grsp 2026-12-08/item-165 2026-12-08/zgcm-1-5-27b 2026-12-09/ecos 2026-12-09/item-71 2026-12-09/recentering 2026-12-09/sled-lora 2026-12-09/trsd 2026-12-10/double-take-grpo 2026-12-10/knack 2026-12-10/rgsp -->
+<!-- experience-seen: 2026-12-04/gemini 2026-12-05/crossexam 2026-12-05/grc 2026-12-05/item-77 2026-12-05/recurloop-transformer 2026-12-05/seqsc 2026-12-08/ascendllm 2026-12-08/case 2026-12-08/coevo-rsi 2026-12-08/echo-distillation 2026-12-08/grsp 2026-12-08/item-165 2026-12-08/zgcm-1-5-27b 2026-12-09/ecos 2026-12-09/item-71 2026-12-09/recentering 2026-12-09/sled-lora 2026-12-09/trsd 2026-12-10/double-take-grpo 2026-12-10/knack 2026-12-10/rgsp 2026-12-11/erasure-index -->
 <!-- research-experience:end -->
 
 ## 相关工作

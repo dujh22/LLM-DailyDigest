@@ -57,6 +57,7 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
    - [Gemini：研发流水线递归自改进](../../updates/2026-12-01/#gemini) · 2026-12-01
    - [HFM：开放式自主科研协作](../../updates/2026-11-25/#hfm) · 2026-11-25
 2. **组件工具闭环**：工具密集场景应统一描述、接口与兼容关系，沉淀已验证工作流，并让工具库与调用策略在共同反馈中协同更新；只看最终输出会漏掉结构错误。
+   - [Coding2Anything：代码即生成控制接口](../../updates/2026-12-11/#coding2anything) · 2026-12-11
    - [CoTaP：工具策略协同演化](../../updates/2026-12-08/#cotap) · 2026-12-08
    - [3AGameFactory-VFX：逆向生成可执行特效树](../../updates/2026-12-08/#3agamefactory-vfx) · 2026-12-08
    - [Physical Coding：物理接口复用旧设备](../../updates/2026-12-05/#physical-coding) · 2026-12-05
@@ -139,7 +140,7 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
     - [EvoScore：进化装箱评分规则](../../updates/2026-11-30/#evoscore) · 2026-11-30
 15. **稀缺评测校准**：真实评测稀缺时，可用持续校准的本地代理维持递归改进；人类应解释稀缺反馈并纠偏代理，而非逐步代做方法设计。
     - [Praxist-RA：人类引导递归改进](../../updates/2026-12-01/#praxist-ra) · 2026-12-01
-<!-- experience-seen: 2026-12-03/dots 2026-12-03/item-89 2026-12-03/item-94 2026-12-03/parsec 2026-12-03/sage-med-harness 2026-12-03/videorsi 2026-12-04/agenticevolve 2026-12-04/cogentic-aletheia2-lean 2026-12-04/driveblox 2026-12-04/isp 2026-12-05/autocon 2026-12-05/beyond-the-implant 2026-12-05/hy4 2026-12-05/item-23 2026-12-05/not-worth-the-effort-ai 2026-12-05/physical-coding 2026-12-05/post-ai-cryptography 2026-12-05/skilltide 2026-12-08/3agamefactory-vfx 2026-12-08/adage 2026-12-08/agentcr 2026-12-08/arc 2026-12-08/biomedeureka 2026-12-08/claude-code 2026-12-08/cogentic 2026-12-08/cotap 2026-12-08/dot 2026-12-08/evosva 2026-12-08/formal-papers 2026-12-08/item-153 2026-12-08/item-22 2026-12-08/llm-mw 2026-12-08/nova 2026-12-08/popevo 2026-12-08/prism 2026-12-08/qbx 2026-12-08/riemann-proof-atlas 2026-12-09/draft 2026-12-09/gwskills-jev 2026-12-09/item-15 2026-12-09/item-96 2026-12-09/make-no-mistakes 2026-12-09/selas 2026-12-09/vidu-s3 2026-12-10/astra 2026-12-10/graph-grounded-llm-agent 2026-12-10/wearact -->
+<!-- experience-seen: 2026-12-04/agenticevolve 2026-12-04/cogentic-aletheia2-lean 2026-12-04/driveblox 2026-12-04/isp 2026-12-05/autocon 2026-12-05/beyond-the-implant 2026-12-05/hy4 2026-12-05/item-23 2026-12-05/not-worth-the-effort-ai 2026-12-05/physical-coding 2026-12-05/post-ai-cryptography 2026-12-05/skilltide 2026-12-08/3agamefactory-vfx 2026-12-08/adage 2026-12-08/agentcr 2026-12-08/arc 2026-12-08/biomedeureka 2026-12-08/claude-code 2026-12-08/cogentic 2026-12-08/cotap 2026-12-08/dot 2026-12-08/evosva 2026-12-08/formal-papers 2026-12-08/item-153 2026-12-08/item-22 2026-12-08/llm-mw 2026-12-08/nova 2026-12-08/popevo 2026-12-08/prism 2026-12-08/qbx 2026-12-08/riemann-proof-atlas 2026-12-09/draft 2026-12-09/gwskills-jev 2026-12-09/item-15 2026-12-09/item-96 2026-12-09/make-no-mistakes 2026-12-09/selas 2026-12-09/vidu-s3 2026-12-10/astra 2026-12-10/graph-grounded-llm-agent 2026-12-10/wearact 2026-12-11/coding2anything -->
 <!-- research-experience:end -->
 
 ## 相关工作
