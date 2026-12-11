@@ -83,7 +83,8 @@ toc = true
    - [CAR：文献溯源式创意迭代](../../updates/2026-11-20/#car) · 2026-11-20
    - [CLAIMNOV：基于原子主张的科研创意新颖性评估](../../updates/2026-11-06/#claimnov) · 2026-11-06
    - [Ai2 发布新颖性评判基准，揭示 LLM 裁判高度不稳定](../../updates/2026-10-29/#ai2-llm) · 2026-10-29
-3. **执行与控制评测**：评测应采用真实任务与工具、隔离复测、零效应对照及隐藏捷径基线，报告重复成功率、误报率与校准；先审计可识别性和控制权，安全性按风险类型自适应红队。
+3. **执行与控制评测**：评测应采用真实任务与工具、隔离复测、零效应对照及隐藏捷径基线；按效应—噪声比设计统计验收与功效，报告重复成功率、误报率与校准。先审计可识别性和控制权，按风险红队。
+   - [自主实验的效应噪声比验收](../../updates/2026-12-11/#item-25) · 2026-12-11
    - [DecodingTrust-Lab：真实工具驱动红队评测](../../updates/2026-12-10/#decodingtrust-lab) · 2026-12-10
    - [Terminal-Bench-Science：逐任务能力诊断](../../updates/2026-12-09/#terminal-bench-science) · 2026-12-09
    - [OpticsLab：交互式光学实验评测](../../updates/2026-12-09/#opticslab) · 2026-12-09
@@ -189,7 +190,8 @@ toc = true
    - [科学智能体为何能治表却无法识因](../../updates/2026-11-06/#item-65) · 2026-11-06
    - [Principia：测试时假设与原理构建驱动科学发现](../../updates/2026-10-29/#principia) · 2026-10-29
    - [LLM 能否通过自由探索发现隐藏物理定律？](../../updates/2026-10-29/#llm) · 2026-10-29
-7. **提议池决定上限**：增强验证器未必提高发现质量；应扩展候选池，解耦快速探索与异步分阶段验证，并用实验反馈学习多源建议的有符号权重，校准排序。
+7. **提议池决定上限**：达到学习饱和后，应优先扩展候选池并维持创意多样性；解耦快速探索与异步分阶段验证，用实验反馈学习多源建议的有符号权重，校准排序。
+   - [MARS：三维量化自主研究性能](../../updates/2026-12-11/#mars) · 2026-12-11
    - [HARIBO：实验反馈校准先验可靠性](../../updates/2026-12-09/#haribo) · 2026-12-09
    - [AutoModelX：探索验证解耦式自动研究](../../updates/2026-12-04/#automodelx) · 2026-12-04
    - [最小二乘算法发现：语言模型引导演化搜索](../../updates/2026-12-01/#item-81) · 2026-12-01
@@ -205,7 +207,8 @@ toc = true
    - [TIGER：学习研究者品味以生成个性化科研创意](../../updates/2026-11-06/#tiger) · 2026-11-06
    - [验证器更强不等于发现质量更高：提议池构成才是关键](../../updates/2026-11-06/#item-66) · 2026-11-06
    - [rTaste：科研智能体是否具有研究品味？早期科研判断评测](../../updates/2026-10-30/#rtaste) · 2026-10-30
-8. **多智能体需协作机制**：增加智能体数量不会自动改善科研决策；应隔离候选演化，设置非对称审查角色，并以验证后共享、冲突解决和证据稳定度停止维持多样性与可信度。
+8. **多智能体需协作机制**：增加智能体通常只缩短并行搜索时间，不保证算力效率或决策质量；应隔离候选演化，设置非对称审查，并以验证后共享、冲突解决和证据稳定度停止维持多样性。
+   - [MARS：三维量化自主研究性能](../../updates/2026-12-11/#mars) · 2026-12-11
    - [QuantCrew：角色分离式量化复现](../../updates/2026-12-09/#quantcrew) · 2026-12-09
    - [NOVA：预算选择驱动群体进化](../../updates/2026-12-08/#nova) · 2026-12-08
    - [Cogentic：多智能体定理证明](../../updates/2026-12-08/#cogentic) · 2026-12-08
@@ -252,7 +255,8 @@ toc = true
    - [EnzymeRSI：用于酶设计的双循环递归自我改进系统](../../updates/2026-11-05/#enzymersi) · 2026-11-05
    - [CONFIRM：可信智能体神经影像科学报告治理框架](../../updates/2026-11-03/#confirm) · 2026-11-03
    - [RSI-Master：受控实验驱动的自主模型改进](../../updates/2026-10-30/#rsi-master) · 2026-10-30
-10. **演化可复用资产**：长期自进化应沉淀工作流、工具、脚手架和技能，而非只保留单次答案；资产库扩大后须按任务路由，避免无关技能稀释迁移收益。
+10. **演化可复用资产**：长期自进化应沉淀工作流、工具、技能及论文决策链；后者可转成短程可评分任务缓解成果奖励稀疏，资产库扩大后须按任务路由。
+    - [PESTO：论文代理任务训练](../../updates/2026-12-11/#pesto) · 2026-12-11
     - [gwskills：低成本Jev技能路由](../../updates/2026-12-09/#gwskills-jev) · 2026-12-09
     - [ResearchWorld：角色解耦式科研评测](../../updates/2026-12-08/#researchworld) · 2026-12-08
     - [HER-Bench：科研脚手架演化评测](../../updates/2026-12-08/#her-bench) · 2026-12-08
@@ -357,7 +361,7 @@ toc = true
     - [AI编码、拟合与迭代科学模型](../../updates/2026-11-08/#item-22) · 2026-11-08
     - [SAGE：LLM 智能体发现复杂网络的分层控制方程](../../updates/2026-11-06/#sage-llm) · 2026-11-06
     - [RecRSI：机制引导的推荐算法自动发现框架](../../updates/2026-11-06/#recrsi) · 2026-11-06
-<!-- experience-seen: 2026-12-03/dr-tulu-2 2026-12-03/evidencetree 2026-12-03/fft 2026-12-03/group-evolution 2026-12-03/item-89 2026-12-03/laif 2026-12-03/mesh 2026-12-03/placebo-improvement 2026-12-04/agenticevolve 2026-12-04/automodelx 2026-12-04/cogentic-aletheia2-lean 2026-12-04/discovery-loop 2026-12-04/egal 2026-12-04/fantasticml 2026-12-04/gemini 2026-12-04/isp 2026-12-04/matsim-agents 2026-12-04/reproboundary 2026-12-04/seed-scaling 2026-12-05/autoembed 2026-12-05/beyond-the-implant 2026-12-05/copanion 2026-12-05/generative-cryptography 2026-12-05/hy4 2026-12-05/item-23 2026-12-05/lensaudit 2026-12-05/physical-coding 2026-12-05/physvideo 2026-12-05/rgb 2026-12-08/aisle 2026-12-08/arc 2026-12-08/autoresearch-arena 2026-12-08/autosim 2026-12-08/beyond-brute-force-automl 2026-12-08/biomedeureka 2026-12-08/claude-code 2026-12-08/cogentic 2026-12-08/dot 2026-12-08/feynman-0-flash 2026-12-08/formal-papers 2026-12-08/her-bench 2026-12-08/item-153 2026-12-08/item-22 2026-12-08/lab-games 2026-12-08/llm-mw 2026-12-08/looplab 2026-12-08/nova 2026-12-08/prism 2026-12-08/researchworld 2026-12-08/rsi4s-bench 2026-12-08/twine 2026-12-09/agentic-science-playground 2026-12-09/ai4sci-bench 2026-12-09/gwskills-jev 2026-12-09/haribo 2026-12-09/llm 2026-12-09/opticslab 2026-12-09/qscientist 2026-12-09/quantcrew 2026-12-09/r2l 2026-12-09/rsi-exam-1-0 2026-12-09/search-pathology-diagnosis 2026-12-09/specdeck 2026-12-09/terminal-bench-science 2026-12-10/asi 2026-12-10/astra 2026-12-10/dec-mem 2026-12-10/decodingtrust-lab -->
+<!-- experience-seen: 2026-12-04/agenticevolve 2026-12-04/automodelx 2026-12-04/cogentic-aletheia2-lean 2026-12-04/discovery-loop 2026-12-04/egal 2026-12-04/fantasticml 2026-12-04/gemini 2026-12-04/isp 2026-12-04/matsim-agents 2026-12-04/reproboundary 2026-12-04/seed-scaling 2026-12-05/autoembed 2026-12-05/beyond-the-implant 2026-12-05/copanion 2026-12-05/generative-cryptography 2026-12-05/hy4 2026-12-05/item-23 2026-12-05/lensaudit 2026-12-05/physical-coding 2026-12-05/physvideo 2026-12-05/rgb 2026-12-08/aisle 2026-12-08/arc 2026-12-08/autoresearch-arena 2026-12-08/autosim 2026-12-08/beyond-brute-force-automl 2026-12-08/biomedeureka 2026-12-08/claude-code 2026-12-08/cogentic 2026-12-08/dot 2026-12-08/feynman-0-flash 2026-12-08/formal-papers 2026-12-08/her-bench 2026-12-08/item-153 2026-12-08/item-22 2026-12-08/lab-games 2026-12-08/llm-mw 2026-12-08/looplab 2026-12-08/nova 2026-12-08/prism 2026-12-08/researchworld 2026-12-08/rsi4s-bench 2026-12-08/twine 2026-12-09/agentic-science-playground 2026-12-09/ai4sci-bench 2026-12-09/gwskills-jev 2026-12-09/haribo 2026-12-09/llm 2026-12-09/opticslab 2026-12-09/qscientist 2026-12-09/quantcrew 2026-12-09/r2l 2026-12-09/rsi-exam-1-0 2026-12-09/search-pathology-diagnosis 2026-12-09/specdeck 2026-12-09/terminal-bench-science 2026-12-10/asi 2026-12-10/astra 2026-12-10/dec-mem 2026-12-10/decodingtrust-lab 2026-12-11/item-25 2026-12-11/mars 2026-12-11/pesto -->
 <!-- research-experience:end -->
 
 ## 相关工作

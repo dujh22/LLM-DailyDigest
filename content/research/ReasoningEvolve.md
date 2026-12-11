@@ -80,6 +80,7 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
    - [RoTTT：旋转监督式测试时训练](../../updates/2026-11-24/#rottt) · 2026-11-24
    - [LoCo-WAM：测试时训练延展长上下文](../../updates/2026-11-23/#loco-wam) · 2026-11-23
 3. **累积式自改进**：独立重采样不会形成自进化；最小闭环可由答案验证驱动，但数据与奖励应追踪策略盲区和跨任务迁移。失败经验须变量化，并附适用条件与认证后再跨题复用。
+   - [CoRed：失败驱动的分布重塑](../../updates/2026-12-11/#cored) · 2026-12-11
    - [Stencil：认证式冲突跨题迁移](../../updates/2026-12-08/#stencil) · 2026-12-08
    - [NoGo：冲突驱动式失败约束](../../updates/2026-12-08/#nogo) · 2026-12-08
    - [MinRSI：极简递归自我改进](../../updates/2026-12-08/#minrsi) · 2026-12-08
@@ -229,6 +230,7 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
     - [科学论证迁移：显式脚手架训练](../../updates/2026-11-23/#item-25) · 2026-11-23
     - [Space-X：证据链驱动空间自进化](../../updates/2026-11-21/#space-x) · 2026-11-21
 14. **参数适配几何**：参数适配应匹配预训练结构的可达更新流形；改变计算方式可冻结骨干重接图，或把递归执行作为训练偏置。持续合并宜对齐生成潜空间，严格稳定会排除周期能力。
+    - [MiMiMo：专家绑定式循环架构](../../updates/2026-12-11/#mimimo) · 2026-12-11
     - [Latent Depth Recursion：递归感知后训练](../../updates/2026-12-08/#latent-depth-recursion) · 2026-12-08
     - [严格稳定性：可靠计数能力上限](../../updates/2026-12-08/#item-64) · 2026-12-08
     - [APT：冻结骨干的架构后训练](../../updates/2026-12-03/#apt) · 2026-12-03
@@ -245,7 +247,7 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
     - [Online Learning for LLMs：激活保留免重放训练](../../updates/2026-12-01/#online-learning-for-llms) · 2026-12-01
     - [Gemini 4 Neon：低成本高分推理](../../updates/2026-11-25/#gemini-4-neon) · 2026-11-25
     - [Gemini 4 Hydrogen：半量Token高分推理](../../updates/2026-11-21/#gemini-4-hydrogen-token) · 2026-11-21
-<!-- experience-seen: 2026-12-03/apt 2026-12-03/budget-forcing 2026-12-03/duet-prm 2026-12-03/e2sg 2026-12-03/item-69 2026-12-03/item-81 2026-12-03/life-vlr 2026-12-03/llm-grcr 2026-12-03/olmo-3 2026-12-03/opse 2026-12-03/pac 2026-12-03/rld 2026-12-03/sc2se 2026-12-03/seder 2026-12-03/sedo 2026-12-03/ssa 2026-12-03/wlts 2026-12-03/zk-cot-prf 2026-12-04/grokking 2026-12-04/math-perturb-rlvr 2026-12-04/quartet4d 2026-12-04/spatialdarwin 2026-12-05/cair 2026-12-05/cumath 2026-12-05/item-123 2026-12-05/item-125 2026-12-05/passive-vlms 2026-12-05/rlvr 2026-12-05/rlvr-2 2026-12-05/semcdcl 2026-12-05/sparsecheck 2026-12-05/tracepiler 2026-12-08/4b-lean-prover-ei-grpo 2026-12-08/agn 2026-12-08/algescope-rl 2026-12-08/arg 2026-12-08/blind-rl 2026-12-08/commit-then-explore 2026-12-08/echo-distillation 2026-12-08/ft-grpo 2026-12-08/grsp 2026-12-08/hedge 2026-12-08/ipd 2026-12-08/item-153 2026-12-08/item-165 2026-12-08/item-22 2026-12-08/item-64 2026-12-08/item-90 2026-12-08/latent-depth-recursion 2026-12-08/minrsi 2026-12-08/nogo 2026-12-08/pac 2026-12-08/splice 2026-12-08/stencil 2026-12-08/tandem-training 2026-12-08/twin 2026-12-08/verst 2026-12-08/vista 2026-12-09/ager 2026-12-09/carat 2026-12-09/item-116 2026-12-09/item-71 2026-12-09/loopmax 2026-12-09/lore 2026-12-09/lt-flt-kv 2026-12-09/pairs 2026-12-09/push 2026-12-09/recentering 2026-12-09/relpo 2026-12-09/rv-wsp 2026-12-09/valuebranch 2026-12-09/visor 2026-12-10/double-take-grpo 2026-12-10/edit 2026-12-10/knack 2026-12-10/proofkv-kv 2026-12-10/readmi 2026-12-10/sophon-realtime-v2 2026-12-10/stopped-sum 2026-12-10/vec-tta 2026-12-10/vectaix-c1 -->
+<!-- experience-seen: 2026-12-04/grokking 2026-12-04/math-perturb-rlvr 2026-12-04/quartet4d 2026-12-04/spatialdarwin 2026-12-05/cair 2026-12-05/cumath 2026-12-05/item-123 2026-12-05/item-125 2026-12-05/passive-vlms 2026-12-05/rlvr 2026-12-05/rlvr-2 2026-12-05/semcdcl 2026-12-05/sparsecheck 2026-12-05/tracepiler 2026-12-08/4b-lean-prover-ei-grpo 2026-12-08/agn 2026-12-08/algescope-rl 2026-12-08/arg 2026-12-08/blind-rl 2026-12-08/commit-then-explore 2026-12-08/echo-distillation 2026-12-08/ft-grpo 2026-12-08/grsp 2026-12-08/hedge 2026-12-08/ipd 2026-12-08/item-153 2026-12-08/item-165 2026-12-08/item-22 2026-12-08/item-64 2026-12-08/item-90 2026-12-08/latent-depth-recursion 2026-12-08/minrsi 2026-12-08/nogo 2026-12-08/pac 2026-12-08/splice 2026-12-08/stencil 2026-12-08/tandem-training 2026-12-08/twin 2026-12-08/verst 2026-12-08/vista 2026-12-09/ager 2026-12-09/carat 2026-12-09/item-116 2026-12-09/item-71 2026-12-09/loopmax 2026-12-09/lore 2026-12-09/lt-flt-kv 2026-12-09/pairs 2026-12-09/push 2026-12-09/recentering 2026-12-09/relpo 2026-12-09/rv-wsp 2026-12-09/valuebranch 2026-12-09/visor 2026-12-10/double-take-grpo 2026-12-10/edit 2026-12-10/knack 2026-12-10/proofkv-kv 2026-12-10/readmi 2026-12-10/sophon-realtime-v2 2026-12-10/stopped-sum 2026-12-10/vec-tta 2026-12-10/vectaix-c1 2026-12-11/cored 2026-12-11/mimimo -->
 <!-- research-experience:end -->
 
 ## 相关工作
