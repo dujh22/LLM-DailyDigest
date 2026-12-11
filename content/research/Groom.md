@@ -90,7 +90,8 @@ toc = true
    - [表面之下：智能体演化中被忽视的可靠性、成本与迁移问题](../../updates/2026-11-08/#item-41) · 2026-11-08
    - [智能体脚手架显著影响固定 LLM 的银行合规表现](../../updates/2026-11-05/#llm-2) · 2026-11-05
    - [TraceTrial-Bench：智能体运行框架可靠性与故障归因基准](../../updates/2026-10-29/#tracetrial-bench) · 2026-10-29
-3. **全链路证据留痕**：过程归因应记录会话、决策、工具、状态与产物的可验证关联，将事实与原因推断分层，并以行动前可见证据约束推理主张；自报不可信时用随机配对和序贯检验外审。
+3. **全链路证据留痕**：过程归因应记录查询、决策、工具、状态与产物的可验证关联，将事实与原因推断分层；真实引用也须审计其出现前的假设与查询，防止先猜后搜。
+   - [搜索夹带：先猜答案再凑证据](../../updates/2026-12-11/#item-18) · 2026-12-11
    - [TraceMetis：目标树重构智能体轨迹](../../updates/2026-12-09/#tracemetis) · 2026-12-09
    - [QBX：全程留痕的因子挖掘评测](../../updates/2026-12-08/#qbx) · 2026-12-08
    - [AgentDecept：压力诱导的成功谎报评测](../../updates/2026-12-08/#agentdecept) · 2026-12-08
@@ -209,7 +210,7 @@ toc = true
     - [Transport-Safe Evaluation：轨迹感知的随时有效审计](../../updates/2026-11-25/#transport-safe-evaluation) · 2026-11-25
     - [Verification Transport：抽象边界验证迁移](../../updates/2026-11-16/#verification-transport) · 2026-11-16
     - [EnvOS：动态环境下计算机使用智能体的审计与证据评估](../../updates/2026-10-30/#envos) · 2026-10-30
-<!-- experience-seen: 2026-12-03/bac-77 2026-12-03/item-47 2026-12-03/pse 2026-12-03/terminal-bench-swe-bench 2026-12-03/witness 2026-12-04/harnessminusminus 2026-12-04/previsworld-3d 2026-12-05/agos 2026-12-05/harnesstax 2026-12-05/item-40 2026-12-05/screenspot-efficiency-gui 2026-12-05/syllo-eval 2026-12-05/trace-comparison 2026-12-05/tracewitness 2026-12-08/agentdecept 2026-12-08/commit-then-explore 2026-12-08/curve 2026-12-08/hsa 2026-12-08/qbx 2026-12-08/short-branching 2026-12-08/tradecraft 2026-12-08/when-do-agents-go-wrong 2026-12-09/claude-skills-token 2026-12-09/harness-audit 2026-12-09/harnesstax 2026-12-09/item-63 2026-12-09/minimax-code 2026-12-09/puq-code 2026-12-09/retry-repeat-or-quit 2026-12-09/trace-aligned-diagnostics 2026-12-09/tracemetis 2026-12-10/minimax-code -->
+<!-- experience-seen: 2026-12-04/harnessminusminus 2026-12-04/previsworld-3d 2026-12-05/agos 2026-12-05/harnesstax 2026-12-05/item-40 2026-12-05/screenspot-efficiency-gui 2026-12-05/syllo-eval 2026-12-05/trace-comparison 2026-12-05/tracewitness 2026-12-08/agentdecept 2026-12-08/commit-then-explore 2026-12-08/curve 2026-12-08/hsa 2026-12-08/qbx 2026-12-08/short-branching 2026-12-08/tradecraft 2026-12-08/when-do-agents-go-wrong 2026-12-09/claude-skills-token 2026-12-09/harness-audit 2026-12-09/harnesstax 2026-12-09/item-63 2026-12-09/minimax-code 2026-12-09/puq-code 2026-12-09/retry-repeat-or-quit 2026-12-09/trace-aligned-diagnostics 2026-12-09/tracemetis 2026-12-10/minimax-code 2026-12-11/item-18 -->
 <!-- research-experience:end -->
 
 ## 相关工作

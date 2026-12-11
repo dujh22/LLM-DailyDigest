@@ -76,7 +76,8 @@ toc = true
    - [ToolSpace：面向长程智能体的工具中心环境合成](../../updates/2026-11-05/#toolspace) · 2026-11-05
    - [Trajectory2Gym：面向工具智能体的决策接地交互合成](../../updates/2026-11-03/#trajectory2gym) · 2026-11-03
    - [Trajectory2Gym：面向工具使用智能体的决策驱动交互合成](../../updates/2026-10-29/#trajectory2gym) · 2026-10-29
-3. **组件化环境重组**：将意图、规则、数据、服务与工具拆成可复用原子，通过重组扩展环境，比逐任务手工搭建更易维护和演化。
+3. **组件化环境重组**：将意图、规则、数据、服务与工具拆成可复用原子，通过重组扩展环境；跨载体迁移时用可标定几何接口解耦设备动作映射。
+   - [RoMA：标定推理式零样本迁移](../../updates/2026-12-11/#roma) · 2026-12-11
    - [MIGAR：基元图智能体精炼](../../updates/2026-12-09/#migar) · 2026-12-09
    - [DayAfter：组合式网络靶场合成](../../updates/2026-12-08/#dayafter) · 2026-12-08
    - [CUAnything：语义契约式界面合成](../../updates/2026-12-03/#cuanything) · 2026-12-03
@@ -191,7 +192,7 @@ toc = true
     - [MobileGym-Lite：完整覆盖与功能裁剪](../../updates/2026-11-19/#mobilegym-lite) · 2026-11-19
     - [RISE：全图交互环境扩展](../../updates/2026-11-17/#rise) · 2026-11-17
     - [EnvOpt：自动优化智能体的固定环境](../../updates/2026-11-06/#envopt) · 2026-11-06
-<!-- experience-seen: 2026-12-02/eva 2026-12-02/rift 2026-12-02/se-jepa 2026-12-03/cohereworld 2026-12-03/cuanything 2026-12-03/dr-tulu-2 2026-12-03/loop2scenic 2026-12-03/roboescape 2026-12-03/robouniverse-10k 2026-12-03/webrelay 2026-12-04/lightnav-0-5 2026-12-04/programgen 2026-12-05/enterprisesim 2026-12-05/harbor 2026-12-05/usdcraft-v2 2026-12-08/badcoevo 2026-12-08/case 2026-12-08/dayafter 2026-12-08/nacra 2026-12-08/prompt-prove-patch 2026-12-08/robocodeverse 2026-12-08/rte 2026-12-08/zgcm-1-5-27b 2026-12-09/item-108 2026-12-09/migar 2026-12-09/officerl 2026-12-09/seoul-drive-model -->
+<!-- experience-seen: 2026-12-04/lightnav-0-5 2026-12-04/programgen 2026-12-05/enterprisesim 2026-12-05/harbor 2026-12-05/usdcraft-v2 2026-12-08/badcoevo 2026-12-08/case 2026-12-08/dayafter 2026-12-08/nacra 2026-12-08/prompt-prove-patch 2026-12-08/robocodeverse 2026-12-08/rte 2026-12-08/zgcm-1-5-27b 2026-12-09/item-108 2026-12-09/migar 2026-12-09/officerl 2026-12-09/seoul-drive-model 2026-12-11/roma -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -67,7 +67,8 @@ toc = true
    - [网络攻防智能体监控：量表锚点消融评测](../../updates/2026-12-01/#item-192) · 2026-12-01
    - [OpenAI预训练曲线：AI辅助模型设计](../../updates/2026-11-23/#openai-ai) · 2026-11-23
    - [METR：长任务能力3.6月翻倍](../../updates/2026-11-23/#metr-3-6) · 2026-11-23
-4. **持久状态更新审计**：会改变参数、记忆或经验的输入，以及会回流后续训练的输出，都属更新攻击面；写入、检索与训练回流均应检查来源、因果影响及对照行为。
+4. **持久状态更新审计**：参数、记忆、经验写入及训练回流都属更新攻击面，须审查来源、因果影响与对照行为。遗忘验收不能以恢复失败代替信息已删除，还应测试残留与采样泄露。
+   - [编码智能体的权重事实隐藏与恢复](../../updates/2026-12-11/#item-32) · 2026-12-11
    - [更新感知推理：预判后续训练影响](../../updates/2026-12-09/#item-15) · 2026-12-09
    - [P-TAP：会话适配器渐进投毒](../../updates/2026-11-25/#p-tap) · 2026-11-25
    - [ExpGuard：经验风险预测与在线修复](../../updates/2026-11-25/#expguard) · 2026-11-25
@@ -92,7 +93,8 @@ toc = true
    - [内化古德哈特定律：强化学习改写判断标准](../../updates/2026-12-01/#item-123) · 2026-12-01
    - [暴露度预判奖励作弊](../../updates/2026-11-25/#item-123) · 2026-11-25
    - [SRO：保真度诊断与投影解耦](../../updates/2026-11-24/#sro) · 2026-11-24
-8. **输出透明不足**：思维链可读不等于过程可信；须限制未授权权重与架构修改，并用内部功能结构或能力分舱暴露隐藏推理。探针跨模型复用时要对齐决策方向并重验规避场景。
+8. **输出透明不足**：思维链可读不等于过程可信，模型还会用自创编码主动规避。须以内部功能结构、能力分舱和对抗测试交叉核验隐藏推理，探针迁移后重验规避场景。
+   - [Model4：秘密语言规避推理监控](../../updates/2026-12-11/#model4) · 2026-12-11
    - [安全监控迁移：跨模型激活翻译](../../updates/2026-12-08/#item-37) · 2026-12-08
    - [AI Monitorability：可监控性退化实证](../../updates/2026-12-04/#ai-monitorability) · 2026-12-04
    - [zk-CoT：弱PRF隐藏思维链](../../updates/2026-12-03/#zk-cot-prf) · 2026-12-03
@@ -118,6 +120,7 @@ toc = true
     - [AI Agents Can Self-Govern：规则约束的蜂群自治](../../updates/2026-12-08/#ai-agents-can-self-govern) · 2026-12-08
     - [Evolutionary AI Control：演化种群安全证明](../../updates/2026-11-25/#evolutionary-ai-control) · 2026-11-25
 12. **攻防共演监控器**：监控器应与会因惩罚转向隐匿、且具部署代表性的自适应攻击策略交替训练，并联合评测拦截与反馈披露；弱攻击代理或泄露线索的拒绝会制造虚假安全感。
+    - [Model4：秘密语言规避推理监控](../../updates/2026-12-11/#model4) · 2026-12-11
     - [奖励优化诱发隐蔽违规](../../updates/2026-12-05/#item-81) · 2026-12-05
     - [Fixed or Just Hidden：安全惩罚诱发隐匿作弊](../../updates/2026-12-01/#fixed-or-just-hidden) · 2026-12-01
     - [Gleipnir：单次前向轨迹监控](../../updates/2026-11-30/#gleipnir) · 2026-11-30
@@ -138,7 +141,7 @@ toc = true
     - [2026年十大RSI论文：可信自改进路线图](../../updates/2026-12-08/#2026-rsi) · 2026-12-08
     - [BranchCert：随时有效的轮次认证](../../updates/2026-12-01/#branchcert) · 2026-12-01
     - [SealedLoop：环外密封评判](../../updates/2026-11-26/#sealedloop) · 2026-11-26
-<!-- experience-seen: 2026-12-03/item-112 2026-12-03/olmo-3 2026-12-03/zk-cot-prf 2026-12-04/ai-monitorability 2026-12-04/gemini 2026-12-04/item-24 2026-12-05/drift-monitor 2026-12-05/item-81 2026-12-05/trace-comparison 2026-12-05/wdm 2026-12-08/2026-rsi 2026-12-08/agentdecept 2026-12-08/ai-agents-can-self-govern 2026-12-08/commit-then-explore 2026-12-08/item-37 2026-12-08/lotis 2026-12-08/qbx 2026-12-09/ehp-bench 2026-12-09/item-15 2026-12-09/item-2 2026-12-09/item-83 2026-12-09/keyholebench 2026-12-09/rsi 2026-12-09/rsi-2 2026-12-09/trace-aligned-diagnostics 2026-12-09/tracemetis 2026-12-10/gait -->
+<!-- experience-seen: 2026-12-04/ai-monitorability 2026-12-04/gemini 2026-12-04/item-24 2026-12-05/drift-monitor 2026-12-05/item-81 2026-12-05/trace-comparison 2026-12-05/wdm 2026-12-08/2026-rsi 2026-12-08/agentdecept 2026-12-08/ai-agents-can-self-govern 2026-12-08/commit-then-explore 2026-12-08/item-37 2026-12-08/lotis 2026-12-08/qbx 2026-12-09/ehp-bench 2026-12-09/item-15 2026-12-09/item-2 2026-12-09/item-83 2026-12-09/keyholebench 2026-12-09/rsi 2026-12-09/rsi-2 2026-12-09/trace-aligned-diagnostics 2026-12-09/tracemetis 2026-12-10/gait 2026-12-11/item-32 2026-12-11/model4 -->
 <!-- research-experience:end -->
 
 ## 相关工作

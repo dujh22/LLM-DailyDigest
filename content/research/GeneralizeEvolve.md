@@ -125,7 +125,8 @@ toc = true
    - [DRAP：面向物理 AI 持续学习的动力学风险自适应可塑性](../../updates/2026-11-06/#drap-ai) · 2026-11-06
    - [Google「睡眠框架」缓解大模型灾难性遗忘](../../updates/2026-10-31/#google) · 2026-10-31
    - [Google 为大模型引入「睡眠」机制，缓解灾难性遗忘](../../updates/2026-10-30/#google) · 2026-10-30
-5. **选择性自训练适应**：自训练或测试时更新须筛查样本与伪标签，并核验更新方向；无真值时可用可信的独立语义约束认证风险改进，约束有效性不足则不更新。
+5. **选择性自训练适应**：自训练或测试时更新须筛查样本与伪标签并核验方向；无真值时可用独立语义约束认证，或以失败反馈受控重塑输出分布，无可靠改进信号则不更新。
+   - [CoRed：失败驱动的分布重塑](../../updates/2026-12-11/#cored) · 2026-12-11
    - [VEC-TTA：视觉证据校准式测试时适应](../../updates/2026-12-10/#vec-tta) · 2026-12-10
    - [VAC：无标签一致性纠正](../../updates/2026-12-10/#vac) · 2026-12-10
    - [VeilGRPO：观测掩码与响应过滤](../../updates/2026-12-05/#veilgrpo) · 2026-12-05
@@ -263,7 +264,7 @@ toc = true
     - [SelfImprove-Bench：自改进智能体泛化能力评测](../../updates/2026-11-06/#selfimprove-bench) · 2026-11-06
     - [SARBLOH：空间感知主导 ARC-AGI-3 交互推理](../../updates/2026-11-06/#sarbloh-arc-agi-3) · 2026-11-06
     - [规模化 ConceptARC：评估推理模型的概念理解](../../updates/2026-11-06/#conceptarc) · 2026-11-06
-<!-- experience-seen: 2026-12-04/grokking 2026-12-04/guard 2026-12-04/math-perturb-rlvr 2026-12-04/metaplan 2026-12-04/scaling-past-memorization 2026-12-05/arise 2026-12-05/counterplay 2026-12-05/grc 2026-12-05/item-125 2026-12-05/ponix 2026-12-05/rekap 2026-12-05/rlvr-2 2026-12-05/rtr 2026-12-05/veilgrpo 2026-12-08/agn 2026-12-08/algescope-rl 2026-12-08/blind-rl 2026-12-08/exact-restatements 2026-12-08/feynman-0-flash 2026-12-08/grsp 2026-12-08/idea-gap 2026-12-08/ipd 2026-12-08/item-131 2026-12-08/item-37 2026-12-08/item-64 2026-12-08/minrsi 2026-12-08/mxi-physicl 2026-12-08/panda 2026-12-08/stencil 2026-12-08/style-not-capability 2026-12-08/theory-of-adaptation-and-retention 2026-12-08/webarena-drift 2026-12-08/zgcm-1-5-27b 2026-12-09/arc 2026-12-09/ewc-ia3 2026-12-09/game2bot 2026-12-09/pairs 2026-12-09/reembody 2026-12-09/routedumb 2026-12-09/seed-agent 2026-12-09/sled-lora 2026-12-09/spm 2026-12-09/tpsda 2026-12-09/trsd 2026-12-09/weld 2026-12-10/skill-discovery 2026-12-10/the-factorization-was-the-circuit-crt 2026-12-10/vac 2026-12-10/vec-tta 2026-12-11/erasure-index -->
+<!-- experience-seen: 2026-12-04/grokking 2026-12-04/guard 2026-12-04/math-perturb-rlvr 2026-12-04/metaplan 2026-12-04/scaling-past-memorization 2026-12-05/arise 2026-12-05/counterplay 2026-12-05/grc 2026-12-05/item-125 2026-12-05/ponix 2026-12-05/rekap 2026-12-05/rlvr-2 2026-12-05/rtr 2026-12-05/veilgrpo 2026-12-08/agn 2026-12-08/algescope-rl 2026-12-08/blind-rl 2026-12-08/exact-restatements 2026-12-08/feynman-0-flash 2026-12-08/grsp 2026-12-08/idea-gap 2026-12-08/ipd 2026-12-08/item-131 2026-12-08/item-37 2026-12-08/item-64 2026-12-08/minrsi 2026-12-08/mxi-physicl 2026-12-08/panda 2026-12-08/stencil 2026-12-08/style-not-capability 2026-12-08/theory-of-adaptation-and-retention 2026-12-08/webarena-drift 2026-12-08/zgcm-1-5-27b 2026-12-09/arc 2026-12-09/ewc-ia3 2026-12-09/game2bot 2026-12-09/pairs 2026-12-09/reembody 2026-12-09/routedumb 2026-12-09/seed-agent 2026-12-09/sled-lora 2026-12-09/spm 2026-12-09/tpsda 2026-12-09/trsd 2026-12-09/weld 2026-12-10/skill-discovery 2026-12-10/the-factorization-was-the-circuit-crt 2026-12-10/vac 2026-12-10/vec-tta 2026-12-11/cored 2026-12-11/erasure-index -->
 <!-- research-experience:end -->
 
 ## 相关工作

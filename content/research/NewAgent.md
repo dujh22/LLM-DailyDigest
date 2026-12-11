@@ -44,11 +44,13 @@ NewAgent（new agent product watch）是本站的横向跟踪方向，与 [NewMo
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **办公生态闭环**：办公 Agent 规模化应优先嵌入既有办公生态、接入企业权限体系并降低操作门槛；这比单纯提升模型能力更易形成持续使用。
+   - [Minis：零代码企业数字同事](../../updates/2026-12-11/#minis) · 2026-12-11
    - [豆包工作AI同事：组织身份式团队协作](../../updates/2026-12-05/#item-20) · 2026-12-05
    - [WorkBuddy：办公智能体赛马胜出](../../updates/2026-11-30/#workbuddy) · 2026-11-30
 2. **独立终端闭环**：可穿戴个人 Agent 要成为独立终端，应打通持续联网、身份验证与交易权限；仅把对话界面缩小到挂件难以替代手机。
    - [Muse Charm：独立联网的可穿戴智能体](../../updates/2026-12-02/#muse-charm) · 2026-12-02
 3. **前后台任务解耦**：长任务 Agent 应拆分实时交互与后台常驻执行，保持任务状态并支持异步分工与验收，把用户注意力留给授权和高价值判断。
+   - [Claude Duet：云端常驻办公智能体](../../updates/2026-12-11/#claude-duet) · 2026-12-11
    - [DeepSeek Super-agent：工单驱动持续跟进](../../updates/2026-12-08/#deepseek-super-agent) · 2026-12-08
    - [Gemini Tasks：免费后台任务智能体](../../updates/2026-12-05/#gemini-tasks) · 2026-12-05
    - [Sage-Interaction：异步前后台任务委派](../../updates/2026-12-03/#sage-interaction) · 2026-12-03
@@ -57,11 +59,12 @@ NewAgent（new agent product watch）是本站的横向跟踪方向，与 [NewMo
    - [Personal Agent：权限与安全拖慢商业化](../../updates/2026-12-05/#personal-agent) · 2026-12-05
    - [Dots：万款插件与虚拟执行](../../updates/2026-12-03/#dots) · 2026-12-03
 5. **企业责任闭环**：企业 Agent 应从单次内容生成转向持续负责、结果可验证的岗位级任务，将业务上下文、执行状态与治理层独立于底层模型，并嵌入既有工作流与 IT 预算。
+   - [Minis：零代码企业数字同事](../../updates/2026-12-11/#minis) · 2026-12-11
    - [Gemini agent for business：企业多模型通用智能体](../../updates/2026-12-10/#gemini-agent-for-business) · 2026-12-10
    - [Make No Mistakes：自主公司实战验证](../../updates/2026-12-09/#make-no-mistakes) · 2026-12-09
    - [字节大数据智能体：契约引导的验证执行](../../updates/2026-12-09/#item-63) · 2026-12-09
    - [Cognition：企业级编程智能体扩张](../../updates/2026-12-05/#cognition) · 2026-12-05
-<!-- experience-seen: 2026-12-03/dots 2026-12-03/molmoweb-2 2026-12-03/qbot 2026-12-03/sage-interaction 2026-12-05/cognition 2026-12-05/gemini-tasks 2026-12-05/item-20 2026-12-05/manina-4b-hd-1-0 2026-12-05/personal-agent 2026-12-05/physvideo 2026-12-08/deepseek-super-agent 2026-12-09/arc 2026-12-09/item-63 2026-12-09/make-no-mistakes 2026-12-09/minimax-code 2026-12-10/gemini-agent-for-business -->
+<!-- experience-seen: 2026-12-05/cognition 2026-12-05/gemini-tasks 2026-12-05/item-20 2026-12-05/manina-4b-hd-1-0 2026-12-05/personal-agent 2026-12-05/physvideo 2026-12-08/deepseek-super-agent 2026-12-09/arc 2026-12-09/item-63 2026-12-09/make-no-mistakes 2026-12-09/minimax-code 2026-12-10/gemini-agent-for-business 2026-12-11/claude-duet 2026-12-11/minis -->
 <!-- research-experience:end -->
 
 ## 相关工作

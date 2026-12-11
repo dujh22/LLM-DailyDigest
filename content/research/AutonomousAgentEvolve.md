@@ -61,11 +61,13 @@ toc = true
 4. **沙箱内自建学习环**：强 Agent 可从宽泛目标、基础工具和经验记录中自建学习循环；迁移到现实任务前应在有边界环境验证与回滚。
    - [AutoRL：多智能体自治强化学习](../../updates/2026-11-28/#autorl) · 2026-11-28
    - [自主自学习：智能体自建改进算法](../../updates/2026-11-19/#item-48) · 2026-11-19
-5. **执行环境与授权分离**：异步跨应用任务需要持续可用的独立执行环境，并将连接、数据和操作权限细分授权，避免后台能力等同全权访问。
+5. **执行环境与授权分离**：异步跨应用任务需要持续可用的独立执行环境与身份，并将连接、数据和操作权限细分授权，避免后台能力等同全权访问。
+   - [Minis：零代码企业数字同事](../../updates/2026-12-11/#minis) · 2026-12-11
    - [dots：云电脑后台执行](../../updates/2026-11-20/#dots) · 2026-11-20
 6. **上下文资源化**：并发常驻任务应隔离、调度并验证合并上下文，而非依赖追加路由层；这能减少任务串扰与排队阻塞。
    - [ClonAct：无路由上下文虚拟化](../../updates/2026-11-20/#clonact) · 2026-11-20
-7. **副作用状态化约束**：安全策略应把外部触发载荷视为不可信，并跨动作约束实际副作用与记忆复用；触发权不等于操作授权。
+7. **副作用状态化约束**：安全策略应把外部触发载荷视为不可信，跨动作约束实际副作用与记忆复用，并对高风险动作设置人审；触发权不等于操作授权。
+   - [Claude Duet：云端常驻办公智能体](../../updates/2026-12-11/#claude-duet) · 2026-12-11
    - [Claude Code：云端多触发定时任务](../../updates/2026-12-10/#claude-code) · 2026-12-10
    - [行为权限隔离：策略标签约束记忆迁移](../../updates/2026-12-08/#item-116) · 2026-12-08
    - [Tether：可验证有状态策略执行](../../updates/2026-11-21/#tether) · 2026-11-21
@@ -82,7 +84,8 @@ toc = true
     - [DeepSeek Super-agent：工单驱动持续跟进](../../updates/2026-12-08/#deepseek-super-agent) · 2026-12-08
     - [QBot：云端常驻多智能体协作](../../updates/2026-12-03/#qbot) · 2026-12-03
     - [Calm Agent：间歇注意式交互](../../updates/2026-11-25/#calm-agent) · 2026-11-25
-12. **无重置任务流评测**：持续性与演化应在无重置的依赖任务流或真实纵向轨迹中评测，并分测状态正确性、证据检索、能力形成与干扰；孤立任务会高估可靠性。
+12. **无重置任务流评测**：持续性与演化应在无重置的依赖任务流或真实纵向轨迹中评测，分测状态、检索、能力形成与干扰；具身任务须独立验证物理结果。
+    - [Robot Daily Exam：跨日自改进机器人评测](../../updates/2026-12-11/#robot-daily-exam) · 2026-12-11
     - [Make No Mistakes：自主公司实战验证](../../updates/2026-12-09/#make-no-mistakes) · 2026-12-09
     - [Vendor Onboarding：长程状态正确性评测](../../updates/2026-12-08/#vendor-onboarding) · 2026-12-08
     - [LifeTrail：真实生活轨迹智能体评测](../../updates/2026-12-08/#lifetrail) · 2026-12-08
@@ -100,7 +103,7 @@ toc = true
     - [Proact-VL2：开放式主动交互强化学习](../../updates/2026-12-05/#proact-vl2) · 2026-12-05
     - [ρ-bench：角色智能体主动性评测](../../updates/2026-12-05/#bench) · 2026-12-05
     - [DriveStreamBench：用户条件驾驶流告警评测](../../updates/2026-12-02/#drivestreambench) · 2026-12-02
-<!-- experience-seen: 2026-12-03/item-79 2026-12-03/memtab 2026-12-03/proactive-compute 2026-12-03/qbot 2026-12-05/bench 2026-12-05/orgworld 2026-12-05/proact-vl2 2026-12-08/deepseek-super-agent 2026-12-08/item-116 2026-12-08/lifetrail 2026-12-08/vendor-onboarding 2026-12-09/make-no-mistakes 2026-12-09/pipa 2026-12-10/claude-code 2026-12-10/gemini-agent-for-business 2026-12-10/hy-embodied-apexio-1-0 2026-12-10/post-graph-rag -->
+<!-- experience-seen: 2026-12-05/bench 2026-12-05/orgworld 2026-12-05/proact-vl2 2026-12-08/deepseek-super-agent 2026-12-08/item-116 2026-12-08/lifetrail 2026-12-08/vendor-onboarding 2026-12-09/make-no-mistakes 2026-12-09/pipa 2026-12-10/claude-code 2026-12-10/gemini-agent-for-business 2026-12-10/hy-embodied-apexio-1-0 2026-12-10/post-graph-rag 2026-12-11/claude-duet 2026-12-11/minis 2026-12-11/robot-daily-exam -->
 <!-- research-experience:end -->
 
 ## 相关工作
