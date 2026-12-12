@@ -77,6 +77,7 @@ toc = true
    - [Vendor Onboarding：长程状态正确性评测](../../updates/2026-12-08/#vendor-onboarding) · 2026-12-08
    - [Epistemic Guard：收据绑定运行时验证](../../updates/2026-11-23/#epistemic-guard) · 2026-11-23
 9. **持久化可执行状态**：长程运行应优先保存结构化任务状态与环境事实；若工具结果已完整外化，会话快照也可无损续跑，关键是明确持久化边界。
+   - [Codex 持久模式：无间断长程执行](../../updates/2026-12-12/#codex) · 2026-12-12
    - [智能体会话恢复：对话快照无损续跑](../../updates/2026-12-03/#item-79) · 2026-12-03
    - [SKILL.state：结构化状态转移](../../updates/2026-11-24/#skill-state) · 2026-11-24
    - [HoH：双状态长程编码代理](../../updates/2026-11-24/#hoh) · 2026-11-24
@@ -106,7 +107,7 @@ toc = true
     - [Proact-VL2：开放式主动交互强化学习](../../updates/2026-12-05/#proact-vl2) · 2026-12-05
     - [ρ-bench：角色智能体主动性评测](../../updates/2026-12-05/#bench) · 2026-12-05
     - [DriveStreamBench：用户条件驾驶流告警评测](../../updates/2026-12-02/#drivestreambench) · 2026-12-02
-<!-- experience-seen: 2026-12-05/bench 2026-12-05/orgworld 2026-12-05/proact-vl2 2026-12-08/deepseek-super-agent 2026-12-08/item-116 2026-12-08/lifetrail 2026-12-08/vendor-onboarding 2026-12-09/make-no-mistakes 2026-12-09/pipa 2026-12-10/claude-code 2026-12-10/gemini-agent-for-business 2026-12-10/hy-embodied-apexio-1-0 2026-12-10/post-graph-rag 2026-12-11/claude-duet 2026-12-11/minis 2026-12-11/robot-daily-exam 2026-12-12/claude-duet 2026-12-12/gpt-6-3-astra 2026-12-12/psival -->
+<!-- experience-seen: 2026-12-05/bench 2026-12-05/orgworld 2026-12-05/proact-vl2 2026-12-08/deepseek-super-agent 2026-12-08/item-116 2026-12-08/lifetrail 2026-12-08/vendor-onboarding 2026-12-09/make-no-mistakes 2026-12-09/pipa 2026-12-10/claude-code 2026-12-10/gemini-agent-for-business 2026-12-10/hy-embodied-apexio-1-0 2026-12-10/post-graph-rag 2026-12-11/claude-duet 2026-12-11/minis 2026-12-11/robot-daily-exam 2026-12-12/claude-duet 2026-12-12/codex 2026-12-12/gpt-6-3-astra 2026-12-12/psival -->
 <!-- research-experience:end -->
 
 ## 相关工作

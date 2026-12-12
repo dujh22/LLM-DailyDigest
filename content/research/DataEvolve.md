@@ -171,7 +171,8 @@ toc = true
     - [ECOS：环境校准的智能体在策略自蒸馏](../../updates/2026-11-12/#ecos) · 2026-11-12
     - [BOPD：自举式在策略蒸馏](../../updates/2026-11-12/#bopd) · 2026-11-12
     - [TOPSD：从可教前缀进行多语言推理蒸馏](../../updates/2026-11-08/#topsd) · 2026-11-08
-14. **训练样本归因审计**：数据审计不能只看难度、正确率或相似度；去污染应校准误删预算并设置拒绝条件，责任样本回溯则须核验标签与裁判构念，再结合梯度归因、过程探测及跨模型副作用。
+14. **训练样本归因审计**：数据审计不能只看难度、正确率、相似度或表面语义；隐式行为可由元梯度写入看似无关样本，须结合梯度归因、过程探测及跨模型副作用审计。
+    - [CSDG：元梯度优化隐式行为数据](../../updates/2026-12-12/#csdg) · 2026-12-12
     - [SafeDecontam：风险受控基准去污染](../../updates/2026-12-11/#safedecontam) · 2026-12-11
     - [Double Take：可验证感知与多轮GRPO](../../updates/2026-12-10/#double-take-grpo) · 2026-12-10
     - [Style, Not Capability：蒸馏风格迁移审计](../../updates/2026-12-08/#style-not-capability) · 2026-12-08
@@ -192,7 +193,7 @@ toc = true
     - [PhysLoop：以 LLM 物理认知驱动视频生成模型自我改进](../../updates/2026-11-14/#physloop-llm) · 2026-11-14
     - [EDGAR：以合成失败样本高效优化高斯化身](../../updates/2026-11-08/#edgar) · 2026-11-08
     - [PROVE：自博弈视觉-语言验证器的组合理解训练](../../updates/2026-11-06/#prove) · 2026-11-06
-<!-- experience-seen: 2026-12-05/item-109 2026-12-05/item-77 2026-12-08/blip-3d 2026-12-08/case 2026-12-08/echo-distillation 2026-12-08/item-165 2026-12-08/reagent 2026-12-08/robocodeverse 2026-12-08/spirit-v1-8 2026-12-08/style-not-capability 2026-12-09/draft 2026-12-09/migar 2026-12-09/officerl 2026-12-09/pixelproof 2026-12-09/reembody 2026-12-10/dexwam 2026-12-10/double-take-grpo 2026-12-10/g-rft 2026-12-10/readmi 2026-12-11/c-vis 2026-12-11/rsi 2026-12-11/safedecontam 2026-12-11/samtok-v2 2026-12-12/emelia 2026-12-12/m-claw -->
+<!-- experience-seen: 2026-12-05/item-109 2026-12-05/item-77 2026-12-08/blip-3d 2026-12-08/case 2026-12-08/echo-distillation 2026-12-08/item-165 2026-12-08/reagent 2026-12-08/robocodeverse 2026-12-08/spirit-v1-8 2026-12-08/style-not-capability 2026-12-09/draft 2026-12-09/migar 2026-12-09/officerl 2026-12-09/pixelproof 2026-12-09/reembody 2026-12-10/dexwam 2026-12-10/double-take-grpo 2026-12-10/g-rft 2026-12-10/readmi 2026-12-11/c-vis 2026-12-11/rsi 2026-12-11/safedecontam 2026-12-11/samtok-v2 2026-12-12/csdg 2026-12-12/emelia 2026-12-12/m-claw -->
 <!-- research-experience:end -->
 
 ## 相关工作

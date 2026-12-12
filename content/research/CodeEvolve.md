@@ -45,6 +45,7 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **可执行验证优先**：自进化优先用于可自动执行验证且模型具备工具能力的任务；分布漂移时按验证结果级联微调与脚手架。验证器须权限分离、只门控任务义务，代码在无密钥隔离环境运行。
+   - [StackEvolve：验证优先的全栈优化](../../updates/2026-12-12/#stackevolve) · 2026-12-12
    - [acemd-engine：物理验证驱动代码演化](../../updates/2026-12-11/#acemd-engine) · 2026-12-11
    - [VeriPower：设计验证螺旋协同](../../updates/2026-12-05/#veripower) · 2026-12-05
    - [执行验证式量子代码移植](../../updates/2026-12-05/#item-99) · 2026-12-05
@@ -95,6 +96,7 @@ toc = true
    - [AutoRefine：基于工作流结果自动校准代码评判器](../../updates/2026-11-12/#autorefine) · 2026-11-12
    - [不可能代码，评分几乎不变：代码评判模型复现实验](../../updates/2026-11-03/#item-39) · 2026-11-03
 3. **目标硬件闭环**：系统性能搜索须闭环到目标硬件实测；跨后端迁移与评测不能只报相对加速比，还须联合硬件能力、生产语义契约、跨形状覆盖与成本。
+   - [StackEvolve：验证优先的全栈优化](../../updates/2026-12-12/#stackevolve) · 2026-12-12
    - [Auto-KForge：内核能力正确覆盖评测](../../updates/2026-12-11/#auto-kforge) · 2026-12-11
    - [Revolta：跨指令集内核验证](../../updates/2026-12-10/#revolta) · 2026-12-10
    - [AscendInfraBench：开放实现式基础设施评测](../../updates/2026-12-05/#ascendinfrabench) · 2026-12-05
@@ -287,7 +289,7 @@ toc = true
     - [Short Branching：短分支诊断早期可解性](../../updates/2026-12-08/#short-branching) · 2026-12-08
     - [Evidence Interpretation：检查证据边界判定](../../updates/2026-11-19/#evidence-interpretation) · 2026-11-19
     - [终止滞后：编程智能体早已解题却迟迟不停](../../updates/2026-11-13/#item-32) · 2026-11-13
-<!-- experience-seen: 2026-12-05/agent-memory-scaling-laws 2026-12-05/agentic-geometric-perception 2026-12-05/ascendinfrabench 2026-12-05/generative-cryptography 2026-12-05/item-99 2026-12-05/self-applying-improvers 2026-12-05/sfpg 2026-12-05/stagegate-rsi 2026-12-05/tmin 2026-12-05/veripower 2026-12-08/3agamefactory-vfx 2026-12-08/adage 2026-12-08/ascendllm 2026-12-08/beyond-brute-force-automl 2026-12-08/cuda 2026-12-08/decompile-to-learn 2026-12-08/evorepair 2026-12-08/evosva 2026-12-08/item-107 2026-12-08/item-24 2026-12-08/lab-games 2026-12-08/looplab 2026-12-08/oisa 2026-12-08/popevo 2026-12-08/riemann-proof-atlas 2026-12-08/s-code 2026-12-08/short-branching 2026-12-08/sks 2026-12-09/ai-math-ai 2026-12-09/bayesianagent 2026-12-09/cf-ahd 2026-12-09/item-119 2026-12-09/patch-don-t-retrain 2026-12-09/search-pathology-diagnosis 2026-12-10/graph-grounded-llm-agent 2026-12-10/revolta 2026-12-11/acemd-engine 2026-12-11/auto-kforge 2026-12-11/coding2anything 2026-12-11/item-32 2026-12-11/mars 2026-12-11/openfrognano 2026-12-11/spec2repo 2026-12-12/auto-evolved-kits 2026-12-12/bcos 2026-12-12/errorbook-rsi 2026-12-12/flip-graphs 2026-12-12/item-19 2026-12-12/labevolve 2026-12-12/physcoder 2026-12-12/rubric-reward -->
+<!-- experience-seen: 2026-12-05/agent-memory-scaling-laws 2026-12-05/agentic-geometric-perception 2026-12-05/ascendinfrabench 2026-12-05/generative-cryptography 2026-12-05/item-99 2026-12-05/self-applying-improvers 2026-12-05/sfpg 2026-12-05/stagegate-rsi 2026-12-05/tmin 2026-12-05/veripower 2026-12-08/3agamefactory-vfx 2026-12-08/adage 2026-12-08/ascendllm 2026-12-08/beyond-brute-force-automl 2026-12-08/cuda 2026-12-08/decompile-to-learn 2026-12-08/evorepair 2026-12-08/evosva 2026-12-08/item-107 2026-12-08/item-24 2026-12-08/lab-games 2026-12-08/looplab 2026-12-08/oisa 2026-12-08/popevo 2026-12-08/riemann-proof-atlas 2026-12-08/s-code 2026-12-08/short-branching 2026-12-08/sks 2026-12-09/ai-math-ai 2026-12-09/bayesianagent 2026-12-09/cf-ahd 2026-12-09/item-119 2026-12-09/patch-don-t-retrain 2026-12-09/search-pathology-diagnosis 2026-12-10/graph-grounded-llm-agent 2026-12-10/revolta 2026-12-11/acemd-engine 2026-12-11/auto-kforge 2026-12-11/coding2anything 2026-12-11/item-32 2026-12-11/mars 2026-12-11/openfrognano 2026-12-11/spec2repo 2026-12-12/auto-evolved-kits 2026-12-12/bcos 2026-12-12/errorbook-rsi 2026-12-12/flip-graphs 2026-12-12/item-19 2026-12-12/labevolve 2026-12-12/physcoder 2026-12-12/rubric-reward 2026-12-12/stackevolve -->
 <!-- research-experience:end -->
 
 ## 相关工作

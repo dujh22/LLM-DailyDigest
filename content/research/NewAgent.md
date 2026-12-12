@@ -50,6 +50,7 @@ NewAgent（new agent product watch）是本站的横向跟踪方向，与 [NewMo
 2. **独立终端闭环**：可穿戴个人 Agent 要成为独立终端，应打通持续联网、身份验证与交易权限；仅把对话界面缩小到挂件难以替代手机。
    - [Muse Charm：独立联网的可穿戴智能体](../../updates/2026-12-02/#muse-charm) · 2026-12-02
 3. **前后台任务解耦**：长任务 Agent 应拆分实时交互与后台常驻执行，保持任务状态并支持异步分工；按风险与沟通时机选择自主行动、汇报或交还控制权。
+   - [Codex 持久模式：无间断长程执行](../../updates/2026-12-12/#codex) · 2026-12-12
    - [Claude Duet：全天候主动办公](../../updates/2026-12-12/#claude-duet) · 2026-12-12
    - [Claude Duet：云端常驻办公智能体](../../updates/2026-12-11/#claude-duet) · 2026-12-11
    - [DeepSeek Super-agent：工单驱动持续跟进](../../updates/2026-12-08/#deepseek-super-agent) · 2026-12-08
@@ -67,7 +68,7 @@ NewAgent（new agent product watch）是本站的横向跟踪方向，与 [NewMo
    - [Cognition：企业级编程智能体扩张](../../updates/2026-12-05/#cognition) · 2026-12-05
 6. **长期动态评测**：常驻个人 Agent 不应只测记忆与单次成功率；应在事件驱动的跨月动态环境中检验行动时机、时间成本与权限守规。
    - [PSIVal：长期生活智能体评测](../../updates/2026-12-12/#psival) · 2026-12-12
-<!-- experience-seen: 2026-12-05/cognition 2026-12-05/gemini-tasks 2026-12-05/item-20 2026-12-05/manina-4b-hd-1-0 2026-12-05/personal-agent 2026-12-05/physvideo 2026-12-08/deepseek-super-agent 2026-12-09/arc 2026-12-09/item-63 2026-12-09/make-no-mistakes 2026-12-09/minimax-code 2026-12-10/gemini-agent-for-business 2026-12-11/claude-duet 2026-12-11/minis 2026-12-12/caad-tcer 2026-12-12/claude-duet 2026-12-12/psival -->
+<!-- experience-seen: 2026-12-05/cognition 2026-12-05/gemini-tasks 2026-12-05/item-20 2026-12-05/manina-4b-hd-1-0 2026-12-05/personal-agent 2026-12-05/physvideo 2026-12-08/deepseek-super-agent 2026-12-09/arc 2026-12-09/item-63 2026-12-09/make-no-mistakes 2026-12-09/minimax-code 2026-12-10/gemini-agent-for-business 2026-12-11/claude-duet 2026-12-11/minis 2026-12-12/caad-tcer 2026-12-12/claude-duet 2026-12-12/codex 2026-12-12/psival -->
 <!-- research-experience:end -->
 
 ## 相关工作

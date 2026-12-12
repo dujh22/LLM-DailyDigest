@@ -44,6 +44,7 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **约束空间直接评分**：输出可约束时，优先把合法动作、原文跨度等候选空间外置并单次前向评分；仍须评估候选召回，并为缺失或无证据设置出口。
+   - [Tool-Prune：校准式工具剪枝](../../updates/2026-12-12/#tool-prune) · 2026-12-12
    - [Decision Sink：证据无关选项抑制误判](../../updates/2026-12-12/#decision-sink) · 2026-12-12
    - [DecisionScore：决策概率评摘要](../../updates/2026-12-11/#decisionscore) · 2026-12-11
    - [Nullspan：零生成单遍结构提取](../../updates/2026-12-09/#nullspan) · 2026-12-09
@@ -138,6 +139,7 @@ toc = true
    - [决策模型作为幻觉检测评判器](../../updates/2026-10-29/#item-65) · 2026-10-29
 5. **按需路由与程序搜索**：路由前先审计候选互补性、宿主能力与工作流结构；升级应按整条后继轨迹的续推净收益，在风险、覆盖和按题上限约束下更新边界。
    - [Typed Decision Models：概率级联式钓鱼检测](../../updates/2026-12-12/#typed-decision-models) · 2026-12-12
+   - [Tool-Prune：校准式工具剪枝](../../updates/2026-12-12/#tool-prune) · 2026-12-12
    - [aiXdecision-4B：软工专用决策引擎](../../updates/2026-12-12/#aixdecision-4b) · 2026-12-12
    - [gwskills：低成本Jev技能路由](../../updates/2026-12-09/#gwskills-jev) · 2026-12-09
    - [LoTIS：工具边界修复性评估](../../updates/2026-12-08/#lotis) · 2026-12-08
@@ -228,6 +230,7 @@ toc = true
     - [ZeroPoint：轻量级能量决策模型](../../updates/2026-11-12/#zeropoint) · 2026-11-12
     - [决策模型充当编程智能体策略门：显式边界提升风险检测并减少误报](../../updates/2026-11-06/#item-131) · 2026-11-06
 12. **结构化语义输入**：记忆按决策效用检索，长历史压入定长状态并保留时序证据；个体偏好用共享模型从少量选择推断，避免逐人拟合。标签、工具返回与选项定义须显式建模。
+    - [QBS：问句分解专家判断](../../updates/2026-12-12/#qbs) · 2026-12-12
     - [Jev Digital Twin：选择驱动的心智理论](../../updates/2026-12-04/#jev-digital-twin) · 2026-12-04
     - [DecideSQL：决策模型替代大模型](../../updates/2026-12-03/#decidesql) · 2026-12-03
     - [决策模型输入增强法则](../../updates/2026-12-01/#item-94) · 2026-12-01
@@ -279,7 +282,7 @@ toc = true
     - [RELOAD：通过层循环扩展类型化决策模型推理](../../updates/2026-11-08/#reload) · 2026-11-08
 15. **日志反馈校准**：只有已选动作反馈时，应采用适合日志化Bandit的评分规则训练决策头，避免把未观测候选当负例，并同步监控校准与选择性风险。
     - [基于日志化 Bandit 反馈学习校准决策头](../../updates/2026-11-13/#bandit) · 2026-11-13
-<!-- experience-seen: 2026-12-05/babr 2026-12-05/drift-monitor 2026-12-05/i2s 2026-12-05/manina-4b-hd-1-0 2026-12-05/writer-not-reader 2026-12-08/finjev 2026-12-08/item-111 2026-12-08/item-75 2026-12-08/jasco 2026-12-08/jev 2026-12-08/jev-2 2026-12-08/jev-brier 2026-12-08/jev-medical 2026-12-08/lotis 2026-12-08/system-one 2026-12-08/tabjev 2026-12-08/vlx-decide 2026-12-09/adm 2026-12-09/decidergraph 2026-12-09/glancedrive 2026-12-09/gwskills-jev 2026-12-09/nullspan 2026-12-10/knack 2026-12-10/safety-gates 2026-12-11/decisionscore 2026-12-11/jevpts 2026-12-12/aixdecision-4b 2026-12-12/decision-models 2026-12-12/decision-sink 2026-12-12/typed-decision-models -->
+<!-- experience-seen: 2026-12-05/babr 2026-12-05/drift-monitor 2026-12-05/i2s 2026-12-05/manina-4b-hd-1-0 2026-12-05/writer-not-reader 2026-12-08/finjev 2026-12-08/item-111 2026-12-08/item-75 2026-12-08/jasco 2026-12-08/jev 2026-12-08/jev-2 2026-12-08/jev-brier 2026-12-08/jev-medical 2026-12-08/lotis 2026-12-08/system-one 2026-12-08/tabjev 2026-12-08/vlx-decide 2026-12-09/adm 2026-12-09/decidergraph 2026-12-09/glancedrive 2026-12-09/gwskills-jev 2026-12-09/nullspan 2026-12-10/knack 2026-12-10/safety-gates 2026-12-11/decisionscore 2026-12-11/jevpts 2026-12-12/aixdecision-4b 2026-12-12/decision-models 2026-12-12/decision-sink 2026-12-12/qbs 2026-12-12/tool-prune 2026-12-12/typed-decision-models -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -91,6 +91,7 @@ toc = true
    - [Pandora：模拟心理治疗来访者的个性化表达](../../updates/2026-11-05/#pandora) · 2026-11-05
    - [StreamVibe：面向意图演变的主动式视频智能体](../../updates/2026-10-29/#streamvibe) · 2026-10-29
 6. **反馈闭环归因**：反馈进入改进前应先做因果归因、量规化或可执行验证；改进策略还需随剩余错误与回归风险更新，避免反复放大同类偏差。
+   - [ResistanceFeedback：阻抗应对结构化督导](../../updates/2026-12-12/#resistancefeedback) · 2026-12-12
    - [CareHarness：生物心理社会推理脚手架](../../updates/2026-12-05/#careharness) · 2026-12-05
    - [SLAI T-Rex-V2：求解器闭环式运筹后训练](../../updates/2026-12-02/#slai-t-rex-v2) · 2026-12-02
    - [MiniMax内部评估：多智能体逆向重构](../../updates/2026-11-30/#minimax) · 2026-11-30
@@ -198,7 +199,7 @@ toc = true
     - [Grok Bot：约束验证驱动开发](../../updates/2026-11-23/#grok-bot) · 2026-11-23
     - [编程基准高分不等于实际产出](../../updates/2026-11-19/#item-49) · 2026-11-19
     - [GPT-6.2 Astra：基准满分却实务失灵](../../updates/2026-11-18/#gpt-6-2-astra) · 2026-11-18
-<!-- experience-seen: 2026-12-05/careharness 2026-12-05/claude-code 2026-12-05/doctorgym 2026-12-05/item-20 2026-12-08/3agamefactory-vfx 2026-12-08/claude-code 2026-12-08/codev 2026-12-08/ewokos-kuda-gpu 2026-12-08/item-111 2026-12-09/item-63 2026-12-09/make-no-mistakes 2026-12-09/vidu-s3 2026-12-10/claude-code 2026-12-10/gemini-agent-for-business 2026-12-10/sophon-realtime-v2 2026-12-11/claude-duet 2026-12-11/clickwise-gui 2026-12-11/minis 2026-12-12/claude-duet 2026-12-12/typed-decision-models -->
+<!-- experience-seen: 2026-12-05/careharness 2026-12-05/claude-code 2026-12-05/doctorgym 2026-12-05/item-20 2026-12-08/3agamefactory-vfx 2026-12-08/claude-code 2026-12-08/codev 2026-12-08/ewokos-kuda-gpu 2026-12-08/item-111 2026-12-09/item-63 2026-12-09/make-no-mistakes 2026-12-09/vidu-s3 2026-12-10/claude-code 2026-12-10/gemini-agent-for-business 2026-12-10/sophon-realtime-v2 2026-12-11/claude-duet 2026-12-11/clickwise-gui 2026-12-11/minis 2026-12-12/claude-duet 2026-12-12/resistancefeedback 2026-12-12/typed-decision-models -->
 <!-- research-experience:end -->
 
 ## 相关工作

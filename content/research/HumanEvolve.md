@@ -62,6 +62,7 @@ AI 辅助的人类进化（AI-augmented human evolution）关注"人这一侧"�
    - [人机任务分配：绩效与体验协同权衡](../../updates/2026-11-25/#item-83) · 2026-11-25
    - [RealCLI：统一评估 CLI 智能体的人机协作](../../updates/2026-10-30/#realcli-cli) · 2026-10-30
 5. **主动生成脚手架**：学习和初级工作中应先让人提出假设、草案与验收标准，再由AI补充；但交互顺序本身不足以保持能力，还需阶段奖励与协商权，并以脱离AI后的重构、辨错和解释检验留存。
+   - [ResistanceFeedback：阻抗应对结构化督导](../../updates/2026-12-12/#resistancefeedback) · 2026-12-12
    - [先判断后建议不提升后续核验](../../updates/2026-12-09/#item-96) · 2026-12-09
    - [Vibe-Check：AI编程认知卸载量化](../../updates/2026-12-02/#vibe-check-ai) · 2026-12-02
    - [ChatWise：学习者能动性协商](../../updates/2026-11-25/#chatwise) · 2026-11-25
@@ -84,7 +85,8 @@ AI 辅助的人类进化（AI-augmented human evolution）关注"人这一侧"�
     - [Not Worth the Effort：生成式AI遮蔽努力信号](../../updates/2026-12-05/#not-worth-the-effort-ai) · 2026-12-05
     - [Anthropic企业调研：组织流程制约AI价值](../../updates/2026-11-26/#anthropic-ai) · 2026-11-26
     - [实践生长型 AI 工具：用户与软件协同演化范式](../../updates/2026-11-08/#item-47) · 2026-11-08
-11. **间歇监督接口**：后台智能体应保存人类可读的任务状态，并以独立验证规则、授权边界和例外检查点支持介入，而非要求持续盯守或逐次审码。
+11. **间歇监督接口**：后台智能体应保存人类可读的任务状态，并在高影响或易同质化的选择点保留人类决定权；其余环节用独立验证规则和例外检查点介入。
+    - [方法选择干预：缓解科研同质化](../../updates/2026-12-12/#item-88) · 2026-12-12
     - [Review by Exception：审查验证而非代码](../../updates/2026-12-03/#review-by-exception) · 2026-12-03
     - [AI 编程反思：人类可读的协作层](../../updates/2026-12-01/#item-4) · 2026-12-01
     - [Calm Agent：间歇注意式交互](../../updates/2026-11-25/#calm-agent) · 2026-11-25
@@ -106,7 +108,7 @@ AI 辅助的人类进化（AI-augmented human evolution）关注"人这一侧"�
 15. **双目标任务分配**：人机分工要同时优化绩效与体验；声明的任务偏好须相对强默认用行为校验，言行冲突时先澄清，再按风险与决策主体调权。
     - [偏好询问：声明偏好难预测实际评分](../../updates/2026-12-05/#item-100) · 2026-12-05
     - [人机任务分配：绩效与体验协同权衡](../../updates/2026-11-25/#item-83) · 2026-11-25
-<!-- experience-seen: 2026-12-05/beyond-the-implant 2026-12-05/item-100 2026-12-05/item-22 2026-12-05/not-worth-the-effort-ai 2026-12-08/claude-code 2026-12-08/human-influence-ai 2026-12-08/item-30 2026-12-08/riemann-proof-atlas 2026-12-09/item-96 2026-12-12/seek-math -->
+<!-- experience-seen: 2026-12-05/beyond-the-implant 2026-12-05/item-100 2026-12-05/item-22 2026-12-05/not-worth-the-effort-ai 2026-12-08/claude-code 2026-12-08/human-influence-ai 2026-12-08/item-30 2026-12-08/riemann-proof-atlas 2026-12-09/item-96 2026-12-12/item-88 2026-12-12/resistancefeedback 2026-12-12/seek-math -->
 <!-- research-experience:end -->
 
 ## 相关工作
