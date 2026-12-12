@@ -214,6 +214,8 @@ toc = true
     - [PyRUA-DataFarm：LLM 远程操作者驱动的真实场景机器人数据采集](../../updates/2026-11-06/#pyrua-datafarm-llm) · 2026-11-06
     - [CUE：通过自主机器人交互弥合动力学鸿沟](../../updates/2026-11-06/#cue) · 2026-11-06
 11. **分层异步实时控制**：慢速推理与快速控制解耦，按环境变化及动作边际收益分配观测和计算；低层先验可行域，用增量更新、单遍决策或量化满足时限，安全仅覆盖已编码约束。
+    - [PyRUA-Coder 1.0：残差上下文代码控制](../../updates/2026-12-12/#pyrua-coder-1-0) · 2026-12-12
+    - [MobileRUA：空间提示与双层原语](../../updates/2026-12-12/#mobilerua) · 2026-12-12
     - [Hy-Embodied-Apexio-1.0：分层常驻感知行动](../../updates/2026-12-10/#hy-embodied-apexio-1-0) · 2026-12-10
     - [GlanceDrive：增量视觉与单遍决策](../../updates/2026-12-09/#glancedrive) · 2026-12-09
     - [NavBrain-VLN：自演化协作式视觉导航](../../updates/2026-12-05/#navbrain-vln) · 2026-12-05
@@ -283,7 +285,8 @@ toc = true
     - [BirdDreams：联合透视与 BEV 视频生成的驾驶世界模型](../../updates/2026-11-14/#birddreams-bev) · 2026-11-14
     - [DexForesight：以隐式空间预见增强灵巧操作策略](../../updates/2026-11-12/#dexforesight) · 2026-11-12
     - [Jev-AD：基于语言世界模型的安全自动驾驶](../../updates/2026-11-06/#jev-ad) · 2026-11-06
-14. **可执行仿真验真**：评估或生成物理内容时，须以可测物理量为契约，由可执行引擎验证内态、控制与结果的因果闭环及符号可解性；证据不足应拒绝认证。
+14. **可执行仿真验真**：评估或生成物理内容时，以可测物理量和可执行结构为契约；引擎须验证因果闭环、符号可解性及编辑后设计意图保持，证据不足则拒绝认证。
+    - [3D Coding：统一三维编码体系](../../updates/2026-12-12/#3d-coding) · 2026-12-12
     - [Phycoder：代码化物理世界推演](../../updates/2026-12-11/#phycoder) · 2026-12-11
     - [Seoul Drive Model：可编程真实交通世界](../../updates/2026-12-09/#seoul-drive-model) · 2026-12-09
     - [数字孪生验证驱动自进化](../../updates/2026-12-09/#item-108) · 2026-12-09
@@ -302,7 +305,7 @@ toc = true
 15. **检索基线先行**：评估VLA学习或自进化前应先做近邻动作复用基线；高分可能来自演示检索，而非形成了可迁移的新策略。
     - [MXI-MemICL：自检索交互记忆](../../updates/2026-11-25/#mxi-memicl) · 2026-11-25
     - [VLA 有多少能力来自 kNN 检索？](../../updates/2026-11-12/#vla-knn) · 2026-11-12
-<!-- experience-seen: 2026-12-04/embodievo 2026-12-04/embodiverse 2026-12-04/lightnav-0-5 2026-12-04/motubrain-2-0 2026-12-04/neso 2026-12-04/seed-scaling 2026-12-04/wamderer 2026-12-05/agentic-geometric-perception 2026-12-05/arise 2026-12-05/arise-gs 2026-12-05/evipilot 2026-12-05/handoffselect 2026-12-05/l2d 2026-12-05/navbrain-vln 2026-12-05/pass-critic 2026-12-05/passive-vlms 2026-12-05/pat-vla 2026-12-05/physical-coding 2026-12-05/physvideo 2026-12-05/ponix 2026-12-05/puzzlemixescape 2026-12-05/rekap 2026-12-05/rrl-ac 2026-12-05/swm2 2026-12-05/usdcraft-v2 2026-12-08/aisle 2026-12-08/aopsi 2026-12-08/arc 2026-12-08/autosim 2026-12-08/decompile-to-learn 2026-12-08/embrsi-bench 2026-12-08/llm-mw 2026-12-08/mxi-physicl 2026-12-08/prism 2026-12-08/robocodeverse 2026-12-08/spirit-v1-8 2026-12-08/steeringrsi 2026-12-08/teamflowrl 2026-12-08/twine 2026-12-08/vlx-decide 2026-12-08/what-if-weights 2026-12-08/wsp-weather 2026-12-09/game2bot 2026-12-09/glancedrive 2026-12-09/item-108 2026-12-09/kinex 2026-12-09/patch-don-t-retrain 2026-12-09/regic 2026-12-09/robocommons 2026-12-09/seoul-drive-model 2026-12-09/weld 2026-12-10/dexwam 2026-12-10/edit 2026-12-10/hy-embodied-apexio-1-0 2026-12-10/robomemo 2026-12-11/crossbow 2026-12-11/jaca 2026-12-11/kairos-3-2 2026-12-11/phycoder 2026-12-11/robot-daily-exam -->
+<!-- experience-seen: 2026-12-05/agentic-geometric-perception 2026-12-05/arise 2026-12-05/arise-gs 2026-12-05/evipilot 2026-12-05/handoffselect 2026-12-05/l2d 2026-12-05/navbrain-vln 2026-12-05/pass-critic 2026-12-05/passive-vlms 2026-12-05/pat-vla 2026-12-05/physical-coding 2026-12-05/physvideo 2026-12-05/ponix 2026-12-05/puzzlemixescape 2026-12-05/rekap 2026-12-05/rrl-ac 2026-12-05/swm2 2026-12-05/usdcraft-v2 2026-12-08/aisle 2026-12-08/aopsi 2026-12-08/arc 2026-12-08/autosim 2026-12-08/decompile-to-learn 2026-12-08/embrsi-bench 2026-12-08/llm-mw 2026-12-08/mxi-physicl 2026-12-08/prism 2026-12-08/robocodeverse 2026-12-08/spirit-v1-8 2026-12-08/steeringrsi 2026-12-08/teamflowrl 2026-12-08/twine 2026-12-08/vlx-decide 2026-12-08/what-if-weights 2026-12-08/wsp-weather 2026-12-09/game2bot 2026-12-09/glancedrive 2026-12-09/item-108 2026-12-09/kinex 2026-12-09/patch-don-t-retrain 2026-12-09/regic 2026-12-09/robocommons 2026-12-09/seoul-drive-model 2026-12-09/weld 2026-12-10/dexwam 2026-12-10/edit 2026-12-10/hy-embodied-apexio-1-0 2026-12-10/robomemo 2026-12-11/crossbow 2026-12-11/jaca 2026-12-11/kairos-3-2 2026-12-11/phycoder 2026-12-11/robot-daily-exam 2026-12-12/3d-coding 2026-12-12/mobilerua 2026-12-12/pyrua-coder-1-0 -->
 <!-- research-experience:end -->
 
 ## 相关工作

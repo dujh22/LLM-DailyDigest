@@ -59,7 +59,9 @@ NewHarness（new harness product watch）是本站的横向跟踪方向。与 [H
    - [Claude Code：云端多触发定时任务](../../updates/2026-12-10/#claude-code) · 2026-12-10
 7. **模型与治理解耦**：企业 Harness 应将业务上下文、持续执行与审计治理置于模型层之上，以便灵活选模而不破坏流程连续性。
    - [Gemini agent for business：企业多模型通用智能体](../../updates/2026-12-10/#gemini-agent-for-business) · 2026-12-10
-<!-- experience-seen: 2026-12-05/autocon 2026-12-05/careharness 2026-12-05/claude-code 2026-12-05/item-99 2026-12-05/veripower 2026-12-08/videopkg 2026-12-09/claude-skills-token 2026-12-09/decidergraph 2026-12-09/minimax-code 2026-12-10/claude-code 2026-12-10/gemini-agent-for-business 2026-12-10/minimax-code 2026-12-10/swarm -->
+8. **组件外置演进**：Harness 平台可将执行组件文件化并接入评测反馈，使能力调优脱离模型权重更新，降低应用迭代成本。
+   - [PenguinHarness：Harness组件持续自进化](../../updates/2026-12-12/#penguinharness-harness) · 2026-12-12
+<!-- experience-seen: 2026-12-05/autocon 2026-12-05/careharness 2026-12-05/claude-code 2026-12-05/item-99 2026-12-05/veripower 2026-12-08/videopkg 2026-12-09/claude-skills-token 2026-12-09/decidergraph 2026-12-09/minimax-code 2026-12-10/claude-code 2026-12-10/gemini-agent-for-business 2026-12-10/minimax-code 2026-12-10/swarm 2026-12-12/code-as-pixels 2026-12-12/mobilerua 2026-12-12/penguinharness-harness -->
 <!-- research-experience:end -->
 
 ## 相关工作

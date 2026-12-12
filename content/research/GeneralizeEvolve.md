@@ -187,6 +187,7 @@ toc = true
    - [KAPPO：控制 LLM 后训练中的策略锐化](../../updates/2026-11-06/#kappo-llm) · 2026-11-06
    - [RLVR 无免费午餐：pass@1 提升必付出 pass@k 代价](../../updates/2026-10-30/#rlvr-pass-1-pass-k) · 2026-10-30
 9. **核验推理机制泛化**：高分可能来自污染、旧答案先验、验证器暴露、文本捷径、检索复用或解除输出障碍；应以全新题对照扰动题、控制训练时间与重复暴露，并结合过程核验、消融和难度外推确认机制迁移。
+   - [RSI-Exam：隐藏执行验证改进泛化](../../updates/2026-12-12/#rsi-exam) · 2026-12-12
    - [The Factorization Was the Circuit：CRT分流式模幂电路](../../updates/2026-12-10/#the-factorization-was-the-circuit-crt) · 2026-12-10
    - [Style, Not Capability：蒸馏风格迁移审计](../../updates/2026-12-08/#style-not-capability) · 2026-12-08
    - [MXI-PhysICL：常规交互物理适应](../../updates/2026-12-08/#mxi-physicl) · 2026-12-08
@@ -264,7 +265,7 @@ toc = true
     - [SelfImprove-Bench：自改进智能体泛化能力评测](../../updates/2026-11-06/#selfimprove-bench) · 2026-11-06
     - [SARBLOH：空间感知主导 ARC-AGI-3 交互推理](../../updates/2026-11-06/#sarbloh-arc-agi-3) · 2026-11-06
     - [规模化 ConceptARC：评估推理模型的概念理解](../../updates/2026-11-06/#conceptarc) · 2026-11-06
-<!-- experience-seen: 2026-12-04/grokking 2026-12-04/guard 2026-12-04/math-perturb-rlvr 2026-12-04/metaplan 2026-12-04/scaling-past-memorization 2026-12-05/arise 2026-12-05/counterplay 2026-12-05/grc 2026-12-05/item-125 2026-12-05/ponix 2026-12-05/rekap 2026-12-05/rlvr-2 2026-12-05/rtr 2026-12-05/veilgrpo 2026-12-08/agn 2026-12-08/algescope-rl 2026-12-08/blind-rl 2026-12-08/exact-restatements 2026-12-08/feynman-0-flash 2026-12-08/grsp 2026-12-08/idea-gap 2026-12-08/ipd 2026-12-08/item-131 2026-12-08/item-37 2026-12-08/item-64 2026-12-08/minrsi 2026-12-08/mxi-physicl 2026-12-08/panda 2026-12-08/stencil 2026-12-08/style-not-capability 2026-12-08/theory-of-adaptation-and-retention 2026-12-08/webarena-drift 2026-12-08/zgcm-1-5-27b 2026-12-09/arc 2026-12-09/ewc-ia3 2026-12-09/game2bot 2026-12-09/pairs 2026-12-09/reembody 2026-12-09/routedumb 2026-12-09/seed-agent 2026-12-09/sled-lora 2026-12-09/spm 2026-12-09/tpsda 2026-12-09/trsd 2026-12-09/weld 2026-12-10/skill-discovery 2026-12-10/the-factorization-was-the-circuit-crt 2026-12-10/vac 2026-12-10/vec-tta 2026-12-11/cored 2026-12-11/erasure-index -->
+<!-- experience-seen: 2026-12-05/arise 2026-12-05/counterplay 2026-12-05/grc 2026-12-05/item-125 2026-12-05/ponix 2026-12-05/rekap 2026-12-05/rlvr-2 2026-12-05/rtr 2026-12-05/veilgrpo 2026-12-08/agn 2026-12-08/algescope-rl 2026-12-08/blind-rl 2026-12-08/exact-restatements 2026-12-08/feynman-0-flash 2026-12-08/grsp 2026-12-08/idea-gap 2026-12-08/ipd 2026-12-08/item-131 2026-12-08/item-37 2026-12-08/item-64 2026-12-08/minrsi 2026-12-08/mxi-physicl 2026-12-08/panda 2026-12-08/stencil 2026-12-08/style-not-capability 2026-12-08/theory-of-adaptation-and-retention 2026-12-08/webarena-drift 2026-12-08/zgcm-1-5-27b 2026-12-09/arc 2026-12-09/ewc-ia3 2026-12-09/game2bot 2026-12-09/pairs 2026-12-09/reembody 2026-12-09/routedumb 2026-12-09/seed-agent 2026-12-09/sled-lora 2026-12-09/spm 2026-12-09/tpsda 2026-12-09/trsd 2026-12-09/weld 2026-12-10/skill-discovery 2026-12-10/the-factorization-was-the-circuit-crt 2026-12-10/vac 2026-12-10/vec-tta 2026-12-11/cored 2026-12-11/erasure-index 2026-12-12/rsi-exam -->
 <!-- research-experience:end -->
 
 ## 相关工作

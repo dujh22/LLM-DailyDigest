@@ -147,6 +147,7 @@ toc = true
    - [VeriCUA：以智能体探索验证计算机操作智能体](../../updates/2026-10-30/#vericua) · 2026-10-30
    - [EnvOS：动态环境下计算机使用智能体的审计与证据评估](../../updates/2026-10-30/#envos) · 2026-10-30
 4. **过程结果双验**：可执行生成或工具任务不能只验最终输出；验收测试须独立于实现者，并分别验证中间状态、流程、权限和证据义务。代码须另验合并就绪度，不可逆操作须隔离试运行并以执行证据门控。
+   - [Search-Engine Bench：搜索引擎开发评测](../../updates/2026-12-12/#search-engine-bench) · 2026-12-12
    - [Spec2Repo：行为规范驱动仓库评测](../../updates/2026-12-11/#spec2repo) · 2026-12-11
    - [Office浏览器测试：纯视觉操作达98%](../../updates/2026-12-09/#office-98) · 2026-12-09
    - [LoopLab：执行反馈驱动代码自适应](../../updates/2026-12-08/#looplab) · 2026-12-08
@@ -217,6 +218,7 @@ toc = true
    - [HarnessEvolve：基于参考轨迹的可靠智能体自我进化](../../updates/2026-11-02/#harnessevolve) · 2026-11-02
    - [Harness 自进化研究进展与趋势盘点](../../updates/2026-10-30/#harness) · 2026-10-30
 6. **外置模块演化**：优先冻结模型并外置提示、工具、记忆、观察策略、控制流和上下文通道，且模块化回滚；提示须按当前策略校准，词元受限可试潜表示通信。工具调用不可靠时先补能力，再级联。
+   - [PenguinHarness：Harness组件持续自进化](../../updates/2026-12-12/#penguinharness-harness) · 2026-12-12
    - [SearchEvo：递归式搜索脚手架演化](../../updates/2026-12-11/#searchevo) · 2026-12-11
    - [EvoHint：可学习提示协同演化](../../updates/2026-12-11/#evohint) · 2026-12-11
    - [Activation Contexts：可编程潜上下文](../../updates/2026-12-11/#activation-contexts) · 2026-12-11
@@ -426,7 +428,7 @@ toc = true
     - [智能体恢复审计：公开报告证据评估](../../updates/2026-11-24/#item-60) · 2026-11-24
     - [AgentFaultBench：状态验证式故障恢复评测](../../updates/2026-11-17/#agentfaultbench) · 2026-11-17
     - [ReTrace：以目标导向动作重放评测计算机操作智能体恢复能力](../../updates/2026-11-04/#retrace) · 2026-11-04
-<!-- experience-seen: 2026-12-04/guard 2026-12-04/harnessminusminus 2026-12-04/race 2026-12-04/remas 2026-12-04/sim 2026-12-04/spatialdarwin 2026-12-05/agent-amendments 2026-12-05/agos 2026-12-05/cancellation-is-not-reclamation 2026-12-05/careharness 2026-12-05/claude-code-bm25 2026-12-05/doctorgym 2026-12-05/enterprisesim 2026-12-05/harnesstax 2026-12-05/item-40 2026-12-05/item-59 2026-12-05/item-78 2026-12-05/item-99 2026-12-05/medswe-bench 2026-12-05/perdura 2026-12-05/syllo-eval 2026-12-05/terminalworld-multimodal 2026-12-05/trace-comparison 2026-12-05/usdcraft-v2 2026-12-05/waiting-for-g-del 2026-12-08/anydev-auto 2026-12-08/autoresearch-arena 2026-12-08/coevo-rsi 2026-12-08/curve 2026-12-08/deepseek-super-agent 2026-12-08/harness-shift 2026-12-08/her-bench 2026-12-08/hsa 2026-12-08/item-57 2026-12-08/item-77 2026-12-08/looplab 2026-12-08/morphflow 2026-12-08/nacra 2026-12-08/researchworld 2026-12-08/semantic-floors 2026-12-08/short-branching 2026-12-08/social-harness 2026-12-08/tradecraft 2026-12-08/videopkg 2026-12-08/when-do-agents-go-wrong 2026-12-09/arc 2026-12-09/d-mtd 2026-12-09/evalspec 2026-12-09/harness-adapters-agent 2026-12-09/harness-audit 2026-12-09/harnessnet 2026-12-09/harnesstax 2026-12-09/item-108 2026-12-09/item-32 2026-12-09/kinex 2026-12-09/office-98 2026-12-09/puq-code 2026-12-09/retry-repeat-or-quit 2026-12-10/a2si 2026-12-10/minimax-code 2026-12-10/rhi 2026-12-11/activation-contexts 2026-12-11/evohint 2026-12-11/harnessworld 2026-12-11/searchevo 2026-12-11/spec2repo -->
+<!-- experience-seen: 2026-12-05/agent-amendments 2026-12-05/agos 2026-12-05/cancellation-is-not-reclamation 2026-12-05/careharness 2026-12-05/claude-code-bm25 2026-12-05/doctorgym 2026-12-05/enterprisesim 2026-12-05/harnesstax 2026-12-05/item-40 2026-12-05/item-59 2026-12-05/item-78 2026-12-05/item-99 2026-12-05/medswe-bench 2026-12-05/perdura 2026-12-05/syllo-eval 2026-12-05/terminalworld-multimodal 2026-12-05/trace-comparison 2026-12-05/usdcraft-v2 2026-12-05/waiting-for-g-del 2026-12-08/anydev-auto 2026-12-08/autoresearch-arena 2026-12-08/coevo-rsi 2026-12-08/curve 2026-12-08/deepseek-super-agent 2026-12-08/harness-shift 2026-12-08/her-bench 2026-12-08/hsa 2026-12-08/item-57 2026-12-08/item-77 2026-12-08/looplab 2026-12-08/morphflow 2026-12-08/nacra 2026-12-08/researchworld 2026-12-08/semantic-floors 2026-12-08/short-branching 2026-12-08/social-harness 2026-12-08/tradecraft 2026-12-08/videopkg 2026-12-08/when-do-agents-go-wrong 2026-12-09/arc 2026-12-09/d-mtd 2026-12-09/evalspec 2026-12-09/harness-adapters-agent 2026-12-09/harness-audit 2026-12-09/harnessnet 2026-12-09/harnesstax 2026-12-09/item-108 2026-12-09/item-32 2026-12-09/kinex 2026-12-09/office-98 2026-12-09/puq-code 2026-12-09/retry-repeat-or-quit 2026-12-10/a2si 2026-12-10/minimax-code 2026-12-10/rhi 2026-12-11/activation-contexts 2026-12-11/evohint 2026-12-11/harnessworld 2026-12-11/searchevo 2026-12-11/spec2repo 2026-12-12/penguinharness-harness 2026-12-12/search-engine-bench -->
 <!-- research-experience:end -->
 
 ## 相关工作

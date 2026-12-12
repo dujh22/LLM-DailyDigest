@@ -54,6 +54,7 @@ RSI 创业（RSI entrepreneurship）是本站的产业侧横向跟踪方向，�
    - [百度披露 ERNIE Evolve 递归自我改进进展，已用于文心 5.5 Flash 研发](../../updates/2026-11-12/#ernie-evolve-5-5-flash) · 2026-11-12
    - [ForgeKernel 登顶华为与英伟达算子评测榜](../../updates/2026-10-29/#forgekernel) · 2026-10-29
 2. **闭环系统优先**：产品应同时建设模型、任务环境、状态记忆、执行恢复、评测器与数据回流；只提升基模难以形成持续自改进。
+   - [PenguinHarness：Harness组件持续自进化](../../updates/2026-12-12/#penguinharness-harness) · 2026-12-12
    - [超级智能投资信：AI虚拟部门驱动RSI](../../updates/2026-11-30/#ai-rsi) · 2026-11-30
    - [2026中国AI智能体大会：长程智能体与RSI议程](../../updates/2026-11-30/#2026-ai-rsi) · 2026-11-30
    - [2026中国AI智能体大会：RSI研讨会议程公布](../../updates/2026-11-24/#2026-ai-rsi) · 2026-11-24
@@ -76,7 +77,7 @@ RSI 创业（RSI entrepreneurship）是本站的产业侧横向跟踪方向，�
    - [Anthropic招股书警示模型逼近RSI阈值](../../updates/2026-11-03/#anthropic-rsi) · 2026-11-03
    - [Anthropic 以约 8500 亿美元算力承诺押注递归自我改进](../../updates/2026-10-30/#anthropic-8500) · 2026-10-30
    - [超进化智能获数亿元天使轮融资，研发递归自我改进研究基础模型](../../updates/2026-10-29/#item-35) · 2026-10-29
-<!-- experience-seen: 2026-11-30/2026-ai-rsi 2026-11-30/ai-rsi 2026-12-04/discovery-loop 2026-12-05/cognition -->
+<!-- experience-seen: 2026-12-05/cognition 2026-12-12/penguinharness-harness -->
 <!-- research-experience:end -->
 
 ## 相关工作
