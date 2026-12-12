@@ -205,6 +205,7 @@ toc = true
     - [LoCo：基于本地偏好学习的推理压缩](../../updates/2026-11-05/#loco) · 2026-11-05
 12. **潜在推理留控制口**：连续潜变量可承载推理，但深度扩展须校正隐藏状态更新；训练可遮蔽部分显式步骤促成内部计算，工具调用与过程控制仍应保留Token或锚点接口。
     - [RTI：残差式不确定性注入](../../updates/2026-12-12/#rti) · 2026-12-12
+    - [LoopBit：低比特循环精炼](../../updates/2026-12-12/#loopbit) · 2026-12-12
     - [Push：记忆驱动循环纠错](../../updates/2026-12-09/#push) · 2026-12-09
     - [Latent Depth Recursion：递归感知后训练](../../updates/2026-12-08/#latent-depth-recursion) · 2026-12-08
     - [SeDo：步骤丢弃增强隐式推理](../../updates/2026-12-03/#sedo) · 2026-12-03
@@ -257,7 +258,7 @@ toc = true
     - [AGN：自适应组数抑制遗忘](../../updates/2026-12-08/#agn) · 2026-12-08
     - [U-Statistics-Powered LLM Reasoning：悲观估计自适应组规模](../../updates/2026-11-26/#u-statistics-powered-llm-reasoning) · 2026-11-26
     - [群体依赖奖励下，GRPO会演变为零和锦标赛](../../updates/2026-11-06/#grpo) · 2026-11-06
-<!-- experience-seen: 2026-12-05/hy4 2026-12-05/item-125 2026-12-05/rlvr 2026-12-05/rlvr-2 2026-12-05/seqsc 2026-12-08/4b-lean-prover-ei-grpo 2026-12-08/agn 2026-12-08/algescope-rl 2026-12-08/arg 2026-12-08/blind-rl 2026-12-08/commit-then-explore 2026-12-08/ft-grpo 2026-12-08/grsp 2026-12-08/hedge 2026-12-08/item-165 2026-12-08/item-73 2026-12-08/latent-depth-recursion 2026-12-08/minrsi 2026-12-08/ophd 2026-12-08/splice 2026-12-08/tandem-training 2026-12-08/twin 2026-12-08/verst 2026-12-09/carat 2026-12-09/lore 2026-12-09/pixelproof 2026-12-09/push 2026-12-09/recentering 2026-12-09/relpo 2026-12-09/solly 2026-12-09/valuebranch 2026-12-09/visor 2026-12-10/readmi 2026-12-10/stopped-sum 2026-12-11/trace 2026-12-12/explain-first-abstain-less 2026-12-12/fm-pochi-32b 2026-12-12/opsd 2026-12-12/processlid 2026-12-12/rti -->
+<!-- experience-seen: 2026-12-05/hy4 2026-12-05/item-125 2026-12-05/rlvr 2026-12-05/rlvr-2 2026-12-05/seqsc 2026-12-08/4b-lean-prover-ei-grpo 2026-12-08/agn 2026-12-08/algescope-rl 2026-12-08/arg 2026-12-08/blind-rl 2026-12-08/commit-then-explore 2026-12-08/ft-grpo 2026-12-08/grsp 2026-12-08/hedge 2026-12-08/item-165 2026-12-08/item-73 2026-12-08/latent-depth-recursion 2026-12-08/minrsi 2026-12-08/ophd 2026-12-08/splice 2026-12-08/tandem-training 2026-12-08/twin 2026-12-08/verst 2026-12-09/carat 2026-12-09/lore 2026-12-09/pixelproof 2026-12-09/push 2026-12-09/recentering 2026-12-09/relpo 2026-12-09/solly 2026-12-09/valuebranch 2026-12-09/visor 2026-12-10/readmi 2026-12-10/stopped-sum 2026-12-11/trace 2026-12-12/explain-first-abstain-less 2026-12-12/fm-pochi-32b 2026-12-12/loopbit 2026-12-12/opsd 2026-12-12/processlid 2026-12-12/rti -->
 <!-- research-experience:end -->
 
 ## 相关工作
