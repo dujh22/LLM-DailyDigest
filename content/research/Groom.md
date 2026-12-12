@@ -51,6 +51,7 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **终局成功不等于有效**：成功率会掩盖中间失效、冗余动作和偶然恢复；应联合评估终态、步骤合法性与轨迹质量，并检验过程分数相对结果、成本和行为统计的增量信息。
+   - [编码流程遵循的语义变异审计](../../updates/2026-12-12/#item-78) · 2026-12-12
    - [When Do Agents Go Wrong：执行轨迹故障诊断](../../updates/2026-12-08/#when-do-agents-go-wrong) · 2026-12-08
    - [TradeCraft：对比轨迹生成交易评测准则](../../updates/2026-12-08/#tradecraft) · 2026-12-08
    - [QBX：全程留痕的因子挖掘评测](../../updates/2026-12-08/#qbx) · 2026-12-08
@@ -210,7 +211,7 @@ toc = true
     - [Transport-Safe Evaluation：轨迹感知的随时有效审计](../../updates/2026-11-25/#transport-safe-evaluation) · 2026-11-25
     - [Verification Transport：抽象边界验证迁移](../../updates/2026-11-16/#verification-transport) · 2026-11-16
     - [EnvOS：动态环境下计算机使用智能体的审计与证据评估](../../updates/2026-10-30/#envos) · 2026-10-30
-<!-- experience-seen: 2026-12-04/harnessminusminus 2026-12-04/previsworld-3d 2026-12-05/agos 2026-12-05/harnesstax 2026-12-05/item-40 2026-12-05/screenspot-efficiency-gui 2026-12-05/syllo-eval 2026-12-05/trace-comparison 2026-12-05/tracewitness 2026-12-08/agentdecept 2026-12-08/commit-then-explore 2026-12-08/curve 2026-12-08/hsa 2026-12-08/qbx 2026-12-08/short-branching 2026-12-08/tradecraft 2026-12-08/when-do-agents-go-wrong 2026-12-09/claude-skills-token 2026-12-09/harness-audit 2026-12-09/harnesstax 2026-12-09/item-63 2026-12-09/minimax-code 2026-12-09/puq-code 2026-12-09/retry-repeat-or-quit 2026-12-09/trace-aligned-diagnostics 2026-12-09/tracemetis 2026-12-10/minimax-code 2026-12-11/item-18 -->
+<!-- experience-seen: 2026-12-05/agos 2026-12-05/harnesstax 2026-12-05/item-40 2026-12-05/screenspot-efficiency-gui 2026-12-05/syllo-eval 2026-12-05/trace-comparison 2026-12-05/tracewitness 2026-12-08/agentdecept 2026-12-08/commit-then-explore 2026-12-08/curve 2026-12-08/hsa 2026-12-08/qbx 2026-12-08/short-branching 2026-12-08/tradecraft 2026-12-08/when-do-agents-go-wrong 2026-12-09/claude-skills-token 2026-12-09/harness-audit 2026-12-09/harnesstax 2026-12-09/item-63 2026-12-09/minimax-code 2026-12-09/puq-code 2026-12-09/retry-repeat-or-quit 2026-12-09/trace-aligned-diagnostics 2026-12-09/tracemetis 2026-12-10/minimax-code 2026-12-11/item-18 2026-12-12/item-78 -->
 <!-- research-experience:end -->
 
 ## 相关工作

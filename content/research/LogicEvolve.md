@@ -99,7 +99,8 @@ toc = true
    - [AGPV：智能体引导过程验证](../../updates/2026-11-17/#agpv) · 2026-11-17
    - [实时捕获并纠正 LLM 推理错误](../../updates/2026-11-12/#llm-2) · 2026-11-12
    - [BiVerify：双向验证闭环驱动数学自我纠错](../../updates/2026-11-12/#biverify) · 2026-11-12
-7. **形式证明信任链**：机器编译只保证给定命题可推导；前沿证明还须审计题面对应、依赖与外部证书，并由独立内核和专家复现。
+7. **形式证明信任链**：机器编译只保证给定命题可推导；前沿或超人证明还须审计题面、依赖与证书，并用独立内核、专家复现和跨任务漏洞传播测试查验系统性失效。
+   - [D² Test：跨任务传播式漏洞审计](../../updates/2026-12-12/#d-test) · 2026-12-12
    - [Riemann Proof Atlas：分布式形式证明审计](../../updates/2026-12-08/#riemann-proof-atlas) · 2026-12-08
    - [光滑四维庞加莱猜想：AI辅助形式化反证](../../updates/2026-12-08/#item-22) · 2026-12-08
    - [formal-papers：论文形式化批量核验](../../updates/2026-12-08/#formal-papers) · 2026-12-08
@@ -165,7 +166,7 @@ toc = true
     - [LEAP：Lean可验证机器人控制](../../updates/2026-12-01/#leap-lean) · 2026-12-01
 15. **符号化逻辑评测**：开放式推理回答不宜仅按文本相似度评分；先规范化为一阶逻辑图，再比较结构与蕴含，才能识别逻辑不等价和结构性错误。
     - [FOLBench：一阶逻辑图语义评测](../../updates/2026-12-01/#folbench) · 2026-12-01
-<!-- experience-seen: 2026-12-03/duet-prm 2026-12-03/e2sg 2026-12-03/item-89 2026-12-03/llm-grcr 2026-12-03/numina-hard-guess 2026-12-03/sedo 2026-12-04/cogentic-aletheia2-lean 2026-12-04/isp 2026-12-05/cair 2026-12-05/cumath 2026-12-05/hy4 2026-12-05/item-123 2026-12-05/lean 2026-12-05/semcdcl 2026-12-05/sparsecheck 2026-12-05/tracepiler 2026-12-08/4b-lean-prover-ei-grpo 2026-12-08/cogentic 2026-12-08/formal-papers 2026-12-08/hedge 2026-12-08/item-22 2026-12-08/item-64 2026-12-08/prompt-prove-patch 2026-12-08/riemann-proof-atlas 2026-12-08/splice 2026-12-08/stencil 2026-12-08/tandem-training 2026-12-08/verst 2026-12-08/vista 2026-12-09/ager 2026-12-09/item-116 2026-12-10/revolta 2026-12-10/the-factorization-was-the-circuit-crt -->
+<!-- experience-seen: 2026-12-05/cair 2026-12-05/cumath 2026-12-05/hy4 2026-12-05/item-123 2026-12-05/lean 2026-12-05/semcdcl 2026-12-05/sparsecheck 2026-12-05/tracepiler 2026-12-08/4b-lean-prover-ei-grpo 2026-12-08/cogentic 2026-12-08/formal-papers 2026-12-08/hedge 2026-12-08/item-22 2026-12-08/item-64 2026-12-08/prompt-prove-patch 2026-12-08/riemann-proof-atlas 2026-12-08/splice 2026-12-08/stencil 2026-12-08/tandem-training 2026-12-08/verst 2026-12-08/vista 2026-12-09/ager 2026-12-09/item-116 2026-12-10/revolta 2026-12-10/the-factorization-was-the-circuit-crt 2026-12-12/d-test -->
 <!-- research-experience:end -->
 
 ## 相关工作

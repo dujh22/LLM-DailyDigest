@@ -97,7 +97,8 @@ AI 辅助的人类进化（AI-augmented human evolution）关注"人这一侧"�
     - [Claude Code：随机试验评估科研提效](../../updates/2026-12-08/#claude-code) · 2026-12-08
     - [Praxist-RA：人类引导递归改进](../../updates/2026-12-01/#praxist-ra) · 2026-12-01
     - [研究加速报告：量化智能体研发效能](../../updates/2026-11-19/#item-15) · 2026-11-19
-14. **机器证明分层验真**：超长AI证明应先审计命题语义与关键证书，再用独立内核交叉复现；形式正确不能替代编码和可解释性审查。
+14. **机器证明分层验真**：长期机器证明应将陈述与证明按接口—实现解耦并版本化依赖；验真时先审计命题语义与关键证书，再用独立内核交叉复现。
+    - [SEEK-MATH：版本化数学研究编排](../../updates/2026-12-12/#seek-math) · 2026-12-12
     - [Riemann Proof Atlas：分布式形式证明审计](../../updates/2026-12-08/#riemann-proof-atlas) · 2026-12-08
     - [黎曼猜想：形式化证明独立验证](../../updates/2026-11-29/#item-3) · 2026-11-29
     - [Navier–Stokes爆破证明：Claude协作与Lean核验](../../updates/2026-11-23/#navier-stokes-claude-lean) · 2026-11-23
@@ -105,7 +106,7 @@ AI 辅助的人类进化（AI-augmented human evolution）关注"人这一侧"�
 15. **双目标任务分配**：人机分工要同时优化绩效与体验；声明的任务偏好须相对强默认用行为校验，言行冲突时先澄清，再按风险与决策主体调权。
     - [偏好询问：声明偏好难预测实际评分](../../updates/2026-12-05/#item-100) · 2026-12-05
     - [人机任务分配：绩效与体验协同权衡](../../updates/2026-11-25/#item-83) · 2026-11-25
-<!-- experience-seen: 2026-12-02/boundary-regret 2026-12-02/vibe-check-ai 2026-12-03/evalopt 2026-12-03/item-95 2026-12-03/review-by-exception 2026-12-05/beyond-the-implant 2026-12-05/item-100 2026-12-05/item-22 2026-12-05/not-worth-the-effort-ai 2026-12-08/claude-code 2026-12-08/human-influence-ai 2026-12-08/item-30 2026-12-08/riemann-proof-atlas 2026-12-09/item-96 -->
+<!-- experience-seen: 2026-12-05/beyond-the-implant 2026-12-05/item-100 2026-12-05/item-22 2026-12-05/not-worth-the-effort-ai 2026-12-08/claude-code 2026-12-08/human-influence-ai 2026-12-08/item-30 2026-12-08/riemann-proof-atlas 2026-12-09/item-96 2026-12-12/seek-math -->
 <!-- research-experience:end -->
 
 ## 相关工作

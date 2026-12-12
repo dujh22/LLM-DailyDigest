@@ -78,7 +78,8 @@ toc = true
    - [ServerBench：编码智能体设计专用 LLM 服务系统的评测基准](../../updates/2026-11-06/#serverbench-llm) · 2026-11-06
    - [LARK：用 Lean 形式化验证 LLM 生成的 GPU Kernel](../../updates/2026-11-06/#lark-lean-llm-gpu-kernel) · 2026-11-06
    - [CompressionBench：编码智能体自主压缩 LLM 评测](../../updates/2026-11-06/#compressionbench-llm) · 2026-11-06
-3. **跨栈联合优化**：先建模引擎层级依赖和硬件能力，再联动模型、算法、内核、存储、通信与调度；单层最优常非端到端最优。
+3. **跨栈联合优化**：先建模层级依赖和硬件能力，以稳定原语和编译接口解耦算法创新与引擎演进，再联动各层优化；单层最优常非端到端最优。
+   - [KVCC：KV缓存优化编译](../../updates/2026-12-12/#kvcc-kv) · 2026-12-12
    - [SDA：通道分组衰减门控](../../updates/2026-12-09/#sda) · 2026-12-09
    - [QScientist：智能体搜索部署量化方案](../../updates/2026-12-09/#qscientist) · 2026-12-09
    - [MFlashKV：SSD分层KV缓存](../../updates/2026-12-08/#mflashkv-ssd-kv) · 2026-12-08
@@ -146,7 +147,8 @@ toc = true
    - [Infrathon：真实世界长程 AI 基础设施优化智能体基准](../../updates/2026-11-12/#infrathon-ai) · 2026-11-12
    - [ServerBench：编码智能体设计专用 LLM 服务系统的评测基准](../../updates/2026-11-06/#serverbench-llm) · 2026-11-06
    - [RSIGym：面向递归自我改进的真实训练环境](../../updates/2026-11-05/#rsigym) · 2026-11-05
-8. **端到端SLO调度**：智能体服务应按端到端SLO联合决定准入、放置、路由、缓存与在线训练；缓存调度看未来可压缩状态并守住前缀复用，训练仅在剩余流量期可回本时运行。
+8. **端到端SLO调度**：智能体服务应按端到端SLO联合决定准入、放置、路由、缓存与在线训练；多实例缓存须按全局预算共享KV块，优先保留可跨实例复用的连续前缀。
+   - [CoRE与APP：全局缓存驻留与自适应淘汰](../../updates/2026-12-12/#core-app) · 2026-12-12
    - [CARTA：压缩感知式联合调度](../../updates/2026-12-10/#carta) · 2026-12-10
    - [负载感知式投机训练调度](../../updates/2026-12-03/#item-86) · 2026-12-03
    - [CAR-KV：条件式视觉KV增量传输](../../updates/2026-12-03/#car-kv-kv) · 2026-12-03
@@ -168,7 +170,8 @@ toc = true
     - [AutoQS：大语言模型自动设计量化策略](../../updates/2026-11-12/#autoqs) · 2026-11-12
     - [SEED：浅层编码生成深层记忆](../../updates/2026-11-05/#seed) · 2026-11-05
     - [无需重训练的大规模混合 LLM 长上下文解码加速](../../updates/2026-11-05/#llm) · 2026-11-05
-11. **低比特软硬协同**：低比特注意力需联合设计误差判别、位操作与GPU流水线；只精炼可能改变检索胜者的窄边际项，比全面提高精度更易兑现吞吐。
+11. **低比特软硬协同**：低比特注意力需联合设计量化格式、误差判别与GPU流水线；优先消除反量化和重排，再精炼可能改变检索胜者的窄边际项，比只降位宽更易兑现吞吐。
+    - [BiTonic：FP8直算NVFP4缓存](../../updates/2026-12-12/#bitonic-fp8-nvfp4) · 2026-12-12
     - [SealKV：密封分块低比特缓存压缩](../../updates/2026-12-03/#sealkv) · 2026-12-03
     - [ZenMargin：边际精炼双肢FP4注意力](../../updates/2026-12-01/#zenmargin-fp4) · 2026-12-01
     - [Hopper 4-bit KV解码：访存计算重叠](../../updates/2026-11-25/#hopper-4-bit-kv) · 2026-11-25
@@ -196,7 +199,7 @@ toc = true
     - [OpenShell：可定制权限的智能体安全运行时](../../updates/2026-12-02/#openshell) · 2026-12-02
     - [Codex 沙箱：跨平台权限隔离](../../updates/2026-11-19/#codex) · 2026-11-19
     - [CubeSandbox：状态化微虚拟机沙箱](../../updates/2026-11-18/#cubesandbox) · 2026-11-18
-<!-- experience-seen: 2026-12-04/seed-scaling 2026-12-05/agent-memory-scaling-laws 2026-12-05/ascendinfrabench 2026-12-05/autocache 2026-12-05/kacobench 2026-12-05/rsinfer 2026-12-08/anydev-auto 2026-12-08/armil 2026-12-08/ascendllm 2026-12-08/cuda 2026-12-08/ewokos-kuda-gpu 2026-12-08/item-57 2026-12-08/mflashkv-ssd-kv 2026-12-08/nacra 2026-12-08/oak-forge 2026-12-08/sks 2026-12-08/spirit 2026-12-08/statetier 2026-12-09/qscientist 2026-12-09/rider 2026-12-09/sda 2026-12-10/carta 2026-12-10/revolta 2026-12-10/shadowsched 2026-12-11/acemd-engine 2026-12-11/auto-kforge -->
+<!-- experience-seen: 2026-12-05/agent-memory-scaling-laws 2026-12-05/ascendinfrabench 2026-12-05/autocache 2026-12-05/kacobench 2026-12-05/rsinfer 2026-12-08/anydev-auto 2026-12-08/armil 2026-12-08/ascendllm 2026-12-08/cuda 2026-12-08/ewokos-kuda-gpu 2026-12-08/item-57 2026-12-08/mflashkv-ssd-kv 2026-12-08/nacra 2026-12-08/oak-forge 2026-12-08/sks 2026-12-08/spirit 2026-12-08/statetier 2026-12-09/qscientist 2026-12-09/rider 2026-12-09/sda 2026-12-10/carta 2026-12-10/revolta 2026-12-10/shadowsched 2026-12-11/acemd-engine 2026-12-11/auto-kforge 2026-12-12/bitonic-fp8-nvfp4 2026-12-12/core-app 2026-12-12/kvcc-kv -->
 <!-- research-experience:end -->
 
 ## 相关工作

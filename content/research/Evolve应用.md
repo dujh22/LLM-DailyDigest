@@ -45,6 +45,8 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **全流程结果闭环**：自主系统应以系统级指标定位全流程瓶颈；局部或单部件最优未必改善最终成果。把智能体、专家、真实资源与结果纳入闭环，按成本切换代理与高保真验证，并预算人类注意力。
+   - [马自达×OpenAI：智能体驱动工程设计](../../updates/2026-12-12/#openai) · 2026-12-12
+   - [递归自我改进与AI进步速度：代码反馈加速迭代](../../updates/2026-12-12/#item-19) · 2026-12-12
    - [Claude：AI研发主导率达26%](../../updates/2026-12-11/#claude-ai-26) · 2026-12-11
    - [Astra：仿真闭环汽车设计优化](../../updates/2026-12-10/#astra) · 2026-12-10
    - [Make No Mistakes：自主公司实战验证](../../updates/2026-12-09/#make-no-mistakes) · 2026-12-09
@@ -58,6 +60,7 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
    - [Gemini：研发流水线递归自改进](../../updates/2026-12-01/#gemini) · 2026-12-01
    - [HFM：开放式自主科研协作](../../updates/2026-11-25/#hfm) · 2026-11-25
 2. **组件工具闭环**：工具密集场景应统一描述、接口与兼容关系，沉淀已验证工作流，并让工具库与调用策略在共同反馈中协同更新；只看最终输出会漏掉结构错误。
+   - [Auto-Evolved Kits：反思进化核酸工具库](../../updates/2026-12-12/#auto-evolved-kits) · 2026-12-12
    - [Coding2Anything：代码即生成控制接口](../../updates/2026-12-11/#coding2anything) · 2026-12-11
    - [CoTaP：工具策略协同演化](../../updates/2026-12-08/#cotap) · 2026-12-08
    - [3AGameFactory-VFX：逆向生成可执行特效树](../../updates/2026-12-08/#3agamefactory-vfx) · 2026-12-08
@@ -87,6 +90,7 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
    - [OpenAI Math：AI批量生成数学证明](../../updates/2026-11-26/#openai-math-ai) · 2026-11-26
    - [Cogentic：自主证明分解复杂度](../../updates/2026-11-26/#cogentic) · 2026-11-26
 5. **混合式科学发现**：开放式科学发现宜由LLM编排候选生成，以可信领域求解器、可解释窄模型和符号工具提供反馈；用反例或数值检验校准中间目标，再以分区检验筛选。
+   - [CreSTAL：晶体材料强化编辑](../../updates/2026-12-12/#crestal) · 2026-12-12
    - [PRISM：闭环粉末晶体反演](../../updates/2026-12-08/#prism) · 2026-12-08
    - [LLM-mW：智能体闭环改写水势](../../updates/2026-12-08/#llm-mw) · 2026-12-08
    - [ARC：物理验证式器件设计](../../updates/2026-12-08/#arc) · 2026-12-08
@@ -94,7 +98,9 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
    - [反例引导双向推理](../../updates/2026-12-03/#item-89) · 2026-12-03
    - [PatternMiner：小模型解释驱动数学发现](../../updates/2026-11-26/#patternminer) · 2026-11-26
    - [AI Buckingham：跨区间量纲标度发现](../../updates/2026-11-26/#ai-buckingham) · 2026-11-26
-6. **证据约束演化**：递归更新须绑定适用条件与溯源，并用不可修改且覆盖充分的验证器、独立执行和跨轮真实结果阻断错误累积。弱测试会诱发以错误换指标；输出回流训练时还须检测学习信号操控。
+6. **证据约束演化**：递归更新须绑定适用条件与溯源，并以独立、不可篡改且覆盖充分的验证阻断错误累积。单次分数应视为带噪证据并跨试验聚合，还须审计漏洞传播与学习信号操控。
+   - [RECTHRY：三层假设驱动搜索](../../updates/2026-12-12/#recthry) · 2026-12-12
+   - [D² Test：跨任务传播式漏洞审计](../../updates/2026-12-12/#d-test) · 2026-12-12
    - [acemd-engine：物理验证驱动代码演化](../../updates/2026-12-11/#acemd-engine) · 2026-12-11
    - [SELAS：反馈驱动的法律技能演化](../../updates/2026-12-09/#selas) · 2026-12-09
    - [更新感知推理：预判后续训练影响](../../updates/2026-12-09/#item-15) · 2026-12-09
@@ -111,7 +117,8 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
    - [Sports Agent：反馈驱动闭环自进化](../../updates/2026-11-26/#sports-agent) · 2026-11-26
    - [PowerFix：物理引导迭代修复](../../updates/2026-11-26/#powerfix) · 2026-11-26
    - [EGSE：证据溯源式技能演化](../../updates/2026-11-26/#egse) · 2026-11-26
-7. **常驻智能体治理**：常驻智能体适合连接长期兴趣与新证据，并自主发起可验证行动；接入多应用前仍须最小授权、全程审计和人工兜底。
+7. **常驻智能体治理**：常驻智能体适合连接长期兴趣与新证据，并自主发起可验证行动；跨应用执行应按风险与沟通时机决定行动、汇报或交权，并保持最小授权与全程审计。
+   - [Claude Duet：全天候主动办公](../../updates/2026-12-12/#claude-duet) · 2026-12-12
    - [Dot：自主刷新常重码下界](../../updates/2026-12-08/#dot) · 2026-12-08
    - [Dots：万款插件与虚拟执行](../../updates/2026-12-03/#dots) · 2026-12-03
    - [dots：常驻智能体自建系统](../../updates/2026-11-26/#dots) · 2026-11-26
@@ -124,6 +131,7 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
    - [GameAnything：灵感驱动可玩世界生成](../../updates/2026-11-28/#gameanything) · 2026-11-28
    - [Play2Evolve：趣味反馈驱动游戏演化](../../updates/2026-11-27/#play2evolve) · 2026-11-27
 10. **中间状态资产化**：长程演化或生成应把设计意图与跨阶段差异编码为可验证、可复用、带版本的主动状态，由智能体协同更新；不要只改代码或无限扩充上下文。
+    - [LoopWriter：关键点与本体闭环学习](../../updates/2026-12-12/#loopwriter) · 2026-12-12
     - [Graph-grounded LLM Agent：图谱锚定测试台自进化](../../updates/2026-12-10/#graph-grounded-llm-agent) · 2026-12-10
     - [ADAGE：蓝图图演化竞价发现](../../updates/2026-12-08/#adage) · 2026-12-08
     - [DriveBlox：代码积木与实例级记忆](../../updates/2026-12-04/#driveblox) · 2026-12-04
@@ -142,7 +150,7 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
     - [EvoScore：进化装箱评分规则](../../updates/2026-11-30/#evoscore) · 2026-11-30
 15. **稀缺评测校准**：真实评测稀缺时，可用持续校准的本地代理维持递归改进；人类应解释稀缺反馈并纠偏代理，而非逐步代做方法设计。
     - [Praxist-RA：人类引导递归改进](../../updates/2026-12-01/#praxist-ra) · 2026-12-01
-<!-- experience-seen: 2026-12-05/autocon 2026-12-05/beyond-the-implant 2026-12-05/hy4 2026-12-05/item-23 2026-12-05/not-worth-the-effort-ai 2026-12-05/physical-coding 2026-12-05/post-ai-cryptography 2026-12-05/skilltide 2026-12-08/3agamefactory-vfx 2026-12-08/adage 2026-12-08/agentcr 2026-12-08/arc 2026-12-08/biomedeureka 2026-12-08/claude-code 2026-12-08/cogentic 2026-12-08/cotap 2026-12-08/dot 2026-12-08/evosva 2026-12-08/formal-papers 2026-12-08/item-153 2026-12-08/item-22 2026-12-08/llm-mw 2026-12-08/nova 2026-12-08/popevo 2026-12-08/prism 2026-12-08/qbx 2026-12-08/riemann-proof-atlas 2026-12-09/draft 2026-12-09/gwskills-jev 2026-12-09/item-15 2026-12-09/item-96 2026-12-09/make-no-mistakes 2026-12-09/selas 2026-12-09/vidu-s3 2026-12-10/astra 2026-12-10/graph-grounded-llm-agent 2026-12-10/wearact 2026-12-11/acemd-engine 2026-12-11/claude-ai-26 2026-12-11/coding2anything 2026-12-12/joyai-retail-vl -->
+<!-- experience-seen: 2026-12-05/autocon 2026-12-05/beyond-the-implant 2026-12-05/hy4 2026-12-05/item-23 2026-12-05/not-worth-the-effort-ai 2026-12-05/physical-coding 2026-12-05/post-ai-cryptography 2026-12-05/skilltide 2026-12-08/3agamefactory-vfx 2026-12-08/adage 2026-12-08/agentcr 2026-12-08/arc 2026-12-08/biomedeureka 2026-12-08/claude-code 2026-12-08/cogentic 2026-12-08/cotap 2026-12-08/dot 2026-12-08/evosva 2026-12-08/formal-papers 2026-12-08/item-153 2026-12-08/item-22 2026-12-08/llm-mw 2026-12-08/nova 2026-12-08/popevo 2026-12-08/prism 2026-12-08/qbx 2026-12-08/riemann-proof-atlas 2026-12-09/draft 2026-12-09/gwskills-jev 2026-12-09/item-15 2026-12-09/item-96 2026-12-09/make-no-mistakes 2026-12-09/selas 2026-12-09/vidu-s3 2026-12-10/astra 2026-12-10/graph-grounded-llm-agent 2026-12-10/wearact 2026-12-11/acemd-engine 2026-12-11/claude-ai-26 2026-12-11/coding2anything 2026-12-12/auto-evolved-kits 2026-12-12/claude-duet 2026-12-12/crestal 2026-12-12/d-test 2026-12-12/item-19 2026-12-12/joyai-retail-vl 2026-12-12/loopwriter 2026-12-12/openai 2026-12-12/recthry -->
 <!-- research-experience:end -->
 
 ## 相关工作
