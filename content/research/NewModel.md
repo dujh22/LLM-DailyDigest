@@ -117,6 +117,7 @@ toc = true
    - [扩散智能发布350亿参数Agent模型Clover-35B-A3B](../../updates/2026-10-30/#350-agent-clover-35b-a3b) · 2026-10-30
    - [蚂蚁百灵开源面向 Personal Agent 的 Ling-3.1-flash-1019](../../updates/2026-10-29/#personal-agent-ling-3-1-flash-1019) · 2026-10-29
 3. **动态分配推理计算**：低延迟模型应按输入、词元、步骤或任务阶段分配计算；交互型长任务可拆成实时前台与异步后台，前台只输出安全过渡内容，最终承诺须等证据确认。分布偏移下用成员可靠性差异门控。
+   - [GPT-6.3 Astra：原生音视频与持续执行](../../updates/2026-12-12/#gpt-6-3-astra) · 2026-12-12
    - [Sophon-Realtime v2：主播—制片人边想边说](../../updates/2026-12-10/#sophon-realtime-v2) · 2026-12-10
    - [Sage-Interaction：异步前后台任务委派](../../updates/2026-12-03/#sage-interaction) · 2026-12-03
    - [LeanWAM：稀疏深度路由想象](../../updates/2026-12-03/#leanwam) · 2026-12-03
@@ -141,6 +142,7 @@ toc = true
    - [扩散智能发布350亿参数Agent模型Clover-35B-A3B](../../updates/2026-10-30/#350-agent-clover-35b-a3b) · 2026-10-30
    - [GUI-JEPA：基于候选条件潜变量的移动端 GUI 智能体快速动作策略](../../updates/2026-10-29/#gui-jepa-gui) · 2026-10-29
 4. **训练配方分步验证**：规模训练应联动容量、数据难度、学习率与通信，并用早期检查点预测轨迹；含离散或量化算子时，反向估计须保留前向算子的结构。
+   - [JoyAI-Retail-VL：电商原生多模态基础模型](../../updates/2026-12-12/#joyai-retail-vl) · 2026-12-12
    - [RFS：结构感知量化梯度估计](../../updates/2026-12-10/#rfs) · 2026-12-10
    - [ReLPO：共享势能信用分配](../../updates/2026-12-09/#relpo) · 2026-12-09
    - [Proact-VL2：开放式主动交互强化学习](../../updates/2026-12-05/#proact-vl2) · 2026-12-05
@@ -160,6 +162,8 @@ toc = true
    - [单一算法统一训练基础模型](../../updates/2026-11-01/#item-13) · 2026-11-01
    - [Mid-Training 综述：大模型中期训练的统一框架](../../updates/2026-10-30/#mid-training) · 2026-10-30
 5. **显式状态维持一致性**：长程交互与迭代生成应把身份、规则、关系、事件后果沉淀为可更新、可追溯或可执行的显式状态；持久写入与条件读取应分离约束。
+   - [PyRUA-Coder 1.0：残差上下文代码控制](../../updates/2026-12-12/#pyrua-coder-1-0) · 2026-12-12
+   - [Object Anchor：实例锚定视频渲染](../../updates/2026-12-12/#object-anchor) · 2026-12-12
    - [EdenLive：任意参考实时生成渲染](../../updates/2026-12-10/#edenlive) · 2026-12-10
    - [Code-Any-Shape：单图前馈三维程序生成](../../updates/2026-12-10/#code-any-shape) · 2026-12-10
    - [Vidu S3：实时交互式视频生成](../../updates/2026-12-09/#vidu-s3) · 2026-12-09
@@ -186,7 +190,8 @@ toc = true
    - [OSWAM：单步动作生成的世界动作模型](../../updates/2026-11-03/#oswam) · 2026-11-03
    - [HiFOR：动作引导世界锚定与分层前瞻的视觉-语言-动作模型](../../updates/2026-11-03/#hifor) · 2026-11-03
    - [PDRVLA：融合物理动力学表征的视觉-语言-动作模型](../../updates/2026-10-29/#pdrvla) · 2026-10-29
-7. **具身训练需要闭环**：具身泛化应串联多世界、跨具身或虚实训练、真机评测与部署反馈；数据扩展优先质量、多样性、跨任务复用及分层动态指令覆盖，而非只堆时长。
+7. **具身训练需要闭环**：具身泛化应串联多世界、跨具身或虚实训练、真机评测与部署反馈；数据扩展可从无标注视频提取解耦潜在动作，并优先质量、多样性与跨任务复用。
+   - [MiDiVLA：多尺度解耦潜在动作](../../updates/2026-12-12/#midivla) · 2026-12-12
    - [Kairos 3.2：可操控世界动作预训练](../../updates/2026-12-11/#kairos-3-2) · 2026-12-11
    - [Spirit v1.8：数据增效改写具身缩放](../../updates/2026-12-08/#spirit-v1-8) · 2026-12-08
    - [Motubrain 2.0：世界动作模型与可编辑框架](../../updates/2026-12-04/#motubrain-2-0) · 2026-12-04
@@ -205,6 +210,7 @@ toc = true
    - [SpecSlot：像素空间生成式 Transformer 的角色耦合分词](../../updates/2026-10-31/#specslot-transformer) · 2026-10-31
    - [离散视觉词元可实现语义无损的视觉表示](../../updates/2026-10-29/#item-28) · 2026-10-29
 9. **潜态重在读写接口**：潜空间含有任务信息不等于下游会有效使用；应强化结构化读取，也可将轨迹与检索结果写入可编程潜上下文，以降低词元开销。
+   - [StruC：轮廓潜流式SVG生成](../../updates/2026-12-12/#struc-svg) · 2026-12-12
    - [Activation Contexts：可编程潜上下文](../../updates/2026-12-11/#activation-contexts) · 2026-12-11
    - [MetroMesh：几何锚定体素补全](../../updates/2026-12-10/#metromesh) · 2026-12-10
    - [UniGaussianGPT：语义感知的高斯场景续写](../../updates/2026-12-09/#unigaussiangpt) · 2026-12-09
@@ -214,7 +220,8 @@ toc = true
    - [V-JEPA-LM：反事实监督读取视频动态](../../updates/2026-11-17/#v-jepa-lm) · 2026-11-17
    - [JEPA 证明并改进柏拉图式表征假说](../../updates/2026-10-31/#jepa) · 2026-10-31
    - [GUI-JEPA：基于候选条件潜变量的移动端 GUI 智能体快速动作策略](../../updates/2026-10-29/#gui-jepa-gui) · 2026-10-29
-10. **多模态统一共享接口**：统一多模态模型可共享骨干、潜空间、嵌入或对象接口，并统一检索、决策与生成；仍须协调任务间深宽与容量，避免结构性竞争。
+10. **多模态统一共享接口**：统一多模态模型可共享骨干、潜空间、嵌入、对象或可执行代码接口；代码适合承载跨模态语义、结构与控制，但仍须避免任务间容量竞争。
+    - [Qwen-SVG：纯代码统一多模态生成](../../updates/2026-12-12/#qwen-svg) · 2026-12-12
     - [WeMM-Embedding-Omni：全模态统一嵌入](../../updates/2026-12-11/#wemm-embedding-omni) · 2026-12-11
     - [SAMTok-v2：灵活提示对象分词器](../../updates/2026-12-11/#samtok-v2) · 2026-12-11
     - [Fuxi：冲突感知三级协调](../../updates/2026-12-10/#fuxi) · 2026-12-10
@@ -338,7 +345,7 @@ toc = true
     - [商汤开源循环架构模型 SenseNova Loop-9B-Preview](../../updates/2026-11-03/#sensenova-loop-9b-preview) · 2026-11-03
     - [LARC：统一多模态模型的连续空间潜在推理](../../updates/2026-11-03/#larc) · 2026-11-03
     - [Mistral发布万亿参数开放权重模型Large 4](../../updates/2026-10-31/#mistral-large-4) · 2026-10-31
-<!-- experience-seen: 2026-12-04/beers-vlm 2026-12-04/diffusionpond 2026-12-04/driveblox 2026-12-04/fwdit-dit 2026-12-04/lightnav-0-5 2026-12-04/minimax-m4 2026-12-04/motubrain-2-0 2026-12-04/seed-scaling 2026-12-04/wegen2 2026-12-05/anyflow-2-0 2026-12-05/ark 2026-12-05/flung 2026-12-05/hy4 2026-12-05/hybrid-recast 2026-12-05/manina-4b-hd-1-0 2026-12-05/minimax-m4 2026-12-05/pickpack 2026-12-05/proact-vl2 2026-12-05/recurloop-transformer 2026-12-05/swm2 2026-12-08/blip-3d 2026-12-08/easyswitch 2026-12-08/edgerock-4b 2026-12-08/latent-depth-recursion 2026-12-08/minimax-m4 2026-12-08/msa2 2026-12-08/pok-world 2026-12-08/spirit-v1-8 2026-12-08/vlx-decide 2026-12-08/zoooo-wm 2026-12-09/causilo-1-5 2026-12-09/lt-flt-kv 2026-12-09/manyup 2026-12-09/nullspan 2026-12-09/relpo 2026-12-09/rv-wsp 2026-12-09/scale 2026-12-09/sda 2026-12-09/unified-continuous-diffusion 2026-12-09/unigaussiangpt 2026-12-09/vidu-s3 2026-12-10/code-any-shape 2026-12-10/edenlive 2026-12-10/fuxi 2026-12-10/metromesh 2026-12-10/rfs 2026-12-10/sophon-realtime-v2 2026-12-10/vectaix-c1 2026-12-11/activation-contexts 2026-12-11/causalvit 2026-12-11/crossbow 2026-12-11/kairos-3-2 2026-12-11/mimimo 2026-12-11/samtok-v2 2026-12-11/wemm-embedding-omni -->
+<!-- experience-seen: 2026-12-05/anyflow-2-0 2026-12-05/ark 2026-12-05/flung 2026-12-05/hy4 2026-12-05/hybrid-recast 2026-12-05/manina-4b-hd-1-0 2026-12-05/minimax-m4 2026-12-05/pickpack 2026-12-05/proact-vl2 2026-12-05/recurloop-transformer 2026-12-05/swm2 2026-12-08/blip-3d 2026-12-08/easyswitch 2026-12-08/edgerock-4b 2026-12-08/latent-depth-recursion 2026-12-08/minimax-m4 2026-12-08/msa2 2026-12-08/pok-world 2026-12-08/spirit-v1-8 2026-12-08/vlx-decide 2026-12-08/zoooo-wm 2026-12-09/causilo-1-5 2026-12-09/lt-flt-kv 2026-12-09/manyup 2026-12-09/nullspan 2026-12-09/relpo 2026-12-09/rv-wsp 2026-12-09/scale 2026-12-09/sda 2026-12-09/unified-continuous-diffusion 2026-12-09/unigaussiangpt 2026-12-09/vidu-s3 2026-12-10/code-any-shape 2026-12-10/edenlive 2026-12-10/fuxi 2026-12-10/metromesh 2026-12-10/rfs 2026-12-10/sophon-realtime-v2 2026-12-10/vectaix-c1 2026-12-11/activation-contexts 2026-12-11/causalvit 2026-12-11/crossbow 2026-12-11/kairos-3-2 2026-12-11/mimimo 2026-12-11/samtok-v2 2026-12-11/wemm-embedding-omni 2026-12-12/gpt-6-3-astra 2026-12-12/joyai-retail-vl 2026-12-12/midivla 2026-12-12/object-anchor 2026-12-12/pyrua-coder-1-0 2026-12-12/qwen-svg 2026-12-12/struc-svg -->
 <!-- research-experience:end -->
 
 ## 相关工作
