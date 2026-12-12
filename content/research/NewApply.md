@@ -67,7 +67,8 @@ toc = true
    - [3AGameFactory-Motion：参数程序驱动动作生成](../../updates/2026-11-25/#3agamefactory-motion) · 2026-11-25
    - [AutoPILOT：实时游戏控制脚手架](../../updates/2026-11-24/#autopilot) · 2026-11-24
    - [TaskFrame：连接任务级规划与帧级控制的游戏智能体框架](../../updates/2026-10-30/#taskframe) · 2026-10-30
-3. **分级模型路由**：固定、高频任务优先用小型专用模型；任务频繁变化时用自然语言条件化统一接口，并按校准置信度将长尾升级旗舰模型。窄域微调需混入通用语料防坍缩。
+3. **分级模型路由**：固定高频任务优先用小型专用模型；变化任务用条件化统一接口，并按校准置信度升级长尾。上线后监测分数漂移，以少量新域标注重训校准层；窄域微调混入通用语料防坍缩。
+   - [Typed Decision Models：概率级联式钓鱼检测](../../updates/2026-12-12/#typed-decision-models) · 2026-12-12
    - [多模态决策模型：统一接口工业分类](../../updates/2026-12-08/#item-111) · 2026-12-08
    - [DecideSQL：决策模型驱动概率语义查询](../../updates/2026-12-03/#decidesql-2) · 2026-12-03
    - [WeMM-Ecom：电商多模态混合思考](../../updates/2026-11-25/#wemm-ecom) · 2026-11-25
@@ -175,6 +176,7 @@ toc = true
     - [uni-robot-agent：面向开源机器人智能体的统一 Harness](../../updates/2026-11-04/#uni-robot-agent-harness) · 2026-11-04
     - [优必选发布Thinker-Sim具身智能仿真平台](../../updates/2026-11-03/#thinker-sim) · 2026-11-03
 14. **常驻事务托管**：常驻智能体需打通私有上下文与跨应用连接，并以独立身份、最小权限和高风险动作审批限定自治；长程事务由事件按需唤醒，以完成率和接管率评估。
+    - [Claude Duet：全天候主动办公](../../updates/2026-12-12/#claude-duet) · 2026-12-12
     - [Minis：零代码企业数字同事](../../updates/2026-12-11/#minis) · 2026-12-11
     - [Claude Duet：云端常驻办公智能体](../../updates/2026-12-11/#claude-duet) · 2026-12-11
     - [Claude Code：云端多触发定时任务](../../updates/2026-12-10/#claude-code) · 2026-12-10
@@ -196,7 +198,7 @@ toc = true
     - [Grok Bot：约束验证驱动开发](../../updates/2026-11-23/#grok-bot) · 2026-11-23
     - [编程基准高分不等于实际产出](../../updates/2026-11-19/#item-49) · 2026-11-19
     - [GPT-6.2 Astra：基准满分却实务失灵](../../updates/2026-11-18/#gpt-6-2-astra) · 2026-11-18
-<!-- experience-seen: 2026-12-05/careharness 2026-12-05/claude-code 2026-12-05/doctorgym 2026-12-05/item-20 2026-12-08/3agamefactory-vfx 2026-12-08/claude-code 2026-12-08/codev 2026-12-08/ewokos-kuda-gpu 2026-12-08/item-111 2026-12-09/item-63 2026-12-09/make-no-mistakes 2026-12-09/vidu-s3 2026-12-10/claude-code 2026-12-10/gemini-agent-for-business 2026-12-10/sophon-realtime-v2 2026-12-11/claude-duet 2026-12-11/clickwise-gui 2026-12-11/minis -->
+<!-- experience-seen: 2026-12-05/careharness 2026-12-05/claude-code 2026-12-05/doctorgym 2026-12-05/item-20 2026-12-08/3agamefactory-vfx 2026-12-08/claude-code 2026-12-08/codev 2026-12-08/ewokos-kuda-gpu 2026-12-08/item-111 2026-12-09/item-63 2026-12-09/make-no-mistakes 2026-12-09/vidu-s3 2026-12-10/claude-code 2026-12-10/gemini-agent-for-business 2026-12-10/sophon-realtime-v2 2026-12-11/claude-duet 2026-12-11/clickwise-gui 2026-12-11/minis 2026-12-12/claude-duet 2026-12-12/typed-decision-models -->
 <!-- research-experience:end -->
 
 ## 相关工作

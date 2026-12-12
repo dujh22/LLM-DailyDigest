@@ -44,6 +44,7 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **约束空间直接评分**：输出可约束时，优先把合法动作、原文跨度等候选空间外置并单次前向评分；仍须评估候选召回，并为缺失或无证据设置出口。
+   - [Decision Sink：证据无关选项抑制误判](../../updates/2026-12-12/#decision-sink) · 2026-12-12
    - [DecisionScore：决策概率评摘要](../../updates/2026-12-11/#decisionscore) · 2026-12-11
    - [Nullspan：零生成单遍结构提取](../../updates/2026-12-09/#nullspan) · 2026-12-09
    - [DeciderGraph：程序图约束的低成本执行](../../updates/2026-12-09/#decidergraph) · 2026-12-09
@@ -108,6 +109,7 @@ toc = true
    - [Glance：生成器即重排器](../../updates/2026-10-30/#glance) · 2026-10-30
    - [GUI-JEPA：基于候选条件潜变量的移动端 GUI 智能体快速动作策略](../../updates/2026-10-29/#gui-jepa-gui) · 2026-10-29
 4. **逐域校准验证**：概率训练应使用Brier等适当评分规则，避免仅奖正确性造成置信度坍缩。阈值仍须按任务、版本和部署分布，在保留标注分歧的真实日志上分层重测。
+   - [Typed Decision Models：概率级联式钓鱼检测](../../updates/2026-12-12/#typed-decision-models) · 2026-12-12
    - [TabJEV：类型化决策模型表格评测](../../updates/2026-12-08/#tabjev) · 2026-12-08
    - [Jev：温度缩放与Brier校准](../../updates/2026-12-08/#jev-brier) · 2026-12-08
    - [Jev：分域指令与级联护栏](../../updates/2026-12-08/#jev-2) · 2026-12-08
@@ -135,6 +137,8 @@ toc = true
    - [Decision 与 System One 模型的风湿病学准确率和校准评测](../../updates/2026-10-30/#decision-system-one) · 2026-10-30
    - [决策模型作为幻觉检测评判器](../../updates/2026-10-29/#item-65) · 2026-10-29
 5. **按需路由与程序搜索**：路由前先审计候选互补性、宿主能力与工作流结构；升级应按整条后继轨迹的续推净收益，在风险、覆盖和按题上限约束下更新边界。
+   - [Typed Decision Models：概率级联式钓鱼检测](../../updates/2026-12-12/#typed-decision-models) · 2026-12-12
+   - [aiXdecision-4B：软工专用决策引擎](../../updates/2026-12-12/#aixdecision-4b) · 2026-12-12
    - [gwskills：低成本Jev技能路由](../../updates/2026-12-09/#gwskills-jev) · 2026-12-09
    - [LoTIS：工具边界修复性评估](../../updates/2026-12-08/#lotis) · 2026-12-08
    - [JASCO：误差受控在线级联评判](../../updates/2026-12-08/#jasco) · 2026-12-08
@@ -238,7 +242,8 @@ toc = true
     - [标签措辞增强提升陌生词路由，但对缩写与代码无效](../../updates/2026-11-08/#item-27) · 2026-11-08
     - [结构化临床记忆提升概率决策表现：Jev 合成评测](../../updates/2026-11-06/#jev) · 2026-11-06
     - [JevRec：生成式推荐的变长语言编码与决策建模](../../updates/2026-10-29/#jevrec) · 2026-10-29
-13. **系统级能力评测**：不能只报单题准确率或任务成功率；还应测信息效率、状态一致性、缺失答案、联合分布、证据定位、稳定性及全流程风险。
+13. **系统级能力评测**：不能只报单题准确率或任务成功率；应分开测选择与核验，并覆盖信息效率、状态一致性、缺失答案、证据定位、稳定性及全流程风险。
+    - [Decision Models：选择与验证能力解耦](../../updates/2026-12-12/#decision-models) · 2026-12-12
     - [视觉关系变化下的安全授权评测](../../updates/2026-12-08/#item-75) · 2026-12-08
     - [BaC-77：信息效率式博弈评测](../../updates/2026-12-03/#bac-77) · 2026-12-03
     - [System One应用安全：全流程漏洞测量](../../updates/2026-12-01/#system-one) · 2026-12-01
@@ -274,7 +279,7 @@ toc = true
     - [RELOAD：通过层循环扩展类型化决策模型推理](../../updates/2026-11-08/#reload) · 2026-11-08
 15. **日志反馈校准**：只有已选动作反馈时，应采用适合日志化Bandit的评分规则训练决策头，避免把未观测候选当负例，并同步监控校准与选择性风险。
     - [基于日志化 Bandit 反馈学习校准决策头](../../updates/2026-11-13/#bandit) · 2026-11-13
-<!-- experience-seen: 2026-12-04/jev-digital-twin 2026-12-04/jevlm 2026-12-04/optio-audio-jev 2026-12-04/visual-jev 2026-12-05/babr 2026-12-05/drift-monitor 2026-12-05/i2s 2026-12-05/manina-4b-hd-1-0 2026-12-05/writer-not-reader 2026-12-08/finjev 2026-12-08/item-111 2026-12-08/item-75 2026-12-08/jasco 2026-12-08/jev 2026-12-08/jev-2 2026-12-08/jev-brier 2026-12-08/jev-medical 2026-12-08/lotis 2026-12-08/system-one 2026-12-08/tabjev 2026-12-08/vlx-decide 2026-12-09/adm 2026-12-09/decidergraph 2026-12-09/glancedrive 2026-12-09/gwskills-jev 2026-12-09/nullspan 2026-12-10/knack 2026-12-10/safety-gates 2026-12-11/decisionscore 2026-12-11/jevpts -->
+<!-- experience-seen: 2026-12-05/babr 2026-12-05/drift-monitor 2026-12-05/i2s 2026-12-05/manina-4b-hd-1-0 2026-12-05/writer-not-reader 2026-12-08/finjev 2026-12-08/item-111 2026-12-08/item-75 2026-12-08/jasco 2026-12-08/jev 2026-12-08/jev-2 2026-12-08/jev-brier 2026-12-08/jev-medical 2026-12-08/lotis 2026-12-08/system-one 2026-12-08/tabjev 2026-12-08/vlx-decide 2026-12-09/adm 2026-12-09/decidergraph 2026-12-09/glancedrive 2026-12-09/gwskills-jev 2026-12-09/nullspan 2026-12-10/knack 2026-12-10/safety-gates 2026-12-11/decisionscore 2026-12-11/jevpts 2026-12-12/aixdecision-4b 2026-12-12/decision-models 2026-12-12/decision-sink 2026-12-12/typed-decision-models -->
 <!-- research-experience:end -->
 
 ## 相关工作

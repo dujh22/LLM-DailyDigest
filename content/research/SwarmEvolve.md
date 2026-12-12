@@ -76,7 +76,8 @@ toc = true
    - [SwarmRSI：共享失败经验驱动科研智能体群递归自我改进](../../updates/2026-11-05/#swarmrsi) · 2026-11-05
    - [Group-Evolving Agents：经验共享驱动的开放式群体自进化](../../updates/2026-11-04/#group-evolving-agents) · 2026-11-04
    - [清华联合无问芯穹、智元提出机器人群体经验学习范式 CEL](../../updates/2026-10-30/#cel) · 2026-10-30
-3. **记忆源索引分离**：长期记忆应分离不可变事实源与可压缩索引，记录来源、适用条件和任务证据路径；冲突写入用确定性、可拒绝规则仲裁，局部失效时优先保全互补证据链。
+3. **记忆源索引分离**：长期记忆应分离不可变事实源与可压缩索引，记录角色所有权、协作关系、来源、适用条件与证据路径；冲突写入用确定性、可拒绝规则仲裁，局部失效时保全互补证据链。
+   - [RoMem：角色归属式协作记忆](../../updates/2026-12-12/#romem) · 2026-12-12
    - [CORE-MAS：反事实可恢复记忆](../../updates/2026-12-09/#core-mas) · 2026-12-09
    - [Zoooo-WM：可玩社会世界建模](../../updates/2026-12-08/#zoooo-wm) · 2026-12-08
    - [ESTA-Mem：轨迹编译式可审计记忆](../../updates/2026-12-05/#esta-mem) · 2026-12-05
@@ -183,7 +184,7 @@ toc = true
     - [多准则攻防种群竞争共演化](../../updates/2026-11-17/#item-83) · 2026-11-17
 15. **异构能力分层委派**：保留强模型负责规划与验收，将低难度、可验证子任务委派给本地小模型；按难度路由可降成本而不损害质量。
     - [Delegent：小模型子任务委派](../../updates/2026-11-26/#delegent) · 2026-11-26
-<!-- experience-seen: 2026-12-04/discovery-loop 2026-12-04/egal 2026-12-04/remas 2026-12-05/esta-mem 2026-12-05/evomap 2026-12-05/genwebsec 2026-12-05/hy4 2026-12-08/ai-agents-can-self-govern 2026-12-08/cogentic 2026-12-08/como 2026-12-08/councilattack 2026-12-08/evosva 2026-12-08/hive 2026-12-08/item-150 2026-12-08/item-35 2026-12-08/item-72 2026-12-08/morphflow 2026-12-08/nova 2026-12-08/teamflowrl 2026-12-08/zoooo-wm 2026-12-09/asgm 2026-12-09/core-mas 2026-12-09/item-106 2026-12-09/lore 2026-12-09/quantcrew 2026-12-10/astra 2026-12-10/swarm 2026-12-11/acemd-engine 2026-12-11/item-1 2026-12-11/item-45 2026-12-11/mars 2026-12-11/rci -->
+<!-- experience-seen: 2026-12-05/esta-mem 2026-12-05/evomap 2026-12-05/genwebsec 2026-12-05/hy4 2026-12-08/ai-agents-can-self-govern 2026-12-08/cogentic 2026-12-08/como 2026-12-08/councilattack 2026-12-08/evosva 2026-12-08/hive 2026-12-08/item-150 2026-12-08/item-35 2026-12-08/item-72 2026-12-08/morphflow 2026-12-08/nova 2026-12-08/teamflowrl 2026-12-08/zoooo-wm 2026-12-09/asgm 2026-12-09/core-mas 2026-12-09/item-106 2026-12-09/lore 2026-12-09/quantcrew 2026-12-10/astra 2026-12-10/swarm 2026-12-11/acemd-engine 2026-12-11/item-1 2026-12-11/item-45 2026-12-11/mars 2026-12-11/rci 2026-12-12/m-claw 2026-12-12/romem -->
 <!-- research-experience:end -->
 
 ## 相关工作

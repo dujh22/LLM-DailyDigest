@@ -49,7 +49,8 @@ NewAgent（new agent product watch）是本站的横向跟踪方向，与 [NewMo
    - [WorkBuddy：办公智能体赛马胜出](../../updates/2026-11-30/#workbuddy) · 2026-11-30
 2. **独立终端闭环**：可穿戴个人 Agent 要成为独立终端，应打通持续联网、身份验证与交易权限；仅把对话界面缩小到挂件难以替代手机。
    - [Muse Charm：独立联网的可穿戴智能体](../../updates/2026-12-02/#muse-charm) · 2026-12-02
-3. **前后台任务解耦**：长任务 Agent 应拆分实时交互与后台常驻执行，保持任务状态并支持异步分工与验收，把用户注意力留给授权和高价值判断。
+3. **前后台任务解耦**：长任务 Agent 应拆分实时交互与后台常驻执行，保持任务状态并支持异步分工；按风险与沟通时机选择自主行动、汇报或交还控制权。
+   - [Claude Duet：全天候主动办公](../../updates/2026-12-12/#claude-duet) · 2026-12-12
    - [Claude Duet：云端常驻办公智能体](../../updates/2026-12-11/#claude-duet) · 2026-12-11
    - [DeepSeek Super-agent：工单驱动持续跟进](../../updates/2026-12-08/#deepseek-super-agent) · 2026-12-08
    - [Gemini Tasks：免费后台任务智能体](../../updates/2026-12-05/#gemini-tasks) · 2026-12-05
@@ -64,7 +65,9 @@ NewAgent（new agent product watch）是本站的横向跟踪方向，与 [NewMo
    - [Make No Mistakes：自主公司实战验证](../../updates/2026-12-09/#make-no-mistakes) · 2026-12-09
    - [字节大数据智能体：契约引导的验证执行](../../updates/2026-12-09/#item-63) · 2026-12-09
    - [Cognition：企业级编程智能体扩张](../../updates/2026-12-05/#cognition) · 2026-12-05
-<!-- experience-seen: 2026-12-05/cognition 2026-12-05/gemini-tasks 2026-12-05/item-20 2026-12-05/manina-4b-hd-1-0 2026-12-05/personal-agent 2026-12-05/physvideo 2026-12-08/deepseek-super-agent 2026-12-09/arc 2026-12-09/item-63 2026-12-09/make-no-mistakes 2026-12-09/minimax-code 2026-12-10/gemini-agent-for-business 2026-12-11/claude-duet 2026-12-11/minis -->
+6. **长期动态评测**：常驻个人 Agent 不应只测记忆与单次成功率；应在事件驱动的跨月动态环境中检验行动时机、时间成本与权限守规。
+   - [PSIVal：长期生活智能体评测](../../updates/2026-12-12/#psival) · 2026-12-12
+<!-- experience-seen: 2026-12-05/cognition 2026-12-05/gemini-tasks 2026-12-05/item-20 2026-12-05/manina-4b-hd-1-0 2026-12-05/personal-agent 2026-12-05/physvideo 2026-12-08/deepseek-super-agent 2026-12-09/arc 2026-12-09/item-63 2026-12-09/make-no-mistakes 2026-12-09/minimax-code 2026-12-10/gemini-agent-for-business 2026-12-11/claude-duet 2026-12-11/minis 2026-12-12/caad-tcer 2026-12-12/claude-duet 2026-12-12/psival -->
 <!-- research-experience:end -->
 
 ## 相关工作

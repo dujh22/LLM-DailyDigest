@@ -61,6 +61,7 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **无梯度能力写入**：无梯度写入可局部改写激活或表示，也可由可诊断交互轨迹直接生成参数补丁；上限取决于目标子空间可分性与冻结表征覆盖度，新增能力须审计解码可达性。
+   - [RTI：残差式不确定性注入](../../updates/2026-12-12/#rti) · 2026-12-12
    - [EDIT：大模型直接编辑策略权重](../../updates/2026-12-10/#edit) · 2026-12-10
    - [RV-WSP：仅编辑类别词表行](../../updates/2026-12-09/#rv-wsp) · 2026-12-09
    - [Recentering：推理时激活再中心化](../../updates/2026-12-09/#recentering) · 2026-12-09
@@ -73,7 +74,9 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
    - [Don't Train It, Write It：智能体直写模型能力](../../updates/2026-11-24/#don-t-train-it-write-it) · 2026-11-24
    - [Weight-Space Programming：无梯度写入ICL](../../updates/2026-11-23/#weight-space-programming-icl) · 2026-11-23
    - [Forward-Only Passes：角度集中度引导降秩](../../updates/2026-11-21/#forward-only-passes) · 2026-11-21
-2. **测试时更新安全**：测试时参数可作离窗记忆；更新持久性应按误差跨回合复现性分层。监督优先用确定或反事实接地标签，用户驱动通道须隔离审计。
+2. **测试时更新安全**：测试时参数可作离窗记忆；状态与规则宜快慢解耦，并检测漂移、淘汰旧经验。监督优先用接地标签；被动基准不足以证明主动适应，用户通道须隔离审计。
+   - [反事实剖析非平稳适应](../../updates/2026-12-12/#item-46) · 2026-12-12
+   - [HeCo：快慢赫布状态记忆](../../updates/2026-12-12/#heco) · 2026-12-12
    - [VEC-TTA：视觉证据校准式测试时适应](../../updates/2026-12-10/#vec-tta) · 2026-12-10
    - [sft-JEPA：快慢分治测试时训练](../../updates/2026-11-28/#sft-jepa) · 2026-11-28
    - [P-TAP：会话适配器渐进投毒](../../updates/2026-11-25/#p-tap) · 2026-11-25
@@ -126,7 +129,8 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
    - [TruSuCo：局部续写驱动的状态压缩](../../updates/2026-11-25/#trusuco) · 2026-11-25
    - [Markovian Reasoning LLM：结构化状态缓存压缩](../../updates/2026-11-24/#markovian-reasoning-llm) · 2026-11-24
    - [ORION：精确规范状态监督](../../updates/2026-11-23/#orion) · 2026-11-23
-6. **预算塑造停止策略**：长度上限会内化停止策略；推理长度非有效计算，应按因果影响与状态收益早停，续想用配对轨迹审计。实时交互可先说安全过渡语，最终承诺须待证据确认；循环模型约束记忆衰减
+6. **预算塑造停止策略**：长度上限与自蒸馏会内化停止策略；短链不等于有效计算，过度压缩会削弱难题投入与恶意上下文核验。应按因果收益早停并审计续想，实时承诺须待证据确认。
+   - [OPSD：自动化诱发思维坍缩](../../updates/2026-12-12/#opsd) · 2026-12-12
    - [Sophon-Realtime v2：主播—制片人边想边说](../../updates/2026-12-10/#sophon-realtime-v2) · 2026-12-10
    - [Commit Then Explore：推理早承诺晚探索](../../updates/2026-12-08/#commit-then-explore) · 2026-12-08
    - [SeDER：自教学推理重定向与早停](../../updates/2026-12-03/#seder) · 2026-12-03
@@ -150,7 +154,8 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
    - [成功组数预测强化学习起飞](../../updates/2026-11-20/#item-44) · 2026-11-20
 8. **策略多样性维护**：对已会题目继续做离模探索并自蒸馏不同正确解，可将冗余正确奖励转成策略多样性，避免坍缩到单一路径。
    - [ROAM-GRPO：离模策略挖掘](../../updates/2026-11-20/#roam-grpo) · 2026-11-20
-9. **局部信用分配**：奖励应对齐规划、风险语义段、步骤与决策分叉，并区分语义纠错与格式合规；终局监督下比较同状态兄弟动作。结果可严格验证时，过程奖励未必优于成功模仿。
+9. **局部信用分配**：奖励应对齐规划、步骤和决策分叉，区分语义纠错与格式合规；内部表征几何可作低成本逐步信号，但须由可验证结果校准。终局可严格验证时，过程奖励未必优于成功模仿。
+   - [ProcessLID：内在维度逐步奖励](../../updates/2026-12-12/#processlid) · 2026-12-12
    - [Double Take：可验证感知与多轮GRPO](../../updates/2026-12-10/#double-take-grpo) · 2026-12-10
    - [VISOR：分段强化与自反思蒸馏](../../updates/2026-12-09/#visor) · 2026-12-09
    - [ReLPO：共享势能信用分配](../../updates/2026-12-09/#relpo) · 2026-12-09
@@ -236,7 +241,8 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
     - [APT：冻结骨干的架构后训练](../../updates/2026-12-03/#apt) · 2026-12-03
     - [Latent Merger：潜空间LoRA合并](../../updates/2026-11-26/#latent-merger-lora) · 2026-11-26
     - [Structure Over Scale：结构化适配防秩坍缩](../../updates/2026-11-23/#structure-over-scale) · 2026-11-23
-15. **成本与稳健评测**：评测应同时报告准确率、Token、端到端时延、峰值显存和单位成本；用等价表述、题目扰动、新题及模态消融排查答案先验与语言捷径，系统优化按完整请求效率比较。
+15. **成本与稳健评测**：评测应同时报告准确率、Token、时延、峰值显存和单位成本；用等价表述、题目扰动、新题、模态及响应格式消融排查捷径，拒答须在后训练实际输出格式中复测。
+    - [Explain First, Abstain Less：解释前置绕过拒答](../../updates/2026-12-12/#explain-first-abstain-less) · 2026-12-12
     - [LoopMax：循环深度推测解码](../../updates/2026-12-09/#loopmax) · 2026-12-09
     - [Commit Then Explore：推理早承诺晚探索](../../updates/2026-12-08/#commit-then-explore) · 2026-12-08
     - [Blind RL：无视觉训练检验视觉接地](../../updates/2026-12-08/#blind-rl) · 2026-12-08
@@ -247,7 +253,7 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
     - [Online Learning for LLMs：激活保留免重放训练](../../updates/2026-12-01/#online-learning-for-llms) · 2026-12-01
     - [Gemini 4 Neon：低成本高分推理](../../updates/2026-11-25/#gemini-4-neon) · 2026-11-25
     - [Gemini 4 Hydrogen：半量Token高分推理](../../updates/2026-11-21/#gemini-4-hydrogen-token) · 2026-11-21
-<!-- experience-seen: 2026-12-04/grokking 2026-12-04/math-perturb-rlvr 2026-12-04/quartet4d 2026-12-04/spatialdarwin 2026-12-05/cair 2026-12-05/cumath 2026-12-05/item-123 2026-12-05/item-125 2026-12-05/passive-vlms 2026-12-05/rlvr 2026-12-05/rlvr-2 2026-12-05/semcdcl 2026-12-05/sparsecheck 2026-12-05/tracepiler 2026-12-08/4b-lean-prover-ei-grpo 2026-12-08/agn 2026-12-08/algescope-rl 2026-12-08/arg 2026-12-08/blind-rl 2026-12-08/commit-then-explore 2026-12-08/echo-distillation 2026-12-08/ft-grpo 2026-12-08/grsp 2026-12-08/hedge 2026-12-08/ipd 2026-12-08/item-153 2026-12-08/item-165 2026-12-08/item-22 2026-12-08/item-64 2026-12-08/item-90 2026-12-08/latent-depth-recursion 2026-12-08/minrsi 2026-12-08/nogo 2026-12-08/pac 2026-12-08/splice 2026-12-08/stencil 2026-12-08/tandem-training 2026-12-08/twin 2026-12-08/verst 2026-12-08/vista 2026-12-09/ager 2026-12-09/carat 2026-12-09/item-116 2026-12-09/item-71 2026-12-09/loopmax 2026-12-09/lore 2026-12-09/lt-flt-kv 2026-12-09/pairs 2026-12-09/push 2026-12-09/recentering 2026-12-09/relpo 2026-12-09/rv-wsp 2026-12-09/valuebranch 2026-12-09/visor 2026-12-10/double-take-grpo 2026-12-10/edit 2026-12-10/knack 2026-12-10/proofkv-kv 2026-12-10/readmi 2026-12-10/sophon-realtime-v2 2026-12-10/stopped-sum 2026-12-10/vec-tta 2026-12-10/vectaix-c1 2026-12-11/cored 2026-12-11/mimimo -->
+<!-- experience-seen: 2026-12-05/cair 2026-12-05/cumath 2026-12-05/item-123 2026-12-05/item-125 2026-12-05/passive-vlms 2026-12-05/rlvr 2026-12-05/rlvr-2 2026-12-05/semcdcl 2026-12-05/sparsecheck 2026-12-05/tracepiler 2026-12-08/4b-lean-prover-ei-grpo 2026-12-08/agn 2026-12-08/algescope-rl 2026-12-08/arg 2026-12-08/blind-rl 2026-12-08/commit-then-explore 2026-12-08/echo-distillation 2026-12-08/ft-grpo 2026-12-08/grsp 2026-12-08/hedge 2026-12-08/ipd 2026-12-08/item-153 2026-12-08/item-165 2026-12-08/item-22 2026-12-08/item-64 2026-12-08/item-90 2026-12-08/latent-depth-recursion 2026-12-08/minrsi 2026-12-08/nogo 2026-12-08/pac 2026-12-08/splice 2026-12-08/stencil 2026-12-08/tandem-training 2026-12-08/twin 2026-12-08/verst 2026-12-08/vista 2026-12-09/ager 2026-12-09/carat 2026-12-09/item-116 2026-12-09/item-71 2026-12-09/loopmax 2026-12-09/lore 2026-12-09/lt-flt-kv 2026-12-09/pairs 2026-12-09/push 2026-12-09/recentering 2026-12-09/relpo 2026-12-09/rv-wsp 2026-12-09/valuebranch 2026-12-09/visor 2026-12-10/double-take-grpo 2026-12-10/edit 2026-12-10/knack 2026-12-10/proofkv-kv 2026-12-10/readmi 2026-12-10/sophon-realtime-v2 2026-12-10/stopped-sum 2026-12-10/vec-tta 2026-12-10/vectaix-c1 2026-12-11/cored 2026-12-11/mimimo 2026-12-12/explain-first-abstain-less 2026-12-12/heco 2026-12-12/item-46 2026-12-12/opsd 2026-12-12/processlid 2026-12-12/rti -->
 <!-- research-experience:end -->
 
 ## 相关工作

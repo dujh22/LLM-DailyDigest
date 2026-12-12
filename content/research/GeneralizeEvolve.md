@@ -43,7 +43,8 @@ toc = true
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **持续学习四维评测**：持续学习不能只看末轮均值；应分时测行为与表征，沿过程评估可塑性、保持、干扰和迁移，并用特征可分性、顺序互换、域外任务及多读出排除路由捷径、真遗忘与错配。
+1. **持续学习四维评测**：持续学习不能只看末轮均值；应分时测可塑性、保持、干扰和迁移，用表征、多读出、顺序互换及域外任务排除路由与错配，并以等效检验和重采样保证遗忘结论可否证。
+   - [等效检验纠正遗忘误判](../../updates/2026-12-12/#item-62) · 2026-12-12
    - [Erasure Index：以重学成本审计机器遗忘](../../updates/2026-12-11/#erasure-index) · 2026-12-11
    - [SPM：诊断驱动的定向可塑性维护](../../updates/2026-12-09/#spm) · 2026-12-09
    - [RouteDumb：困难任务重现稳定可塑困境](../../updates/2026-12-09/#routedumb) · 2026-12-09
@@ -95,6 +96,9 @@ toc = true
    - [CaRE：扩展至300+任务的持续学习架构](../../updates/2026-11-03/#care-300) · 2026-11-03
    - [CaLLM：基于非参数适配器路由的持续适应](../../updates/2026-10-29/#callm) · 2026-10-29
 4. **更新前控险后巩固**：持续更新前先界定行为变化、分布重叠及覆盖风险；更新中按可信度锚定旧能力、抑制平台期噪声但保留必要动力学，更新后回放并验域外累积能力。
+   - [TopoLearner：拓扑引导持续学习](../../updates/2026-12-12/#topolearner) · 2026-12-12
+   - [R³-LoRA：LoRA方向动态重配](../../updates/2026-12-12/#r-lora-lora) · 2026-12-12
+   - [ErrorBook-RSI：双账本回归控制](../../updates/2026-12-12/#errorbook-rsi) · 2026-12-12
    - [TRSD：信赖域约束自蒸馏](../../updates/2026-12-09/#trsd) · 2026-12-09
    - [TPSDA：文本锚点抑制双适配](../../updates/2026-12-09/#tpsda) · 2026-12-09
    - [Seed Agent：持久状态自我改进](../../updates/2026-12-09/#seed-agent) · 2026-12-09
@@ -125,7 +129,8 @@ toc = true
    - [DRAP：面向物理 AI 持续学习的动力学风险自适应可塑性](../../updates/2026-11-06/#drap-ai) · 2026-11-06
    - [Google「睡眠框架」缓解大模型灾难性遗忘](../../updates/2026-10-31/#google) · 2026-10-31
    - [Google 为大模型引入「睡眠」机制，缓解灾难性遗忘](../../updates/2026-10-30/#google) · 2026-10-30
-5. **选择性自训练适应**：自训练或测试时更新须筛查样本与伪标签并核验方向；无真值时可用独立语义约束认证，或以失败反馈受控重塑输出分布，无可靠改进信号则不更新。
+5. **选择性自训练适应**：自训练或测试时更新须筛查样本与伪标签并核验方向；无任务奖励时可依赖独立语义约束、可验证的动力学变化或失败反馈，无可靠改进信号则不更新。
+   - [AdaBFM：无奖励持续动力适应](../../updates/2026-12-12/#adabfm) · 2026-12-12
    - [CoRed：失败驱动的分布重塑](../../updates/2026-12-11/#cored) · 2026-12-11
    - [VEC-TTA：视觉证据校准式测试时适应](../../updates/2026-12-10/#vec-tta) · 2026-12-10
    - [VAC：无标签一致性纠正](../../updates/2026-12-10/#vac) · 2026-12-10
@@ -146,6 +151,7 @@ toc = true
    - [Timbre：面向无标签多模态测试时强化学习的可靠性感知调和共识](../../updates/2026-10-30/#timbre) · 2026-10-30
    - [PORTAL：何时应在测试时干预？](../../updates/2026-10-29/#portal) · 2026-10-29
 6. **相关记忆选择修订**：在线记忆应按任务状态、效用及误差复现性决定写入层级、强度和持久性，并用结果或反事实修订；诊断须绑定失效阶段并转为动作纠正，且管理版本、期限与衰减。
+   - [反事实剖析非平稳适应](../../updates/2026-12-12/#item-46) · 2026-12-12
    - [PAIRS：配对动作因果适应](../../updates/2026-12-09/#pairs) · 2026-12-09
    - [WebArena-Drift：漂移记忆评测与修复](../../updates/2026-12-08/#webarena-drift) · 2026-12-08
    - [Continual Orchestration Bench：策略变更下持续编排评测](../../updates/2026-12-03/#continual-orchestration-bench) · 2026-12-03
@@ -188,6 +194,8 @@ toc = true
    - [RLVR 无免费午餐：pass@1 提升必付出 pass@k 代价](../../updates/2026-10-30/#rlvr-pass-1-pass-k) · 2026-10-30
 9. **核验推理机制泛化**：高分可能来自污染、旧答案先验、验证器暴露、文本捷径、检索复用或解除输出障碍；应以全新题对照扰动题、控制训练时间与重复暴露，并结合过程核验、消融和难度外推确认机制迁移。
    - [RSI-Exam：隐藏执行验证改进泛化](../../updates/2026-12-12/#rsi-exam) · 2026-12-12
+   - [OPSD：自动化诱发思维坍缩](../../updates/2026-12-12/#opsd) · 2026-12-12
+   - [Explain First, Abstain Less：解释前置绕过拒答](../../updates/2026-12-12/#explain-first-abstain-less) · 2026-12-12
    - [The Factorization Was the Circuit：CRT分流式模幂电路](../../updates/2026-12-10/#the-factorization-was-the-circuit-crt) · 2026-12-10
    - [Style, Not Capability：蒸馏风格迁移审计](../../updates/2026-12-08/#style-not-capability) · 2026-12-08
    - [MXI-PhysICL：常规交互物理适应](../../updates/2026-12-08/#mxi-physicl) · 2026-12-08
@@ -211,7 +219,8 @@ toc = true
    - [学习任务还是学习验证器？具身自我改进中的标准暴露](../../updates/2026-11-08/#item-32) · 2026-11-08
    - [RLVR 推理策略并非都能泛化：可控方程求解案例](../../updates/2026-11-06/#rlvr-2) · 2026-11-06
    - [视频 RLVR 中的捷径放大与感知不确定性坍缩](../../updates/2026-10-29/#rlvr-2) · 2026-10-29
-10. **后训练泛化看数据**：“SFT记忆、RL泛化”并非定律；对齐预算并确认优化目标已学会后再判断迁移，数据来源、解法结构及评判器偏差更关键，窄域优化还须回放未奖励能力。
+10. **后训练泛化看数据**：“SFT记忆、RL泛化”并非定律；对齐预算并确认目标已学会后再判断迁移，数据来源、解法结构、近期样本偏置及评判器更关键，窄域优化还须回放未奖励能力。
+    - [课程学习顿悟效应解耦](../../updates/2026-12-12/#item-67) · 2026-12-12
     - [MinRSI：极简递归自我改进](../../updates/2026-12-08/#minrsi) · 2026-12-08
     - [Feynman-0 Flash：物理强化学习跨域迁移](../../updates/2026-12-08/#feynman-0-flash) · 2026-12-08
     - [偏好信号消融：欠优化掩盖推理迁移](../../updates/2026-12-05/#item-125) · 2026-12-05
@@ -265,7 +274,7 @@ toc = true
     - [SelfImprove-Bench：自改进智能体泛化能力评测](../../updates/2026-11-06/#selfimprove-bench) · 2026-11-06
     - [SARBLOH：空间感知主导 ARC-AGI-3 交互推理](../../updates/2026-11-06/#sarbloh-arc-agi-3) · 2026-11-06
     - [规模化 ConceptARC：评估推理模型的概念理解](../../updates/2026-11-06/#conceptarc) · 2026-11-06
-<!-- experience-seen: 2026-12-05/arise 2026-12-05/counterplay 2026-12-05/grc 2026-12-05/item-125 2026-12-05/ponix 2026-12-05/rekap 2026-12-05/rlvr-2 2026-12-05/rtr 2026-12-05/veilgrpo 2026-12-08/agn 2026-12-08/algescope-rl 2026-12-08/blind-rl 2026-12-08/exact-restatements 2026-12-08/feynman-0-flash 2026-12-08/grsp 2026-12-08/idea-gap 2026-12-08/ipd 2026-12-08/item-131 2026-12-08/item-37 2026-12-08/item-64 2026-12-08/minrsi 2026-12-08/mxi-physicl 2026-12-08/panda 2026-12-08/stencil 2026-12-08/style-not-capability 2026-12-08/theory-of-adaptation-and-retention 2026-12-08/webarena-drift 2026-12-08/zgcm-1-5-27b 2026-12-09/arc 2026-12-09/ewc-ia3 2026-12-09/game2bot 2026-12-09/pairs 2026-12-09/reembody 2026-12-09/routedumb 2026-12-09/seed-agent 2026-12-09/sled-lora 2026-12-09/spm 2026-12-09/tpsda 2026-12-09/trsd 2026-12-09/weld 2026-12-10/skill-discovery 2026-12-10/the-factorization-was-the-circuit-crt 2026-12-10/vac 2026-12-10/vec-tta 2026-12-11/cored 2026-12-11/erasure-index 2026-12-12/rsi-exam -->
+<!-- experience-seen: 2026-12-05/arise 2026-12-05/counterplay 2026-12-05/grc 2026-12-05/item-125 2026-12-05/ponix 2026-12-05/rekap 2026-12-05/rlvr-2 2026-12-05/rtr 2026-12-05/veilgrpo 2026-12-08/agn 2026-12-08/algescope-rl 2026-12-08/blind-rl 2026-12-08/exact-restatements 2026-12-08/feynman-0-flash 2026-12-08/grsp 2026-12-08/idea-gap 2026-12-08/ipd 2026-12-08/item-131 2026-12-08/item-37 2026-12-08/item-64 2026-12-08/minrsi 2026-12-08/mxi-physicl 2026-12-08/panda 2026-12-08/stencil 2026-12-08/style-not-capability 2026-12-08/theory-of-adaptation-and-retention 2026-12-08/webarena-drift 2026-12-08/zgcm-1-5-27b 2026-12-09/arc 2026-12-09/ewc-ia3 2026-12-09/game2bot 2026-12-09/pairs 2026-12-09/reembody 2026-12-09/routedumb 2026-12-09/seed-agent 2026-12-09/sled-lora 2026-12-09/spm 2026-12-09/tpsda 2026-12-09/trsd 2026-12-09/weld 2026-12-10/skill-discovery 2026-12-10/the-factorization-was-the-circuit-crt 2026-12-10/vac 2026-12-10/vec-tta 2026-12-11/cored 2026-12-11/erasure-index 2026-12-12/adabfm 2026-12-12/errorbook-rsi 2026-12-12/explain-first-abstain-less 2026-12-12/item-46 2026-12-12/item-62 2026-12-12/item-67 2026-12-12/opsd 2026-12-12/r-lora-lora 2026-12-12/rsi-exam 2026-12-12/topolearner -->
 <!-- research-experience:end -->
 
 ## 相关工作

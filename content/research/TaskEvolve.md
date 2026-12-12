@@ -95,7 +95,9 @@ toc = true
     - [AgentAssemble：双循环技能自进化](../../updates/2026-12-01/#agentassemble) · 2026-12-01
 14. **持久状态归因**：长程交互应从同一持久状态分支执行备选动作并续跑，以终局差异归因早期决策；不要将终局反馈笼统传播给整条轨迹。
     - [FACT：受控轨迹动作归因](../../updates/2026-12-01/#fact) · 2026-12-01
-<!-- experience-seen: 2026-12-01/aaaworld 2026-12-01/agentassemble 2026-12-01/fact 2026-12-01/playcompass 2026-12-01/seed-evolve-x 2026-12-01/stateforge 2026-12-03/loop2scenic 2026-12-03/videorsi 2026-12-03/webrelay 2026-12-04/3agamefactory-gamebench 2026-12-05/arise-gs 2026-12-05/biscuit 2026-12-05/usdcraft-v2 2026-12-08/rte 2026-12-08/zgcm-1-5-27b -->
+15. **任务本体显式化**：目标与约束表达不全时，应将实例关键点归纳为可验证、可复用的任务本体，并随新任务演化，避免经验仅依赖提示或参数记忆。
+    - [LoopWriter：关键点与本体闭环学习](../../updates/2026-12-12/#loopwriter) · 2026-12-12
+<!-- experience-seen: 2026-12-05/arise-gs 2026-12-05/biscuit 2026-12-05/usdcraft-v2 2026-12-08/rte 2026-12-08/zgcm-1-5-27b 2026-12-12/loopwriter -->
 <!-- research-experience:end -->
 
 ## 相关工作

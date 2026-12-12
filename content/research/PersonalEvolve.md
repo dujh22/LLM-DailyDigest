@@ -110,6 +110,7 @@ toc = true
    - [长程角色扮演对话的递归自我改进](../../updates/2026-11-08/#item-53) · 2026-11-08
    - [Reglos：递归自我改进的自演化个人记忆智能体](../../updates/2026-11-05/#reglos) · 2026-11-05
 8. **主动协助闭环**：主动助手应在长期真实多模态轨迹上联合评测偏好推断、跨域迁移、介入时机、行动与适应；介入须建模个体接受度及不确定性，并保留最小可撤销权限、履约验证和失败重规划。
+   - [PSIVal：长期生活智能体评测](../../updates/2026-12-12/#psival) · 2026-12-12
    - [PIPA：画像推断式主动适配](../../updates/2026-12-09/#pipa) · 2026-12-09
    - [LifeTrail：真实生活轨迹智能体评测](../../updates/2026-12-08/#lifetrail) · 2026-12-08
    - [Personal Agent：权限与安全拖慢商业化](../../updates/2026-12-05/#personal-agent) · 2026-12-05
@@ -155,7 +156,7 @@ toc = true
 15. **托管导向指标**：Personal Agent应以事务托管量、完成率、长期托管留存和人工接管率衡量进化收益，而非使用时长或活跃度。
     - [Personal Agent：权限与安全拖慢商业化](../../updates/2026-12-05/#personal-agent) · 2026-12-05
     - [Personal Agent 的北极星指标：从活跃度转向事务托管](../../updates/2026-11-13/#personal-agent) · 2026-11-13
-<!-- experience-seen: 2026-12-04/jev-digital-twin 2026-12-04/llm 2026-12-04/schema-mem 2026-12-05/emma 2026-12-05/gapmem 2026-12-05/item-100 2026-12-05/personal-agent 2026-12-08/agentcr 2026-12-08/doubtmem 2026-12-08/item-30 2026-12-08/item-63 2026-12-08/lifetrail 2026-12-08/remmi 2026-12-09/dualmem 2026-12-09/ocap 2026-12-09/pipa 2026-12-11/opsdm -->
+<!-- experience-seen: 2026-12-05/emma 2026-12-05/gapmem 2026-12-05/item-100 2026-12-05/personal-agent 2026-12-08/agentcr 2026-12-08/doubtmem 2026-12-08/item-30 2026-12-08/item-63 2026-12-08/lifetrail 2026-12-08/remmi 2026-12-09/dualmem 2026-12-09/ocap 2026-12-09/pipa 2026-12-11/opsdm 2026-12-12/psival -->
 <!-- research-experience:end -->
 
 ## 相关工作

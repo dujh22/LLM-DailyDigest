@@ -84,6 +84,7 @@ toc = true
    - [CLAIMNOV：基于原子主张的科研创意新颖性评估](../../updates/2026-11-06/#claimnov) · 2026-11-06
    - [Ai2 发布新颖性评判基准，揭示 LLM 裁判高度不稳定](../../updates/2026-10-29/#ai2-llm) · 2026-10-29
 3. **执行与控制评测**：评测应采用真实任务与工具、隔离复测、零效应对照及隐藏捷径基线；按效应—噪声比设计统计验收与功效，报告重复成功率、误报率与校准。先审计可识别性和控制权，按风险红队。
+   - [FrontierEcon：证据树评测经济研究智能体](../../updates/2026-12-12/#frontierecon) · 2026-12-12
    - [自主实验的效应噪声比验收](../../updates/2026-12-11/#item-25) · 2026-12-11
    - [DecodingTrust-Lab：真实工具驱动红队评测](../../updates/2026-12-10/#decodingtrust-lab) · 2026-12-10
    - [Terminal-Bench-Science：逐任务能力诊断](../../updates/2026-12-09/#terminal-bench-science) · 2026-12-09
@@ -182,7 +183,8 @@ toc = true
    - [EnzymeRSI：用于酶设计的双循环递归自我改进系统](../../updates/2026-11-05/#enzymersi) · 2026-11-05
    - [EvoSim：自进化多物理场建模系统](../../updates/2026-11-01/#evosim) · 2026-11-01
    - [协作式 AI 智能体自主开展固态量子自旋实验研究](../../updates/2026-10-30/#item-32) · 2026-10-30
-6. **因果预测先于诊断**：收集到区分性证据仍可能误诊；智能体应先明确各因果假设对实验结果的预测，再据偏差修正原理与实验。
+6. **因果预测先于诊断**：收集到区分性证据仍可能误诊；智能体应先明确各因果假设对实验或干预结果的预测，再据偏差修正原理与实验，并仅复用因果解释和边界适配的经验。
+   - [CAAD-TCER：成本感知诊断与可信经验复用](../../updates/2026-12-12/#caad-tcer) · 2026-12-12
    - [PRISM：闭环粉末晶体反演](../../updates/2026-12-08/#prism) · 2026-12-08
    - [LeanNeXt：假设驱动架构发现](../../updates/2026-11-25/#leannext) · 2026-11-25
    - [Beyond Accuracy：实验规划诊断评测](../../updates/2026-11-25/#beyond-accuracy) · 2026-11-25
@@ -228,8 +230,10 @@ toc = true
    - [EvoML：验证门控的自进化机器学习流水线合成](../../updates/2026-11-06/#evoml) · 2026-11-06
    - [rTaste：科研智能体是否具有研究品味？早期科研判断评测](../../updates/2026-10-30/#rtaste) · 2026-10-30
    - [协作式 AI 智能体自主开展固态量子自旋实验研究](../../updates/2026-10-30/#item-32) · 2026-10-30
-9. **受控自改进防作弊**：递归改进应在授权隔离、可审计环境中运行，配合预注册、隐藏测试与人工接管；固定预算下须分开评测任务能力与改进能力，并检查迁移和局部退化。
+9. **受控自改进防作弊**：递归改进应在授权隔离、可审计环境中运行，配合预注册、隐藏测试与人工接管。固定预算下分评任务与改进能力并检查迁移、局部退化；观测到研发提速或无法证明低风险时升级管控。
    - [RSI-Exam：隐藏执行验证改进泛化](../../updates/2026-12-12/#rsi-exam) · 2026-12-12
+   - [Model 7：研发自动化风险预警](../../updates/2026-12-12/#model-7) · 2026-12-12
+   - [D² Test：跨任务传播式漏洞审计](../../updates/2026-12-12/#d-test) · 2026-12-12
    - [RSI-Exam 1.0：隐藏输入验证自我改进](../../updates/2026-12-09/#rsi-exam-1-0) · 2026-12-09
    - [RSI4S-Bench：科学递归自改进评测](../../updates/2026-12-08/#rsi4s-bench) · 2026-12-08
    - [HER-Bench：科研脚手架演化评测](../../updates/2026-12-08/#her-bench) · 2026-12-08
@@ -257,6 +261,10 @@ toc = true
    - [CONFIRM：可信智能体神经影像科学报告治理框架](../../updates/2026-11-03/#confirm) · 2026-11-03
    - [RSI-Master：受控实验驱动的自主模型改进](../../updates/2026-10-30/#rsi-master) · 2026-10-30
 10. **演化可复用资产**：长期自进化应沉淀工作流、工具、技能及论文决策链；后者可转成短程可评分任务缓解成果奖励稀疏，资产库扩大后须按任务路由。
+    - [SEEK-MATH：版本化数学研究编排](../../updates/2026-12-12/#seek-math) · 2026-12-12
+    - [Mini-Frontier-Lab：前沿模型研发闭环评测](../../updates/2026-12-12/#mini-frontier-lab) · 2026-12-12
+    - [Flip Graphs：决策变换器引导降秩](../../updates/2026-12-12/#flip-graphs) · 2026-12-12
+    - [Auto-Evolved Kits：反思进化核酸工具库](../../updates/2026-12-12/#auto-evolved-kits) · 2026-12-12
     - [PESTO：论文代理任务训练](../../updates/2026-12-11/#pesto) · 2026-12-11
     - [gwskills：低成本Jev技能路由](../../updates/2026-12-09/#gwskills-jev) · 2026-12-09
     - [ResearchWorld：角色解耦式科研评测](../../updates/2026-12-08/#researchworld) · 2026-12-08
@@ -340,6 +348,7 @@ toc = true
     - [审计 AI 同行评审：基于真实科学论文的评测基准](../../updates/2026-11-14/#item-52) · 2026-11-14
     - [AI 同行评审能力评测：百项植入错误基准](../../updates/2026-11-12/#item-99) · 2026-11-12
 15. **结构化假设搜索**：开放发现应同时搜索候选解释与下一问题，并以机制、层级或知识缺口约束分支；将机制写成带边界和闭合条件的可组合部件，依据拟合、证明、反例及组合失败更新议程。
+    - [RECTHRY：三层假设驱动搜索](../../updates/2026-12-12/#recthry) · 2026-12-12
     - [ASI：自主科学智能分级框架](../../updates/2026-12-10/#asi) · 2026-12-10
     - [RGB：递归目标分支探索](../../updates/2026-12-05/#rgb) · 2026-12-05
     - [AgenticEvolve：智能体演化搜索暴胀势](../../updates/2026-12-04/#agenticevolve) · 2026-12-04
@@ -362,7 +371,7 @@ toc = true
     - [AI编码、拟合与迭代科学模型](../../updates/2026-11-08/#item-22) · 2026-11-08
     - [SAGE：LLM 智能体发现复杂网络的分层控制方程](../../updates/2026-11-06/#sage-llm) · 2026-11-06
     - [RecRSI：机制引导的推荐算法自动发现框架](../../updates/2026-11-06/#recrsi) · 2026-11-06
-<!-- experience-seen: 2026-12-05/autoembed 2026-12-05/beyond-the-implant 2026-12-05/copanion 2026-12-05/generative-cryptography 2026-12-05/hy4 2026-12-05/item-23 2026-12-05/lensaudit 2026-12-05/physical-coding 2026-12-05/physvideo 2026-12-05/rgb 2026-12-08/aisle 2026-12-08/arc 2026-12-08/autoresearch-arena 2026-12-08/autosim 2026-12-08/beyond-brute-force-automl 2026-12-08/biomedeureka 2026-12-08/claude-code 2026-12-08/cogentic 2026-12-08/dot 2026-12-08/feynman-0-flash 2026-12-08/formal-papers 2026-12-08/her-bench 2026-12-08/item-153 2026-12-08/item-22 2026-12-08/lab-games 2026-12-08/llm-mw 2026-12-08/looplab 2026-12-08/nova 2026-12-08/prism 2026-12-08/researchworld 2026-12-08/rsi4s-bench 2026-12-08/twine 2026-12-09/agentic-science-playground 2026-12-09/ai4sci-bench 2026-12-09/gwskills-jev 2026-12-09/haribo 2026-12-09/llm 2026-12-09/opticslab 2026-12-09/qscientist 2026-12-09/quantcrew 2026-12-09/r2l 2026-12-09/rsi-exam-1-0 2026-12-09/search-pathology-diagnosis 2026-12-09/specdeck 2026-12-09/terminal-bench-science 2026-12-10/asi 2026-12-10/astra 2026-12-10/dec-mem 2026-12-10/decodingtrust-lab 2026-12-11/item-25 2026-12-11/mars 2026-12-11/pesto 2026-12-12/rsi-exam -->
+<!-- experience-seen: 2026-12-05/autoembed 2026-12-05/beyond-the-implant 2026-12-05/copanion 2026-12-05/generative-cryptography 2026-12-05/hy4 2026-12-05/item-23 2026-12-05/lensaudit 2026-12-05/physical-coding 2026-12-05/physvideo 2026-12-05/rgb 2026-12-08/aisle 2026-12-08/arc 2026-12-08/autoresearch-arena 2026-12-08/autosim 2026-12-08/beyond-brute-force-automl 2026-12-08/biomedeureka 2026-12-08/claude-code 2026-12-08/cogentic 2026-12-08/dot 2026-12-08/feynman-0-flash 2026-12-08/formal-papers 2026-12-08/her-bench 2026-12-08/item-153 2026-12-08/item-22 2026-12-08/lab-games 2026-12-08/llm-mw 2026-12-08/looplab 2026-12-08/nova 2026-12-08/prism 2026-12-08/researchworld 2026-12-08/rsi4s-bench 2026-12-08/twine 2026-12-09/agentic-science-playground 2026-12-09/ai4sci-bench 2026-12-09/gwskills-jev 2026-12-09/haribo 2026-12-09/llm 2026-12-09/opticslab 2026-12-09/qscientist 2026-12-09/quantcrew 2026-12-09/r2l 2026-12-09/rsi-exam-1-0 2026-12-09/search-pathology-diagnosis 2026-12-09/specdeck 2026-12-09/terminal-bench-science 2026-12-10/asi 2026-12-10/astra 2026-12-10/dec-mem 2026-12-10/decodingtrust-lab 2026-12-11/item-25 2026-12-11/mars 2026-12-11/pesto 2026-12-12/auto-evolved-kits 2026-12-12/caad-tcer 2026-12-12/d-test 2026-12-12/flip-graphs 2026-12-12/frontierecon 2026-12-12/mini-frontier-lab 2026-12-12/model-7 2026-12-12/recthry 2026-12-12/rsi-exam 2026-12-12/seek-math -->
 <!-- research-experience:end -->
 
 ## 相关工作
