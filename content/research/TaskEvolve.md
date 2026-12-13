@@ -61,6 +61,7 @@ toc = true
    - [Harness-of-Harness：证据驱动持续开发](../../updates/2026-11-17/#harness-of-harness) · 2026-11-17
    - [Multi-step SWE：编码智能体的长程持续开发评测](../../updates/2026-11-06/#multi-step-swe) · 2026-11-06
 5. **功能体验双验收**：游戏等开放作品应先用功能测试守住可运行底线，再从可观察状态生成体验量规；量规需与候选作品协同演化，避免能力提升后失去区分力。
+   - [Play2Evolve：试玩反馈驱动游戏进化](../../updates/2026-12-13/#play2evolve) · 2026-12-13
    - [BISCUIT：双层解答量规协同演化](../../updates/2026-12-05/#biscuit) · 2026-12-05
    - [3AGameFactory-GameBench：全周期游戏开发评测](../../updates/2026-12-04/#3agamefactory-gamebench) · 2026-12-04
    - [PlayCompass：视觉锚定演化量规](../../updates/2026-12-01/#playcompass) · 2026-12-01
@@ -98,7 +99,7 @@ toc = true
     - [FACT：受控轨迹动作归因](../../updates/2026-12-01/#fact) · 2026-12-01
 15. **任务本体显式化**：目标与约束表达不全时，应将实例关键点归纳为可验证、可复用的任务本体，并随新任务演化，避免经验仅依赖提示或参数记忆。
     - [LoopWriter：关键点与本体闭环学习](../../updates/2026-12-12/#loopwriter) · 2026-12-12
-<!-- experience-seen: 2026-12-05/arise-gs 2026-12-05/biscuit 2026-12-05/usdcraft-v2 2026-12-08/rte 2026-12-08/zgcm-1-5-27b 2026-12-12/aha-3d 2026-12-12/loopwriter -->
+<!-- experience-seen: 2026-12-08/rte 2026-12-08/zgcm-1-5-27b 2026-12-12/aha-3d 2026-12-12/loopwriter 2026-12-13/play2evolve -->
 <!-- research-experience:end -->
 
 ## 相关工作

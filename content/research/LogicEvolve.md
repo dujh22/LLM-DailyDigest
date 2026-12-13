@@ -166,7 +166,7 @@ toc = true
     - [LEAP：Lean可验证机器人控制](../../updates/2026-12-01/#leap-lean) · 2026-12-01
 15. **符号化逻辑评测**：开放式推理回答不宜仅按文本相似度评分；先规范化为一阶逻辑图，再比较结构与蕴含，才能识别逻辑不等价和结构性错误。
     - [FOLBench：一阶逻辑图语义评测](../../updates/2026-12-01/#folbench) · 2026-12-01
-<!-- experience-seen: 2026-12-05/cair 2026-12-05/cumath 2026-12-05/hy4 2026-12-05/item-123 2026-12-05/lean 2026-12-05/semcdcl 2026-12-05/sparsecheck 2026-12-05/tracepiler 2026-12-08/4b-lean-prover-ei-grpo 2026-12-08/cogentic 2026-12-08/formal-papers 2026-12-08/hedge 2026-12-08/item-22 2026-12-08/item-64 2026-12-08/prompt-prove-patch 2026-12-08/riemann-proof-atlas 2026-12-08/splice 2026-12-08/stencil 2026-12-08/tandem-training 2026-12-08/verst 2026-12-08/vista 2026-12-09/ager 2026-12-09/item-116 2026-12-10/revolta 2026-12-10/the-factorization-was-the-circuit-crt 2026-12-12/d-test -->
+<!-- experience-seen: 2026-12-08/4b-lean-prover-ei-grpo 2026-12-08/cogentic 2026-12-08/formal-papers 2026-12-08/hedge 2026-12-08/item-22 2026-12-08/item-64 2026-12-08/prompt-prove-patch 2026-12-08/riemann-proof-atlas 2026-12-08/splice 2026-12-08/stencil 2026-12-08/tandem-training 2026-12-08/verst 2026-12-08/vista 2026-12-09/ager 2026-12-09/item-116 2026-12-10/revolta 2026-12-10/the-factorization-was-the-circuit-crt 2026-12-12/d-test 2026-12-13/play2evolve -->
 <!-- research-experience:end -->
 
 ## 相关工作

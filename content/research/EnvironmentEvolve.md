@@ -102,6 +102,7 @@ toc = true
    - [Gym-Anything：用编程智能体规模化构建机器人仿真](../../updates/2026-10-30/#gym-anything) · 2026-10-30
    - [WorkFactory：将职业意图转化为可执行任务以规模化训练智能体](../../updates/2026-10-29/#workfactory) · 2026-10-29
 5. **生成求解协同演化**：让任务提出者、求解器、验证器与演化器分工，以执行反馈同步更新任务分布和证据边界；协同更新会固化接口偏差，须审计跨组件传播。
+   - [AgentOpt：智能体全栈递归优化](../../updates/2026-12-13/#agentopt) · 2026-12-13
    - [BadCoEvo：环境接口操纵植入后门](../../updates/2026-12-08/#badcoevo) · 2026-12-08
    - [EVA：虚实环境递归自我改进](../../updates/2026-12-02/#eva) · 2026-12-02
    - [Seed-Evolve-X：多策略演化任务合成](../../updates/2026-12-01/#seed-evolve-x) · 2026-12-01
@@ -195,7 +196,7 @@ toc = true
     - [MobileGym-Lite：完整覆盖与功能裁剪](../../updates/2026-11-19/#mobilegym-lite) · 2026-11-19
     - [RISE：全图交互环境扩展](../../updates/2026-11-17/#rise) · 2026-11-17
     - [EnvOpt：自动优化智能体的固定环境](../../updates/2026-11-06/#envopt) · 2026-11-06
-<!-- experience-seen: 2026-12-05/enterprisesim 2026-12-05/harbor 2026-12-05/usdcraft-v2 2026-12-08/badcoevo 2026-12-08/case 2026-12-08/dayafter 2026-12-08/nacra 2026-12-08/prompt-prove-patch 2026-12-08/robocodeverse 2026-12-08/rte 2026-12-08/zgcm-1-5-27b 2026-12-09/item-108 2026-12-09/migar 2026-12-09/officerl 2026-12-09/seoul-drive-model 2026-12-11/roma 2026-12-12/crestal 2026-12-12/physcoder 2026-12-12/real2worlds2real -->
+<!-- experience-seen: 2026-12-08/badcoevo 2026-12-08/case 2026-12-08/dayafter 2026-12-08/nacra 2026-12-08/prompt-prove-patch 2026-12-08/robocodeverse 2026-12-08/rte 2026-12-08/zgcm-1-5-27b 2026-12-09/item-108 2026-12-09/migar 2026-12-09/officerl 2026-12-09/seoul-drive-model 2026-12-11/roma 2026-12-12/crestal 2026-12-12/physcoder 2026-12-12/real2worlds2real 2026-12-13/agentopt -->
 <!-- research-experience:end -->
 
 ## 相关工作
