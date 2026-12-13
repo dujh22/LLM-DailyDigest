@@ -111,6 +111,7 @@ toc = true
    - [RcRL：利用生成—验证鸿沟改进开放域强化学习](../../updates/2026-11-05/#rcrl) · 2026-11-05
    - [FORK：精确率目标缓解评分标准强化学习中的奖励投机](../../updates/2026-10-29/#fork) · 2026-10-29
 6. **正确不等于忠实**：结果正确、可读CoT或自报诚实都不等于内部忠实；RL后须用反事实依赖、内部激活及逐轮证据—动作—状态一致性审计，防止判断标准被改写。
+   - [WISE-GRPO：弱模型证据可恢复奖励](../../updates/2026-12-13/#wise-grpo) · 2026-12-13
    - [Tandem Training：弱伙伴协同训练](../../updates/2026-12-08/#tandem-training) · 2026-12-08
    - [RLVR：胜率提升不等于可靠推理](../../updates/2026-12-05/#rlvr) · 2026-12-05
    - [Olmo 3：强化学习认知选择机制](../../updates/2026-12-03/#olmo-3) · 2026-12-03
@@ -258,7 +259,7 @@ toc = true
     - [AGN：自适应组数抑制遗忘](../../updates/2026-12-08/#agn) · 2026-12-08
     - [U-Statistics-Powered LLM Reasoning：悲观估计自适应组规模](../../updates/2026-11-26/#u-statistics-powered-llm-reasoning) · 2026-11-26
     - [群体依赖奖励下，GRPO会演变为零和锦标赛](../../updates/2026-11-06/#grpo) · 2026-11-06
-<!-- experience-seen: 2026-12-05/hy4 2026-12-05/item-125 2026-12-05/rlvr 2026-12-05/rlvr-2 2026-12-05/seqsc 2026-12-08/4b-lean-prover-ei-grpo 2026-12-08/agn 2026-12-08/algescope-rl 2026-12-08/arg 2026-12-08/blind-rl 2026-12-08/commit-then-explore 2026-12-08/ft-grpo 2026-12-08/grsp 2026-12-08/hedge 2026-12-08/item-165 2026-12-08/item-73 2026-12-08/latent-depth-recursion 2026-12-08/minrsi 2026-12-08/ophd 2026-12-08/splice 2026-12-08/tandem-training 2026-12-08/twin 2026-12-08/verst 2026-12-09/carat 2026-12-09/lore 2026-12-09/pixelproof 2026-12-09/push 2026-12-09/recentering 2026-12-09/relpo 2026-12-09/solly 2026-12-09/valuebranch 2026-12-09/visor 2026-12-10/readmi 2026-12-10/stopped-sum 2026-12-11/trace 2026-12-12/explain-first-abstain-less 2026-12-12/fm-pochi-32b 2026-12-12/loopbit 2026-12-12/opsd 2026-12-12/processlid 2026-12-12/rti -->
+<!-- experience-seen: 2026-12-08/4b-lean-prover-ei-grpo 2026-12-08/agn 2026-12-08/algescope-rl 2026-12-08/arg 2026-12-08/blind-rl 2026-12-08/commit-then-explore 2026-12-08/ft-grpo 2026-12-08/grsp 2026-12-08/hedge 2026-12-08/item-165 2026-12-08/item-73 2026-12-08/latent-depth-recursion 2026-12-08/minrsi 2026-12-08/ophd 2026-12-08/splice 2026-12-08/tandem-training 2026-12-08/twin 2026-12-08/verst 2026-12-09/carat 2026-12-09/lore 2026-12-09/pixelproof 2026-12-09/push 2026-12-09/recentering 2026-12-09/relpo 2026-12-09/solly 2026-12-09/valuebranch 2026-12-09/visor 2026-12-10/readmi 2026-12-10/stopped-sum 2026-12-11/trace 2026-12-12/explain-first-abstain-less 2026-12-12/fm-pochi-32b 2026-12-12/loopbit 2026-12-12/opsd 2026-12-12/processlid 2026-12-12/rti 2026-12-13/coroll 2026-12-13/wise-grpo -->
 <!-- research-experience:end -->
 
 ## 相关工作

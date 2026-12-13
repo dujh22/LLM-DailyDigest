@@ -159,6 +159,7 @@ toc = true
    - [RISE：交错 RLVR 与在策略蒸馏实现递归自我改进](../../updates/2026-10-31/#rise-rlvr) · 2026-10-31
    - [跨任务耦合驱动无监督 RLVR 策略坍缩](../../updates/2026-10-29/#rlvr) · 2026-10-29
 8. **多维轨迹评估**：应同预算分解任务能力、共享或脚手架收益与改进器能力；多轮总分上升不代表自增强加速，须报告逐轮边际增益、退化、安全、成本及可验证性。
+   - [RSIGames-PlayBench：版本化游戏评测审计](../../updates/2026-12-13/#rsigames-playbench) · 2026-12-13
    - [Mini-Frontier-Lab：前沿模型研发闭环评测](../../updates/2026-12-12/#mini-frontier-lab) · 2026-12-12
    - [RSI元分析：递归增益不加速](../../updates/2026-12-11/#rsi) · 2026-12-11
    - [RCI：共享与推理解耦](../../updates/2026-12-11/#rci) · 2026-12-11
@@ -191,6 +192,7 @@ toc = true
    - [SelfImprove-Bench：自改进智能体泛化能力评测](../../updates/2026-11-06/#selfimprove-bench) · 2026-11-06
    - [RSI Arena：基于人类反馈的递归自我改进实验](../../updates/2026-10-30/#rsi-arena) · 2026-10-30
 9. **受控实验基础设施**：将训练、推理、评测和预算服务化，对高噪声更新做阶段归因；隔离可变代码与常驻状态，并记录状态身份、事务边界和研究DAG。
+   - [RSIGames-PlayBench：版本化游戏评测审计](../../updates/2026-12-13/#rsigames-playbench) · 2026-12-13
    - [SearchEvo：递归式搜索脚手架演化](../../updates/2026-12-11/#searchevo) · 2026-12-11
    - [2026年十大RSI论文：可信自改进路线图](../../updates/2026-12-08/#2026-rsi) · 2026-12-08
    - [StageGate-RSI：阶段解耦归因与统计门控](../../updates/2026-12-05/#stagegate-rsi) · 2026-12-05
@@ -270,7 +272,8 @@ toc = true
     - [Recursa：递归自我改进的基础模型系统](../../updates/2026-11-06/#recursa) · 2026-11-06
     - [SwarmRSI：共享失败经验驱动科研智能体群递归自我改进](../../updates/2026-11-05/#swarmrsi) · 2026-11-05
     - [801-30B：将 RSI 引入前沿预训练](../../updates/2026-11-05/#801-30b-rsi) · 2026-11-05
-13. **权重空间更新**：权重编辑适合低成本局部修复，但可回答性下降不等于信息已删除。须用标准基线和重复运行审计概率残留、采样泄露、保留知识与跨任务行为，并支持回退。
+13. **权重空间更新**：权重编辑适合低成本局部修复，但也会形成直接注入未授权行为的攻击面。须审计来源、权重异常、概率残留、知识保留与跨任务行为，并支持回退。
+    - [Weight Space Misfolding：权重编辑攻击威胁](../../updates/2026-12-13/#weight-space-misfolding) · 2026-12-13
     - [编码智能体的权重事实隐藏与恢复](../../updates/2026-12-11/#item-32) · 2026-12-11
     - [AWE-bench：权重编辑可靠性评测](../../updates/2026-12-08/#awe-bench) · 2026-12-08
     - [Autonomous Safety Control：自主闭环权重安全控制](../../updates/2026-12-05/#autonomous-safety-control) · 2026-12-05
@@ -329,7 +332,7 @@ toc = true
     - [Sage-Evolve-Preview：自适应观测驱动持续改进](../../updates/2026-11-20/#sage-evolve-preview) · 2026-11-20
     - [Resolution Hypothesis：评测分辨率瓶颈](../../updates/2026-11-19/#resolution-hypothesis) · 2026-11-19
     - [EVA-RSI：代理考试驱动视频评估自改进](../../updates/2026-11-19/#eva-rsi) · 2026-11-19
-<!-- experience-seen: 2026-12-08/2026-rsi 2026-12-08/anydev-auto 2026-12-08/armil 2026-12-08/awe-bench 2026-12-08/coevo-rsi 2026-12-08/decompile-to-learn 2026-12-08/embrsi-bench 2026-12-08/grsp 2026-12-08/item-73 2026-12-08/minrsi 2026-12-08/rsi4s-bench 2026-12-09/asgm 2026-12-09/draft 2026-12-09/item-15 2026-12-09/item-32 2026-12-09/pesco-rsi 2026-12-09/rsi 2026-12-09/rsi-2 2026-12-09/rsi-2026 2026-12-09/rsi-exam-1-0 2026-12-09/seed-agent 2026-12-09/the-hegel-machine 2026-12-10/adarsi 2026-12-10/rgsp 2026-12-10/rhi 2026-12-11/claude-ai-26 2026-12-11/harnessworld 2026-12-11/item-32 2026-12-11/rci 2026-12-11/rsi 2026-12-11/searchevo 2026-12-12/errorbook-rsi 2026-12-12/item-19 2026-12-12/mini-frontier-lab 2026-12-12/rsi-exam 2026-12-13/agentopt -->
+<!-- experience-seen: 2026-12-08/2026-rsi 2026-12-08/anydev-auto 2026-12-08/armil 2026-12-08/awe-bench 2026-12-08/coevo-rsi 2026-12-08/decompile-to-learn 2026-12-08/embrsi-bench 2026-12-08/grsp 2026-12-08/item-73 2026-12-08/minrsi 2026-12-08/rsi4s-bench 2026-12-09/asgm 2026-12-09/draft 2026-12-09/item-15 2026-12-09/item-32 2026-12-09/pesco-rsi 2026-12-09/rsi 2026-12-09/rsi-2 2026-12-09/rsi-2026 2026-12-09/rsi-exam-1-0 2026-12-09/seed-agent 2026-12-09/the-hegel-machine 2026-12-10/adarsi 2026-12-10/rgsp 2026-12-10/rhi 2026-12-11/claude-ai-26 2026-12-11/harnessworld 2026-12-11/item-32 2026-12-11/rci 2026-12-11/rsi 2026-12-11/searchevo 2026-12-12/errorbook-rsi 2026-12-12/item-19 2026-12-12/mini-frontier-lab 2026-12-12/rsi-exam 2026-12-13/agentopt 2026-12-13/rsigames-playbench 2026-12-13/weight-space-misfolding -->
 <!-- research-experience:end -->
 
 ## 相关工作

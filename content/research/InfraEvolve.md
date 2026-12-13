@@ -149,7 +149,8 @@ toc = true
    - [Infrathon：真实世界长程 AI 基础设施优化智能体基准](../../updates/2026-11-12/#infrathon-ai) · 2026-11-12
    - [ServerBench：编码智能体设计专用 LLM 服务系统的评测基准](../../updates/2026-11-06/#serverbench-llm) · 2026-11-06
    - [RSIGym：面向递归自我改进的真实训练环境](../../updates/2026-11-05/#rsigym) · 2026-11-05
-8. **端到端SLO调度**：智能体服务应按端到端SLO联合决定准入、放置、路由、缓存与在线训练；多实例缓存须按全局预算共享KV块，优先保留可跨实例复用的连续前缀。
+8. **端到端SLO调度**：智能体服务应按端到端SLO联合调度路由、缓存、批处理与在线训练；异步RL只需保持轨迹内策略一致，可用稀疏增量重构混批相邻版本。
+   - [CoRoll：混合版本轨迹批处理](../../updates/2026-12-13/#coroll) · 2026-12-13
    - [CoRE与APP：全局缓存驻留与自适应淘汰](../../updates/2026-12-12/#core-app) · 2026-12-12
    - [CARTA：压缩感知式联合调度](../../updates/2026-12-10/#carta) · 2026-12-10
    - [负载感知式投机训练调度](../../updates/2026-12-03/#item-86) · 2026-12-03
@@ -201,7 +202,7 @@ toc = true
     - [OpenShell：可定制权限的智能体安全运行时](../../updates/2026-12-02/#openshell) · 2026-12-02
     - [Codex 沙箱：跨平台权限隔离](../../updates/2026-11-19/#codex) · 2026-11-19
     - [CubeSandbox：状态化微虚拟机沙箱](../../updates/2026-11-18/#cubesandbox) · 2026-11-18
-<!-- experience-seen: 2026-12-05/agent-memory-scaling-laws 2026-12-05/ascendinfrabench 2026-12-05/autocache 2026-12-05/kacobench 2026-12-05/rsinfer 2026-12-08/anydev-auto 2026-12-08/armil 2026-12-08/ascendllm 2026-12-08/cuda 2026-12-08/ewokos-kuda-gpu 2026-12-08/item-57 2026-12-08/mflashkv-ssd-kv 2026-12-08/nacra 2026-12-08/oak-forge 2026-12-08/sks 2026-12-08/spirit 2026-12-08/statetier 2026-12-09/qscientist 2026-12-09/rider 2026-12-09/sda 2026-12-10/carta 2026-12-10/revolta 2026-12-10/shadowsched 2026-12-11/acemd-engine 2026-12-11/auto-kforge 2026-12-12/bitonic-fp8-nvfp4 2026-12-12/core-app 2026-12-12/kvcc-kv 2026-12-12/stackevolve -->
+<!-- experience-seen: 2026-12-08/anydev-auto 2026-12-08/armil 2026-12-08/ascendllm 2026-12-08/cuda 2026-12-08/ewokos-kuda-gpu 2026-12-08/item-57 2026-12-08/mflashkv-ssd-kv 2026-12-08/nacra 2026-12-08/oak-forge 2026-12-08/sks 2026-12-08/spirit 2026-12-08/statetier 2026-12-09/qscientist 2026-12-09/rider 2026-12-09/sda 2026-12-10/carta 2026-12-10/revolta 2026-12-10/shadowsched 2026-12-11/acemd-engine 2026-12-11/auto-kforge 2026-12-12/bitonic-fp8-nvfp4 2026-12-12/core-app 2026-12-12/kvcc-kv 2026-12-12/stackevolve 2026-12-13/coroll -->
 <!-- research-experience:end -->
 
 ## 相关工作

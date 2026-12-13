@@ -79,6 +79,7 @@ toc = true
    - [编程智能体能否在持续演化中避免遗忘？](../../updates/2026-11-06/#item-94) · 2026-11-06
    - [Continual AutoResearch：智能体能否跨任务持续学习](../../updates/2026-11-06/#continual-autoresearch) · 2026-11-06
 3. **路由隔离任务干扰**：任务规模扩大或域漂移时，按原型、任务簇、域归属或在线可靠性路由隔离适配器、提示、记忆与统计，比共享状态更新更稳；须验接口兼容，并在不确定时回退基座。
+   - [ScePA：球面路由与切比雪夫适配](../../updates/2026-12-13/#scepa) · 2026-12-13
    - [SLED-LoRA：无元数据流式专家发现](../../updates/2026-12-09/#sled-lora) · 2026-12-09
    - [RtR：冻结路由与适配识别解耦](../../updates/2026-12-05/#rtr) · 2026-12-05
    - [PONIX：方差感知专家路由](../../updates/2026-12-05/#ponix) · 2026-12-05
@@ -130,6 +131,7 @@ toc = true
    - [Google「睡眠框架」缓解大模型灾难性遗忘](../../updates/2026-10-31/#google) · 2026-10-31
    - [Google 为大模型引入「睡眠」机制，缓解灾难性遗忘](../../updates/2026-10-30/#google) · 2026-10-30
 5. **选择性自训练适应**：自训练或测试时更新须筛查样本与伪标签并核验方向；无任务奖励时可依赖独立语义约束、可验证的动力学变化或失败反馈，无可靠改进信号则不更新。
+   - [IsoCal-TTA：无标签在线置信度校准](../../updates/2026-12-13/#isocal-tta) · 2026-12-13
    - [AdaBFM：无奖励持续动力适应](../../updates/2026-12-12/#adabfm) · 2026-12-12
    - [CoRed：失败驱动的分布重塑](../../updates/2026-12-11/#cored) · 2026-12-11
    - [VEC-TTA：视觉证据校准式测试时适应](../../updates/2026-12-10/#vec-tta) · 2026-12-10
@@ -274,7 +276,7 @@ toc = true
     - [SelfImprove-Bench：自改进智能体泛化能力评测](../../updates/2026-11-06/#selfimprove-bench) · 2026-11-06
     - [SARBLOH：空间感知主导 ARC-AGI-3 交互推理](../../updates/2026-11-06/#sarbloh-arc-agi-3) · 2026-11-06
     - [规模化 ConceptARC：评估推理模型的概念理解](../../updates/2026-11-06/#conceptarc) · 2026-11-06
-<!-- experience-seen: 2026-12-05/arise 2026-12-05/counterplay 2026-12-05/grc 2026-12-05/item-125 2026-12-05/ponix 2026-12-05/rekap 2026-12-05/rlvr-2 2026-12-05/rtr 2026-12-05/veilgrpo 2026-12-08/agn 2026-12-08/algescope-rl 2026-12-08/blind-rl 2026-12-08/exact-restatements 2026-12-08/feynman-0-flash 2026-12-08/grsp 2026-12-08/idea-gap 2026-12-08/ipd 2026-12-08/item-131 2026-12-08/item-37 2026-12-08/item-64 2026-12-08/minrsi 2026-12-08/mxi-physicl 2026-12-08/panda 2026-12-08/stencil 2026-12-08/style-not-capability 2026-12-08/theory-of-adaptation-and-retention 2026-12-08/webarena-drift 2026-12-08/zgcm-1-5-27b 2026-12-09/arc 2026-12-09/ewc-ia3 2026-12-09/game2bot 2026-12-09/pairs 2026-12-09/reembody 2026-12-09/routedumb 2026-12-09/seed-agent 2026-12-09/sled-lora 2026-12-09/spm 2026-12-09/tpsda 2026-12-09/trsd 2026-12-09/weld 2026-12-10/skill-discovery 2026-12-10/the-factorization-was-the-circuit-crt 2026-12-10/vac 2026-12-10/vec-tta 2026-12-11/cored 2026-12-11/erasure-index 2026-12-12/adabfm 2026-12-12/errorbook-rsi 2026-12-12/explain-first-abstain-less 2026-12-12/item-46 2026-12-12/item-62 2026-12-12/item-67 2026-12-12/opsd 2026-12-12/r-lora-lora 2026-12-12/rsi-exam 2026-12-12/topolearner -->
+<!-- experience-seen: 2026-12-08/agn 2026-12-08/algescope-rl 2026-12-08/blind-rl 2026-12-08/exact-restatements 2026-12-08/feynman-0-flash 2026-12-08/grsp 2026-12-08/idea-gap 2026-12-08/ipd 2026-12-08/item-131 2026-12-08/item-37 2026-12-08/item-64 2026-12-08/minrsi 2026-12-08/mxi-physicl 2026-12-08/panda 2026-12-08/stencil 2026-12-08/style-not-capability 2026-12-08/theory-of-adaptation-and-retention 2026-12-08/webarena-drift 2026-12-08/zgcm-1-5-27b 2026-12-09/arc 2026-12-09/ewc-ia3 2026-12-09/game2bot 2026-12-09/pairs 2026-12-09/reembody 2026-12-09/routedumb 2026-12-09/seed-agent 2026-12-09/sled-lora 2026-12-09/spm 2026-12-09/tpsda 2026-12-09/trsd 2026-12-09/weld 2026-12-10/skill-discovery 2026-12-10/the-factorization-was-the-circuit-crt 2026-12-10/vac 2026-12-10/vec-tta 2026-12-11/cored 2026-12-11/erasure-index 2026-12-12/adabfm 2026-12-12/errorbook-rsi 2026-12-12/explain-first-abstain-less 2026-12-12/item-46 2026-12-12/item-62 2026-12-12/item-67 2026-12-12/opsd 2026-12-12/r-lora-lora 2026-12-12/rsi-exam 2026-12-12/topolearner 2026-12-13/isocal-tta 2026-12-13/scepa -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -107,6 +107,7 @@ toc = true
    - [智能体机器人自学习中的模型、技能、反馈与课程控制研究](../../updates/2026-11-12/#item-202) · 2026-11-12
    - [Rollback：世界模型中的经验回溯与策略改进](../../updates/2026-10-29/#rollback) · 2026-10-29
 4. **自动仿真审计**：自动生成环境与轨迹不能只扩采样量；应优先扩展空间结构分布，并审计去重、可解性、物理执行与接触时序；资产失败修复应沉淀为物理类型化规则。
+   - [DriveVerse：闭环驾驶世界模型](../../updates/2026-12-13/#driveverse) · 2026-12-13
    - [Real2Worlds2Real：自建仿真反哺真机](../../updates/2026-12-12/#real2worlds2real) · 2026-12-12
    - [AHa-3D：三维工具反馈精修](../../updates/2026-12-12/#aha-3d) · 2026-12-12
    - [RoboCodeVerse：仿真验证的关节资产代码化](../../updates/2026-12-08/#robocodeverse) · 2026-12-08
@@ -257,7 +258,7 @@ toc = true
     - [OVOGO：离线价值引导生成优化](../../updates/2026-11-25/#ovogo) · 2026-11-25
     - [JKO-GRPO：Wasserstein近端更新](../../updates/2026-11-25/#jko-grpo-wasserstein) · 2026-11-25
     - [强化学习扩展通用机器人策略的多任务改进能力](../../updates/2026-11-06/#item-25) · 2026-11-06
-<!-- experience-seen: 2026-12-05/arise 2026-12-05/evipilot 2026-12-05/handoffselect 2026-12-05/item-40 2026-12-05/l2d 2026-12-05/loei 2026-12-05/navbrain-vln 2026-12-05/pass-critic 2026-12-05/pat-vla 2026-12-05/ponix 2026-12-05/rekap 2026-12-05/rrl-ac 2026-12-05/usdcraft-v2 2026-12-08/aopsi 2026-12-08/embrsi-bench 2026-12-08/mxi-physicl 2026-12-08/robocodeverse 2026-12-08/snowball 2026-12-08/social-harness 2026-12-08/spirit-v1-8 2026-12-08/steeringrsi 2026-12-08/teamflowrl 2026-12-08/what-if-weights 2026-12-09/game2bot 2026-12-09/kinex 2026-12-09/patch-don-t-retrain 2026-12-09/pivot 2026-12-09/raem 2026-12-09/reembody 2026-12-09/robocommons 2026-12-09/s-mem 2026-12-10/adarsi 2026-12-10/dexwam 2026-12-10/edit 2026-12-10/herm-vla 2026-12-10/hy-embodied-apexio-1-0 2026-12-10/robomemo 2026-12-11/kairos-3-2 2026-12-11/phycoder 2026-12-11/robot-daily-exam 2026-12-11/roma 2026-12-12/aha-3d 2026-12-12/ec-scac 2026-12-12/emelia 2026-12-12/graphgit 2026-12-12/midivla 2026-12-12/pyrua-coder-1-0 2026-12-12/real2worlds2real 2026-12-12/the-vase-test -->
+<!-- experience-seen: 2026-12-08/aopsi 2026-12-08/embrsi-bench 2026-12-08/mxi-physicl 2026-12-08/robocodeverse 2026-12-08/snowball 2026-12-08/social-harness 2026-12-08/spirit-v1-8 2026-12-08/steeringrsi 2026-12-08/teamflowrl 2026-12-08/what-if-weights 2026-12-09/game2bot 2026-12-09/kinex 2026-12-09/patch-don-t-retrain 2026-12-09/pivot 2026-12-09/raem 2026-12-09/reembody 2026-12-09/robocommons 2026-12-09/s-mem 2026-12-10/adarsi 2026-12-10/dexwam 2026-12-10/edit 2026-12-10/herm-vla 2026-12-10/hy-embodied-apexio-1-0 2026-12-10/robomemo 2026-12-11/kairos-3-2 2026-12-11/phycoder 2026-12-11/robot-daily-exam 2026-12-11/roma 2026-12-12/aha-3d 2026-12-12/ec-scac 2026-12-12/emelia 2026-12-12/graphgit 2026-12-12/midivla 2026-12-12/pyrua-coder-1-0 2026-12-12/real2worlds2real 2026-12-12/the-vase-test 2026-12-13/driveverse -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -72,6 +72,7 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
    - [智能体辅助气候模型权重编辑](../../updates/2026-12-02/#item-60) · 2026-12-02
    - [Weight Coding：智能体直接编辑模型权重](../../updates/2026-11-25/#weight-coding) · 2026-11-25
 4. **数学证明可信链**：AI生成、搜索或重构形式证明时，应以可执行契约锁定最终数学语义，并核查上游依赖、人类可读解释、独立复现与多内核结果；搜索证书须可独立检查，可编译不等于语义正确。
+   - [OpenAI数学手稿：算术张量几何证猜想](../../updates/2026-12-13/#openai) · 2026-12-13
    - [Riemann Proof Atlas：分布式形式证明审计](../../updates/2026-12-08/#riemann-proof-atlas) · 2026-12-08
    - [光滑四维庞加莱猜想：AI辅助形式化反证](../../updates/2026-12-08/#item-22) · 2026-12-08
    - [formal-papers：论文形式化批量核验](../../updates/2026-12-08/#formal-papers) · 2026-12-08
@@ -150,7 +151,7 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
     - [EvoScore：进化装箱评分规则](../../updates/2026-11-30/#evoscore) · 2026-11-30
 15. **稀缺评测校准**：真实评测稀缺时，可用持续校准的本地代理维持递归改进；人类应解释稀缺反馈并纠偏代理，而非逐步代做方法设计。
     - [Praxist-RA：人类引导递归改进](../../updates/2026-12-01/#praxist-ra) · 2026-12-01
-<!-- experience-seen: 2026-12-05/autocon 2026-12-05/beyond-the-implant 2026-12-05/hy4 2026-12-05/item-23 2026-12-05/not-worth-the-effort-ai 2026-12-05/physical-coding 2026-12-05/post-ai-cryptography 2026-12-05/skilltide 2026-12-08/3agamefactory-vfx 2026-12-08/adage 2026-12-08/agentcr 2026-12-08/arc 2026-12-08/biomedeureka 2026-12-08/claude-code 2026-12-08/cogentic 2026-12-08/cotap 2026-12-08/dot 2026-12-08/evosva 2026-12-08/formal-papers 2026-12-08/item-153 2026-12-08/item-22 2026-12-08/llm-mw 2026-12-08/nova 2026-12-08/popevo 2026-12-08/prism 2026-12-08/qbx 2026-12-08/riemann-proof-atlas 2026-12-09/draft 2026-12-09/gwskills-jev 2026-12-09/item-15 2026-12-09/item-96 2026-12-09/make-no-mistakes 2026-12-09/selas 2026-12-09/vidu-s3 2026-12-10/astra 2026-12-10/graph-grounded-llm-agent 2026-12-10/wearact 2026-12-11/acemd-engine 2026-12-11/claude-ai-26 2026-12-11/coding2anything 2026-12-12/auto-evolved-kits 2026-12-12/claude-duet 2026-12-12/crestal 2026-12-12/d-test 2026-12-12/item-19 2026-12-12/joyai-retail-vl 2026-12-12/loopwriter 2026-12-12/openai 2026-12-12/recthry -->
+<!-- experience-seen: 2026-12-08/3agamefactory-vfx 2026-12-08/adage 2026-12-08/agentcr 2026-12-08/arc 2026-12-08/biomedeureka 2026-12-08/claude-code 2026-12-08/cogentic 2026-12-08/cotap 2026-12-08/dot 2026-12-08/evosva 2026-12-08/formal-papers 2026-12-08/item-153 2026-12-08/item-22 2026-12-08/llm-mw 2026-12-08/nova 2026-12-08/popevo 2026-12-08/prism 2026-12-08/qbx 2026-12-08/riemann-proof-atlas 2026-12-09/draft 2026-12-09/gwskills-jev 2026-12-09/item-15 2026-12-09/item-96 2026-12-09/make-no-mistakes 2026-12-09/selas 2026-12-09/vidu-s3 2026-12-10/astra 2026-12-10/graph-grounded-llm-agent 2026-12-10/wearact 2026-12-11/acemd-engine 2026-12-11/claude-ai-26 2026-12-11/coding2anything 2026-12-12/auto-evolved-kits 2026-12-12/claude-duet 2026-12-12/crestal 2026-12-12/d-test 2026-12-12/item-19 2026-12-12/joyai-retail-vl 2026-12-12/loopwriter 2026-12-12/openai 2026-12-12/recthry 2026-12-13/openai -->
 <!-- research-experience:end -->
 
 ## 相关工作
