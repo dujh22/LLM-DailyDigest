@@ -117,7 +117,7 @@ toc = true
    - [扩散智能发布350亿参数Agent模型Clover-35B-A3B](../../updates/2026-10-30/#350-agent-clover-35b-a3b) · 2026-10-30
    - [蚂蚁百灵开源面向 Personal Agent 的 Ling-3.1-flash-1019](../../updates/2026-10-29/#personal-agent-ling-3-1-flash-1019) · 2026-10-29
 3. **动态分配推理计算**：低延迟模型应按输入、词元、步骤、阶段或任务时长分配计算；长任务可拆为实时前台与异步后台，最终承诺待证据确认，分布偏移时按成员可靠性门控。
-   - [GPT-6.3 Astra：24小时持久推理](../../updates/2026-12-13/#gpt-6-3-astra-24) · 2026-12-13
+   - [GPT-6.3 Astra：持久自主执行](../../updates/2026-12-13/#gpt-6-3-astra) · 2026-12-13
    - [GPT-6.3 Astra：原生音视频与持续执行](../../updates/2026-12-12/#gpt-6-3-astra) · 2026-12-12
    - [Sophon-Realtime v2：主播—制片人边想边说](../../updates/2026-12-10/#sophon-realtime-v2) · 2026-12-10
    - [Sage-Interaction：异步前后台任务委派](../../updates/2026-12-03/#sage-interaction) · 2026-12-03
@@ -351,7 +351,7 @@ toc = true
     - [商汤开源循环架构模型 SenseNova Loop-9B-Preview](../../updates/2026-11-03/#sensenova-loop-9b-preview) · 2026-11-03
     - [LARC：统一多模态模型的连续空间潜在推理](../../updates/2026-11-03/#larc) · 2026-11-03
     - [Mistral发布万亿参数开放权重模型Large 4](../../updates/2026-10-31/#mistral-large-4) · 2026-10-31
-<!-- experience-seen: 2026-12-08/blip-3d 2026-12-08/easyswitch 2026-12-08/edgerock-4b 2026-12-08/latent-depth-recursion 2026-12-08/minimax-m4 2026-12-08/msa2 2026-12-08/pok-world 2026-12-08/spirit-v1-8 2026-12-08/vlx-decide 2026-12-08/zoooo-wm 2026-12-09/causilo-1-5 2026-12-09/lt-flt-kv 2026-12-09/manyup 2026-12-09/nullspan 2026-12-09/relpo 2026-12-09/rv-wsp 2026-12-09/scale 2026-12-09/sda 2026-12-09/unified-continuous-diffusion 2026-12-09/unigaussiangpt 2026-12-09/vidu-s3 2026-12-10/code-any-shape 2026-12-10/edenlive 2026-12-10/fuxi 2026-12-10/metromesh 2026-12-10/rfs 2026-12-10/sophon-realtime-v2 2026-12-10/vectaix-c1 2026-12-11/activation-contexts 2026-12-11/causalvit 2026-12-11/crossbow 2026-12-11/kairos-3-2 2026-12-11/mimimo 2026-12-11/samtok-v2 2026-12-11/wemm-embedding-omni 2026-12-12/aixdecision-4b 2026-12-12/fm-pochi-32b 2026-12-12/gpt-6-3-astra 2026-12-12/joyai-retail-vl 2026-12-12/loopbit 2026-12-12/midivla 2026-12-12/object-anchor 2026-12-12/pyrua-coder-1-0 2026-12-12/qbs 2026-12-12/qwen-svg 2026-12-12/struc-svg 2026-12-13/gpt-6-3-astra-24 2026-12-13/lingsante-3-1-flash 2026-12-13/loopexit -->
+<!-- experience-seen: 2026-12-08/blip-3d 2026-12-08/easyswitch 2026-12-08/edgerock-4b 2026-12-08/latent-depth-recursion 2026-12-08/minimax-m4 2026-12-08/msa2 2026-12-08/pok-world 2026-12-08/spirit-v1-8 2026-12-08/vlx-decide 2026-12-08/zoooo-wm 2026-12-09/causilo-1-5 2026-12-09/lt-flt-kv 2026-12-09/manyup 2026-12-09/nullspan 2026-12-09/relpo 2026-12-09/rv-wsp 2026-12-09/scale 2026-12-09/sda 2026-12-09/unified-continuous-diffusion 2026-12-09/unigaussiangpt 2026-12-09/vidu-s3 2026-12-10/code-any-shape 2026-12-10/edenlive 2026-12-10/fuxi 2026-12-10/metromesh 2026-12-10/rfs 2026-12-10/sophon-realtime-v2 2026-12-10/vectaix-c1 2026-12-11/activation-contexts 2026-12-11/causalvit 2026-12-11/crossbow 2026-12-11/kairos-3-2 2026-12-11/mimimo 2026-12-11/samtok-v2 2026-12-11/wemm-embedding-omni 2026-12-12/aixdecision-4b 2026-12-12/fm-pochi-32b 2026-12-12/gpt-6-3-astra 2026-12-12/joyai-retail-vl 2026-12-12/loopbit 2026-12-12/midivla 2026-12-12/object-anchor 2026-12-12/pyrua-coder-1-0 2026-12-12/qbs 2026-12-12/qwen-svg 2026-12-12/struc-svg 2026-12-13/gpt-6-3-astra 2026-12-13/gpt-6-3-astra-24 2026-12-13/lingsante-3-1-flash 2026-12-13/loopexit -->
 <!-- research-experience:end -->
 
 ## 相关工作
