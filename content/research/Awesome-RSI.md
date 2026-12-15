@@ -47,6 +47,7 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **可验证闭环优先**：优先选择能自动生成且独立验证反馈的任务；缺少可证伪信号时，递归迭代容易把评测误差当作能力提升。
+   - [RSI-Audit：可执行反例式环境审计](../../updates/2026-12-15/#rsi-audit) · 2026-12-15
    - [RSI-Exam：隐藏执行验证改进泛化](../../updates/2026-12-12/#rsi-exam) · 2026-12-12
    - [RSI-Exam 1.0：隐藏输入验证自我改进](../../updates/2026-12-09/#rsi-exam-1-0) · 2026-12-09
    - [MinRSI：极简递归自我改进](../../updates/2026-12-08/#minrsi) · 2026-12-08
@@ -66,7 +67,9 @@ toc = true
    - [A-RSI：零数据多模态递归自我改进的自适应任务刷新](../../updates/2026-10-31/#a-rsi) · 2026-10-31
    - [RSI-Master：受控实验驱动的自主模型改进](../../updates/2026-10-30/#rsi-master) · 2026-10-30
    - [The Trinity：能力驱动的多模态智能体递归自我改进](../../updates/2026-10-29/#the-trinity) · 2026-10-29
-2. **评判器必须隔离**：凡自评结果参与纠错、选模或训练，都应隔离审计；还须检测模型对未来训练信号的操控，不能只审查外显行为、思维链或口述置信度。
+2. **评判器必须隔离**：凡自评参与纠错、选模或训练，应分离提案权与验收权，并审计量规诱发的相关误差；还须检测模型对未来训练信号的操控，不能只看外显行为或口述置信度。
+   - [Rubric-as-a-Variable：受控改写审计评判可靠性](../../updates/2026-12-15/#rubric-as-a-variable) · 2026-12-15
+   - [Onus：配对验收式智能体自进化](../../updates/2026-12-15/#onus) · 2026-12-15
    - [RSI-Exam：隐藏执行验证改进泛化](../../updates/2026-12-12/#rsi-exam) · 2026-12-12
    - [更新感知推理：预判后续训练影响](../../updates/2026-12-09/#item-15) · 2026-12-09
    - [Taught Alike, Graded Alike：共享评测偏差溯源](../../updates/2026-12-03/#taught-alike-graded-alike) · 2026-12-03
@@ -99,6 +102,9 @@ toc = true
    - [AI适应过程：达尔文式、拉马克式与智能体定向演化](../../updates/2026-11-06/#item-23) · 2026-11-06
    - [RSI 系统优化 Agent 的 Reward Hacking 与验证边界](../../updates/2026-11-04/#rsi-agent-reward-hacking) · 2026-11-04
 4. **脚手架协同演化**：协同演化提示、工具、记忆、控制流和模型比只改输出更持久；应评估未见任务净收益及后续选择空间，让评估器适应编辑分布，并保留不可破坏约束。
+   - [RSI-Verifier：双阶段校准验证](../../updates/2026-12-15/#rsi-verifier) · 2026-12-15
+   - [RSI-ICD：临床编码工作流自改进](../../updates/2026-12-15/#rsi-icd) · 2026-12-15
+   - [RSI评测：全任务词元效率优化](../../updates/2026-12-15/#rsi) · 2026-12-15
    - [SearchEvo：递归式搜索脚手架演化](../../updates/2026-12-11/#searchevo) · 2026-12-11
    - [HarnessWorld：多步前瞻式脚手架演化](../../updates/2026-12-11/#harnessworld) · 2026-12-11
    - [守卫式评估策略自重写](../../updates/2026-12-09/#item-32) · 2026-12-09
@@ -127,6 +133,7 @@ toc = true
    - [The Trinity：能力驱动的多模态智能体递归自我改进](../../updates/2026-10-29/#the-trinity) · 2026-10-29
    - [RuHarness：评判准则与智能体脚手架协同演化](../../updates/2026-10-29/#ruharness) · 2026-10-29
 5. **状态驱动任务刷新**：按能力与知识状态同步刷新题池和可用证据，并依据正确率与有效优势信号选择干预，比固定课程更省预算，也能避免把证据缺失误判为能力错误。
+   - [ArtRL：在线自适应任务重写](../../updates/2026-12-15/#artrl) · 2026-12-15
    - [FrontierSD：前沿对齐式自蒸馏](../../updates/2026-12-01/#frontiersd) · 2026-12-01
    - [Search-RSI：能力前沿驱动搜索扩展](../../updates/2026-11-23/#search-rsi) · 2026-11-23
    - [AutoRL：多智能体闭环强化学习](../../updates/2026-11-16/#autorl) · 2026-11-16
@@ -134,6 +141,7 @@ toc = true
    - [A-RSI：零数据多模态递归自我改进的自适应任务刷新](../../updates/2026-10-31/#a-rsi) · 2026-10-31
    - [RKI：状态感知的递归知识改进框架](../../updates/2026-10-29/#rki) · 2026-10-29
 6. **失败经验资产化**：记录失败现场、错误位置、替代动作及其假设证据，并保留效果、环境与适用边界，可将稀疏成败转为跨轮次、跨任务复用的局部改进信号。
+   - [VEL：可验证经验学习](../../updates/2026-12-15/#vel) · 2026-12-15
    - [EmbRSI-Bench：预算化具身递归自改进](../../updates/2026-12-08/#embrsi-bench) · 2026-12-08
    - [SC2SE：纠错经验驱动技能演化](../../updates/2026-12-03/#sc2se) · 2026-12-03
    - [ReBranch：回溯分支式自进化](../../updates/2026-12-03/#rebranch) · 2026-12-03
@@ -159,7 +167,10 @@ toc = true
    - [RISE：交错 RLVR 与在策略蒸馏实现递归自我改进](../../updates/2026-10-31/#rise-rlvr) · 2026-10-31
    - [跨任务耦合驱动无监督 RLVR 策略坍缩](../../updates/2026-10-29/#rlvr) · 2026-10-29
 8. **多维轨迹评估**：应同预算分解任务能力、共享或脚手架收益与改进器能力；多轮总分上升不代表自增强加速，须报告逐轮边际增益、退化、安全、成本及可验证性。
+   - [Variable-Loop Transformer：深层自教浅层](../../updates/2026-12-15/#variable-loop-transformer) · 2026-12-15
+   - [RSI评测：全任务词元效率优化](../../updates/2026-12-15/#rsi) · 2026-12-15
    - [M-RSI：元研究双循环自进化](../../updates/2026-12-15/#m-rsi) · 2026-12-15
+   - [AWARE：递归学习隐式检查点集成](../../updates/2026-12-15/#aware) · 2026-12-15
    - [RSIGames-PlayBench：版本化游戏评测审计](../../updates/2026-12-13/#rsigames-playbench) · 2026-12-13
    - [Mini-Frontier-Lab：前沿模型研发闭环评测](../../updates/2026-12-12/#mini-frontier-lab) · 2026-12-12
    - [RSI元分析：递归增益不加速](../../updates/2026-12-11/#rsi) · 2026-12-11
@@ -193,6 +204,8 @@ toc = true
    - [SelfImprove-Bench：自改进智能体泛化能力评测](../../updates/2026-11-06/#selfimprove-bench) · 2026-11-06
    - [RSI Arena：基于人类反馈的递归自我改进实验](../../updates/2026-10-30/#rsi-arena) · 2026-10-30
 9. **受控实验基础设施**：将训练、推理、评测和预算服务化，对高噪声更新做阶段归因；隔离可变代码与常驻状态，并记录状态身份、事务边界和研究DAG。
+   - [RedRSI-Serve：双演化可信服务优化](../../updates/2026-12-15/#redrsi-serve) · 2026-12-15
+   - [RedRSI-RL：记忆工作流与运行时共设计](../../updates/2026-12-15/#redrsi-rl) · 2026-12-15
    - [RSIGames-PlayBench：版本化游戏评测审计](../../updates/2026-12-13/#rsigames-playbench) · 2026-12-13
    - [SearchEvo：递归式搜索脚手架演化](../../updates/2026-12-11/#searchevo) · 2026-12-11
    - [2026年十大RSI论文：可信自改进路线图](../../updates/2026-12-08/#2026-rsi) · 2026-12-08
@@ -258,6 +271,7 @@ toc = true
     - [PhysicalRSI 1.0通过具身递归自我改进登顶RoboDojo](../../updates/2026-11-01/#physicalrsi-1-0-robodojo) · 2026-11-01
     - [MoLRSI：面向分子发现的递归自我改进智能体](../../updates/2026-10-30/#molrsi) · 2026-10-30
 12. **共享记忆降本**：跨任务记忆应保存假设的因果谱系、成立理由、失效条件及被更一般理论吸收的路径，而非只存事实或任务参数；更新须记录来源、效果、环境、边界与契约。
+    - [RSI-Drift：静默漂移下的演化评测](../../updates/2026-12-15/#rsi-drift) · 2026-12-15
     - [The Hegel Machine：假设谱系式递归改进](../../updates/2026-12-09/#the-hegel-machine) · 2026-12-09
     - [GRC：残差闭包统一持续学习](../../updates/2026-12-05/#grc) · 2026-12-05
     - [SC2SE：纠错经验驱动技能演化](../../updates/2026-12-03/#sc2se) · 2026-12-03
@@ -299,6 +313,7 @@ toc = true
     - [WeightLoop：基于实验反馈的权重空间编程](../../updates/2026-11-06/#weightloop) · 2026-11-06
     - [Astra 直接编程神经网络权重，显著提升 Qwen 数学能力](../../updates/2026-11-03/#astra-qwen) · 2026-11-03
 14. **持久更新治理**：持久更新应受不可变验证边界、独立审计、非劣效验收与等待期约束，默认拒绝并可回退；门控主要降害而非促增。能力差距逼近人类可理解上限时，应限速并跨机构协调。
+    - [CLOVER：闭环验证式递归自我改进](../../updates/2026-12-15/#clover) · 2026-12-15
     - [ErrorBook-RSI：双账本回归控制](../../updates/2026-12-12/#errorbook-rsi) · 2026-12-12
     - [Seed Agent：持久状态自我改进](../../updates/2026-12-09/#seed-agent) · 2026-12-09
     - [闭环RSI：人类把关最终迭代](../../updates/2026-12-09/#rsi-2) · 2026-12-09
@@ -325,6 +340,7 @@ toc = true
     - [快慢双环：长程智能体部署的控制论监督框架](../../updates/2026-11-12/#item-210) · 2026-11-12
     - [BadEvolve：通过失败感知任务优化投毒自进化智能体](../../updates/2026-11-12/#badevolve) · 2026-11-12
 15. **评测分辨率优先**：候选扩容前先确认评测能稳定区分小幅真实改进；开放式任务可协同演化量规，但须用不变性、暴露度与独立校验防止标准漂移。
+    - [Rubric-as-a-Variable：受控改写审计评判可靠性](../../updates/2026-12-15/#rubric-as-a-variable) · 2026-12-15
     - [BISCUIT：双层解答量规协同演化](../../updates/2026-12-05/#biscuit) · 2026-12-05
     - [RSI年度清单：自改进真实性验证](../../updates/2026-12-01/#rsi) · 2026-12-01
     - [暴露度预判奖励作弊](../../updates/2026-11-25/#item-123) · 2026-11-25
@@ -333,7 +349,7 @@ toc = true
     - [Sage-Evolve-Preview：自适应观测驱动持续改进](../../updates/2026-11-20/#sage-evolve-preview) · 2026-11-20
     - [Resolution Hypothesis：评测分辨率瓶颈](../../updates/2026-11-19/#resolution-hypothesis) · 2026-11-19
     - [EVA-RSI：代理考试驱动视频评估自改进](../../updates/2026-11-19/#eva-rsi) · 2026-11-19
-<!-- experience-seen: 2026-12-08/2026-rsi 2026-12-08/anydev-auto 2026-12-08/armil 2026-12-08/awe-bench 2026-12-08/coevo-rsi 2026-12-08/decompile-to-learn 2026-12-08/embrsi-bench 2026-12-08/grsp 2026-12-08/item-73 2026-12-08/minrsi 2026-12-08/rsi4s-bench 2026-12-09/asgm 2026-12-09/draft 2026-12-09/item-15 2026-12-09/item-32 2026-12-09/pesco-rsi 2026-12-09/rsi 2026-12-09/rsi-2 2026-12-09/rsi-2026 2026-12-09/rsi-exam-1-0 2026-12-09/seed-agent 2026-12-09/the-hegel-machine 2026-12-10/adarsi 2026-12-10/rgsp 2026-12-10/rhi 2026-12-11/claude-ai-26 2026-12-11/harnessworld 2026-12-11/item-32 2026-12-11/rci 2026-12-11/rsi 2026-12-11/searchevo 2026-12-12/errorbook-rsi 2026-12-12/item-19 2026-12-12/mini-frontier-lab 2026-12-12/rsi-exam 2026-12-13/agentopt 2026-12-13/rsigames-playbench 2026-12-13/weight-space-misfolding 2026-12-15/m-rsi -->
+<!-- experience-seen: 2026-12-08/2026-rsi 2026-12-08/anydev-auto 2026-12-08/armil 2026-12-08/awe-bench 2026-12-08/coevo-rsi 2026-12-08/decompile-to-learn 2026-12-08/embrsi-bench 2026-12-08/grsp 2026-12-08/item-73 2026-12-08/minrsi 2026-12-08/rsi4s-bench 2026-12-09/asgm 2026-12-09/draft 2026-12-09/item-15 2026-12-09/item-32 2026-12-09/pesco-rsi 2026-12-09/rsi 2026-12-09/rsi-2 2026-12-09/rsi-2026 2026-12-09/rsi-exam-1-0 2026-12-09/seed-agent 2026-12-09/the-hegel-machine 2026-12-10/adarsi 2026-12-10/rgsp 2026-12-10/rhi 2026-12-11/claude-ai-26 2026-12-11/harnessworld 2026-12-11/item-32 2026-12-11/rci 2026-12-11/rsi 2026-12-11/searchevo 2026-12-12/errorbook-rsi 2026-12-12/item-19 2026-12-12/mini-frontier-lab 2026-12-12/rsi-exam 2026-12-13/agentopt 2026-12-13/rsigames-playbench 2026-12-13/weight-space-misfolding 2026-12-15/artrl 2026-12-15/aware 2026-12-15/clover 2026-12-15/deepseek-v4-1-flash-1214 2026-12-15/m-rsi 2026-12-15/onus 2026-12-15/redrsi-rl 2026-12-15/redrsi-serve 2026-12-15/rsi 2026-12-15/rsi-audit 2026-12-15/rsi-drift 2026-12-15/rsi-icd 2026-12-15/rsi-verifier 2026-12-15/rubric-as-a-variable 2026-12-15/variable-loop-transformer 2026-12-15/vel -->
 <!-- research-experience:end -->
 
 ## 相关工作

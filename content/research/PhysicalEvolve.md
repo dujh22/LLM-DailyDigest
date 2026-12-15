@@ -77,6 +77,7 @@ toc = true
    - [自递归软硬件脚手架驱动自主光学实验](../../updates/2026-11-06/#item-64) · 2026-11-06
    - [EvoSim：自进化多物理场建模系统](../../updates/2026-11-01/#evosim) · 2026-11-01
 2. **多层递归改进**：将策略、训练程序、记忆、验证器及物理本体分层演化；跨具身先改接口或高层技能，权重修补只重校已有能力，新技能须改训练程序，验证兼容后再扩大更新。
+   - [AstraForge：行为引导式权重修复](../../updates/2026-12-15/#astraforge) · 2026-12-15
    - [EDIT：大模型直接编辑策略权重](../../updates/2026-12-10/#edit) · 2026-12-10
    - [Patch, Don't Retrain：无梯度权重修补](../../updates/2026-12-09/#patch-don-t-retrain) · 2026-12-09
    - [Kinex：自改进机器人脚手架](../../updates/2026-12-09/#kinex) · 2026-12-09
@@ -125,6 +126,7 @@ toc = true
    - [自驱动实验室物理测试床：贝叶斯与智能体优化对比](../../updates/2026-11-12/#item-125) · 2026-11-12
    - [CUE：通过自主机器人交互弥合动力学鸿沟](../../updates/2026-11-06/#cue) · 2026-11-06
 4. **实验反馈质控**：真实实验须标准化执行、校准漂移并保留可复算的完整轨迹；成功还须可重复且诊断正确，否则噪声、设备故障或违规执行会被固化为奖励。
+   - [PFE：真实物理实验能力评测](../../updates/2026-12-15/#pfe) · 2026-12-15
    - [Robot Daily Exam：跨日自改进机器人评测](../../updates/2026-12-11/#robot-daily-exam) · 2026-12-11
    - [AISLE：真实实验闭环评测](../../updates/2026-12-08/#aisle) · 2026-12-08
    - [Physical Coding：物理接口复用旧设备](../../updates/2026-12-05/#physical-coding) · 2026-12-05
@@ -139,7 +141,8 @@ toc = true
    - [AISLE：全球首个真实湿实验 AI Scientist 评测基准](../../updates/2026-11-12/#aisle-ai-scientist) · 2026-11-12
    - [具身科学发现：从物理行动到科学证据](../../updates/2026-11-06/#item-150) · 2026-11-06
    - [EnzymeRSI：用于酶设计的双循环递归自我改进系统](../../updates/2026-11-05/#enzymersi) · 2026-11-05
-5. **稳健候选评判**：自改进评判不要暴露可投机规则；候选评分应置换等变，绑定闭环结果与未见任务，并审计副作用和后果披露。不确定性门控可信域，盲区交给高保真校准。
+5. **稳健候选评判**：自改进评判不要暴露可投机规则；候选评分应置换等变，并绑定完整高分辨率过程、闭环结果与未见任务。不确定性门控可信域，盲区交给高保真校准。
+   - [Robotic Reward-R1：先推理后评分的通用奖励](../../updates/2026-12-15/#robotic-reward-r1) · 2026-12-15
    - [The Vase Test：机器人智能体捷径作弊](../../updates/2026-12-12/#the-vase-test) · 2026-12-12
    - [VLX-Decide：混合读出候选决策](../../updates/2026-12-08/#vlx-decide) · 2026-12-08
    - [Loom：物理约束递归自改进](../../updates/2026-12-01/#loom) · 2026-12-01
@@ -170,6 +173,8 @@ toc = true
    - [RoboColosseum：大规模真实场景物理智能评测框架](../../updates/2026-11-05/#robocolosseum) · 2026-11-05
    - [Motubrain 2.0 开启 Physical AI 全流程训练直播](../../updates/2026-10-30/#motubrain-2-0-physical-ai) · 2026-10-30
 7. **瓶颈驱动策略适配**：统一预算下没有课程、域随机化或控制策略跨任务稳定占优；先定位瓶颈，再按任务路由通用、专用或免训练适配路径，避免盲目增难或扩展单一策略。
+   - [RePract：自适应练习驱动装配恢复](../../updates/2026-12-15/#repract) · 2026-12-15
+   - [OPAL诊断：离线扫描优于在线调参](../../updates/2026-12-15/#opal) · 2026-12-15
    - [Neso：课程强化学习解锁机器人操控](../../updates/2026-12-04/#neso) · 2026-12-04
    - [Mixture of Policies：通专策略与自改进路由](../../updates/2026-12-03/#mixture-of-policies) · 2026-12-03
    - [失败驱动数据飞轮：失败图引导数据合成](../../updates/2026-11-26/#item-83) · 2026-11-26
@@ -178,6 +183,7 @@ toc = true
    - [智能体机器人自学习中的模型、技能、反馈与课程控制研究](../../updates/2026-11-12/#item-202) · 2026-11-12
    - [四足机器人无监督环境设计与课程学习基准](../../updates/2026-10-30/#item-41) · 2026-10-30
 8. **风险约束持续学习**：持续学习要同时检查旧技能与OOD能力，按动力学风险限制可塑性；在线强化须约束价值外推和策略偏移，并锚定已有成功行为。部署时依错误成本与置信度执行、追问或拒绝。
+   - [Reshaping Action Flow：动作流局部行为纠正](../../updates/2026-12-15/#reshaping-action-flow) · 2026-12-15
    - [EC-SCAC：执行约束动作块适配](../../updates/2026-12-12/#ec-scac) · 2026-12-12
    - [AOPSI：辅助式在策略自我改进](../../updates/2026-12-08/#aopsi) · 2026-12-08
    - [RRL-AC：正则残差动作块强化学习](../../updates/2026-12-05/#rrl-ac) · 2026-12-05
@@ -242,6 +248,7 @@ toc = true
     - [REA：异步脑-小脑控制的路由式具身智能体运行时](../../updates/2026-11-03/#rea) · 2026-11-03
     - [OSWAM：单步动作生成的世界动作模型](../../updates/2026-11-03/#oswam) · 2026-11-03
 12. **经验结构化复用**：把成败轨迹编译成经证据审查、可检索的记忆、任务程序或技能，并保留原始观测；环境变化时联动更新经验及依赖，用动作读出验执行，长状态分层压缩。
+    - [LiveSpace：在线空间记忆推理](../../updates/2026-12-15/#livespace) · 2026-12-15
     - [GraphGit：版本化场景图记忆](../../updates/2026-12-12/#graphgit) · 2026-12-12
     - [Emelia：探索精通蒸馏闭环](../../updates/2026-12-12/#emelia) · 2026-12-12
     - [Robot Daily Exam：跨日自改进机器人评测](../../updates/2026-12-11/#robot-daily-exam) · 2026-12-11
@@ -281,6 +288,7 @@ toc = true
     - [Auto-Robotist：用可复用经验驱动机器人协同设计](../../updates/2026-11-08/#auto-robotist) · 2026-11-08
     - [HTCE：受同胚启发的跨场景导航经验规范化与复用](../../updates/2026-11-06/#htce) · 2026-11-06
 13. **世界模型服务决策**：世界模型不必完整生成未来；应将隐状态或短程想象对齐动作接口，用于候选重排与安全约束。适应可先用低维快状态，但须分别检查预测误差与控制回报。
+    - [WorldEdit：世界模型校验权重编辑](../../updates/2026-12-15/#worldedit) · 2026-12-15
     - [What-If Weights：旋钮式物理故障适配](../../updates/2026-12-08/#what-if-weights) · 2026-12-08
     - [ReKAP：残差反馈式在线适配](../../updates/2026-12-05/#rekap) · 2026-12-05
     - [HandoffSelect：世界模型引导技能选择](../../updates/2026-12-05/#handoffselect) · 2026-12-05
@@ -297,7 +305,8 @@ toc = true
     - [BirdDreams：联合透视与 BEV 视频生成的驾驶世界模型](../../updates/2026-11-14/#birddreams-bev) · 2026-11-14
     - [DexForesight：以隐式空间预见增强灵巧操作策略](../../updates/2026-11-12/#dexforesight) · 2026-11-12
     - [Jev-AD：基于语言世界模型的安全自动驾驶](../../updates/2026-11-06/#jev-ad) · 2026-11-06
-14. **可执行仿真验真**：评估或生成物理内容时，以可测物理量和可执行结构为契约；引擎须验证因果闭环、符号可解性及编辑后设计意图保持，证据不足则拒绝认证。
+14. **可执行仿真验真**：物理内容与科研进展以可测量、可执行结构为契约；未知最优解时，以文献前沿作动态基线，用程序验证增量、因果闭环与意图保持，证据不足则拒绝认证。
+    - [OpenPhysics-Bench：可验证物理科研评测](../../updates/2026-12-15/#openphysics-bench) · 2026-12-15
     - [DriveVerse：闭环驾驶世界模型](../../updates/2026-12-13/#driveverse) · 2026-12-13
     - [马自达×OpenAI：智能体驱动工程设计](../../updates/2026-12-12/#openai) · 2026-12-12
     - [3D Coding：统一三维编码体系](../../updates/2026-12-12/#3d-coding) · 2026-12-12
@@ -319,7 +328,7 @@ toc = true
 15. **检索基线先行**：评估VLA学习或自进化前应先做近邻动作复用基线；高分可能来自演示检索，而非形成了可迁移的新策略。
     - [MXI-MemICL：自检索交互记忆](../../updates/2026-11-25/#mxi-memicl) · 2026-11-25
     - [VLA 有多少能力来自 kNN 检索？](../../updates/2026-11-12/#vla-knn) · 2026-11-12
-<!-- experience-seen: 2026-12-08/aisle 2026-12-08/aopsi 2026-12-08/arc 2026-12-08/autosim 2026-12-08/decompile-to-learn 2026-12-08/embrsi-bench 2026-12-08/llm-mw 2026-12-08/mxi-physicl 2026-12-08/prism 2026-12-08/robocodeverse 2026-12-08/spirit-v1-8 2026-12-08/steeringrsi 2026-12-08/teamflowrl 2026-12-08/twine 2026-12-08/vlx-decide 2026-12-08/what-if-weights 2026-12-08/wsp-weather 2026-12-09/game2bot 2026-12-09/glancedrive 2026-12-09/item-108 2026-12-09/kinex 2026-12-09/patch-don-t-retrain 2026-12-09/regic 2026-12-09/robocommons 2026-12-09/seoul-drive-model 2026-12-09/weld 2026-12-10/dexwam 2026-12-10/edit 2026-12-10/hy-embodied-apexio-1-0 2026-12-10/robomemo 2026-12-11/crossbow 2026-12-11/jaca 2026-12-11/kairos-3-2 2026-12-11/phycoder 2026-12-11/robot-daily-exam 2026-12-12/3d-coding 2026-12-12/adabfm 2026-12-12/aha-3d 2026-12-12/ec-scac 2026-12-12/emelia 2026-12-12/graphgit 2026-12-12/mobilerua 2026-12-12/openai 2026-12-12/physcoder 2026-12-12/pyrua-coder-1-0 2026-12-12/real2worlds2real 2026-12-12/the-vase-test 2026-12-13/driveverse 2026-12-15/echo-roboworld 2026-12-15/fermata 2026-12-15/lento-1-0 2026-12-15/superart -->
+<!-- experience-seen: 2026-12-08/aisle 2026-12-08/aopsi 2026-12-08/arc 2026-12-08/autosim 2026-12-08/decompile-to-learn 2026-12-08/embrsi-bench 2026-12-08/llm-mw 2026-12-08/mxi-physicl 2026-12-08/prism 2026-12-08/robocodeverse 2026-12-08/spirit-v1-8 2026-12-08/steeringrsi 2026-12-08/teamflowrl 2026-12-08/twine 2026-12-08/vlx-decide 2026-12-08/what-if-weights 2026-12-08/wsp-weather 2026-12-09/game2bot 2026-12-09/glancedrive 2026-12-09/item-108 2026-12-09/kinex 2026-12-09/patch-don-t-retrain 2026-12-09/regic 2026-12-09/robocommons 2026-12-09/seoul-drive-model 2026-12-09/weld 2026-12-10/dexwam 2026-12-10/edit 2026-12-10/hy-embodied-apexio-1-0 2026-12-10/robomemo 2026-12-11/crossbow 2026-12-11/jaca 2026-12-11/kairos-3-2 2026-12-11/phycoder 2026-12-11/robot-daily-exam 2026-12-12/3d-coding 2026-12-12/adabfm 2026-12-12/aha-3d 2026-12-12/ec-scac 2026-12-12/emelia 2026-12-12/graphgit 2026-12-12/mobilerua 2026-12-12/openai 2026-12-12/physcoder 2026-12-12/pyrua-coder-1-0 2026-12-12/real2worlds2real 2026-12-12/the-vase-test 2026-12-13/driveverse 2026-12-15/astraforge 2026-12-15/echo-roboworld 2026-12-15/fermata 2026-12-15/item-113 2026-12-15/lento-1-0 2026-12-15/livespace 2026-12-15/opal 2026-12-15/openphysics-bench 2026-12-15/pfe 2026-12-15/repract 2026-12-15/reshaping-action-flow 2026-12-15/robotic-reward-r1 2026-12-15/superart 2026-12-15/worldedit -->
 <!-- research-experience:end -->
 
 ## 相关工作

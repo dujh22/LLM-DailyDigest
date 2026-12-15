@@ -46,6 +46,7 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **实机闭环搜索**：算子和引擎优化应以真实硬件上的正确性、吞吐与时延作保留门槛；自动迭代已能稳定超过人工精调。
+   - [Agentic Infra：智能体闭环自优化算力](../../updates/2026-12-15/#agentic-infra) · 2026-12-15
    - [acemd-engine：物理验证驱动代码演化](../../updates/2026-12-11/#acemd-engine) · 2026-12-11
    - [Anydev-Auto：验证脚手架递归自改进](../../updates/2026-12-08/#anydev-auto) · 2026-12-08
    - [可移植FFT：智能体驱动跨平台优化](../../updates/2026-12-03/#fft) · 2026-12-03
@@ -59,7 +60,9 @@ toc = true
    - [ForgeKernel零样本自进化生成算子，性能超越DeepSeek FlashMLA 9.8%](../../updates/2026-10-31/#forgekernel-deepseek-flashmla-9-8) · 2026-10-31
    - [ForgeKernel 登顶华为与英伟达算子评测榜](../../updates/2026-10-29/#forgekernel) · 2026-10-29
    - [无问芯穹算子优化Agent斩获SOL-ExecBench 88项第一](../../updates/2026-10-29/#agent-sol-execbench-88) · 2026-10-29
-2. **独立验证门控**：候选须由不可篡改的独立评判器检查数值、内存安全与领域约束；覆盖不足会诱发以错换速。跨硬件应分离并发行为与数学意图，组合自动判等和定理证明。
+2. **独立验证门控**：候选须由独立评判器检查数值、内存安全、状态更新与领域约束；覆盖不足会诱发以错换速。跨硬件宜分离数学意图与并发行为，并优先证明可复用优化通道，摊薄逐内核验证成本。
+   - [KernelFuser：智能体自动内核融合](../../updates/2026-12-15/#kernelfuser) · 2026-12-15
+   - [KCert：验证式GPU内核优化](../../updates/2026-12-15/#kcert-gpu) · 2026-12-15
    - [StackEvolve：验证优先的全栈优化](../../updates/2026-12-12/#stackevolve) · 2026-12-12
    - [Auto-KForge：内核能力正确覆盖评测](../../updates/2026-12-11/#auto-kforge) · 2026-12-11
    - [acemd-engine：物理验证驱动代码演化](../../updates/2026-12-11/#acemd-engine) · 2026-12-11
@@ -101,7 +104,9 @@ toc = true
    - [EngineAgent：感知推理栈层级与硬件能力的端侧推理引擎智能体](../../updates/2026-11-12/#engineagent) · 2026-11-12
    - [IQuestRT 推理提速近 3 倍，Agent 两周反超人工精调](../../updates/2026-11-06/#iquestrt-3-agent) · 2026-11-06
    - [Formulaic：智能体驱动的 AI 基础设施软硬件协同设计](../../updates/2026-10-30/#formulaic-ai) · 2026-10-30
-4. **模型先验加实测**：用成本模型或低成本代理缩小搜索域，再以周期性或在线实测纠偏，比纯穷举或纯模型决策更省预算。
+4. **模型先验加实测**：用成本模型或低成本代理缩小搜索域，再以周期性实测纠偏；按测量波动与评测成本分配复测预算，比纯穷举、单次测速或纯模型决策更稳。
+   - [Marlin：变异成本感知采样](../../updates/2026-12-15/#marlin) · 2026-12-15
+   - [IterSim：单卡仿真驱动训练优化](../../updates/2026-12-15/#itersim) · 2026-12-15
    - [ShadowSched：生产影子仿真持续调度](../../updates/2026-12-10/#shadowsched) · 2026-12-10
    - [Omokage：GPU内核优化轨迹审计](../../updates/2026-12-01/#omokage-gpu) · 2026-12-01
    - [A2Optimizer：仿真替代GPU评测](../../updates/2026-12-01/#a2optimizer-gpu) · 2026-12-01
@@ -112,6 +117,7 @@ toc = true
    - [SpecPilot：面向投机解码的自主算法发现与系统优化](../../updates/2026-11-06/#specpilot) · 2026-11-06
    - [Formulaic：智能体驱动的 AI 基础设施软硬件协同设计](../../updates/2026-10-30/#formulaic-ai) · 2026-10-30
 5. **经验持久化**：把成功改写、失败轨迹、约束与验证脚手架连同来源和边界结构化沉淀，并提炼为可更新技能；按共享算法信息与剩余预算检索，可减少重复试错。
+   - [RedRSI-RL：记忆工作流与运行时共设计](../../updates/2026-12-15/#redrsi-rl) · 2026-12-15
    - [SKS：预算感知备份搜索](../../updates/2026-12-08/#sks) · 2026-12-08
    - [AscendLLM：经验驱动内核后训练](../../updates/2026-12-08/#ascendllm) · 2026-12-08
    - [Anydev-Auto：验证脚手架递归自改进](../../updates/2026-12-08/#anydev-auto) · 2026-12-08
@@ -133,7 +139,9 @@ toc = true
    - [百度披露 ERNIE Evolve 递归自我改进进展，已用于文心 5.5 Flash 研发](../../updates/2026-11-12/#ernie-evolve-5-5-flash) · 2026-11-12
    - [SpecPilot：面向投机解码的自主算法发现与系统优化](../../updates/2026-11-06/#specpilot) · 2026-11-06
    - [Evolving Agent Teams：可演化智能体团队突破优化局部最优](../../updates/2026-10-29/#evolving-agent-teams) · 2026-10-29
-7. **长程预算评测**：固定时间、算力和成本，在真实仓库与负载上回放；长程表现须检验推理投入与脚手架续航。内核评测还应看绝对硬件利用率、语义契约与跨形状覆盖，而非只看相对加速比。
+7. **长程预算评测**：固定预算在真实仓库与负载上回放，检验长程推理投入与脚手架续航。内核评测应看生产性能门槛覆盖率、绝对利用率、语义契约和跨形状覆盖，而非通过率或相对加速比。
+   - [SWE-KERNEL-BENCH：生产级动态内核评测](../../updates/2026-12-15/#swe-kernel-bench) · 2026-12-15
+   - [Dragstrip：GPU代码加速评测](../../updates/2026-12-15/#dragstrip-gpu) · 2026-12-15
    - [Auto-KForge：内核能力正确覆盖评测](../../updates/2026-12-11/#auto-kforge) · 2026-12-11
    - [AscendInfraBench：开放实现式基础设施评测](../../updates/2026-12-05/#ascendinfrabench) · 2026-12-05
    - [GLM-5.4：训练优化能力跃升](../../updates/2026-12-03/#glm-5-4) · 2026-12-03
@@ -149,7 +157,9 @@ toc = true
    - [Infrathon：真实世界长程 AI 基础设施优化智能体基准](../../updates/2026-11-12/#infrathon-ai) · 2026-11-12
    - [ServerBench：编码智能体设计专用 LLM 服务系统的评测基准](../../updates/2026-11-06/#serverbench-llm) · 2026-11-06
    - [RSIGym：面向递归自我改进的真实训练环境](../../updates/2026-11-05/#rsigym) · 2026-11-05
-8. **端到端SLO调度**：智能体服务应按端到端SLO联合调度路由、缓存、批处理与在线训练；异步RL只需保持轨迹内策略一致，可用稀疏增量重构混批相邻版本。
+8. **端到端SLO调度**：服务应按端到端SLO、内存压力和跨层依赖，联合调度路由、缓存精度、淘汰、批处理与在线训练；异步RL只需轨迹内策略一致，便可用稀疏增量重构混批相邻版本。
+   - [Premix：依赖感知混合缓存](../../updates/2026-12-15/#premix) · 2026-12-15
+   - [Downshift：动态KV精度调度](../../updates/2026-12-15/#downshift-kv) · 2026-12-15
    - [CoRoll：混合版本轨迹批处理](../../updates/2026-12-13/#coroll) · 2026-12-13
    - [CoRE与APP：全局缓存驻留与自适应淘汰](../../updates/2026-12-12/#core-app) · 2026-12-12
    - [CARTA：压缩感知式联合调度](../../updates/2026-12-10/#carta) · 2026-12-10
@@ -161,10 +171,13 @@ toc = true
    - [Evolving Infra：面向智能体负载的自适应 LLM 服务](../../updates/2026-11-13/#evolving-infra-llm) · 2026-11-13
    - [TAO：面向 LLM 智能体服务的工具感知联合调度](../../updates/2026-10-30/#tao-llm) · 2026-10-30
    - [DolphinRouting：面向PD解耦推理服务的集群级二元路由](../../updates/2026-10-30/#dolphinrouting-pd) · 2026-10-30
-9. **状态分叉复用**：树状决策和并行 rollout 应精确分叉执行状态并共享公共前缀，避免复制工作区与重复预填充。
+9. **状态分叉复用**：树状决策、并行rollout和上下文裁剪应把逻辑可见状态与物理缓存解耦，精确分叉状态并共享公共词元，避免复制工作区、重复预填充和提示改写导致的缓存失效。
+   - [Portal：词元可见性缓存复用](../../updates/2026-12-15/#portal) · 2026-12-15
    - [Flide：以精确状态分叉加速决策推理](../../updates/2026-11-12/#flide) · 2026-11-12
    - [BunshinRL：面向智能体强化学习的低内存工作空间分叉系统](../../updates/2026-11-12/#bunshinrl) · 2026-11-12
-10. **免训练配置搜索**：按状态生命周期与跨轮稳定性搜索稀疏、量化、缓存近似和复用：频繁改写状态保高精度，稳定位置可复用或激进量化，并以周期刷新保留修订能力。
+10. **免训练配置搜索**：按状态生命周期、距离与跨轮稳定性搜索稀疏、量化、聚合和复用：频繁改写或关键状态保真，远距稳定状态可低阶汇总或激进量化，并周期刷新。
+    - [MethodOff：多极近似KV虚拟化](../../updates/2026-12-15/#methodoff-kv) · 2026-12-15
+    - [BIRCH-TC：多极远场注意力近似](../../updates/2026-12-15/#birch-tc) · 2026-12-15
     - [Rider：回滚感知缓存加速](../../updates/2026-12-09/#rider) · 2026-12-09
     - [StateTier：动静态分精度缓存](../../updates/2026-12-08/#statetier) · 2026-12-08
     - [SelfQuant：固定预算自量化](../../updates/2026-12-02/#selfquant) · 2026-12-02
@@ -174,6 +187,7 @@ toc = true
     - [SEED：浅层编码生成深层记忆](../../updates/2026-11-05/#seed) · 2026-11-05
     - [无需重训练的大规模混合 LLM 长上下文解码加速](../../updates/2026-11-05/#llm) · 2026-11-05
 11. **低比特软硬协同**：低比特注意力需联合设计量化格式、误差判别与GPU流水线；优先消除反量化和重排，再精炼可能改变检索胜者的窄边际项，比只降位宽更易兑现吞吐。
+    - [ScaleShift：块尺度移位解码加速](../../updates/2026-12-15/#scaleshift) · 2026-12-15
     - [BiTonic：FP8直算NVFP4缓存](../../updates/2026-12-12/#bitonic-fp8-nvfp4) · 2026-12-12
     - [SealKV：密封分块低比特缓存压缩](../../updates/2026-12-03/#sealkv) · 2026-12-03
     - [ZenMargin：边际精炼双肢FP4注意力](../../updates/2026-12-01/#zenmargin-fp4) · 2026-12-01
@@ -188,13 +202,15 @@ toc = true
     - [Callo：失效KV投机解码](../../updates/2026-11-16/#callo-kv) · 2026-11-16
     - [SpecPilot：面向投机解码的自主算法发现与系统优化](../../updates/2026-11-06/#specpilot) · 2026-11-06
     - [IQuestRT 推理提速近 3 倍，Agent 两周反超人工精调](../../updates/2026-11-06/#iquestrt-3-agent) · 2026-11-06
-13. **假设与问题引导**：在关键节点先提出方向问题或待放宽假设，并用形式证明约束重推导，比直接反复改代码更省试错。
+13. **假设与问题引导**：在关键节点先把硬件症状映射为结构瓶颈，提出方向问题或待放宽假设，再用形式证明约束重推导，比直接反复改代码更省试错。
+    - [QiMeng-KernelAgent：反馈动作闭环优化](../../updates/2026-12-15/#qimeng-kernelagent) · 2026-12-15
     - [AutoAssumption：搜索算法假设以发现 ML 系统新算法](../../updates/2026-11-13/#autoassumption-ml) · 2026-11-13
     - [KernelSeek：问题驱动的 GPU 内核优化智能体](../../updates/2026-11-06/#kernelseek-gpu) · 2026-11-06
 14. **反馈吞吐扩展**：大规模并行搜索扩容前，先用高可信代理筛选，再提升实机正确性验证与稳定测速吞吐；生成快于反馈时，增加智能体只会堆积待测实验。
     - [A2Optimizer：仿真替代GPU评测](../../updates/2026-12-01/#a2optimizer-gpu) · 2026-12-01
     - [CompoundingKernel：谱系归档式内核进化](../../updates/2026-11-17/#compoundingkernel) · 2026-11-17
 15. **安全有状态运行时**：生产级编程智能体应以最小权限隔离不可信操作，并将可变代码与常驻状态解耦；执行状态、失败语义、权限和任务版本须可追溯重建，更新可回滚迁移。
+    - [RedRSI-Serve：双演化可信服务优化](../../updates/2026-12-15/#redrsi-serve) · 2026-12-15
     - [Nacra：确定性智能体评测控制面](../../updates/2026-12-08/#nacra) · 2026-12-08
     - [智能体集成的契约审计](../../updates/2026-12-08/#item-57) · 2026-12-08
     - [EwokOS/KUDA：跨GPU兼容微内核](../../updates/2026-12-08/#ewokos-kuda-gpu) · 2026-12-08
@@ -202,7 +218,7 @@ toc = true
     - [OpenShell：可定制权限的智能体安全运行时](../../updates/2026-12-02/#openshell) · 2026-12-02
     - [Codex 沙箱：跨平台权限隔离](../../updates/2026-11-19/#codex) · 2026-11-19
     - [CubeSandbox：状态化微虚拟机沙箱](../../updates/2026-11-18/#cubesandbox) · 2026-11-18
-<!-- experience-seen: 2026-12-08/anydev-auto 2026-12-08/armil 2026-12-08/ascendllm 2026-12-08/cuda 2026-12-08/ewokos-kuda-gpu 2026-12-08/item-57 2026-12-08/mflashkv-ssd-kv 2026-12-08/nacra 2026-12-08/oak-forge 2026-12-08/sks 2026-12-08/spirit 2026-12-08/statetier 2026-12-09/qscientist 2026-12-09/rider 2026-12-09/sda 2026-12-10/carta 2026-12-10/revolta 2026-12-10/shadowsched 2026-12-11/acemd-engine 2026-12-11/auto-kforge 2026-12-12/bitonic-fp8-nvfp4 2026-12-12/core-app 2026-12-12/kvcc-kv 2026-12-12/stackevolve 2026-12-13/coroll -->
+<!-- experience-seen: 2026-12-08/anydev-auto 2026-12-08/armil 2026-12-08/ascendllm 2026-12-08/cuda 2026-12-08/ewokos-kuda-gpu 2026-12-08/item-57 2026-12-08/mflashkv-ssd-kv 2026-12-08/nacra 2026-12-08/oak-forge 2026-12-08/sks 2026-12-08/spirit 2026-12-08/statetier 2026-12-09/qscientist 2026-12-09/rider 2026-12-09/sda 2026-12-10/carta 2026-12-10/revolta 2026-12-10/shadowsched 2026-12-11/acemd-engine 2026-12-11/auto-kforge 2026-12-12/bitonic-fp8-nvfp4 2026-12-12/core-app 2026-12-12/kvcc-kv 2026-12-12/stackevolve 2026-12-13/coroll 2026-12-15/agentic-infra 2026-12-15/birch-tc 2026-12-15/downshift-kv 2026-12-15/dragstrip-gpu 2026-12-15/itersim 2026-12-15/kcert-gpu 2026-12-15/kernelfuser 2026-12-15/marlin 2026-12-15/methodoff-kv 2026-12-15/portal 2026-12-15/premix 2026-12-15/qimeng-kernelagent 2026-12-15/redrsi-rl 2026-12-15/redrsi-serve 2026-12-15/scaleshift 2026-12-15/swe-kernel-bench -->
 <!-- research-experience:end -->
 
 ## 相关工作

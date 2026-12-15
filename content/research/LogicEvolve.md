@@ -101,6 +101,7 @@ toc = true
    - [实时捕获并纠正 LLM 推理错误](../../updates/2026-11-12/#llm-2) · 2026-11-12
    - [BiVerify：双向验证闭环驱动数学自我纠错](../../updates/2026-11-12/#biverify) · 2026-11-12
 7. **形式证明信任链**：机器编译只保证给定命题可推导；前沿或超人证明还须审计题面、依赖与证书，并用独立内核、专家复现和跨任务漏洞传播测试查验系统性失效。
+   - [算术张量几何：张量化证明扩展黎曼猜想](../../updates/2026-12-15/#item-15) · 2026-12-15
    - [OpenAI数学手稿：算术张量几何证猜想](../../updates/2026-12-13/#openai) · 2026-12-13
    - [D² Test：跨任务传播式漏洞审计](../../updates/2026-12-12/#d-test) · 2026-12-12
    - [Riemann Proof Atlas：分布式形式证明审计](../../updates/2026-12-08/#riemann-proof-atlas) · 2026-12-08
@@ -168,7 +169,7 @@ toc = true
     - [LEAP：Lean可验证机器人控制](../../updates/2026-12-01/#leap-lean) · 2026-12-01
 15. **符号化逻辑评测**：开放式推理回答不宜仅按文本相似度评分；先规范化为一阶逻辑图，再比较结构与蕴含，才能识别逻辑不等价和结构性错误。
     - [FOLBench：一阶逻辑图语义评测](../../updates/2026-12-01/#folbench) · 2026-12-01
-<!-- experience-seen: 2026-12-08/4b-lean-prover-ei-grpo 2026-12-08/cogentic 2026-12-08/formal-papers 2026-12-08/hedge 2026-12-08/item-22 2026-12-08/item-64 2026-12-08/prompt-prove-patch 2026-12-08/riemann-proof-atlas 2026-12-08/splice 2026-12-08/stencil 2026-12-08/tandem-training 2026-12-08/verst 2026-12-08/vista 2026-12-09/ager 2026-12-09/item-116 2026-12-10/revolta 2026-12-10/the-factorization-was-the-circuit-crt 2026-12-12/d-test 2026-12-13/openai 2026-12-13/play2evolve 2026-12-13/wise-grpo -->
+<!-- experience-seen: 2026-12-08/4b-lean-prover-ei-grpo 2026-12-08/cogentic 2026-12-08/formal-papers 2026-12-08/hedge 2026-12-08/item-22 2026-12-08/item-64 2026-12-08/prompt-prove-patch 2026-12-08/riemann-proof-atlas 2026-12-08/splice 2026-12-08/stencil 2026-12-08/tandem-training 2026-12-08/verst 2026-12-08/vista 2026-12-09/ager 2026-12-09/item-116 2026-12-10/revolta 2026-12-10/the-factorization-was-the-circuit-crt 2026-12-12/d-test 2026-12-13/openai 2026-12-13/play2evolve 2026-12-13/wise-grpo 2026-12-15/item-15 -->
 <!-- research-experience:end -->
 
 ## 相关工作

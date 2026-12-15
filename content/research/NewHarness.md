@@ -52,6 +52,7 @@ NewHarness（new harness product watch）是本站的横向跟踪方向。与 [H
 3. **技能渐进披露**：大规模技能库应按任务分级加载，而非让技能常驻提示词；路由描述须具体，否则上下文节省会转化为技能误选。
    - [Claude Skills：三级按需加载省Token](../../updates/2026-12-09/#claude-skills-token) · 2026-12-09
 4. **多智能体编排约束**：多智能体 Harness 应明确任务边界、状态通信与独立验收；仅增加智能体数量难以稳定提升复杂任务表现。
+   - [TRAE Agent Team：职能智能体协作](../../updates/2026-12-15/#trae-agent-team) · 2026-12-15
    - [Swarm：五层原生多智能体编排](../../updates/2026-12-10/#swarm) · 2026-12-10
 5. **上下文生命周期管理**：Harness 应结合上下文冻结、历史压缩与程序化工具调用优化交互拓扑，避免靠堆叠功能换取效率。
    - [MiniMax Code：上下文拓扑优化](../../updates/2026-12-10/#minimax-code) · 2026-12-10
@@ -61,9 +62,12 @@ NewHarness（new harness product watch）是本站的横向跟踪方向。与 [H
    - [Gemini agent for business：企业多模型通用智能体](../../updates/2026-12-10/#gemini-agent-for-business) · 2026-12-10
 8. **组件外置演进**：Harness 平台可将执行组件文件化并接入评测反馈，使能力调优脱离模型权重更新，降低应用迭代成本。
    - [PenguinHarness：Harness组件持续自进化](../../updates/2026-12-12/#penguinharness-harness) · 2026-12-12
-9. **持久执行模式**：长程任务 Harness 应提供跨时段持续运行与状态保持，减少反复提示和人工续接造成的执行中断。
+9. **持久执行模式**：长程任务 Harness 应将持久目标与局部执行解耦，保持跨时段状态，并用环境证据验收完成，抑制目标漂移与虚假完成。
+   - [Yimao：目标中心式长程执行](../../updates/2026-12-15/#yimao) · 2026-12-15
    - [Codex 持久模式：无间断长程执行](../../updates/2026-12-12/#codex) · 2026-12-12
-<!-- experience-seen: 2026-12-05/autocon 2026-12-05/careharness 2026-12-05/claude-code 2026-12-05/item-99 2026-12-05/veripower 2026-12-08/videopkg 2026-12-09/claude-skills-token 2026-12-09/decidergraph 2026-12-09/minimax-code 2026-12-10/claude-code 2026-12-10/gemini-agent-for-business 2026-12-10/minimax-code 2026-12-10/swarm 2026-12-12/aha-3d 2026-12-12/code-as-pixels 2026-12-12/codex 2026-12-12/mobilerua 2026-12-12/penguinharness-harness -->
+10. **模型框架协同设计**：编程 Harness 不应只做模型外壳；协同设计编排模型与执行框架，可更稳地平衡成功率、容错性与成本。
+    - [Sakana Code 与 Fugu Max v2：模型框架协同编排](../../updates/2026-12-15/#sakana-code-fugu-max-v2) · 2026-12-15
+<!-- experience-seen: 2026-12-08/videopkg 2026-12-09/claude-skills-token 2026-12-09/decidergraph 2026-12-09/minimax-code 2026-12-10/claude-code 2026-12-10/gemini-agent-for-business 2026-12-10/minimax-code 2026-12-10/swarm 2026-12-12/aha-3d 2026-12-12/code-as-pixels 2026-12-12/codex 2026-12-12/mobilerua 2026-12-12/penguinharness-harness 2026-12-15/sakana-code-fugu-max-v2 2026-12-15/trae-agent-team 2026-12-15/yimao -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -59,9 +59,11 @@ NewAgent（new agent product watch）是本站的横向跟踪方向，与 [NewMo
    - [Sage-Interaction：异步前后台任务委派](../../updates/2026-12-03/#sage-interaction) · 2026-12-03
    - [QBot：云端常驻多智能体协作](../../updates/2026-12-03/#qbot) · 2026-12-03
 4. **个人执行闭环**：个人 Agent 代办跨应用任务时，应整合长期记忆、服务连接与可监控执行环境，并采用可撤销的最小权限和可验证履约；仅靠对话和推理难以稳定交付。
+   - [Gemini Agent：连续对话跨应用执行](../../updates/2026-12-15/#gemini-agent) · 2026-12-15
    - [Personal Agent：权限与安全拖慢商业化](../../updates/2026-12-05/#personal-agent) · 2026-12-05
    - [Dots：万款插件与虚拟执行](../../updates/2026-12-03/#dots) · 2026-12-03
 5. **企业责任闭环**：企业 Agent 应从单次内容生成转向持续负责、结果可验证的岗位级任务，将业务上下文、执行状态与治理层独立于底层模型，并嵌入既有工作流与 IT 预算。
+   - [TRAE Agent Team：职能智能体协作](../../updates/2026-12-15/#trae-agent-team) · 2026-12-15
    - [Minis：零代码企业数字同事](../../updates/2026-12-11/#minis) · 2026-12-11
    - [Gemini agent for business：企业多模型通用智能体](../../updates/2026-12-10/#gemini-agent-for-business) · 2026-12-10
    - [Make No Mistakes：自主公司实战验证](../../updates/2026-12-09/#make-no-mistakes) · 2026-12-09
@@ -69,7 +71,13 @@ NewAgent（new agent product watch）是本站的横向跟踪方向，与 [NewMo
    - [Cognition：企业级编程智能体扩张](../../updates/2026-12-05/#cognition) · 2026-12-05
 6. **长期动态评测**：常驻个人 Agent 不应只测记忆与单次成功率；应在事件驱动的跨月动态环境中检验行动时机、时间成本与权限守规。
    - [PSIVal：长期生活智能体评测](../../updates/2026-12-12/#psival) · 2026-12-12
-<!-- experience-seen: 2026-12-08/deepseek-super-agent 2026-12-09/arc 2026-12-09/item-63 2026-12-09/make-no-mistakes 2026-12-09/minimax-code 2026-12-10/gemini-agent-for-business 2026-12-11/claude-duet 2026-12-11/minis 2026-12-12/caad-tcer 2026-12-12/claude-duet 2026-12-12/codex 2026-12-12/psival 2026-12-13/gpt-6-3-astra -->
+7. **多智能体协作编排**：职能 Agent 组队后，瓶颈会转向上下文交接、角色制衡与人类注意力；产品应统一编排任务状态、交接和审批。
+   - [TRAE Agent Team：职能智能体协作](../../updates/2026-12-15/#trae-agent-team) · 2026-12-15
+8. **桌面连续共视**：桌面 Agent 应以连续感知—行动流替代离散截图式操作，并保留低延迟介入和接管；提速后可靠性与运行时安全成为主要约束。
+   - [Skydive：连续流式电脑操作](../../updates/2026-12-15/#skydive) · 2026-12-15
+9. **统一入口调度**：面向用户应统一聊天与工作入口，由系统按任务复杂度自动分配推理强度和工具；避免要求用户预先选择工作模式。
+   - [ChatGPT：统一对话自适应推理](../../updates/2026-12-15/#chatgpt) · 2026-12-15
+<!-- experience-seen: 2026-12-08/deepseek-super-agent 2026-12-09/arc 2026-12-09/item-63 2026-12-09/make-no-mistakes 2026-12-09/minimax-code 2026-12-10/gemini-agent-for-business 2026-12-11/claude-duet 2026-12-11/minis 2026-12-12/caad-tcer 2026-12-12/claude-duet 2026-12-12/codex 2026-12-12/psival 2026-12-13/gpt-6-3-astra 2026-12-15/chatgpt 2026-12-15/gemini-agent 2026-12-15/qimeng-kernelagent 2026-12-15/sakana-code-fugu-max-v2 2026-12-15/skydive 2026-12-15/trae-agent-team -->
 <!-- research-experience:end -->
 
 ## 相关工作

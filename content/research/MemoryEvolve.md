@@ -42,7 +42,10 @@ toc = true
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **决策效用选忆**：固定预算下应按决策边际贡献筛选，联合评估更新、冲突、互补、不确定性降低及未来可访问性；逐轮信用用反事实估计，并分开归因质量收益与违规代价。
+1. **决策效用选忆**：固定预算下应按对当前决策的边际贡献选忆，而非表面相似度；联合评估冲突、互补、不确定性与未来可访问性，并用反事实或跨轮进展归因收益与代价。
+   - [VEL：可验证经验学习](../../updates/2026-12-15/#vel) · 2026-12-15
+   - [ImpliRead：请求联合读取隐式记忆](../../updates/2026-12-15/#impliread) · 2026-12-15
+   - [ActiViM：主动视觉记忆](../../updates/2026-12-15/#activim) · 2026-12-15
    - [OPSDM：双视角在策略记忆蒸馏](../../updates/2026-12-11/#opsdm) · 2026-12-11
    - [RoboMemo：语义引导式在线记忆](../../updates/2026-12-10/#robomemo) · 2026-12-10
    - [DEC-MEM：反事实去混淆记忆](../../updates/2026-12-10/#dec-mem) · 2026-12-10
@@ -117,7 +120,9 @@ toc = true
    - [互补策展与整合驱动的智能体长期记忆](../../updates/2026-10-30/#item-70) · 2026-10-30
    - [TrawMem：面向任务角色自适应工作空间的智能体记忆](../../updates/2026-10-29/#trawmem) · 2026-10-29
    - [ETAMem：面向长期对话智能体的异构记忆解耦与对齐](../../updates/2026-10-29/#etamem) · 2026-10-29
-3. **证据溯源与验真**：长期记忆应保留来源、时态、原始证据及外部执行结果，无须完整血缘；高风险语义写入应延迟提交并校准门控，未决假设持续修订，证据不足时拒绝裁决。
+3. **证据溯源与验真**：长期记忆应保留来源、时态、原始证据及执行结果；未验证输出可供当步使用，但跨步复用须经更严格准入，未决假设持续修订，证据不足时拒绝裁决。
+   - [DGMA：去相关门控记忆修复](../../updates/2026-12-15/#dgma) · 2026-12-15
+   - [ADMIT：证据门控记忆准入](../../updates/2026-12-15/#admit) · 2026-12-15
    - [RSIGames-Play：回执驱动跨局学习](../../updates/2026-12-12/#rsigames-play) · 2026-12-12
    - [GuardMem：风险门控长期记忆](../../updates/2026-12-12/#guardmem) · 2026-12-12
    - [GraphGit：版本化场景图记忆](../../updates/2026-12-12/#graphgit) · 2026-12-12
@@ -147,7 +152,9 @@ toc = true
    - [智能体自写交接摘要何时变成无依据指令？](../../updates/2026-11-06/#item-33) · 2026-11-06
    - [MemSteer：从用户历史生成监督信号以优化智能体记忆](../../updates/2026-10-30/#memsteer) · 2026-10-30
    - [ProactMem：面向事件驱动 LLM 智能体的主动记忆](../../updates/2026-10-29/#proactmem-llm) · 2026-10-29
-4. **可恢复记忆压缩**：压缩应分离原始证据与可恢复索引，按组件适配摘要或原文粒度，并保留规则身份、参数语义和推理依赖闭包；固定容量状态须联合上下文与既有记忆更新，抑制干扰。
+4. **可恢复记忆压缩**：压缩应分离原始证据与可恢复索引，按任务证据分布选择摘要、原文或定长账本，并保留规则身份、参数语义和推理依赖闭包；以证据留存而非压缩率选型。
+   - [Ledger：驱逐前写入定长账本](../../updates/2026-12-15/#ledger) · 2026-12-15
+   - [上下文压缩：证据留存评测](../../updates/2026-12-15/#item-48) · 2026-12-15
    - [Revision-Ready Memory：规则身份保持式记忆](../../updates/2026-12-12/#revision-ready-memory) · 2026-12-12
    - [AptMem：逐头自适应记忆](../../updates/2026-12-12/#aptmem) · 2026-12-12
    - [ProofKV：完整证据链KV记忆](../../updates/2026-12-10/#proofkv-kv) · 2026-12-10
@@ -189,7 +196,9 @@ toc = true
    - [无需长上下文：频繁压缩与语义状态空间模型](../../updates/2026-11-06/#item-50) · 2026-11-06
    - [Anchor：跨层循环状态增强长上下文检索](../../updates/2026-11-06/#anchor) · 2026-11-06
    - [Falcon快速权重注意力实现持续学习](../../updates/2026-11-02/#falcon) · 2026-11-02
-5. **版本感知更新**：记忆更新须管理版本、适用边界、强度与期限，并让结构模式与内容双向校验；变化时写前预测损伤、调用前重验前提，沿依赖图选择性失效并局部修复。
+5. **版本感知更新**：记忆更新须管理版本、适用边界、强度与期限，并让结构与内容双向校验；变化时重验时间前提，按内容键和依赖路径选择性失效并局部修复。
+   - [LangState：多语记忆纠错评测](../../updates/2026-12-15/#langstate) · 2026-12-15
+   - [Delta-Softmax Attention：键选择性擦除](../../updates/2026-12-15/#delta-softmax-attention) · 2026-12-15
    - [撤源后LLM记忆：依赖追踪式定向失效](../../updates/2026-12-12/#llm) · 2026-12-12
    - [GraphGit：版本化场景图记忆](../../updates/2026-12-12/#graphgit) · 2026-12-12
    - [FDABench2：数据空间学习评测](../../updates/2026-12-12/#fdabench2) · 2026-12-12
@@ -232,7 +241,11 @@ toc = true
    - [TrackMem：追踪长程金融对话中的动态信念](../../updates/2026-11-03/#trackmem) · 2026-11-03
    - [StreamVibe：面向意图演变的主动式视频智能体](../../updates/2026-10-29/#streamvibe) · 2026-10-29
    - [HABIT-Bench：评估智能体从长期弱证据中归纳用户习惯](../../updates/2026-10-29/#habit-bench) · 2026-10-29
-6. **技能化经验复用**：技能须抽象执行顺序、纠错、交接条件、适用前提与证据，并按当前状态信念筛选或改写；片段价值沿“片段—行为—结果”干预归因，更新后验收并允许回退。
+6. **技能化经验复用**：技能须保留可执行实例及其证据，再抽象执行顺序、纠错、适用前提与交接条件；按当前状态筛选或改写，沿“实例—行为—结果”归因，验收后固化并允许回退。
+   - [VEL：可验证经验学习](../../updates/2026-12-15/#vel) · 2026-12-15
+   - [ExperienceCompiler：可验证实例驱动经验编译](../../updates/2026-12-15/#experiencecompiler) · 2026-12-15
+   - [DxSkill：反馈驱动临床技能演化](../../updates/2026-12-15/#dxskill) · 2026-12-15
+   - [BoP：可执行样例记忆复用](../../updates/2026-12-15/#bop) · 2026-12-15
    - [RSIGames-Play：回执驱动跨局学习](../../updates/2026-12-12/#rsigames-play) · 2026-12-12
    - [FDABench2：数据空间学习评测](../../updates/2026-12-12/#fdabench2) · 2026-12-12
    - [B-MEM：信念驱动技能适配](../../updates/2026-12-12/#b-mem) · 2026-12-12
@@ -297,7 +310,8 @@ toc = true
    - [SPIRE：基于情境推断与因果运动基元复用的具身持续学习](../../updates/2026-11-13/#spire) · 2026-11-13
    - [ReScopeBench：演化环境中的智能体经验生命周期评测](../../updates/2026-11-06/#rescopebench) · 2026-11-06
    - [Meta提出路由式持续学习架构Routed CL](../../updates/2026-11-03/#meta-routed-cl) · 2026-11-03
-8. **双时标记忆协同**：易变状态与保真证据宜留在可重置外部快记忆，稳定规律可固化为跨回合慢状态或模块化参数；固化方向仍须可评估并按重要性重配，调用时仲裁冲突。
+8. **双时标记忆协同**：易变状态与保真证据宜留在外部快记忆，稳定规律可固化为慢状态或参数；复用预训练参数作快记忆可能被能力保护抑制，须隔离验证实际利用并仲裁冲突。
+   - [In-Place TTT：快权重利用受限](../../updates/2026-12-15/#in-place-ttt) · 2026-12-15
    - [R³-LoRA：LoRA方向动态重配](../../updates/2026-12-12/#r-lora-lora) · 2026-12-12
    - [HeCo：快慢赫布状态记忆](../../updates/2026-12-12/#heco) · 2026-12-12
    - [EnMem：显隐分离式直觉记忆](../../updates/2026-12-09/#enmem) · 2026-12-09
@@ -329,6 +343,7 @@ toc = true
    - [TTME：测试时记忆演化以更低成本助力科学发现](../../updates/2026-10-29/#ttme) · 2026-10-29
    - [Select-TTT：查询条件化的选择性快速权重更新](../../updates/2026-10-29/#select-ttt) · 2026-10-29
 9. **记忆策略自动优化**：记忆策略可联合学习、程序搜索或分别蒸馏；单样本优化宜聚合跨轮重复错误降噪，脚手架须随失效模式演化，组合前验证接口。
+   - [HarnessKG：知识超图记忆演化](../../updates/2026-12-15/#harnesskg) · 2026-12-15
    - [OPSDM：双视角在策略记忆蒸馏](../../updates/2026-12-11/#opsdm) · 2026-12-11
    - [MEMO：误差记忆驱动提示优化](../../updates/2026-12-11/#memo) · 2026-12-11
    - [RSI 2026：递归改进机制年度综述](../../updates/2026-12-09/#rsi-2026) · 2026-12-09
@@ -356,7 +371,10 @@ toc = true
    - [MemEvolve：智能体记忆架构的元进化](../../updates/2026-11-02/#memevolve) · 2026-11-02
    - [MoLRSI：面向分子发现的递归自我改进智能体](../../updates/2026-10-30/#molrsi) · 2026-10-30
    - [MemSteer：从用户历史生成监督信号以优化智能体记忆](../../updates/2026-10-30/#memsteer) · 2026-10-30
-10. **成本内化决策**：记忆策略应联合优化成功率、步骤、词元和服务成本；检索前可用紧凑全局状态决定是否及如何访问历史，并以同环境经验持续校准资源调度。
+10. **成本内化决策**：记忆策略应联合优化成功率、步骤、词元、延迟和服务成本；可按命中延迟构建并复用缓存，在服务空档验收后固化，持续校准资源调度。
+    - [RedRSI-RL：记忆工作流与运行时共设计](../../updates/2026-12-15/#redrsi-rl) · 2026-12-15
+    - [Build on Recall：按需构建与前缀复用](../../updates/2026-12-15/#build-on-recall) · 2026-12-15
+    - [BubbleTune：服务空闲算力蒸馏经验](../../updates/2026-12-15/#bubbletune) · 2026-12-15
     - [Threshold-able Hybrid Search：稀有元数据加权拒答](../../updates/2026-12-09/#threshold-able-hybrid-search) · 2026-12-09
     - [FlashMEM：按需取证与KV复用](../../updates/2026-12-09/#flashmem-kv) · 2026-12-09
     - [RefMem：可刷新自适应KV记忆](../../updates/2026-12-08/#refmem-kv) · 2026-12-08
@@ -398,6 +416,7 @@ toc = true
     - [Memory Tax：剖析智能体记忆的净价值](../../updates/2026-10-29/#memory-tax) · 2026-10-29
     - [ETAMem：面向长期对话智能体的异构记忆解耦与对齐](../../updates/2026-10-29/#etamem) · 2026-10-29
 11. **跨模型记忆接口**：将经验状态与宿主模型解耦，并记录结构变更的理由、效果、适配边界和验证环境，可使长期记忆跨数据集与模型迁移而无需重建。
+    - [HarnessKG：知识超图记忆演化](../../updates/2026-12-15/#harnesskg) · 2026-12-15
     - [SIM：问题分组式自改进记忆](../../updates/2026-12-04/#sim) · 2026-12-04
     - [SIM：经验记忆驱动持续改进](../../updates/2026-11-26/#sim) · 2026-11-26
     - [Engram：异构调优的多阶段记忆](../../updates/2026-11-24/#engram) · 2026-11-24
@@ -410,7 +429,13 @@ toc = true
     - [SimplEvo：通过文本记忆演化提升具身智能体](../../updates/2026-11-12/#simplevo) · 2026-11-12
     - [SUMONE：即插即用智能体记忆摘要器](../../updates/2026-11-06/#sumone) · 2026-11-06
     - [ModelBlaster：跨模型、内核与硬件后端的学习增强优化智能体](../../updates/2026-11-06/#modelblaster) · 2026-11-06
-12. **评测链路校准**：记忆评测应固定证据，分解写入—保留—检索—使用—执行，并用查询后置反事实配对定位失效；具身任务须排除观察捷径，并以物理结果而非用户认可验真。
+12. **评测链路校准**：记忆评测应固定证据，分解写入—保留—检索—使用—执行，用反事实配对与通路隔离定位失效。还须追踪未变事实、更新时间边界；具身任务以物理结果验真。
+    - [Notes to Self：自写记忆效应解耦](../../updates/2026-12-15/#notes-to-self) · 2026-12-15
+    - [LangState：多语记忆纠错评测](../../updates/2026-12-15/#langstate) · 2026-12-15
+    - [上下文压缩：证据留存评测](../../updates/2026-12-15/#item-48) · 2026-12-15
+    - [CW-KDN：协方差白化递归记忆](../../updates/2026-12-15/#cw-kdn) · 2026-12-15
+    - [Beyond Recall：细粒度多模态记忆评测](../../updates/2026-12-15/#beyond-recall) · 2026-12-15
+    - [Attention Spoils Recurrence：反转注意力与递归记忆角色](../../updates/2026-12-15/#attention-spoils-recurrence) · 2026-12-15
     - [Robot Daily Exam：跨日自改进机器人评测](../../updates/2026-12-11/#robot-daily-exam) · 2026-12-11
     - [CATCH：反事实轨迹上下文评测](../../updates/2026-12-11/#catch) · 2026-12-11
     - [S²Mem：稀疏线索决策记忆](../../updates/2026-12-09/#s-mem) · 2026-12-09
@@ -454,7 +479,8 @@ toc = true
     - [Memory Tax：剖析智能体记忆的净价值](../../updates/2026-10-29/#memory-tax) · 2026-10-29
     - [HABIT-Bench：评估智能体从长期弱证据中归纳用户习惯](../../updates/2026-10-29/#habit-bench) · 2026-10-29
     - [CLE：LLM 智能体长时程持续学习与经验学习基准](../../updates/2026-10-29/#cle-llm) · 2026-10-29
-13. **责任化记忆治理**：个人与共享记忆须评测隐私、撤回、隐式通信、投毒及跨域迁移。所有进入模型上下文的检索均须按读权限隔离，写入协调也须审计；撤回还应清除派生影响。
+13. **责任化记忆治理**：个人与共享记忆须评测隐私、撤回、投毒及跨域迁移，并对读写路径做权限隔离与审计。撤回须清除派生影响，并测试目标事实能否由残留信息重新推导。
+    - [Uproot：黑盒推导路径切断](../../updates/2026-12-15/#uproot) · 2026-12-15
     - [撤源后LLM记忆：依赖追踪式定向失效](../../updates/2026-12-12/#llm) · 2026-12-12
     - [共享智能体记忆：写路径协调越权泄露](../../updates/2026-12-12/#item-90) · 2026-12-12
     - [Claude 风险案例：记忆回滚绕过监控](../../updates/2026-12-12/#claude) · 2026-12-12
@@ -476,6 +502,9 @@ toc = true
     - [记忆陷阱：语言智能体从良性交互中过度泛化](../../updates/2026-11-08/#item-44) · 2026-11-08
     - [智能体自写交接摘要何时变成无依据指令？](../../updates/2026-11-06/#item-33) · 2026-11-06
 14. **状态证据分离**：长程交互应以紧凑结构维护目标、关系与行动痕迹，原始证据和工具结果独立持久化、按需重读；以判断、动作及崩溃续跑验收记忆是否被正确使用。
+    - [WorkMem：证据溯源式工作区记忆](../../updates/2026-12-15/#workmem) · 2026-12-15
+    - [LiveSpace：在线空间记忆推理](../../updates/2026-12-15/#livespace) · 2026-12-15
+    - [Endless-Harness：并行记忆与技能路由](../../updates/2026-12-15/#endless-harness) · 2026-12-15
     - [SGF：定长语义场与轨道召回](../../updates/2026-12-12/#sgf) · 2026-12-12
     - [GraphGit：版本化场景图记忆](../../updates/2026-12-12/#graphgit) · 2026-12-12
     - [HERM-VLA：情景递归混合记忆](../../updates/2026-12-10/#herm-vla) · 2026-12-10
@@ -512,6 +541,9 @@ toc = true
     - [CORAL：面向长程智能体的认知资源自分配](../../updates/2026-10-30/#coral) · 2026-10-30
     - [TAM：以任务推进状态与监督增强 GUI 智能体能力](../../updates/2026-10-29/#tam-gui) · 2026-10-29
 15. **验收后再巩固**：失败反思、规则或技能修复不应直接固化；须逐项用留出任务或真实执行验收，并检查非目标回归，未通过则回滚隔离。
+    - [ExperienceCompiler：可验证实例驱动经验编译](../../updates/2026-12-15/#experiencecompiler) · 2026-12-15
+    - [DxSkill：反馈驱动临床技能演化](../../updates/2026-12-15/#dxskill) · 2026-12-15
+    - [BoP：可执行样例记忆复用](../../updates/2026-12-15/#bop) · 2026-12-15
     - [EvoSkillQA：回归门控技能演化](../../updates/2026-12-09/#evoskillqa) · 2026-12-09
     - [S-Code：验证经验与共享技能](../../updates/2026-12-08/#s-code) · 2026-12-08
     - [EvoRepair：跨漏洞经验复用](../../updates/2026-12-08/#evorepair) · 2026-12-08
@@ -535,7 +567,7 @@ toc = true
     - [智能体需要睡眠吗？睡眠启发的记忆巩固](../../updates/2026-11-06/#item-129) · 2026-11-06
     - [Reglos：递归自我改进的自演化个人记忆智能体](../../updates/2026-11-05/#reglos) · 2026-11-05
     - [EvoGuard：缓解在线技能演化中的性能退化](../../updates/2026-11-05/#evoguard) · 2026-11-05
-<!-- experience-seen: 2026-12-05/agent-memory-scaling-laws 2026-12-05/dune 2026-12-05/e2mem 2026-12-05/emma 2026-12-05/esta-mem 2026-12-05/gapmem 2026-12-05/grc 2026-12-05/longmemos 2026-12-05/mem 2026-12-05/murl 2026-12-05/notetaker 2026-12-05/pantrybenchgen 2026-12-05/pass-critic 2026-12-05/perdura 2026-12-05/puzzlemixescape 2026-12-05/unwrite 2026-12-05/wbench-long 2026-12-08/ascendllm 2026-12-08/asynchronous-agentic-poisoning 2026-12-08/beyond-source-records 2026-12-08/compactskills 2026-12-08/dejavubench 2026-12-08/doubtmem 2026-12-08/ebm 2026-12-08/edgerock-4b 2026-12-08/effimem 2026-12-08/evorepair 2026-12-08/hive 2026-12-08/item-116 2026-12-08/item-63 2026-12-08/lifetrail 2026-12-08/memento 2026-12-08/memrx 2026-12-08/ouroboros 2026-12-08/pok-world 2026-12-08/refmem-kv 2026-12-08/remmi 2026-12-08/s-code 2026-12-08/skillrsi 2026-12-08/snowball 2026-12-08/vendor-onboarding 2026-12-08/webarena-drift 2026-12-09/context-bookmarking 2026-12-09/core-mas 2026-12-09/dualmem 2026-12-09/edgar 2026-12-09/enmem 2026-12-09/evoskillqa 2026-12-09/exact-diff 2026-12-09/flashmem-kv 2026-12-09/forth-and-back 2026-12-09/item-123 2026-12-09/item-27 2026-12-09/llm-poker-agents 2026-12-09/nomi-mem 2026-12-09/push 2026-12-09/raem 2026-12-09/rsi-2026 2026-12-09/s-mem 2026-12-09/somem 2026-12-09/the-hegel-machine 2026-12-09/threshold-able-hybrid-search 2026-12-10/dec-mem 2026-12-10/herm-vla 2026-12-10/mgtm 2026-12-10/post-graph-rag 2026-12-10/proofkv-kv 2026-12-10/robomemo 2026-12-11/catch 2026-12-11/experiencereaderbench 2026-12-11/memo 2026-12-11/opsdm 2026-12-11/robot-daily-exam 2026-12-11/sacd 2026-12-12/aptmem 2026-12-12/b-mem 2026-12-12/claude 2026-12-12/fdabench2 2026-12-12/graphgit 2026-12-12/guardmem 2026-12-12/heco 2026-12-12/item-90 2026-12-12/llm 2026-12-12/loopwriter 2026-12-12/r-lora-lora 2026-12-12/revision-ready-memory 2026-12-12/romem 2026-12-12/rsigames-play 2026-12-12/sgf -->
+<!-- experience-seen: 2026-12-08/ascendllm 2026-12-08/asynchronous-agentic-poisoning 2026-12-08/beyond-source-records 2026-12-08/compactskills 2026-12-08/dejavubench 2026-12-08/doubtmem 2026-12-08/ebm 2026-12-08/edgerock-4b 2026-12-08/effimem 2026-12-08/evorepair 2026-12-08/hive 2026-12-08/item-116 2026-12-08/item-63 2026-12-08/lifetrail 2026-12-08/memento 2026-12-08/memrx 2026-12-08/ouroboros 2026-12-08/pok-world 2026-12-08/refmem-kv 2026-12-08/remmi 2026-12-08/s-code 2026-12-08/skillrsi 2026-12-08/snowball 2026-12-08/vendor-onboarding 2026-12-08/webarena-drift 2026-12-09/context-bookmarking 2026-12-09/core-mas 2026-12-09/dualmem 2026-12-09/edgar 2026-12-09/enmem 2026-12-09/evoskillqa 2026-12-09/exact-diff 2026-12-09/flashmem-kv 2026-12-09/forth-and-back 2026-12-09/item-123 2026-12-09/item-27 2026-12-09/llm-poker-agents 2026-12-09/nomi-mem 2026-12-09/push 2026-12-09/raem 2026-12-09/rsi-2026 2026-12-09/s-mem 2026-12-09/somem 2026-12-09/the-hegel-machine 2026-12-09/threshold-able-hybrid-search 2026-12-10/dec-mem 2026-12-10/herm-vla 2026-12-10/mgtm 2026-12-10/post-graph-rag 2026-12-10/proofkv-kv 2026-12-10/robomemo 2026-12-11/catch 2026-12-11/experiencereaderbench 2026-12-11/memo 2026-12-11/opsdm 2026-12-11/robot-daily-exam 2026-12-11/sacd 2026-12-12/aptmem 2026-12-12/b-mem 2026-12-12/claude 2026-12-12/fdabench2 2026-12-12/graphgit 2026-12-12/guardmem 2026-12-12/heco 2026-12-12/item-90 2026-12-12/llm 2026-12-12/loopwriter 2026-12-12/r-lora-lora 2026-12-12/revision-ready-memory 2026-12-12/romem 2026-12-12/rsigames-play 2026-12-12/sgf 2026-12-15/activim 2026-12-15/admit 2026-12-15/attention-spoils-recurrence 2026-12-15/beyond-recall 2026-12-15/bop 2026-12-15/bubbletune 2026-12-15/build-on-recall 2026-12-15/cw-kdn 2026-12-15/delta-softmax-attention 2026-12-15/dgma 2026-12-15/dxskill 2026-12-15/endless-harness 2026-12-15/experiencecompiler 2026-12-15/harnesskg 2026-12-15/impliread 2026-12-15/in-place-ttt 2026-12-15/item-48 2026-12-15/langstate 2026-12-15/ledger 2026-12-15/livespace 2026-12-15/notes-to-self 2026-12-15/rai 2026-12-15/redrsi-rl 2026-12-15/uproot 2026-12-15/vel 2026-12-15/workmem -->
 <!-- research-experience:end -->
 
 ## 相关工作

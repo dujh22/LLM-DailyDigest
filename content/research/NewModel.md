@@ -43,7 +43,10 @@ toc = true
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **混合长上下文架构**：长上下文宜用线性或循环状态管全局、局部注意力保精度；动态Top-k稀疏注意力在有限深度有结构性瓶颈。视觉记忆可独立扩展，循环状态需选择性写入并保护长寿命误差方向。
+1. **混合长上下文架构**：混合长上下文宜用循环状态管全局、局部注意力保精度，并以限窗或信息屏障阻断注意力捷径。须隔离Softmax通路验证真实记忆，状态写入还应控制容量与长寿命误差。
+   - [CW-KDN：协方差白化递归记忆](../../updates/2026-12-15/#cw-kdn) · 2026-12-15
+   - [Clocked HRM：双时标分层推理](../../updates/2026-12-15/#clocked-hrm) · 2026-12-15
+   - [Attention Spoils Recurrence：反转注意力与递归记忆角色](../../updates/2026-12-15/#attention-spoils-recurrence) · 2026-12-15
    - [CausalViT：恒定记忆因果视觉编码](../../updates/2026-12-11/#causalvit) · 2026-12-11
    - [SCALE：分数自适应稀疏索引](../../updates/2026-12-09/#scale) · 2026-12-09
    - [PickPack：稀疏注意力扩展百万上下文](../../updates/2026-12-05/#pickpack) · 2026-12-05
@@ -116,8 +119,10 @@ toc = true
    - [Mistral 开放 1T 参数旗舰模型 Large 4 权重](../../updates/2026-10-30/#mistral-1t-large-4) · 2026-10-30
    - [扩散智能发布350亿参数Agent模型Clover-35B-A3B](../../updates/2026-10-30/#350-agent-clover-35b-a3b) · 2026-10-30
    - [蚂蚁百灵开源面向 Personal Agent 的 Ling-3.1-flash-1019](../../updates/2026-10-29/#personal-agent-ling-3-1-flash-1019) · 2026-10-29
-3. **动态分配推理计算**：低延迟模型应按输入、词元、步骤、阶段或任务时长分配计算；长任务可拆为实时前台与异步后台，最终承诺待证据确认，分布偏移时按成员可靠性门控。
+3. **动态分配推理计算**：低延迟模型应按输入、词元、步骤或任务时长动态分配计算，并并行化独立工具调用。长任务可拆为实时前台与异步后台；最终承诺待证据确认，分布偏移时按成员可靠性门控。
    - [StreamJIT：双工推理提前备答](../../updates/2026-12-15/#streamjit) · 2026-12-15
+   - [GPT-6.3 Astra：原生音视频与持续推理](../../updates/2026-12-15/#gpt-6-3-astra) · 2026-12-15
+   - [DeepSeek V4.1-Flash-1214：并行工具调用提速](../../updates/2026-12-15/#deepseek-v4-1-flash-1214) · 2026-12-15
    - [GPT-6.3 Astra：持久自主执行](../../updates/2026-12-13/#gpt-6-3-astra) · 2026-12-13
    - [GPT-6.3 Astra：原生音视频与持续执行](../../updates/2026-12-12/#gpt-6-3-astra) · 2026-12-12
    - [Sophon-Realtime v2：主播—制片人边想边说](../../updates/2026-12-10/#sophon-realtime-v2) · 2026-12-10
@@ -143,7 +148,8 @@ toc = true
    - [LOWN：证书引导视觉路由加速扩散视觉语言模型](../../updates/2026-10-31/#lown) · 2026-10-31
    - [扩散智能发布350亿参数Agent模型Clover-35B-A3B](../../updates/2026-10-30/#350-agent-clover-35b-a3b) · 2026-10-30
    - [GUI-JEPA：基于候选条件潜变量的移动端 GUI 智能体快速动作策略](../../updates/2026-10-29/#gui-jepa-gui) · 2026-10-29
-4. **训练配方分步验证**：规模训练应联动容量、数据难度、学习率与通信，并用早期检查点预测轨迹；含离散或量化算子时，反向估计须保留前向算子的结构。
+4. **训练配方分步验证**：规模训练应联动容量、数据难度、学习率与通信，用早期检查点预测轨迹，并将人工质量标准编码为全语料管线验收。含离散或量化算子时，反向估计须保留前向结构。
+   - [N3-266B-Base：全语料管线级监督](../../updates/2026-12-15/#n3-266b-base) · 2026-12-15
    - [JoyAI-Retail-VL：电商原生多模态基础模型](../../updates/2026-12-12/#joyai-retail-vl) · 2026-12-12
    - [RFS：结构感知量化梯度估计](../../updates/2026-12-10/#rfs) · 2026-12-10
    - [ReLPO：共享势能信用分配](../../updates/2026-12-09/#relpo) · 2026-12-09
@@ -259,6 +265,7 @@ toc = true
     - [文心 Unlimited OCR 2 开源：KV 缓存降低 96%](../../updates/2026-10-29/#unlimited-ocr-2-kv-96) · 2026-10-29
 12. **小模型靠任务化补偿**：边界明确的任务上，专用数据、非生成式评分、置信校准与弃权可让小模型接近大模型；少类别任务可只编辑输出词表行。选项任务仍须检查格式、克隆不变性与跨数据稳定性。
     - [SiliconCoder：知识树驱动芯片编程](../../updates/2026-12-15/#siliconcoder) · 2026-12-15
+    - [Martelo-1：葡语选项概率直评](../../updates/2026-12-15/#martelo-1) · 2026-12-15
     - [aiXdecision-4B：软工专用决策引擎](../../updates/2026-12-12/#aixdecision-4b) · 2026-12-12
     - [Vectaix C1：双语化学推理融合](../../updates/2026-12-10/#vectaix-c1) · 2026-12-10
     - [RV-WSP：仅编辑类别词表行](../../updates/2026-12-09/#rv-wsp) · 2026-12-09
@@ -309,7 +316,8 @@ toc = true
     - [OpenAI GPT-6.2 Astra与Claude 5.5旗舰模型曝光](../../updates/2026-11-03/#openai-gpt-6-2-astra-claude-5-5) · 2026-11-03
     - [Google DeepMind 发布旗舰模型 Gemini 4 Carbon](../../updates/2026-10-30/#google-deepmind-gemini-4-carbon) · 2026-10-30
     - [Gemini 4 Carbon发布：强化长程编程、安全防御与成本效率](../../updates/2026-10-29/#gemini-4-carbon) · 2026-10-29
-14. **结构化复用模型先验**：新任务或新架构应优先复用成熟基座，按结构差异选择权重迁移、更新子空间或冻结重接并恢复训练；多教师蒸馏应协调冲突，保留可验证的替代解法。
+14. **结构化复用模型先验**：新任务或新架构应优先复用成熟基座，按结构差异选择权重迁移、更新子空间或冻结重接；蒸馏应贴近学生行为分布，按奖励聚焦可靠且提升空间大的决策，并协调多教师冲突。
+    - [Nanbeige4.3-3B：奖励加权在策略蒸馏](../../updates/2026-12-15/#nanbeige4-3-3b) · 2026-12-15
     - [LingSante-3.1-flash：探索式多教师在策略蒸馏](../../updates/2026-12-13/#lingsante-3-1-flash) · 2026-12-13
     - [CROSSBOW：冻结权重交叉门控精炼](../../updates/2026-12-11/#crossbow) · 2026-12-11
     - [Hybrid-Recast：低成本混合架构改造](../../updates/2026-12-05/#hybrid-recast) · 2026-12-05
@@ -328,7 +336,8 @@ toc = true
     - [Zuse：面向欧洲语言的决策模型](../../updates/2026-11-05/#zuse) · 2026-11-05
     - [ReLift：将稠密三维跟踪转化为轨迹修复](../../updates/2026-11-03/#relift) · 2026-11-03
     - [FrameForge：借助视频基础模型先验统一图像生成](../../updates/2026-11-03/#frameforge) · 2026-11-03
-15. **推理预算应可调**：循环模型应按输入和词元调节深度，共享核心可抑制死记硬背；长提示可在预填充早退、保留末端窗口并共享KV。极低比特下用逐轮低秩纠错换回长链推理。
+15. **推理预算应可调**：循环模型应按输入和词元调节深度，共享核心可抑制死记硬背；长提示可预填充早退并共享KV，历史缓存可因果地吸收已观测右文。极低比特下用逐轮低秩纠错换回长链推理。
+    - [BCA：自更新缓存双向解码](../../updates/2026-12-15/#bca) · 2026-12-15
     - [LoopExit：预填充早退与缓存共享](../../updates/2026-12-13/#loopexit) · 2026-12-13
     - [LoopBit：低比特循环精炼](../../updates/2026-12-12/#loopbit) · 2026-12-12
     - [MiMiMo：专家绑定式循环架构](../../updates/2026-12-11/#mimimo) · 2026-12-11
@@ -356,7 +365,7 @@ toc = true
     - [商汤开源循环架构模型 SenseNova Loop-9B-Preview](../../updates/2026-11-03/#sensenova-loop-9b-preview) · 2026-11-03
     - [LARC：统一多模态模型的连续空间潜在推理](../../updates/2026-11-03/#larc) · 2026-11-03
     - [Mistral发布万亿参数开放权重模型Large 4](../../updates/2026-10-31/#mistral-large-4) · 2026-10-31
-<!-- experience-seen: 2026-12-08/blip-3d 2026-12-08/easyswitch 2026-12-08/edgerock-4b 2026-12-08/latent-depth-recursion 2026-12-08/minimax-m4 2026-12-08/msa2 2026-12-08/pok-world 2026-12-08/spirit-v1-8 2026-12-08/vlx-decide 2026-12-08/zoooo-wm 2026-12-09/causilo-1-5 2026-12-09/lt-flt-kv 2026-12-09/manyup 2026-12-09/nullspan 2026-12-09/relpo 2026-12-09/rv-wsp 2026-12-09/scale 2026-12-09/sda 2026-12-09/unified-continuous-diffusion 2026-12-09/unigaussiangpt 2026-12-09/vidu-s3 2026-12-10/code-any-shape 2026-12-10/edenlive 2026-12-10/fuxi 2026-12-10/metromesh 2026-12-10/rfs 2026-12-10/sophon-realtime-v2 2026-12-10/vectaix-c1 2026-12-11/activation-contexts 2026-12-11/causalvit 2026-12-11/crossbow 2026-12-11/kairos-3-2 2026-12-11/mimimo 2026-12-11/samtok-v2 2026-12-11/wemm-embedding-omni 2026-12-12/aixdecision-4b 2026-12-12/fm-pochi-32b 2026-12-12/gpt-6-3-astra 2026-12-12/joyai-retail-vl 2026-12-12/loopbit 2026-12-12/midivla 2026-12-12/object-anchor 2026-12-12/pyrua-coder-1-0 2026-12-12/qbs 2026-12-12/qwen-svg 2026-12-12/struc-svg 2026-12-13/gpt-6-3-astra 2026-12-13/gpt-6-3-astra-24 2026-12-13/lingsante-3-1-flash 2026-12-13/loopexit 2026-12-15/lento-1-0 2026-12-15/qwen-image-2-1 2026-12-15/siliconcoder 2026-12-15/streamjit 2026-12-15/waverl -->
+<!-- experience-seen: 2026-12-08/blip-3d 2026-12-08/easyswitch 2026-12-08/edgerock-4b 2026-12-08/latent-depth-recursion 2026-12-08/minimax-m4 2026-12-08/msa2 2026-12-08/pok-world 2026-12-08/spirit-v1-8 2026-12-08/vlx-decide 2026-12-08/zoooo-wm 2026-12-09/causilo-1-5 2026-12-09/lt-flt-kv 2026-12-09/manyup 2026-12-09/nullspan 2026-12-09/relpo 2026-12-09/rv-wsp 2026-12-09/scale 2026-12-09/sda 2026-12-09/unified-continuous-diffusion 2026-12-09/unigaussiangpt 2026-12-09/vidu-s3 2026-12-10/code-any-shape 2026-12-10/edenlive 2026-12-10/fuxi 2026-12-10/metromesh 2026-12-10/rfs 2026-12-10/sophon-realtime-v2 2026-12-10/vectaix-c1 2026-12-11/activation-contexts 2026-12-11/causalvit 2026-12-11/crossbow 2026-12-11/kairos-3-2 2026-12-11/mimimo 2026-12-11/samtok-v2 2026-12-11/wemm-embedding-omni 2026-12-12/aixdecision-4b 2026-12-12/fm-pochi-32b 2026-12-12/gpt-6-3-astra 2026-12-12/joyai-retail-vl 2026-12-12/loopbit 2026-12-12/midivla 2026-12-12/object-anchor 2026-12-12/pyrua-coder-1-0 2026-12-12/qbs 2026-12-12/qwen-svg 2026-12-12/struc-svg 2026-12-13/gpt-6-3-astra 2026-12-13/gpt-6-3-astra-24 2026-12-13/lingsante-3-1-flash 2026-12-13/loopexit 2026-12-15/attention-spoils-recurrence 2026-12-15/bca 2026-12-15/clocked-hrm 2026-12-15/cw-kdn 2026-12-15/deepseek-v4-1-flash-1214 2026-12-15/gpt-6-3-astra 2026-12-15/lento-1-0 2026-12-15/martelo-1 2026-12-15/n3-266b-base 2026-12-15/nanbeige4-3-3b 2026-12-15/qwen-image-2-1 2026-12-15/sakana-code-fugu-max-v2 2026-12-15/siliconcoder 2026-12-15/streamjit 2026-12-15/waverl -->
 <!-- research-experience:end -->
 
 ## 相关工作
