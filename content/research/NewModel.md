@@ -192,7 +192,8 @@ toc = true
    - [OSWAM：单步动作生成的世界动作模型](../../updates/2026-11-03/#oswam) · 2026-11-03
    - [HiFOR：动作引导世界锚定与分层前瞻的视觉-语言-动作模型](../../updates/2026-11-03/#hifor) · 2026-11-03
    - [PDRVLA：融合物理动力学表征的视觉-语言-动作模型](../../updates/2026-10-29/#pdrvla) · 2026-10-29
-7. **具身训练需要闭环**：具身泛化应串联多世界、跨具身或虚实训练、真机评测与部署反馈；数据扩展可从无标注视频提取解耦潜在动作，并优先质量、多样性与跨任务复用。
+7. **具身训练需要闭环**：具身泛化应串联多世界、跨具身或虚实训练、真机评测与部署反馈。数据侧优先质量、多样性与复用；控制侧用接近表达饱和的最小完备接口兼顾泛化和实时性。
+   - [Lento 1.0：最小完备机器人接口](../../updates/2026-12-15/#lento-1-0) · 2026-12-15
    - [MiDiVLA：多尺度解耦潜在动作](../../updates/2026-12-12/#midivla) · 2026-12-12
    - [Kairos 3.2：可操控世界动作预训练](../../updates/2026-12-11/#kairos-3-2) · 2026-12-11
    - [Spirit v1.8：数据增效改写具身缩放](../../updates/2026-12-08/#spirit-v1-8) · 2026-12-08
@@ -355,7 +356,7 @@ toc = true
     - [商汤开源循环架构模型 SenseNova Loop-9B-Preview](../../updates/2026-11-03/#sensenova-loop-9b-preview) · 2026-11-03
     - [LARC：统一多模态模型的连续空间潜在推理](../../updates/2026-11-03/#larc) · 2026-11-03
     - [Mistral发布万亿参数开放权重模型Large 4](../../updates/2026-10-31/#mistral-large-4) · 2026-10-31
-<!-- experience-seen: 2026-12-08/blip-3d 2026-12-08/easyswitch 2026-12-08/edgerock-4b 2026-12-08/latent-depth-recursion 2026-12-08/minimax-m4 2026-12-08/msa2 2026-12-08/pok-world 2026-12-08/spirit-v1-8 2026-12-08/vlx-decide 2026-12-08/zoooo-wm 2026-12-09/causilo-1-5 2026-12-09/lt-flt-kv 2026-12-09/manyup 2026-12-09/nullspan 2026-12-09/relpo 2026-12-09/rv-wsp 2026-12-09/scale 2026-12-09/sda 2026-12-09/unified-continuous-diffusion 2026-12-09/unigaussiangpt 2026-12-09/vidu-s3 2026-12-10/code-any-shape 2026-12-10/edenlive 2026-12-10/fuxi 2026-12-10/metromesh 2026-12-10/rfs 2026-12-10/sophon-realtime-v2 2026-12-10/vectaix-c1 2026-12-11/activation-contexts 2026-12-11/causalvit 2026-12-11/crossbow 2026-12-11/kairos-3-2 2026-12-11/mimimo 2026-12-11/samtok-v2 2026-12-11/wemm-embedding-omni 2026-12-12/aixdecision-4b 2026-12-12/fm-pochi-32b 2026-12-12/gpt-6-3-astra 2026-12-12/joyai-retail-vl 2026-12-12/loopbit 2026-12-12/midivla 2026-12-12/object-anchor 2026-12-12/pyrua-coder-1-0 2026-12-12/qbs 2026-12-12/qwen-svg 2026-12-12/struc-svg 2026-12-13/gpt-6-3-astra 2026-12-13/gpt-6-3-astra-24 2026-12-13/lingsante-3-1-flash 2026-12-13/loopexit 2026-12-15/qwen-image-2-1 2026-12-15/siliconcoder 2026-12-15/streamjit 2026-12-15/waverl -->
+<!-- experience-seen: 2026-12-08/blip-3d 2026-12-08/easyswitch 2026-12-08/edgerock-4b 2026-12-08/latent-depth-recursion 2026-12-08/minimax-m4 2026-12-08/msa2 2026-12-08/pok-world 2026-12-08/spirit-v1-8 2026-12-08/vlx-decide 2026-12-08/zoooo-wm 2026-12-09/causilo-1-5 2026-12-09/lt-flt-kv 2026-12-09/manyup 2026-12-09/nullspan 2026-12-09/relpo 2026-12-09/rv-wsp 2026-12-09/scale 2026-12-09/sda 2026-12-09/unified-continuous-diffusion 2026-12-09/unigaussiangpt 2026-12-09/vidu-s3 2026-12-10/code-any-shape 2026-12-10/edenlive 2026-12-10/fuxi 2026-12-10/metromesh 2026-12-10/rfs 2026-12-10/sophon-realtime-v2 2026-12-10/vectaix-c1 2026-12-11/activation-contexts 2026-12-11/causalvit 2026-12-11/crossbow 2026-12-11/kairos-3-2 2026-12-11/mimimo 2026-12-11/samtok-v2 2026-12-11/wemm-embedding-omni 2026-12-12/aixdecision-4b 2026-12-12/fm-pochi-32b 2026-12-12/gpt-6-3-astra 2026-12-12/joyai-retail-vl 2026-12-12/loopbit 2026-12-12/midivla 2026-12-12/object-anchor 2026-12-12/pyrua-coder-1-0 2026-12-12/qbs 2026-12-12/qwen-svg 2026-12-12/struc-svg 2026-12-13/gpt-6-3-astra 2026-12-13/gpt-6-3-astra-24 2026-12-13/lingsante-3-1-flash 2026-12-13/loopexit 2026-12-15/lento-1-0 2026-12-15/qwen-image-2-1 2026-12-15/siliconcoder 2026-12-15/streamjit 2026-12-15/waverl -->
 <!-- research-experience:end -->
 
 ## 相关工作

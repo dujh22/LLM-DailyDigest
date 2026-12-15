@@ -221,7 +221,8 @@ toc = true
     - [RoboBuilder：实机视频闭环机器人共设计](../../updates/2026-11-19/#robobuilder) · 2026-11-19
     - [PyRUA-DataFarm：LLM 远程操作者驱动的真实场景机器人数据采集](../../updates/2026-11-06/#pyrua-datafarm-llm) · 2026-11-06
     - [CUE：通过自主机器人交互弥合动力学鸿沟](../../updates/2026-11-06/#cue) · 2026-11-06
-11. **分层异步实时控制**：慢速推理与快速控制解耦，按环境变化及动作收益分配观测和计算；协作动作分块须屏蔽未来动作泄漏。低层约束可行域并满足时限，安全仅覆盖已编码约束。
+11. **分层异步实时控制**：慢速推理与快速控制解耦，接口取表达饱和的最小完备集，并按环境变化与动作收益分配计算。低层约束可行域与时限；协作分块须防未来动作泄漏。
+    - [Lento 1.0：最小完备机器人接口](../../updates/2026-12-15/#lento-1-0) · 2026-12-15
     - [Fermata：抑制动作泄漏的等待控制](../../updates/2026-12-15/#fermata) · 2026-12-15
     - [PyRUA-Coder 1.0：残差上下文代码控制](../../updates/2026-12-12/#pyrua-coder-1-0) · 2026-12-12
     - [MobileRUA：空间提示与双层原语](../../updates/2026-12-12/#mobilerua) · 2026-12-12
@@ -318,7 +319,7 @@ toc = true
 15. **检索基线先行**：评估VLA学习或自进化前应先做近邻动作复用基线；高分可能来自演示检索，而非形成了可迁移的新策略。
     - [MXI-MemICL：自检索交互记忆](../../updates/2026-11-25/#mxi-memicl) · 2026-11-25
     - [VLA 有多少能力来自 kNN 检索？](../../updates/2026-11-12/#vla-knn) · 2026-11-12
-<!-- experience-seen: 2026-12-08/aisle 2026-12-08/aopsi 2026-12-08/arc 2026-12-08/autosim 2026-12-08/decompile-to-learn 2026-12-08/embrsi-bench 2026-12-08/llm-mw 2026-12-08/mxi-physicl 2026-12-08/prism 2026-12-08/robocodeverse 2026-12-08/spirit-v1-8 2026-12-08/steeringrsi 2026-12-08/teamflowrl 2026-12-08/twine 2026-12-08/vlx-decide 2026-12-08/what-if-weights 2026-12-08/wsp-weather 2026-12-09/game2bot 2026-12-09/glancedrive 2026-12-09/item-108 2026-12-09/kinex 2026-12-09/patch-don-t-retrain 2026-12-09/regic 2026-12-09/robocommons 2026-12-09/seoul-drive-model 2026-12-09/weld 2026-12-10/dexwam 2026-12-10/edit 2026-12-10/hy-embodied-apexio-1-0 2026-12-10/robomemo 2026-12-11/crossbow 2026-12-11/jaca 2026-12-11/kairos-3-2 2026-12-11/phycoder 2026-12-11/robot-daily-exam 2026-12-12/3d-coding 2026-12-12/adabfm 2026-12-12/aha-3d 2026-12-12/ec-scac 2026-12-12/emelia 2026-12-12/graphgit 2026-12-12/mobilerua 2026-12-12/openai 2026-12-12/physcoder 2026-12-12/pyrua-coder-1-0 2026-12-12/real2worlds2real 2026-12-12/the-vase-test 2026-12-13/driveverse 2026-12-15/echo-roboworld 2026-12-15/fermata 2026-12-15/superart -->
+<!-- experience-seen: 2026-12-08/aisle 2026-12-08/aopsi 2026-12-08/arc 2026-12-08/autosim 2026-12-08/decompile-to-learn 2026-12-08/embrsi-bench 2026-12-08/llm-mw 2026-12-08/mxi-physicl 2026-12-08/prism 2026-12-08/robocodeverse 2026-12-08/spirit-v1-8 2026-12-08/steeringrsi 2026-12-08/teamflowrl 2026-12-08/twine 2026-12-08/vlx-decide 2026-12-08/what-if-weights 2026-12-08/wsp-weather 2026-12-09/game2bot 2026-12-09/glancedrive 2026-12-09/item-108 2026-12-09/kinex 2026-12-09/patch-don-t-retrain 2026-12-09/regic 2026-12-09/robocommons 2026-12-09/seoul-drive-model 2026-12-09/weld 2026-12-10/dexwam 2026-12-10/edit 2026-12-10/hy-embodied-apexio-1-0 2026-12-10/robomemo 2026-12-11/crossbow 2026-12-11/jaca 2026-12-11/kairos-3-2 2026-12-11/phycoder 2026-12-11/robot-daily-exam 2026-12-12/3d-coding 2026-12-12/adabfm 2026-12-12/aha-3d 2026-12-12/ec-scac 2026-12-12/emelia 2026-12-12/graphgit 2026-12-12/mobilerua 2026-12-12/openai 2026-12-12/physcoder 2026-12-12/pyrua-coder-1-0 2026-12-12/real2worlds2real 2026-12-12/the-vase-test 2026-12-13/driveverse 2026-12-15/echo-roboworld 2026-12-15/fermata 2026-12-15/lento-1-0 2026-12-15/superart -->
 <!-- research-experience:end -->
 
 ## 相关工作
