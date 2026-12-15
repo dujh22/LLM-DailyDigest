@@ -185,7 +185,9 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
    - [CivHarness：以回放反馈训练长程 Freeciv 智能体](../../updates/2026-11-02/#civharness-freeciv) · 2026-11-02
    - [WorkRover：递归环境演化扩展长程协同智能体训练](../../updates/2026-10-30/#workrover) · 2026-10-30
    - [ConCal：通过续程共享校准长程智能体动作价值](../../updates/2026-10-29/#concal) · 2026-10-29
-6. **训练要素共演**：开放式任务中，观测、数据、奖励、脚手架与网络可塑性应随策略能力共演；以逐层退化信号做局部修复，避免固定结构或全局重置耗尽优化空间。
+6. **训练要素共演**：开放式任务中，观测、任务相关世界表征、数据、奖励、脚手架与网络可塑性应随策略能力共演；按任务成败筛除无关预测，并以逐层退化信号局部修复，避免全局重置。
+   - [CoWISE：任务结果驱动世界建模](../../updates/2026-12-15/#cowise) · 2026-12-15
+   - [AutoRL：多智能体闭环自治训练](../../updates/2026-12-15/#autorl) · 2026-12-15
    - [Emelia：探索精通蒸馏闭环](../../updates/2026-12-12/#emelia) · 2026-12-12
    - [EvoHint：可学习提示协同演化](../../updates/2026-12-11/#evohint) · 2026-12-11
    - [SPM：诊断驱动的定向可塑性维护](../../updates/2026-12-09/#spm) · 2026-12-09
@@ -209,6 +211,7 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
    - [Self-Evolving Rubrics：自进化准则驱动强化学习](../../updates/2026-11-02/#self-evolving-rubrics) · 2026-11-02
    - [RACE：策略与评分准则的奖励自适应协同演化](../../updates/2026-10-30/#race) · 2026-10-30
 7. **分工通信共演**：高约束任务宜用角色、预算准入与不确定点复核约束分工，并以共享结果和时限共演通信；评测须拆分信息共享与成员推理，防止把通信增益误判为能力进化或合谋。
+   - [AutoRL：多智能体闭环自治训练](../../updates/2026-12-15/#autorl) · 2026-12-15
    - [RCI：共享与推理解耦](../../updates/2026-12-11/#rci) · 2026-12-11
    - [Solly：正则化自博弈诈唬](../../updates/2026-12-09/#solly) · 2026-12-09
    - [LOrE：多智能体探索编排](../../updates/2026-12-09/#lore) · 2026-12-09
@@ -348,7 +351,7 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
     - [NorthCUA：以规模化经验加速计算机操作智能体](../../updates/2026-11-04/#northcua) · 2026-11-04
     - [CUA-Master：开放世界双循环递归改进计算机使用智能体](../../updates/2026-11-04/#cua-master) · 2026-11-04
     - [百度搜索通过在线反馈闭环实现递归自我进化](../../updates/2026-11-01/#item-1) · 2026-11-01
-<!-- experience-seen: 2026-12-08/arg 2026-12-08/ascendllm 2026-12-08/b-skill 2026-12-08/biomedeureka 2026-12-08/case 2026-12-08/como 2026-12-08/cotap 2026-12-08/feynman-0-flash 2026-12-08/item-90 2026-12-08/lhca 2026-12-08/nacra 2026-12-08/ophd 2026-12-08/pac 2026-12-08/pare 2026-12-08/reactopsd 2026-12-08/rte 2026-12-08/skill-adherence 2026-12-08/teamflowrl 2026-12-08/videopkg 2026-12-08/vlx-decide 2026-12-09/adm 2026-12-09/anytool-agent-api 2026-12-09/ecos 2026-12-09/ehp-bench 2026-12-09/harness-adapters-agent 2026-12-09/item-108 2026-12-09/lore 2026-12-09/officerl 2026-12-09/rlvr 2026-12-09/solly 2026-12-09/spm 2026-12-10/g-rft 2026-12-10/rgsp 2026-12-11/c-vis 2026-12-11/evohint 2026-12-11/openfrognano 2026-12-11/pesto 2026-12-11/phycoder 2026-12-11/rci 2026-12-11/sg-grpo 2026-12-11/trace 2026-12-12/adabfm 2026-12-12/cf-moe 2026-12-12/crestal 2026-12-12/emelia 2026-12-12/rubric-reward 2026-12-12/tree-msa 2026-12-13/coroll 2026-12-13/rsigames-playbench -->
+<!-- experience-seen: 2026-12-08/arg 2026-12-08/ascendllm 2026-12-08/b-skill 2026-12-08/biomedeureka 2026-12-08/case 2026-12-08/como 2026-12-08/cotap 2026-12-08/feynman-0-flash 2026-12-08/item-90 2026-12-08/lhca 2026-12-08/nacra 2026-12-08/ophd 2026-12-08/pac 2026-12-08/pare 2026-12-08/reactopsd 2026-12-08/rte 2026-12-08/skill-adherence 2026-12-08/teamflowrl 2026-12-08/videopkg 2026-12-08/vlx-decide 2026-12-09/adm 2026-12-09/anytool-agent-api 2026-12-09/ecos 2026-12-09/ehp-bench 2026-12-09/harness-adapters-agent 2026-12-09/item-108 2026-12-09/lore 2026-12-09/officerl 2026-12-09/rlvr 2026-12-09/solly 2026-12-09/spm 2026-12-10/g-rft 2026-12-10/rgsp 2026-12-11/c-vis 2026-12-11/evohint 2026-12-11/openfrognano 2026-12-11/pesto 2026-12-11/phycoder 2026-12-11/rci 2026-12-11/sg-grpo 2026-12-11/trace 2026-12-12/adabfm 2026-12-12/cf-moe 2026-12-12/crestal 2026-12-12/emelia 2026-12-12/rubric-reward 2026-12-12/tree-msa 2026-12-13/coroll 2026-12-13/rsigames-playbench 2026-12-15/autorl 2026-12-15/cowise -->
 <!-- research-experience:end -->
 
 ## 相关工作

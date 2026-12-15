@@ -159,6 +159,7 @@ toc = true
    - [RISE：交错 RLVR 与在策略蒸馏实现递归自我改进](../../updates/2026-10-31/#rise-rlvr) · 2026-10-31
    - [跨任务耦合驱动无监督 RLVR 策略坍缩](../../updates/2026-10-29/#rlvr) · 2026-10-29
 8. **多维轨迹评估**：应同预算分解任务能力、共享或脚手架收益与改进器能力；多轮总分上升不代表自增强加速，须报告逐轮边际增益、退化、安全、成本及可验证性。
+   - [M-RSI：元研究双循环自进化](../../updates/2026-12-15/#m-rsi) · 2026-12-15
    - [RSIGames-PlayBench：版本化游戏评测审计](../../updates/2026-12-13/#rsigames-playbench) · 2026-12-13
    - [Mini-Frontier-Lab：前沿模型研发闭环评测](../../updates/2026-12-12/#mini-frontier-lab) · 2026-12-12
    - [RSI元分析：递归增益不加速](../../updates/2026-12-11/#rsi) · 2026-12-11
@@ -332,7 +333,7 @@ toc = true
     - [Sage-Evolve-Preview：自适应观测驱动持续改进](../../updates/2026-11-20/#sage-evolve-preview) · 2026-11-20
     - [Resolution Hypothesis：评测分辨率瓶颈](../../updates/2026-11-19/#resolution-hypothesis) · 2026-11-19
     - [EVA-RSI：代理考试驱动视频评估自改进](../../updates/2026-11-19/#eva-rsi) · 2026-11-19
-<!-- experience-seen: 2026-12-08/2026-rsi 2026-12-08/anydev-auto 2026-12-08/armil 2026-12-08/awe-bench 2026-12-08/coevo-rsi 2026-12-08/decompile-to-learn 2026-12-08/embrsi-bench 2026-12-08/grsp 2026-12-08/item-73 2026-12-08/minrsi 2026-12-08/rsi4s-bench 2026-12-09/asgm 2026-12-09/draft 2026-12-09/item-15 2026-12-09/item-32 2026-12-09/pesco-rsi 2026-12-09/rsi 2026-12-09/rsi-2 2026-12-09/rsi-2026 2026-12-09/rsi-exam-1-0 2026-12-09/seed-agent 2026-12-09/the-hegel-machine 2026-12-10/adarsi 2026-12-10/rgsp 2026-12-10/rhi 2026-12-11/claude-ai-26 2026-12-11/harnessworld 2026-12-11/item-32 2026-12-11/rci 2026-12-11/rsi 2026-12-11/searchevo 2026-12-12/errorbook-rsi 2026-12-12/item-19 2026-12-12/mini-frontier-lab 2026-12-12/rsi-exam 2026-12-13/agentopt 2026-12-13/rsigames-playbench 2026-12-13/weight-space-misfolding -->
+<!-- experience-seen: 2026-12-08/2026-rsi 2026-12-08/anydev-auto 2026-12-08/armil 2026-12-08/awe-bench 2026-12-08/coevo-rsi 2026-12-08/decompile-to-learn 2026-12-08/embrsi-bench 2026-12-08/grsp 2026-12-08/item-73 2026-12-08/minrsi 2026-12-08/rsi4s-bench 2026-12-09/asgm 2026-12-09/draft 2026-12-09/item-15 2026-12-09/item-32 2026-12-09/pesco-rsi 2026-12-09/rsi 2026-12-09/rsi-2 2026-12-09/rsi-2026 2026-12-09/rsi-exam-1-0 2026-12-09/seed-agent 2026-12-09/the-hegel-machine 2026-12-10/adarsi 2026-12-10/rgsp 2026-12-10/rhi 2026-12-11/claude-ai-26 2026-12-11/harnessworld 2026-12-11/item-32 2026-12-11/rci 2026-12-11/rsi 2026-12-11/searchevo 2026-12-12/errorbook-rsi 2026-12-12/item-19 2026-12-12/mini-frontier-lab 2026-12-12/rsi-exam 2026-12-13/agentopt 2026-12-13/rsigames-playbench 2026-12-13/weight-space-misfolding 2026-12-15/m-rsi -->
 <!-- research-experience:end -->
 
 ## 相关工作

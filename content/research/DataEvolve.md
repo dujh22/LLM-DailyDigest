@@ -59,6 +59,7 @@ toc = true
    - [BuggyMLE：可控注错扩展工程难度](../../updates/2026-11-20/#buggymle) · 2026-11-20
    - [终端长程任务的真实深度测量与合成](../../updates/2026-11-03/#item-30) · 2026-11-03
 3. **真实证据接地合成**：从真实需求、API、演示或目标分布反推任务，以可执行、可组合生成器保留关系与结构证据，再经执行或模拟验证，可兼顾规模、真实性与复现性。
+   - [Echo-RoboWorld：动作条件机器人数据平台](../../updates/2026-12-15/#echo-roboworld) · 2026-12-15
    - [DexWAM：第一人称预训练灵巧操作](../../updates/2026-12-10/#dexwam) · 2026-12-10
    - [ReEmbody：零样本跨本体数据迁移](../../updates/2026-12-09/#reembody) · 2026-12-09
    - [MIGAR：基元图智能体精炼](../../updates/2026-12-09/#migar) · 2026-12-09
@@ -76,6 +77,7 @@ toc = true
    - [PyRUA-DataFarm：LLM 远程操作者驱动的真实场景机器人数据采集](../../updates/2026-11-06/#pyrua-datafarm-llm) · 2026-11-06
    - [WorkFactory：将职业意图转化为可执行任务以规模化训练智能体](../../updates/2026-10-29/#workfactory) · 2026-10-29
 4. **可验证闭环供数**：递归训练应优先生成答案可由执行规则或独立逆向观测验证、且可修复的任务；这类闭环能在无教师场景下减少错误累积。
+   - [SiliconCoder：知识树驱动芯片编程](../../updates/2026-12-15/#siliconcoder) · 2026-12-15
    - [PixelProof：正逆一致视觉题合成](../../updates/2026-12-09/#pixelproof) · 2026-12-09
    - [OfficeRL：可验证任务合成训练](../../updates/2026-12-09/#officerl) · 2026-12-09
    - [StateForge：状态变化监督合成长程数据](../../updates/2026-12-01/#stateforge) · 2026-12-01
@@ -95,6 +97,7 @@ toc = true
    - [CUA-Master：开放世界双循环递归改进计算机使用智能体](../../updates/2026-11-04/#cua-master) · 2026-11-04
    - [A-RSI：零数据多模态递归自我改进的自适应任务刷新](../../updates/2026-10-31/#a-rsi) · 2026-10-31
 5. **靶向合成并刷新题池**：零外部数据时可围绕目标能力及当前未知边界自合成任务，再按有效优势、正确率变化、模型分歧或风险预测刷新，避免静态题池失效。
+   - [SiliconCoder：知识树驱动芯片编程](../../updates/2026-12-15/#siliconcoder) · 2026-12-15
    - [C-Vis：自主课程定向自进化](../../updates/2026-12-11/#c-vis) · 2026-12-11
    - [CASE：能力边界靶向课程生成](../../updates/2026-12-08/#case) · 2026-12-08
    - [OPSE：零数据在策略自进化](../../updates/2026-12-03/#opse) · 2026-12-03
@@ -126,6 +129,7 @@ toc = true
    - [GUIDE：下游任务驱动评估](../../updates/2026-12-01/#guide) · 2026-12-01
    - [数据策展究竟提升上限还是加速训练？](../../updates/2026-10-29/#item-73) · 2026-10-29
 8. **真实与基座双锚定**：递归自消费的退化来自模型、采样器与训练规则的耦合，不只训练误差；应保留真实或基座锚点，并联合审计单轮分布映射、覆盖与特征漂移。
+   - [Echo-RoboWorld：动作条件机器人数据平台](../../updates/2026-12-15/#echo-roboworld) · 2026-12-15
    - [DRAFT：分布感知推荐自改进](../../updates/2026-12-09/#draft) · 2026-12-09
    - [Sampler Drift：解耦采样漂移与学习误差](../../updates/2026-12-02/#sampler-drift) · 2026-12-02
    - [反向自训练：熵几何判定采样补偿](../../updates/2026-12-02/#item-49) · 2026-12-02
@@ -193,7 +197,7 @@ toc = true
     - [PhysLoop：以 LLM 物理认知驱动视频生成模型自我改进](../../updates/2026-11-14/#physloop-llm) · 2026-11-14
     - [EDGAR：以合成失败样本高效优化高斯化身](../../updates/2026-11-08/#edgar) · 2026-11-08
     - [PROVE：自博弈视觉-语言验证器的组合理解训练](../../updates/2026-11-06/#prove) · 2026-11-06
-<!-- experience-seen: 2026-12-05/item-109 2026-12-05/item-77 2026-12-08/blip-3d 2026-12-08/case 2026-12-08/echo-distillation 2026-12-08/item-165 2026-12-08/reagent 2026-12-08/robocodeverse 2026-12-08/spirit-v1-8 2026-12-08/style-not-capability 2026-12-09/draft 2026-12-09/migar 2026-12-09/officerl 2026-12-09/pixelproof 2026-12-09/reembody 2026-12-10/dexwam 2026-12-10/double-take-grpo 2026-12-10/g-rft 2026-12-10/readmi 2026-12-11/c-vis 2026-12-11/rsi 2026-12-11/safedecontam 2026-12-11/samtok-v2 2026-12-12/csdg 2026-12-12/emelia 2026-12-12/m-claw -->
+<!-- experience-seen: 2026-12-08/blip-3d 2026-12-08/case 2026-12-08/echo-distillation 2026-12-08/item-165 2026-12-08/reagent 2026-12-08/robocodeverse 2026-12-08/spirit-v1-8 2026-12-08/style-not-capability 2026-12-09/draft 2026-12-09/migar 2026-12-09/officerl 2026-12-09/pixelproof 2026-12-09/reembody 2026-12-10/dexwam 2026-12-10/double-take-grpo 2026-12-10/g-rft 2026-12-10/readmi 2026-12-11/c-vis 2026-12-11/rsi 2026-12-11/safedecontam 2026-12-11/samtok-v2 2026-12-12/csdg 2026-12-12/emelia 2026-12-12/m-claw 2026-12-15/echo-roboworld 2026-12-15/siliconcoder -->
 <!-- research-experience:end -->
 
 ## 相关工作

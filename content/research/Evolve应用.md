@@ -132,6 +132,7 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
    - [GameAnything：灵感驱动可玩世界生成](../../updates/2026-11-28/#gameanything) · 2026-11-28
    - [Play2Evolve：趣味反馈驱动游戏演化](../../updates/2026-11-27/#play2evolve) · 2026-11-27
 10. **中间状态资产化**：长程演化或生成应把设计意图与跨阶段差异编码为可验证、可复用、带版本的主动状态，由智能体协同更新；不要只改代码或无限扩充上下文。
+    - [昆仑博：自组织对抗协同科研](../../updates/2026-12-15/#item-1) · 2026-12-15
     - [LoopWriter：关键点与本体闭环学习](../../updates/2026-12-12/#loopwriter) · 2026-12-12
     - [Graph-grounded LLM Agent：图谱锚定测试台自进化](../../updates/2026-12-10/#graph-grounded-llm-agent) · 2026-12-10
     - [ADAGE：蓝图图演化竞价发现](../../updates/2026-12-08/#adage) · 2026-12-08
@@ -151,7 +152,7 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
     - [EvoScore：进化装箱评分规则](../../updates/2026-11-30/#evoscore) · 2026-11-30
 15. **稀缺评测校准**：真实评测稀缺时，可用持续校准的本地代理维持递归改进；人类应解释稀缺反馈并纠偏代理，而非逐步代做方法设计。
     - [Praxist-RA：人类引导递归改进](../../updates/2026-12-01/#praxist-ra) · 2026-12-01
-<!-- experience-seen: 2026-12-08/3agamefactory-vfx 2026-12-08/adage 2026-12-08/agentcr 2026-12-08/arc 2026-12-08/biomedeureka 2026-12-08/claude-code 2026-12-08/cogentic 2026-12-08/cotap 2026-12-08/dot 2026-12-08/evosva 2026-12-08/formal-papers 2026-12-08/item-153 2026-12-08/item-22 2026-12-08/llm-mw 2026-12-08/nova 2026-12-08/popevo 2026-12-08/prism 2026-12-08/qbx 2026-12-08/riemann-proof-atlas 2026-12-09/draft 2026-12-09/gwskills-jev 2026-12-09/item-15 2026-12-09/item-96 2026-12-09/make-no-mistakes 2026-12-09/selas 2026-12-09/vidu-s3 2026-12-10/astra 2026-12-10/graph-grounded-llm-agent 2026-12-10/wearact 2026-12-11/acemd-engine 2026-12-11/claude-ai-26 2026-12-11/coding2anything 2026-12-12/auto-evolved-kits 2026-12-12/claude-duet 2026-12-12/crestal 2026-12-12/d-test 2026-12-12/item-19 2026-12-12/joyai-retail-vl 2026-12-12/loopwriter 2026-12-12/openai 2026-12-12/recthry 2026-12-13/openai -->
+<!-- experience-seen: 2026-12-08/3agamefactory-vfx 2026-12-08/adage 2026-12-08/agentcr 2026-12-08/arc 2026-12-08/biomedeureka 2026-12-08/claude-code 2026-12-08/cogentic 2026-12-08/cotap 2026-12-08/dot 2026-12-08/evosva 2026-12-08/formal-papers 2026-12-08/item-153 2026-12-08/item-22 2026-12-08/llm-mw 2026-12-08/nova 2026-12-08/popevo 2026-12-08/prism 2026-12-08/qbx 2026-12-08/riemann-proof-atlas 2026-12-09/draft 2026-12-09/gwskills-jev 2026-12-09/item-15 2026-12-09/item-96 2026-12-09/make-no-mistakes 2026-12-09/selas 2026-12-09/vidu-s3 2026-12-10/astra 2026-12-10/graph-grounded-llm-agent 2026-12-10/wearact 2026-12-11/acemd-engine 2026-12-11/claude-ai-26 2026-12-11/coding2anything 2026-12-12/auto-evolved-kits 2026-12-12/claude-duet 2026-12-12/crestal 2026-12-12/d-test 2026-12-12/item-19 2026-12-12/joyai-retail-vl 2026-12-12/loopwriter 2026-12-12/openai 2026-12-12/recthry 2026-12-13/openai 2026-12-15/item-1 -->
 <!-- research-experience:end -->
 
 ## 相关工作
