@@ -45,6 +45,7 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **可执行验证优先**：自进化优先用于可自动执行验证且模型具备工具能力的任务；分布漂移时按验证结果级联微调与脚手架。验证器须权限分离、只门控任务义务，代码在无密钥隔离环境运行。
+   - [Agentic AI：验证闭环量子电路优化](../../updates/2026-12-15/#agentic-ai) · 2026-12-15
    - [StackEvolve：验证优先的全栈优化](../../updates/2026-12-12/#stackevolve) · 2026-12-12
    - [acemd-engine：物理验证驱动代码演化](../../updates/2026-12-11/#acemd-engine) · 2026-12-11
    - [VeriPower：设计验证螺旋协同](../../updates/2026-12-05/#veripower) · 2026-12-05
@@ -95,7 +96,9 @@ toc = true
    - [前沿编程 LLM 是在编码还是作弊？](../../updates/2026-11-12/#llm-7) · 2026-11-12
    - [AutoRefine：基于工作流结果自动校准代码评判器](../../updates/2026-11-12/#autorefine) · 2026-11-12
    - [不可能代码，评分几乎不变：代码评判模型复现实验](../../updates/2026-11-03/#item-39) · 2026-11-03
-3. **目标硬件闭环**：系统性能搜索须闭环到目标硬件实测；跨后端迁移与评测不能只报相对加速比，还须联合硬件能力、生产语义契约、跨形状覆盖与成本。
+3. **目标硬件闭环**：系统性能搜索须闭环到目标硬件实测，并按测量方差分配复测；功能正确后报告跨形状性能门槛覆盖率，不能只报相对加速比，且须联合硬件能力、生产语义契约与成本。
+   - [Marlin：变异成本感知采样](../../updates/2026-12-15/#marlin) · 2026-12-15
+   - [Dragstrip：GPU代码加速评测](../../updates/2026-12-15/#dragstrip-gpu) · 2026-12-15
    - [StackEvolve：验证优先的全栈优化](../../updates/2026-12-12/#stackevolve) · 2026-12-12
    - [Auto-KForge：内核能力正确覆盖评测](../../updates/2026-12-11/#auto-kforge) · 2026-12-11
    - [Revolta：跨指令集内核验证](../../updates/2026-12-10/#revolta) · 2026-12-10
@@ -176,6 +179,7 @@ toc = true
    - [Option-GRPO：代码选项分层强化学习](../../updates/2026-11-19/#option-grpo) · 2026-11-19
    - [SeaFlow：基于语义任务分解的自演化智能体工作流](../../updates/2026-11-03/#seaflow) · 2026-11-03
 8. **执行轨迹自训练**：执行反馈应沉淀为可复用决策单元：从高价值检查点分支，以多实现估计中间想法质量，并保留可执行局部成果与历史最佳解。失败程序可投影为已验证见证。
+   - [RESCUE：执行认证式事后重标](../../updates/2026-12-15/#rescue) · 2026-12-15
    - [Flip Graphs：决策变换器引导降秩](../../updates/2026-12-12/#flip-graphs) · 2026-12-12
    - [SKS：预算感知备份搜索](../../updates/2026-12-08/#sks) · 2026-12-08
    - [LoopLab：执行反馈驱动代码自适应](../../updates/2026-12-08/#looplab) · 2026-12-08
@@ -200,6 +204,7 @@ toc = true
    - [Multi-step SWE：编码智能体的长程持续开发评测](../../updates/2026-11-06/#multi-step-swe) · 2026-11-06
    - [编程智能体能否在持续演化中避免遗忘？](../../updates/2026-11-06/#item-94) · 2026-11-06
 10. **真实长程环境**：评测与自训练环境应覆盖状态化、多步骤、资源受限且上下文不完整的端到端任务；用真实记录或结构指标分级构建，并随当前策略校准难度，在未见实例检验迁移。
+    - [Claude Code /eval-builder：历史Bug驱动审查评测](../../updates/2026-12-15/#claude-code-eval-builder-bug) · 2026-12-15
     - [OpenFrogNano：循环强化学习训练编码智能体](../../updates/2026-12-11/#openfrognano) · 2026-12-11
     - [ReproBoundary：科研复现边界评测](../../updates/2026-12-04/#reproboundary) · 2026-12-04
     - [ProgramGen：双向编程环境构造](../../updates/2026-12-04/#programgen) · 2026-12-04
@@ -233,6 +238,7 @@ toc = true
     - [Harness-of-Harness：证据驱动持续开发](../../updates/2026-11-17/#harness-of-harness) · 2026-11-17
     - [Soei：面向多智能体软件工程的证据与意图结构化可观测性](../../updates/2026-10-30/#soei) · 2026-10-30
 12. **机制引导搜索**：先把机制假设和设计意图编码为可编辑中间表示；高度耦合参数问题优先搜索求解算法，并用低层数值反馈或结构化反例约束，比直接改代码或猜参数更稳。
+    - [QiMeng-KernelAgent：反馈动作闭环优化](../../updates/2026-12-15/#qimeng-kernelagent) · 2026-12-15
     - [PhysCoder：智能体发现重建算法](../../updates/2026-12-12/#physcoder) · 2026-12-12
     - [Graph-grounded LLM Agent：图谱锚定测试台自进化](../../updates/2026-12-10/#graph-grounded-llm-agent) · 2026-12-10
     - [CF-AHD：反事实反馈式启发式进化](../../updates/2026-12-09/#cf-ahd) · 2026-12-09
@@ -255,6 +261,7 @@ toc = true
     - [RecRSI：机制引导的推荐算法自动发现框架](../../updates/2026-11-06/#recrsi) · 2026-11-06
     - [KernelSeek：问题驱动的 GPU 内核优化智能体](../../updates/2026-11-06/#kernelseek-gpu) · 2026-11-06
 13. **端到端收益核算**：比较模型、搜索策略或技能自改写时，应固定其余脚手架，纳入强基线、无技能基线并消除参数偏差；统一有效计算口径，报告逐题重合、方差与边际收益。
+    - [PreMortem：代码变更收益预判](../../updates/2026-12-15/#premortem) · 2026-12-15
     - [OISA：动态核集参数优化](../../updates/2026-12-08/#oisa) · 2026-12-08
     - [程序搜索：强模型胜过复杂搜索](../../updates/2026-12-08/#item-24) · 2026-12-08
     - [编码智能体技能优化：简单重写胜过智能体搜索](../../updates/2026-12-08/#item-107) · 2026-12-08
@@ -269,7 +276,8 @@ toc = true
     - [Context Has a Price：缓存感知上下文成本评测](../../updates/2026-11-18/#context-has-a-price) · 2026-11-18
     - [Thomson问题：智能体搜索与精确认证](../../updates/2026-11-16/#thomson) · 2026-11-16
     - [Pdb 还是 Bash：用 Pass_X@k 比较智能体调试接口](../../updates/2026-11-12/#pdb-bash-pass-x-k) · 2026-11-12
-14. **证明携带代码**：机器证书只保证相对公理与形式语法的正确，不能替代预期数学语义；大型形式化重构须锁定可执行语义契约、标明覆盖，并将证明分块做可追踪人工审计。
+14. **证明携带代码**：机器证书只保证相对公理与形式语法正确，不能替代预期数学语义；开放生成可限制在已证变换通道的组合内，大型重构仍须锁定语义契约、标明覆盖并分块审计。
+    - [KCert：验证式GPU内核优化](../../updates/2026-12-15/#kcert-gpu) · 2026-12-15
     - [Riemann Proof Atlas：分布式形式证明审计](../../updates/2026-12-08/#riemann-proof-atlas) · 2026-12-08
     - [OPAL：指标驱动的库级证明优化](../../updates/2026-12-02/#opal) · 2026-12-02
     - [Par for the Proof：精确反馈驱动证明压缩](../../updates/2026-12-01/#par-for-the-proof) · 2026-12-01
@@ -289,7 +297,7 @@ toc = true
     - [Short Branching：短分支诊断早期可解性](../../updates/2026-12-08/#short-branching) · 2026-12-08
     - [Evidence Interpretation：检查证据边界判定](../../updates/2026-11-19/#evidence-interpretation) · 2026-11-19
     - [终止滞后：编程智能体早已解题却迟迟不停](../../updates/2026-11-13/#item-32) · 2026-11-13
-<!-- experience-seen: 2026-12-05/agent-memory-scaling-laws 2026-12-05/agentic-geometric-perception 2026-12-05/ascendinfrabench 2026-12-05/generative-cryptography 2026-12-05/item-99 2026-12-05/self-applying-improvers 2026-12-05/sfpg 2026-12-05/stagegate-rsi 2026-12-05/tmin 2026-12-05/veripower 2026-12-08/3agamefactory-vfx 2026-12-08/adage 2026-12-08/ascendllm 2026-12-08/beyond-brute-force-automl 2026-12-08/cuda 2026-12-08/decompile-to-learn 2026-12-08/evorepair 2026-12-08/evosva 2026-12-08/item-107 2026-12-08/item-24 2026-12-08/lab-games 2026-12-08/looplab 2026-12-08/oisa 2026-12-08/popevo 2026-12-08/riemann-proof-atlas 2026-12-08/s-code 2026-12-08/short-branching 2026-12-08/sks 2026-12-09/ai-math-ai 2026-12-09/bayesianagent 2026-12-09/cf-ahd 2026-12-09/item-119 2026-12-09/patch-don-t-retrain 2026-12-09/search-pathology-diagnosis 2026-12-10/graph-grounded-llm-agent 2026-12-10/revolta 2026-12-11/acemd-engine 2026-12-11/auto-kforge 2026-12-11/coding2anything 2026-12-11/item-32 2026-12-11/mars 2026-12-11/openfrognano 2026-12-11/spec2repo 2026-12-12/auto-evolved-kits 2026-12-12/bcos 2026-12-12/errorbook-rsi 2026-12-12/flip-graphs 2026-12-12/item-19 2026-12-12/labevolve 2026-12-12/physcoder 2026-12-12/rubric-reward 2026-12-12/stackevolve -->
+<!-- experience-seen: 2026-12-08/3agamefactory-vfx 2026-12-08/adage 2026-12-08/ascendllm 2026-12-08/beyond-brute-force-automl 2026-12-08/cuda 2026-12-08/decompile-to-learn 2026-12-08/evorepair 2026-12-08/evosva 2026-12-08/item-107 2026-12-08/item-24 2026-12-08/lab-games 2026-12-08/looplab 2026-12-08/oisa 2026-12-08/popevo 2026-12-08/riemann-proof-atlas 2026-12-08/s-code 2026-12-08/short-branching 2026-12-08/sks 2026-12-09/ai-math-ai 2026-12-09/bayesianagent 2026-12-09/cf-ahd 2026-12-09/item-119 2026-12-09/patch-don-t-retrain 2026-12-09/search-pathology-diagnosis 2026-12-10/graph-grounded-llm-agent 2026-12-10/revolta 2026-12-11/acemd-engine 2026-12-11/auto-kforge 2026-12-11/coding2anything 2026-12-11/item-32 2026-12-11/mars 2026-12-11/openfrognano 2026-12-11/spec2repo 2026-12-12/auto-evolved-kits 2026-12-12/bcos 2026-12-12/errorbook-rsi 2026-12-12/flip-graphs 2026-12-12/item-19 2026-12-12/labevolve 2026-12-12/physcoder 2026-12-12/rubric-reward 2026-12-12/stackevolve 2026-12-15/agentic-ai 2026-12-15/claude-code-eval-builder-bug 2026-12-15/deepseek-v4-1-flash-1214 2026-12-15/dragstrip-gpu 2026-12-15/kcert-gpu 2026-12-15/marlin 2026-12-15/premortem 2026-12-15/qimeng-kernelagent 2026-12-15/rescue 2026-12-15/sakana-code-fugu-max-v2 -->
 <!-- research-experience:end -->
 
 ## 相关工作

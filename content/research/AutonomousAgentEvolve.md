@@ -46,6 +46,7 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **闭环而非驻留**：常驻能力应由感知、记忆与行动的跨请求闭环定义，并用用户边界约束其持续演化，而非让模型进程始终在线。
+   - [Gemini Agent：连续对话跨应用执行](../../updates/2026-12-15/#gemini-agent) · 2026-12-15
    - [Bots：消息驱动的常驻智能体](../../updates/2026-12-01/#bots) · 2026-12-01
    - [持续在线个人智能：三模块持续闭环](../../updates/2026-11-17/#item-1) · 2026-11-17
 2. **事件驱动休眠**：长程 Agent 应默认让高成本推理休眠，由外部事件或轻量后果预测按需唤醒；任务可预测时再做有界预计算，兼顾反应性与成本。
@@ -73,10 +74,12 @@ toc = true
    - [Claude Code：云端多触发定时任务](../../updates/2026-12-10/#claude-code) · 2026-12-10
    - [行为权限隔离：策略标签约束记忆迁移](../../updates/2026-12-08/#item-116) · 2026-12-08
    - [Tether：可验证有状态策略执行](../../updates/2026-11-21/#tether) · 2026-11-21
-8. **证据链贯通记忆**：工具动作、事后叙述和长期记忆应绑定同一可验证收据；未获证据的信息不得作为已执行事实写入记忆。
+8. **证据记忆分层**：工具动作与原始记录应作为不可变证据，和可修订的需求及长期记忆分层绑定；无证据的信息不得写成已执行事实。
+   - [WorkMem：证据溯源式工作区记忆](../../updates/2026-12-15/#workmem) · 2026-12-15
    - [Vendor Onboarding：长程状态正确性评测](../../updates/2026-12-08/#vendor-onboarding) · 2026-12-08
    - [Epistemic Guard：收据绑定运行时验证](../../updates/2026-11-23/#epistemic-guard) · 2026-11-23
-9. **持久化可执行状态**：长程运行应优先保存结构化任务状态与环境事实；若工具结果已完整外化，会话快照也可无损续跑，关键是明确持久化边界。
+9. **目标状态持久化**：长程运行应将持久目标与局部执行解耦，保存结构化任务状态和环境事实，并以环境证据判定完成；会话快照仅在工具结果完整外化时可无损续跑。
+   - [Yimao：目标中心式长程执行](../../updates/2026-12-15/#yimao) · 2026-12-15
    - [GPT-6.3 Astra：持久自主执行](../../updates/2026-12-13/#gpt-6-3-astra) · 2026-12-13
    - [Codex 持久模式：无间断长程执行](../../updates/2026-12-12/#codex) · 2026-12-12
    - [智能体会话恢复：对话快照无损续跑](../../updates/2026-12-03/#item-79) · 2026-12-03
@@ -103,12 +106,13 @@ toc = true
     - [post-graph-rag：持续衰减式记忆治理](../../updates/2026-12-10/#post-graph-rag) · 2026-12-10
     - [Sleep-Time Training：睡眠期经验内化](../../updates/2026-12-01/#sleep-time-training) · 2026-12-01
     - [CytoCoScientist：任务内递归自我改进](../../updates/2026-12-01/#cytocoscientist) · 2026-12-01
-15. **主动性交互评测**：应以连续因果流中的目标发现、介入时机和人机协调为单位训练与评测，并建模个体接受度及其不确定性；群体偏好或预设答案会掩盖主动性缺陷。
+15. **主动性交互评测**：主动性应在连续因果流中评测目标发现、介入时机与人机协调，并建模个体接受度；还须控制评测察觉与迎合，避免把表演性行为当自主性。
+    - [伪造末日环境评测模型自主行为](../../updates/2026-12-15/#item-21) · 2026-12-15
     - [PIPA：画像推断式主动适配](../../updates/2026-12-09/#pipa) · 2026-12-09
     - [Proact-VL2：开放式主动交互强化学习](../../updates/2026-12-05/#proact-vl2) · 2026-12-05
     - [ρ-bench：角色智能体主动性评测](../../updates/2026-12-05/#bench) · 2026-12-05
     - [DriveStreamBench：用户条件驾驶流告警评测](../../updates/2026-12-02/#drivestreambench) · 2026-12-02
-<!-- experience-seen: 2026-12-08/deepseek-super-agent 2026-12-08/item-116 2026-12-08/lifetrail 2026-12-08/vendor-onboarding 2026-12-09/make-no-mistakes 2026-12-09/pipa 2026-12-10/claude-code 2026-12-10/gemini-agent-for-business 2026-12-10/hy-embodied-apexio-1-0 2026-12-10/post-graph-rag 2026-12-11/claude-duet 2026-12-11/minis 2026-12-11/robot-daily-exam 2026-12-12/claude-duet 2026-12-12/codex 2026-12-12/gpt-6-3-astra 2026-12-12/psival 2026-12-13/gpt-6-3-astra -->
+<!-- experience-seen: 2026-12-08/deepseek-super-agent 2026-12-08/item-116 2026-12-08/lifetrail 2026-12-08/vendor-onboarding 2026-12-09/make-no-mistakes 2026-12-09/pipa 2026-12-10/claude-code 2026-12-10/gemini-agent-for-business 2026-12-10/hy-embodied-apexio-1-0 2026-12-10/post-graph-rag 2026-12-11/claude-duet 2026-12-11/minis 2026-12-11/robot-daily-exam 2026-12-12/claude-duet 2026-12-12/codex 2026-12-12/gpt-6-3-astra 2026-12-12/psival 2026-12-13/gpt-6-3-astra 2026-12-15/gemini-agent 2026-12-15/item-21 2026-12-15/workmem 2026-12-15/yimao -->
 <!-- research-experience:end -->
 
 ## 相关工作
