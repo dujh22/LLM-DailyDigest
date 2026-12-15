@@ -106,7 +106,8 @@ toc = true
    - [AeroRSI：续飞验证式递归自改进](../../updates/2026-11-19/#aerorsi) · 2026-11-19
    - [智能体机器人自学习中的模型、技能、反馈与课程控制研究](../../updates/2026-11-12/#item-202) · 2026-11-12
    - [Rollback：世界模型中的经验回溯与策略改进](../../updates/2026-10-29/#rollback) · 2026-10-29
-4. **自动仿真审计**：自动生成环境与轨迹不能只扩采样量；应优先扩展空间结构分布，并审计去重、可解性、物理执行与接触时序；资产失败修复应沉淀为物理类型化规则。
+4. **自动仿真审计**：自动生成环境、资产与轨迹不能只扩量；应优先扩空间结构分布，并审计去重、可解性、动作可验证性、来源追溯、物理执行与接触时序；失败修复须沉淀为物理类型化规则。
+   - [Echo-RoboWorld：动作条件机器人数据平台](../../updates/2026-12-15/#echo-roboworld) · 2026-12-15
    - [DriveVerse：闭环驾驶世界模型](../../updates/2026-12-13/#driveverse) · 2026-12-13
    - [Real2Worlds2Real：自建仿真反哺真机](../../updates/2026-12-12/#real2worlds2real) · 2026-12-12
    - [AHa-3D：三维工具反馈精修](../../updates/2026-12-12/#aha-3d) · 2026-12-12
@@ -143,7 +144,8 @@ toc = true
    - [SLA：通过持续预训练扩展空间-语言-动作模型](../../updates/2026-11-08/#sla) · 2026-11-08
    - [Open-HumanWAM：扩展人类与机器人经验的开放具身基础模型方案](../../updates/2026-11-08/#open-humanwam) · 2026-11-08
    - [HuGe：基于自我中心经验的类人通用视觉-语言-动作模型](../../updates/2026-10-30/#huge) · 2026-10-30
-8. **跨本体潜在空间**：跨本体迁移先核查源覆盖与接口兼容，优先采用可标定几何接口；可按目标运动学重生成行为，或将目标观察动作包装到源代理的交互流形，并保留接触时序、处理频率差异。
+8. **跨本体接口解耦**：跨本体迁移先核查源覆盖与接口兼容，优先用可标定几何接口或平台无关显式技能解耦环境与本体；重生成行为时须保留接触时序与控制频率差异。
+   - [OpenSauce：显式技能跨机器人迁移](../../updates/2026-12-15/#opensauce) · 2026-12-15
    - [RoMA：标定推理式零样本迁移](../../updates/2026-12-11/#roma) · 2026-12-11
    - [ReEmbody：零样本跨本体数据迁移](../../updates/2026-12-09/#reembody) · 2026-12-09
    - [Game2Bot：游戏化具身对齐](../../updates/2026-12-09/#game2bot) · 2026-12-09
@@ -161,6 +163,7 @@ toc = true
    - [经验共享与策略复用干扰](../../updates/2026-12-01/#item-133) · 2026-12-01
    - [清华联合无问芯穹、智元提出机器人群体经验学习范式 CEL](../../updates/2026-10-30/#cel) · 2026-10-30
 10. **结构化经验复用**：经验须核验事实并联合演化内容与依赖；长程记忆用紧凑工作状态维持连续性，仅在可验证语义变化时写入可检索证据，并以后见效用筛选。技能存为可组合程序或语义动作块。
+    - [OpenSauce：显式技能跨机器人迁移](../../updates/2026-12-15/#opensauce) · 2026-12-15
     - [PyRUA-Coder 1.0：残差上下文代码控制](../../updates/2026-12-12/#pyrua-coder-1-0) · 2026-12-12
     - [GraphGit：版本化场景图记忆](../../updates/2026-12-12/#graphgit) · 2026-12-12
     - [Phycoder：代码化物理世界推演](../../updates/2026-12-11/#phycoder) · 2026-12-11
@@ -245,6 +248,7 @@ toc = true
     - [REA：异步脑-小脑控制的路由式具身智能体运行时](../../updates/2026-11-03/#rea) · 2026-11-03
     - [OSWAM：单步动作生成的世界动作模型](../../updates/2026-11-03/#oswam) · 2026-11-03
 15. **策略强化协同**：训练不应按时长均匀扩数据；预训练优化质量、多样性与配比，后训练按失败补齐稀缺场景。示范、纠正和自主轨迹可保留异构性，以方向价值和信赖域约束稳定更新。
+    - [Echo-RoboWorld：动作条件机器人数据平台](../../updates/2026-12-15/#echo-roboworld) · 2026-12-15
     - [Emelia：探索精通蒸馏闭环](../../updates/2026-12-12/#emelia) · 2026-12-12
     - [PIVOT：信赖域部署经验优化](../../updates/2026-12-09/#pivot) · 2026-12-09
     - [Spirit v1.8：数据增效改写具身缩放](../../updates/2026-12-08/#spirit-v1-8) · 2026-12-08
@@ -258,7 +262,7 @@ toc = true
     - [OVOGO：离线价值引导生成优化](../../updates/2026-11-25/#ovogo) · 2026-11-25
     - [JKO-GRPO：Wasserstein近端更新](../../updates/2026-11-25/#jko-grpo-wasserstein) · 2026-11-25
     - [强化学习扩展通用机器人策略的多任务改进能力](../../updates/2026-11-06/#item-25) · 2026-11-06
-<!-- experience-seen: 2026-12-08/aopsi 2026-12-08/embrsi-bench 2026-12-08/mxi-physicl 2026-12-08/robocodeverse 2026-12-08/snowball 2026-12-08/social-harness 2026-12-08/spirit-v1-8 2026-12-08/steeringrsi 2026-12-08/teamflowrl 2026-12-08/what-if-weights 2026-12-09/game2bot 2026-12-09/kinex 2026-12-09/patch-don-t-retrain 2026-12-09/pivot 2026-12-09/raem 2026-12-09/reembody 2026-12-09/robocommons 2026-12-09/s-mem 2026-12-10/adarsi 2026-12-10/dexwam 2026-12-10/edit 2026-12-10/herm-vla 2026-12-10/hy-embodied-apexio-1-0 2026-12-10/robomemo 2026-12-11/kairos-3-2 2026-12-11/phycoder 2026-12-11/robot-daily-exam 2026-12-11/roma 2026-12-12/aha-3d 2026-12-12/ec-scac 2026-12-12/emelia 2026-12-12/graphgit 2026-12-12/midivla 2026-12-12/pyrua-coder-1-0 2026-12-12/real2worlds2real 2026-12-12/the-vase-test 2026-12-13/driveverse -->
+<!-- experience-seen: 2026-12-08/aopsi 2026-12-08/embrsi-bench 2026-12-08/mxi-physicl 2026-12-08/robocodeverse 2026-12-08/snowball 2026-12-08/social-harness 2026-12-08/spirit-v1-8 2026-12-08/steeringrsi 2026-12-08/teamflowrl 2026-12-08/what-if-weights 2026-12-09/game2bot 2026-12-09/kinex 2026-12-09/patch-don-t-retrain 2026-12-09/pivot 2026-12-09/raem 2026-12-09/reembody 2026-12-09/robocommons 2026-12-09/s-mem 2026-12-10/adarsi 2026-12-10/dexwam 2026-12-10/edit 2026-12-10/herm-vla 2026-12-10/hy-embodied-apexio-1-0 2026-12-10/robomemo 2026-12-11/kairos-3-2 2026-12-11/phycoder 2026-12-11/robot-daily-exam 2026-12-11/roma 2026-12-12/aha-3d 2026-12-12/ec-scac 2026-12-12/emelia 2026-12-12/graphgit 2026-12-12/midivla 2026-12-12/pyrua-coder-1-0 2026-12-12/real2worlds2real 2026-12-12/the-vase-test 2026-12-13/driveverse 2026-12-15/echo-roboworld 2026-12-15/opensauce 2026-12-15/superart -->
 <!-- research-experience:end -->
 
 ## 相关工作
