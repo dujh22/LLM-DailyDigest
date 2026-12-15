@@ -113,6 +113,7 @@ toc = true
    - [GUI-JEPA：基于候选条件潜变量的移动端 GUI 智能体快速动作策略](../../updates/2026-10-29/#gui-jepa-gui) · 2026-10-29
 4. **逐域校准验证**：概率训练应使用Brier等适当评分规则，避免仅奖正确性造成置信度坍缩。阈值仍须按任务、版本和部署分布，在保留标注分歧的真实日志上分层重测。
    - [System One模型：本地替代托管评测](../../updates/2026-12-15/#system-one) · 2026-12-15
+   - [Shield-Jev 1.0：校准式企业风险决策](../../updates/2026-12-15/#shield-jev-1-0) · 2026-12-15
    - [Typed Decision Models：概率级联式钓鱼检测](../../updates/2026-12-12/#typed-decision-models) · 2026-12-12
    - [TabJEV：类型化决策模型表格评测](../../updates/2026-12-08/#tabjev) · 2026-12-08
    - [Jev：温度缩放与Brier校准](../../updates/2026-12-08/#jev-brier) · 2026-12-08
@@ -228,6 +229,7 @@ toc = true
     - [Piccolo：模型数据协同自进化](../../updates/2026-11-20/#piccolo) · 2026-11-20
     - [金融小型决策模型：专业化坍缩与混合语料修复](../../updates/2026-11-06/#item-102) · 2026-11-06
 11. **显式边界与拒答**：运行时按真实错误成本设阈值，把执行、追问和拒答建模为可比较动作；多目标冲突时分离事实判断与规范优先级，并保留硬性拒绝底线。
+    - [Shield-Jev 1.0：校准式企业风险决策](../../updates/2026-12-15/#shield-jev-1-0) · 2026-12-15
     - [Safety Gates：风险校准的两阶段点击验证](../../updates/2026-12-10/#safety-gates) · 2026-12-10
     - [MobSys1-Bench：下一位置决策评测](../../updates/2026-12-03/#mobsys1-bench) · 2026-12-03
     - [bartleby-1.2：生存底线驱动的拒绝决策](../../updates/2026-12-01/#bartleby-1-2) · 2026-12-01
@@ -293,7 +295,7 @@ toc = true
     - [RELOAD：通过层循环扩展类型化决策模型推理](../../updates/2026-11-08/#reload) · 2026-11-08
 15. **日志反馈校准**：只有已选动作反馈时，应采用适合日志化Bandit的评分规则训练决策头，避免把未观测候选当负例，并同步监控校准与选择性风险。
     - [基于日志化 Bandit 反馈学习校准决策头](../../updates/2026-11-13/#bandit) · 2026-11-13
-<!-- experience-seen: 2026-12-08/finjev 2026-12-08/item-111 2026-12-08/item-75 2026-12-08/jasco 2026-12-08/jev 2026-12-08/jev-2 2026-12-08/jev-brier 2026-12-08/jev-medical 2026-12-08/lotis 2026-12-08/system-one 2026-12-08/tabjev 2026-12-08/vlx-decide 2026-12-09/adm 2026-12-09/decidergraph 2026-12-09/glancedrive 2026-12-09/gwskills-jev 2026-12-09/nullspan 2026-12-10/knack 2026-12-10/safety-gates 2026-12-11/decisionscore 2026-12-11/jevpts 2026-12-12/aixdecision-4b 2026-12-12/decision-models 2026-12-12/decision-sink 2026-12-12/qbs 2026-12-12/tool-prune 2026-12-12/typed-decision-models 2026-12-13/jev 2026-12-15/as1bench 2026-12-15/efficientjev 2026-12-15/glance 2026-12-15/habitcontroller 2026-12-15/martelo-1 2026-12-15/moer-moe 2026-12-15/rev 2026-12-15/steernavy 2026-12-15/system-one 2026-12-15/tfm-as-policy -->
+<!-- experience-seen: 2026-12-08/finjev 2026-12-08/item-111 2026-12-08/item-75 2026-12-08/jasco 2026-12-08/jev 2026-12-08/jev-2 2026-12-08/jev-brier 2026-12-08/jev-medical 2026-12-08/lotis 2026-12-08/system-one 2026-12-08/tabjev 2026-12-08/vlx-decide 2026-12-09/adm 2026-12-09/decidergraph 2026-12-09/glancedrive 2026-12-09/gwskills-jev 2026-12-09/nullspan 2026-12-10/knack 2026-12-10/safety-gates 2026-12-11/decisionscore 2026-12-11/jevpts 2026-12-12/aixdecision-4b 2026-12-12/decision-models 2026-12-12/decision-sink 2026-12-12/qbs 2026-12-12/tool-prune 2026-12-12/typed-decision-models 2026-12-13/jev 2026-12-15/as1bench 2026-12-15/efficientjev 2026-12-15/glance 2026-12-15/habitcontroller 2026-12-15/martelo-1 2026-12-15/moer-moe 2026-12-15/rev 2026-12-15/shield-jev-1-0 2026-12-15/steernavy 2026-12-15/system-one 2026-12-15/tfm-as-policy -->
 <!-- research-experience:end -->
 
 ## 相关工作
