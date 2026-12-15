@@ -50,6 +50,7 @@ toc = true
    - [Bots：消息驱动的常驻智能体](../../updates/2026-12-01/#bots) · 2026-12-01
    - [持续在线个人智能：三模块持续闭环](../../updates/2026-11-17/#item-1) · 2026-11-17
 2. **事件驱动休眠**：长程 Agent 应默认让高成本推理休眠，由外部事件或轻量后果预测按需唤醒；任务可预测时再做有界预计算，兼顾反应性与成本。
+   - [HabitController：亚线性不确定性唤醒](../../updates/2026-12-15/#habitcontroller) · 2026-12-15
    - [Hy-Embodied-Apexio-1.0：分层常驻感知行动](../../updates/2026-12-10/#hy-embodied-apexio-1-0) · 2026-12-10
    - [Claude Code：云端多触发定时任务](../../updates/2026-12-10/#claude-code) · 2026-12-10
    - [Proactive Compute：任务预判式预计算](../../updates/2026-12-03/#proactive-compute) · 2026-12-03
@@ -112,7 +113,7 @@ toc = true
     - [Proact-VL2：开放式主动交互强化学习](../../updates/2026-12-05/#proact-vl2) · 2026-12-05
     - [ρ-bench：角色智能体主动性评测](../../updates/2026-12-05/#bench) · 2026-12-05
     - [DriveStreamBench：用户条件驾驶流告警评测](../../updates/2026-12-02/#drivestreambench) · 2026-12-02
-<!-- experience-seen: 2026-12-08/deepseek-super-agent 2026-12-08/item-116 2026-12-08/lifetrail 2026-12-08/vendor-onboarding 2026-12-09/make-no-mistakes 2026-12-09/pipa 2026-12-10/claude-code 2026-12-10/gemini-agent-for-business 2026-12-10/hy-embodied-apexio-1-0 2026-12-10/post-graph-rag 2026-12-11/claude-duet 2026-12-11/minis 2026-12-11/robot-daily-exam 2026-12-12/claude-duet 2026-12-12/codex 2026-12-12/gpt-6-3-astra 2026-12-12/psival 2026-12-13/gpt-6-3-astra 2026-12-15/gemini-agent 2026-12-15/item-21 2026-12-15/workmem 2026-12-15/yimao -->
+<!-- experience-seen: 2026-12-08/deepseek-super-agent 2026-12-08/item-116 2026-12-08/lifetrail 2026-12-08/vendor-onboarding 2026-12-09/make-no-mistakes 2026-12-09/pipa 2026-12-10/claude-code 2026-12-10/gemini-agent-for-business 2026-12-10/hy-embodied-apexio-1-0 2026-12-10/post-graph-rag 2026-12-11/claude-duet 2026-12-11/minis 2026-12-11/robot-daily-exam 2026-12-12/claude-duet 2026-12-12/codex 2026-12-12/gpt-6-3-astra 2026-12-12/psival 2026-12-13/gpt-6-3-astra 2026-12-15/gemini-agent 2026-12-15/habitcontroller 2026-12-15/item-21 2026-12-15/workmem 2026-12-15/yimao -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -46,6 +46,7 @@ toc = true
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **冻结模型进化外层**：模型权重冻结时，优先改写提示、潜上下文、工具、记忆、控制流与部署配置；强模型少预设、弱模型多脚手架，外层方案须跨模型重验并设不可破坏约束。
    - [RSI评测：全任务词元效率优化](../../updates/2026-12-15/#rsi) · 2026-12-15
+   - [PS-Harness：预算约束式提示优化](../../updates/2026-12-15/#ps-harness) · 2026-12-15
    - [M-RSI：元研究双循环自进化](../../updates/2026-12-15/#m-rsi) · 2026-12-15
    - [ICH：闭环反馈优化上下文脚手架](../../updates/2026-12-15/#ich) · 2026-12-15
    - [SGF：定长语义场与轨道召回](../../updates/2026-12-12/#sgf) · 2026-12-12
@@ -170,6 +171,7 @@ toc = true
    - [ForgeKernel 登顶华为与英伟达算子评测榜](../../updates/2026-10-29/#forgekernel) · 2026-10-29
    - [无问芯穹算子优化Agent斩获SOL-ExecBench 88项第一](../../updates/2026-10-29/#agent-sol-execbench-88) · 2026-10-29
 5. **高分辨率分层评估**：评测分辨率不足时，扩充候选只会放大噪声；先用廉价试验与跨候选不确定性分配预算，再以随时有效检验认证，并保留质量—成本前沿。
+   - [PS-Harness：预算约束式提示优化](../../updates/2026-12-15/#ps-harness) · 2026-12-15
    - [PreMortem：代码变更收益预判](../../updates/2026-12-15/#premortem) · 2026-12-15
    - [Marlin：变异成本感知采样](../../updates/2026-12-15/#marlin) · 2026-12-15
    - [Canopy：粗到细注意力保留认证](../../updates/2026-12-15/#canopy) · 2026-12-15
@@ -410,6 +412,7 @@ toc = true
 12. **代码化工作流**：将成功轨迹编译为带适用条件与类型契约的可执行工作流，仅把不可预定环节留给模型；利用类型信息按风险触发验证，沙箱验依赖后再复用。
     - [ST-DAG：验证状态转移缓存](../../updates/2026-12-15/#st-dag) · 2026-12-15
     - [KCert：验证式GPU内核优化](../../updates/2026-12-15/#kcert-gpu) · 2026-12-15
+    - [HabitController：亚线性不确定性唤醒](../../updates/2026-12-15/#habitcontroller) · 2026-12-15
     - [JEV：类型化计划的选择性验证](../../updates/2026-12-13/#jev) · 2026-12-13
     - [Kinex：自改进机器人脚手架](../../updates/2026-12-09/#kinex) · 2026-12-09
     - [DeciderGraph：程序图约束的低成本执行](../../updates/2026-12-09/#decidergraph) · 2026-12-09
@@ -455,11 +458,12 @@ toc = true
     - [CoworkOS：面向真实世界自动化的长程智能体协作框架](../../updates/2026-11-04/#coworkos) · 2026-11-04
     - [LobeHub 的 Super-agent 组织协作实验](../../updates/2026-11-02/#lobehub-super-agent) · 2026-11-02
     - [DeepSeek提出下一代 Super-agent Harness 架构](../../updates/2026-11-02/#deepseek-super-agent-harness) · 2026-11-02
-14. **条件化资源路由**：按阶段、输入与负载，以实测成本和预期信息或纠错收益路由模型、工具、缓存精度、计算深度与在线训练；利用空闲期训练，高成本路径须做分布外重校准。
+14. **条件化资源路由**：按阶段、输入、负载与方向性不确定性，以实测成本和纠错收益路由模型、工具、缓存精度、计算深度与在线训练；环境漂移时只唤醒失败相关方向，高成本路径须做分布外重校准。
     - [StreamJIT：双工推理提前备答](../../updates/2026-12-15/#streamjit) · 2026-12-15
     - [MoER：复用MoE内部路由](../../updates/2026-12-15/#moer-moe) · 2026-12-15
     - [LoopDelta：跨循环缓存位分配](../../updates/2026-12-15/#loopdelta) · 2026-12-15
     - [KV-Cheese：主动学习式KV淘汰](../../updates/2026-12-15/#kv-cheese-kv) · 2026-12-15
+    - [HabitController：亚线性不确定性唤醒](../../updates/2026-12-15/#habitcontroller) · 2026-12-15
     - [Glance：信息价值探测路由](../../updates/2026-12-15/#glance) · 2026-12-15
     - [Downshift：动态KV精度调度](../../updates/2026-12-15/#downshift-kv) · 2026-12-15
     - [Delay-Aware OPD：时延感知蒸馏调度](../../updates/2026-12-15/#delay-aware-opd) · 2026-12-15
@@ -544,7 +548,7 @@ toc = true
     - [MakoBORN：前瞻式量化程序合成](../../updates/2026-11-19/#makoborn) · 2026-11-19
     - [No Second Run：预训练RSI炼出801-30B-A3B模型](../../updates/2026-11-14/#no-second-run-rsi-801-30b-a3b) · 2026-11-14
     - [801-30B：将 RSI 引入前沿预训练](../../updates/2026-11-05/#801-30b-rsi) · 2026-11-05
-<!-- experience-seen: 2026-12-08/adage 2026-12-08/anydev-auto 2026-12-08/armil 2026-12-08/awe-bench 2026-12-08/calkv 2026-12-08/coevo-rsi 2026-12-08/compactskills 2026-12-08/cotap 2026-12-08/crossreplay 2026-12-08/edgerock-4b 2026-12-08/effimem 2026-12-08/harness-shift 2026-12-08/her-bench 2026-12-08/item-165 2026-12-08/item-24 2026-12-08/item-35 2026-12-08/mflashkv-ssd-kv 2026-12-08/minimax-m4 2026-12-08/morphflow 2026-12-08/msa2 2026-12-08/nova 2026-12-08/semantic-floors 2026-12-08/skillrsi 2026-12-08/sks 2026-12-08/spirit 2026-12-08/statetier 2026-12-09/agentblackbox 2026-12-09/ai-math-ai 2026-12-09/arc 2026-12-09/asgm 2026-12-09/bayesianagent 2026-12-09/claude-skills-token 2026-12-09/corrected-fisher 2026-12-09/decidergraph 2026-12-09/flashmem-kv 2026-12-09/glancedrive 2026-12-09/harness-audit 2026-12-09/item-32 2026-12-09/kinex 2026-12-09/loopmax 2026-12-09/nullspan 2026-12-09/pesco-rsi 2026-12-09/puq-code 2026-12-09/qscientist 2026-12-09/rider 2026-12-09/rvd 2026-12-09/scale 2026-12-09/search-pathology-diagnosis 2026-12-10/a2si 2026-12-10/carta 2026-12-10/graph-grounded-llm-agent 2026-12-10/hidraft-kv 2026-12-10/kvbytepack 2026-12-10/minimax-code 2026-12-10/rfs 2026-12-10/rhi 2026-12-10/shadowsched 2026-12-10/sophon-realtime-v2 2026-12-11/activation-contexts 2026-12-11/causalvit 2026-12-11/evohint 2026-12-11/harnessworld 2026-12-11/mimimo 2026-12-11/searchevo 2026-12-11/stextgrad 2026-12-12/assay 2026-12-12/bcos 2026-12-12/bitonic-fp8-nvfp4 2026-12-12/core-app 2026-12-12/errorbook-rsi 2026-12-12/guardmem 2026-12-12/harnessweaver 2026-12-12/kvcc-kv 2026-12-12/labevolve 2026-12-12/moa 2026-12-12/penguinharness-harness 2026-12-12/sgf 2026-12-12/stackevolve 2026-12-12/tool-prune 2026-12-12/tree-msa 2026-12-13/agentopt 2026-12-13/coroll 2026-12-13/jev 2026-12-13/loopexit 2026-12-13/weight-space-misfolding 2026-12-15/airun-mcp 2026-12-15/attention-spoils-recurrence 2026-12-15/autorl 2026-12-15/birch-tc 2026-12-15/bubbletune 2026-12-15/calibrated-canary-kv 2026-12-15/canopy 2026-12-15/clocked-hrm 2026-12-15/cogrow 2026-12-15/colorgui 2026-12-15/delay-aware-opd 2026-12-15/delta-softmax-attention 2026-12-15/downshift-kv 2026-12-15/glance 2026-12-15/ich 2026-12-15/item-106 2026-12-15/itersim 2026-12-15/kcert-gpu 2026-12-15/kernelfuser 2026-12-15/kv-cheese-kv 2026-12-15/ledger 2026-12-15/loopdelta 2026-12-15/m-rsi 2026-12-15/marlin 2026-12-15/methodoff-kv 2026-12-15/moer-moe 2026-12-15/onus 2026-12-15/opal 2026-12-15/portal 2026-12-15/premix 2026-12-15/premortem 2026-12-15/prismcache 2026-12-15/qimeng-kernelagent 2026-12-15/redrsi-rl 2026-12-15/redrsi-serve 2026-12-15/rev 2026-12-15/rsi 2026-12-15/rsi-icd 2026-12-15/rsi-verifier 2026-12-15/sbx 2026-12-15/scaleshift 2026-12-15/st-dag 2026-12-15/streamjit 2026-12-15/thinker-rsi -->
+<!-- experience-seen: 2026-12-08/adage 2026-12-08/anydev-auto 2026-12-08/armil 2026-12-08/awe-bench 2026-12-08/calkv 2026-12-08/coevo-rsi 2026-12-08/compactskills 2026-12-08/cotap 2026-12-08/crossreplay 2026-12-08/edgerock-4b 2026-12-08/effimem 2026-12-08/harness-shift 2026-12-08/her-bench 2026-12-08/item-165 2026-12-08/item-24 2026-12-08/item-35 2026-12-08/mflashkv-ssd-kv 2026-12-08/minimax-m4 2026-12-08/morphflow 2026-12-08/msa2 2026-12-08/nova 2026-12-08/semantic-floors 2026-12-08/skillrsi 2026-12-08/sks 2026-12-08/spirit 2026-12-08/statetier 2026-12-09/agentblackbox 2026-12-09/ai-math-ai 2026-12-09/arc 2026-12-09/asgm 2026-12-09/bayesianagent 2026-12-09/claude-skills-token 2026-12-09/corrected-fisher 2026-12-09/decidergraph 2026-12-09/flashmem-kv 2026-12-09/glancedrive 2026-12-09/harness-audit 2026-12-09/item-32 2026-12-09/kinex 2026-12-09/loopmax 2026-12-09/nullspan 2026-12-09/pesco-rsi 2026-12-09/puq-code 2026-12-09/qscientist 2026-12-09/rider 2026-12-09/rvd 2026-12-09/scale 2026-12-09/search-pathology-diagnosis 2026-12-10/a2si 2026-12-10/carta 2026-12-10/graph-grounded-llm-agent 2026-12-10/hidraft-kv 2026-12-10/kvbytepack 2026-12-10/minimax-code 2026-12-10/rfs 2026-12-10/rhi 2026-12-10/shadowsched 2026-12-10/sophon-realtime-v2 2026-12-11/activation-contexts 2026-12-11/causalvit 2026-12-11/evohint 2026-12-11/harnessworld 2026-12-11/mimimo 2026-12-11/searchevo 2026-12-11/stextgrad 2026-12-12/assay 2026-12-12/bcos 2026-12-12/bitonic-fp8-nvfp4 2026-12-12/core-app 2026-12-12/errorbook-rsi 2026-12-12/guardmem 2026-12-12/harnessweaver 2026-12-12/kvcc-kv 2026-12-12/labevolve 2026-12-12/moa 2026-12-12/penguinharness-harness 2026-12-12/sgf 2026-12-12/stackevolve 2026-12-12/tool-prune 2026-12-12/tree-msa 2026-12-13/agentopt 2026-12-13/coroll 2026-12-13/jev 2026-12-13/loopexit 2026-12-13/weight-space-misfolding 2026-12-15/airun-mcp 2026-12-15/attention-spoils-recurrence 2026-12-15/autorl 2026-12-15/birch-tc 2026-12-15/bubbletune 2026-12-15/calibrated-canary-kv 2026-12-15/canopy 2026-12-15/clocked-hrm 2026-12-15/cogrow 2026-12-15/colorgui 2026-12-15/delay-aware-opd 2026-12-15/delta-softmax-attention 2026-12-15/downshift-kv 2026-12-15/glance 2026-12-15/habitcontroller 2026-12-15/ich 2026-12-15/item-106 2026-12-15/itersim 2026-12-15/kcert-gpu 2026-12-15/kernelfuser 2026-12-15/kv-cheese-kv 2026-12-15/ledger 2026-12-15/loopdelta 2026-12-15/m-rsi 2026-12-15/marlin 2026-12-15/methodoff-kv 2026-12-15/moer-moe 2026-12-15/onus 2026-12-15/opal 2026-12-15/portal 2026-12-15/premix 2026-12-15/premortem 2026-12-15/prismcache 2026-12-15/ps-harness 2026-12-15/qimeng-kernelagent 2026-12-15/redrsi-rl 2026-12-15/redrsi-serve 2026-12-15/rev 2026-12-15/rsi 2026-12-15/rsi-icd 2026-12-15/rsi-verifier 2026-12-15/sbx 2026-12-15/scaleshift 2026-12-15/st-dag 2026-12-15/streamjit 2026-12-15/thinker-rsi -->
 <!-- research-experience:end -->
 
 ## 相关工作

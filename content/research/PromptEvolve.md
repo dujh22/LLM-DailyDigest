@@ -45,6 +45,7 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **评测先于搜索**：优化可靠性首先取决于验收而非候选生成；须在提议器未见数据上按单项能力设置锚点、容差与噪声裕量，避免平均分掩盖能力退化。
+   - [PS-Harness：预算约束式提示优化](../../updates/2026-12-15/#ps-harness) · 2026-12-15
    - [TAME：自改进更新的统计验收](../../updates/2026-12-01/#tame) · 2026-12-01
    - [ReAPO：ReAct式提示优化](../../updates/2026-11-30/#reapo-react) · 2026-11-30
    - [Resolution Hypothesis：评测分辨率瓶颈](../../updates/2026-11-19/#resolution-hypothesis) · 2026-11-19
@@ -105,9 +106,10 @@ toc = true
 14. **质量约束多样性**：优化创意等分布属性时，应在质量门槛下选择差异化候选；只追求行为多样性会牺牲平均质量。
     - [SEPO：演化系统提示集成](../../updates/2026-11-26/#sepo) · 2026-11-26
 15. **证据闭环优化**：优先围绕错误证据完成评估、反思、改写与复验，并按剩余预算调度算子；规划更深不保证收益，单步策略应作为基线。
+    - [PS-Harness：预算约束式提示优化](../../updates/2026-12-15/#ps-harness) · 2026-12-15
     - [BCOS：预算约束算子调度](../../updates/2026-12-12/#bcos) · 2026-12-12
     - [ReAPO：ReAct式提示优化](../../updates/2026-11-30/#reapo-react) · 2026-11-30
-<!-- experience-seen: 2026-12-08/ipd 2026-12-08/item-107 2026-12-08/item-128 2026-12-08/past-the-plateau 2026-12-08/upo 2026-12-11/memo 2026-12-11/stextgrad 2026-12-12/bcos 2026-12-12/loopwriter 2026-12-15/ich 2026-12-15/propo -->
+<!-- experience-seen: 2026-12-08/ipd 2026-12-08/item-107 2026-12-08/item-128 2026-12-08/past-the-plateau 2026-12-08/upo 2026-12-11/memo 2026-12-11/stextgrad 2026-12-12/bcos 2026-12-12/loopwriter 2026-12-15/ich 2026-12-15/propo 2026-12-15/ps-harness -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -140,7 +140,8 @@ toc = true
    - [开放视觉语言模型在放射学任务中的零样本 System 1 决策评测](../../updates/2026-11-03/#system-1) · 2026-11-03
    - [Decision 与 System One 模型的风湿病学准确率和校准评测](../../updates/2026-10-30/#decision-system-one) · 2026-10-30
    - [决策模型作为幻觉检测评判器](../../updates/2026-10-29/#item-65) · 2026-10-29
-5. **按需路由与程序搜索**：路由前先审计候选互补性、宿主能力与工作流结构，并优先复用内部激活或信息价值探测；升级边界按后继轨迹净收益，在风险、覆盖和预算约束下更新。
+5. **按需路由与程序搜索**：路由前先审计候选互补性、宿主能力与工作流结构；可将接受、修复与升级统一为轨迹导航动作，按后继净收益在风险、覆盖和预算约束下更新。
+   - [SteerNavy：小导航器动态验收修复](../../updates/2026-12-15/#steernavy) · 2026-12-15
    - [MoER：复用MoE内部路由](../../updates/2026-12-15/#moer-moe) · 2026-12-15
    - [Glance：信息价值探测路由](../../updates/2026-12-15/#glance) · 2026-12-15
    - [JEV：类型化计划的选择性验证](../../updates/2026-12-13/#jev) · 2026-12-13
@@ -175,7 +176,8 @@ toc = true
    - [实时全双工语音模型的后训练专家路由](../../updates/2026-11-03/#item-41) · 2026-11-03
    - [System-1 门控 System-2：以条件交互提升 AGI 扩展效率](../../updates/2026-10-30/#system-1-system-2-agi) · 2026-10-30
    - [单一紧凑解码器联合决策辅助时机与记忆提示生成](../../updates/2026-10-30/#item-31) · 2026-10-30
-6. **异步分层控制**：实时智能体应让低延迟控制持续运行，仅异步调用高层模型处理边界样本并回传监督；将有效干预在线蒸馏为快层能力，避免慢模型阻塞服务。
+6. **异步分层控制**：实时智能体应让快层持续运行，仅异步唤醒慢层并蒸馏有效干预；稀疏漂移可只恢复失败相关方向的不确定性，但周期性停滞仍须硬预算兜底。
+   - [HabitController：亚线性不确定性唤醒](../../updates/2026-12-15/#habitcontroller) · 2026-12-15
    - [Knack：异步教师在线蒸馏](../../updates/2026-12-10/#knack) · 2026-12-10
    - [I2S：干预转可复用技能](../../updates/2026-12-05/#i2s) · 2026-12-05
    - [Delegate or Pay：决策模型代理图导航](../../updates/2026-12-01/#delegate-or-pay) · 2026-12-01
@@ -291,7 +293,7 @@ toc = true
     - [RELOAD：通过层循环扩展类型化决策模型推理](../../updates/2026-11-08/#reload) · 2026-11-08
 15. **日志反馈校准**：只有已选动作反馈时，应采用适合日志化Bandit的评分规则训练决策头，避免把未观测候选当负例，并同步监控校准与选择性风险。
     - [基于日志化 Bandit 反馈学习校准决策头](../../updates/2026-11-13/#bandit) · 2026-11-13
-<!-- experience-seen: 2026-12-08/finjev 2026-12-08/item-111 2026-12-08/item-75 2026-12-08/jasco 2026-12-08/jev 2026-12-08/jev-2 2026-12-08/jev-brier 2026-12-08/jev-medical 2026-12-08/lotis 2026-12-08/system-one 2026-12-08/tabjev 2026-12-08/vlx-decide 2026-12-09/adm 2026-12-09/decidergraph 2026-12-09/glancedrive 2026-12-09/gwskills-jev 2026-12-09/nullspan 2026-12-10/knack 2026-12-10/safety-gates 2026-12-11/decisionscore 2026-12-11/jevpts 2026-12-12/aixdecision-4b 2026-12-12/decision-models 2026-12-12/decision-sink 2026-12-12/qbs 2026-12-12/tool-prune 2026-12-12/typed-decision-models 2026-12-13/jev 2026-12-15/as1bench 2026-12-15/efficientjev 2026-12-15/glance 2026-12-15/martelo-1 2026-12-15/moer-moe 2026-12-15/rev 2026-12-15/system-one 2026-12-15/tfm-as-policy -->
+<!-- experience-seen: 2026-12-08/finjev 2026-12-08/item-111 2026-12-08/item-75 2026-12-08/jasco 2026-12-08/jev 2026-12-08/jev-2 2026-12-08/jev-brier 2026-12-08/jev-medical 2026-12-08/lotis 2026-12-08/system-one 2026-12-08/tabjev 2026-12-08/vlx-decide 2026-12-09/adm 2026-12-09/decidergraph 2026-12-09/glancedrive 2026-12-09/gwskills-jev 2026-12-09/nullspan 2026-12-10/knack 2026-12-10/safety-gates 2026-12-11/decisionscore 2026-12-11/jevpts 2026-12-12/aixdecision-4b 2026-12-12/decision-models 2026-12-12/decision-sink 2026-12-12/qbs 2026-12-12/tool-prune 2026-12-12/typed-decision-models 2026-12-13/jev 2026-12-15/as1bench 2026-12-15/efficientjev 2026-12-15/glance 2026-12-15/habitcontroller 2026-12-15/martelo-1 2026-12-15/moer-moe 2026-12-15/rev 2026-12-15/steernavy 2026-12-15/system-one 2026-12-15/tfm-as-policy -->
 <!-- research-experience:end -->
 
 ## 相关工作

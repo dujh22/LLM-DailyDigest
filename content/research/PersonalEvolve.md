@@ -89,6 +89,7 @@ toc = true
    - [Axis-LoRA：面向个人记忆检索的多轴嵌入适配](../../updates/2026-11-08/#axis-lora) · 2026-11-08
    - [ETAMem：面向长期对话智能体的异构记忆解耦与对齐](../../updates/2026-10-29/#etamem) · 2026-10-29
 5. **历史自监督**：无标注或失败轨迹应经环境验证，转成带证据问答、修复对比或可迁移经验。长期稀疏奖励须按历史一致性与未来效用逐块归因，并匹配当前策略的记忆状态，先优化记忆再谨慎蒸馏。
+   - [生成式记忆对齐：下游奖励细粒度归因](../../updates/2026-12-15/#item-168) · 2026-12-15
    - [OPSDM：双视角在策略记忆蒸馏](../../updates/2026-12-11/#opsdm) · 2026-12-11
    - [DoubtMem：操作级忠实度奖励](../../updates/2026-12-08/#doubtmem) · 2026-12-08
    - [AgentCR：经验驱动决策能力演化](../../updates/2026-12-08/#agentcr) · 2026-12-08
@@ -159,7 +160,7 @@ toc = true
 15. **托管导向指标**：Personal Agent应以事务托管量、完成率、长期托管留存和人工接管率衡量进化收益，而非使用时长或活跃度。
     - [Personal Agent：权限与安全拖慢商业化](../../updates/2026-12-05/#personal-agent) · 2026-12-05
     - [Personal Agent 的北极星指标：从活跃度转向事务托管](../../updates/2026-11-13/#personal-agent) · 2026-11-13
-<!-- experience-seen: 2026-12-08/agentcr 2026-12-08/doubtmem 2026-12-08/item-30 2026-12-08/item-63 2026-12-08/lifetrail 2026-12-08/remmi 2026-12-09/dualmem 2026-12-09/ocap 2026-12-09/pipa 2026-12-11/opsdm 2026-12-12/psival 2026-12-15/dpo-soup 2026-12-15/gemini-agent 2026-12-15/impliread -->
+<!-- experience-seen: 2026-12-08/agentcr 2026-12-08/doubtmem 2026-12-08/item-30 2026-12-08/item-63 2026-12-08/lifetrail 2026-12-08/remmi 2026-12-09/dualmem 2026-12-09/ocap 2026-12-09/pipa 2026-12-11/opsdm 2026-12-12/psival 2026-12-15/dpo-soup 2026-12-15/gemini-agent 2026-12-15/impliread 2026-12-15/item-168 -->
 <!-- research-experience:end -->
 
 ## 相关工作
