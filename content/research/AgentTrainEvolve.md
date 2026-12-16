@@ -124,7 +124,8 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
    - [R²Orch：通过技能内化与自博弈实现智能体编排的递归自我改进](../../updates/2026-11-03/#r-orch) · 2026-11-03
    - [GUI 智能体的高效自适应训练：学习位置与 rollout 范围联合优化](../../updates/2026-10-30/#gui-rollout) · 2026-10-30
    - [EnvSched：面向高效 Rollout 的环境感知智能体强化学习调度](../../updates/2026-10-29/#envsched-rollout) · 2026-10-29
-4. **轨迹复用与版本隔离**：保留环境检查点、共享续程与KV状态；跨历史工具调用仅在依赖状态等价且转移经验证时复用。异步混跑保证单轨迹策略一致，可用增量权重重构。
+4. **轨迹复用与版本隔离**：保留环境检查点、共享续程与KV状态；跨历史调用仅在依赖状态等价且转移经验证时复用。回放调度应随上下文阶段切换，异步混跑须保证单轨迹策略一致。
+   - [QwenKeep：两阶段工作集调度](../../updates/2026-12-16/#qwenkeep) · 2026-12-16
    - [ST-DAG：验证状态转移缓存](../../updates/2026-12-15/#st-dag) · 2026-12-15
    - [CoRoll：混合版本轨迹批处理](../../updates/2026-12-13/#coroll) · 2026-12-13
    - [Tree-MSA：树式前缀共享训练](../../updates/2026-12-12/#tree-msa) · 2026-12-12
@@ -189,7 +190,9 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
    - [CivHarness：以回放反馈训练长程 Freeciv 智能体](../../updates/2026-11-02/#civharness-freeciv) · 2026-11-02
    - [WorkRover：递归环境演化扩展长程协同智能体训练](../../updates/2026-10-30/#workrover) · 2026-10-30
    - [ConCal：通过续程共享校准长程智能体动作价值](../../updates/2026-10-29/#concal) · 2026-10-29
-6. **训练要素共演**：开放式训练中，任务、观测、数据、奖励、脚手架及规划与控制粒度应随策略能力共演；用线上成败筛除无关改动，并依退化信号局部修复。
+6. **训练要素共演**：开放式训练中，任务、观测、奖励、脚手架与状态管理应随策略能力共演；探索时由模型构造语义信念，将随机采样与优化交给可验证算法，并用线上成败筛改动。
+   - [RACER：角色对齐式探索规则构造](../../updates/2026-12-16/#racer) · 2026-12-16
+   - [CAMEL：可演化多智能体框架](../../updates/2026-12-16/#camel) · 2026-12-16
    - [CoWISE：任务结果驱动世界建模](../../updates/2026-12-15/#cowise) · 2026-12-15
    - [ColorGUI：模型脚手架协同演化](../../updates/2026-12-15/#colorgui) · 2026-12-15
    - [CoGrow：规划与控制协同演化](../../updates/2026-12-15/#cogrow) · 2026-12-15
@@ -296,7 +299,9 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
     - [HarnessSQL：面向真实数据库的长程交互 SQL Agent 训练框架](../../updates/2026-11-04/#harnesssql-sql-agent) · 2026-11-04
     - [Trajectory2Gym：面向工具智能体的决策接地交互合成](../../updates/2026-11-03/#trajectory2gym) · 2026-11-03
     - [WorkFactory：将职业意图转化为可执行任务以规模化训练智能体](../../updates/2026-10-29/#workfactory) · 2026-10-29
-12. **递归更新审计**：每轮更新前后应以隔离考试、匹配对照和轨迹审计检查策略性降分、迁移骤降及验证器盲区；将已学原则存入动态参考库，以梯度投影约束冲突更新，异常时回滚或锚定基座。
+12. **递归更新审计**：每轮更新前后用隔离考试、匹配对照和轨迹审计检查遗忘、操控与验证盲区；组件敏感度与保护价值应分开估计。不可信节点须按公共规则选样并审计缺组。
+    - [Who Selects?：轨迹筛选隐蔽操控](../../updates/2026-12-16/#who-selects) · 2026-12-16
+    - [COMPASS：组件级诊断与定向保护](../../updates/2026-12-16/#compass) · 2026-12-16
     - [AstraForge：行为引导式权重修复](../../updates/2026-12-15/#astraforge) · 2026-12-15
     - [RSIGames-PlayBench：版本化游戏评测审计](../../updates/2026-12-13/#rsigames-playbench) · 2026-12-13
     - [RGSP：原则保持式递归自博弈](../../updates/2026-12-10/#rgsp) · 2026-12-10
@@ -363,7 +368,7 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
     - [NorthCUA：以规模化经验加速计算机操作智能体](../../updates/2026-11-04/#northcua) · 2026-11-04
     - [CUA-Master：开放世界双循环递归改进计算机使用智能体](../../updates/2026-11-04/#cua-master) · 2026-11-04
     - [百度搜索通过在线反馈闭环实现递归自我进化](../../updates/2026-11-01/#item-1) · 2026-11-01
-<!-- experience-seen: 2026-12-08/arg 2026-12-08/ascendllm 2026-12-08/b-skill 2026-12-08/biomedeureka 2026-12-08/case 2026-12-08/como 2026-12-08/cotap 2026-12-08/feynman-0-flash 2026-12-08/item-90 2026-12-08/lhca 2026-12-08/nacra 2026-12-08/ophd 2026-12-08/pac 2026-12-08/pare 2026-12-08/reactopsd 2026-12-08/rte 2026-12-08/skill-adherence 2026-12-08/teamflowrl 2026-12-08/videopkg 2026-12-08/vlx-decide 2026-12-09/adm 2026-12-09/anytool-agent-api 2026-12-09/ecos 2026-12-09/ehp-bench 2026-12-09/harness-adapters-agent 2026-12-09/item-108 2026-12-09/lore 2026-12-09/officerl 2026-12-09/rlvr 2026-12-09/solly 2026-12-09/spm 2026-12-10/g-rft 2026-12-10/rgsp 2026-12-11/c-vis 2026-12-11/evohint 2026-12-11/openfrognano 2026-12-11/pesto 2026-12-11/phycoder 2026-12-11/rci 2026-12-11/sg-grpo 2026-12-11/trace 2026-12-12/adabfm 2026-12-12/cf-moe 2026-12-12/crestal 2026-12-12/emelia 2026-12-12/rubric-reward 2026-12-12/tree-msa 2026-12-13/coroll 2026-12-13/rsigames-playbench 2026-12-15/artrl 2026-12-15/astraforge 2026-12-15/autorl 2026-12-15/bubbletune 2026-12-15/cogrow 2026-12-15/colorgui 2026-12-15/cowise 2026-12-15/dualcontract-bench 2026-12-15/harvest 2026-12-15/hinttrees 2026-12-15/nanbeige4-3-3b 2026-12-15/opal 2026-12-15/rescue 2026-12-15/st-dag 2026-12-15/vel -->
+<!-- experience-seen: 2026-12-09/adm 2026-12-09/anytool-agent-api 2026-12-09/ecos 2026-12-09/ehp-bench 2026-12-09/harness-adapters-agent 2026-12-09/item-108 2026-12-09/lore 2026-12-09/officerl 2026-12-09/rlvr 2026-12-09/solly 2026-12-09/spm 2026-12-10/g-rft 2026-12-10/rgsp 2026-12-11/c-vis 2026-12-11/evohint 2026-12-11/openfrognano 2026-12-11/pesto 2026-12-11/phycoder 2026-12-11/rci 2026-12-11/sg-grpo 2026-12-11/trace 2026-12-12/adabfm 2026-12-12/cf-moe 2026-12-12/crestal 2026-12-12/emelia 2026-12-12/rubric-reward 2026-12-12/tree-msa 2026-12-13/coroll 2026-12-13/rsigames-playbench 2026-12-15/artrl 2026-12-15/astraforge 2026-12-15/autorl 2026-12-15/bubbletune 2026-12-15/cogrow 2026-12-15/colorgui 2026-12-15/cowise 2026-12-15/dualcontract-bench 2026-12-15/harvest 2026-12-15/hinttrees 2026-12-15/nanbeige4-3-3b 2026-12-15/opal 2026-12-15/rescue 2026-12-15/st-dag 2026-12-15/vel 2026-12-16/camel 2026-12-16/compass 2026-12-16/qwenkeep 2026-12-16/racer 2026-12-16/who-selects -->
 <!-- research-experience:end -->
 
 ## 相关工作

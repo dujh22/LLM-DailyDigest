@@ -59,6 +59,7 @@ toc = true
    - [BuggyMLE：可控注错扩展工程难度](../../updates/2026-11-20/#buggymle) · 2026-11-20
    - [终端长程任务的真实深度测量与合成](../../updates/2026-11-03/#item-30) · 2026-11-03
 3. **真实证据接地合成**：从真实需求、API、演示或目标分布反推任务，以可执行、可组合生成器保留关系与结构证据，再经执行或模拟验证，可兼顾规模、真实性与复现性。
+   - [INSPATIO-R2S2R：纯仿真零样本真机迁移](../../updates/2026-12-16/#inspatio-r2s2r) · 2026-12-16
    - [Echo-RoboWorld：动作条件机器人数据平台](../../updates/2026-12-15/#echo-roboworld) · 2026-12-15
    - [DexWAM：第一人称预训练灵巧操作](../../updates/2026-12-10/#dexwam) · 2026-12-10
    - [ReEmbody：零样本跨本体数据迁移](../../updates/2026-12-09/#reembody) · 2026-12-09
@@ -176,6 +177,7 @@ toc = true
     - [Concise-9B：去除推理轨迹中的冗余思考](../../updates/2026-11-06/#concise-9b) · 2026-11-06
     - [LoCo：基于本地偏好学习的推理压缩](../../updates/2026-11-05/#loco) · 2026-11-05
 13. **先修监督分布失配**：稀缺或蒸馏监督应落在学生可恢复的分布，并保护学生已验证正确的决策；可用相关易题、前置任务、可教前缀或环境校准提高效率。
+    - [MinCPSD：最小对比式在策略自蒸馏](../../updates/2026-12-16/#mincpsd) · 2026-12-16
     - [SSA：选择性自锚定蒸馏](../../updates/2026-12-03/#ssa) · 2026-12-03
     - [ThinkMorph-SSL：前置任务扩展交错推理](../../updates/2026-11-26/#thinkmorph-ssl) · 2026-11-26
     - [STONE：踏脚石式无标签自蒸馏](../../updates/2026-11-17/#stone) · 2026-11-17
@@ -206,7 +208,7 @@ toc = true
     - [PhysLoop：以 LLM 物理认知驱动视频生成模型自我改进](../../updates/2026-11-14/#physloop-llm) · 2026-11-14
     - [EDGAR：以合成失败样本高效优化高斯化身](../../updates/2026-11-08/#edgar) · 2026-11-08
     - [PROVE：自博弈视觉-语言验证器的组合理解训练](../../updates/2026-11-06/#prove) · 2026-11-06
-<!-- experience-seen: 2026-12-08/blip-3d 2026-12-08/case 2026-12-08/echo-distillation 2026-12-08/item-165 2026-12-08/reagent 2026-12-08/robocodeverse 2026-12-08/spirit-v1-8 2026-12-08/style-not-capability 2026-12-09/draft 2026-12-09/migar 2026-12-09/officerl 2026-12-09/pixelproof 2026-12-09/reembody 2026-12-10/dexwam 2026-12-10/double-take-grpo 2026-12-10/g-rft 2026-12-10/readmi 2026-12-11/c-vis 2026-12-11/rsi 2026-12-11/safedecontam 2026-12-11/samtok-v2 2026-12-12/csdg 2026-12-12/emelia 2026-12-12/m-claw 2026-12-15/aware 2026-12-15/echo-roboworld 2026-12-15/harvest 2026-12-15/item-64 2026-12-15/molparser-2-evo 2026-12-15/n3-266b-base 2026-12-15/pac 2026-12-15/ra-eval 2026-12-15/sens 2026-12-15/siliconcoder 2026-12-15/variable-loop-transformer -->
+<!-- experience-seen: 2026-12-09/draft 2026-12-09/migar 2026-12-09/officerl 2026-12-09/pixelproof 2026-12-09/reembody 2026-12-10/dexwam 2026-12-10/double-take-grpo 2026-12-10/g-rft 2026-12-10/readmi 2026-12-11/c-vis 2026-12-11/rsi 2026-12-11/safedecontam 2026-12-11/samtok-v2 2026-12-12/csdg 2026-12-12/emelia 2026-12-12/m-claw 2026-12-15/aware 2026-12-15/echo-roboworld 2026-12-15/harvest 2026-12-15/item-64 2026-12-15/molparser-2-evo 2026-12-15/n3-266b-base 2026-12-15/pac 2026-12-15/ra-eval 2026-12-15/sens 2026-12-15/siliconcoder 2026-12-15/variable-loop-transformer 2026-12-16/inspatio-r2s2r 2026-12-16/mincpsd -->
 <!-- research-experience:end -->
 
 ## 相关工作

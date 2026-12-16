@@ -156,7 +156,8 @@ EvolveLLM 是关于**大语言模型自我进化 / 自我改进**的通用研究
    - [自训练中的有序 Rényi 熵交叉：丰富度不等于均匀度](../../updates/2026-11-12/#r-nyi) · 2026-11-12
    - [谁为模型复制的知识买单？Rogers 悖论下的模型坍缩](../../updates/2026-11-05/#rogers) · 2026-11-05
    - [重新审视合成数据预预训练](../../updates/2026-10-30/#item-52) · 2026-10-30
-7. **选择性轨迹蒸馏**：蒸馏应按学生收益选择轨迹与词元，表征不兼容时在共享输出空间评价；按反馈时延缩短更新时域，防监督陈旧。还须校准外推目标、分块长轨迹并用难题验收。
+7. **可审计选择性蒸馏**：蒸馏应按学生收益选择轨迹与词元；奖励作弊时，先把策略外显为可检查、可删除的语言洞见，验收后固化。表征不兼容时在共享输出空间评价，并缩短反馈时域。
+   - [CORE Alignment：语言洞见可控蒸馏](../../updates/2026-12-16/#core-alignment) · 2026-12-16
    - [WaveRL：波形桥接式语音蒸馏](../../updates/2026-12-15/#waverl) · 2026-12-15
    - [Delay-Aware OPD：时延感知蒸馏调度](../../updates/2026-12-15/#delay-aware-opd) · 2026-12-15
    - [OPSD：自动化诱发思维坍缩](../../updates/2026-12-12/#opsd) · 2026-12-12
@@ -242,13 +243,14 @@ EvolveLLM 是关于**大语言模型自我进化 / 自我改进**的通用研究
     - [自消费训练：稀疏特征解释性退化](../../updates/2026-11-18/#item-59) · 2026-11-18
     - [OpenAI：模型生命周期因素如何影响 CoT 可监控性](../../updates/2026-11-12/#openai-cot) · 2026-11-12
 15. **模型脚手架共演化**：模型与脚手架应联合迭代，并按更新效应与历史干预动态归因经验，避免噪声错配；用升级后系统反馈验收，稳定增益再内化。
+    - [Zevo：反馈驱动的自主模型演化](../../updates/2026-12-16/#zevo) · 2026-12-16
     - [CoEvo-RSI：干预归因式模型脚手架共演化](../../updates/2026-12-08/#coevo-rsi) · 2026-12-08
     - [ReMVP：轨迹反馈递归技能生成](../../updates/2026-12-02/#remvp) · 2026-12-02
     - [MLLM-as-an-Annotator：在线闭环视频标注](../../updates/2026-12-01/#mllm-as-an-annotator) · 2026-12-01
     - [CoEvoBench：模型与脚手架协同演化](../../updates/2026-11-23/#coevobench) · 2026-11-23
     - [Piccolo：模型数据协同自进化](../../updates/2026-11-20/#piccolo) · 2026-11-20
     - [Evo²：权重与Harness协同进化](../../updates/2026-11-20/#evo-harness) · 2026-11-20
-<!-- experience-seen: 2026-12-08/ascendllm 2026-12-08/case 2026-12-08/coevo-rsi 2026-12-08/echo-distillation 2026-12-08/grsp 2026-12-08/item-165 2026-12-08/zgcm-1-5-27b 2026-12-09/ecos 2026-12-09/item-71 2026-12-09/recentering 2026-12-09/sled-lora 2026-12-09/trsd 2026-12-10/double-take-grpo 2026-12-10/knack 2026-12-10/rgsp 2026-12-11/c-vis 2026-12-11/cored 2026-12-11/erasure-index 2026-12-11/rsi 2026-12-12/opsd 2026-12-12/r-lora-lora 2026-12-12/topolearner 2026-12-15/astraforge 2026-12-15/aware 2026-12-15/deepseek-v4-1-flash-1214 2026-12-15/delay-aware-opd 2026-12-15/item-129 2026-12-15/m-rsi 2026-12-15/ra-eval 2026-12-15/rubric-as-a-variable 2026-12-15/sens 2026-12-15/tasr 2026-12-15/variable-loop-transformer 2026-12-15/waverl -->
+<!-- experience-seen: 2026-12-09/ecos 2026-12-09/item-71 2026-12-09/recentering 2026-12-09/sled-lora 2026-12-09/trsd 2026-12-10/double-take-grpo 2026-12-10/knack 2026-12-10/rgsp 2026-12-11/c-vis 2026-12-11/cored 2026-12-11/erasure-index 2026-12-11/rsi 2026-12-12/opsd 2026-12-12/r-lora-lora 2026-12-12/topolearner 2026-12-15/astraforge 2026-12-15/aware 2026-12-15/deepseek-v4-1-flash-1214 2026-12-15/delay-aware-opd 2026-12-15/item-129 2026-12-15/m-rsi 2026-12-15/ra-eval 2026-12-15/rubric-as-a-variable 2026-12-15/sens 2026-12-15/tasr 2026-12-15/variable-loop-transformer 2026-12-15/waverl 2026-12-16/core-alignment 2026-12-16/zevo -->
 <!-- research-experience:end -->
 
 ## 相关工作

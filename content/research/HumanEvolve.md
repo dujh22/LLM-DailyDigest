@@ -92,7 +92,8 @@ AI 辅助的人类进化（AI-augmented human evolution）关注"人这一侧"�
     - [Review by Exception：审查验证而非代码](../../updates/2026-12-03/#review-by-exception) · 2026-12-03
     - [AI 编程反思：人类可读的协作层](../../updates/2026-12-01/#item-4) · 2026-12-01
     - [Calm Agent：间歇注意式交互](../../updates/2026-11-25/#calm-agent) · 2026-11-25
-12. **初级通道空心化**：AI编程的近期冲击主要压缩编码密集型初级招聘；复杂、依赖情境判断的任务更能保留岗位，培养应转向设计、验证和整合。
+12. **任务重组先于岗位冲击**：AI渗透由任务可软件化程度而非岗位边界驱动，近期先重组跨职能工作并压缩编码密集型初级通道；监测与培养应按任务拆分，转向设计、验证和整合。
+    - [Undercurrents：跨职能编程渗透](../../updates/2026-12-16/#undercurrents) · 2026-12-16
     - [任务复杂性降低岗位替代意愿](../../updates/2026-11-26/#item-44) · 2026-11-26
     - [AI-Assisted Programming and Labor Demand：合同审查自然实验](../../updates/2026-11-26/#ai-assisted-programming-and-labor-demand) · 2026-11-26
     - [AI-Assisted Programming：编程助手重塑技术招聘](../../updates/2026-11-25/#ai-assisted-programming) · 2026-11-25
@@ -110,7 +111,7 @@ AI 辅助的人类进化（AI-augmented human evolution）关注"人这一侧"�
 15. **双目标任务分配**：人机分工要同时优化绩效与体验；声明的任务偏好须相对强默认用行为校验，言行冲突时先澄清，再按风险与决策主体调权。
     - [偏好询问：声明偏好难预测实际评分](../../updates/2026-12-05/#item-100) · 2026-12-05
     - [人机任务分配：绩效与体验协同权衡](../../updates/2026-11-25/#item-83) · 2026-11-25
-<!-- experience-seen: 2026-12-08/claude-code 2026-12-08/human-influence-ai 2026-12-08/item-30 2026-12-08/riemann-proof-atlas 2026-12-09/item-96 2026-12-12/item-88 2026-12-12/resistancefeedback 2026-12-12/seek-math 2026-12-15/agreement-trap 2026-12-15/ai-ai 2026-12-15/item-113 -->
+<!-- experience-seen: 2026-12-09/item-96 2026-12-12/item-88 2026-12-12/resistancefeedback 2026-12-12/seek-math 2026-12-15/agreement-trap 2026-12-15/ai-ai 2026-12-15/item-113 2026-12-16/undercurrents -->
 <!-- research-experience:end -->
 
 ## 相关工作

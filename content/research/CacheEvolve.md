@@ -75,6 +75,7 @@ toc = true
    - [Transformer-FSQ：离散潜变量实现极限 KV-Cache 压缩](../../updates/2026-11-12/#transformer-fsq-kv-cache) · 2026-11-12
    - [DCKV：混合语言模型提示词 KV Cache 的学习式变换编码](../../updates/2026-10-29/#dckv-kv-cache) · 2026-10-29
 3. **冗余表示与重建**：免改基础权重时，优先用跨层共享基、低秩，或将层间依赖拆成静态权重项与激活动态项后重建；校准不能替代被删信息，组合方案须核算重建、通信与内核。
+   - [Page Parcels：无损推理内存压缩](../../updates/2026-12-16/#page-parcels) · 2026-12-16
    - [PrismCache：静动态分离式缓存压缩](../../updates/2026-12-15/#prismcache) · 2026-12-15
    - [KVCC：KV缓存优化编译](../../updates/2026-12-12/#kvcc-kv) · 2026-12-12
    - [Healing：跨层潜变量KV缓存压缩](../../updates/2026-12-11/#healing-kv) · 2026-12-11
@@ -229,7 +230,8 @@ toc = true
     - [AuthorityKV：权限保持式缓存压缩](../../updates/2026-12-10/#authoritykv) · 2026-12-10
     - [共享系统提示免驱逐](../../updates/2026-12-03/#item-65) · 2026-12-03
     - [ARCBench：智能体上下文压缩后的规则遵循评测](../../updates/2026-11-06/#arcbench) · 2026-11-06
-11. **缓存复用契约**：缓存复用先验证字节、位置与上下文兼容性；可分离逻辑可见性与物理驻留，裁剪历史而不破坏前缀命中。多实例按全局前缀收益分预算，修订区须精确验证。
+11. **缓存复用契约**：缓存复用先验证字节、位置与上下文兼容性；可分离逻辑可见性与物理驻留，裁剪历史而不破坏前缀命中。多实例按前缀收益与重建成本分预算，随上下文增长切换并发策略。
+    - [QwenKeep：两阶段工作集调度](../../updates/2026-12-16/#qwenkeep) · 2026-12-16
     - [Portal：词元可见性缓存复用](../../updates/2026-12-15/#portal) · 2026-12-15
     - [CoRE与APP：全局缓存驻留与自适应淘汰](../../updates/2026-12-12/#core-app) · 2026-12-12
     - [KVBytePack：字节级缓存诊断与压缩](../../updates/2026-12-10/#kvbytepack) · 2026-12-10
@@ -238,7 +240,8 @@ toc = true
     - [Callo：失效KV投机解码](../../updates/2026-11-16/#callo-kv) · 2026-11-16
     - [非前缀 KV-Cache 复用中的修复预算分配](../../updates/2026-11-06/#kv-cache) · 2026-11-06
     - [CacheWeave：学习重计算的高效位置无关 KV 缓存](../../updates/2026-11-03/#cacheweave-kv) · 2026-11-03
-12. **分支状态复用**：共享前缀、多问题、树探索及有状态工具执行应组织为可分叉DAG；复用依据经验证的状态转移等价性，而非完整历史相同，并采用精确零拷贝。
+12. **分支状态复用**：共享前缀、多问题、树探索及有状态工具执行应组织为可分叉DAG，按经验证的状态转移等价性精确复用。潜态跨分支合并须修复位置并检查异常频谱，无需还原逐头KV。
+    - [LatentJoin：潜空间相位修复与频谱防护](../../updates/2026-12-16/#latentjoin) · 2026-12-16
     - [ST-DAG：验证状态转移缓存](../../updates/2026-12-15/#st-dag) · 2026-12-15
     - [Tree-MSA：树式前缀共享训练](../../updates/2026-12-12/#tree-msa) · 2026-12-12
     - [MBT：并行分支与共享缓存](../../updates/2026-11-19/#mbt) · 2026-11-19
@@ -275,7 +278,7 @@ toc = true
     - [LoopCache：置信更新与循环KV缓存](../../updates/2026-11-19/#loopcache-kv) · 2026-11-19
     - [KV Replay：跨迭代缓存复用](../../updates/2026-11-17/#kv-replay) · 2026-11-17
     - [Looped CED：零轮次 KV 增长的递归深度架构](../../updates/2026-11-12/#looped-ced-kv) · 2026-11-12
-<!-- experience-seen: 2026-12-08/calkv 2026-12-08/crossreplay 2026-12-08/edgerock-4b 2026-12-08/effimem 2026-12-08/gala-kv 2026-12-08/memento 2026-12-08/mflashkv-ssd-kv 2026-12-08/msa2 2026-12-08/ovggt 2026-12-08/quill 2026-12-08/refmem-kv 2026-12-08/statetier 2026-12-09/corrected-fisher 2026-12-09/exact-diff 2026-12-09/flashmem-kv 2026-12-09/item-123 2026-12-09/item-27 2026-12-09/lt-flt-kv 2026-12-09/rider 2026-12-09/scale 2026-12-09/sda 2026-12-10/authoritykv 2026-12-10/carta 2026-12-10/hidraft-kv 2026-12-10/kvbytepack 2026-12-10/proofkv-kv 2026-12-11/causalvit 2026-12-11/healing-kv 2026-12-12/aptmem 2026-12-12/bitonic-fp8-nvfp4 2026-12-12/core-app 2026-12-12/kvcc-kv 2026-12-12/refill 2026-12-12/revision-ready-memory 2026-12-12/sgf 2026-12-12/trans-kv 2026-12-12/tree-msa 2026-12-13/loopexit 2026-12-15/activim 2026-12-15/attention-spoils-recurrence 2026-12-15/bca 2026-12-15/birch-tc 2026-12-15/build-on-recall 2026-12-15/calibrated-canary-kv 2026-12-15/canopy 2026-12-15/cell-cache-c 2026-12-15/clocked-hrm 2026-12-15/cw-kdn 2026-12-15/defect-kv 2026-12-15/delta-softmax-attention 2026-12-15/downshift-kv 2026-12-15/item-48 2026-12-15/kv-cheese-kv 2026-12-15/ledger 2026-12-15/loopdelta 2026-12-15/methodoff-kv 2026-12-15/portal 2026-12-15/premix 2026-12-15/prismcache 2026-12-15/pro-kv 2026-12-15/scaleshift 2026-12-15/sinkround 2026-12-15/st-dag 2026-12-15/tailkeep -->
+<!-- experience-seen: 2026-12-09/corrected-fisher 2026-12-09/exact-diff 2026-12-09/flashmem-kv 2026-12-09/item-123 2026-12-09/item-27 2026-12-09/lt-flt-kv 2026-12-09/rider 2026-12-09/scale 2026-12-09/sda 2026-12-10/authoritykv 2026-12-10/carta 2026-12-10/hidraft-kv 2026-12-10/kvbytepack 2026-12-10/proofkv-kv 2026-12-11/causalvit 2026-12-11/healing-kv 2026-12-12/aptmem 2026-12-12/bitonic-fp8-nvfp4 2026-12-12/core-app 2026-12-12/kvcc-kv 2026-12-12/refill 2026-12-12/revision-ready-memory 2026-12-12/sgf 2026-12-12/trans-kv 2026-12-12/tree-msa 2026-12-13/loopexit 2026-12-15/activim 2026-12-15/attention-spoils-recurrence 2026-12-15/bca 2026-12-15/birch-tc 2026-12-15/build-on-recall 2026-12-15/calibrated-canary-kv 2026-12-15/canopy 2026-12-15/cell-cache-c 2026-12-15/clocked-hrm 2026-12-15/cw-kdn 2026-12-15/defect-kv 2026-12-15/delta-softmax-attention 2026-12-15/downshift-kv 2026-12-15/item-48 2026-12-15/kv-cheese-kv 2026-12-15/ledger 2026-12-15/loopdelta 2026-12-15/methodoff-kv 2026-12-15/portal 2026-12-15/premix 2026-12-15/prismcache 2026-12-15/pro-kv 2026-12-15/scaleshift 2026-12-15/sinkround 2026-12-15/st-dag 2026-12-15/tailkeep 2026-12-16/latentjoin 2026-12-16/page-parcels 2026-12-16/qwenkeep -->
 <!-- research-experience:end -->
 
 ## 相关工作

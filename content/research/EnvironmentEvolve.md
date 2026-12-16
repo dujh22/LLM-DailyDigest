@@ -115,7 +115,9 @@ toc = true
    - [CUA-Master：开放世界双循环递归改进计算机使用智能体](../../updates/2026-11-04/#cua-master) · 2026-11-04
    - [ZEST-Search：零标签异构协同演化训练工具高效搜索智能体](../../updates/2026-10-30/#zest-search) · 2026-10-30
    - [The Trinity：能力驱动的多模态智能体递归自我改进](../../updates/2026-10-29/#the-trinity) · 2026-10-29
-6. **学习信号驱动课程**：课程应按底层技能覆盖、失败率和优势变化动态选题或在线改写难度；将可解但失败的反例改造成能力边界练习，收益停滞时刷新题池。
+6. **学习信号驱动课程**：课程应按技能覆盖、失败率和策略—专家差距动态选题；海量题池中用任务描述符传播稀疏反馈、补全能力地图，将可解但失败的反例改造成边界练习，停滞时刷新题池。
+   - [GIST：描述符泛化成功追踪](../../updates/2026-12-16/#gist) · 2026-12-16
+   - [Evo-MAPF：性能差距引导场景演化](../../updates/2026-12-16/#evo-mapf) · 2026-12-16
    - [ArtRL：在线自适应任务重写](../../updates/2026-12-15/#artrl) · 2026-12-15
    - [ZGCM-1.5-27B：环境任务递归后训练](../../updates/2026-12-08/#zgcm-1-5-27b) · 2026-12-08
    - [RTE：学习者引导的递归任务构造](../../updates/2026-12-08/#rte) · 2026-12-08
@@ -182,7 +184,8 @@ toc = true
     - [WATERFALL：进化式奖励发现](../../updates/2026-11-19/#waterfall) · 2026-11-19
     - [奖励驱动的对撞机物理挑战：强化学习推动科研智能体自我改进](../../updates/2026-11-14/#item-42) · 2026-11-14
     - [WorkRover：递归环境演化扩展长程协同智能体训练](../../updates/2026-10-30/#workrover) · 2026-10-30
-14. **持续状态评测**：静态终态任务不足以评估适应性；应让前序动作持续影响后续状态，并用跨动作分支一致性与闭环重访约束检验环境记忆和动态改计划能力。
+14. **持续状态评测**：静态终态任务不足以评估适应性；生成与评测均应持久维护对象级状态，使前序动作影响后续，并用跨分支一致性与闭环重访检验环境记忆和动态改计划。
+    - [JiT-World：对象框驱动即时世界](../../updates/2026-12-16/#jit-world) · 2026-12-16
     - [Seoul Drive Model：可编程真实交通世界](../../updates/2026-12-09/#seoul-drive-model) · 2026-12-09
     - [CohereWorld：双重奖励强化时空一致性](../../updates/2026-12-03/#cohereworld) · 2026-12-03
     - [γ-Scape：智能体中心具身世界](../../updates/2026-11-24/#scape) · 2026-11-24
@@ -200,7 +203,7 @@ toc = true
     - [MobileGym-Lite：完整覆盖与功能裁剪](../../updates/2026-11-19/#mobilegym-lite) · 2026-11-19
     - [RISE：全图交互环境扩展](../../updates/2026-11-17/#rise) · 2026-11-17
     - [EnvOpt：自动优化智能体的固定环境](../../updates/2026-11-06/#envopt) · 2026-11-06
-<!-- experience-seen: 2026-12-08/badcoevo 2026-12-08/case 2026-12-08/dayafter 2026-12-08/nacra 2026-12-08/prompt-prove-patch 2026-12-08/robocodeverse 2026-12-08/rte 2026-12-08/zgcm-1-5-27b 2026-12-09/item-108 2026-12-09/migar 2026-12-09/officerl 2026-12-09/seoul-drive-model 2026-12-11/roma 2026-12-12/crestal 2026-12-12/physcoder 2026-12-12/real2worlds2real 2026-12-13/agentopt 2026-12-13/driveverse 2026-12-15/artrl 2026-12-15/cyberplayground 2026-12-15/rsi-audit -->
+<!-- experience-seen: 2026-12-09/item-108 2026-12-09/migar 2026-12-09/officerl 2026-12-09/seoul-drive-model 2026-12-11/roma 2026-12-12/crestal 2026-12-12/physcoder 2026-12-12/real2worlds2real 2026-12-13/agentopt 2026-12-13/driveverse 2026-12-15/artrl 2026-12-15/cyberplayground 2026-12-15/rsi-audit 2026-12-16/camel 2026-12-16/evo-mapf 2026-12-16/gist 2026-12-16/jit-world -->
 <!-- research-experience:end -->
 
 ## 相关工作
