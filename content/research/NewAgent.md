@@ -60,6 +60,7 @@ NewAgent（new agent product watch）是本站的横向跟踪方向，与 [NewMo
    - [Sage-Interaction：异步前后台任务委派](../../updates/2026-12-03/#sage-interaction) · 2026-12-03
    - [QBot：云端常驻多智能体协作](../../updates/2026-12-03/#qbot) · 2026-12-03
 4. **个人执行闭环**：个人 Agent 代办跨应用任务时，应整合长期记忆、服务连接与可监控执行环境，并采用可撤销的最小权限和可验证履约；仅靠对话和推理难以稳定交付。
+   - [Gemini Agent：跨应用自主执行](../../updates/2026-12-16/#gemini-agent) · 2026-12-16
    - [Gemini Agent：连续对话跨应用执行](../../updates/2026-12-15/#gemini-agent) · 2026-12-15
    - [Personal Agent：权限与安全拖慢商业化](../../updates/2026-12-05/#personal-agent) · 2026-12-05
    - [Dots：万款插件与虚拟执行](../../updates/2026-12-03/#dots) · 2026-12-03
@@ -81,7 +82,7 @@ NewAgent（new agent product watch）是本站的横向跟踪方向，与 [NewMo
    - [ChatGPT：统一对话自适应推理](../../updates/2026-12-15/#chatgpt) · 2026-12-15
 10. **可审计意图原型**：主动 Agent 判断何时介入时，可用可命名、可分解的稀疏意图原型压缩活动历史；具体协助内容仍需实例记忆补足。
     - [SIMPL：稀疏意图原型干预](../../updates/2026-12-16/#simpl) · 2026-12-16
-<!-- experience-seen: 2026-12-09/arc 2026-12-09/item-63 2026-12-09/make-no-mistakes 2026-12-09/minimax-code 2026-12-10/gemini-agent-for-business 2026-12-11/claude-duet 2026-12-11/minis 2026-12-12/caad-tcer 2026-12-12/claude-duet 2026-12-12/codex 2026-12-12/psival 2026-12-13/gpt-6-3-astra 2026-12-15/chatgpt 2026-12-15/gemini-agent 2026-12-15/qimeng-kernelagent 2026-12-15/sakana-code-fugu-max-v2 2026-12-15/skydive 2026-12-15/trae-agent-team 2026-12-16/gemini 2026-12-16/simpl 2026-12-16/skydive -->
+<!-- experience-seen: 2026-12-09/arc 2026-12-09/item-63 2026-12-09/make-no-mistakes 2026-12-09/minimax-code 2026-12-10/gemini-agent-for-business 2026-12-11/claude-duet 2026-12-11/minis 2026-12-12/caad-tcer 2026-12-12/claude-duet 2026-12-12/codex 2026-12-12/psival 2026-12-13/gpt-6-3-astra 2026-12-15/chatgpt 2026-12-15/gemini-agent 2026-12-15/qimeng-kernelagent 2026-12-15/sakana-code-fugu-max-v2 2026-12-15/skydive 2026-12-15/trae-agent-team 2026-12-16/gemini 2026-12-16/gemini-agent 2026-12-16/simpl 2026-12-16/skydive -->
 <!-- research-experience:end -->
 
 ## 相关工作
