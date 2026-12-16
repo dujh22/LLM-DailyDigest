@@ -85,6 +85,7 @@ toc = true
    - [CompressionBench：编码智能体自主压缩 LLM 评测](../../updates/2026-11-06/#compressionbench-llm) · 2026-11-06
 3. **跨栈联合优化**：先建模层级依赖和硬件能力，以稳定原语和编译接口解耦算法创新与引擎演进，再联动各层优化；单层最优常非端到端最优。
    - [Page Parcels：无损推理内存压缩](../../updates/2026-12-16/#page-parcels) · 2026-12-16
+   - [NexTron：内存中心训练架构](../../updates/2026-12-16/#nextron) · 2026-12-16
    - [StackEvolve：验证优先的全栈优化](../../updates/2026-12-12/#stackevolve) · 2026-12-12
    - [KVCC：KV缓存优化编译](../../updates/2026-12-12/#kvcc-kv) · 2026-12-12
    - [SDA：通道分组衰减门控](../../updates/2026-12-09/#sda) · 2026-12-09
@@ -221,7 +222,7 @@ toc = true
     - [OpenShell：可定制权限的智能体安全运行时](../../updates/2026-12-02/#openshell) · 2026-12-02
     - [Codex 沙箱：跨平台权限隔离](../../updates/2026-11-19/#codex) · 2026-11-19
     - [CubeSandbox：状态化微虚拟机沙箱](../../updates/2026-11-18/#cubesandbox) · 2026-11-18
-<!-- experience-seen: 2026-12-09/qscientist 2026-12-09/rider 2026-12-09/sda 2026-12-10/carta 2026-12-10/revolta 2026-12-10/shadowsched 2026-12-11/acemd-engine 2026-12-11/auto-kforge 2026-12-12/bitonic-fp8-nvfp4 2026-12-12/core-app 2026-12-12/kvcc-kv 2026-12-12/stackevolve 2026-12-13/coroll 2026-12-15/agentic-infra 2026-12-15/birch-tc 2026-12-15/downshift-kv 2026-12-15/dragstrip-gpu 2026-12-15/itersim 2026-12-15/kcert-gpu 2026-12-15/kernelfuser 2026-12-15/marlin 2026-12-15/methodoff-kv 2026-12-15/portal 2026-12-15/premix 2026-12-15/qimeng-kernelagent 2026-12-15/redrsi-rl 2026-12-15/redrsi-serve 2026-12-15/scaleshift 2026-12-15/swe-kernel-bench 2026-12-16/inframaint-npu 2026-12-16/inspatio-r2s2r 2026-12-16/lento-1-0 2026-12-16/page-parcels 2026-12-16/rsi-for-infra -->
+<!-- experience-seen: 2026-12-09/qscientist 2026-12-09/rider 2026-12-09/sda 2026-12-10/carta 2026-12-10/revolta 2026-12-10/shadowsched 2026-12-11/acemd-engine 2026-12-11/auto-kforge 2026-12-12/bitonic-fp8-nvfp4 2026-12-12/core-app 2026-12-12/kvcc-kv 2026-12-12/stackevolve 2026-12-13/coroll 2026-12-15/agentic-infra 2026-12-15/birch-tc 2026-12-15/downshift-kv 2026-12-15/dragstrip-gpu 2026-12-15/itersim 2026-12-15/kcert-gpu 2026-12-15/kernelfuser 2026-12-15/marlin 2026-12-15/methodoff-kv 2026-12-15/portal 2026-12-15/premix 2026-12-15/qimeng-kernelagent 2026-12-15/redrsi-rl 2026-12-15/redrsi-serve 2026-12-15/scaleshift 2026-12-15/swe-kernel-bench 2026-12-16/inframaint-npu 2026-12-16/inspatio-r2s2r 2026-12-16/lento-1-0 2026-12-16/nextron 2026-12-16/page-parcels 2026-12-16/rsi-for-infra -->
 <!-- research-experience:end -->
 
 ## 相关工作

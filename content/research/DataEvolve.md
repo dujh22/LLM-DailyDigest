@@ -160,6 +160,7 @@ toc = true
     - [百度搜索通过在线反馈闭环实现递归自我进化](../../updates/2026-11-01/#item-1) · 2026-11-01
     - [MemSteer：从用户历史生成监督信号以优化智能体记忆](../../updates/2026-10-30/#memsteer) · 2026-10-30
 11. **自动策展与编排**：数据策展不宜停在静态删除或全量重训；应分离数据的通用价值与任务匹配价值，将人工标准编码为管线验收，再按目标任务生成式改写、闭环重编排并校准代理。
+    - [OpenOCRv2：异构共识数据引擎](../../updates/2026-12-16/#openocrv2) · 2026-12-16
     - [N3-266B-Base：全语料管线级监督](../../updates/2026-12-15/#n3-266b-base) · 2026-12-15
     - [通用价值与匹配价值解耦](../../updates/2026-12-15/#item-64) · 2026-12-15
     - [M-Claw：专家协作式多语数据合成](../../updates/2026-12-12/#m-claw) · 2026-12-12
@@ -209,7 +210,7 @@ toc = true
     - [PhysLoop：以 LLM 物理认知驱动视频生成模型自我改进](../../updates/2026-11-14/#physloop-llm) · 2026-11-14
     - [EDGAR：以合成失败样本高效优化高斯化身](../../updates/2026-11-08/#edgar) · 2026-11-08
     - [PROVE：自博弈视觉-语言验证器的组合理解训练](../../updates/2026-11-06/#prove) · 2026-11-06
-<!-- experience-seen: 2026-12-09/draft 2026-12-09/migar 2026-12-09/officerl 2026-12-09/pixelproof 2026-12-09/reembody 2026-12-10/dexwam 2026-12-10/double-take-grpo 2026-12-10/g-rft 2026-12-10/readmi 2026-12-11/c-vis 2026-12-11/rsi 2026-12-11/safedecontam 2026-12-11/samtok-v2 2026-12-12/csdg 2026-12-12/emelia 2026-12-12/m-claw 2026-12-15/aware 2026-12-15/echo-roboworld 2026-12-15/harvest 2026-12-15/item-64 2026-12-15/molparser-2-evo 2026-12-15/n3-266b-base 2026-12-15/pac 2026-12-15/ra-eval 2026-12-15/sens 2026-12-15/siliconcoder 2026-12-15/variable-loop-transformer 2026-12-16/agentic-cpt 2026-12-16/inspatio-r2s2r 2026-12-16/mincpsd -->
+<!-- experience-seen: 2026-12-09/draft 2026-12-09/migar 2026-12-09/officerl 2026-12-09/pixelproof 2026-12-09/reembody 2026-12-10/dexwam 2026-12-10/double-take-grpo 2026-12-10/g-rft 2026-12-10/readmi 2026-12-11/c-vis 2026-12-11/rsi 2026-12-11/safedecontam 2026-12-11/samtok-v2 2026-12-12/csdg 2026-12-12/emelia 2026-12-12/m-claw 2026-12-15/aware 2026-12-15/echo-roboworld 2026-12-15/harvest 2026-12-15/item-64 2026-12-15/molparser-2-evo 2026-12-15/n3-266b-base 2026-12-15/pac 2026-12-15/ra-eval 2026-12-15/sens 2026-12-15/siliconcoder 2026-12-15/variable-loop-transformer 2026-12-16/agentic-cpt 2026-12-16/inspatio-r2s2r 2026-12-16/mincpsd 2026-12-16/openocrv2 -->
 <!-- research-experience:end -->
 
 ## 相关工作
