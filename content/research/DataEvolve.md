@@ -97,7 +97,8 @@ toc = true
    - [PROVE：自博弈视觉-语言验证器的组合理解训练](../../updates/2026-11-06/#prove) · 2026-11-06
    - [CUA-Master：开放世界双循环递归改进计算机使用智能体](../../updates/2026-11-04/#cua-master) · 2026-11-04
    - [A-RSI：零数据多模态递归自我改进的自适应任务刷新](../../updates/2026-10-31/#a-rsi) · 2026-10-31
-5. **靶向合成并刷新题池**：零外部数据时可围绕目标能力及当前未知边界自合成任务，再按有效优势、正确率变化、模型分歧或风险预测刷新，避免静态题池失效。
+5. **靶向合成并刷新题池**：零外部数据时可围绕目标能力卡及当前未知边界自合成问题与工具轨迹，再按有效优势、正确率变化、模型分歧或风险预测刷新，避免静态题池失效。
+   - [Agentic CPT：能力卡驱动持续预训练](../../updates/2026-12-16/#agentic-cpt) · 2026-12-16
    - [SiliconCoder：知识树驱动芯片编程](../../updates/2026-12-15/#siliconcoder) · 2026-12-15
    - [SENS：需求驱动数据自演化](../../updates/2026-12-15/#sens) · 2026-12-15
    - [C-Vis：自主课程定向自进化](../../updates/2026-12-11/#c-vis) · 2026-12-11
@@ -208,7 +209,7 @@ toc = true
     - [PhysLoop：以 LLM 物理认知驱动视频生成模型自我改进](../../updates/2026-11-14/#physloop-llm) · 2026-11-14
     - [EDGAR：以合成失败样本高效优化高斯化身](../../updates/2026-11-08/#edgar) · 2026-11-08
     - [PROVE：自博弈视觉-语言验证器的组合理解训练](../../updates/2026-11-06/#prove) · 2026-11-06
-<!-- experience-seen: 2026-12-09/draft 2026-12-09/migar 2026-12-09/officerl 2026-12-09/pixelproof 2026-12-09/reembody 2026-12-10/dexwam 2026-12-10/double-take-grpo 2026-12-10/g-rft 2026-12-10/readmi 2026-12-11/c-vis 2026-12-11/rsi 2026-12-11/safedecontam 2026-12-11/samtok-v2 2026-12-12/csdg 2026-12-12/emelia 2026-12-12/m-claw 2026-12-15/aware 2026-12-15/echo-roboworld 2026-12-15/harvest 2026-12-15/item-64 2026-12-15/molparser-2-evo 2026-12-15/n3-266b-base 2026-12-15/pac 2026-12-15/ra-eval 2026-12-15/sens 2026-12-15/siliconcoder 2026-12-15/variable-loop-transformer 2026-12-16/inspatio-r2s2r 2026-12-16/mincpsd -->
+<!-- experience-seen: 2026-12-09/draft 2026-12-09/migar 2026-12-09/officerl 2026-12-09/pixelproof 2026-12-09/reembody 2026-12-10/dexwam 2026-12-10/double-take-grpo 2026-12-10/g-rft 2026-12-10/readmi 2026-12-11/c-vis 2026-12-11/rsi 2026-12-11/safedecontam 2026-12-11/samtok-v2 2026-12-12/csdg 2026-12-12/emelia 2026-12-12/m-claw 2026-12-15/aware 2026-12-15/echo-roboworld 2026-12-15/harvest 2026-12-15/item-64 2026-12-15/molparser-2-evo 2026-12-15/n3-266b-base 2026-12-15/pac 2026-12-15/ra-eval 2026-12-15/sens 2026-12-15/siliconcoder 2026-12-15/variable-loop-transformer 2026-12-16/agentic-cpt 2026-12-16/inspatio-r2s2r 2026-12-16/mincpsd -->
 <!-- research-experience:end -->
 
 ## 相关工作

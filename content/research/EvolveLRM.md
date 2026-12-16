@@ -184,8 +184,9 @@ toc = true
    - [SpeCal：隐藏态谱双层校准](../../updates/2026-11-17/#specal) · 2026-11-17
    - [A-RSI：零数据多模态递归自我改进的自适应任务刷新](../../updates/2026-10-31/#a-rsi) · 2026-10-31
    - [LongZero：零外部数据增强长上下文推理](../../updates/2026-10-30/#longzero) · 2026-10-30
-10. **测试时扩展保多样**：训练采样是否改写目标须联合保留概率与条件梯度判断，不能只看难度频次；搜索按反事实答案影响分配算力，并保留探索分工与回溯候选。
+10. **测试时扩展保多样**：训练采样预算分布会塑造单次准确率与多次覆盖率的权衡；目标变化须联合保留概率与条件梯度判断。搜索按反事实答案影响分配算力，并保留探索分工与回溯候选。
     - [Circuit：反事实影响路由推理](../../updates/2026-12-16/#circuit) · 2026-12-16
+    - [BDRL：按采样预算分布优化](../../updates/2026-12-16/#bdrl) · 2026-12-16
     - [FLEx：失败差分式对比解码](../../updates/2026-12-15/#flex) · 2026-12-15
     - [Stopped-Sum：自适应采样目标控制](../../updates/2026-12-10/#stopped-sum) · 2026-12-10
     - [ValueBranch：反事实价值引导分支搜索](../../updates/2026-12-09/#valuebranch) · 2026-12-09
@@ -280,7 +281,7 @@ toc = true
     - [AGN：自适应组数抑制遗忘](../../updates/2026-12-08/#agn) · 2026-12-08
     - [U-Statistics-Powered LLM Reasoning：悲观估计自适应组规模](../../updates/2026-11-26/#u-statistics-powered-llm-reasoning) · 2026-11-26
     - [群体依赖奖励下，GRPO会演变为零和锦标赛](../../updates/2026-11-06/#grpo) · 2026-11-06
-<!-- experience-seen: 2026-12-09/carat 2026-12-09/lore 2026-12-09/pixelproof 2026-12-09/push 2026-12-09/recentering 2026-12-09/relpo 2026-12-09/solly 2026-12-09/valuebranch 2026-12-09/visor 2026-12-10/readmi 2026-12-10/stopped-sum 2026-12-11/trace 2026-12-12/explain-first-abstain-less 2026-12-12/fm-pochi-32b 2026-12-12/loopbit 2026-12-12/opsd 2026-12-12/processlid 2026-12-12/rti 2026-12-13/coroll 2026-12-13/wise-grpo 2026-12-15/apex 2026-12-15/awe 2026-12-15/beyond-loop-escape 2026-12-15/entropy-ledger 2026-12-15/fantasticml 2026-12-15/flex 2026-12-15/grpo 2026-12-15/item-128 2026-12-15/item-81 2026-12-15/mo3 2026-12-15/prm 2026-12-15/tasr 2026-12-16/circuit 2026-12-16/mad 2026-12-16/mincpsd 2026-12-16/post-training-arithmetic 2026-12-16/prof-grpo 2026-12-16/sumeru-4b 2026-12-16/videogym -->
+<!-- experience-seen: 2026-12-09/carat 2026-12-09/lore 2026-12-09/pixelproof 2026-12-09/push 2026-12-09/recentering 2026-12-09/relpo 2026-12-09/solly 2026-12-09/valuebranch 2026-12-09/visor 2026-12-10/readmi 2026-12-10/stopped-sum 2026-12-11/trace 2026-12-12/explain-first-abstain-less 2026-12-12/fm-pochi-32b 2026-12-12/loopbit 2026-12-12/opsd 2026-12-12/processlid 2026-12-12/rti 2026-12-13/coroll 2026-12-13/wise-grpo 2026-12-15/apex 2026-12-15/awe 2026-12-15/beyond-loop-escape 2026-12-15/entropy-ledger 2026-12-15/fantasticml 2026-12-15/flex 2026-12-15/grpo 2026-12-15/item-128 2026-12-15/item-81 2026-12-15/mo3 2026-12-15/prm 2026-12-15/tasr 2026-12-16/bdrl 2026-12-16/circuit 2026-12-16/mad 2026-12-16/mincpsd 2026-12-16/post-training-arithmetic 2026-12-16/prof-grpo 2026-12-16/sumeru-4b 2026-12-16/videogym -->
 <!-- research-experience:end -->
 
 ## 相关工作

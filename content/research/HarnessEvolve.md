@@ -397,8 +397,9 @@ toc = true
     - [WorldFoundry：面向世界智能的统一基础设施](../../updates/2026-11-12/#worldfoundry) · 2026-11-12
     - [uni-robot-agent：面向开源机器人智能体的统一 Harness](../../updates/2026-11-04/#uni-robot-agent-harness) · 2026-11-04
     - [CMU开源Hermit：统一Harness层RSI与持续学习框架](../../updates/2026-10-30/#cmu-hermit-harness-rsi) · 2026-10-30
-12. **工具执行协议**：Harness应将指令来源、数据可见性、权限及跨工具累计委托编码为可验证状态，由执行层强制授权与数据边界；分测越权拒绝和合法完成，避免过度拒绝冒充安全。
+12. **工具执行协议**：Harness应将来源、可见性、权限及累计委托编码为可验证状态，由执行层强制边界；逐调用核验允许/拒绝与宿主真实副作用一致，并分测越权拒绝和合法完成，证据不足不判安全。
     - [跨工具委托状态追踪](../../updates/2026-12-16/#item-54) · 2026-12-16
+    - [AEIF：逐调用执行完整性验证](../../updates/2026-12-16/#aeif) · 2026-12-16
     - [OpenShell：可定制权限的智能体安全运行时](../../updates/2026-12-02/#openshell) · 2026-12-02
     - [Data-Isolated Agent Harness：冻结流水线本地执行](../../updates/2026-12-02/#data-isolated-agent-harness) · 2026-12-02
     - [SudoBench：上下文授权评测](../../updates/2026-11-30/#sudobench) · 2026-11-30
@@ -471,7 +472,7 @@ toc = true
     - [智能体恢复审计：公开报告证据评估](../../updates/2026-11-24/#item-60) · 2026-11-24
     - [AgentFaultBench：状态验证式故障恢复评测](../../updates/2026-11-17/#agentfaultbench) · 2026-11-17
     - [ReTrace：以目标导向动作重放评测计算机操作智能体恢复能力](../../updates/2026-11-04/#retrace) · 2026-11-04
-<!-- experience-seen: 2026-12-09/arc 2026-12-09/d-mtd 2026-12-09/evalspec 2026-12-09/harness-adapters-agent 2026-12-09/harness-audit 2026-12-09/harnessnet 2026-12-09/harnesstax 2026-12-09/item-108 2026-12-09/item-32 2026-12-09/kinex 2026-12-09/office-98 2026-12-09/puq-code 2026-12-09/retry-repeat-or-quit 2026-12-10/a2si 2026-12-10/minimax-code 2026-12-10/rhi 2026-12-11/activation-contexts 2026-12-11/evohint 2026-12-11/harnessworld 2026-12-11/searchevo 2026-12-11/spec2repo 2026-12-12/assay 2026-12-12/harnessweaver 2026-12-12/item-78 2026-12-12/penguinharness-harness 2026-12-12/rsigames-play 2026-12-12/search-engine-bench 2026-12-13/agentopt 2026-12-15/airun-mcp 2026-12-15/claude-code-eval-builder-bug 2026-12-15/cogrow 2026-12-15/colorgui 2026-12-15/cyberplayground 2026-12-15/endless-harness 2026-12-15/harnesskg 2026-12-15/ich 2026-12-15/item-105 2026-12-15/m-rsi 2026-12-15/onus 2026-12-15/ps-harness 2026-12-15/rsi 2026-12-15/rsi-icd 2026-12-15/rsi-verifier 2026-12-15/sakana-code-fugu-max-v2 2026-12-15/swe-kernel-bench 2026-12-15/thinker-rsi 2026-12-16/atomharness 2026-12-16/camel 2026-12-16/inframaint-npu 2026-12-16/item-30 2026-12-16/item-54 2026-12-16/toolvisor -->
+<!-- experience-seen: 2026-12-09/arc 2026-12-09/d-mtd 2026-12-09/evalspec 2026-12-09/harness-adapters-agent 2026-12-09/harness-audit 2026-12-09/harnessnet 2026-12-09/harnesstax 2026-12-09/item-108 2026-12-09/item-32 2026-12-09/kinex 2026-12-09/office-98 2026-12-09/puq-code 2026-12-09/retry-repeat-or-quit 2026-12-10/a2si 2026-12-10/minimax-code 2026-12-10/rhi 2026-12-11/activation-contexts 2026-12-11/evohint 2026-12-11/harnessworld 2026-12-11/searchevo 2026-12-11/spec2repo 2026-12-12/assay 2026-12-12/harnessweaver 2026-12-12/item-78 2026-12-12/penguinharness-harness 2026-12-12/rsigames-play 2026-12-12/search-engine-bench 2026-12-13/agentopt 2026-12-15/airun-mcp 2026-12-15/claude-code-eval-builder-bug 2026-12-15/cogrow 2026-12-15/colorgui 2026-12-15/cyberplayground 2026-12-15/endless-harness 2026-12-15/harnesskg 2026-12-15/ich 2026-12-15/item-105 2026-12-15/m-rsi 2026-12-15/onus 2026-12-15/ps-harness 2026-12-15/rsi 2026-12-15/rsi-icd 2026-12-15/rsi-verifier 2026-12-15/sakana-code-fugu-max-v2 2026-12-15/swe-kernel-bench 2026-12-15/thinker-rsi 2026-12-16/aeif 2026-12-16/atomharness 2026-12-16/camel 2026-12-16/inframaint-npu 2026-12-16/item-30 2026-12-16/item-54 2026-12-16/toolvisor -->
 <!-- research-experience:end -->
 
 ## 相关工作

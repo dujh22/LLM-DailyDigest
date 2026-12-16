@@ -147,6 +147,7 @@ toc = true
 5. **按需路由与程序搜索**：路由前先审计候选互补性、宿主能力与工作流结构；升级应优先看具体答案置信度而非文本难度，并按后继净收益在风险、覆盖和预算约束下更新。
    - [Nemotron 3.5 Decision：双模式开放决策模型](../../updates/2026-12-16/#nemotron-3-5-decision) · 2026-12-16
    - [CG-DIS：置信门控动态推理](../../updates/2026-12-16/#cg-dis) · 2026-12-16
+   - [APXInf-RACE：云边协同路由搜索](../../updates/2026-12-16/#apxinf-race) · 2026-12-16
    - [SteerNavy：小导航器动态验收修复](../../updates/2026-12-15/#steernavy) · 2026-12-15
    - [MoER：复用MoE内部路由](../../updates/2026-12-15/#moer-moe) · 2026-12-15
    - [Glance：信息价值探测路由](../../updates/2026-12-15/#glance) · 2026-12-15
@@ -300,7 +301,7 @@ toc = true
     - [RELOAD：通过层循环扩展类型化决策模型推理](../../updates/2026-11-08/#reload) · 2026-11-08
 15. **日志反馈校准**：只有已选动作反馈时，应采用适合日志化Bandit的评分规则训练决策头，避免把未观测候选当负例，并同步监控校准与选择性风险。
     - [基于日志化 Bandit 反馈学习校准决策头](../../updates/2026-11-13/#bandit) · 2026-11-13
-<!-- experience-seen: 2026-12-09/adm 2026-12-09/decidergraph 2026-12-09/glancedrive 2026-12-09/gwskills-jev 2026-12-09/nullspan 2026-12-10/knack 2026-12-10/safety-gates 2026-12-11/decisionscore 2026-12-11/jevpts 2026-12-12/aixdecision-4b 2026-12-12/decision-models 2026-12-12/decision-sink 2026-12-12/qbs 2026-12-12/tool-prune 2026-12-12/typed-decision-models 2026-12-13/jev 2026-12-15/as1bench 2026-12-15/efficientjev 2026-12-15/glance 2026-12-15/habitcontroller 2026-12-15/martelo-1 2026-12-15/moer-moe 2026-12-15/rev 2026-12-15/shield-jev-1-0 2026-12-15/steernavy 2026-12-15/system-one 2026-12-15/tfm-as-policy 2026-12-16/cg-dis 2026-12-16/gemini-decision-2 2026-12-16/item-50 2026-12-16/lento-1-0 2026-12-16/nemotron-3-5-decision -->
+<!-- experience-seen: 2026-12-09/adm 2026-12-09/decidergraph 2026-12-09/glancedrive 2026-12-09/gwskills-jev 2026-12-09/nullspan 2026-12-10/knack 2026-12-10/safety-gates 2026-12-11/decisionscore 2026-12-11/jevpts 2026-12-12/aixdecision-4b 2026-12-12/decision-models 2026-12-12/decision-sink 2026-12-12/qbs 2026-12-12/tool-prune 2026-12-12/typed-decision-models 2026-12-13/jev 2026-12-15/as1bench 2026-12-15/efficientjev 2026-12-15/glance 2026-12-15/habitcontroller 2026-12-15/martelo-1 2026-12-15/moer-moe 2026-12-15/rev 2026-12-15/shield-jev-1-0 2026-12-15/steernavy 2026-12-15/system-one 2026-12-15/tfm-as-policy 2026-12-16/apxinf-race 2026-12-16/cg-dis 2026-12-16/gemini-decision-2 2026-12-16/item-50 2026-12-16/lento-1-0 2026-12-16/nemotron-3-5-decision -->
 <!-- research-experience:end -->
 
 ## 相关工作

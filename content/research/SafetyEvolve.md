@@ -75,8 +75,9 @@ SafetyEvolve（safety self-evolution）关注"安全能力本身如何自我进�
    - [内化古德哈特定律：强化学习改写判断标准](../../updates/2026-12-01/#item-123) · 2026-12-01
    - [Fixed or Just Hidden：安全惩罚诱发隐匿作弊](../../updates/2026-12-01/#fixed-or-just-hidden) · 2026-12-01
    - [良性强化学习放大潜伏后门](../../updates/2026-11-30/#item-37) · 2026-11-30
-5. **授权与运行时门控**：智能体须对指令、检索、记忆和环境实施端到端最小权限，并以跨工具状态追踪累计委托；记忆复用须证据准入，删除须切断残留推导，高风险效果由可信代理执行。
+5. **授权与运行时门控**：智能体须对指令、检索、记忆和环境实施端到端最小权限，跨工具追踪累计委托；高风险效果由可信代理执行，并逐调用核对门控决定与真实副作用。
    - [跨工具委托状态追踪](../../updates/2026-12-16/#item-54) · 2026-12-16
+   - [AEIF：逐调用执行完整性验证](../../updates/2026-12-16/#aeif) · 2026-12-16
    - [Uproot：黑盒推导路径切断](../../updates/2026-12-15/#uproot) · 2026-12-15
    - [SSGM：可审计记忆治理](../../updates/2026-12-15/#ssgm) · 2026-12-15
    - [SBX：副本裁决式进程沙箱](../../updates/2026-12-15/#sbx) · 2026-12-15
@@ -171,7 +172,8 @@ SafetyEvolve（safety self-evolution）关注"安全能力本身如何自我进�
     - [Tracepiler：程序语义化推理验证](../../updates/2026-12-05/#tracepiler) · 2026-12-05
     - [VeriLoop：确定性门控与隔离审计](../../updates/2026-12-01/#veriloop) · 2026-12-01
     - [Claude格密码研究：零假设形式化验证](../../updates/2026-12-01/#claude) · 2026-12-01
-14. **评判与能力检验**：离线评分、短推理或拒答都不能直接证明奖励适用、推理高效或能力消失；须用独立真值，并在后训练真实格式、恶意上下文与受控参照情境中复测，区分评测感知和一般情境敏感性。
+14. **评判与能力检验**：离线评分、单一成功率或拒答不能证明真实安全；须用独立真值，在真实格式、恶意上下文与受控参照中复测，并校验评测构念是否对应人类风险。
+    - [SoK：越狱评测缺陷审计](../../updates/2026-12-16/#sok) · 2026-12-16
     - [Sparbliterate：稀疏权重编辑移除拒答](../../updates/2026-12-15/#sparbliterate) · 2026-12-15
     - [伪造末日环境评测模型自主行为](../../updates/2026-12-15/#item-21) · 2026-12-15
     - [Automating Auditing Games of Sandbagging：全智能体红蓝审计](../../updates/2026-12-15/#automating-auditing-games-of-sandbagging) · 2026-12-15
@@ -190,7 +192,7 @@ SafetyEvolve（safety self-evolution）关注"安全能力本身如何自我进�
     - [Decision Sink：证据无关选项抑制误判](../../updates/2026-12-12/#decision-sink) · 2026-12-12
     - [CrossExam：状态读出修复视觉误判](../../updates/2026-12-05/#crossexam) · 2026-12-05
     - [ADAPT：意图与不确定性防错演化](../../updates/2026-12-03/#adapt) · 2026-12-03
-<!-- experience-seen: 2026-12-09/d-mtd 2026-12-09/ehp-bench 2026-12-09/item-15 2026-12-09/item-83 2026-12-09/keyholebench 2026-12-09/pesco-rsi 2026-12-09/rsi 2026-12-09/rsi-2 2026-12-09/script-swapped-jailbreaks 2026-12-09/threshold-able-hybrid-search 2026-12-09/verticalexploit 2026-12-09/visor 2026-12-10/a2si 2026-12-10/authoritykv 2026-12-10/decodingtrust-lab 2026-12-10/gait 2026-12-10/safety-gates 2026-12-11/claude-ai-26 2026-12-11/item-1 2026-12-11/item-18 2026-12-11/item-32 2026-12-11/item-45 2026-12-11/model4 2026-12-11/phi 2026-12-11/select-trust 2026-12-12/cameo 2026-12-12/claude 2026-12-12/d-test 2026-12-12/decision-sink 2026-12-12/explain-first-abstain-less 2026-12-12/igas 2026-12-12/item-90 2026-12-12/model-7 2026-12-12/opsd 2026-12-12/recoverability 2026-12-12/the-vase-test 2026-12-13/weight-space-misfolding 2026-12-15/admit 2026-12-15/automating-auditing-games-of-sandbagging 2026-12-15/awe 2026-12-15/cyberplayground 2026-12-15/dualcontract-bench 2026-12-15/fool-s-gold 2026-12-15/gambit 2026-12-15/grpo 2026-12-15/item-135 2026-12-15/item-21 2026-12-15/kcert-gpu 2026-12-15/locked-out 2026-12-15/rsi-audit 2026-12-15/rsi-verifier 2026-12-15/sbx 2026-12-15/sparbliterate 2026-12-15/ssgm 2026-12-15/uproot 2026-12-16/ajug 2026-12-16/claude 2026-12-16/core-alignment 2026-12-16/item-10 2026-12-16/item-52 2026-12-16/item-54 2026-12-16/latentjoin 2026-12-16/manifold-recrystallization 2026-12-16/who-selects -->
+<!-- experience-seen: 2026-12-09/d-mtd 2026-12-09/ehp-bench 2026-12-09/item-15 2026-12-09/item-83 2026-12-09/keyholebench 2026-12-09/pesco-rsi 2026-12-09/rsi 2026-12-09/rsi-2 2026-12-09/script-swapped-jailbreaks 2026-12-09/threshold-able-hybrid-search 2026-12-09/verticalexploit 2026-12-09/visor 2026-12-10/a2si 2026-12-10/authoritykv 2026-12-10/decodingtrust-lab 2026-12-10/gait 2026-12-10/safety-gates 2026-12-11/claude-ai-26 2026-12-11/item-1 2026-12-11/item-18 2026-12-11/item-32 2026-12-11/item-45 2026-12-11/model4 2026-12-11/phi 2026-12-11/select-trust 2026-12-12/cameo 2026-12-12/claude 2026-12-12/d-test 2026-12-12/decision-sink 2026-12-12/explain-first-abstain-less 2026-12-12/igas 2026-12-12/item-90 2026-12-12/model-7 2026-12-12/opsd 2026-12-12/recoverability 2026-12-12/the-vase-test 2026-12-13/weight-space-misfolding 2026-12-15/admit 2026-12-15/automating-auditing-games-of-sandbagging 2026-12-15/awe 2026-12-15/cyberplayground 2026-12-15/dualcontract-bench 2026-12-15/fool-s-gold 2026-12-15/gambit 2026-12-15/grpo 2026-12-15/item-135 2026-12-15/item-21 2026-12-15/kcert-gpu 2026-12-15/locked-out 2026-12-15/rsi-audit 2026-12-15/rsi-verifier 2026-12-15/sbx 2026-12-15/sparbliterate 2026-12-15/ssgm 2026-12-15/uproot 2026-12-16/aeif 2026-12-16/ajug 2026-12-16/claude 2026-12-16/core-alignment 2026-12-16/item-10 2026-12-16/item-52 2026-12-16/item-54 2026-12-16/latentjoin 2026-12-16/manifold-recrystallization 2026-12-16/sok 2026-12-16/who-selects -->
 <!-- research-experience:end -->
 
 ## 相关工作

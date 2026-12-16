@@ -84,6 +84,7 @@ toc = true
 5. **副作用层执行约束**：长程约束应落在真实系统副作用，并跨动作、跨工具保留累计授权状态；安全契约与遏制权限须置于被监管智能体编辑权限之外。越权拦截与合法完成分开评测。
    - [跨工具委托状态追踪](../../updates/2026-12-16/#item-54) · 2026-12-16
    - [防御智能体遏制失控集群](../../updates/2026-12-16/#item-52) · 2026-12-16
+   - [AEIF：逐调用执行完整性验证](../../updates/2026-12-16/#aeif) · 2026-12-16
    - [DualContract-Bench：双契约安全审计](../../updates/2026-12-15/#dualcontract-bench) · 2026-12-15
    - [WDM：决策感知世界建模监控](../../updates/2026-12-05/#wdm) · 2026-12-05
    - [Drift Monitor：漂移触发式强模型调用](../../updates/2026-12-05/#drift-monitor) · 2026-12-05
@@ -158,7 +159,7 @@ toc = true
     - [2026年十大RSI论文：可信自改进路线图](../../updates/2026-12-08/#2026-rsi) · 2026-12-08
     - [BranchCert：随时有效的轮次认证](../../updates/2026-12-01/#branchcert) · 2026-12-01
     - [SealedLoop：环外密封评判](../../updates/2026-11-26/#sealedloop) · 2026-11-26
-<!-- experience-seen: 2026-12-09/ehp-bench 2026-12-09/item-15 2026-12-09/item-2 2026-12-09/item-83 2026-12-09/keyholebench 2026-12-09/rsi 2026-12-09/rsi-2 2026-12-09/trace-aligned-diagnostics 2026-12-09/tracemetis 2026-12-10/gait 2026-12-11/item-32 2026-12-11/model4 2026-12-11/select-trust 2026-12-12/cameo 2026-12-12/claude 2026-12-12/d-test 2026-12-12/model-7 2026-12-12/recoverability 2026-12-15/automating-auditing-games-of-sandbagging 2026-12-15/awe 2026-12-15/dualcontract-bench 2026-12-15/item-135 2026-12-15/locked-out 2026-12-15/rsi-audit 2026-12-16/claude 2026-12-16/item-10 2026-12-16/item-52 2026-12-16/item-54 -->
+<!-- experience-seen: 2026-12-09/ehp-bench 2026-12-09/item-15 2026-12-09/item-2 2026-12-09/item-83 2026-12-09/keyholebench 2026-12-09/rsi 2026-12-09/rsi-2 2026-12-09/trace-aligned-diagnostics 2026-12-09/tracemetis 2026-12-10/gait 2026-12-11/item-32 2026-12-11/model4 2026-12-11/select-trust 2026-12-12/cameo 2026-12-12/claude 2026-12-12/d-test 2026-12-12/model-7 2026-12-12/recoverability 2026-12-15/automating-auditing-games-of-sandbagging 2026-12-15/awe 2026-12-15/dualcontract-bench 2026-12-15/item-135 2026-12-15/locked-out 2026-12-15/rsi-audit 2026-12-16/aeif 2026-12-16/claude 2026-12-16/item-10 2026-12-16/item-52 2026-12-16/item-54 -->
 <!-- research-experience:end -->
 
 ## 相关工作
