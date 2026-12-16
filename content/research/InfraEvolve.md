@@ -46,6 +46,7 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **实机闭环搜索**：算子和引擎优化应以真实硬件上的正确性、吞吐与时延作保留门槛；自动迭代已能稳定超过人工精调。
+   - [RSI for Infra：智能体闭环优化基础设施](../../updates/2026-12-16/#rsi-for-infra) · 2026-12-16
    - [Agentic Infra：智能体闭环自优化算力](../../updates/2026-12-15/#agentic-infra) · 2026-12-15
    - [acemd-engine：物理验证驱动代码演化](../../updates/2026-12-11/#acemd-engine) · 2026-12-11
    - [Anydev-Auto：验证脚手架递归自改进](../../updates/2026-12-08/#anydev-auto) · 2026-12-08
@@ -218,7 +219,7 @@ toc = true
     - [OpenShell：可定制权限的智能体安全运行时](../../updates/2026-12-02/#openshell) · 2026-12-02
     - [Codex 沙箱：跨平台权限隔离](../../updates/2026-11-19/#codex) · 2026-11-19
     - [CubeSandbox：状态化微虚拟机沙箱](../../updates/2026-11-18/#cubesandbox) · 2026-11-18
-<!-- experience-seen: 2026-12-08/anydev-auto 2026-12-08/armil 2026-12-08/ascendllm 2026-12-08/cuda 2026-12-08/ewokos-kuda-gpu 2026-12-08/item-57 2026-12-08/mflashkv-ssd-kv 2026-12-08/nacra 2026-12-08/oak-forge 2026-12-08/sks 2026-12-08/spirit 2026-12-08/statetier 2026-12-09/qscientist 2026-12-09/rider 2026-12-09/sda 2026-12-10/carta 2026-12-10/revolta 2026-12-10/shadowsched 2026-12-11/acemd-engine 2026-12-11/auto-kforge 2026-12-12/bitonic-fp8-nvfp4 2026-12-12/core-app 2026-12-12/kvcc-kv 2026-12-12/stackevolve 2026-12-13/coroll 2026-12-15/agentic-infra 2026-12-15/birch-tc 2026-12-15/downshift-kv 2026-12-15/dragstrip-gpu 2026-12-15/itersim 2026-12-15/kcert-gpu 2026-12-15/kernelfuser 2026-12-15/marlin 2026-12-15/methodoff-kv 2026-12-15/portal 2026-12-15/premix 2026-12-15/qimeng-kernelagent 2026-12-15/redrsi-rl 2026-12-15/redrsi-serve 2026-12-15/scaleshift 2026-12-15/swe-kernel-bench -->
+<!-- experience-seen: 2026-12-09/qscientist 2026-12-09/rider 2026-12-09/sda 2026-12-10/carta 2026-12-10/revolta 2026-12-10/shadowsched 2026-12-11/acemd-engine 2026-12-11/auto-kforge 2026-12-12/bitonic-fp8-nvfp4 2026-12-12/core-app 2026-12-12/kvcc-kv 2026-12-12/stackevolve 2026-12-13/coroll 2026-12-15/agentic-infra 2026-12-15/birch-tc 2026-12-15/downshift-kv 2026-12-15/dragstrip-gpu 2026-12-15/itersim 2026-12-15/kcert-gpu 2026-12-15/kernelfuser 2026-12-15/marlin 2026-12-15/methodoff-kv 2026-12-15/portal 2026-12-15/premix 2026-12-15/qimeng-kernelagent 2026-12-15/redrsi-rl 2026-12-15/redrsi-serve 2026-12-15/scaleshift 2026-12-15/swe-kernel-bench 2026-12-16/rsi-for-infra -->
 <!-- research-experience:end -->
 
 ## 相关工作

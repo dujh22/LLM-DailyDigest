@@ -44,6 +44,7 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **双路径自进化**：部署后先改进记忆、评论器与操作脚手架，或用世界模型校验权重修补以快速纠错；分布外缺失能力再训练策略或世界模型。内化须经不退化门控，危险约束不可破坏。
+   - [WB-RSI：冻结权重的全身自进化](../../updates/2026-12-16/#wb-rsi) · 2026-12-16
    - [WorldEdit：世界模型校验权重编辑](../../updates/2026-12-15/#worldedit) · 2026-12-15
    - [Reshaping Action Flow：动作流局部行为纠正](../../updates/2026-12-15/#reshaping-action-flow) · 2026-12-15
    - [EDIT：大模型直接编辑策略权重](../../updates/2026-12-10/#edit) · 2026-12-10
@@ -166,6 +167,7 @@ toc = true
    - [经验共享与策略复用干扰](../../updates/2026-12-01/#item-133) · 2026-12-01
    - [清华联合无问芯穹、智元提出机器人群体经验学习范式 CEL](../../updates/2026-10-30/#cel) · 2026-10-30
 10. **结构化经验复用**：经验须核验事实并联合演化内容与依赖；长程记忆用紧凑工作状态维持连续性，仅在可验证语义变化时写入可检索证据，并以后见效用筛选。技能存为可组合程序或语义动作块。
+    - [WB-RSI：冻结权重的全身自进化](../../updates/2026-12-16/#wb-rsi) · 2026-12-16
     - [OpenSauce：显式技能跨机器人迁移](../../updates/2026-12-15/#opensauce) · 2026-12-15
     - [PyRUA-Coder 1.0：残差上下文代码控制](../../updates/2026-12-12/#pyrua-coder-1-0) · 2026-12-12
     - [GraphGit：版本化场景图记忆](../../updates/2026-12-12/#graphgit) · 2026-12-12
@@ -267,7 +269,7 @@ toc = true
     - [OVOGO：离线价值引导生成优化](../../updates/2026-11-25/#ovogo) · 2026-11-25
     - [JKO-GRPO：Wasserstein近端更新](../../updates/2026-11-25/#jko-grpo-wasserstein) · 2026-11-25
     - [强化学习扩展通用机器人策略的多任务改进能力](../../updates/2026-11-06/#item-25) · 2026-11-06
-<!-- experience-seen: 2026-12-08/aopsi 2026-12-08/embrsi-bench 2026-12-08/mxi-physicl 2026-12-08/robocodeverse 2026-12-08/snowball 2026-12-08/social-harness 2026-12-08/spirit-v1-8 2026-12-08/steeringrsi 2026-12-08/teamflowrl 2026-12-08/what-if-weights 2026-12-09/game2bot 2026-12-09/kinex 2026-12-09/patch-don-t-retrain 2026-12-09/pivot 2026-12-09/raem 2026-12-09/reembody 2026-12-09/robocommons 2026-12-09/s-mem 2026-12-10/adarsi 2026-12-10/dexwam 2026-12-10/edit 2026-12-10/herm-vla 2026-12-10/hy-embodied-apexio-1-0 2026-12-10/robomemo 2026-12-11/kairos-3-2 2026-12-11/phycoder 2026-12-11/robot-daily-exam 2026-12-11/roma 2026-12-12/aha-3d 2026-12-12/ec-scac 2026-12-12/emelia 2026-12-12/graphgit 2026-12-12/midivla 2026-12-12/pyrua-coder-1-0 2026-12-12/real2worlds2real 2026-12-12/the-vase-test 2026-12-13/driveverse 2026-12-15/echo-roboworld 2026-12-15/item-113 2026-12-15/opal 2026-12-15/opensauce 2026-12-15/repract 2026-12-15/reshaping-action-flow 2026-12-15/robotic-reward-r1 2026-12-15/superart 2026-12-15/thinker-rsi 2026-12-15/worldedit -->
+<!-- experience-seen: 2026-12-09/game2bot 2026-12-09/kinex 2026-12-09/patch-don-t-retrain 2026-12-09/pivot 2026-12-09/raem 2026-12-09/reembody 2026-12-09/robocommons 2026-12-09/s-mem 2026-12-10/adarsi 2026-12-10/dexwam 2026-12-10/edit 2026-12-10/herm-vla 2026-12-10/hy-embodied-apexio-1-0 2026-12-10/robomemo 2026-12-11/kairos-3-2 2026-12-11/phycoder 2026-12-11/robot-daily-exam 2026-12-11/roma 2026-12-12/aha-3d 2026-12-12/ec-scac 2026-12-12/emelia 2026-12-12/graphgit 2026-12-12/midivla 2026-12-12/pyrua-coder-1-0 2026-12-12/real2worlds2real 2026-12-12/the-vase-test 2026-12-13/driveverse 2026-12-15/echo-roboworld 2026-12-15/item-113 2026-12-15/opal 2026-12-15/opensauce 2026-12-15/repract 2026-12-15/reshaping-action-flow 2026-12-15/robotic-reward-r1 2026-12-15/superart 2026-12-15/thinker-rsi 2026-12-15/worldedit 2026-12-16/wb-rsi -->
 <!-- research-experience:end -->
 
 ## 相关工作
