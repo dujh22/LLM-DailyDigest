@@ -77,6 +77,7 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
    - [Weight-Space Programming：无梯度写入ICL](../../updates/2026-11-23/#weight-space-programming-icl) · 2026-11-23
    - [Forward-Only Passes：角度集中度引导降秩](../../updates/2026-11-21/#forward-only-passes) · 2026-11-21
 2. **测试时更新安全**：测试时参数可作离窗记忆；状态与规则宜快慢解耦，并检测漂移、淘汰旧经验。监督优先用接地标签；被动基准不足以证明主动适应，用户通道须隔离审计。
+   - [MRAS-WM：动作反馈式测试时适应](../../updates/2026-12-16/#mras-wm) · 2026-12-16
    - [TFM-as-Policy：表格模型上下文策略学习](../../updates/2026-12-15/#tfm-as-policy) · 2026-12-15
    - [TASR：任务感知自回放](../../updates/2026-12-15/#tasr) · 2026-12-15
    - [Notes to Self：自写记忆效应解耦](../../updates/2026-12-15/#notes-to-self) · 2026-12-15
@@ -108,7 +109,10 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
    - [DART：不确定性引导轨迹改写](../../updates/2026-11-26/#dart) · 2026-11-26
    - [TT-RSI：测试时递归自我改进](../../updates/2026-11-25/#tt-rsi) · 2026-11-25
    - [LCE：失败模式多样性诊断](../../updates/2026-11-25/#lce) · 2026-11-25
-4. **推理资源动态分配**：缓存、注意力、搜索与验证应按反事实答案影响和纠错收益动态配置；长预算要编排多智能体探索，避免单轨续想困于旧路线。修复冲突时学习约束并语义回跳。
+4. **推理资源动态分配**：缓存、注意力、搜索、辩论与验证应按反事实答案影响和预期纠错净收益动态配置；多智能体共识不作正确性证据，优先采用可验证修复与语义回跳。
+   - [MAD：验证感知的选择性辩论](../../updates/2026-12-16/#mad) · 2026-12-16
+   - [Circuit：反事实影响路由推理](../../updates/2026-12-16/#circuit) · 2026-12-16
+   - [AJuG：求解器验证约束修复](../../updates/2026-12-16/#ajug) · 2026-12-16
    - [ValueBranch：反事实价值引导分支搜索](../../updates/2026-12-09/#valuebranch) · 2026-12-09
    - [LOrE：多智能体探索编排](../../updates/2026-12-09/#lore) · 2026-12-09
    - [Twin：耦合反事实分支探测](../../updates/2026-12-08/#twin) · 2026-12-08
@@ -139,7 +143,8 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
    - [TruSuCo：局部续写驱动的状态压缩](../../updates/2026-11-25/#trusuco) · 2026-11-25
    - [Markovian Reasoning LLM：结构化状态缓存压缩](../../updates/2026-11-24/#markovian-reasoning-llm) · 2026-11-24
    - [ORION：精确规范状态监督](../../updates/2026-11-23/#orion) · 2026-11-23
-6. **预算塑造停止策略**：长度上限与自蒸馏会内化停止策略；短链不等于有效计算，过度压缩会削弱难题投入与恶意上下文核验。应按因果收益早停并审计续想，实时承诺须待证据确认。
+6. **预算塑造停止策略**：长度上限与自蒸馏会内化停止策略；早停还须生成覆盖充分的候选停点，并按纠错收益分配预算。短链不等于有效计算，实时承诺须待证据确认。
+   - [Kerf：配对评估轨迹级早停](../../updates/2026-12-16/#kerf) · 2026-12-16
    - [SteerNavy：小导航器动态验收修复](../../updates/2026-12-15/#steernavy) · 2026-12-15
    - [OPSD：自动化诱发思维坍缩](../../updates/2026-12-12/#opsd) · 2026-12-12
    - [Sophon-Realtime v2：主播—制片人边想边说](../../updates/2026-12-10/#sophon-realtime-v2) · 2026-12-10
@@ -209,7 +214,8 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
     - [EPRO：不完美预测下的鲁棒策略优化](../../updates/2026-11-25/#epro) · 2026-11-25
     - [ELGO：循环外推自教师强化学习](../../updates/2026-11-25/#elgo) · 2026-11-25
     - [PAIR-MED：策略奖励交替优化](../../updates/2026-11-21/#pair-med) · 2026-11-21
-11. **推理过程忠实性**：答案正确、可读思维链或形式核验都不能单独证明过程忠实；优先用可执行规则反事实编辑关键证据并自动重算答案，再结合预测依赖、内部表征与验证覆盖确认理由链。
+11. **推理过程忠实性**：答案正确、可读思维链、形式核验或可微数值读出都不能单独证明过程忠实；应以反事实编辑和一致性约束联合检查文字理由、内部依赖与最终结论。
+    - [数值读出：一致性正则化概率预测](../../updates/2026-12-16/#item-50) · 2026-12-16
     - [RiverBio：反事实生态推理评测](../../updates/2026-12-15/#riverbio) · 2026-12-15
     - [WISE-GRPO：弱模型证据可恢复奖励](../../updates/2026-12-13/#wise-grpo) · 2026-12-13
     - [OpenAI数学手稿：算术张量几何证猜想](../../updates/2026-12-13/#openai) · 2026-12-13
@@ -229,7 +235,9 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
     - [CLR：无痕隐藏目标推理](../../updates/2026-11-25/#clr) · 2026-11-25
     - [APRM：内部注意力过程奖励](../../updates/2026-11-25/#aprm) · 2026-11-25
     - [二维推理：语义图量化推理忠实与效率](../../updates/2026-11-24/#item-67) · 2026-11-24
-12. **外部能力内化**：外部轨迹、工具观察与异步教师标注可作脚手架；在线服务可在时延约束下回收空闲算力，验证轨迹并内化权重。蒸馏须保护学生已验证决策，以结构迁移或偏离教师促进内化。
+12. **外部能力内化**：外部轨迹、工具观察与异步教师标注可作脚手架；蒸馏应围绕学生轨迹给最小局部纠偏，保护已验证决策、保留探索熵，并按教师强项控制迁移。
+    - [Sumeru-4B：熵保留式多教师蒸馏](../../updates/2026-12-16/#sumeru-4b) · 2026-12-16
+    - [MinCPSD：最小对比式在策略自蒸馏](../../updates/2026-12-16/#mincpsd) · 2026-12-16
     - [BubbleTune：服务空闲算力蒸馏经验](../../updates/2026-12-15/#bubbletune) · 2026-12-15
     - [Knack：异步教师在线蒸馏](../../updates/2026-12-10/#knack) · 2026-12-10
     - [IPD：迭代提示蒸馏域适配](../../updates/2026-12-08/#ipd) · 2026-12-08
@@ -244,7 +252,8 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
     - [S-Mind：空间令牌内化多视图几何](../../updates/2026-11-26/#s-mind) · 2026-11-26
     - [Tool-to-Self：视觉工具能力内化](../../updates/2026-11-24/#tool-to-self) · 2026-11-24
     - [GLiDE：推理蒸馏单遍决策](../../updates/2026-11-20/#glide) · 2026-11-20
-13. **领域推理脚手架**：领域推理不会仅靠规模自动迁移；冻结骨干时可搜索证据组合，或显式预测证据与动作结果。神经符号系统应以决策证书定位关键证据误读，并按证据充分性停止复查。
+13. **领域推理脚手架**：领域与模态推理不会仅靠规模或后训练自动迁移；预训练须覆盖未知问题求解，冻结骨干时再搜索证据组合或显式预测证据与动作结果。
+    - [VideoGym：七级视频推理泛化评测](../../updates/2026-12-16/#videogym) · 2026-12-16
     - [Vectaix C1：双语化学推理融合](../../updates/2026-12-10/#vectaix-c1) · 2026-12-10
     - [AGER：证书引导证据复查](../../updates/2026-12-09/#ager) · 2026-12-09
     - [Passive VLMs：证据预测式主动感知](../../updates/2026-12-05/#passive-vlms) · 2026-12-05
@@ -278,7 +287,7 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
     - [Online Learning for LLMs：激活保留免重放训练](../../updates/2026-12-01/#online-learning-for-llms) · 2026-12-01
     - [Gemini 4 Neon：低成本高分推理](../../updates/2026-11-25/#gemini-4-neon) · 2026-11-25
     - [Gemini 4 Hydrogen：半量Token高分推理](../../updates/2026-11-21/#gemini-4-hydrogen-token) · 2026-11-21
-<!-- experience-seen: 2026-12-08/4b-lean-prover-ei-grpo 2026-12-08/agn 2026-12-08/algescope-rl 2026-12-08/arg 2026-12-08/blind-rl 2026-12-08/commit-then-explore 2026-12-08/echo-distillation 2026-12-08/ft-grpo 2026-12-08/grsp 2026-12-08/hedge 2026-12-08/ipd 2026-12-08/item-153 2026-12-08/item-165 2026-12-08/item-22 2026-12-08/item-64 2026-12-08/item-90 2026-12-08/latent-depth-recursion 2026-12-08/minrsi 2026-12-08/nogo 2026-12-08/pac 2026-12-08/splice 2026-12-08/stencil 2026-12-08/tandem-training 2026-12-08/twin 2026-12-08/verst 2026-12-08/vista 2026-12-09/ager 2026-12-09/carat 2026-12-09/item-116 2026-12-09/item-71 2026-12-09/loopmax 2026-12-09/lore 2026-12-09/lt-flt-kv 2026-12-09/pairs 2026-12-09/push 2026-12-09/recentering 2026-12-09/relpo 2026-12-09/rv-wsp 2026-12-09/valuebranch 2026-12-09/visor 2026-12-10/double-take-grpo 2026-12-10/edit 2026-12-10/knack 2026-12-10/proofkv-kv 2026-12-10/readmi 2026-12-10/sophon-realtime-v2 2026-12-10/stopped-sum 2026-12-10/vec-tta 2026-12-10/vectaix-c1 2026-12-11/cored 2026-12-11/mimimo 2026-12-12/explain-first-abstain-less 2026-12-12/fm-pochi-32b 2026-12-12/heco 2026-12-12/item-46 2026-12-12/loopbit 2026-12-12/opsd 2026-12-12/processlid 2026-12-12/rti 2026-12-13/openai 2026-12-13/wise-grpo 2026-12-15/apex 2026-12-15/beyond-loop-escape 2026-12-15/bop 2026-12-15/bubbletune 2026-12-15/entropy-ledger 2026-12-15/flex 2026-12-15/in-place-ttt 2026-12-15/item-128 2026-12-15/item-129 2026-12-15/item-81 2026-12-15/livespace 2026-12-15/mo3 2026-12-15/notes-to-self 2026-12-15/prm 2026-12-15/riverbio 2026-12-15/sens 2026-12-15/steernavy 2026-12-15/tasr 2026-12-15/tfm-as-policy 2026-12-15/variable-loop-transformer -->
+<!-- experience-seen: 2026-12-09/ager 2026-12-09/carat 2026-12-09/item-116 2026-12-09/item-71 2026-12-09/loopmax 2026-12-09/lore 2026-12-09/lt-flt-kv 2026-12-09/pairs 2026-12-09/push 2026-12-09/recentering 2026-12-09/relpo 2026-12-09/rv-wsp 2026-12-09/valuebranch 2026-12-09/visor 2026-12-10/double-take-grpo 2026-12-10/edit 2026-12-10/knack 2026-12-10/proofkv-kv 2026-12-10/readmi 2026-12-10/sophon-realtime-v2 2026-12-10/stopped-sum 2026-12-10/vec-tta 2026-12-10/vectaix-c1 2026-12-11/cored 2026-12-11/mimimo 2026-12-12/explain-first-abstain-less 2026-12-12/fm-pochi-32b 2026-12-12/heco 2026-12-12/item-46 2026-12-12/loopbit 2026-12-12/opsd 2026-12-12/processlid 2026-12-12/rti 2026-12-13/openai 2026-12-13/wise-grpo 2026-12-15/apex 2026-12-15/beyond-loop-escape 2026-12-15/bop 2026-12-15/bubbletune 2026-12-15/entropy-ledger 2026-12-15/flex 2026-12-15/in-place-ttt 2026-12-15/item-128 2026-12-15/item-129 2026-12-15/item-81 2026-12-15/livespace 2026-12-15/mo3 2026-12-15/notes-to-self 2026-12-15/prm 2026-12-15/riverbio 2026-12-15/sens 2026-12-15/steernavy 2026-12-15/tasr 2026-12-15/tfm-as-policy 2026-12-15/variable-loop-transformer 2026-12-16/ajug 2026-12-16/circuit 2026-12-16/item-50 2026-12-16/kerf 2026-12-16/mad 2026-12-16/mincpsd 2026-12-16/mras-wm 2026-12-16/sumeru-4b 2026-12-16/videogym -->
 <!-- research-experience:end -->
 
 ## 相关工作

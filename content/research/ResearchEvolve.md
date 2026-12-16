@@ -42,7 +42,8 @@ toc = true
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **形式化不替代审验**：重大主张应公开源码、依赖与可独立编译的机器证据；形式化只保证已编码链条，仍需专家核对命题语义、假设、可信基及原稿一致性。
+1. **形式化不替代审验**：重大主张应公开源码、依赖、可独立编译的机器证据及版本撤稿记录；形式化只保证已编码链条，仍需专家核对命题语义、假设、可信基及原稿一致性。
+   - [OpenAI Math：数学证明与撤稿同库公示](../../updates/2026-12-16/#openai-math) · 2026-12-16
    - [算术张量几何：张量化证明扩展黎曼猜想](../../updates/2026-12-15/#item-15) · 2026-12-15
    - [OpenAI数学手稿：算术张量几何证猜想](../../updates/2026-12-13/#openai) · 2026-12-13
    - [光滑四维庞加莱猜想：AI辅助形式化反证](../../updates/2026-12-08/#item-22) · 2026-12-08
@@ -85,7 +86,8 @@ toc = true
    - [CAR：文献溯源式创意迭代](../../updates/2026-11-20/#car) · 2026-11-20
    - [CLAIMNOV：基于原子主张的科研创意新颖性评估](../../updates/2026-11-06/#claimnov) · 2026-11-06
    - [Ai2 发布新颖性评判基准，揭示 LLM 裁判高度不稳定](../../updates/2026-10-29/#ai2-llm) · 2026-10-29
-3. **执行与控制评测**：评测应采用真实任务与工具、隔离复测、零效应对照及隐藏捷径基线；按效应—噪声比设计统计验收与功效，报告重复成功率、误报率与校准。先审计可识别性和控制权，按风险红队。
+3. **执行与控制评测**：评测应拆分模型开发、候选筛选与真实执行，采用真实任务、隔离复测、对照和捷径基线；按效应—噪声比验收，报告成功率、误报率与校准，审计可识别性和控制权并按风险红队。
+   - [PDBench：蛋白质设计双轨评测](../../updates/2026-12-16/#pdbench) · 2026-12-16
    - [PFE：真实物理实验能力评测](../../updates/2026-12-15/#pfe) · 2026-12-15
    - [OpenPhysics-Bench：可验证物理科研评测](../../updates/2026-12-15/#openphysics-bench) · 2026-12-15
    - [FantasticML：专家验证科研评测](../../updates/2026-12-15/#fantasticml) · 2026-12-15
@@ -143,6 +145,7 @@ toc = true
    - [Few Shots 开放 Agent 出题与可验证科学挑战](../../updates/2026-10-31/#few-shots-agent) · 2026-10-31
    - [PAPERBENCHX：跨学科科学复现实验基准](../../updates/2026-10-30/#paperbenchx) · 2026-10-30
 4. **结构化持久记忆**：持久化状态与可溯源知识能提效但不保证更优；记忆应区分假设缺陷与执行干扰，记录证据、失败及边界，并把诊断落实为动作纠正。
+   - [Zevo：反馈驱动的自主模型演化](../../updates/2026-12-16/#zevo) · 2026-12-16
    - [DEC-MEM：反事实去混淆记忆](../../updates/2026-12-10/#dec-mem) · 2026-12-10
    - [Search Pathology Diagnosis：溯源超图诊断搜索病态](../../updates/2026-12-09/#search-pathology-diagnosis) · 2026-12-09
    - [LoopLab：执行反馈驱动代码自适应](../../updates/2026-12-08/#looplab) · 2026-12-08
@@ -202,7 +205,9 @@ toc = true
    - [科学智能体为何能治表却无法识因](../../updates/2026-11-06/#item-65) · 2026-11-06
    - [Principia：测试时假设与原理构建驱动科学发现](../../updates/2026-10-29/#principia) · 2026-10-29
    - [LLM 能否通过自由探索发现隐藏物理定律？](../../updates/2026-10-29/#llm) · 2026-10-29
-7. **提议池决定上限**：达到学习饱和后，先审计剩余改进空间与关键工具；单纯延长搜索难跨越概念瓶颈。再扩展多样候选池，解耦探索与分阶段验证，并用反馈校准排序。
+7. **提议池决定上限**：达到学习饱和后，先审计剩余改进空间与关键工具；单纯延长搜索难跨概念瓶颈。应显式设定方向选择、预算分配和停止规则，再扩展多样候选、分阶段验证并用反馈校准排序。
+   - [PolyCoSci：循环反馈式聚合物发现](../../updates/2026-12-16/#polycosci) · 2026-12-16
+   - [三层闭环管理工程科研智能体](../../updates/2026-12-16/#item-55) · 2026-12-16
    - [AI辅助数学发现剖析：前瞻审计揭示突破边界](../../updates/2026-12-15/#item-127) · 2026-12-15
    - [MARS：三维量化自主研究性能](../../updates/2026-12-11/#mars) · 2026-12-11
    - [HARIBO：实验反馈校准先验可靠性](../../updates/2026-12-09/#haribo) · 2026-12-09
@@ -364,6 +369,7 @@ toc = true
     - [审计 AI 同行评审：基于真实科学论文的评测基准](../../updates/2026-11-14/#item-52) · 2026-11-14
     - [AI 同行评审能力评测：百项植入错误基准](../../updates/2026-11-12/#item-99) · 2026-11-12
 15. **结构化假设搜索**：开放发现应同时搜索候选解释与下一问题，并以机制、层级或知识缺口约束分支；将机制写成带边界和闭合条件的可组合部件，依据拟合、证明、反例及组合失败更新议程。
+    - [人类科学搜索：关注与颠覆错位](../../updates/2026-12-16/#item-61) · 2026-12-16
     - [昆仑博：自组织对抗协同科研](../../updates/2026-12-15/#item-1) · 2026-12-15
     - [RECTHRY：三层假设驱动搜索](../../updates/2026-12-12/#recthry) · 2026-12-12
     - [ASI：自主科学智能分级框架](../../updates/2026-12-10/#asi) · 2026-12-10
@@ -388,7 +394,7 @@ toc = true
     - [AI编码、拟合与迭代科学模型](../../updates/2026-11-08/#item-22) · 2026-11-08
     - [SAGE：LLM 智能体发现复杂网络的分层控制方程](../../updates/2026-11-06/#sage-llm) · 2026-11-06
     - [RecRSI：机制引导的推荐算法自动发现框架](../../updates/2026-11-06/#recrsi) · 2026-11-06
-<!-- experience-seen: 2026-12-08/aisle 2026-12-08/arc 2026-12-08/autoresearch-arena 2026-12-08/autosim 2026-12-08/beyond-brute-force-automl 2026-12-08/biomedeureka 2026-12-08/claude-code 2026-12-08/cogentic 2026-12-08/dot 2026-12-08/feynman-0-flash 2026-12-08/formal-papers 2026-12-08/her-bench 2026-12-08/item-153 2026-12-08/item-22 2026-12-08/lab-games 2026-12-08/llm-mw 2026-12-08/looplab 2026-12-08/nova 2026-12-08/prism 2026-12-08/researchworld 2026-12-08/rsi4s-bench 2026-12-08/twine 2026-12-09/agentic-science-playground 2026-12-09/ai4sci-bench 2026-12-09/gwskills-jev 2026-12-09/haribo 2026-12-09/llm 2026-12-09/opticslab 2026-12-09/qscientist 2026-12-09/quantcrew 2026-12-09/r2l 2026-12-09/rsi-exam-1-0 2026-12-09/search-pathology-diagnosis 2026-12-09/specdeck 2026-12-09/terminal-bench-science 2026-12-10/asi 2026-12-10/astra 2026-12-10/dec-mem 2026-12-10/decodingtrust-lab 2026-12-11/item-25 2026-12-11/mars 2026-12-11/pesto 2026-12-12/auto-evolved-kits 2026-12-12/caad-tcer 2026-12-12/d-test 2026-12-12/flip-graphs 2026-12-12/frontierecon 2026-12-12/item-88 2026-12-12/mini-frontier-lab 2026-12-12/model-7 2026-12-12/recthry 2026-12-12/rsi-exam 2026-12-12/seek-math 2026-12-13/openai 2026-12-15/agentic-tph 2026-12-15/automating-auditing-games-of-sandbagging 2026-12-15/chemverse 2026-12-15/eartharena 2026-12-15/el-agente-creativo 2026-12-15/fantasticml 2026-12-15/item-1 2026-12-15/item-106 2026-12-15/item-127 2026-12-15/item-15 2026-12-15/m-rsi 2026-12-15/openphysics-bench 2026-12-15/owl-auraid-2-0 2026-12-15/pfe 2026-12-15/rna -->
+<!-- experience-seen: 2026-12-09/agentic-science-playground 2026-12-09/ai4sci-bench 2026-12-09/gwskills-jev 2026-12-09/haribo 2026-12-09/llm 2026-12-09/opticslab 2026-12-09/qscientist 2026-12-09/quantcrew 2026-12-09/r2l 2026-12-09/rsi-exam-1-0 2026-12-09/search-pathology-diagnosis 2026-12-09/specdeck 2026-12-09/terminal-bench-science 2026-12-10/asi 2026-12-10/astra 2026-12-10/dec-mem 2026-12-10/decodingtrust-lab 2026-12-11/item-25 2026-12-11/mars 2026-12-11/pesto 2026-12-12/auto-evolved-kits 2026-12-12/caad-tcer 2026-12-12/d-test 2026-12-12/flip-graphs 2026-12-12/frontierecon 2026-12-12/item-88 2026-12-12/mini-frontier-lab 2026-12-12/model-7 2026-12-12/recthry 2026-12-12/rsi-exam 2026-12-12/seek-math 2026-12-13/openai 2026-12-15/agentic-tph 2026-12-15/automating-auditing-games-of-sandbagging 2026-12-15/chemverse 2026-12-15/eartharena 2026-12-15/el-agente-creativo 2026-12-15/fantasticml 2026-12-15/item-1 2026-12-15/item-106 2026-12-15/item-127 2026-12-15/item-15 2026-12-15/m-rsi 2026-12-15/openphysics-bench 2026-12-15/owl-auraid-2-0 2026-12-15/pfe 2026-12-15/rna 2026-12-16/item-55 2026-12-16/item-61 2026-12-16/openai-math 2026-12-16/pdbench 2026-12-16/polycosci 2026-12-16/zevo -->
 <!-- research-experience:end -->
 
 ## 相关工作

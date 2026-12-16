@@ -43,7 +43,9 @@ toc = true
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **约束空间直接评分**：输出可约束时，优先把合法动作、原文跨度等候选空间外置并单次前向评分；仍须评估候选召回，并为缺失或无证据设置出口。
+1. **约束空间直接评分**：输出可约束时，优先外置最小完备的合法动作、选项或跨度接口并单次前向评分；仍须评估候选召回，为缺失或无证据设置出口。
+   - [Lento 1.0：最小完备接口驱动迁移](../../updates/2026-12-16/#lento-1-0) · 2026-12-16
+   - [Gemini Decision 2：多模态概率决策](../../updates/2026-12-16/#gemini-decision-2) · 2026-12-16
    - [Tool-Prune：校准式工具剪枝](../../updates/2026-12-12/#tool-prune) · 2026-12-12
    - [Decision Sink：证据无关选项抑制误判](../../updates/2026-12-12/#decision-sink) · 2026-12-12
    - [DecisionScore：决策概率评摘要](../../updates/2026-12-11/#decisionscore) · 2026-12-11
@@ -94,7 +96,8 @@ toc = true
    - [Flide：以精确状态分叉加速决策推理](../../updates/2026-11-12/#flide) · 2026-11-12
    - [Q64：共享上下文候选评分与联合适配读出网络](../../updates/2026-11-06/#q64) · 2026-11-06
    - [Glance：生成器即重排器](../../updates/2026-10-30/#glance) · 2026-10-30
-3. **轻量读出与蒸馏**：冻结或复用骨干时可训练轻量读出、接口或蒸馏软分布；须按生成者与对话格式验证证据可读性，跨模态接入还应保留空间对应。
+3. **轻量读出与蒸馏**：冻结或复用骨干时可训练轻量读出、接口或蒸馏软分布；数值读出须约束推理一致性。跨格式、生成者及模态接入均应验证证据可读性与空间对应。
+   - [数值读出：一致性正则化概率预测](../../updates/2026-12-16/#item-50) · 2026-12-16
    - [Martelo-1：葡语选项概率直评](../../updates/2026-12-15/#martelo-1) · 2026-12-15
    - [VLX-Decide：混合读出候选决策](../../updates/2026-12-08/#vlx-decide) · 2026-12-08
    - [Writer Not Reader：正确性信号随写作者](../../updates/2026-12-05/#writer-not-reader) · 2026-12-05
@@ -141,7 +144,9 @@ toc = true
    - [开放视觉语言模型在放射学任务中的零样本 System 1 决策评测](../../updates/2026-11-03/#system-1) · 2026-11-03
    - [Decision 与 System One 模型的风湿病学准确率和校准评测](../../updates/2026-10-30/#decision-system-one) · 2026-10-30
    - [决策模型作为幻觉检测评判器](../../updates/2026-10-29/#item-65) · 2026-10-29
-5. **按需路由与程序搜索**：路由前先审计候选互补性、宿主能力与工作流结构；可将接受、修复与升级统一为轨迹导航动作，按后继净收益在风险、覆盖和预算约束下更新。
+5. **按需路由与程序搜索**：路由前先审计候选互补性、宿主能力与工作流结构；升级应优先看具体答案置信度而非文本难度，并按后继净收益在风险、覆盖和预算约束下更新。
+   - [Nemotron 3.5 Decision：双模式开放决策模型](../../updates/2026-12-16/#nemotron-3-5-decision) · 2026-12-16
+   - [CG-DIS：置信门控动态推理](../../updates/2026-12-16/#cg-dis) · 2026-12-16
    - [SteerNavy：小导航器动态验收修复](../../updates/2026-12-15/#steernavy) · 2026-12-15
    - [MoER：复用MoE内部路由](../../updates/2026-12-15/#moer-moe) · 2026-12-15
    - [Glance：信息价值探测路由](../../updates/2026-12-15/#glance) · 2026-12-15
@@ -295,7 +300,7 @@ toc = true
     - [RELOAD：通过层循环扩展类型化决策模型推理](../../updates/2026-11-08/#reload) · 2026-11-08
 15. **日志反馈校准**：只有已选动作反馈时，应采用适合日志化Bandit的评分规则训练决策头，避免把未观测候选当负例，并同步监控校准与选择性风险。
     - [基于日志化 Bandit 反馈学习校准决策头](../../updates/2026-11-13/#bandit) · 2026-11-13
-<!-- experience-seen: 2026-12-08/finjev 2026-12-08/item-111 2026-12-08/item-75 2026-12-08/jasco 2026-12-08/jev 2026-12-08/jev-2 2026-12-08/jev-brier 2026-12-08/jev-medical 2026-12-08/lotis 2026-12-08/system-one 2026-12-08/tabjev 2026-12-08/vlx-decide 2026-12-09/adm 2026-12-09/decidergraph 2026-12-09/glancedrive 2026-12-09/gwskills-jev 2026-12-09/nullspan 2026-12-10/knack 2026-12-10/safety-gates 2026-12-11/decisionscore 2026-12-11/jevpts 2026-12-12/aixdecision-4b 2026-12-12/decision-models 2026-12-12/decision-sink 2026-12-12/qbs 2026-12-12/tool-prune 2026-12-12/typed-decision-models 2026-12-13/jev 2026-12-15/as1bench 2026-12-15/efficientjev 2026-12-15/glance 2026-12-15/habitcontroller 2026-12-15/martelo-1 2026-12-15/moer-moe 2026-12-15/rev 2026-12-15/shield-jev-1-0 2026-12-15/steernavy 2026-12-15/system-one 2026-12-15/tfm-as-policy -->
+<!-- experience-seen: 2026-12-09/adm 2026-12-09/decidergraph 2026-12-09/glancedrive 2026-12-09/gwskills-jev 2026-12-09/nullspan 2026-12-10/knack 2026-12-10/safety-gates 2026-12-11/decisionscore 2026-12-11/jevpts 2026-12-12/aixdecision-4b 2026-12-12/decision-models 2026-12-12/decision-sink 2026-12-12/qbs 2026-12-12/tool-prune 2026-12-12/typed-decision-models 2026-12-13/jev 2026-12-15/as1bench 2026-12-15/efficientjev 2026-12-15/glance 2026-12-15/habitcontroller 2026-12-15/martelo-1 2026-12-15/moer-moe 2026-12-15/rev 2026-12-15/shield-jev-1-0 2026-12-15/steernavy 2026-12-15/system-one 2026-12-15/tfm-as-policy 2026-12-16/cg-dis 2026-12-16/gemini-decision-2 2026-12-16/item-50 2026-12-16/lento-1-0 2026-12-16/nemotron-3-5-decision -->
 <!-- research-experience:end -->
 
 ## 相关工作

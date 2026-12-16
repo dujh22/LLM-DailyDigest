@@ -117,6 +117,7 @@ toc = true
    - [Soei：面向多智能体软件工程的证据与意图结构化可观测性](../../updates/2026-10-30/#soei) · 2026-10-30
    - [TraceTrial-Bench：智能体运行框架可靠性与故障归因基准](../../updates/2026-10-29/#tracetrial-bench) · 2026-10-29
 3. **环境与基准认证**：环境与基准须逐任务认证并隔离跨运行状态，校验评分器、动作通道、版本资源及取消后的资源回收；计分模式、工具链和提示协议须随分数披露，并跨缓存、设备与服务状态复跑。
+   - [InfraMaint：NPU仓库级维护评测](../../updates/2026-12-16/#inframaint-npu) · 2026-12-16
    - [SWE-KERNEL-BENCH：生产级动态内核评测](../../updates/2026-12-15/#swe-kernel-bench) · 2026-12-15
    - [CyberPlayground：可控仓库漏洞评测](../../updates/2026-12-15/#cyberplayground) · 2026-12-15
    - [Claude Code /eval-builder：历史Bug驱动审查评测](../../updates/2026-12-15/#claude-code-eval-builder-bug) · 2026-12-15
@@ -154,7 +155,9 @@ toc = true
    - [静默评测工具错误导致智能体排行榜重排](../../updates/2026-11-06/#item-67) · 2026-11-06
    - [VeriCUA：以智能体探索验证计算机操作智能体](../../updates/2026-10-30/#vericua) · 2026-10-30
    - [EnvOS：动态环境下计算机使用智能体的审计与证据评估](../../updates/2026-10-30/#envos) · 2026-10-30
-4. **过程结果双验**：可执行生成或工具任务不能只验最终输出；须用独立验收与语义变异分别验证中间状态、流程、权限和证据义务。代码另验合并就绪度，不可逆操作隔离试运行并以执行证据门控。
+4. **过程结果双验**：工具任务不能只验最终输出；须以独立验收和语义变异验证中间状态、流程、权限与证据义务。代码须在累积状态上验选择性修订、非回归和合并就绪；不可逆写操作隔离试运行并以执行证据门控。
+   - [ToolVisor：接口虚拟化推测执行](../../updates/2026-12-16/#toolvisor) · 2026-12-16
+   - [累积状态下的软件智能体评测](../../updates/2026-12-16/#item-30) · 2026-12-16
    - [SWE-KERNEL-BENCH：生产级动态内核评测](../../updates/2026-12-15/#swe-kernel-bench) · 2026-12-15
    - [Search-Engine Bench：搜索引擎开发评测](../../updates/2026-12-12/#search-engine-bench) · 2026-12-12
    - [编码流程遵循的语义变异审计](../../updates/2026-12-12/#item-78) · 2026-12-12
@@ -235,6 +238,7 @@ toc = true
    - [HarnessEvolve：基于参考轨迹的可靠智能体自我进化](../../updates/2026-11-02/#harnessevolve) · 2026-11-02
    - [Harness 自进化研究进展与趋势盘点](../../updates/2026-10-30/#harness) · 2026-10-30
 6. **全栈模块演化**：先冻结模型，外置并模块化演化提示、工具、记忆、控制流与上下文；瓶颈跨层时再联动技能、训练环境和评测。各模块须独立归因、校准与回滚。
+   - [CAMEL：可演化多智能体框架](../../updates/2026-12-16/#camel) · 2026-12-16
    - [Thinker-RSI：双环递归自我改进](../../updates/2026-12-15/#thinker-rsi) · 2026-12-15
    - [Sakana Code 与 Fugu Max v2：模型框架协同编排](../../updates/2026-12-15/#sakana-code-fugu-max-v2) · 2026-12-15
    - [ICH：闭环反馈优化上下文脚手架](../../updates/2026-12-15/#ich) · 2026-12-15
@@ -392,7 +396,8 @@ toc = true
     - [WorldFoundry：面向世界智能的统一基础设施](../../updates/2026-11-12/#worldfoundry) · 2026-11-12
     - [uni-robot-agent：面向开源机器人智能体的统一 Harness](../../updates/2026-11-04/#uni-robot-agent-harness) · 2026-11-04
     - [CMU开源Hermit：统一Harness层RSI与持续学习框架](../../updates/2026-10-30/#cmu-hermit-harness-rsi) · 2026-10-30
-12. **工具执行协议**：Harness应将指令来源、数据可见性与权限作为可验证上下文，由本地执行层强制授权及数据边界；须分测越权拒绝与合法完成，避免以过度拒绝冒充安全。
+12. **工具执行协议**：Harness应将指令来源、数据可见性、权限及跨工具累计委托编码为可验证状态，由执行层强制授权与数据边界；分测越权拒绝和合法完成，避免过度拒绝冒充安全。
+    - [跨工具委托状态追踪](../../updates/2026-12-16/#item-54) · 2026-12-16
     - [OpenShell：可定制权限的智能体安全运行时](../../updates/2026-12-02/#openshell) · 2026-12-02
     - [Data-Isolated Agent Harness：冻结流水线本地执行](../../updates/2026-12-02/#data-isolated-agent-harness) · 2026-12-02
     - [SudoBench：上下文授权评测](../../updates/2026-11-30/#sudobench) · 2026-11-30
@@ -413,6 +418,7 @@ toc = true
     - [OpenRouter 实测 MCP、CLI 与 Skills 的上下文 Token 成本](../../updates/2026-11-12/#openrouter-mcp-cli-skills-token) · 2026-11-12
     - [RECEIPT：测量并修复智能体工具调用的返回假设](../../updates/2026-11-03/#receipt) · 2026-11-03
 13. **长程运行时架构**：长程运行时应分离协调、路由、执行与验收，持久化状态并可恢复；外部验证须设停滞检测、通道轮换和退出条件。多智能体先复用拓扑，扩员前验可解耦，压缩须单测关键约束。
+    - [CAMEL：可演化多智能体框架](../../updates/2026-12-16/#camel) · 2026-12-16
     - [Endless-Harness：并行记忆与技能路由](../../updates/2026-12-15/#endless-harness) · 2026-12-15
     - [D-MTD：委托通道轮换防活锁](../../updates/2026-12-09/#d-mtd) · 2026-12-09
     - [ARC智能体：多组件协同解题](../../updates/2026-12-09/#arc) · 2026-12-09
@@ -463,7 +469,7 @@ toc = true
     - [智能体恢复审计：公开报告证据评估](../../updates/2026-11-24/#item-60) · 2026-11-24
     - [AgentFaultBench：状态验证式故障恢复评测](../../updates/2026-11-17/#agentfaultbench) · 2026-11-17
     - [ReTrace：以目标导向动作重放评测计算机操作智能体恢复能力](../../updates/2026-11-04/#retrace) · 2026-11-04
-<!-- experience-seen: 2026-12-08/anydev-auto 2026-12-08/autoresearch-arena 2026-12-08/coevo-rsi 2026-12-08/curve 2026-12-08/deepseek-super-agent 2026-12-08/harness-shift 2026-12-08/her-bench 2026-12-08/hsa 2026-12-08/item-57 2026-12-08/item-77 2026-12-08/looplab 2026-12-08/morphflow 2026-12-08/nacra 2026-12-08/researchworld 2026-12-08/semantic-floors 2026-12-08/short-branching 2026-12-08/social-harness 2026-12-08/tradecraft 2026-12-08/videopkg 2026-12-08/when-do-agents-go-wrong 2026-12-09/arc 2026-12-09/d-mtd 2026-12-09/evalspec 2026-12-09/harness-adapters-agent 2026-12-09/harness-audit 2026-12-09/harnessnet 2026-12-09/harnesstax 2026-12-09/item-108 2026-12-09/item-32 2026-12-09/kinex 2026-12-09/office-98 2026-12-09/puq-code 2026-12-09/retry-repeat-or-quit 2026-12-10/a2si 2026-12-10/minimax-code 2026-12-10/rhi 2026-12-11/activation-contexts 2026-12-11/evohint 2026-12-11/harnessworld 2026-12-11/searchevo 2026-12-11/spec2repo 2026-12-12/assay 2026-12-12/harnessweaver 2026-12-12/item-78 2026-12-12/penguinharness-harness 2026-12-12/rsigames-play 2026-12-12/search-engine-bench 2026-12-13/agentopt 2026-12-15/airun-mcp 2026-12-15/claude-code-eval-builder-bug 2026-12-15/cogrow 2026-12-15/colorgui 2026-12-15/cyberplayground 2026-12-15/endless-harness 2026-12-15/harnesskg 2026-12-15/ich 2026-12-15/item-105 2026-12-15/m-rsi 2026-12-15/onus 2026-12-15/ps-harness 2026-12-15/rsi 2026-12-15/rsi-icd 2026-12-15/rsi-verifier 2026-12-15/sakana-code-fugu-max-v2 2026-12-15/swe-kernel-bench 2026-12-15/thinker-rsi -->
+<!-- experience-seen: 2026-12-09/arc 2026-12-09/d-mtd 2026-12-09/evalspec 2026-12-09/harness-adapters-agent 2026-12-09/harness-audit 2026-12-09/harnessnet 2026-12-09/harnesstax 2026-12-09/item-108 2026-12-09/item-32 2026-12-09/kinex 2026-12-09/office-98 2026-12-09/puq-code 2026-12-09/retry-repeat-or-quit 2026-12-10/a2si 2026-12-10/minimax-code 2026-12-10/rhi 2026-12-11/activation-contexts 2026-12-11/evohint 2026-12-11/harnessworld 2026-12-11/searchevo 2026-12-11/spec2repo 2026-12-12/assay 2026-12-12/harnessweaver 2026-12-12/item-78 2026-12-12/penguinharness-harness 2026-12-12/rsigames-play 2026-12-12/search-engine-bench 2026-12-13/agentopt 2026-12-15/airun-mcp 2026-12-15/claude-code-eval-builder-bug 2026-12-15/cogrow 2026-12-15/colorgui 2026-12-15/cyberplayground 2026-12-15/endless-harness 2026-12-15/harnesskg 2026-12-15/ich 2026-12-15/item-105 2026-12-15/m-rsi 2026-12-15/onus 2026-12-15/ps-harness 2026-12-15/rsi 2026-12-15/rsi-icd 2026-12-15/rsi-verifier 2026-12-15/sakana-code-fugu-max-v2 2026-12-15/swe-kernel-bench 2026-12-15/thinker-rsi 2026-12-16/camel 2026-12-16/inframaint-npu 2026-12-16/item-30 2026-12-16/item-54 2026-12-16/toolvisor -->
 <!-- research-experience:end -->
 
 ## 相关工作

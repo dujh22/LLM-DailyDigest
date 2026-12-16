@@ -67,7 +67,9 @@ NewHarness（new harness product watch）是本站的横向跟踪方向。与 [H
    - [Codex 持久模式：无间断长程执行](../../updates/2026-12-12/#codex) · 2026-12-12
 10. **模型框架协同设计**：编程 Harness 不应只做模型外壳；协同设计编排模型与执行框架，可更稳地平衡成功率、容错性与成本。
     - [Sakana Code 与 Fugu Max v2：模型框架协同编排](../../updates/2026-12-15/#sakana-code-fugu-max-v2) · 2026-12-15
-<!-- experience-seen: 2026-12-08/videopkg 2026-12-09/claude-skills-token 2026-12-09/decidergraph 2026-12-09/minimax-code 2026-12-10/claude-code 2026-12-10/gemini-agent-for-business 2026-12-10/minimax-code 2026-12-10/swarm 2026-12-12/aha-3d 2026-12-12/code-as-pixels 2026-12-12/codex 2026-12-12/mobilerua 2026-12-12/penguinharness-harness 2026-12-15/sakana-code-fugu-max-v2 2026-12-15/trae-agent-team 2026-12-15/yimao -->
+11. **连续视觉反馈**：电脑操作型 Harness 宜用实时视频流替代离散截屏，降低观察延迟并缩短交互任务耗时。
+    - [Skydive：实时视频流电脑操作](../../updates/2026-12-16/#skydive) · 2026-12-16
+<!-- experience-seen: 2026-12-09/claude-skills-token 2026-12-09/decidergraph 2026-12-09/minimax-code 2026-12-10/claude-code 2026-12-10/gemini-agent-for-business 2026-12-10/minimax-code 2026-12-10/swarm 2026-12-12/aha-3d 2026-12-12/code-as-pixels 2026-12-12/codex 2026-12-12/mobilerua 2026-12-12/penguinharness-harness 2026-12-15/sakana-code-fugu-max-v2 2026-12-15/trae-agent-team 2026-12-15/yimao 2026-12-16/polycosci 2026-12-16/racer 2026-12-16/skydive -->
 <!-- research-experience:end -->
 
 ## 相关工作

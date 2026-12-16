@@ -50,6 +50,7 @@ NewAgent（new agent product watch）是本站的横向跟踪方向，与 [NewMo
 2. **独立终端闭环**：可穿戴个人 Agent 要成为独立终端，应打通持续联网、身份验证与交易权限；仅把对话界面缩小到挂件难以替代手机。
    - [Muse Charm：独立联网的可穿戴智能体](../../updates/2026-12-02/#muse-charm) · 2026-12-02
 3. **前后台任务解耦**：长任务 Agent 应拆分实时交互与后台常驻执行，保持任务状态并支持异步分工；按风险与沟通时机选择自主行动、汇报或交还控制权。
+   - [Gemini桌面版：后台计算机使用](../../updates/2026-12-16/#gemini) · 2026-12-16
    - [GPT-6.3 Astra：持久自主执行](../../updates/2026-12-13/#gpt-6-3-astra) · 2026-12-13
    - [Codex 持久模式：无间断长程执行](../../updates/2026-12-12/#codex) · 2026-12-12
    - [Claude Duet：全天候主动办公](../../updates/2026-12-12/#claude-duet) · 2026-12-12
@@ -74,10 +75,13 @@ NewAgent（new agent product watch）是本站的横向跟踪方向，与 [NewMo
 7. **多智能体协作编排**：职能 Agent 组队后，瓶颈会转向上下文交接、角色制衡与人类注意力；产品应统一编排任务状态、交接和审批。
    - [TRAE Agent Team：职能智能体协作](../../updates/2026-12-15/#trae-agent-team) · 2026-12-15
 8. **桌面连续共视**：桌面 Agent 应以连续感知—行动流替代离散截图式操作，并保留低延迟介入和接管；提速后可靠性与运行时安全成为主要约束。
+   - [Skydive：实时视频流电脑操作](../../updates/2026-12-16/#skydive) · 2026-12-16
    - [Skydive：连续流式电脑操作](../../updates/2026-12-15/#skydive) · 2026-12-15
 9. **统一入口调度**：面向用户应统一聊天与工作入口，由系统按任务复杂度自动分配推理强度和工具；避免要求用户预先选择工作模式。
    - [ChatGPT：统一对话自适应推理](../../updates/2026-12-15/#chatgpt) · 2026-12-15
-<!-- experience-seen: 2026-12-08/deepseek-super-agent 2026-12-09/arc 2026-12-09/item-63 2026-12-09/make-no-mistakes 2026-12-09/minimax-code 2026-12-10/gemini-agent-for-business 2026-12-11/claude-duet 2026-12-11/minis 2026-12-12/caad-tcer 2026-12-12/claude-duet 2026-12-12/codex 2026-12-12/psival 2026-12-13/gpt-6-3-astra 2026-12-15/chatgpt 2026-12-15/gemini-agent 2026-12-15/qimeng-kernelagent 2026-12-15/sakana-code-fugu-max-v2 2026-12-15/skydive 2026-12-15/trae-agent-team -->
+10. **可审计意图原型**：主动 Agent 判断何时介入时，可用可命名、可分解的稀疏意图原型压缩活动历史；具体协助内容仍需实例记忆补足。
+    - [SIMPL：稀疏意图原型干预](../../updates/2026-12-16/#simpl) · 2026-12-16
+<!-- experience-seen: 2026-12-09/arc 2026-12-09/item-63 2026-12-09/make-no-mistakes 2026-12-09/minimax-code 2026-12-10/gemini-agent-for-business 2026-12-11/claude-duet 2026-12-11/minis 2026-12-12/caad-tcer 2026-12-12/claude-duet 2026-12-12/codex 2026-12-12/psival 2026-12-13/gpt-6-3-astra 2026-12-15/chatgpt 2026-12-15/gemini-agent 2026-12-15/qimeng-kernelagent 2026-12-15/sakana-code-fugu-max-v2 2026-12-15/skydive 2026-12-15/trae-agent-team 2026-12-16/gemini 2026-12-16/simpl 2026-12-16/skydive -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -65,6 +65,8 @@ toc = true
    - [PICO：全失败采样下的策略兼容联合解码](../../updates/2026-10-29/#pico) · 2026-10-29
    - [Guided-RLVR：以引导式探索提升可验证奖励强化学习](../../updates/2026-10-29/#guided-rlvr) · 2026-10-29
 2. **约束异常熵漂移**：RLVR既会因只追求pass@1而过锐化、压低覆盖，也会因异常熵增长崩溃；控熵须分账固定状态内更新与策略访问状态变化，并按需正则或重置。
+   - [Sumeru-4B：熵保留式多教师蒸馏](../../updates/2026-12-16/#sumeru-4b) · 2026-12-16
+   - [PROF-GRPO：过程一致性过滤诊断](../../updates/2026-12-16/#prof-grpo) · 2026-12-16
    - [Entropy Ledger：状态内与选择熵分账](../../updates/2026-12-15/#entropy-ledger) · 2026-12-15
    - [RLVR：熵梯度控制稳定训练](../../updates/2026-12-01/#rlvr) · 2026-12-01
    - [Beyond Sharpening：适当评分策略优化](../../updates/2026-12-01/#beyond-sharpening) · 2026-12-01
@@ -78,6 +80,8 @@ toc = true
    - [RLVR 无免费午餐：pass@1 提升必付出 pass@k 代价](../../updates/2026-10-30/#rlvr-pass-1-pass-k) · 2026-10-30
    - [PSN-RLVR：参数空间噪声恢复强化学习模型探索能力](../../updates/2026-10-30/#psn-rlvr) · 2026-10-30
 3. **能力难度分离调度**：混合训练应按目标任务联合调度领域、轨迹长度、原子技能、协调质量与成功率，把预算投向可学边界；小模型配比规律可先做规模外推。
+   - [Sumeru-4B：熵保留式多教师蒸馏](../../updates/2026-12-16/#sumeru-4b) · 2026-12-16
+   - [Post-Training Arithmetic：状态依赖式更新迁移](../../updates/2026-12-16/#post-training-arithmetic) · 2026-12-16
    - [ReaDMi：任务感知推理数据配比](../../updates/2026-12-10/#readmi) · 2026-12-10
    - [CARAT：对比感知逐词元分配](../../updates/2026-12-09/#carat) · 2026-12-09
    - [AlgeScope：协调质量决定RL潜力](../../updates/2026-12-08/#algescope-rl) · 2026-12-08
@@ -130,7 +134,9 @@ toc = true
    - [后训练如何影响语言模型的显式算法推理](../../updates/2026-11-12/#item-80) · 2026-11-12
    - [Chain of Faith：策略内部奖励增强推理依赖](../../updates/2026-11-06/#chain-of-faith) · 2026-11-06
    - [视频 RLVR 中的捷径放大与感知不确定性坍缩](../../updates/2026-10-29/#rlvr-2) · 2026-10-29
-7. **泛化须测策略与溯源**：推理后训练常只重排旧解法或放大先验；须跨提示、新题、结构、时间截止与采样预算评测，并以盲猜基线和中间检查点区分搜索收益与能力扩展。
+7. **泛化须测策略与溯源**：后训练改进须先确认基线确有目标失效模式；再跨提示、新题、结构与采样预算评测，并用盲猜基线、中间检查点、配对显著性和多评判器区分搜索收益、忠实度与能力扩展。
+   - [VideoGym：七级视频推理泛化评测](../../updates/2026-12-16/#videogym) · 2026-12-16
+   - [PROF-GRPO：过程一致性过滤诊断](../../updates/2026-12-16/#prof-grpo) · 2026-12-16
    - [精确运气基线判别能力扩展](../../updates/2026-12-15/#item-128) · 2026-12-15
    - [FantasticML：专家验证科研评测](../../updates/2026-12-15/#fantasticml) · 2026-12-15
    - [FM-Pochi-32B：全流程开放数学推理](../../updates/2026-12-12/#fm-pochi-32b) · 2026-12-12
@@ -179,6 +185,7 @@ toc = true
    - [A-RSI：零数据多模态递归自我改进的自适应任务刷新](../../updates/2026-10-31/#a-rsi) · 2026-10-31
    - [LongZero：零外部数据增强长上下文推理](../../updates/2026-10-30/#longzero) · 2026-10-30
 10. **测试时扩展保多样**：训练采样是否改写目标须联合保留概率与条件梯度判断，不能只看难度频次；搜索按反事实答案影响分配算力，并保留探索分工与回溯候选。
+    - [Circuit：反事实影响路由推理](../../updates/2026-12-16/#circuit) · 2026-12-16
     - [FLEx：失败差分式对比解码](../../updates/2026-12-15/#flex) · 2026-12-15
     - [Stopped-Sum：自适应采样目标控制](../../updates/2026-12-10/#stopped-sum) · 2026-12-10
     - [ValueBranch：反事实价值引导分支搜索](../../updates/2026-12-09/#valuebranch) · 2026-12-09
@@ -201,7 +208,8 @@ toc = true
     - [TTT-Consolidate：以测试时训练整合多智能体推理](../../updates/2026-11-06/#ttt-consolidate) · 2026-11-06
     - [Test-Time Self-Play：无需验证器的测试时扩展](../../updates/2026-11-06/#test-time-self-play) · 2026-11-06
     - [验证器引导的自一致性：不完美生成器与验证器下的测试时推理](../../updates/2026-11-06/#item-32) · 2026-11-06
-11. **推理预算动态停止**：固定长度删失会把成本约束内化为能力边界；应学习“思考价值”动态停止，并用同轨迹配对分离截断、续写干预与运行噪声，再判断预算收益和过度思考。
+11. **推理预算动态停止**：固定长度删失会把成本约束内化为能力边界；应按净纠错价值动态停止或启用辩论，多智能体共识不作正确性证据，并用同轨迹配对分离截断、续写与运行噪声。
+    - [MAD：验证感知的选择性辩论](../../updates/2026-12-16/#mad) · 2026-12-16
     - [Beyond Loop Escape：循环视野截断编辑](../../updates/2026-12-15/#beyond-loop-escape) · 2026-12-15
     - [OPSD：自动化诱发思维坍缩](../../updates/2026-12-12/#opsd) · 2026-12-12
     - [Commit Then Explore：推理早承诺晚探索](../../updates/2026-12-08/#commit-then-explore) · 2026-12-08
@@ -228,6 +236,7 @@ toc = true
     - [LARC：统一多模态模型的连续空间潜在推理](../../updates/2026-11-03/#larc) · 2026-11-03
     - [LatentWeave：面向多模态推理的测试时潜变量优化](../../updates/2026-10-30/#latentweave) · 2026-10-30
 13. **信用分配分层细化**：长链信用与修复时机应按依赖结构、语义段和风险位置细化，并对齐可验证中间状态，防止结果奖励掩盖延迟补救。内部几何可作逐步信号，但须对照无偏反馈。
+    - [MinCPSD：最小对比式在策略自蒸馏](../../updates/2026-12-16/#mincpsd) · 2026-12-16
     - [推理修正时机三因素分解](../../updates/2026-12-15/#item-81) · 2026-12-15
     - [ProcessLID：内在维度逐步奖励](../../updates/2026-12-12/#processlid) · 2026-12-12
     - [VISOR：分段强化与自反思蒸馏](../../updates/2026-12-09/#visor) · 2026-12-09
@@ -271,7 +280,7 @@ toc = true
     - [AGN：自适应组数抑制遗忘](../../updates/2026-12-08/#agn) · 2026-12-08
     - [U-Statistics-Powered LLM Reasoning：悲观估计自适应组规模](../../updates/2026-11-26/#u-statistics-powered-llm-reasoning) · 2026-11-26
     - [群体依赖奖励下，GRPO会演变为零和锦标赛](../../updates/2026-11-06/#grpo) · 2026-11-06
-<!-- experience-seen: 2026-12-08/4b-lean-prover-ei-grpo 2026-12-08/agn 2026-12-08/algescope-rl 2026-12-08/arg 2026-12-08/blind-rl 2026-12-08/commit-then-explore 2026-12-08/ft-grpo 2026-12-08/grsp 2026-12-08/hedge 2026-12-08/item-165 2026-12-08/item-73 2026-12-08/latent-depth-recursion 2026-12-08/minrsi 2026-12-08/ophd 2026-12-08/splice 2026-12-08/tandem-training 2026-12-08/twin 2026-12-08/verst 2026-12-09/carat 2026-12-09/lore 2026-12-09/pixelproof 2026-12-09/push 2026-12-09/recentering 2026-12-09/relpo 2026-12-09/solly 2026-12-09/valuebranch 2026-12-09/visor 2026-12-10/readmi 2026-12-10/stopped-sum 2026-12-11/trace 2026-12-12/explain-first-abstain-less 2026-12-12/fm-pochi-32b 2026-12-12/loopbit 2026-12-12/opsd 2026-12-12/processlid 2026-12-12/rti 2026-12-13/coroll 2026-12-13/wise-grpo 2026-12-15/apex 2026-12-15/awe 2026-12-15/beyond-loop-escape 2026-12-15/entropy-ledger 2026-12-15/fantasticml 2026-12-15/flex 2026-12-15/grpo 2026-12-15/item-128 2026-12-15/item-81 2026-12-15/mo3 2026-12-15/prm 2026-12-15/tasr -->
+<!-- experience-seen: 2026-12-09/carat 2026-12-09/lore 2026-12-09/pixelproof 2026-12-09/push 2026-12-09/recentering 2026-12-09/relpo 2026-12-09/solly 2026-12-09/valuebranch 2026-12-09/visor 2026-12-10/readmi 2026-12-10/stopped-sum 2026-12-11/trace 2026-12-12/explain-first-abstain-less 2026-12-12/fm-pochi-32b 2026-12-12/loopbit 2026-12-12/opsd 2026-12-12/processlid 2026-12-12/rti 2026-12-13/coroll 2026-12-13/wise-grpo 2026-12-15/apex 2026-12-15/awe 2026-12-15/beyond-loop-escape 2026-12-15/entropy-ledger 2026-12-15/fantasticml 2026-12-15/flex 2026-12-15/grpo 2026-12-15/item-128 2026-12-15/item-81 2026-12-15/mo3 2026-12-15/prm 2026-12-15/tasr 2026-12-16/circuit 2026-12-16/mad 2026-12-16/mincpsd 2026-12-16/post-training-arithmetic 2026-12-16/prof-grpo 2026-12-16/sumeru-4b 2026-12-16/videogym -->
 <!-- research-experience:end -->
 
 ## 相关工作

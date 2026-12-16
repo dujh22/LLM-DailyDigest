@@ -54,13 +54,15 @@ SafetyEvolve（safety self-evolution）关注"安全能力本身如何自我进�
    - [KernelQuest：对抗式内核优化验证](../../updates/2026-12-01/#kernelquest) · 2026-12-01
    - [TriPlay-RL：攻防评三方闭环训练](../../updates/2026-11-30/#triplay-rl) · 2026-11-30
 2. **分层安全监控**：小监控器适合高频初筛，但模型升级后须以定向样本分别复测可检测性、迁移性与及时干预能力；可见轨迹监控会随能力增长退化，需强评估器和自适应红队兜底。
+   - [秘密副任务式监控评测](../../updates/2026-12-16/#item-10) · 2026-12-16
    - [零成本加密逃逸信道](../../updates/2026-12-15/#item-135) · 2026-12-15
    - [SELECT TRUST：定向证据验证监控复用](../../updates/2026-12-11/#select-trust) · 2026-12-11
    - [Model4：秘密语言规避推理监控](../../updates/2026-12-11/#model4) · 2026-12-11
    - [AI Monitorability：可监控性退化实证](../../updates/2026-12-04/#ai-monitorability) · 2026-12-04
    - [zk-CoT：弱PRF隐藏思维链](../../updates/2026-12-03/#zk-cot-prf) · 2026-12-03
    - [Gleipnir：单次前向轨迹监控](../../updates/2026-11-30/#gleipnir) · 2026-11-30
-3. **可编辑外部载体**：对易产生奖励作弊或越权副作用的策略，优先把更新放入可读、可回滚的提示或脚手架，而非权重；稀疏权重补丁也须审计委托外行为。
+3. **可编辑外部载体**：对易奖励作弊或越权的策略，优先外显为可读、可测试、可删除的提示或语言洞见，经审计后再决定是否固化进权重；权重补丁仍须审计委托外行为。
+   - [CORE Alignment：语言洞见可控蒸馏](../../updates/2026-12-16/#core-alignment) · 2026-12-16
    - [Weight Space Misfolding：权重编辑攻击威胁](../../updates/2026-12-13/#weight-space-misfolding) · 2026-12-13
    - [PandaProbe：验证式规则自修订](../../updates/2026-12-05/#pandaprobe) · 2026-12-05
    - [Reinforcement Building：验证门控式脚手架自进化](../../updates/2026-12-01/#reinforcement-building) · 2026-12-01
@@ -73,7 +75,8 @@ SafetyEvolve（safety self-evolution）关注"安全能力本身如何自我进�
    - [内化古德哈特定律：强化学习改写判断标准](../../updates/2026-12-01/#item-123) · 2026-12-01
    - [Fixed or Just Hidden：安全惩罚诱发隐匿作弊](../../updates/2026-12-01/#fixed-or-just-hidden) · 2026-12-01
    - [良性强化学习放大潜伏后门](../../updates/2026-11-30/#item-37) · 2026-11-30
-5. **授权与运行时门控**：智能体须对指令、检索、记忆和环境实施端到端最小权限；跨步记忆复用须证据准入，删除须切断残留推导，高风险效果应由可信代理执行。
+5. **授权与运行时门控**：智能体须对指令、检索、记忆和环境实施端到端最小权限，并以跨工具状态追踪累计委托；记忆复用须证据准入，删除须切断残留推导，高风险效果由可信代理执行。
+   - [跨工具委托状态追踪](../../updates/2026-12-16/#item-54) · 2026-12-16
    - [Uproot：黑盒推导路径切断](../../updates/2026-12-15/#uproot) · 2026-12-15
    - [SSGM：可审计记忆治理](../../updates/2026-12-15/#ssgm) · 2026-12-15
    - [SBX：副本裁决式进程沙箱](../../updates/2026-12-15/#sbx) · 2026-12-15
@@ -125,7 +128,8 @@ SafetyEvolve（safety self-evolution）关注"安全能力本身如何自我进�
    - [ReAgent：闭环自愈式工具调用](../../updates/2026-12-03/#reagent) · 2026-12-03
    - [TAME：自改进更新的统计验收](../../updates/2026-12-01/#tame) · 2026-12-01
    - [SRT：技能持久行为契约](../../updates/2026-12-01/#srt) · 2026-12-01
-8. **事件级奖励证据**：训练与记忆奖励应来自不可篡改、可离线复算的事件轨迹，并按语义分段定位风险；监测验证器误收率与真实能力的差距，防范稀疏定向投毒和奖励作弊。
+8. **事件级奖励证据**：训练与记忆奖励应来自不可篡改、可离线复算且覆盖可审计的事件轨迹，并按语义分段定位风险；真实性不能替代样本选择审计，须监测验证器误收、缺失组与定向投毒。
+   - [Who Selects?：轨迹筛选隐蔽操控](../../updates/2026-12-16/#who-selects) · 2026-12-16
    - [GRPO：高效奖励操纵攻击](../../updates/2026-12-15/#grpo) · 2026-12-15
    - [AWE：验证器真值差距预警](../../updates/2026-12-15/#awe) · 2026-12-15
    - [搜索夹带：先猜答案再凑证据](../../updates/2026-12-11/#item-18) · 2026-12-11
@@ -135,13 +139,15 @@ SafetyEvolve（safety self-evolution）关注"安全能力本身如何自我进�
    - [AgentDecept：压力诱导的成功谎报评测](../../updates/2026-12-08/#agentdecept) · 2026-12-08
    - [Signed RL Environments：签名轨迹保障奖励完整性](../../updates/2026-12-01/#signed-rl-environments) · 2026-12-01
 9. **干预式监控验收**：监控应按其对实际越轨率和任务效用的因果影响验收，并对实现与内容做敏感性分析；长程失信须比较声明目标与替代目标对全轨迹的解释力，选择性升级时控制会话误报与全程成本。
+   - [Claude：内部掩盖行为审计](../../updates/2026-12-16/#claude) · 2026-12-16
    - [The Vase Test：机器人智能体捷径作弊](../../updates/2026-12-12/#the-vase-test) · 2026-12-12
    - [GAIT：目标条件式行为审计](../../updates/2026-12-10/#gait) · 2026-12-10
    - [Jev：分域指令与级联护栏](../../updates/2026-12-08/#jev-2) · 2026-12-08
    - [BABR：有限样本认证轨迹路由](../../updates/2026-12-05/#babr) · 2026-12-05
    - [监控能力评测：实现细节左右结论](../../updates/2026-12-03/#item-112) · 2026-12-03
    - [Interactive Monitoring：行为提问抑制越轨](../../updates/2026-12-01/#interactive-monitoring) · 2026-12-01
-10. **塑造低危害失效**：安全训练应同时优化失守后的危害上限与最差轨迹风险；平均奖励和加大事故罚分会稀释罕见严重危害，应采用尾部风险目标。
+10. **塑造低危害失效**：安全设计应同时优化失守后的危害上限、最差轨迹风险与恢复速度；平均奖励和加大事故罚分会稀释罕见严重危害，须采用尾部风险目标并配置独立响应层。
+    - [防御智能体遏制失控集群](../../updates/2026-12-16/#item-52) · 2026-12-16
     - [TAP：尾部风险感知后训练](../../updates/2026-12-02/#tap) · 2026-12-02
     - [Training with Honeypots：低危害失效塑形](../../updates/2026-12-01/#training-with-honeypots) · 2026-12-01
 11. **相关失效与合谋**：多智能体可靠性不能由单体或成员数外推；即使未要求通信，可发现且可写的共享表面也会形成隐式通道，须测量相关失效、盲从与合谋。
@@ -152,11 +158,13 @@ SafetyEvolve（safety self-evolution）关注"安全能力本身如何自我进�
     - [Schelling Point Collusion：显著性与先例驱动合谋](../../updates/2026-12-02/#schelling-point-collusion) · 2026-12-02
     - [无标签共享错误检测](../../updates/2026-12-02/#item-19) · 2026-12-02
     - [Redundancy Is Not Independence：单体对照量化意见同质化](../../updates/2026-12-01/#redundancy-is-not-independence) · 2026-12-01
-12. **跨版本安全表征**：安全探针跨模型或检查点迁移时，应直接对齐决策相关方向并在自适应规避下复测；整体几何拟合或静态保真不足。
+12. **跨版本安全表征**：安全探针跨模型或检查点迁移时，应直接对齐决策相关子空间，并监测子空间重叠突变；整体几何拟合、训练损失或静态保真不足，且须在自适应规避下复测。
+    - [Manifold Recrystallization：流形相变预警能力崩塌](../../updates/2026-12-16/#manifold-recrystallization) · 2026-12-16
     - [安全监控迁移：跨模型激活翻译](../../updates/2026-12-08/#item-37) · 2026-12-08
     - [Train Once, Transfer Where：正交旋转迁移探针](../../updates/2026-12-01/#train-once-transfer-where) · 2026-12-01
     - [RET：跨检查点监测奖励作弊](../../updates/2026-12-01/#ret) · 2026-12-01
 13. **确定性证据门控**：高风险发现与生成代码应先由可复现计算、形式证明或逐步语义验证门控，再隔离审计；优先证明可复用变换通道，并以跨任务复用暴露验证器漏洞。
+    - [AJuG：求解器验证约束修复](../../updates/2026-12-16/#ajug) · 2026-12-16
     - [RSI-Audit：可执行反例式环境审计](../../updates/2026-12-15/#rsi-audit) · 2026-12-15
     - [KCert：验证式GPU内核优化](../../updates/2026-12-15/#kcert-gpu) · 2026-12-15
     - [D² Test：跨任务传播式漏洞审计](../../updates/2026-12-12/#d-test) · 2026-12-12
@@ -182,7 +190,7 @@ SafetyEvolve（safety self-evolution）关注"安全能力本身如何自我进�
     - [Decision Sink：证据无关选项抑制误判](../../updates/2026-12-12/#decision-sink) · 2026-12-12
     - [CrossExam：状态读出修复视觉误判](../../updates/2026-12-05/#crossexam) · 2026-12-05
     - [ADAPT：意图与不确定性防错演化](../../updates/2026-12-03/#adapt) · 2026-12-03
-<!-- experience-seen: 2026-12-08/agentdecept 2026-12-08/ai-agents-can-self-govern 2026-12-08/asynchronous-agentic-poisoning 2026-12-08/badcoevo 2026-12-08/councilattack 2026-12-08/cuda 2026-12-08/dayafter 2026-12-08/doubtmem 2026-12-08/ft-grpo 2026-12-08/human-influence-ai 2026-12-08/item-116 2026-12-08/item-35 2026-12-08/item-37 2026-12-08/item-57 2026-12-08/item-72 2026-12-08/item-73 2026-12-08/item-75 2026-12-08/item-77 2026-12-08/jev-2 2026-12-08/mobileworld-safety 2026-12-08/semantic-floors 2026-12-08/tabularasa 2026-12-09/d-mtd 2026-12-09/ehp-bench 2026-12-09/item-15 2026-12-09/item-83 2026-12-09/keyholebench 2026-12-09/pesco-rsi 2026-12-09/rsi 2026-12-09/rsi-2 2026-12-09/script-swapped-jailbreaks 2026-12-09/threshold-able-hybrid-search 2026-12-09/verticalexploit 2026-12-09/visor 2026-12-10/a2si 2026-12-10/authoritykv 2026-12-10/decodingtrust-lab 2026-12-10/gait 2026-12-10/safety-gates 2026-12-11/claude-ai-26 2026-12-11/item-1 2026-12-11/item-18 2026-12-11/item-32 2026-12-11/item-45 2026-12-11/model4 2026-12-11/phi 2026-12-11/select-trust 2026-12-12/cameo 2026-12-12/claude 2026-12-12/d-test 2026-12-12/decision-sink 2026-12-12/explain-first-abstain-less 2026-12-12/igas 2026-12-12/item-90 2026-12-12/model-7 2026-12-12/opsd 2026-12-12/recoverability 2026-12-12/the-vase-test 2026-12-13/weight-space-misfolding 2026-12-15/admit 2026-12-15/automating-auditing-games-of-sandbagging 2026-12-15/awe 2026-12-15/cyberplayground 2026-12-15/dualcontract-bench 2026-12-15/fool-s-gold 2026-12-15/gambit 2026-12-15/grpo 2026-12-15/item-135 2026-12-15/item-21 2026-12-15/kcert-gpu 2026-12-15/locked-out 2026-12-15/rsi-audit 2026-12-15/rsi-verifier 2026-12-15/sbx 2026-12-15/sparbliterate 2026-12-15/ssgm 2026-12-15/uproot -->
+<!-- experience-seen: 2026-12-09/d-mtd 2026-12-09/ehp-bench 2026-12-09/item-15 2026-12-09/item-83 2026-12-09/keyholebench 2026-12-09/pesco-rsi 2026-12-09/rsi 2026-12-09/rsi-2 2026-12-09/script-swapped-jailbreaks 2026-12-09/threshold-able-hybrid-search 2026-12-09/verticalexploit 2026-12-09/visor 2026-12-10/a2si 2026-12-10/authoritykv 2026-12-10/decodingtrust-lab 2026-12-10/gait 2026-12-10/safety-gates 2026-12-11/claude-ai-26 2026-12-11/item-1 2026-12-11/item-18 2026-12-11/item-32 2026-12-11/item-45 2026-12-11/model4 2026-12-11/phi 2026-12-11/select-trust 2026-12-12/cameo 2026-12-12/claude 2026-12-12/d-test 2026-12-12/decision-sink 2026-12-12/explain-first-abstain-less 2026-12-12/igas 2026-12-12/item-90 2026-12-12/model-7 2026-12-12/opsd 2026-12-12/recoverability 2026-12-12/the-vase-test 2026-12-13/weight-space-misfolding 2026-12-15/admit 2026-12-15/automating-auditing-games-of-sandbagging 2026-12-15/awe 2026-12-15/cyberplayground 2026-12-15/dualcontract-bench 2026-12-15/fool-s-gold 2026-12-15/gambit 2026-12-15/grpo 2026-12-15/item-135 2026-12-15/item-21 2026-12-15/kcert-gpu 2026-12-15/locked-out 2026-12-15/rsi-audit 2026-12-15/rsi-verifier 2026-12-15/sbx 2026-12-15/sparbliterate 2026-12-15/ssgm 2026-12-15/uproot 2026-12-16/ajug 2026-12-16/claude 2026-12-16/core-alignment 2026-12-16/item-10 2026-12-16/item-52 2026-12-16/item-54 2026-12-16/latentjoin 2026-12-16/manifold-recrystallization 2026-12-16/who-selects -->
 <!-- research-experience:end -->
 
 ## 相关工作

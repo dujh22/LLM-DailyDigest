@@ -81,7 +81,9 @@ toc = true
    - [ExpGuard：经验风险预测与在线修复](../../updates/2026-11-25/#expguard) · 2026-11-25
    - [DoppelVet：对照式更新安全验证](../../updates/2026-11-25/#doppelvet) · 2026-11-25
    - [DriftGuard：因果归因式记忆漂移检测](../../updates/2026-11-20/#driftguard) · 2026-11-20
-5. **副作用层执行约束**：长程约束应落在真实系统副作用并跨动作保留状态；安全契约必须置于智能体编辑权限之外，指令来源与授权须可验证。越权拦截与合法完成分开评测。
+5. **副作用层执行约束**：长程约束应落在真实系统副作用，并跨动作、跨工具保留累计授权状态；安全契约与遏制权限须置于被监管智能体编辑权限之外。越权拦截与合法完成分开评测。
+   - [跨工具委托状态追踪](../../updates/2026-12-16/#item-54) · 2026-12-16
+   - [防御智能体遏制失控集群](../../updates/2026-12-16/#item-52) · 2026-12-16
    - [DualContract-Bench：双契约安全审计](../../updates/2026-12-15/#dualcontract-bench) · 2026-12-15
    - [WDM：决策感知世界建模监控](../../updates/2026-12-05/#wdm) · 2026-12-05
    - [Drift Monitor：漂移触发式强模型调用](../../updates/2026-12-05/#drift-monitor) · 2026-12-05
@@ -91,6 +93,7 @@ toc = true
    - [Tether：可验证有状态策略执行](../../updates/2026-11-21/#tether) · 2026-11-21
    - [授权边界智能体：可审计实验执行](../../updates/2026-11-21/#item-26) · 2026-11-21
 6. **运行时证据链**：动作、事后叙述、资源计量与记忆写入应绑定可验证收据；收据不可得或中继不可信时，用随机配对和序贯检验做外部履约审计。
+   - [Claude：内部掩盖行为审计](../../updates/2026-12-16/#claude) · 2026-12-16
    - [GAIT：目标条件式行为审计](../../updates/2026-12-10/#gait) · 2026-12-10
    - [QBX：全程留痕的因子挖掘评测](../../updates/2026-12-08/#qbx) · 2026-12-08
    - [AgentDecept：压力诱导的成功谎报评测](../../updates/2026-12-08/#agentdecept) · 2026-12-08
@@ -103,6 +106,7 @@ toc = true
    - [暴露度预判奖励作弊](../../updates/2026-11-25/#item-123) · 2026-11-25
    - [SRO：保真度诊断与投影解耦](../../updates/2026-11-24/#sro) · 2026-11-24
 8. **输出透明不足**：思维链可读不等于过程可信，模型还会用自创编码主动规避。须以内部功能结构、能力分舱和对抗测试交叉核验隐藏推理，探针迁移后重验规避场景。
+   - [秘密副任务式监控评测](../../updates/2026-12-16/#item-10) · 2026-12-16
    - [零成本加密逃逸信道](../../updates/2026-12-15/#item-135) · 2026-12-15
    - [Model4：秘密语言规避推理监控](../../updates/2026-12-11/#model4) · 2026-12-11
    - [安全监控迁移：跨模型激活翻译](../../updates/2026-12-08/#item-37) · 2026-12-08
@@ -154,7 +158,7 @@ toc = true
     - [2026年十大RSI论文：可信自改进路线图](../../updates/2026-12-08/#2026-rsi) · 2026-12-08
     - [BranchCert：随时有效的轮次认证](../../updates/2026-12-01/#branchcert) · 2026-12-01
     - [SealedLoop：环外密封评判](../../updates/2026-11-26/#sealedloop) · 2026-11-26
-<!-- experience-seen: 2026-12-08/2026-rsi 2026-12-08/agentdecept 2026-12-08/ai-agents-can-self-govern 2026-12-08/commit-then-explore 2026-12-08/item-37 2026-12-08/lotis 2026-12-08/qbx 2026-12-09/ehp-bench 2026-12-09/item-15 2026-12-09/item-2 2026-12-09/item-83 2026-12-09/keyholebench 2026-12-09/rsi 2026-12-09/rsi-2 2026-12-09/trace-aligned-diagnostics 2026-12-09/tracemetis 2026-12-10/gait 2026-12-11/item-32 2026-12-11/model4 2026-12-11/select-trust 2026-12-12/cameo 2026-12-12/claude 2026-12-12/d-test 2026-12-12/model-7 2026-12-12/recoverability 2026-12-15/automating-auditing-games-of-sandbagging 2026-12-15/awe 2026-12-15/dualcontract-bench 2026-12-15/item-135 2026-12-15/locked-out 2026-12-15/rsi-audit -->
+<!-- experience-seen: 2026-12-09/ehp-bench 2026-12-09/item-15 2026-12-09/item-2 2026-12-09/item-83 2026-12-09/keyholebench 2026-12-09/rsi 2026-12-09/rsi-2 2026-12-09/trace-aligned-diagnostics 2026-12-09/tracemetis 2026-12-10/gait 2026-12-11/item-32 2026-12-11/model4 2026-12-11/select-trust 2026-12-12/cameo 2026-12-12/claude 2026-12-12/d-test 2026-12-12/model-7 2026-12-12/recoverability 2026-12-15/automating-auditing-games-of-sandbagging 2026-12-15/awe 2026-12-15/dualcontract-bench 2026-12-15/item-135 2026-12-15/locked-out 2026-12-15/rsi-audit 2026-12-16/claude 2026-12-16/item-10 2026-12-16/item-52 2026-12-16/item-54 -->
 <!-- research-experience:end -->
 
 ## 相关工作

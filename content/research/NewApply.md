@@ -91,7 +91,8 @@ toc = true
    - [从自主智能体到认知共生体：迈向 AI 增强人类智能](../../updates/2026-11-06/#item-147) · 2026-11-06
    - [Pandora：模拟心理治疗来访者的个性化表达](../../updates/2026-11-05/#pandora) · 2026-11-05
    - [StreamVibe：面向意图演变的主动式视频智能体](../../updates/2026-10-29/#streamvibe) · 2026-10-29
-6. **反馈闭环归因**：反馈进入改进前应先做因果归因、量规化或可执行验证；模型、工具、脚手架与数据应按剩余错误和回归风险协同更新。
+6. **反馈闭环归因**：反馈进入改进前应先做因果归因、量规化或可执行验证；经证据核验和人工审查的经验应版本化复用，再按剩余错误和回归风险协同更新模型、工具、脚手架与数据。
+   - [QwenPaw-Data 2.0：受审经验驱动企业分析](../../updates/2026-12-16/#qwenpaw-data-2-0) · 2026-12-16
    - [ColorGUI：模型脚手架协同演化](../../updates/2026-12-15/#colorgui) · 2026-12-15
    - [AIRun：失效驱动的MCP工具演化](../../updates/2026-12-15/#airun-mcp) · 2026-12-15
    - [ResistanceFeedback：阻抗应对结构化督导](../../updates/2026-12-12/#resistancefeedback) · 2026-12-12
@@ -113,6 +114,7 @@ toc = true
 7. **主动观察**：长视频任务应先规划观察位置并补取关键证据，再生成或行动；均匀处理全部输入常浪费算力并遗漏重点。
    - [Reviso：面向视频字幕生成的优先级引导主动观察](../../updates/2026-11-04/#reviso) · 2026-11-04
 8. **可审计任务闭环**：高风险智能体应以可执行约束、局部证据、动态验证和权限控制限定搜索，并保留溯源；风险评测须分离模型失误、护栏与恢复能力，优先保证操作可撤销。
+   - [Skydive：实时视频流电脑操作](../../updates/2026-12-16/#skydive) · 2026-12-16
    - [Skydive：连续流式电脑操作](../../updates/2026-12-15/#skydive) · 2026-12-15
    - [ClickWise：可操作性感知GUI定位](../../updates/2026-12-11/#clickwise-gui) · 2026-12-11
    - [字节大数据智能体：契约引导的验证执行](../../updates/2026-12-09/#item-63) · 2026-12-09
@@ -180,7 +182,8 @@ toc = true
     - [EmbedGym：虚拟硬件闭环调试](../../updates/2026-11-18/#embedgym) · 2026-11-18
     - [uni-robot-agent：面向开源机器人智能体的统一 Harness](../../updates/2026-11-04/#uni-robot-agent-harness) · 2026-11-04
     - [优必选发布Thinker-Sim具身智能仿真平台](../../updates/2026-11-03/#thinker-sim) · 2026-11-03
-14. **常驻事务托管**：常驻智能体需打通私有上下文与跨应用连接，并以独立身份、最小权限和高风险动作审批限定自治；长程事务由事件按需唤醒，以完成率和接管率评估。
+14. **常驻事务托管**：常驻智能体需打通私有上下文与跨应用连接，使后台任务与前台交互并行并由事件唤醒；以独立身份、最小权限和高风险审批限定自治，并评估完成率与接管率。
+    - [Gemini桌面版：后台计算机使用](../../updates/2026-12-16/#gemini) · 2026-12-16
     - [Gemini Agent：连续对话跨应用执行](../../updates/2026-12-15/#gemini-agent) · 2026-12-15
     - [Claude Duet：全天候主动办公](../../updates/2026-12-12/#claude-duet) · 2026-12-12
     - [Minis：零代码企业数字同事](../../updates/2026-12-11/#minis) · 2026-12-11
@@ -204,7 +207,7 @@ toc = true
     - [Grok Bot：约束验证驱动开发](../../updates/2026-11-23/#grok-bot) · 2026-11-23
     - [编程基准高分不等于实际产出](../../updates/2026-11-19/#item-49) · 2026-11-19
     - [GPT-6.2 Astra：基准满分却实务失灵](../../updates/2026-11-18/#gpt-6-2-astra) · 2026-11-18
-<!-- experience-seen: 2026-12-09/item-63 2026-12-09/make-no-mistakes 2026-12-09/vidu-s3 2026-12-10/claude-code 2026-12-10/gemini-agent-for-business 2026-12-10/sophon-realtime-v2 2026-12-11/claude-duet 2026-12-11/clickwise-gui 2026-12-11/minis 2026-12-12/claude-duet 2026-12-12/resistancefeedback 2026-12-12/typed-decision-models 2026-12-15/airun-mcp 2026-12-15/chatgpt 2026-12-15/colorgui 2026-12-15/gemini-agent 2026-12-15/skydive 2026-12-16/sota -->
+<!-- experience-seen: 2026-12-09/item-63 2026-12-09/make-no-mistakes 2026-12-09/vidu-s3 2026-12-10/claude-code 2026-12-10/gemini-agent-for-business 2026-12-10/sophon-realtime-v2 2026-12-11/claude-duet 2026-12-11/clickwise-gui 2026-12-11/minis 2026-12-12/claude-duet 2026-12-12/resistancefeedback 2026-12-12/typed-decision-models 2026-12-15/airun-mcp 2026-12-15/chatgpt 2026-12-15/colorgui 2026-12-15/gemini-agent 2026-12-15/skydive 2026-12-16/gemini 2026-12-16/qwenpaw-data-2-0 2026-12-16/skydive 2026-12-16/sota -->
 <!-- research-experience:end -->
 
 ## 相关工作
