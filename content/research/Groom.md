@@ -185,6 +185,7 @@ toc = true
     - [CAREFUL-Bench：面向调用效果的多轮函数调用无评判器评测](../../updates/2026-11-06/#careful-bench) · 2026-11-06
     - [TauIndianBankBench：银行工具智能体的流程感知评测](../../updates/2026-10-30/#tauindianbankbench) · 2026-10-30
 13. **质量成本联合优化**：脚手架优化应以完整执行图为单元，联合考虑提示、上下文、工具控制流与运行资源；仅保留能改变可解边界的功能，并比较质量—成本帕累托面。
+    - [Scaling Agents：团队扩展因子量化协作](../../updates/2026-12-16/#scaling-agents) · 2026-12-16
     - [RSI评测：全任务词元效率优化](../../updates/2026-12-15/#rsi) · 2026-12-15
     - [MiniMax Code：上下文拓扑优化](../../updates/2026-12-10/#minimax-code) · 2026-12-10
     - [puq code：决策模型驱动成本优化](../../updates/2026-12-09/#puq-code) · 2026-12-09
@@ -216,7 +217,7 @@ toc = true
     - [Transport-Safe Evaluation：轨迹感知的随时有效审计](../../updates/2026-11-25/#transport-safe-evaluation) · 2026-11-25
     - [Verification Transport：抽象边界验证迁移](../../updates/2026-11-16/#verification-transport) · 2026-11-16
     - [EnvOS：动态环境下计算机使用智能体的审计与证据评估](../../updates/2026-10-30/#envos) · 2026-10-30
-<!-- experience-seen: 2026-12-08/agentdecept 2026-12-08/commit-then-explore 2026-12-08/curve 2026-12-08/hsa 2026-12-08/qbx 2026-12-08/short-branching 2026-12-08/tradecraft 2026-12-08/when-do-agents-go-wrong 2026-12-09/claude-skills-token 2026-12-09/harness-audit 2026-12-09/harnesstax 2026-12-09/item-63 2026-12-09/minimax-code 2026-12-09/puq-code 2026-12-09/retry-repeat-or-quit 2026-12-09/trace-aligned-diagnostics 2026-12-09/tracemetis 2026-12-10/minimax-code 2026-12-11/item-18 2026-12-12/item-78 2026-12-15/item-105 2026-12-15/item-48 2026-12-15/rsi 2026-12-15/swarms-as-hot-molecules -->
+<!-- experience-seen: 2026-12-09/claude-skills-token 2026-12-09/harness-audit 2026-12-09/harnesstax 2026-12-09/item-63 2026-12-09/minimax-code 2026-12-09/puq-code 2026-12-09/retry-repeat-or-quit 2026-12-09/trace-aligned-diagnostics 2026-12-09/tracemetis 2026-12-10/minimax-code 2026-12-11/item-18 2026-12-12/item-78 2026-12-15/item-105 2026-12-15/item-48 2026-12-15/rsi 2026-12-15/swarms-as-hot-molecules 2026-12-16/scaling-agents -->
 <!-- research-experience:end -->
 
 ## 相关工作

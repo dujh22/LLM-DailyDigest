@@ -125,6 +125,7 @@ toc = true
    - [OpenAI多智能体生成纳维－斯托克斯证明，人类启动解读与核查](../../updates/2026-10-29/#openai) · 2026-10-29
    - [ClawsGO Science用Lean验证化学平衡猜想的细致平衡情形](../../updates/2026-10-29/#clawsgo-science-lean) · 2026-10-29
 6. **系统级协作评测**：不要用单体准确率或成员数代替群体能力；应以等资源单体对照和独立重复运行，分解推理、共享、纠错、多样性、墙钟加速、算力效率与环境敏感性，并计量单位有效信息的词元成本。
+   - [Scaling Agents：团队扩展因子量化协作](../../updates/2026-12-16/#scaling-agents) · 2026-12-16
    - [Swarms as Hot Molecules：智能体通信热力学](../../updates/2026-12-15/#swarms-as-hot-molecules) · 2026-12-15
    - [Anthropic智能体团队：可预测规模加速](../../updates/2026-12-15/#anthropic) · 2026-12-15
    - [RCI：共享与推理解耦](../../updates/2026-12-11/#rci) · 2026-12-11
@@ -190,7 +191,7 @@ toc = true
     - [多准则攻防种群竞争共演化](../../updates/2026-11-17/#item-83) · 2026-11-17
 15. **异构能力分层委派**：保留强模型负责规划与验收，将低难度、可验证子任务委派给本地小模型；按难度路由可降成本而不损害质量。
     - [Delegent：小模型子任务委派](../../updates/2026-11-26/#delegent) · 2026-11-26
-<!-- experience-seen: 2026-12-08/ai-agents-can-self-govern 2026-12-08/cogentic 2026-12-08/como 2026-12-08/councilattack 2026-12-08/evosva 2026-12-08/hive 2026-12-08/item-150 2026-12-08/item-35 2026-12-08/item-72 2026-12-08/morphflow 2026-12-08/nova 2026-12-08/teamflowrl 2026-12-08/zoooo-wm 2026-12-09/asgm 2026-12-09/core-mas 2026-12-09/item-106 2026-12-09/lore 2026-12-09/quantcrew 2026-12-10/astra 2026-12-10/swarm 2026-12-11/acemd-engine 2026-12-11/item-1 2026-12-11/item-45 2026-12-11/mars 2026-12-11/rci 2026-12-12/m-claw 2026-12-12/romem 2026-12-15/agentic-tph 2026-12-15/anthropic 2026-12-15/autorl 2026-12-15/item-1 2026-12-15/redrsi-serve 2026-12-15/swarms-as-hot-molecules 2026-12-15/trae-agent-team -->
+<!-- experience-seen: 2026-12-09/asgm 2026-12-09/core-mas 2026-12-09/item-106 2026-12-09/lore 2026-12-09/quantcrew 2026-12-10/astra 2026-12-10/swarm 2026-12-11/acemd-engine 2026-12-11/item-1 2026-12-11/item-45 2026-12-11/mars 2026-12-11/rci 2026-12-12/m-claw 2026-12-12/romem 2026-12-15/agentic-tph 2026-12-15/anthropic 2026-12-15/autorl 2026-12-15/item-1 2026-12-15/redrsi-serve 2026-12-15/swarms-as-hot-molecules 2026-12-15/trae-agent-team 2026-12-16/scaling-agents -->
 <!-- research-experience:end -->
 
 ## 相关工作
