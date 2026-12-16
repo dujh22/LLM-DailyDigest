@@ -77,7 +77,9 @@ RSI 创业（RSI entrepreneurship）是本站的产业侧横向跟踪方向，�
    - [Anthropic招股书警示模型逼近RSI阈值](../../updates/2026-11-03/#anthropic-rsi) · 2026-11-03
    - [Anthropic 以约 8500 亿美元算力承诺押注递归自我改进](../../updates/2026-10-30/#anthropic-8500) · 2026-10-30
    - [超进化智能获数亿元天使轮融资，研发递归自我改进研究基础模型](../../updates/2026-10-29/#item-35) · 2026-10-29
-<!-- experience-seen: 2026-12-05/cognition 2026-12-12/penguinharness-harness -->
+7. **业务语义与交付壁垒**：当代码与功能易复制时，RSI软件公司的壁垒应转向行业语义、工程交付与连接生态，并将跨客户经验回流为可复用能力。
+   - [软件企业价值：工程经验与业务语义沉淀](../../updates/2026-12-16/#item-4) · 2026-12-16
+<!-- experience-seen: 2026-12-12/penguinharness-harness 2026-12-16/item-4 -->
 <!-- research-experience:end -->
 
 ## 相关工作
