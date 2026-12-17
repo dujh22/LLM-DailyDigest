@@ -83,7 +83,8 @@ toc = true
    - [智能体脚手架显著影响固定 LLM 的银行合规表现](../../updates/2026-11-05/#llm-2) · 2026-11-05
    - [EnvOS：动态环境下计算机使用智能体的审计与证据评估](../../updates/2026-10-30/#envos) · 2026-10-30
    - [智能体接口的决策几何：策略如何内化 Harness 偏好](../../updates/2026-10-29/#harness) · 2026-10-29
-2. **分层故障归因**：分层评分结果、Harness机制、轨迹及运行时遥测，将可观察事实与原因推断分开审计；用反事实回放、只读替代或反馈锚定，区分源头失误、传播效应、执行失真及资源瓶颈。
+2. **分层故障归因**：分层评分结果、Harness机制、轨迹、运行时遥测及隐藏状态探针，将事实与原因推断分开审计；用反事实回放或反馈锚定，区分源头失误、传播效应、执行失真及资源瓶颈。
+   - [PinPatch：免自诊断的程序修补](../../updates/2026-12-17/#pinpatch) · 2026-12-17
    - [RSI-ICD：临床编码工作流自改进](../../updates/2026-12-15/#rsi-icd) · 2026-12-15
    - [工具调用：反事实回放揭示输出盲从](../../updates/2026-12-15/#item-105) · 2026-12-15
    - [CyberPlayground：可控仓库漏洞评测](../../updates/2026-12-15/#cyberplayground) · 2026-12-15
@@ -117,6 +118,7 @@ toc = true
    - [Soei：面向多智能体软件工程的证据与意图结构化可观测性](../../updates/2026-10-30/#soei) · 2026-10-30
    - [TraceTrial-Bench：智能体运行框架可靠性与故障归因基准](../../updates/2026-10-29/#tracetrial-bench) · 2026-10-29
 3. **环境与基准认证**：环境与基准须逐任务认证并隔离跨运行状态，校验评分器、动作通道、版本资源及取消后的资源回收；计分模式、工具链和提示协议须随分数披露，并跨缓存、设备与服务状态复跑。
+   - [Which vLLM：多LoRA基线审计](../../updates/2026-12-17/#which-vllm-lora) · 2026-12-17
    - [Roller：跨Harness轨迹采评一体化](../../updates/2026-12-17/#roller-harness) · 2026-12-17
    - [InfraMaint：NPU仓库级维护评测](../../updates/2026-12-16/#inframaint-npu) · 2026-12-16
    - [SWE-KERNEL-BENCH：生产级动态内核评测](../../updates/2026-12-15/#swe-kernel-bench) · 2026-12-15
@@ -187,7 +189,8 @@ toc = true
    - [Co-Design Bench：智能体多模态协作编码评测](../../updates/2026-10-31/#co-design-bench) · 2026-10-31
    - [VeriCUA：以智能体探索验证计算机操作智能体](../../updates/2026-10-30/#vericua) · 2026-10-30
    - [TauIndianBankBench：银行工具智能体的流程感知评测](../../updates/2026-10-30/#tauindianbankbench) · 2026-10-30
-5. **自演化质量门**：自动改写须锁定验收目标，在实际故障分叉点验证局部因果增益；隔离研究—进化循环，由独立外评在同起点、同预算下检验跨模型与环境的累积迁移及负迁移。
+5. **自演化质量门**：自动改写须锁定分项目标，以动态帕累托前沿搜索，避免固定加权掩盖安全或成本退化；在实际故障分叉点验局部因果增益，再由独立外评检验跨模型迁移与非回归。
+   - [NavRSI：帕累托导航式脚手架进化](../../updates/2026-12-17/#navrsi) · 2026-12-17
    - [RSI-Verifier：双阶段校准验证](../../updates/2026-12-15/#rsi-verifier) · 2026-12-15
    - [RSI-ICD：临床编码工作流自改进](../../updates/2026-12-15/#rsi-icd) · 2026-12-15
    - [RSI评测：全任务词元效率优化](../../updates/2026-12-15/#rsi) · 2026-12-15
@@ -239,6 +242,8 @@ toc = true
    - [HarnessEvolve：基于参考轨迹的可靠智能体自我进化](../../updates/2026-11-02/#harnessevolve) · 2026-11-02
    - [Harness 自进化研究进展与趋势盘点](../../updates/2026-10-30/#harness) · 2026-10-30
 6. **全栈模块演化**：先冻结模型，外置并模块化演化提示、工具、记忆、控制流与上下文；瓶颈跨层时再联动技能、训练环境和评测。各模块须独立归因、校准与回滚。
+   - [FoamRSI：双层脚手架递归演化](../../updates/2026-12-17/#foamrsi) · 2026-12-17
+   - [AnchorOpt：结构化运行时优化](../../updates/2026-12-17/#anchoropt) · 2026-12-17
    - [CAMEL：可演化多智能体框架](../../updates/2026-12-16/#camel) · 2026-12-16
    - [Thinker-RSI：双环递归自我改进](../../updates/2026-12-15/#thinker-rsi) · 2026-12-15
    - [Sakana Code 与 Fugu Max v2：模型框架协同编排](../../updates/2026-12-15/#sakana-code-fugu-max-v2) · 2026-12-15
@@ -302,7 +307,8 @@ toc = true
    - [HEMO：面向多目标组合优化的脚手架自演化](../../updates/2026-10-30/#hemo) · 2026-10-30
    - [CMU开源Hermit：统一Harness层RSI与持续学习框架](../../updates/2026-10-30/#cmu-hermit-harness-rsi) · 2026-10-30
    - [Evo²：冻结执行器权重，协同进化工作流与演化策略](../../updates/2026-10-29/#evo) · 2026-10-29
-7. **经验策展机制**：自改进经验应拆为可独立归因、估值和淘汰的规则，保留原始轨迹、修改因果、验证证据与适用边界；按后续效用修订删汰，跨环境传播允许证据失效与授权撤销。
+7. **经验策展机制**：自改进经验应拆为可独立归因、估值和淘汰的规则，保留轨迹、修改因果、验证证据与适用边界；边界须用环境反事实审计，按后续效用删汰，并允许跨环境证据失效与授权撤销。
+   - [SkillSkepticBench：反事实技能适用性审计](../../updates/2026-12-17/#skillskepticbench) · 2026-12-17
    - [RSI-ICD：临床编码工作流自改进](../../updates/2026-12-15/#rsi-icd) · 2026-12-15
    - [HarnessKG：知识超图记忆演化](../../updates/2026-12-15/#harnesskg) · 2026-12-15
    - [Endless-Harness：并行记忆与技能路由](../../updates/2026-12-15/#endless-harness) · 2026-12-15
@@ -346,6 +352,7 @@ toc = true
    - [OpenAI：智能体安全评测与生产行为存在显著差距](../../updates/2026-11-04/#openai) · 2026-11-04
    - [RuHarness：评判准则与智能体脚手架协同演化](../../updates/2026-10-29/#ruharness) · 2026-10-29
 9. **环境修复闭环**：长程训练及现实实验应把环境缺陷和测量反馈纳入闭环，用质量控制、确定性验证或回放将终局结果归因到具体回合。
+   - [AuraWorld：智能体审修式世界演化](../../updates/2026-12-17/#auraworld) · 2026-12-17
    - [ColorGUI：模型脚手架协同演化](../../updates/2026-12-15/#colorgui) · 2026-12-15
    - [AIRun：失效驱动的MCP工具演化](../../updates/2026-12-15/#airun-mcp) · 2026-12-15
    - [数字孪生验证驱动自进化](../../updates/2026-12-09/#item-108) · 2026-12-09
@@ -388,8 +395,9 @@ toc = true
     - [ParetoSaddler：面向质量与成本的智能体脚手架帕累托优化](../../updates/2026-11-06/#paretosaddler) · 2026-11-06
     - [AI 智能体如何浪费 Token 成本？](../../updates/2026-11-06/#ai-token) · 2026-11-06
     - [LLM 智能体脚手架演化中的评估预算分配](../../updates/2026-10-29/#llm-2) · 2026-10-29
-11. **统一适配层**：用可插拔适配层统一训练、评测和部署接口；语义契约须覆盖动作、应用真实状态与提交证据，共享运行时持续约束跨轮意图，并登记组件兼容关系。
+11. **统一适配层**：用可插拔适配层统一训练、评测和部署接口；语义契约须覆盖动作、消息出现与存储不变量、应用真实状态及提交证据，共享运行时持续约束跨轮意图并登记兼容关系。
     - [Roller：跨Harness轨迹采评一体化](../../updates/2026-12-17/#roller-harness) · 2026-12-17
+    - [LCM-X：消息出现契约与存储审计](../../updates/2026-12-17/#lcm-x) · 2026-12-17
     - [A2SI：契约化软件执行接口](../../updates/2026-12-10/#a2si) · 2026-12-10
     - [智能体集成的契约审计](../../updates/2026-12-08/#item-57) · 2026-12-08
     - [Sage-Med-Harness：协同演进医疗组件生态](../../updates/2026-12-03/#sage-med-harness) · 2026-12-03
@@ -474,7 +482,7 @@ toc = true
     - [智能体恢复审计：公开报告证据评估](../../updates/2026-11-24/#item-60) · 2026-11-24
     - [AgentFaultBench：状态验证式故障恢复评测](../../updates/2026-11-17/#agentfaultbench) · 2026-11-17
     - [ReTrace：以目标导向动作重放评测计算机操作智能体恢复能力](../../updates/2026-11-04/#retrace) · 2026-11-04
-<!-- experience-seen: 2026-12-10/a2si 2026-12-10/minimax-code 2026-12-10/rhi 2026-12-11/activation-contexts 2026-12-11/evohint 2026-12-11/harnessworld 2026-12-11/searchevo 2026-12-11/spec2repo 2026-12-12/assay 2026-12-12/harnessweaver 2026-12-12/item-78 2026-12-12/penguinharness-harness 2026-12-12/rsigames-play 2026-12-12/search-engine-bench 2026-12-13/agentopt 2026-12-15/airun-mcp 2026-12-15/claude-code-eval-builder-bug 2026-12-15/cogrow 2026-12-15/colorgui 2026-12-15/cyberplayground 2026-12-15/endless-harness 2026-12-15/harnesskg 2026-12-15/ich 2026-12-15/item-105 2026-12-15/m-rsi 2026-12-15/onus 2026-12-15/ps-harness 2026-12-15/rsi 2026-12-15/rsi-icd 2026-12-15/rsi-verifier 2026-12-15/sakana-code-fugu-max-v2 2026-12-15/swe-kernel-bench 2026-12-15/thinker-rsi 2026-12-16/aeif 2026-12-16/atomharness 2026-12-16/camel 2026-12-16/inframaint-npu 2026-12-16/item-30 2026-12-16/item-54 2026-12-16/toolvisor 2026-12-17/roller-harness -->
+<!-- experience-seen: 2026-12-10/a2si 2026-12-10/minimax-code 2026-12-10/rhi 2026-12-11/activation-contexts 2026-12-11/evohint 2026-12-11/harnessworld 2026-12-11/searchevo 2026-12-11/spec2repo 2026-12-12/assay 2026-12-12/harnessweaver 2026-12-12/item-78 2026-12-12/penguinharness-harness 2026-12-12/rsigames-play 2026-12-12/search-engine-bench 2026-12-13/agentopt 2026-12-15/airun-mcp 2026-12-15/claude-code-eval-builder-bug 2026-12-15/cogrow 2026-12-15/colorgui 2026-12-15/cyberplayground 2026-12-15/endless-harness 2026-12-15/harnesskg 2026-12-15/ich 2026-12-15/item-105 2026-12-15/m-rsi 2026-12-15/onus 2026-12-15/ps-harness 2026-12-15/rsi 2026-12-15/rsi-icd 2026-12-15/rsi-verifier 2026-12-15/sakana-code-fugu-max-v2 2026-12-15/swe-kernel-bench 2026-12-15/thinker-rsi 2026-12-16/aeif 2026-12-16/atomharness 2026-12-16/camel 2026-12-16/inframaint-npu 2026-12-16/item-30 2026-12-16/item-54 2026-12-16/toolvisor 2026-12-17/anchoropt 2026-12-17/auraworld 2026-12-17/foamrsi 2026-12-17/lcm-x 2026-12-17/navrsi 2026-12-17/pinpatch 2026-12-17/roller-harness 2026-12-17/skillskepticbench 2026-12-17/which-vllm-lora -->
 <!-- research-experience:end -->
 
 ## 相关工作

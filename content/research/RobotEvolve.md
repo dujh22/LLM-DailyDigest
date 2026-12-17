@@ -137,6 +137,7 @@ toc = true
    - [优必选发布Thinker-Sim具身智能仿真平台](../../updates/2026-11-03/#thinker-sim) · 2026-11-03
    - [Gym-Anything：用编程智能体规模化构建机器人仿真](../../updates/2026-10-30/#gym-anything) · 2026-10-30
 5. **主动孪生校准**：sim-to-real应利用常规交互或主动试探中的状态响应，持续反校动力学、策略及形态设计；复杂接触可用少量成功轨迹自举。
+   - [Act2See：关节结构记忆驱动操控](../../updates/2026-12-17/#act2see) · 2026-12-17
    - [MXI-PhysICL：常规交互物理适应](../../updates/2026-12-08/#mxi-physicl) · 2026-12-08
    - [L2D：语言驱动机器人协同设计](../../updates/2026-12-05/#l2d) · 2026-12-05
    - [RoboPSer：现实引导的模型策略精炼](../../updates/2026-12-01/#robopser) · 2026-12-01
@@ -214,7 +215,9 @@ toc = true
     - [Auto-Robotist：用可复用经验驱动机器人协同设计](../../updates/2026-11-08/#auto-robotist) · 2026-11-08
     - [HTCE：受同胚启发的跨场景导航经验规范化与复用](../../updates/2026-11-06/#htce) · 2026-11-06
     - [CausGround：基于因果交互定位的自适应具身规划](../../updates/2026-10-30/#causground) · 2026-10-30
-11. **多维真实评测**：评测应覆盖真机OOD、跨本体、接口故障、反事实与跨日运行，并受控改变初态、指令和时域；对话认可须与物理结果解耦，任务经外部验证并持续入库。
+11. **多维真实评测**：评测应覆盖真机OOD、跨本体、接口故障、反事实与跨日运行，并受控改变初态、指令和时域；自改进须冻结经验后在技能相关新任务隔离考试，区分迁移能力与单任务记忆。
+    - [RoboRSIBench：具身自改进迁移评测](../../updates/2026-12-17/#roborsibench) · 2026-12-17
+    - [CapabilityBench：持续生活具身评测](../../updates/2026-12-17/#capabilitybench) · 2026-12-17
     - [The Vase Test：机器人智能体捷径作弊](../../updates/2026-12-12/#the-vase-test) · 2026-12-12
     - [Robot Daily Exam：跨日自改进机器人评测](../../updates/2026-12-11/#robot-daily-exam) · 2026-12-11
     - [RoboCommons：开放演化式机器人评测](../../updates/2026-12-09/#robocommons) · 2026-12-09
@@ -246,8 +249,9 @@ toc = true
 13. **离线代理筛选**：可用感觉—运动几何一致性或局部动作一致性预筛表征与检索器，降低训练成本，但仍须用真实成功率校准。
     - [VLA 有多少能力来自 kNN 检索？](../../updates/2026-11-12/#vla-knn) · 2026-11-12
     - [感觉运动对齐：具身策略成功的低成本代理指标](../../updates/2026-10-30/#item-18) · 2026-10-30
-14. **异步按需路由**：高层决策、运动生成与接触执行应分层异步解耦；接触执行层须用可复用接触数据单独训练和评测。按能力边界路由，并在高不确定步骤追加复核。
+14. **异步按需路由**：高层决策、运动生成与接触执行应分层异步解耦，接触层单独训练评测；按能力边界路由。完成与故障监控须轻量常驻，高不确定步骤再调用慢速复核。
     - [灵巧操作：分层策略与接触执行](../../updates/2026-12-17/#item-13) · 2026-12-17
+    - [Glancer：完成与故障在线判定](../../updates/2026-12-17/#glancer) · 2026-12-17
     - [AtomHarness：原子动作分层执行](../../updates/2026-12-16/#atomharness) · 2026-12-16
     - [Thinker-RSI：双环递归自我改进](../../updates/2026-12-15/#thinker-rsi) · 2026-12-15
     - [Hy-Embodied-Apexio-1.0：分层常驻感知行动](../../updates/2026-12-10/#hy-embodied-apexio-1-0) · 2026-12-10
@@ -280,7 +284,7 @@ toc = true
     - [OVOGO：离线价值引导生成优化](../../updates/2026-11-25/#ovogo) · 2026-11-25
     - [JKO-GRPO：Wasserstein近端更新](../../updates/2026-11-25/#jko-grpo-wasserstein) · 2026-11-25
     - [强化学习扩展通用机器人策略的多任务改进能力](../../updates/2026-11-06/#item-25) · 2026-11-06
-<!-- experience-seen: 2026-12-10/adarsi 2026-12-10/dexwam 2026-12-10/edit 2026-12-10/herm-vla 2026-12-10/hy-embodied-apexio-1-0 2026-12-10/robomemo 2026-12-11/kairos-3-2 2026-12-11/phycoder 2026-12-11/robot-daily-exam 2026-12-11/roma 2026-12-12/aha-3d 2026-12-12/ec-scac 2026-12-12/emelia 2026-12-12/graphgit 2026-12-12/midivla 2026-12-12/pyrua-coder-1-0 2026-12-12/real2worlds2real 2026-12-12/the-vase-test 2026-12-13/driveverse 2026-12-15/echo-roboworld 2026-12-15/item-113 2026-12-15/opal 2026-12-15/opensauce 2026-12-15/repract 2026-12-15/reshaping-action-flow 2026-12-15/robotic-reward-r1 2026-12-15/superart 2026-12-15/thinker-rsi 2026-12-15/worldedit 2026-12-16/agencode 2026-12-16/atomharness 2026-12-16/auxgeowam 2026-12-16/gist 2026-12-16/inspatio-r2s2r 2026-12-16/lento-1-0 2026-12-16/mras-wm 2026-12-16/self-shot 2026-12-16/tam 2026-12-16/wb-rsi 2026-12-17/item-13 2026-12-17/touchcompass -->
+<!-- experience-seen: 2026-12-10/adarsi 2026-12-10/dexwam 2026-12-10/edit 2026-12-10/herm-vla 2026-12-10/hy-embodied-apexio-1-0 2026-12-10/robomemo 2026-12-11/kairos-3-2 2026-12-11/phycoder 2026-12-11/robot-daily-exam 2026-12-11/roma 2026-12-12/aha-3d 2026-12-12/ec-scac 2026-12-12/emelia 2026-12-12/graphgit 2026-12-12/midivla 2026-12-12/pyrua-coder-1-0 2026-12-12/real2worlds2real 2026-12-12/the-vase-test 2026-12-13/driveverse 2026-12-15/echo-roboworld 2026-12-15/item-113 2026-12-15/opal 2026-12-15/opensauce 2026-12-15/repract 2026-12-15/reshaping-action-flow 2026-12-15/robotic-reward-r1 2026-12-15/superart 2026-12-15/thinker-rsi 2026-12-15/worldedit 2026-12-16/agencode 2026-12-16/atomharness 2026-12-16/auxgeowam 2026-12-16/gist 2026-12-16/inspatio-r2s2r 2026-12-16/lento-1-0 2026-12-16/mras-wm 2026-12-16/self-shot 2026-12-16/tam 2026-12-16/wb-rsi 2026-12-17/act2see 2026-12-17/capabilitybench 2026-12-17/glancer 2026-12-17/item-13 2026-12-17/item-19 2026-12-17/roborsibench 2026-12-17/touchcompass -->
 <!-- research-experience:end -->
 
 ## 相关工作

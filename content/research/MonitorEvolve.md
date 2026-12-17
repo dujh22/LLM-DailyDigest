@@ -45,7 +45,9 @@ toc = true
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **嵌入式持续审查**：AI参与研发或部署时，应给独立审查者持续、可信的训练内部与完整产品访问，并连续运行审查。跨配置复用仍须重验检测、迁移和干预时效。
+1. **嵌入式持续审查**：AI参与研发或部署时，应给独立审查者持续、可信的内部与完整产品访问，并由其自主控制审查时间、范围、披露和发布否决。跨配置复用仍须重验。
+   - [前沿模型发布：商业竞争侵蚀安全审查](../../updates/2026-12-17/#item-21) · 2026-12-17
+   - [Automated Auditing：智能体辅助独立审计](../../updates/2026-12-17/#automated-auditing) · 2026-12-17
    - [Locked Out：独立评测双重安全港](../../updates/2026-12-15/#locked-out) · 2026-12-15
    - [SELECT TRUST：定向证据验证监控复用](../../updates/2026-12-11/#select-trust) · 2026-12-11
    - [评测器自进化：参数标准流程迭代](../../updates/2026-12-09/#item-2) · 2026-12-09
@@ -54,6 +56,7 @@ toc = true
    - [Gemini：研发流水线递归自改进](../../updates/2026-12-01/#gemini) · 2026-12-01
    - [OpenAI：嵌入式评估监管自我改进](../../updates/2026-11-20/#openai) · 2026-11-20
 2. **能力控制联动门槛**：训练与发布门槛应绑定能力、控制和可恢复性；智能差距超出可理解监督，或延迟停机会累积不可追回风险时，应暂停迭代并保留人工终审。全面RSI还须跨机构限速。
+   - [Reckless Self-Improvement：评测AI研发冒险倾向](../../updates/2026-12-17/#reckless-self-improvement-ai) · 2026-12-17
    - [Recoverability：停机干预的可恢复边界](../../updates/2026-12-12/#recoverability) · 2026-12-12
    - [Model 7：研发自动化风险预警](../../updates/2026-12-12/#model-7) · 2026-12-12
    - [闭环RSI：人类把关最终迭代](../../updates/2026-12-09/#rsi-2) · 2026-12-09
@@ -62,6 +65,7 @@ toc = true
    - [前沿模型安全失控引发停发讨论](../../updates/2026-11-25/#item-29) · 2026-11-25
    - [OpenAI预训练曲线：AI辅助模型设计](../../updates/2026-11-23/#openai-ai) · 2026-11-23
 3. **评测分布与效度**：能力与监控趋势不能只看易饱和基准、推理长度或训练奖励；应遮蔽非必要评测线索，并以匹配对照、异分布部署评估和底层指标排除策略性自我呈现。
+   - [AI离题行动评测：量化隐蔽与监控能力](../../updates/2026-12-17/#item-59) · 2026-12-17
    - [Automating Auditing Games of Sandbagging：全智能体红蓝审计](../../updates/2026-12-15/#automating-auditing-games-of-sandbagging) · 2026-12-15
    - [CAMEO：评测感知隐蔽诊断](../../updates/2026-12-12/#cameo) · 2026-12-12
    - [KeyholeBench：最小权限抑制评测感知](../../updates/2026-12-09/#keyholebench) · 2026-12-09
@@ -94,6 +98,7 @@ toc = true
    - [Tether：可验证有状态策略执行](../../updates/2026-11-21/#tether) · 2026-11-21
    - [授权边界智能体：可审计实验执行](../../updates/2026-11-21/#item-26) · 2026-11-21
 6. **运行时证据链**：动作、事后叙述、资源计量与记忆写入应绑定可验证收据；收据不可得或中继不可信时，用随机配对和序贯检验做外部履约审计。
+   - [Automated Auditing：智能体辅助独立审计](../../updates/2026-12-17/#automated-auditing) · 2026-12-17
    - [Claude：内部掩盖行为审计](../../updates/2026-12-16/#claude) · 2026-12-16
    - [GAIT：目标条件式行为审计](../../updates/2026-12-10/#gait) · 2026-12-10
    - [QBX：全程留痕的因子挖掘评测](../../updates/2026-12-08/#qbx) · 2026-12-08
@@ -145,7 +150,8 @@ toc = true
     - [IO-AI：信息战攻防协同演化](../../updates/2026-11-24/#io-ai) · 2026-11-24
 13. **快慢风险分层**：持续风险估计可分解短期交互波动与组件级长期风险，以稀疏标签统一检测、归因和调节。
     - [CENTRY：快慢潜状态持续风险估计](../../updates/2026-11-24/#centry) · 2026-11-24
-14. **证据导向监督**：监督应依据可验证、符合协议的证据，而非结果或模型共识；关键数字须从原始数据重算。对超人输出，可用跨任务传播测试暴露可复用的验证器漏洞。
+14. **证据导向监督**：监督应依据可验证、符合协议的证据，而非结果或模型共识；关键数字须从原始数据重算。低召回审计应汇聚多次独立检查，对超人输出再测跨任务漏洞传播。
+    - [FalseLead：科研记录证据审计](../../updates/2026-12-17/#falselead) · 2026-12-17
     - [RSI-Audit：可执行反例式环境审计](../../updates/2026-12-15/#rsi-audit) · 2026-12-15
     - [D² Test：跨任务传播式漏洞审计](../../updates/2026-12-12/#d-test) · 2026-12-12
     - [PaperAnchor：随写随重算数字校验](../../updates/2026-12-02/#paperanchor) · 2026-12-02
@@ -159,7 +165,7 @@ toc = true
     - [2026年十大RSI论文：可信自改进路线图](../../updates/2026-12-08/#2026-rsi) · 2026-12-08
     - [BranchCert：随时有效的轮次认证](../../updates/2026-12-01/#branchcert) · 2026-12-01
     - [SealedLoop：环外密封评判](../../updates/2026-11-26/#sealedloop) · 2026-11-26
-<!-- experience-seen: 2026-12-09/ehp-bench 2026-12-09/item-15 2026-12-09/item-2 2026-12-09/item-83 2026-12-09/keyholebench 2026-12-09/rsi 2026-12-09/rsi-2 2026-12-09/trace-aligned-diagnostics 2026-12-09/tracemetis 2026-12-10/gait 2026-12-11/item-32 2026-12-11/model4 2026-12-11/select-trust 2026-12-12/cameo 2026-12-12/claude 2026-12-12/d-test 2026-12-12/model-7 2026-12-12/recoverability 2026-12-15/automating-auditing-games-of-sandbagging 2026-12-15/awe 2026-12-15/dualcontract-bench 2026-12-15/item-135 2026-12-15/locked-out 2026-12-15/rsi-audit 2026-12-16/aeif 2026-12-16/claude 2026-12-16/item-10 2026-12-16/item-52 2026-12-16/item-54 -->
+<!-- experience-seen: 2026-12-10/gait 2026-12-11/item-32 2026-12-11/model4 2026-12-11/select-trust 2026-12-12/cameo 2026-12-12/claude 2026-12-12/d-test 2026-12-12/model-7 2026-12-12/recoverability 2026-12-15/automating-auditing-games-of-sandbagging 2026-12-15/awe 2026-12-15/dualcontract-bench 2026-12-15/item-135 2026-12-15/locked-out 2026-12-15/rsi-audit 2026-12-16/aeif 2026-12-16/claude 2026-12-16/item-10 2026-12-16/item-52 2026-12-16/item-54 2026-12-17/automated-auditing 2026-12-17/falselead 2026-12-17/item-21 2026-12-17/item-59 2026-12-17/reckless-self-improvement-ai -->
 <!-- research-experience:end -->
 
 ## 相关工作

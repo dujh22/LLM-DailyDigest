@@ -239,6 +239,7 @@ toc = true
    - [JEPA 证明并改进柏拉图式表征假说](../../updates/2026-10-31/#jepa) · 2026-10-31
    - [GUI-JEPA：基于候选条件潜变量的移动端 GUI 智能体快速动作策略](../../updates/2026-10-29/#gui-jepa-gui) · 2026-10-29
 10. **多模态统一共享接口**：统一或迁移多模态能力时，可共享骨干、潜空间、嵌入、对象、代码或连续输出接口；师生离散表示不兼容时，改在可感知输出空间对齐，但须防任务间容量竞争。
+    - [π₁：动作视觉语言联合预训练](../../updates/2026-12-17/#item-19) · 2026-12-17
     - [WaveRL：波形桥接式语音蒸馏](../../updates/2026-12-15/#waverl) · 2026-12-15
     - [Qwen-Image-2.1：透明生成与缓存加速](../../updates/2026-12-15/#qwen-image-2-1) · 2026-12-15
     - [Qwen-SVG：纯代码统一多模态生成](../../updates/2026-12-12/#qwen-svg) · 2026-12-12
@@ -273,6 +274,8 @@ toc = true
     - [面壁智能开源 MiniCPM-OCR 高效可信文档解析模型](../../updates/2026-10-30/#minicpm-ocr) · 2026-10-30
     - [文心 Unlimited OCR 2 开源：KV 缓存降低 96%](../../updates/2026-10-29/#unlimited-ocr-2-kv-96) · 2026-10-29
 12. **小模型靠任务化补偿**：边界明确的任务上，专用数据、非生成式评分、置信校准与弃权可让小模型接近大模型；少类别任务可只编辑输出词表行。选项任务仍须检查格式、克隆不变性与跨数据稳定性。
+    - [Nemotron 3.5 Decision：单次前向概率决策](../../updates/2026-12-17/#nemotron-3-5-decision) · 2026-12-17
+    - [LingDT-Decision-Extract：统一多粒度决策学习](../../updates/2026-12-17/#lingdt-decision-extract) · 2026-12-17
     - [OpenOCRv2：异构共识数据引擎](../../updates/2026-12-16/#openocrv2) · 2026-12-16
     - [Nemotron 3.5 Decision：双模式开放决策模型](../../updates/2026-12-16/#nemotron-3-5-decision) · 2026-12-16
     - [Gemini Decision 2：多模态概率决策](../../updates/2026-12-16/#gemini-decision-2) · 2026-12-16
@@ -302,7 +305,8 @@ toc = true
     - [OpenAI 发布 GPT-6.1 Terra：电脑操作能力比肩 Astra，成本降至十分之一](../../updates/2026-10-29/#openai-gpt-6-1-terra-astra) · 2026-10-29
     - [Liquid AI 发布 6 款 LFM3 端侧模型，2B 视觉模型追平 12B](../../updates/2026-10-29/#liquid-ai-6-lfm3-2b-12b) · 2026-10-29
     - [GUI-JEPA：基于候选条件潜变量的移动端 GUI 智能体快速动作策略](../../updates/2026-10-29/#gui-jepa-gui) · 2026-10-29
-13. **发布结论分级采信**：仅有厂商基准或行为相似，不足以判定能力边界、权重继承或机制。须复测真实任务与成本；推理模型还应开放训练轨迹并设赛前截止点，区分泛化、搜索与污染。
+13. **发布结论分级采信**：厂商基准或行为相似不足以判定能力边界、权重继承或机制。须复测任务与成本，披露测试框架和推理预算；推理模型还应公开训练轨迹和赛前截止点，区分泛化、搜索与污染。
+    - [GPT-6.3 Astra：框架敏感的ARC新纪录](../../updates/2026-12-17/#gpt-6-3-astra-arc) · 2026-12-17
     - [FM-Pochi-32B：全流程开放数学推理](../../updates/2026-12-12/#fm-pochi-32b) · 2026-12-12
     - [EdgeRock-4B：恒定记忆混合推理审计](../../updates/2026-12-08/#edgerock-4b) · 2026-12-08
     - [MiniMax M4：千沙箱真实任务实测](../../updates/2026-12-05/#minimax-m4) · 2026-12-05
@@ -381,7 +385,7 @@ toc = true
     - [商汤开源循环架构模型 SenseNova Loop-9B-Preview](../../updates/2026-11-03/#sensenova-loop-9b-preview) · 2026-11-03
     - [LARC：统一多模态模型的连续空间潜在推理](../../updates/2026-11-03/#larc) · 2026-11-03
     - [Mistral发布万亿参数开放权重模型Large 4](../../updates/2026-10-31/#mistral-large-4) · 2026-10-31
-<!-- experience-seen: 2026-12-10/code-any-shape 2026-12-10/edenlive 2026-12-10/fuxi 2026-12-10/metromesh 2026-12-10/rfs 2026-12-10/sophon-realtime-v2 2026-12-10/vectaix-c1 2026-12-11/activation-contexts 2026-12-11/causalvit 2026-12-11/crossbow 2026-12-11/kairos-3-2 2026-12-11/mimimo 2026-12-11/samtok-v2 2026-12-11/wemm-embedding-omni 2026-12-12/aixdecision-4b 2026-12-12/fm-pochi-32b 2026-12-12/gpt-6-3-astra 2026-12-12/joyai-retail-vl 2026-12-12/loopbit 2026-12-12/midivla 2026-12-12/object-anchor 2026-12-12/pyrua-coder-1-0 2026-12-12/qbs 2026-12-12/qwen-svg 2026-12-12/struc-svg 2026-12-13/gpt-6-3-astra 2026-12-13/gpt-6-3-astra-24 2026-12-13/lingsante-3-1-flash 2026-12-13/loopexit 2026-12-15/attention-spoils-recurrence 2026-12-15/bca 2026-12-15/clocked-hrm 2026-12-15/cw-kdn 2026-12-15/deepseek-v4-1-flash-1214 2026-12-15/gpt-6-3-astra 2026-12-15/lento-1-0 2026-12-15/martelo-1 2026-12-15/n3-266b-base 2026-12-15/nanbeige4-3-3b 2026-12-15/qwen-image-2-1 2026-12-15/sakana-code-fugu-max-v2 2026-12-15/siliconcoder 2026-12-15/sinkround 2026-12-15/streamjit 2026-12-15/waverl 2026-12-16/archeone-3d 2026-12-16/gemini-decision-2 2026-12-16/hidream-video 2026-12-16/jit-world 2026-12-16/lento-1-0 2026-12-16/nemotron-3-5-decision 2026-12-16/openocrv2 2026-12-16/post-training-arithmetic 2026-12-16/sumeru-4b 2026-12-17/360-jepa 2026-12-17/edge-expert-vla 2026-12-17/evoreasoner 2026-12-17/innovatorvl-v2 2026-12-17/msa2 2026-12-17/tilestream -->
+<!-- experience-seen: 2026-12-10/code-any-shape 2026-12-10/edenlive 2026-12-10/fuxi 2026-12-10/metromesh 2026-12-10/rfs 2026-12-10/sophon-realtime-v2 2026-12-10/vectaix-c1 2026-12-11/activation-contexts 2026-12-11/causalvit 2026-12-11/crossbow 2026-12-11/kairos-3-2 2026-12-11/mimimo 2026-12-11/samtok-v2 2026-12-11/wemm-embedding-omni 2026-12-12/aixdecision-4b 2026-12-12/fm-pochi-32b 2026-12-12/gpt-6-3-astra 2026-12-12/joyai-retail-vl 2026-12-12/loopbit 2026-12-12/midivla 2026-12-12/object-anchor 2026-12-12/pyrua-coder-1-0 2026-12-12/qbs 2026-12-12/qwen-svg 2026-12-12/struc-svg 2026-12-13/gpt-6-3-astra 2026-12-13/gpt-6-3-astra-24 2026-12-13/lingsante-3-1-flash 2026-12-13/loopexit 2026-12-15/attention-spoils-recurrence 2026-12-15/bca 2026-12-15/clocked-hrm 2026-12-15/cw-kdn 2026-12-15/deepseek-v4-1-flash-1214 2026-12-15/gpt-6-3-astra 2026-12-15/lento-1-0 2026-12-15/martelo-1 2026-12-15/n3-266b-base 2026-12-15/nanbeige4-3-3b 2026-12-15/qwen-image-2-1 2026-12-15/sakana-code-fugu-max-v2 2026-12-15/siliconcoder 2026-12-15/sinkround 2026-12-15/streamjit 2026-12-15/waverl 2026-12-16/archeone-3d 2026-12-16/gemini-decision-2 2026-12-16/hidream-video 2026-12-16/jit-world 2026-12-16/lento-1-0 2026-12-16/nemotron-3-5-decision 2026-12-16/openocrv2 2026-12-16/post-training-arithmetic 2026-12-16/sumeru-4b 2026-12-17/360-jepa 2026-12-17/edge-expert-vla 2026-12-17/evoreasoner 2026-12-17/gemini-titanium 2026-12-17/gpt-6-3-astra-arc 2026-12-17/innovatorvl-v2 2026-12-17/item-19 2026-12-17/lingdt-decision-extract 2026-12-17/msa2 2026-12-17/nemotron-3-5-decision 2026-12-17/tilestream -->
 <!-- research-experience:end -->
 
 ## 相关工作

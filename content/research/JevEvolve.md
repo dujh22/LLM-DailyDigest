@@ -44,6 +44,7 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **约束空间直接评分**：输出可约束时，优先外置最小完备的合法动作、选项或跨度接口并单次前向评分；仍须评估候选召回，为缺失或无证据设置出口。
+   - [Nemotron 3.5 Decision：单次前向概率决策](../../updates/2026-12-17/#nemotron-3-5-decision) · 2026-12-17
    - [Lento 1.0：最小完备接口驱动迁移](../../updates/2026-12-16/#lento-1-0) · 2026-12-16
    - [Gemini Decision 2：多模态概率决策](../../updates/2026-12-16/#gemini-decision-2) · 2026-12-16
    - [Tool-Prune：校准式工具剪枝](../../updates/2026-12-12/#tool-prune) · 2026-12-12
@@ -97,6 +98,8 @@ toc = true
    - [Q64：共享上下文候选评分与联合适配读出网络](../../updates/2026-11-06/#q64) · 2026-11-06
    - [Glance：生成器即重排器](../../updates/2026-10-30/#glance) · 2026-10-30
 3. **轻量读出与蒸馏**：冻结或复用骨干时可训练轻量读出、接口或蒸馏软分布；数值读出须约束推理一致性。跨格式、生成者及模态接入均应验证证据可读性与空间对应。
+   - [LingDT-Decision-Extract：统一多粒度决策学习](../../updates/2026-12-17/#lingdt-decision-extract) · 2026-12-17
+   - [KV缓存并行决策探针](../../updates/2026-12-17/#item-72) · 2026-12-17
    - [数值读出：一致性正则化概率预测](../../updates/2026-12-16/#item-50) · 2026-12-16
    - [Martelo-1：葡语选项概率直评](../../updates/2026-12-15/#martelo-1) · 2026-12-15
    - [VLX-Decide：混合读出候选决策](../../updates/2026-12-08/#vlx-decide) · 2026-12-08
@@ -144,7 +147,9 @@ toc = true
    - [开放视觉语言模型在放射学任务中的零样本 System 1 决策评测](../../updates/2026-11-03/#system-1) · 2026-11-03
    - [Decision 与 System One 模型的风湿病学准确率和校准评测](../../updates/2026-10-30/#decision-system-one) · 2026-10-30
    - [决策模型作为幻觉检测评判器](../../updates/2026-10-29/#item-65) · 2026-10-29
-5. **按需路由与程序搜索**：路由前先审计候选互补性、宿主能力与工作流结构；升级应优先看具体答案置信度而非文本难度，并按后继净收益在风险、覆盖和预算约束下更新。
+5. **按需路由与程序搜索**：路由前先审计候选互补性、宿主能力与工作流，确认增益非评测噪声且可由上线信息预测；升级优先看答案置信度，并按后继净收益在风险、覆盖和预算约束下更新。
+   - [Why LLM Routing Is Hard：专精增益三重校验](../../updates/2026-12-17/#why-llm-routing-is-hard) · 2026-12-17
+   - [Nemotron 3.5 Decision：单次前向概率决策](../../updates/2026-12-17/#nemotron-3-5-decision) · 2026-12-17
    - [Nemotron 3.5 Decision：双模式开放决策模型](../../updates/2026-12-16/#nemotron-3-5-decision) · 2026-12-16
    - [CG-DIS：置信门控动态推理](../../updates/2026-12-16/#cg-dis) · 2026-12-16
    - [APXInf-RACE：云边协同路由搜索](../../updates/2026-12-16/#apxinf-race) · 2026-12-16
@@ -184,6 +189,7 @@ toc = true
    - [System-1 门控 System-2：以条件交互提升 AGI 扩展效率](../../updates/2026-10-30/#system-1-system-2-agi) · 2026-10-30
    - [单一紧凑解码器联合决策辅助时机与记忆提示生成](../../updates/2026-10-30/#item-31) · 2026-10-30
 6. **异步分层控制**：实时智能体应让快层持续运行，仅异步唤醒慢层并蒸馏有效干预；稀疏漂移可只恢复失败相关方向的不确定性，但周期性停滞仍须硬预算兜底。
+   - [Glancer：完成与故障在线判定](../../updates/2026-12-17/#glancer) · 2026-12-17
    - [HabitController：亚线性不确定性唤醒](../../updates/2026-12-15/#habitcontroller) · 2026-12-15
    - [Knack：异步教师在线蒸馏](../../updates/2026-12-10/#knack) · 2026-12-10
    - [I2S：干预转可复用技能](../../updates/2026-12-05/#i2s) · 2026-12-05
@@ -205,6 +211,7 @@ toc = true
    - [行动者、评判者还是教师？长时程智能体中的决策模型](../../updates/2026-11-14/#item-11) · 2026-11-14
    - [RLiD：在决策平面强化学习语言智能体](../../updates/2026-11-06/#rlid) · 2026-11-06
 9. **呈现与注入鲁棒**：答案表征与读出应绑定候选语义，并对候选数量、顺序、标签和同义拆分保持鲁棒；保留集合、距离及有效先验。低成本监控仅作首道门，须强复判兜底。
+   - [决策提示优化：逐选项描述改写](../../updates/2026-12-17/#item-99) · 2026-12-17
    - [EfficientJev：二元均衡排列加速决策](../../updates/2026-12-15/#efficientjev) · 2026-12-15
    - [Jev-Medical：医疗选项扰动评测](../../updates/2026-12-08/#jev-medical) · 2026-12-08
    - [Jev：分域指令与级联护栏](../../updates/2026-12-08/#jev-2) · 2026-12-08
@@ -286,7 +293,8 @@ toc = true
     - [PolyRoute：十二语言及代码混合文本的类型化决策路由基准](../../updates/2026-11-12/#polyroute) · 2026-11-12
     - [MMDM：大规模多任务决策能力评测基准](../../updates/2026-11-12/#mmdm) · 2026-11-12
     - [TandemBench：多智能体协作决策模型评测基准](../../updates/2026-11-06/#tandembench) · 2026-11-06
-14. **观测与计算自适应**：实时环境中应按状态变化与续推净收益分配计算：复用增量状态、浅层淘汰易例，难例可在预填充阶段重复读取关键输入或深算，并核算校准与尾延迟。
+14. **观测与计算自适应**：实时环境中应按状态变化与续推净收益分配计算：复用增量状态、浅层淘汰易例；无验证器时可用答案分布稳定性早停，难例再重复读取或深算，并核算校准与尾延迟。
+    - [SkipStop：无验证器自蒸馏早停](../../updates/2026-12-17/#skipstop) · 2026-12-17
     - [JevPTS：预填充时计算扩展](../../updates/2026-12-11/#jevpts) · 2026-12-11
     - [GlanceDrive：增量视觉与单遍决策](../../updates/2026-12-09/#glancedrive) · 2026-12-09
     - [JeVLM：快慢思考闭环调度](../../updates/2026-12-04/#jevlm) · 2026-12-04
@@ -301,7 +309,7 @@ toc = true
     - [RELOAD：通过层循环扩展类型化决策模型推理](../../updates/2026-11-08/#reload) · 2026-11-08
 15. **日志反馈校准**：只有已选动作反馈时，应采用适合日志化Bandit的评分规则训练决策头，避免把未观测候选当负例，并同步监控校准与选择性风险。
     - [基于日志化 Bandit 反馈学习校准决策头](../../updates/2026-11-13/#bandit) · 2026-11-13
-<!-- experience-seen: 2026-12-09/adm 2026-12-09/decidergraph 2026-12-09/glancedrive 2026-12-09/gwskills-jev 2026-12-09/nullspan 2026-12-10/knack 2026-12-10/safety-gates 2026-12-11/decisionscore 2026-12-11/jevpts 2026-12-12/aixdecision-4b 2026-12-12/decision-models 2026-12-12/decision-sink 2026-12-12/qbs 2026-12-12/tool-prune 2026-12-12/typed-decision-models 2026-12-13/jev 2026-12-15/as1bench 2026-12-15/efficientjev 2026-12-15/glance 2026-12-15/habitcontroller 2026-12-15/martelo-1 2026-12-15/moer-moe 2026-12-15/rev 2026-12-15/shield-jev-1-0 2026-12-15/steernavy 2026-12-15/system-one 2026-12-15/tfm-as-policy 2026-12-16/apxinf-race 2026-12-16/cg-dis 2026-12-16/gemini-decision-2 2026-12-16/item-50 2026-12-16/lento-1-0 2026-12-16/nemotron-3-5-decision -->
+<!-- experience-seen: 2026-12-10/knack 2026-12-10/safety-gates 2026-12-11/decisionscore 2026-12-11/jevpts 2026-12-12/aixdecision-4b 2026-12-12/decision-models 2026-12-12/decision-sink 2026-12-12/qbs 2026-12-12/tool-prune 2026-12-12/typed-decision-models 2026-12-13/jev 2026-12-15/as1bench 2026-12-15/efficientjev 2026-12-15/glance 2026-12-15/habitcontroller 2026-12-15/martelo-1 2026-12-15/moer-moe 2026-12-15/rev 2026-12-15/shield-jev-1-0 2026-12-15/steernavy 2026-12-15/system-one 2026-12-15/tfm-as-policy 2026-12-16/apxinf-race 2026-12-16/cg-dis 2026-12-16/gemini-decision-2 2026-12-16/item-50 2026-12-16/lento-1-0 2026-12-16/nemotron-3-5-decision 2026-12-17/glancer 2026-12-17/item-72 2026-12-17/item-99 2026-12-17/lingdt-decision-extract 2026-12-17/nemotron-3-5-decision 2026-12-17/skipstop 2026-12-17/why-llm-routing-is-hard -->
 <!-- research-experience:end -->
 
 ## 相关工作

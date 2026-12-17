@@ -135,6 +135,7 @@ toc = true
     - [个性化评测中的错误用户对照混淆](../../updates/2026-11-12/#item-187) · 2026-11-12
     - [ProcessPrefBench：个体过程偏好的跨任务迁移评测](../../updates/2026-11-05/#processprefbench) · 2026-11-05
 11. **轻量适配优先**：单用户数据少时，先用共享模型推断偏好并动态注入提示、记忆或技能；联邦知识须验证本地兼容。偏好改参前先校正参考模型对个人表达的质量先验，并以简单基线检验收益。
+    - [SOFT：会话快权重自蒸馏](../../updates/2026-12-17/#soft) · 2026-12-17
     - [DPO-Soup：权重插值弥合真实性差距](../../updates/2026-12-15/#dpo-soup) · 2026-12-15
     - [OCAP：梯度协作式适配器个性化](../../updates/2026-12-09/#ocap) · 2026-12-09
     - [联邦LLM个性化：参数与非参数协同适配](../../updates/2026-12-04/#llm) · 2026-12-04
@@ -161,7 +162,7 @@ toc = true
 15. **托管导向指标**：Personal Agent应以事务托管量、完成率、长期托管留存和人工接管率衡量进化收益，而非使用时长或活跃度。
     - [Personal Agent：权限与安全拖慢商业化](../../updates/2026-12-05/#personal-agent) · 2026-12-05
     - [Personal Agent 的北极星指标：从活跃度转向事务托管](../../updates/2026-11-13/#personal-agent) · 2026-11-13
-<!-- experience-seen: 2026-12-09/dualmem 2026-12-09/ocap 2026-12-09/pipa 2026-12-11/opsdm 2026-12-12/psival 2026-12-15/dpo-soup 2026-12-15/gemini-agent 2026-12-15/impliread 2026-12-15/item-168 2026-12-16/simpl -->
+<!-- experience-seen: 2026-12-11/opsdm 2026-12-12/psival 2026-12-15/dpo-soup 2026-12-15/gemini-agent 2026-12-15/impliread 2026-12-15/item-168 2026-12-16/simpl 2026-12-17/soft -->
 <!-- research-experience:end -->
 
 ## 相关工作

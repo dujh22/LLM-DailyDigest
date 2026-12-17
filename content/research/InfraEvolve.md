@@ -144,7 +144,8 @@ toc = true
    - [百度披露 ERNIE Evolve 递归自我改进进展，已用于文心 5.5 Flash 研发](../../updates/2026-11-12/#ernie-evolve-5-5-flash) · 2026-11-12
    - [SpecPilot：面向投机解码的自主算法发现与系统优化](../../updates/2026-11-06/#specpilot) · 2026-11-06
    - [Evolving Agent Teams：可演化智能体团队突破优化局部最优](../../updates/2026-10-29/#evolving-agent-teams) · 2026-10-29
-7. **长程预算评测**：固定预算在真实仓库与负载上回放，检验长程推理投入与脚手架续航。内核评测应看生产性能门槛覆盖率、绝对利用率、语义契约和跨形状覆盖，而非通过率或相对加速比。
+7. **长程预算评测**：长程改进须在版本化、隔离且固定预算的真实环境中回放，并审查任务差异与研究轨迹；内核评测应看生产门槛、绝对利用率、语义契约和跨形状覆盖，而非总分或相对加速。
+   - [RSI-Index：递归自改进统一评测](../../updates/2026-12-17/#rsi-index) · 2026-12-17
    - [InfraMaint：NPU仓库级维护评测](../../updates/2026-12-16/#inframaint-npu) · 2026-12-16
    - [SWE-KERNEL-BENCH：生产级动态内核评测](../../updates/2026-12-15/#swe-kernel-bench) · 2026-12-15
    - [Dragstrip：GPU代码加速评测](../../updates/2026-12-15/#dragstrip-gpu) · 2026-12-15
@@ -209,13 +210,15 @@ toc = true
     - [SpecPilot：面向投机解码的自主算法发现与系统优化](../../updates/2026-11-06/#specpilot) · 2026-11-06
     - [IQuestRT 推理提速近 3 倍，Agent 两周反超人工精调](../../updates/2026-11-06/#iquestrt-3-agent) · 2026-11-06
 13. **假设与问题引导**：在关键节点先把硬件症状映射为结构瓶颈，提出方向问题或待放宽假设，再用形式证明约束重推导，比直接反复改代码更省试错。
+    - [SEED：执行证据引导的预取器进化](../../updates/2026-12-17/#seed) · 2026-12-17
     - [QiMeng-KernelAgent：反馈动作闭环优化](../../updates/2026-12-15/#qimeng-kernelagent) · 2026-12-15
     - [AutoAssumption：搜索算法假设以发现 ML 系统新算法](../../updates/2026-11-13/#autoassumption-ml) · 2026-11-13
     - [KernelSeek：问题驱动的 GPU 内核优化智能体](../../updates/2026-11-06/#kernelseek-gpu) · 2026-11-06
 14. **反馈吞吐扩展**：大规模并行搜索扩容前，先用高可信代理筛选，再提升实机正确性验证与稳定测速吞吐；生成快于反馈时，增加智能体只会堆积待测实验。
     - [A2Optimizer：仿真替代GPU评测](../../updates/2026-12-01/#a2optimizer-gpu) · 2026-12-01
     - [CompoundingKernel：谱系归档式内核进化](../../updates/2026-11-17/#compoundingkernel) · 2026-11-17
-15. **安全有状态运行时**：生产级编程智能体应以最小权限隔离不可信操作，并将可变代码与常驻状态解耦；执行状态、失败语义、权限和任务版本须可追溯重建，更新可回滚迁移。
+15. **安全有状态运行时**：生产级智能体应以稳定API隔离模型与运行时迭代，以最小权限执行不可信操作；状态、失败语义、权限和任务版本须可追溯重建，支持扩缩容、恢复与回滚迁移。
+    - [火山MA：一站式智能体托管](../../updates/2026-12-17/#item-15) · 2026-12-17
     - [RedRSI-Serve：双演化可信服务优化](../../updates/2026-12-15/#redrsi-serve) · 2026-12-15
     - [Nacra：确定性智能体评测控制面](../../updates/2026-12-08/#nacra) · 2026-12-08
     - [智能体集成的契约审计](../../updates/2026-12-08/#item-57) · 2026-12-08
@@ -224,7 +227,7 @@ toc = true
     - [OpenShell：可定制权限的智能体安全运行时](../../updates/2026-12-02/#openshell) · 2026-12-02
     - [Codex 沙箱：跨平台权限隔离](../../updates/2026-11-19/#codex) · 2026-11-19
     - [CubeSandbox：状态化微虚拟机沙箱](../../updates/2026-11-18/#cubesandbox) · 2026-11-18
-<!-- experience-seen: 2026-12-10/carta 2026-12-10/revolta 2026-12-10/shadowsched 2026-12-11/acemd-engine 2026-12-11/auto-kforge 2026-12-12/bitonic-fp8-nvfp4 2026-12-12/core-app 2026-12-12/kvcc-kv 2026-12-12/stackevolve 2026-12-13/coroll 2026-12-15/agentic-infra 2026-12-15/birch-tc 2026-12-15/downshift-kv 2026-12-15/dragstrip-gpu 2026-12-15/itersim 2026-12-15/kcert-gpu 2026-12-15/kernelfuser 2026-12-15/marlin 2026-12-15/methodoff-kv 2026-12-15/portal 2026-12-15/premix 2026-12-15/qimeng-kernelagent 2026-12-15/redrsi-rl 2026-12-15/redrsi-serve 2026-12-15/scaleshift 2026-12-15/swe-kernel-bench 2026-12-16/camel 2026-12-16/inframaint-npu 2026-12-16/inspatio-r2s2r 2026-12-16/lento-1-0 2026-12-16/nextron 2026-12-16/page-parcels 2026-12-16/rsi-for-infra 2026-12-17/msa2 -->
+<!-- experience-seen: 2026-12-10/carta 2026-12-10/revolta 2026-12-10/shadowsched 2026-12-11/acemd-engine 2026-12-11/auto-kforge 2026-12-12/bitonic-fp8-nvfp4 2026-12-12/core-app 2026-12-12/kvcc-kv 2026-12-12/stackevolve 2026-12-13/coroll 2026-12-15/agentic-infra 2026-12-15/birch-tc 2026-12-15/downshift-kv 2026-12-15/dragstrip-gpu 2026-12-15/itersim 2026-12-15/kcert-gpu 2026-12-15/kernelfuser 2026-12-15/marlin 2026-12-15/methodoff-kv 2026-12-15/portal 2026-12-15/premix 2026-12-15/qimeng-kernelagent 2026-12-15/redrsi-rl 2026-12-15/redrsi-serve 2026-12-15/scaleshift 2026-12-15/swe-kernel-bench 2026-12-16/camel 2026-12-16/inframaint-npu 2026-12-16/inspatio-r2s2r 2026-12-16/lento-1-0 2026-12-16/nextron 2026-12-16/page-parcels 2026-12-16/rsi-for-infra 2026-12-17/item-15 2026-12-17/msa2 2026-12-17/rsi-index 2026-12-17/seed -->
 <!-- research-experience:end -->
 
 ## 相关工作

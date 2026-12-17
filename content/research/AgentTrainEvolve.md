@@ -44,6 +44,7 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **可验证环境闭环**：扩展任务前先保证环境、权限与版本可追溯重建，以反事实探针、执行证据和提交后状态判分；修复奖励捷径，安全控制置于智能体权限外，并用未见攻击独立验收。
+   - [PhysAgentGym：物理定律自动验真](../../updates/2026-12-17/#physagentgym) · 2026-12-17
    - [DualContract-Bench：双契约安全审计](../../updates/2026-12-15/#dualcontract-bench) · 2026-12-15
    - [OfficeRL：可验证任务合成训练](../../updates/2026-12-09/#officerl) · 2026-12-09
    - [数字孪生验证驱动自进化](../../updates/2026-12-09/#item-108) · 2026-12-09
@@ -138,7 +139,9 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
    - [SWE-Trail：历史引导的编码智能体轨迹收集](../../updates/2026-11-04/#swe-trail) · 2026-11-04
    - [GUI 智能体的高效自适应训练：学习位置与 rollout 范围联合优化](../../updates/2026-10-30/#gui-rollout) · 2026-10-30
    - [ConCal：通过续程共享校准长程智能体动作价值](../../updates/2026-10-29/#concal) · 2026-10-29
-5. **长程信用细化**：终局奖励可借执行里程碑、动作后验或同状态比较下沉，并分开归因规划、执行与合规；评论家目标宜对齐预训练表征并加近端正则。局部惩罚由失败门控，保留无偏结果反馈。
+5. **长程信用细化**：信用粒度须服从估值器在同粒度的保真度；步骤奖励应看完整后续因果，再借里程碑、动作后验或同状态比较下沉。局部惩罚由失败门控，并保留无偏终局反馈。
+   - [HPRM：全轨迹后见过程奖励](../../updates/2026-12-17/#hprm) · 2026-12-17
+   - [Fidelity-Resolution Principle：信用粒度匹配估值保真度](../../updates/2026-12-17/#fidelity-resolution-principle) · 2026-12-17
    - [VEL：可验证经验学习](../../updates/2026-12-15/#vel) · 2026-12-15
    - [HintTrees：反事实引导信用分配](../../updates/2026-12-15/#hinttrees) · 2026-12-15
    - [Rubric Reward：超越正确性的奖励设计](../../updates/2026-12-12/#rubric-reward) · 2026-12-12
@@ -237,6 +240,8 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
    - [ZEST-Search：零标签异构协同演化训练工具高效搜索智能体](../../updates/2026-10-30/#zest-search) · 2026-10-30
    - [The Trinity：能力驱动的多模态智能体递归自我改进](../../updates/2026-10-29/#the-trinity) · 2026-10-29
 8. **失败恢复训练**：多轮RL应显式训练错误恢复：保留失败现场与续跑结果；失败轨迹转正须经独立执行认证，或用跨任务已验证成功动作救援，不能仅凭局部测试。
+   - [TraceGym：失败驱动环境合成](../../updates/2026-12-17/#tracegym) · 2026-12-17
+   - [STIR：状态引导式轨迹修复](../../updates/2026-12-17/#stir) · 2026-12-17
    - [RESCUE：执行认证式事后重标](../../updates/2026-12-15/#rescue) · 2026-12-15
    - [HARVEST：验证经验类比救援](../../updates/2026-12-15/#harvest) · 2026-12-15
    - [闭环RLVR：多轮工具轨迹训练](../../updates/2026-12-09/#rlvr) · 2026-12-09
@@ -251,13 +256,15 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
    - [Harness-S：从同源脚手架学习实现可泛化智能体训练](../../updates/2026-11-06/#harness-s) · 2026-11-06
    - [多轮强化学习究竟提升了 LLM 智能体的什么能力？](../../updates/2026-11-05/#llm-3) · 2026-11-05
    - [ReTerm：让Code Agent从失败恢复中递归自我改进](../../updates/2026-11-04/#reterm-code-agent) · 2026-11-04
-9. **会话预算混合**：长程策略要混合交互预算、渐进式rollout、无重置会话及上下文缺失；缺失增强须过滤失去监督依据的动作，并按领域和掌握度配额采样。
+9. **长程会话与记忆**：长程策略要混合交互预算、渐进式rollout、无重置会话及上下文缺失；记忆检索按难度与证据充分性多轮探索。缺失增强须过滤无监督依据动作，并按领域和掌握度配额。
+   - [MemForage：强化学习记忆觅食](../../updates/2026-12-17/#memforage) · 2026-12-17
    - [VeilGRPO：观测掩码与响应过滤](../../updates/2026-12-05/#veilgrpo) · 2026-12-05
    - [No Reset：无重置序列强化学习](../../updates/2026-12-01/#no-reset) · 2026-12-01
    - [Maco-RL：配额调度与三缓冲采样](../../updates/2026-11-26/#maco-rl) · 2026-11-26
    - [多轮强化学习究竟提升了 LLM 智能体的什么能力？](../../updates/2026-11-05/#llm-3) · 2026-11-05
    - [GUI 智能体的高效自适应训练：学习位置与 rollout 范围联合优化](../../updates/2026-10-30/#gui-rollout) · 2026-10-30
 10. **在策略经验蒸馏**：蒸馏应在学生实际访问的状态上，以执行证据和下游进展校准监督；外推目标须限制探索熵过快收缩，前缀回放须校正可达性与生成一致性。只用部署可见信息，不复制隐藏思维链。
+    - [CoCo-Alpha：长程技能在策略自蒸馏](../../updates/2026-12-17/#coco-alpha) · 2026-12-17
     - [Nanbeige4.3-3B：奖励加权在策略蒸馏](../../updates/2026-12-15/#nanbeige4-3-3b) · 2026-12-15
     - [ECOS：探索校准式在策略自蒸馏](../../updates/2026-12-09/#ecos) · 2026-12-09
     - [ADM：前瞻偏好动作决策](../../updates/2026-12-09/#adm) · 2026-12-09
@@ -288,6 +295,7 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
     - [稳定智能体强化学习中的在策略定向引导](../../updates/2026-11-06/#item-53) · 2026-11-06
     - [ActionOPD：面向智能体决策的动作级在策略蒸馏](../../updates/2026-11-01/#actionopd) · 2026-11-01
 11. **轨迹预热强化**：先用能力卡驱动的持续预训练补齐领域语义、知识与工具交互，再以可执行、覆盖部署接口的轨迹SFT塑形；保留调用前推理，筛除坏习惯后再做执行奖励RL。
+    - [MolmoWeb2：实时网站强化训练](../../updates/2026-12-17/#molmoweb2) · 2026-12-17
     - [Agentic CPT：能力卡驱动持续预训练](../../updates/2026-12-16/#agentic-cpt) · 2026-12-16
     - [Harness Adapters：轻量权重适配Agent工具](../../updates/2026-12-09/#harness-adapters-agent) · 2026-12-09
     - [MolmoWeb 2：异步强化长程浏览](../../updates/2026-12-03/#molmoweb-2) · 2026-12-03
@@ -300,7 +308,8 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
     - [HarnessSQL：面向真实数据库的长程交互 SQL Agent 训练框架](../../updates/2026-11-04/#harnesssql-sql-agent) · 2026-11-04
     - [Trajectory2Gym：面向工具智能体的决策接地交互合成](../../updates/2026-11-03/#trajectory2gym) · 2026-11-03
     - [WorkFactory：将职业意图转化为可执行任务以规模化训练智能体](../../updates/2026-10-29/#workfactory) · 2026-10-29
-12. **递归更新审计**：每轮更新前后用隔离考试、匹配对照和轨迹审计检查遗忘、操控与验证盲区；组件敏感度与保护价值应分开估计。不可信节点须按公共规则选样并审计缺组。
+12. **递归更新审计**：每轮更新前后用隔离且独立演化的黑盒考试、匹配对照和轨迹审计检查遗忘、操控、基准饱和与验证盲区；组件敏感度与保护价值分估，不可信节点按公共规则选样并审计缺组。
+    - [Sage Evolve：黑盒动态观测自进化](../../updates/2026-12-17/#sage-evolve) · 2026-12-17
     - [Who Selects?：轨迹筛选隐蔽操控](../../updates/2026-12-16/#who-selects) · 2026-12-16
     - [COMPASS：组件级诊断与定向保护](../../updates/2026-12-16/#compass) · 2026-12-16
     - [AstraForge：行为引导式权重修复](../../updates/2026-12-15/#astraforge) · 2026-12-15
@@ -342,6 +351,7 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
     - [RSI Arena：基于人类反馈的递归自我改进实验](../../updates/2026-10-30/#rsi-arena) · 2026-10-30
     - [下一轮部署前：诊断策略更新引发的技能效用变化](../../updates/2026-10-30/#item-72) · 2026-10-30
 13. **相对信号恢复**：RLVR因轨迹同质或组内同奖停滞时，可用整轨一致参数扰动、可验证局部前缀筛选或策略自修正制造结果差异，恢复相对优势信号。
+    - [STIR：状态引导式轨迹修复](../../updates/2026-12-17/#stir) · 2026-12-17
     - [TRACE：上下文自引导轨迹塑形](../../updates/2026-12-11/#trace) · 2026-12-11
     - [SG-GRPO：空间前缀引导策略优化](../../updates/2026-12-11/#sg-grpo) · 2026-12-11
     - [PSN-RLVR：参数空间噪声恢复强化学习模型探索能力](../../updates/2026-10-30/#psn-rlvr) · 2026-10-30
@@ -369,7 +379,7 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
     - [NorthCUA：以规模化经验加速计算机操作智能体](../../updates/2026-11-04/#northcua) · 2026-11-04
     - [CUA-Master：开放世界双循环递归改进计算机使用智能体](../../updates/2026-11-04/#cua-master) · 2026-11-04
     - [百度搜索通过在线反馈闭环实现递归自我进化](../../updates/2026-11-01/#item-1) · 2026-11-01
-<!-- experience-seen: 2026-12-09/adm 2026-12-09/anytool-agent-api 2026-12-09/ecos 2026-12-09/ehp-bench 2026-12-09/harness-adapters-agent 2026-12-09/item-108 2026-12-09/lore 2026-12-09/officerl 2026-12-09/rlvr 2026-12-09/solly 2026-12-09/spm 2026-12-10/g-rft 2026-12-10/rgsp 2026-12-11/c-vis 2026-12-11/evohint 2026-12-11/openfrognano 2026-12-11/pesto 2026-12-11/phycoder 2026-12-11/rci 2026-12-11/sg-grpo 2026-12-11/trace 2026-12-12/adabfm 2026-12-12/cf-moe 2026-12-12/crestal 2026-12-12/emelia 2026-12-12/rubric-reward 2026-12-12/tree-msa 2026-12-13/coroll 2026-12-13/rsigames-playbench 2026-12-15/artrl 2026-12-15/astraforge 2026-12-15/autorl 2026-12-15/bubbletune 2026-12-15/cogrow 2026-12-15/colorgui 2026-12-15/cowise 2026-12-15/dualcontract-bench 2026-12-15/harvest 2026-12-15/hinttrees 2026-12-15/nanbeige4-3-3b 2026-12-15/opal 2026-12-15/rescue 2026-12-15/st-dag 2026-12-15/vel 2026-12-16/agentic-cpt 2026-12-16/camel 2026-12-16/compass 2026-12-16/qwenkeep 2026-12-16/racer 2026-12-16/who-selects -->
+<!-- experience-seen: 2026-12-10/g-rft 2026-12-10/rgsp 2026-12-11/c-vis 2026-12-11/evohint 2026-12-11/openfrognano 2026-12-11/pesto 2026-12-11/phycoder 2026-12-11/rci 2026-12-11/sg-grpo 2026-12-11/trace 2026-12-12/adabfm 2026-12-12/cf-moe 2026-12-12/crestal 2026-12-12/emelia 2026-12-12/rubric-reward 2026-12-12/tree-msa 2026-12-13/coroll 2026-12-13/rsigames-playbench 2026-12-15/artrl 2026-12-15/astraforge 2026-12-15/autorl 2026-12-15/bubbletune 2026-12-15/cogrow 2026-12-15/colorgui 2026-12-15/cowise 2026-12-15/dualcontract-bench 2026-12-15/harvest 2026-12-15/hinttrees 2026-12-15/nanbeige4-3-3b 2026-12-15/opal 2026-12-15/rescue 2026-12-15/st-dag 2026-12-15/vel 2026-12-16/agentic-cpt 2026-12-16/camel 2026-12-16/compass 2026-12-16/qwenkeep 2026-12-16/racer 2026-12-16/who-selects 2026-12-17/coco-alpha 2026-12-17/fidelity-resolution-principle 2026-12-17/hprm 2026-12-17/memforage 2026-12-17/molmoweb2 2026-12-17/physagentgym 2026-12-17/sage-evolve 2026-12-17/stir 2026-12-17/tracegym -->
 <!-- research-experience:end -->
 
 ## 相关工作

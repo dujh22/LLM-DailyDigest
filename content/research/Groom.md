@@ -51,6 +51,7 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **终局成功不等于有效**：成功率会掩盖中间失效、冗余动作和偶然恢复；应联合评估终态、步骤合法性与轨迹质量，并检验过程分数相对结果、成本和行为统计的增量信息。
+   - [DocsQA：文档检索与答案覆盖评测](../../updates/2026-12-17/#docsqa) · 2026-12-17
    - [编码流程遵循的语义变异审计](../../updates/2026-12-12/#item-78) · 2026-12-12
    - [When Do Agents Go Wrong：执行轨迹故障诊断](../../updates/2026-12-08/#when-do-agents-go-wrong) · 2026-12-08
    - [TradeCraft：对比轨迹生成交易评测准则](../../updates/2026-12-08/#tradecraft) · 2026-12-08
@@ -187,6 +188,7 @@ toc = true
     - [CAREFUL-Bench：面向调用效果的多轮函数调用无评判器评测](../../updates/2026-11-06/#careful-bench) · 2026-11-06
     - [TauIndianBankBench：银行工具智能体的流程感知评测](../../updates/2026-10-30/#tauindianbankbench) · 2026-10-30
 13. **质量成本联合优化**：脚手架优化应以完整执行图为单元，联合考虑提示、上下文、工具控制流与运行资源；仅保留能改变可解边界的功能，并比较质量—成本帕累托面。
+    - [TraceCoach：轨迹指导式资源优化](../../updates/2026-12-17/#tracecoach) · 2026-12-17
     - [Scaling Agents：团队扩展因子量化协作](../../updates/2026-12-16/#scaling-agents) · 2026-12-16
     - [RSI评测：全任务词元效率优化](../../updates/2026-12-15/#rsi) · 2026-12-15
     - [MiniMax Code：上下文拓扑优化](../../updates/2026-12-10/#minimax-code) · 2026-12-10
@@ -219,7 +221,7 @@ toc = true
     - [Transport-Safe Evaluation：轨迹感知的随时有效审计](../../updates/2026-11-25/#transport-safe-evaluation) · 2026-11-25
     - [Verification Transport：抽象边界验证迁移](../../updates/2026-11-16/#verification-transport) · 2026-11-16
     - [EnvOS：动态环境下计算机使用智能体的审计与证据评估](../../updates/2026-10-30/#envos) · 2026-10-30
-<!-- experience-seen: 2026-12-10/minimax-code 2026-12-11/item-18 2026-12-12/item-78 2026-12-15/item-105 2026-12-15/item-48 2026-12-15/rsi 2026-12-15/swarms-as-hot-molecules 2026-12-16/kerf 2026-12-16/scaling-agents 2026-12-17/roller-harness -->
+<!-- experience-seen: 2026-12-10/minimax-code 2026-12-11/item-18 2026-12-12/item-78 2026-12-15/item-105 2026-12-15/item-48 2026-12-15/rsi 2026-12-15/swarms-as-hot-molecules 2026-12-16/kerf 2026-12-16/scaling-agents 2026-12-17/docsqa 2026-12-17/roller-harness 2026-12-17/tracecoach -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -45,6 +45,7 @@ toc = true
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **持续学习四维评测**：持续学习不能只看末轮均值；应先沿领域接入与时间漂移分型，判断需写入权重还是外部支架已足够，再分时测可塑性、保持、干扰和迁移，并以域外对照与等效检验排除误判。
    - [When Does Continual Learning Require Learning：双轴持续学习评测](../../updates/2026-12-17/#when-does-continual-learning-require-lea) · 2026-12-17
+   - [耦合衰减放大持续遗忘](../../updates/2026-12-17/#item-69) · 2026-12-17
    - [RA-Eval：四重校准消解训练伪象](../../updates/2026-12-15/#ra-eval) · 2026-12-15
    - [等效检验纠正遗忘误判](../../updates/2026-12-12/#item-62) · 2026-12-12
    - [Erasure Index：以重学成本审计机器遗忘](../../updates/2026-12-11/#erasure-index) · 2026-12-11
@@ -61,6 +62,7 @@ toc = true
    - [DeepMind：自演化智能体能否持续学习？](../../updates/2026-10-29/#deepmind) · 2026-10-29
    - [CLE：LLM 智能体长时程持续学习与经验学习基准](../../updates/2026-10-29/#cle-llm) · 2026-10-29
 2. **经验保留不等于迁移**：经验或数据能解题不等于可迁移；应分离通用价值与任务匹配价值，以适用条件、认证及未见任务边际增益筛选，并回测旧任务终局质量。
+   - [RoboRSIBench：具身自改进迁移评测](../../updates/2026-12-17/#roborsibench) · 2026-12-17
    - [通用价值与匹配价值解耦](../../updates/2026-12-15/#item-64) · 2026-12-15
    - [ReEmbody：零样本跨本体数据迁移](../../updates/2026-12-09/#reembody) · 2026-12-09
    - [Game2Bot：游戏化具身对齐](../../updates/2026-12-09/#game2bot) · 2026-12-09
@@ -99,7 +101,9 @@ toc = true
    - [Meta提出路由式持续学习架构Routed CL](../../updates/2026-11-03/#meta-routed-cl) · 2026-11-03
    - [CaRE：扩展至300+任务的持续学习架构](../../updates/2026-11-03/#care-300) · 2026-11-03
    - [CaLLM：基于非参数适配器路由的持续适应](../../updates/2026-10-29/#callm) · 2026-10-29
-4. **更新前控险后巩固**：持续更新前先界定行为变化、分布重叠及覆盖风险；更新中按能力价值而非遗忘信号先后分配保护，并以表征几何预警突变；更新后回放并验域外累积能力。
+4. **更新前控险后巩固**：持续更新前先界定行为变化、分布重叠与覆盖风险；更新中按可命名技能方向定向保护，并以表征几何预警或纠正泛化停滞；更新后回放并验域外累积能力。
+   - [R2G：结构排斥加速顿悟泛化](../../updates/2026-12-17/#r2g) · 2026-12-17
+   - [GSD：梯度技能方向防遗忘](../../updates/2026-12-17/#gsd) · 2026-12-17
    - [Manifold Recrystallization：流形相变预警能力崩塌](../../updates/2026-12-16/#manifold-recrystallization) · 2026-12-16
    - [COMPASS：组件级诊断与定向保护](../../updates/2026-12-16/#compass) · 2026-12-16
    - [TASR：任务感知自回放](../../updates/2026-12-15/#tasr) · 2026-12-15
@@ -139,7 +143,8 @@ toc = true
    - [DRAP：面向物理 AI 持续学习的动力学风险自适应可塑性](../../updates/2026-11-06/#drap-ai) · 2026-11-06
    - [Google「睡眠框架」缓解大模型灾难性遗忘](../../updates/2026-10-31/#google) · 2026-10-31
    - [Google 为大模型引入「睡眠」机制，缓解灾难性遗忘](../../updates/2026-10-30/#google) · 2026-10-30
-5. **选择性自训练适应**：自训练或测试时更新须筛查样本与伪标签并核验方向；无任务奖励时可依赖独立语义约束、可验证的动力学变化或失败反馈，无可靠改进信号则不更新。
+5. **选择性自训练适应**：自训练或测试时更新须筛查写入样本并核验方向；信号可来自伪标签、语义约束、可验证变化、失败反馈或局部关联，无可靠改进信号则不更新。
+   - [Hebbian Update：推理时关联学习](../../updates/2026-12-17/#hebbian-update) · 2026-12-17
    - [MRAS-WM：动作反馈式测试时适应](../../updates/2026-12-16/#mras-wm) · 2026-12-16
    - [RoAR：未知先验鲁棒测试时优化](../../updates/2026-12-15/#roar) · 2026-12-15
    - [IsoCal-TTA：无标签在线置信度校准](../../updates/2026-12-13/#isocal-tta) · 2026-12-13
@@ -164,6 +169,8 @@ toc = true
    - [Timbre：面向无标签多模态测试时强化学习的可靠性感知调和共识](../../updates/2026-10-30/#timbre) · 2026-10-30
    - [PORTAL：何时应在测试时干预？](../../updates/2026-10-29/#portal) · 2026-10-29
 6. **相关记忆选择修订**：在线记忆应按任务状态、效用及误差复现性决定写入层级、强度和持久性，并用结果或反事实修订；诊断须绑定失效阶段并转为动作纠正，且管理版本、期限与衰减。
+   - [SOFT：会话快权重自蒸馏](../../updates/2026-12-17/#soft) · 2026-12-17
+   - [BoRSI：类脑记忆巩固式递归改进](../../updates/2026-12-17/#borsi) · 2026-12-17
    - [RSI-Drift：静默漂移下的演化评测](../../updates/2026-12-15/#rsi-drift) · 2026-12-15
    - [反事实剖析非平稳适应](../../updates/2026-12-12/#item-46) · 2026-12-12
    - [PAIRS：配对动作因果适应](../../updates/2026-12-09/#pairs) · 2026-12-09
@@ -208,8 +215,10 @@ toc = true
    - [后训练策略优化理论：覆盖坍缩与参考策略重置](../../updates/2026-11-12/#item-64) · 2026-11-12
    - [KAPPO：控制 LLM 后训练中的策略锐化](../../updates/2026-11-06/#kappo-llm) · 2026-11-06
    - [RLVR 无免费午餐：pass@1 提升必付出 pass@k 代价](../../updates/2026-10-30/#rlvr-pass-1-pass-k) · 2026-10-30
-9. **核验推理机制泛化**：高分可能来自污染、重复评测反馈、答案先验、验证器暴露、文本捷径或检索复用；应使用与训练隔离的动态黑盒新题及扰动题，并以过程核验、因果干预和难度外推确认机制迁移。
+9. **核验推理机制泛化**：高分或扰动后降分都可能源于污染、答案先验、契约负担、标注错误或信息不可读；应以隔离新题、等价变换和因果干预分离核心能力与接口遵循，再验难度外推。
    - [Sage Evolve：黑盒动态观测自进化](../../updates/2026-12-17/#sage-evolve) · 2026-12-17
+   - [架构与规模感知的代码记忆诊断](../../updates/2026-12-17/#item-32) · 2026-12-17
+   - [ARMA：尺度等变三维度量](../../updates/2026-12-17/#arma) · 2026-12-17
    - [In-Place TTT：快权重利用受限](../../updates/2026-12-15/#in-place-ttt) · 2026-12-15
    - [Illusion of Progress：单比特反馈揭示基准过拟合](../../updates/2026-12-15/#illusion-of-progress) · 2026-12-15
    - [Beyond Loop Escape：循环视野截断编辑](../../updates/2026-12-15/#beyond-loop-escape) · 2026-12-15
@@ -292,7 +301,8 @@ toc = true
     - [示例解答会掩盖自生成训练数据中的规则组合能力成本](../../updates/2026-11-12/#item-106) · 2026-11-12
     - [数据策展究竟提升上限还是加速训练？](../../updates/2026-10-29/#item-73) · 2026-10-29
     - [BiPA：用二部归因重新评估智能体技能优化](../../updates/2026-10-29/#bipa) · 2026-10-29
-15. **抽象评测拆解瓶颈**：流体智能评测应按未见规则、任务模式及长度与深度外推分级，并拆分感知、环境理解、关键创意、规划、记忆和表征瓶颈；总分提升不足以证明抽象迁移。
+15. **抽象评测拆解瓶颈**：流体智能评测应按未见规则、任务模式及外推难度分级，拆分感知、创意、规划、记忆与表征瓶颈；同时披露测试框架和推理预算，单一总分不代表抽象迁移。
+    - [GPT-6.3 Astra：框架敏感的ARC新纪录](../../updates/2026-12-17/#gpt-6-3-astra-arc) · 2026-12-17
     - [VideoGym：七级视频推理泛化评测](../../updates/2026-12-16/#videogym) · 2026-12-16
     - [Idea Gap：关键创意缺口测量](../../updates/2026-12-08/#idea-gap) · 2026-12-08
     - [Grokking：训练前定位泛化子空间](../../updates/2026-11-25/#grokking) · 2026-11-25
@@ -302,7 +312,7 @@ toc = true
     - [SelfImprove-Bench：自改进智能体泛化能力评测](../../updates/2026-11-06/#selfimprove-bench) · 2026-11-06
     - [SARBLOH：空间感知主导 ARC-AGI-3 交互推理](../../updates/2026-11-06/#sarbloh-arc-agi-3) · 2026-11-06
     - [规模化 ConceptARC：评估推理模型的概念理解](../../updates/2026-11-06/#conceptarc) · 2026-11-06
-<!-- experience-seen: 2026-12-10/skill-discovery 2026-12-10/the-factorization-was-the-circuit-crt 2026-12-10/vac 2026-12-10/vec-tta 2026-12-11/cored 2026-12-11/erasure-index 2026-12-12/adabfm 2026-12-12/errorbook-rsi 2026-12-12/explain-first-abstain-less 2026-12-12/item-46 2026-12-12/item-62 2026-12-12/item-67 2026-12-12/opsd 2026-12-12/r-lora-lora 2026-12-12/rsi-exam 2026-12-12/topolearner 2026-12-13/isocal-tta 2026-12-13/scepa 2026-12-15/astraforge 2026-12-15/beyond-loop-escape 2026-12-15/delay-aware-opd 2026-12-15/illusion-of-progress 2026-12-15/in-place-ttt 2026-12-15/item-106 2026-12-15/item-128 2026-12-15/item-64 2026-12-15/ra-eval 2026-12-15/roar 2026-12-15/rsi-drift 2026-12-15/rsi-verifier 2026-12-15/sza 2026-12-15/tasr 2026-12-15/variable-loop-transformer 2026-12-16/compass 2026-12-16/freta 2026-12-16/manifold-recrystallization 2026-12-16/mras-wm 2026-12-16/post-training-arithmetic 2026-12-16/tam 2026-12-16/videogym 2026-12-17/sage-evolve 2026-12-17/when-does-continual-learning-require-lea -->
+<!-- experience-seen: 2026-12-10/skill-discovery 2026-12-10/the-factorization-was-the-circuit-crt 2026-12-10/vac 2026-12-10/vec-tta 2026-12-11/cored 2026-12-11/erasure-index 2026-12-12/adabfm 2026-12-12/errorbook-rsi 2026-12-12/explain-first-abstain-less 2026-12-12/item-46 2026-12-12/item-62 2026-12-12/item-67 2026-12-12/opsd 2026-12-12/r-lora-lora 2026-12-12/rsi-exam 2026-12-12/topolearner 2026-12-13/isocal-tta 2026-12-13/scepa 2026-12-15/astraforge 2026-12-15/beyond-loop-escape 2026-12-15/delay-aware-opd 2026-12-15/illusion-of-progress 2026-12-15/in-place-ttt 2026-12-15/item-106 2026-12-15/item-128 2026-12-15/item-64 2026-12-15/ra-eval 2026-12-15/roar 2026-12-15/rsi-drift 2026-12-15/rsi-verifier 2026-12-15/sza 2026-12-15/tasr 2026-12-15/variable-loop-transformer 2026-12-16/compass 2026-12-16/freta 2026-12-16/manifold-recrystallization 2026-12-16/mras-wm 2026-12-16/post-training-arithmetic 2026-12-16/tam 2026-12-16/videogym 2026-12-17/arma 2026-12-17/borsi 2026-12-17/gpt-6-3-astra-arc 2026-12-17/gsd 2026-12-17/hebbian-update 2026-12-17/item-32 2026-12-17/item-69 2026-12-17/r2g 2026-12-17/roborsibench 2026-12-17/sage-evolve 2026-12-17/soft 2026-12-17/when-does-continual-learning-require-lea -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -59,6 +59,7 @@ toc = true
    - [DualBO：多样生成与双视图提示优化](../../updates/2026-12-03/#dualbo) · 2026-12-03
    - [批处理反思优化循环：并行候选让 GEPA 更快更优](../../updates/2026-10-29/#gepa) · 2026-10-29
 4. **约束搜索空间**：冻结不可变契约，只开放必要编辑范围；文本决策优先搜索示例与选项定义，强提示平台期优先校准过严或过松行为，而非堆叠约束。
+   - [决策提示优化：逐选项描述改写](../../updates/2026-12-17/#item-99) · 2026-12-17
    - [Past the Plateau：强提示离线偏好优化](../../updates/2026-12-08/#past-the-plateau) · 2026-12-08
    - [RACE：规则级演化式上下文工程](../../updates/2026-12-04/#race) · 2026-12-04
    - [决策模型输入增强法则](../../updates/2026-12-01/#item-94) · 2026-12-01
@@ -109,7 +110,7 @@ toc = true
     - [PS-Harness：预算约束式提示优化](../../updates/2026-12-15/#ps-harness) · 2026-12-15
     - [BCOS：预算约束算子调度](../../updates/2026-12-12/#bcos) · 2026-12-12
     - [ReAPO：ReAct式提示优化](../../updates/2026-11-30/#reapo-react) · 2026-11-30
-<!-- experience-seen: 2026-12-08/ipd 2026-12-08/item-107 2026-12-08/item-128 2026-12-08/past-the-plateau 2026-12-08/upo 2026-12-11/memo 2026-12-11/stextgrad 2026-12-12/bcos 2026-12-12/loopwriter 2026-12-15/ich 2026-12-15/propo 2026-12-15/ps-harness -->
+<!-- experience-seen: 2026-12-11/memo 2026-12-11/stextgrad 2026-12-12/bcos 2026-12-12/loopwriter 2026-12-15/ich 2026-12-15/propo 2026-12-15/ps-harness 2026-12-17/item-99 -->
 <!-- research-experience:end -->
 
 ## 相关工作

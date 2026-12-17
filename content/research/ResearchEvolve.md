@@ -43,6 +43,7 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **形式化不替代审验**：重大主张应公开源码、依赖、可独立编译的机器证据及版本撤稿记录；形式化只保证已编码链条，仍需专家核对命题语义、假设、可信基及原稿一致性。
+   - [多智能体发现亚指数算法](../../updates/2026-12-17/#item-17) · 2026-12-17
    - [OpenAI Math：数学证明与撤稿同库公示](../../updates/2026-12-16/#openai-math) · 2026-12-16
    - [算术张量几何：张量化证明扩展黎曼猜想](../../updates/2026-12-15/#item-15) · 2026-12-15
    - [OpenAI数学手稿：算术张量几何证猜想](../../updates/2026-12-13/#openai) · 2026-12-13
@@ -87,6 +88,9 @@ toc = true
    - [CLAIMNOV：基于原子主张的科研创意新颖性评估](../../updates/2026-11-06/#claimnov) · 2026-11-06
    - [Ai2 发布新颖性评判基准，揭示 LLM 裁判高度不稳定](../../updates/2026-10-29/#ai2-llm) · 2026-10-29
 3. **执行与控制评测**：评测应拆分模型开发、候选筛选与真实执行，采用真实任务、隔离复测、对照和捷径基线；按效应—噪声比验收，报告成功率、误报率与校准，审计可识别性和控制权并按风险红队。
+   - [宇宙学波函数实验室：科学发现驱动智能体演化](../../updates/2026-12-17/#item-28) · 2026-12-17
+   - [FEAL：实验室智能体安全评测](../../updates/2026-12-17/#feal) · 2026-12-17
+   - [Audited Discovery：留出审计控制假发现](../../updates/2026-12-17/#audited-discovery) · 2026-12-17
    - [PDBench：蛋白质设计双轨评测](../../updates/2026-12-16/#pdbench) · 2026-12-16
    - [PFE：真实物理实验能力评测](../../updates/2026-12-15/#pfe) · 2026-12-15
    - [OpenPhysics-Bench：可验证物理科研评测](../../updates/2026-12-15/#openphysics-bench) · 2026-12-15
@@ -145,6 +149,7 @@ toc = true
    - [Few Shots 开放 Agent 出题与可验证科学挑战](../../updates/2026-10-31/#few-shots-agent) · 2026-10-31
    - [PAPERBENCHX：跨学科科学复现实验基准](../../updates/2026-10-30/#paperbenchx) · 2026-10-30
 4. **结构化持久记忆**：持久化状态与可溯源知识能提效但不保证更优；记忆应区分假设缺陷与执行干扰，记录证据、失败及边界，并把诊断落实为动作纠正。
+   - [DiME：原则蒸馏式记忆演化](../../updates/2026-12-17/#dime) · 2026-12-17
    - [Zevo：反馈驱动的自主模型演化](../../updates/2026-12-16/#zevo) · 2026-12-16
    - [DEC-MEM：反事实去混淆记忆](../../updates/2026-12-10/#dec-mem) · 2026-12-10
    - [Search Pathology Diagnosis：溯源超图诊断搜索病态](../../updates/2026-12-09/#search-pathology-diagnosis) · 2026-12-09
@@ -283,6 +288,7 @@ toc = true
    - [CONFIRM：可信智能体神经影像科学报告治理框架](../../updates/2026-11-03/#confirm) · 2026-11-03
    - [RSI-Master：受控实验驱动的自主模型改进](../../updates/2026-10-30/#rsi-master) · 2026-10-30
 10. **演化可复用资产**：长期自进化应沉淀工作流、工具、技能及论文决策链；后者可转成短程可评分任务缓解成果奖励稀疏，资产库扩大后须按任务路由。
+    - [FoamRSI：双层脚手架递归演化](../../updates/2026-12-17/#foamrsi) · 2026-12-17
     - [SEEK-MATH：版本化数学研究编排](../../updates/2026-12-12/#seek-math) · 2026-12-12
     - [Mini-Frontier-Lab：前沿模型研发闭环评测](../../updates/2026-12-12/#mini-frontier-lab) · 2026-12-12
     - [Flip Graphs：决策变换器引导降秩](../../updates/2026-12-12/#flip-graphs) · 2026-12-12
@@ -311,7 +317,8 @@ toc = true
     - [EnzymeRSI：用于酶设计的双循环递归自我改进系统](../../updates/2026-11-05/#enzymersi) · 2026-11-05
     - [腾讯混元发布 Hyra 2.0：通用 Agent 研发可复用科学工具](../../updates/2026-11-03/#hyra-2-0-agent) · 2026-11-03
     - [MoLRSI：面向分子发现的递归自我改进智能体](../../updates/2026-10-30/#molrsi) · 2026-10-30
-11. **模拟筛选真实验**：可用世界模型结合早期轨迹、信息增益及精度—性能预测筛选实验；跨部件优化须闭合因果链，并在代理与高保真仿真间动态切换，关键结论再实证。
+11. **模拟筛选真实验**：可用世界模型筛选实验，但须把架构与训练偏差视为模拟条件并做现实校准；跨部件优化须闭合因果链，关键结论再实证。
+    - [Effective Physics：架构诱导有效物理](../../updates/2026-12-17/#effective-physics) · 2026-12-17
     - [Astra：仿真闭环汽车设计优化](../../updates/2026-12-10/#astra) · 2026-12-10
     - [TWINE：独立证据驱动孪生修订](../../updates/2026-12-08/#twine) · 2026-12-08
     - [AutoSim：程序化回归发现动力学](../../updates/2026-12-08/#autosim) · 2026-12-08
@@ -341,7 +348,9 @@ toc = true
     - [MatOS：证据驱动的科研资产进化](../../updates/2026-11-18/#matos) · 2026-11-18
     - [WeightLoop：基于实验反馈的权重空间编程](../../updates/2026-11-06/#weightloop) · 2026-11-06
     - [TTME：测试时记忆演化以更低成本助力科学发现](../../updates/2026-10-29/#ttme) · 2026-10-29
-13. **复现包即研究产物**：论文叙述不足以供智能体复现；应封装代码、环境、执行契约与决策轨迹，并在信息交接时自动从原始证据重算数字、核验引文与论断边界。
+13. **复现包即研究产物**：论文叙述不足以供智能体复现；应将代码、环境、方法决策规范与执行契约封装为可强制、逐结果溯源的复现包，并从原始证据核验结果。
+    - [WiScientist：研究契约保障可验证科研](../../updates/2026-12-17/#wiscientist) · 2026-12-17
+    - [方法决策点监督对齐](../../updates/2026-12-17/#item-52) · 2026-12-17
     - [SpecDeck：开放可审计化学发现](../../updates/2026-12-09/#specdeck) · 2026-12-09
     - [Hy4：开放数学推理全栈](../../updates/2026-12-05/#hy4) · 2026-12-05
     - [Scriptorium：交接验证式论文写作](../../updates/2026-12-02/#scriptorium) · 2026-12-02
@@ -358,7 +367,8 @@ toc = true
     - [可审计人机团队自主开展同步辐射 X 射线实验](../../updates/2026-11-12/#item-199) · 2026-11-12
     - [DFT-Agent Bench：自主 DFT 的脚手架效应与执行溯源评测](../../updates/2026-11-12/#dft-agent-bench-dft) · 2026-11-12
     - [OmniQ与Residual Agents重塑计算量子科研智能体](../../updates/2026-11-06/#omniq-residual-agents) · 2026-11-06
-14. **评审集成仍有盲区**：评审应解耦客观健全性与主观偏好，以确定性证据门控，并监测长循环尾部失效、设置停止与回滚；仍须检验错误相关性并保留人类审计。
+14. **评审集成仍有盲区**：评审应解耦客观健全性与主观偏好，以确定性证据门控；单次审计召回不足时，应汇聚多次独立审计、检验错误相关性，并保留停止、回滚与人类复核。
+    - [FalseLead：科研记录证据审计](../../updates/2026-12-17/#falselead) · 2026-12-17
     - [R2L：本地模型审稿重写循环](../../updates/2026-12-09/#r2l) · 2026-12-09
     - [LLM同行评审：共享错误跨阶段延续](../../updates/2026-12-09/#llm) · 2026-12-09
     - [ARC：物理验证式器件设计](../../updates/2026-12-08/#arc) · 2026-12-08
@@ -395,7 +405,7 @@ toc = true
     - [AI编码、拟合与迭代科学模型](../../updates/2026-11-08/#item-22) · 2026-11-08
     - [SAGE：LLM 智能体发现复杂网络的分层控制方程](../../updates/2026-11-06/#sage-llm) · 2026-11-06
     - [RecRSI：机制引导的推荐算法自动发现框架](../../updates/2026-11-06/#recrsi) · 2026-11-06
-<!-- experience-seen: 2026-12-10/asi 2026-12-10/astra 2026-12-10/dec-mem 2026-12-10/decodingtrust-lab 2026-12-11/item-25 2026-12-11/mars 2026-12-11/pesto 2026-12-12/auto-evolved-kits 2026-12-12/caad-tcer 2026-12-12/d-test 2026-12-12/flip-graphs 2026-12-12/frontierecon 2026-12-12/item-88 2026-12-12/mini-frontier-lab 2026-12-12/model-7 2026-12-12/recthry 2026-12-12/rsi-exam 2026-12-12/seek-math 2026-12-13/openai 2026-12-15/agentic-tph 2026-12-15/automating-auditing-games-of-sandbagging 2026-12-15/chemverse 2026-12-15/eartharena 2026-12-15/el-agente-creativo 2026-12-15/fantasticml 2026-12-15/item-1 2026-12-15/item-106 2026-12-15/item-127 2026-12-15/item-15 2026-12-15/m-rsi 2026-12-15/openphysics-bench 2026-12-15/owl-auraid-2-0 2026-12-15/pfe 2026-12-15/rna 2026-12-16/item-55 2026-12-16/item-61 2026-12-16/openai-math 2026-12-16/pdbench 2026-12-16/polycosci 2026-12-16/zevo 2026-12-17/ai-science-navigator -->
+<!-- experience-seen: 2026-12-10/asi 2026-12-10/astra 2026-12-10/dec-mem 2026-12-10/decodingtrust-lab 2026-12-11/item-25 2026-12-11/mars 2026-12-11/pesto 2026-12-12/auto-evolved-kits 2026-12-12/caad-tcer 2026-12-12/d-test 2026-12-12/flip-graphs 2026-12-12/frontierecon 2026-12-12/item-88 2026-12-12/mini-frontier-lab 2026-12-12/model-7 2026-12-12/recthry 2026-12-12/rsi-exam 2026-12-12/seek-math 2026-12-13/openai 2026-12-15/agentic-tph 2026-12-15/automating-auditing-games-of-sandbagging 2026-12-15/chemverse 2026-12-15/eartharena 2026-12-15/el-agente-creativo 2026-12-15/fantasticml 2026-12-15/item-1 2026-12-15/item-106 2026-12-15/item-127 2026-12-15/item-15 2026-12-15/m-rsi 2026-12-15/openphysics-bench 2026-12-15/owl-auraid-2-0 2026-12-15/pfe 2026-12-15/rna 2026-12-16/item-55 2026-12-16/item-61 2026-12-16/openai-math 2026-12-16/pdbench 2026-12-16/polycosci 2026-12-16/zevo 2026-12-17/ai-science-navigator 2026-12-17/audited-discovery 2026-12-17/dime 2026-12-17/effective-physics 2026-12-17/falselead 2026-12-17/feal 2026-12-17/foamrsi 2026-12-17/item-17 2026-12-17/item-28 2026-12-17/item-52 2026-12-17/wiscientist -->
 <!-- research-experience:end -->
 
 ## 相关工作

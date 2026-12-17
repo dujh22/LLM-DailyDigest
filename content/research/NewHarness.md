@@ -51,7 +51,8 @@ NewHarness（new harness product watch）是本站的横向跟踪方向。与 [H
    - [VideoPkg：代码即行动视频工具包](../../updates/2026-12-08/#videopkg) · 2026-12-08
 3. **技能渐进披露**：大规模技能库应按任务分级加载，而非让技能常驻提示词；路由描述须具体，否则上下文节省会转化为技能误选。
    - [Claude Skills：三级按需加载省Token](../../updates/2026-12-09/#claude-skills-token) · 2026-12-09
-4. **多智能体编排约束**：多智能体 Harness 应明确任务边界、状态通信与独立验收；扩展能力应同步强化环境、状态管理与持续演化机制，而非只增加智能体数量。
+4. **多智能体编排约束**：多智能体 Harness 应明确任务边界、状态通信与独立验收；扩容前先强化环境与状态管理，再将智能体数量作为测试时扩展轴权衡成本与性能。
+   - [Agensh 1.5：多智能体成本性能扩展](../../updates/2026-12-17/#agensh-1-5) · 2026-12-17
    - [CAMEL：可演化多智能体框架](../../updates/2026-12-16/#camel) · 2026-12-16
    - [TRAE Agent Team：职能智能体协作](../../updates/2026-12-15/#trae-agent-team) · 2026-12-15
    - [Swarm：五层原生多智能体编排](../../updates/2026-12-10/#swarm) · 2026-12-10
@@ -60,6 +61,7 @@ NewHarness（new harness product watch）是本站的横向跟踪方向。与 [H
 6. **触发载荷隔离**：事件驱动型 Harness 应将外部载荷视为不可信数据，并仅允许预存流程显式授权其用途，降低自动执行中的提示注入风险。
    - [Claude Code：云端多触发定时任务](../../updates/2026-12-10/#claude-code) · 2026-12-10
 7. **模型与治理解耦**：企业 Harness 应将业务上下文、持续执行与审计治理置于模型层之上，以便灵活选模而不破坏流程连续性。
+   - [火山MA：一站式智能体托管](../../updates/2026-12-17/#item-15) · 2026-12-17
    - [Gemini agent for business：企业多模型通用智能体](../../updates/2026-12-10/#gemini-agent-for-business) · 2026-12-10
 8. **组件外置演进**：Harness 平台可将执行组件文件化并接入评测反馈，使能力调优脱离模型权重更新，降低应用迭代成本。
    - [PenguinHarness：Harness组件持续自进化](../../updates/2026-12-12/#penguinharness-harness) · 2026-12-12
@@ -72,7 +74,7 @@ NewHarness（new harness product watch）是本站的横向跟踪方向。与 [H
     - [Skydive：实时视频流电脑操作](../../updates/2026-12-16/#skydive) · 2026-12-16
 12. **跨环境统一接口**：多 Harness 平台应统一执行、轨迹采集、环境评分与数据导出接口，并记录决策时可见上下文，以减少重复适配并保证复现。
     - [Roller：跨Harness轨迹采评一体化](../../updates/2026-12-17/#roller-harness) · 2026-12-17
-<!-- experience-seen: 2026-12-10/claude-code 2026-12-10/gemini-agent-for-business 2026-12-10/minimax-code 2026-12-10/swarm 2026-12-12/aha-3d 2026-12-12/code-as-pixels 2026-12-12/codex 2026-12-12/mobilerua 2026-12-12/penguinharness-harness 2026-12-15/sakana-code-fugu-max-v2 2026-12-15/trae-agent-team 2026-12-15/yimao 2026-12-16/atomharness 2026-12-16/camel 2026-12-16/polycosci 2026-12-16/racer 2026-12-16/skydive 2026-12-17/roller-harness -->
+<!-- experience-seen: 2026-12-10/claude-code 2026-12-10/gemini-agent-for-business 2026-12-10/minimax-code 2026-12-10/swarm 2026-12-12/aha-3d 2026-12-12/code-as-pixels 2026-12-12/codex 2026-12-12/mobilerua 2026-12-12/penguinharness-harness 2026-12-15/sakana-code-fugu-max-v2 2026-12-15/trae-agent-team 2026-12-15/yimao 2026-12-16/atomharness 2026-12-16/camel 2026-12-16/polycosci 2026-12-16/racer 2026-12-16/skydive 2026-12-17/agensh-1-5 2026-12-17/item-15 2026-12-17/roller-harness -->
 <!-- research-experience:end -->
 
 ## 相关工作

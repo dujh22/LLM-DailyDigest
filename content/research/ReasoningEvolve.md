@@ -60,7 +60,10 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **无梯度能力写入**：无梯度写入可局部改写激活或表示，也可由可诊断交互轨迹直接生成参数补丁；上限取决于目标子空间可分性与冻结表征覆盖度，新增能力须审计解码可达性。
+1. **无梯度能力写入**：无梯度写入可改写激活、表示或参数；局部关联更新与联合元训练可补偿低质伪梯度。须拆分格式、截断收益与内容能力，并审计目标子空间及解码可达性。
+   - [WSP：终止与格式修复](../../updates/2026-12-17/#wsp) · 2026-12-17
+   - [Tacit：前向伪梯度文档内化](../../updates/2026-12-17/#tacit) · 2026-12-17
+   - [Hebbian Update：推理时关联学习](../../updates/2026-12-17/#hebbian-update) · 2026-12-17
    - [In-Place TTT：快权重利用受限](../../updates/2026-12-15/#in-place-ttt) · 2026-12-15
    - [Beyond Loop Escape：循环视野截断编辑](../../updates/2026-12-15/#beyond-loop-escape) · 2026-12-15
    - [RTI：残差式不确定性注入](../../updates/2026-12-12/#rti) · 2026-12-12
@@ -77,6 +80,7 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
    - [Weight-Space Programming：无梯度写入ICL](../../updates/2026-11-23/#weight-space-programming-icl) · 2026-11-23
    - [Forward-Only Passes：角度集中度引导降秩](../../updates/2026-11-21/#forward-only-passes) · 2026-11-21
 2. **测试时更新安全**：测试时参数可作离窗记忆；状态与规则宜快慢解耦，并检测漂移、淘汰旧经验。监督优先用接地标签；被动基准不足以证明主动适应，用户通道须隔离审计。
+   - [SOFT：会话快权重自蒸馏](../../updates/2026-12-17/#soft) · 2026-12-17
    - [MRAS-WM：动作反馈式测试时适应](../../updates/2026-12-16/#mras-wm) · 2026-12-16
    - [TFM-as-Policy：表格模型上下文策略学习](../../updates/2026-12-15/#tfm-as-policy) · 2026-12-15
    - [TASR：任务感知自回放](../../updates/2026-12-15/#tasr) · 2026-12-15
@@ -89,6 +93,7 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
    - [RoTTT：旋转监督式测试时训练](../../updates/2026-11-24/#rottt) · 2026-11-24
    - [LoCo-WAM：测试时训练延展长上下文](../../updates/2026-11-23/#loco-wam) · 2026-11-23
 3. **累积式自改进**：独立重采样不会形成自进化；最小闭环可由答案验证驱动，但数据与奖励应追踪策略盲区和跨任务迁移。失败经验须变量化，并附适用条件与认证后再跨题复用。
+   - [VisualReasoningGym：自适应可验证题目生成](../../updates/2026-12-17/#visualreasoninggym) · 2026-12-17
    - [Variable-Loop Transformer：深层自教浅层](../../updates/2026-12-15/#variable-loop-transformer) · 2026-12-15
    - [SENS：需求驱动数据自演化](../../updates/2026-12-15/#sens) · 2026-12-15
    - [FLEx：失败差分式对比解码](../../updates/2026-12-15/#flex) · 2026-12-15
@@ -144,7 +149,9 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
    - [TruSuCo：局部续写驱动的状态压缩](../../updates/2026-11-25/#trusuco) · 2026-11-25
    - [Markovian Reasoning LLM：结构化状态缓存压缩](../../updates/2026-11-24/#markovian-reasoning-llm) · 2026-11-24
    - [ORION：精确规范状态监督](../../updates/2026-11-23/#orion) · 2026-11-23
-6. **预算塑造停止策略**：长度上限与自蒸馏会内化停止策略；早停还须生成覆盖充分的候选停点，并按纠错收益分配预算。短链不等于有效计算，实时承诺须待证据确认。
+6. **预算塑造停止策略**：长度上限与自蒸馏会内化停止策略；效率奖励须以任务成功为门控。早停可用答案分布稳定性生成候选停点，再按预期纠错收益分配预算；短链不等于有效计算。
+   - [SkipStop：无验证器自蒸馏早停](../../updates/2026-12-17/#skipstop) · 2026-12-17
+   - [仅惩罚正确答案的长度塑形](../../updates/2026-12-17/#item-95) · 2026-12-17
    - [Kerf：配对评估轨迹级早停](../../updates/2026-12-16/#kerf) · 2026-12-16
    - [SteerNavy：小导航器动态验收修复](../../updates/2026-12-15/#steernavy) · 2026-12-15
    - [OPSD：自动化诱发思维坍缩](../../updates/2026-12-12/#opsd) · 2026-12-12
@@ -171,7 +178,9 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
    - [成功组数预测强化学习起飞](../../updates/2026-11-20/#item-44) · 2026-11-20
 8. **策略多样性维护**：对已会题目继续做离模探索并自蒸馏不同正确解，可将冗余正确奖励转成策略多样性，避免坍缩到单一路径。
    - [ROAM-GRPO：离模策略挖掘](../../updates/2026-11-20/#roam-grpo) · 2026-11-20
-9. **局部信用分配**：奖励应对齐规划、步骤、决策分叉与修正时机，避免终局补救掩盖漏检；内部信号须由结果校准。多过程奖励器按监督与评分差异融合，终局可严验时先比较成功模仿。
+9. **局部信用分配**：信用粒度须受同尺度估值保真度约束；奖励应对齐规划、步骤、分叉与修正时机，避免密集误差或终局补救掩盖漏检。内部信号须由独立优势与错误检测校准。
+   - [Fidelity-Resolution Principle：信用粒度匹配估值保真度](../../updates/2026-12-17/#fidelity-resolution-principle) · 2026-12-17
+   - [CA-VAL：自生信用信号评测](../../updates/2026-12-17/#ca-val) · 2026-12-17
    - [PRM互补性：学习式分步融合](../../updates/2026-12-15/#prm) · 2026-12-15
    - [推理修正时机三因素分解](../../updates/2026-12-15/#item-81) · 2026-12-15
    - [显式裁决驱动自纠错](../../updates/2026-12-15/#item-129) · 2026-12-15
@@ -254,7 +263,8 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
     - [S-Mind：空间令牌内化多视图几何](../../updates/2026-11-26/#s-mind) · 2026-11-26
     - [Tool-to-Self：视觉工具能力内化](../../updates/2026-11-24/#tool-to-self) · 2026-11-24
     - [GLiDE：推理蒸馏单遍决策](../../updates/2026-11-20/#glide) · 2026-11-20
-13. **领域推理脚手架**：领域与模态推理不会仅靠规模或后训练自动迁移；预训练须覆盖未知问题求解，冻结骨干时再搜索证据组合或显式预测证据与动作结果。
+13. **领域推理脚手架**：领域与模态推理不会仅靠规模或后训练自动迁移；可执行规则先行的任务生成能兼顾开放性、标签核验与捷径抑制，冻结骨干时再搜索或预测证据与动作结果。
+    - [RuleZero：规则优先视觉自博弈](../../updates/2026-12-17/#rulezero) · 2026-12-17
     - [VideoGym：七级视频推理泛化评测](../../updates/2026-12-16/#videogym) · 2026-12-16
     - [Vectaix C1：双语化学推理融合](../../updates/2026-12-10/#vectaix-c1) · 2026-12-10
     - [AGER：证书引导证据复查](../../updates/2026-12-09/#ager) · 2026-12-09
@@ -274,7 +284,8 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
     - [APT：冻结骨干的架构后训练](../../updates/2026-12-03/#apt) · 2026-12-03
     - [Latent Merger：潜空间LoRA合并](../../updates/2026-11-26/#latent-merger-lora) · 2026-11-26
     - [Structure Over Scale：结构化适配防秩坍缩](../../updates/2026-11-23/#structure-over-scale) · 2026-11-23
-15. **成本、稳健与溯源评测**：评测须报告准确率、Token、时延、显存和单位成本；能力扩展要跨采样预算超过精确盲猜基线。用扰动、格式消融、因果干预与跨模型迁移查捷径，并开放过程资产审计污染。
+15. **成本、稳健与溯源评测**：评测须同时披露测试框架、准确率、Token、时延、显存、单位成本与采样预算；能力扩展要超过精确盲猜基线。用扰动、消融、因果干预和跨模型迁移查捷径，并开放过程资产。
+    - [GPT-6.3 Astra：框架敏感的ARC新纪录](../../updates/2026-12-17/#gpt-6-3-astra-arc) · 2026-12-17
     - [精确运气基线判别能力扩展](../../updates/2026-12-15/#item-128) · 2026-12-15
     - [Beyond Loop Escape：循环视野截断编辑](../../updates/2026-12-15/#beyond-loop-escape) · 2026-12-15
     - [FM-Pochi-32B：全流程开放数学推理](../../updates/2026-12-12/#fm-pochi-32b) · 2026-12-12
@@ -289,7 +300,7 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
     - [Online Learning for LLMs：激活保留免重放训练](../../updates/2026-12-01/#online-learning-for-llms) · 2026-12-01
     - [Gemini 4 Neon：低成本高分推理](../../updates/2026-11-25/#gemini-4-neon) · 2026-11-25
     - [Gemini 4 Hydrogen：半量Token高分推理](../../updates/2026-11-21/#gemini-4-hydrogen-token) · 2026-11-21
-<!-- experience-seen: 2026-12-10/double-take-grpo 2026-12-10/edit 2026-12-10/knack 2026-12-10/proofkv-kv 2026-12-10/readmi 2026-12-10/sophon-realtime-v2 2026-12-10/stopped-sum 2026-12-10/vec-tta 2026-12-10/vectaix-c1 2026-12-11/cored 2026-12-11/mimimo 2026-12-12/explain-first-abstain-less 2026-12-12/fm-pochi-32b 2026-12-12/heco 2026-12-12/item-46 2026-12-12/loopbit 2026-12-12/opsd 2026-12-12/processlid 2026-12-12/rti 2026-12-13/openai 2026-12-13/wise-grpo 2026-12-15/apex 2026-12-15/beyond-loop-escape 2026-12-15/bop 2026-12-15/bubbletune 2026-12-15/entropy-ledger 2026-12-15/flex 2026-12-15/in-place-ttt 2026-12-15/item-128 2026-12-15/item-129 2026-12-15/item-81 2026-12-15/livespace 2026-12-15/mo3 2026-12-15/notes-to-self 2026-12-15/prm 2026-12-15/riverbio 2026-12-15/sens 2026-12-15/steernavy 2026-12-15/tasr 2026-12-15/tfm-as-policy 2026-12-15/variable-loop-transformer 2026-12-16/ajug 2026-12-16/bdrl 2026-12-16/circuit 2026-12-16/item-50 2026-12-16/kerf 2026-12-16/mad 2026-12-16/mincpsd 2026-12-16/mras-wm 2026-12-16/sumeru-4b 2026-12-16/videogym 2026-12-17/evoreasoner -->
+<!-- experience-seen: 2026-12-10/double-take-grpo 2026-12-10/edit 2026-12-10/knack 2026-12-10/proofkv-kv 2026-12-10/readmi 2026-12-10/sophon-realtime-v2 2026-12-10/stopped-sum 2026-12-10/vec-tta 2026-12-10/vectaix-c1 2026-12-11/cored 2026-12-11/mimimo 2026-12-12/explain-first-abstain-less 2026-12-12/fm-pochi-32b 2026-12-12/heco 2026-12-12/item-46 2026-12-12/loopbit 2026-12-12/opsd 2026-12-12/processlid 2026-12-12/rti 2026-12-13/openai 2026-12-13/wise-grpo 2026-12-15/apex 2026-12-15/beyond-loop-escape 2026-12-15/bop 2026-12-15/bubbletune 2026-12-15/entropy-ledger 2026-12-15/flex 2026-12-15/in-place-ttt 2026-12-15/item-128 2026-12-15/item-129 2026-12-15/item-81 2026-12-15/livespace 2026-12-15/mo3 2026-12-15/notes-to-self 2026-12-15/prm 2026-12-15/riverbio 2026-12-15/sens 2026-12-15/steernavy 2026-12-15/tasr 2026-12-15/tfm-as-policy 2026-12-15/variable-loop-transformer 2026-12-16/ajug 2026-12-16/bdrl 2026-12-16/circuit 2026-12-16/item-50 2026-12-16/kerf 2026-12-16/mad 2026-12-16/mincpsd 2026-12-16/mras-wm 2026-12-16/sumeru-4b 2026-12-16/videogym 2026-12-17/ca-val 2026-12-17/evoreasoner 2026-12-17/fidelity-resolution-principle 2026-12-17/gpt-6-3-astra-arc 2026-12-17/hebbian-update 2026-12-17/item-95 2026-12-17/rulezero 2026-12-17/skipstop 2026-12-17/soft 2026-12-17/tacit 2026-12-17/visualreasoninggym 2026-12-17/wsp -->
 <!-- research-experience:end -->
 
 ## 相关工作
