@@ -118,8 +118,9 @@ EvolveLLM 是关于**大语言模型自我进化 / 自我改进**的通用研究
    - [Recursa：递归自我改进的基础模型系统](../../updates/2026-11-06/#recursa) · 2026-11-06
    - [跨任务耦合驱动无监督 RLVR 策略坍缩](../../updates/2026-10-29/#rlvr) · 2026-10-29
    - [CaLLM：基于非参数适配器路由的持续适应](../../updates/2026-10-29/#callm) · 2026-10-29
-5. **巩固与能力回放**：持续更新要先区分表征平移、读出错配、塑性丧失与真实遗忘；回放应覆盖旧任务完整输出分布，无回放时可用梯度技能分解定向保护旧能力。
+5. **巩固与能力回放**：持续更新要先区分表征平移、读出错配、塑性丧失与真实遗忘；回放应覆盖旧任务完整输出分布。无回放时可用梯度技能分解保护旧能力，并审计坐标级冲突，避免全局抵消掩盖偏好漂移。
    - [GSD：梯度技能方向防遗忘](../../updates/2026-12-17/#gsd) · 2026-12-17
+   - [Coordinate Mortality：坐标级偏好漂移控制](../../updates/2026-12-17/#coordinate-mortality) · 2026-12-17
    - [TASR：任务感知自回放](../../updates/2026-12-15/#tasr) · 2026-12-15
    - [TopoLearner：拓扑引导持续学习](../../updates/2026-12-12/#topolearner) · 2026-12-12
    - [R³-LoRA：LoRA方向动态重配](../../updates/2026-12-12/#r-lora-lora) · 2026-12-12
@@ -194,6 +195,7 @@ EvolveLLM 是关于**大语言模型自我进化 / 自我改进**的通用研究
    - [LatentWeave：面向多模态推理的测试时潜变量优化](../../updates/2026-10-30/#latentweave) · 2026-10-30
    - [Select-TTT：查询条件化的选择性快速权重更新](../../updates/2026-10-29/#select-ttt) · 2026-10-29
 9. **验证驱动测试扩展**：长上下文可先局部草拟再整体重写；单题适应可用失败反馈重塑解码。验证可靠时，显式呈现裁决、边际与一致性可减少误接受；口述置信度仍须独立验收。
+   - [MBCC：答案竞争式内部纠偏](../../updates/2026-12-17/#mbcc) · 2026-12-17
    - [显式裁决驱动自纠错](../../updates/2026-12-15/#item-129) · 2026-12-15
    - [CoRed：失败驱动的分布重塑](../../updates/2026-12-11/#cored) · 2026-12-11
    - [文档级翻译：草稿重写缓解上下文退化](../../updates/2026-12-09/#item-71) · 2026-12-09
@@ -256,7 +258,7 @@ EvolveLLM 是关于**大语言模型自我进化 / 自我改进**的通用研究
     - [CoEvoBench：模型与脚手架协同演化](../../updates/2026-11-23/#coevobench) · 2026-11-23
     - [Piccolo：模型数据协同自进化](../../updates/2026-11-20/#piccolo) · 2026-11-20
     - [Evo²：权重与Harness协同进化](../../updates/2026-11-20/#evo-harness) · 2026-11-20
-<!-- experience-seen: 2026-12-10/double-take-grpo 2026-12-10/knack 2026-12-10/rgsp 2026-12-11/c-vis 2026-12-11/cored 2026-12-11/erasure-index 2026-12-11/rsi 2026-12-12/opsd 2026-12-12/r-lora-lora 2026-12-12/topolearner 2026-12-15/astraforge 2026-12-15/aware 2026-12-15/deepseek-v4-1-flash-1214 2026-12-15/delay-aware-opd 2026-12-15/item-129 2026-12-15/m-rsi 2026-12-15/ra-eval 2026-12-15/rubric-as-a-variable 2026-12-15/sens 2026-12-15/tasr 2026-12-15/variable-loop-transformer 2026-12-15/waverl 2026-12-16/core-alignment 2026-12-16/zevo 2026-12-17/evodrl 2026-12-17/gsd 2026-12-17/hebbian-update 2026-12-17/rulezero 2026-12-17/sage-evolve 2026-12-17/when-does-continual-learning-require-lea 2026-12-17/wsp -->
+<!-- experience-seen: 2026-12-10/double-take-grpo 2026-12-10/knack 2026-12-10/rgsp 2026-12-11/c-vis 2026-12-11/cored 2026-12-11/erasure-index 2026-12-11/rsi 2026-12-12/opsd 2026-12-12/r-lora-lora 2026-12-12/topolearner 2026-12-15/astraforge 2026-12-15/aware 2026-12-15/deepseek-v4-1-flash-1214 2026-12-15/delay-aware-opd 2026-12-15/item-129 2026-12-15/m-rsi 2026-12-15/ra-eval 2026-12-15/rubric-as-a-variable 2026-12-15/sens 2026-12-15/tasr 2026-12-15/variable-loop-transformer 2026-12-15/waverl 2026-12-16/core-alignment 2026-12-16/zevo 2026-12-17/coordinate-mortality 2026-12-17/evodrl 2026-12-17/gsd 2026-12-17/hebbian-update 2026-12-17/mbcc 2026-12-17/rulezero 2026-12-17/sage-evolve 2026-12-17/when-does-continual-learning-require-lea 2026-12-17/wsp -->
 <!-- research-experience:end -->
 
 ## 相关工作

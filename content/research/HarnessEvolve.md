@@ -45,7 +45,8 @@ toc = true
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **模型接口耦合**：固定模型跨Harness比较会混淆接口上限与策略适配；应报告同接口横比、跨接口迁移矩阵及历代配对。轻量权重适配可吸收协议差异，但须单列训练预算与增益。
+1. **模型接口耦合**：固定模型跨Harness比较会混淆接口上限与策略适配；应报告同接口横比、跨接口迁移矩阵及历代配对。训练保留多种编排，适配须单列预算与增益。
+   - [MORL：多编排联合强化学习](../../updates/2026-12-17/#morl) · 2026-12-17
    - [Sakana Code 与 Fugu Max v2：模型框架协同编排](../../updates/2026-12-15/#sakana-code-fugu-max-v2) · 2026-12-15
    - [ColorGUI：模型脚手架协同演化](../../updates/2026-12-15/#colorgui) · 2026-12-15
    - [Harness Adapters：轻量权重适配Agent工具](../../updates/2026-12-09/#harness-adapters-agent) · 2026-12-09
@@ -158,7 +159,8 @@ toc = true
    - [静默评测工具错误导致智能体排行榜重排](../../updates/2026-11-06/#item-67) · 2026-11-06
    - [VeriCUA：以智能体探索验证计算机操作智能体](../../updates/2026-10-30/#vericua) · 2026-10-30
    - [EnvOS：动态环境下计算机使用智能体的审计与证据评估](../../updates/2026-10-30/#envos) · 2026-10-30
-4. **过程结果双验**：工具任务不能只验最终输出；须以独立验收和语义变异验证中间状态、流程、权限与证据义务。代码须在累积状态上验选择性修订、非回归和合并就绪；不可逆写操作隔离试运行并以执行证据门控。
+4. **过程结果双验**：工具与具身任务不能只验最终输出；须独立验证中间状态、流程、权限与证据义务。代码在累积状态上验非回归；不可逆动作先预演后果，并以执行证据门控。
+   - [ARISE：自进化技能树动作预演](../../updates/2026-12-17/#arise) · 2026-12-17
    - [ToolVisor：接口虚拟化推测执行](../../updates/2026-12-16/#toolvisor) · 2026-12-16
    - [累积状态下的软件智能体评测](../../updates/2026-12-16/#item-30) · 2026-12-16
    - [SWE-KERNEL-BENCH：生产级动态内核评测](../../updates/2026-12-15/#swe-kernel-bench) · 2026-12-15
@@ -482,7 +484,7 @@ toc = true
     - [智能体恢复审计：公开报告证据评估](../../updates/2026-11-24/#item-60) · 2026-11-24
     - [AgentFaultBench：状态验证式故障恢复评测](../../updates/2026-11-17/#agentfaultbench) · 2026-11-17
     - [ReTrace：以目标导向动作重放评测计算机操作智能体恢复能力](../../updates/2026-11-04/#retrace) · 2026-11-04
-<!-- experience-seen: 2026-12-10/a2si 2026-12-10/minimax-code 2026-12-10/rhi 2026-12-11/activation-contexts 2026-12-11/evohint 2026-12-11/harnessworld 2026-12-11/searchevo 2026-12-11/spec2repo 2026-12-12/assay 2026-12-12/harnessweaver 2026-12-12/item-78 2026-12-12/penguinharness-harness 2026-12-12/rsigames-play 2026-12-12/search-engine-bench 2026-12-13/agentopt 2026-12-15/airun-mcp 2026-12-15/claude-code-eval-builder-bug 2026-12-15/cogrow 2026-12-15/colorgui 2026-12-15/cyberplayground 2026-12-15/endless-harness 2026-12-15/harnesskg 2026-12-15/ich 2026-12-15/item-105 2026-12-15/m-rsi 2026-12-15/onus 2026-12-15/ps-harness 2026-12-15/rsi 2026-12-15/rsi-icd 2026-12-15/rsi-verifier 2026-12-15/sakana-code-fugu-max-v2 2026-12-15/swe-kernel-bench 2026-12-15/thinker-rsi 2026-12-16/aeif 2026-12-16/atomharness 2026-12-16/camel 2026-12-16/inframaint-npu 2026-12-16/item-30 2026-12-16/item-54 2026-12-16/toolvisor 2026-12-17/anchoropt 2026-12-17/auraworld 2026-12-17/foamrsi 2026-12-17/lcm-x 2026-12-17/navrsi 2026-12-17/pinpatch 2026-12-17/roller-harness 2026-12-17/skillskepticbench 2026-12-17/which-vllm-lora -->
+<!-- experience-seen: 2026-12-10/a2si 2026-12-10/minimax-code 2026-12-10/rhi 2026-12-11/activation-contexts 2026-12-11/evohint 2026-12-11/harnessworld 2026-12-11/searchevo 2026-12-11/spec2repo 2026-12-12/assay 2026-12-12/harnessweaver 2026-12-12/item-78 2026-12-12/penguinharness-harness 2026-12-12/rsigames-play 2026-12-12/search-engine-bench 2026-12-13/agentopt 2026-12-15/airun-mcp 2026-12-15/claude-code-eval-builder-bug 2026-12-15/cogrow 2026-12-15/colorgui 2026-12-15/cyberplayground 2026-12-15/endless-harness 2026-12-15/harnesskg 2026-12-15/ich 2026-12-15/item-105 2026-12-15/m-rsi 2026-12-15/onus 2026-12-15/ps-harness 2026-12-15/rsi 2026-12-15/rsi-icd 2026-12-15/rsi-verifier 2026-12-15/sakana-code-fugu-max-v2 2026-12-15/swe-kernel-bench 2026-12-15/thinker-rsi 2026-12-16/aeif 2026-12-16/atomharness 2026-12-16/camel 2026-12-16/inframaint-npu 2026-12-16/item-30 2026-12-16/item-54 2026-12-16/toolvisor 2026-12-17/anchoropt 2026-12-17/arise 2026-12-17/auraworld 2026-12-17/foamrsi 2026-12-17/lcm-x 2026-12-17/morl 2026-12-17/navrsi 2026-12-17/pinpatch 2026-12-17/roller-harness 2026-12-17/skillskepticbench 2026-12-17/which-vllm-lora -->
 <!-- research-experience:end -->
 
 ## 相关工作

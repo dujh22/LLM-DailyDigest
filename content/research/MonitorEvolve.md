@@ -77,7 +77,8 @@ toc = true
    - [网络攻防智能体监控：量表锚点消融评测](../../updates/2026-12-01/#item-192) · 2026-12-01
    - [OpenAI预训练曲线：AI辅助模型设计](../../updates/2026-11-23/#openai-ai) · 2026-11-23
    - [METR：长任务能力3.6月翻倍](../../updates/2026-11-23/#metr-3-6) · 2026-11-23
-4. **持久状态更新审计**：参数、记忆、经验写入、回滚及训练回流都属更新攻击面，须审计来源、版本差异、写入权限与因果影响。遗忘验收还应测试残留与采样泄露。
+4. **持久状态更新审计**：参数、记忆、经验写入、回滚、训练回流及训练设施访问都属更新攻击面，须审计来源、版本差异、权限、资源调用与因果影响。遗忘验收还应测试残留与采样泄露。
+   - [CMFT防控：训练基础设施监控协议](../../updates/2026-12-17/#cmft) · 2026-12-17
    - [Claude 风险案例：记忆回滚绕过监控](../../updates/2026-12-12/#claude) · 2026-12-12
    - [编码智能体的权重事实隐藏与恢复](../../updates/2026-12-11/#item-32) · 2026-12-11
    - [更新感知推理：预判后续训练影响](../../updates/2026-12-09/#item-15) · 2026-12-09
@@ -165,7 +166,7 @@ toc = true
     - [2026年十大RSI论文：可信自改进路线图](../../updates/2026-12-08/#2026-rsi) · 2026-12-08
     - [BranchCert：随时有效的轮次认证](../../updates/2026-12-01/#branchcert) · 2026-12-01
     - [SealedLoop：环外密封评判](../../updates/2026-11-26/#sealedloop) · 2026-11-26
-<!-- experience-seen: 2026-12-10/gait 2026-12-11/item-32 2026-12-11/model4 2026-12-11/select-trust 2026-12-12/cameo 2026-12-12/claude 2026-12-12/d-test 2026-12-12/model-7 2026-12-12/recoverability 2026-12-15/automating-auditing-games-of-sandbagging 2026-12-15/awe 2026-12-15/dualcontract-bench 2026-12-15/item-135 2026-12-15/locked-out 2026-12-15/rsi-audit 2026-12-16/aeif 2026-12-16/claude 2026-12-16/item-10 2026-12-16/item-52 2026-12-16/item-54 2026-12-17/automated-auditing 2026-12-17/falselead 2026-12-17/item-21 2026-12-17/item-59 2026-12-17/reckless-self-improvement-ai -->
+<!-- experience-seen: 2026-12-10/gait 2026-12-11/item-32 2026-12-11/model4 2026-12-11/select-trust 2026-12-12/cameo 2026-12-12/claude 2026-12-12/d-test 2026-12-12/model-7 2026-12-12/recoverability 2026-12-15/automating-auditing-games-of-sandbagging 2026-12-15/awe 2026-12-15/dualcontract-bench 2026-12-15/item-135 2026-12-15/locked-out 2026-12-15/rsi-audit 2026-12-16/aeif 2026-12-16/claude 2026-12-16/item-10 2026-12-16/item-52 2026-12-16/item-54 2026-12-17/automated-auditing 2026-12-17/cmft 2026-12-17/falselead 2026-12-17/item-21 2026-12-17/item-59 2026-12-17/reckless-self-improvement-ai -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -85,6 +85,7 @@ toc = true
    - [智元 Genie Master 在便利店跑通具身递归自我改进](../../updates/2026-10-29/#genie-master) · 2026-10-29
 2. **潜在未来建模**：规划用视觉或稠密4D几何，控制对齐动作分块，鲁棒表征用未来结构。测试时适应须快慢分治；候选共享物理校正但保留接触差异，并覆盖反事实与长时域，以回报门控。
    - [TouchCompass：分层视触觉闭环](../../updates/2026-12-17/#touchcompass) · 2026-12-17
+   - [ARISE：自进化技能树动作预演](../../updates/2026-12-17/#arise) · 2026-12-17
    - [TAM：点追踪器迁移操作策略](../../updates/2026-12-16/#tam) · 2026-12-16
    - [MRAS-WM：动作反馈式测试时适应](../../updates/2026-12-16/#mras-wm) · 2026-12-16
    - [AuxGeoWAM：非依赖式几何去噪监督](../../updates/2026-12-16/#auxgeowam) · 2026-12-16
@@ -176,6 +177,7 @@ toc = true
    - [经验共享与策略复用干扰](../../updates/2026-12-01/#item-133) · 2026-12-01
    - [清华联合无问芯穹、智元提出机器人群体经验学习范式 CEL](../../updates/2026-10-30/#cel) · 2026-10-30
 10. **结构化经验复用**：经验须核验事实并联合演化内容与依赖；长程记忆用紧凑工作状态维持连续性，仅在可验证语义变化时写入可检索证据，并以后见效用筛选。技能存为可组合程序或语义动作块。
+    - [ARISE：自进化技能树动作预演](../../updates/2026-12-17/#arise) · 2026-12-17
     - [WB-RSI：冻结权重的全身自进化](../../updates/2026-12-16/#wb-rsi) · 2026-12-16
     - [AGenCode：智能体合成泛化代码策略](../../updates/2026-12-16/#agencode) · 2026-12-16
     - [OpenSauce：显式技能跨机器人迁移](../../updates/2026-12-15/#opensauce) · 2026-12-15
@@ -284,7 +286,7 @@ toc = true
     - [OVOGO：离线价值引导生成优化](../../updates/2026-11-25/#ovogo) · 2026-11-25
     - [JKO-GRPO：Wasserstein近端更新](../../updates/2026-11-25/#jko-grpo-wasserstein) · 2026-11-25
     - [强化学习扩展通用机器人策略的多任务改进能力](../../updates/2026-11-06/#item-25) · 2026-11-06
-<!-- experience-seen: 2026-12-10/adarsi 2026-12-10/dexwam 2026-12-10/edit 2026-12-10/herm-vla 2026-12-10/hy-embodied-apexio-1-0 2026-12-10/robomemo 2026-12-11/kairos-3-2 2026-12-11/phycoder 2026-12-11/robot-daily-exam 2026-12-11/roma 2026-12-12/aha-3d 2026-12-12/ec-scac 2026-12-12/emelia 2026-12-12/graphgit 2026-12-12/midivla 2026-12-12/pyrua-coder-1-0 2026-12-12/real2worlds2real 2026-12-12/the-vase-test 2026-12-13/driveverse 2026-12-15/echo-roboworld 2026-12-15/item-113 2026-12-15/opal 2026-12-15/opensauce 2026-12-15/repract 2026-12-15/reshaping-action-flow 2026-12-15/robotic-reward-r1 2026-12-15/superart 2026-12-15/thinker-rsi 2026-12-15/worldedit 2026-12-16/agencode 2026-12-16/atomharness 2026-12-16/auxgeowam 2026-12-16/gist 2026-12-16/inspatio-r2s2r 2026-12-16/lento-1-0 2026-12-16/mras-wm 2026-12-16/self-shot 2026-12-16/tam 2026-12-16/wb-rsi 2026-12-17/act2see 2026-12-17/capabilitybench 2026-12-17/glancer 2026-12-17/item-13 2026-12-17/item-19 2026-12-17/roborsibench 2026-12-17/touchcompass -->
+<!-- experience-seen: 2026-12-10/adarsi 2026-12-10/dexwam 2026-12-10/edit 2026-12-10/herm-vla 2026-12-10/hy-embodied-apexio-1-0 2026-12-10/robomemo 2026-12-11/kairos-3-2 2026-12-11/phycoder 2026-12-11/robot-daily-exam 2026-12-11/roma 2026-12-12/aha-3d 2026-12-12/ec-scac 2026-12-12/emelia 2026-12-12/graphgit 2026-12-12/midivla 2026-12-12/pyrua-coder-1-0 2026-12-12/real2worlds2real 2026-12-12/the-vase-test 2026-12-13/driveverse 2026-12-15/echo-roboworld 2026-12-15/item-113 2026-12-15/opal 2026-12-15/opensauce 2026-12-15/repract 2026-12-15/reshaping-action-flow 2026-12-15/robotic-reward-r1 2026-12-15/superart 2026-12-15/thinker-rsi 2026-12-15/worldedit 2026-12-16/agencode 2026-12-16/atomharness 2026-12-16/auxgeowam 2026-12-16/gist 2026-12-16/inspatio-r2s2r 2026-12-16/lento-1-0 2026-12-16/mras-wm 2026-12-16/self-shot 2026-12-16/tam 2026-12-16/wb-rsi 2026-12-17/act2see 2026-12-17/arise 2026-12-17/capabilitybench 2026-12-17/glancer 2026-12-17/item-13 2026-12-17/item-19 2026-12-17/roborsibench 2026-12-17/touchcompass -->
 <!-- research-experience:end -->
 
 ## 相关工作

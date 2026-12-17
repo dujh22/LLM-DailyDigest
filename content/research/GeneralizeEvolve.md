@@ -101,9 +101,10 @@ toc = true
    - [Meta提出路由式持续学习架构Routed CL](../../updates/2026-11-03/#meta-routed-cl) · 2026-11-03
    - [CaRE：扩展至300+任务的持续学习架构](../../updates/2026-11-03/#care-300) · 2026-11-03
    - [CaLLM：基于非参数适配器路由的持续适应](../../updates/2026-10-29/#callm) · 2026-10-29
-4. **更新前控险后巩固**：持续更新前先界定行为变化、分布重叠与覆盖风险；更新中按可命名技能方向定向保护，并以表征几何预警或纠正泛化停滞；更新后回放并验域外累积能力。
+4. **更新前控险后巩固**：持续更新前先界定行为变化、分布重叠与覆盖风险；更新中按技能方向或坐标冲突定向保护，以表征几何预警泛化停滞；更新后回放并验域外累积能力。
    - [R2G：结构排斥加速顿悟泛化](../../updates/2026-12-17/#r2g) · 2026-12-17
    - [GSD：梯度技能方向防遗忘](../../updates/2026-12-17/#gsd) · 2026-12-17
+   - [Coordinate Mortality：坐标级偏好漂移控制](../../updates/2026-12-17/#coordinate-mortality) · 2026-12-17
    - [Manifold Recrystallization：流形相变预警能力崩塌](../../updates/2026-12-16/#manifold-recrystallization) · 2026-12-16
    - [COMPASS：组件级诊断与定向保护](../../updates/2026-12-16/#compass) · 2026-12-16
    - [TASR：任务感知自回放](../../updates/2026-12-15/#tasr) · 2026-12-15
@@ -278,7 +279,8 @@ toc = true
     - [谁为模型复制的知识买单？Rogers 悖论下的模型坍缩](../../updates/2026-11-05/#rogers) · 2026-11-05
 12. **按交互预算训练**：多轮RL主要增强错误恢复和长程韧性，且收益依赖交互预算；训练时混合预算，并按预算分层报告表现。
     - [多轮强化学习究竟提升了 LLM 智能体的什么能力？](../../updates/2026-11-05/#llm-3) · 2026-11-05
-13. **脚手架能力回迁**：脚手架演化应对比成败轨迹并锚定当前执行证据；小样本修改须同时门控复杂度、语义泛化与非回归，部署前再将能力回迁到无辅助策略。
+13. **脚手架能力回迁**：脚手架演化应保留多种编排并对比成败轨迹，锚定当前执行证据；修改须门控复杂度、语义泛化与非回归，部署前将能力回迁到无辅助策略。
+    - [MORL：多编排联合强化学习](../../updates/2026-12-17/#morl) · 2026-12-17
     - [Variable-Loop Transformer：深层自教浅层](../../updates/2026-12-15/#variable-loop-transformer) · 2026-12-15
     - [RSI-Verifier：双阶段校准验证](../../updates/2026-12-15/#rsi-verifier) · 2026-12-15
     - [IPD：迭代提示蒸馏域适配](../../updates/2026-12-08/#ipd) · 2026-12-08
@@ -312,7 +314,7 @@ toc = true
     - [SelfImprove-Bench：自改进智能体泛化能力评测](../../updates/2026-11-06/#selfimprove-bench) · 2026-11-06
     - [SARBLOH：空间感知主导 ARC-AGI-3 交互推理](../../updates/2026-11-06/#sarbloh-arc-agi-3) · 2026-11-06
     - [规模化 ConceptARC：评估推理模型的概念理解](../../updates/2026-11-06/#conceptarc) · 2026-11-06
-<!-- experience-seen: 2026-12-10/skill-discovery 2026-12-10/the-factorization-was-the-circuit-crt 2026-12-10/vac 2026-12-10/vec-tta 2026-12-11/cored 2026-12-11/erasure-index 2026-12-12/adabfm 2026-12-12/errorbook-rsi 2026-12-12/explain-first-abstain-less 2026-12-12/item-46 2026-12-12/item-62 2026-12-12/item-67 2026-12-12/opsd 2026-12-12/r-lora-lora 2026-12-12/rsi-exam 2026-12-12/topolearner 2026-12-13/isocal-tta 2026-12-13/scepa 2026-12-15/astraforge 2026-12-15/beyond-loop-escape 2026-12-15/delay-aware-opd 2026-12-15/illusion-of-progress 2026-12-15/in-place-ttt 2026-12-15/item-106 2026-12-15/item-128 2026-12-15/item-64 2026-12-15/ra-eval 2026-12-15/roar 2026-12-15/rsi-drift 2026-12-15/rsi-verifier 2026-12-15/sza 2026-12-15/tasr 2026-12-15/variable-loop-transformer 2026-12-16/compass 2026-12-16/freta 2026-12-16/manifold-recrystallization 2026-12-16/mras-wm 2026-12-16/post-training-arithmetic 2026-12-16/tam 2026-12-16/videogym 2026-12-17/arma 2026-12-17/borsi 2026-12-17/gpt-6-3-astra-arc 2026-12-17/gsd 2026-12-17/hebbian-update 2026-12-17/item-32 2026-12-17/item-69 2026-12-17/r2g 2026-12-17/roborsibench 2026-12-17/sage-evolve 2026-12-17/soft 2026-12-17/when-does-continual-learning-require-lea -->
+<!-- experience-seen: 2026-12-10/skill-discovery 2026-12-10/the-factorization-was-the-circuit-crt 2026-12-10/vac 2026-12-10/vec-tta 2026-12-11/cored 2026-12-11/erasure-index 2026-12-12/adabfm 2026-12-12/errorbook-rsi 2026-12-12/explain-first-abstain-less 2026-12-12/item-46 2026-12-12/item-62 2026-12-12/item-67 2026-12-12/opsd 2026-12-12/r-lora-lora 2026-12-12/rsi-exam 2026-12-12/topolearner 2026-12-13/isocal-tta 2026-12-13/scepa 2026-12-15/astraforge 2026-12-15/beyond-loop-escape 2026-12-15/delay-aware-opd 2026-12-15/illusion-of-progress 2026-12-15/in-place-ttt 2026-12-15/item-106 2026-12-15/item-128 2026-12-15/item-64 2026-12-15/ra-eval 2026-12-15/roar 2026-12-15/rsi-drift 2026-12-15/rsi-verifier 2026-12-15/sza 2026-12-15/tasr 2026-12-15/variable-loop-transformer 2026-12-16/compass 2026-12-16/freta 2026-12-16/manifold-recrystallization 2026-12-16/mras-wm 2026-12-16/post-training-arithmetic 2026-12-16/tam 2026-12-16/videogym 2026-12-17/arma 2026-12-17/borsi 2026-12-17/coordinate-mortality 2026-12-17/gpt-6-3-astra-arc 2026-12-17/gsd 2026-12-17/hebbian-update 2026-12-17/item-32 2026-12-17/item-69 2026-12-17/morl 2026-12-17/r2g 2026-12-17/roborsibench 2026-12-17/sage-evolve 2026-12-17/soft 2026-12-17/when-does-continual-learning-require-lea -->
 <!-- research-experience:end -->
 
 ## 相关工作

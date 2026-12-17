@@ -93,6 +93,7 @@ toc = true
    - [Select-TTT：查询条件化的选择性快速权重更新](../../updates/2026-10-29/#select-ttt) · 2026-10-29
 2. **写入期结构化**：写入时完成事件、角色归属、目标约束、协作关系与跨模态证据绑定并保留原文；检索边界可沿共同对象或已发现证据动态扩展，避免固定单元和预摘要丢失细节。
    - [VeriMA：分层记忆与波形修复](../../updates/2026-12-17/#verima) · 2026-12-17
+   - [My Mom Is Not Your Mom：上下文指称误合并评测](../../updates/2026-12-17/#my-mom-is-not-your-mom) · 2026-12-17
    - [RoMem：角色归属式协作记忆](../../updates/2026-12-12/#romem) · 2026-12-12
    - [LoopWriter：关键点与本体闭环学习](../../updates/2026-12-12/#loopwriter) · 2026-12-12
    - [MGTM：时序局部性树记忆](../../updates/2026-12-10/#mgtm) · 2026-12-10
@@ -126,6 +127,7 @@ toc = true
    - [TrawMem：面向任务角色自适应工作空间的智能体记忆](../../updates/2026-10-29/#trawmem) · 2026-10-29
    - [ETAMem：面向长期对话智能体的异构记忆解耦与对齐](../../updates/2026-10-29/#etamem) · 2026-10-29
 3. **证据溯源与验真**：长期记忆应保留来源、时态、原始证据及执行结果；未验证输出可供当步使用，但跨步复用须经更严格准入，未决假设持续修订，证据不足时拒绝裁决。
+   - [CertMem：确定答案式可靠记忆](../../updates/2026-12-17/#certmem) · 2026-12-17
    - [DGMA：去相关门控记忆修复](../../updates/2026-12-15/#dgma) · 2026-12-15
    - [ADMIT：证据门控记忆准入](../../updates/2026-12-15/#admit) · 2026-12-15
    - [RSIGames-Play：回执驱动跨局学习](../../updates/2026-12-12/#rsigames-play) · 2026-12-12
@@ -323,6 +325,7 @@ toc = true
 8. **双时标记忆协同**：易变状态与保真证据宜留在外部快记忆，稳定规律可固化为慢状态或参数；复用预训练参数作快记忆可能被能力保护抑制，须隔离验证实际利用并仲裁冲突。
    - [Tacit：前向伪梯度文档内化](../../updates/2026-12-17/#tacit) · 2026-12-17
    - [SOFT：会话快权重自蒸馏](../../updates/2026-12-17/#soft) · 2026-12-17
+   - [Online Context Distillation：单前向在线LoRA蒸馏](../../updates/2026-12-17/#online-context-distillation-lora) · 2026-12-17
    - [Hebbian Update：推理时关联学习](../../updates/2026-12-17/#hebbian-update) · 2026-12-17
    - [FWEM：快速权重外部记忆](../../updates/2026-12-17/#fwem) · 2026-12-17
    - [In-Place TTT：快权重利用受限](../../updates/2026-12-15/#in-place-ttt) · 2026-12-15
@@ -590,7 +593,7 @@ toc = true
     - [智能体需要睡眠吗？睡眠启发的记忆巩固](../../updates/2026-11-06/#item-129) · 2026-11-06
     - [Reglos：递归自我改进的自演化个人记忆智能体](../../updates/2026-11-05/#reglos) · 2026-11-05
     - [EvoGuard：缓解在线技能演化中的性能退化](../../updates/2026-11-05/#evoguard) · 2026-11-05
-<!-- experience-seen: 2026-12-10/dec-mem 2026-12-10/herm-vla 2026-12-10/mgtm 2026-12-10/post-graph-rag 2026-12-10/proofkv-kv 2026-12-10/robomemo 2026-12-11/catch 2026-12-11/experiencereaderbench 2026-12-11/memo 2026-12-11/opsdm 2026-12-11/robot-daily-exam 2026-12-11/sacd 2026-12-12/aptmem 2026-12-12/b-mem 2026-12-12/claude 2026-12-12/fdabench2 2026-12-12/graphgit 2026-12-12/guardmem 2026-12-12/heco 2026-12-12/item-90 2026-12-12/llm 2026-12-12/loopwriter 2026-12-12/r-lora-lora 2026-12-12/revision-ready-memory 2026-12-12/romem 2026-12-12/rsigames-play 2026-12-12/sgf 2026-12-15/activim 2026-12-15/admit 2026-12-15/attention-spoils-recurrence 2026-12-15/beyond-recall 2026-12-15/bop 2026-12-15/bubbletune 2026-12-15/build-on-recall 2026-12-15/cell-cache-c 2026-12-15/cw-kdn 2026-12-15/delta-softmax-attention 2026-12-15/dgma 2026-12-15/dxskill 2026-12-15/endless-harness 2026-12-15/experiencecompiler 2026-12-15/harnesskg 2026-12-15/impliread 2026-12-15/in-place-ttt 2026-12-15/item-168 2026-12-15/item-48 2026-12-15/langstate 2026-12-15/ledger 2026-12-15/livespace 2026-12-15/notes-to-self 2026-12-15/rai 2026-12-15/redrsi-rl 2026-12-15/ssgm 2026-12-15/uproot 2026-12-15/vel 2026-12-15/workmem 2026-12-16/item-35 2026-12-16/item-54 2026-12-16/msfc 2026-12-16/sara 2026-12-17/act2see 2026-12-17/best 2026-12-17/borsi 2026-12-17/capabilitybench 2026-12-17/dime 2026-12-17/fwem 2026-12-17/hebbian-update 2026-12-17/icsl 2026-12-17/item-77 2026-12-17/lcm-x 2026-12-17/memforage 2026-12-17/selective-memory 2026-12-17/soft 2026-12-17/t-cache 2026-12-17/tacit 2026-12-17/verima -->
+<!-- experience-seen: 2026-12-10/dec-mem 2026-12-10/herm-vla 2026-12-10/mgtm 2026-12-10/post-graph-rag 2026-12-10/proofkv-kv 2026-12-10/robomemo 2026-12-11/catch 2026-12-11/experiencereaderbench 2026-12-11/memo 2026-12-11/opsdm 2026-12-11/robot-daily-exam 2026-12-11/sacd 2026-12-12/aptmem 2026-12-12/b-mem 2026-12-12/claude 2026-12-12/fdabench2 2026-12-12/graphgit 2026-12-12/guardmem 2026-12-12/heco 2026-12-12/item-90 2026-12-12/llm 2026-12-12/loopwriter 2026-12-12/r-lora-lora 2026-12-12/revision-ready-memory 2026-12-12/romem 2026-12-12/rsigames-play 2026-12-12/sgf 2026-12-15/activim 2026-12-15/admit 2026-12-15/attention-spoils-recurrence 2026-12-15/beyond-recall 2026-12-15/bop 2026-12-15/bubbletune 2026-12-15/build-on-recall 2026-12-15/cell-cache-c 2026-12-15/cw-kdn 2026-12-15/delta-softmax-attention 2026-12-15/dgma 2026-12-15/dxskill 2026-12-15/endless-harness 2026-12-15/experiencecompiler 2026-12-15/harnesskg 2026-12-15/impliread 2026-12-15/in-place-ttt 2026-12-15/item-168 2026-12-15/item-48 2026-12-15/langstate 2026-12-15/ledger 2026-12-15/livespace 2026-12-15/notes-to-self 2026-12-15/rai 2026-12-15/redrsi-rl 2026-12-15/ssgm 2026-12-15/uproot 2026-12-15/vel 2026-12-15/workmem 2026-12-16/item-35 2026-12-16/item-54 2026-12-16/msfc 2026-12-16/sara 2026-12-17/act2see 2026-12-17/best 2026-12-17/borsi 2026-12-17/capabilitybench 2026-12-17/certmem 2026-12-17/dime 2026-12-17/fwem 2026-12-17/hebbian-update 2026-12-17/icsl 2026-12-17/item-77 2026-12-17/lcm-x 2026-12-17/looped-delta-n-gram 2026-12-17/memforage 2026-12-17/my-mom-is-not-your-mom 2026-12-17/online-context-distillation-lora 2026-12-17/selective-memory 2026-12-17/soft 2026-12-17/t-cache 2026-12-17/tacit 2026-12-17/verima -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -68,6 +68,7 @@ toc = true
    - [WeFair：基于反馈保真度的短视频个性化查询改写](../../updates/2026-11-03/#wefair) · 2026-11-03
    - [HABIT-Bench：评估智能体从长期弱证据中归纳用户习惯](../../updates/2026-10-29/#habit-bench) · 2026-10-29
 4. **证据保真记忆**：长期记忆应保留局部语境与原始证据，写入时核验来源。检索以是否改变当前回答判相关，联合请求与记忆判断边界，再核对更新与冲突。
+   - [My Mom Is Not Your Mom：上下文指称误合并评测](../../updates/2026-12-17/#my-mom-is-not-your-mom) · 2026-12-17
    - [ImpliRead：请求联合读取隐式记忆](../../updates/2026-12-15/#impliread) · 2026-12-15
    - [REMMI：检索工具化记忆组织](../../updates/2026-12-08/#remmi) · 2026-12-08
    - [LifeTrail：真实生活轨迹智能体评测](../../updates/2026-12-08/#lifetrail) · 2026-12-08
@@ -162,7 +163,7 @@ toc = true
 15. **托管导向指标**：Personal Agent应以事务托管量、完成率、长期托管留存和人工接管率衡量进化收益，而非使用时长或活跃度。
     - [Personal Agent：权限与安全拖慢商业化](../../updates/2026-12-05/#personal-agent) · 2026-12-05
     - [Personal Agent 的北极星指标：从活跃度转向事务托管](../../updates/2026-11-13/#personal-agent) · 2026-11-13
-<!-- experience-seen: 2026-12-11/opsdm 2026-12-12/psival 2026-12-15/dpo-soup 2026-12-15/gemini-agent 2026-12-15/impliread 2026-12-15/item-168 2026-12-16/simpl 2026-12-17/soft -->
+<!-- experience-seen: 2026-12-11/opsdm 2026-12-12/psival 2026-12-15/dpo-soup 2026-12-15/gemini-agent 2026-12-15/impliread 2026-12-15/item-168 2026-12-16/simpl 2026-12-17/my-mom-is-not-your-mom 2026-12-17/soft -->
 <!-- research-experience:end -->
 
 ## 相关工作

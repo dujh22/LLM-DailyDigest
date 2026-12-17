@@ -101,6 +101,7 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
    - [CMU开源Hermit：统一Harness层RSI与持续学习框架](../../updates/2026-10-30/#cmu-hermit-harness-rsi) · 2026-10-30
    - [TTME：测试时记忆演化以更低成本助力科学发现](../../updates/2026-10-29/#ttme) · 2026-10-29
 3. **经验验真再入库**：经验入库须经执行、溯源、留出证伪与对照核验，失败轨迹也可拆出已验证的局部成功；用反事实区分假设缺陷与执行干扰。资产与假设分层存放，按后续效用分配信用并保留版本。
+   - [EDL：证据驱动发现闭环](../../updates/2026-12-17/#edl) · 2026-12-17
    - [Self-Shot：自生示范式上下文学习](../../updates/2026-12-16/#self-shot) · 2026-12-16
    - [SARA：反事实假设修复](../../updates/2026-12-16/#sara) · 2026-12-16
    - [QwenPaw-Data 2.0：受审经验驱动企业分析](../../updates/2026-12-16/#qwenpaw-data-2-0) · 2026-12-16
@@ -477,6 +478,7 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
     - [EvoTeam：通过团队演化增强多智能体协作](../../updates/2026-10-30/#evoteam) · 2026-10-30
 13. **版本化原子更新**：生产系统应将经验改动拆成可回滚的局部编辑，绑定环境、接口版本与失效条件；把执行历史转为更新信号与可重放回归集，并测试跨任务演化后的延迟退化。
     - [PinPatch：免自诊断的程序修补](../../updates/2026-12-17/#pinpatch) · 2026-12-17
+    - [Frames：可版本化提示缓存帧](../../updates/2026-12-17/#frames) · 2026-12-17
     - [QwenPaw-Data 2.0：受审经验驱动企业分析](../../updates/2026-12-16/#qwenpaw-data-2-0) · 2026-12-16
     - [RSI-Drift：静默漂移下的演化评测](../../updates/2026-12-15/#rsi-drift) · 2026-12-15
     - [AIRun：失效驱动的MCP工具演化](../../updates/2026-12-15/#airun-mcp) · 2026-12-15
@@ -510,6 +512,7 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
     - [面向 LLM 智能体安全的累积式可审计护栏工具演化](../../updates/2026-11-06/#llm-3) · 2026-11-06
     - [KARMA：工业广告智能体的免训练知识原子化脚手架演化](../../updates/2026-10-30/#karma) · 2026-10-30
 14. **代理模型预筛搜索**：真实执行或状态更新成本、风险高时，先用持续校准的世界模型预测编辑的即时收益、后续选择空间与不确定性，再按价值分配执行预算。
+    - [ARISE：自进化技能树动作预演](../../updates/2026-12-17/#arise) · 2026-12-17
     - [HarnessWorld：多步前瞻式脚手架演化](../../updates/2026-12-11/#harnessworld) · 2026-12-11
     - [数字孪生验证驱动自进化](../../updates/2026-12-09/#item-108) · 2026-12-09
     - [BayesianAgent：贝叶斯优化引导演化](../../updates/2026-12-09/#bayesianagent) · 2026-12-09
@@ -529,7 +532,7 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
     - [智能体机器人自学习中的模型、技能、反馈与课程控制研究](../../updates/2026-11-12/#item-202) · 2026-11-12
     - [SARBLOH：空间感知主导 ARC-AGI-3 交互推理](../../updates/2026-11-06/#sarbloh-arc-agi-3) · 2026-11-06
     - [Reviso：面向视频字幕生成的优先级引导主动观察](../../updates/2026-11-04/#reviso) · 2026-11-04
-<!-- experience-seen: 2026-12-10/dec-mem 2026-12-10/graph-grounded-llm-agent 2026-12-10/mgtm 2026-12-11/experiencereaderbench 2026-12-11/harnessworld 2026-12-11/robot-daily-exam 2026-12-11/sacd 2026-12-12/assay 2026-12-12/b-mem 2026-12-12/caad-tcer 2026-12-12/fdabench2 2026-12-12/harnessweaver 2026-12-12/loopwriter 2026-12-12/moa 2026-12-12/real2worlds2real 2026-12-12/romem 2026-12-12/rsigames-play 2026-12-13/agentopt 2026-12-15/admit 2026-12-15/agentic-ai 2026-12-15/airun-mcp 2026-12-15/bop 2026-12-15/build-on-recall 2026-12-15/cogrow 2026-12-15/deepseek-v4-1-flash-1214 2026-12-15/dxskill 2026-12-15/endless-harness 2026-12-15/experiencecompiler 2026-12-15/habitcontroller 2026-12-15/harnesskg 2026-12-15/item-129 2026-12-15/notes-to-self 2026-12-15/onus 2026-12-15/rai 2026-12-15/redrsi-rl 2026-12-15/rsi-drift 2026-12-15/sbx 2026-12-15/skill-sec 2026-12-15/tfm-as-policy 2026-12-15/thinker-rsi 2026-12-15/vel 2026-12-15/workmem 2026-12-15/worldedit 2026-12-16/agencode 2026-12-16/autokt 2026-12-16/camel 2026-12-16/item-35 2026-12-16/msfc 2026-12-16/qwenpaw-data-2-0 2026-12-16/sara 2026-12-16/self-shot 2026-12-16/wb-rsi 2026-12-17/borsi 2026-12-17/dime 2026-12-17/icsl 2026-12-17/item-59 2026-12-17/navrsi 2026-12-17/pinpatch 2026-12-17/roversi 2026-12-17/seed 2026-12-17/skillskepticbench 2026-12-17/t-cache -->
+<!-- experience-seen: 2026-12-10/dec-mem 2026-12-10/graph-grounded-llm-agent 2026-12-10/mgtm 2026-12-11/experiencereaderbench 2026-12-11/harnessworld 2026-12-11/robot-daily-exam 2026-12-11/sacd 2026-12-12/assay 2026-12-12/b-mem 2026-12-12/caad-tcer 2026-12-12/fdabench2 2026-12-12/harnessweaver 2026-12-12/loopwriter 2026-12-12/moa 2026-12-12/real2worlds2real 2026-12-12/romem 2026-12-12/rsigames-play 2026-12-13/agentopt 2026-12-15/admit 2026-12-15/agentic-ai 2026-12-15/airun-mcp 2026-12-15/bop 2026-12-15/build-on-recall 2026-12-15/cogrow 2026-12-15/deepseek-v4-1-flash-1214 2026-12-15/dxskill 2026-12-15/endless-harness 2026-12-15/experiencecompiler 2026-12-15/habitcontroller 2026-12-15/harnesskg 2026-12-15/item-129 2026-12-15/notes-to-self 2026-12-15/onus 2026-12-15/rai 2026-12-15/redrsi-rl 2026-12-15/rsi-drift 2026-12-15/sbx 2026-12-15/skill-sec 2026-12-15/tfm-as-policy 2026-12-15/thinker-rsi 2026-12-15/vel 2026-12-15/workmem 2026-12-15/worldedit 2026-12-16/agencode 2026-12-16/autokt 2026-12-16/camel 2026-12-16/item-35 2026-12-16/msfc 2026-12-16/qwenpaw-data-2-0 2026-12-16/sara 2026-12-16/self-shot 2026-12-16/wb-rsi 2026-12-17/arise 2026-12-17/borsi 2026-12-17/dime 2026-12-17/edl 2026-12-17/frames 2026-12-17/icsl 2026-12-17/item-59 2026-12-17/navrsi 2026-12-17/pinpatch 2026-12-17/roversi 2026-12-17/seed 2026-12-17/skillskepticbench 2026-12-17/t-cache -->
 <!-- research-experience:end -->
 
 ## 相关工作

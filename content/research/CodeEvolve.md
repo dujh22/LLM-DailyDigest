@@ -238,6 +238,7 @@ toc = true
     - [Multi-step SWE：编码智能体的长程持续开发评测](../../updates/2026-11-06/#multi-step-swe) · 2026-11-06
     - [CompressionBench：编码智能体自主压缩 LLM 评测](../../updates/2026-11-06/#compressionbench-llm) · 2026-11-06
 11. **全链路可观测**：多智能体长程开发需分离记录代码事实与任务决策，并追踪事件、归属、证据和状态变更；用防篡改账本与溯源图核验轨迹和产物。
+    - [MEAKO：决策归属式内捆外交](../../updates/2026-12-17/#meako) · 2026-12-17
     - [Search Pathology Diagnosis：溯源超图诊断搜索病态](../../updates/2026-12-09/#search-pathology-diagnosis) · 2026-12-09
     - [AutoRLBench：真实RL故障诊修评测](../../updates/2026-11-26/#autorlbench-rl) · 2026-11-26
     - [HoH：双状态长程编码代理](../../updates/2026-11-24/#hoh) · 2026-11-24
@@ -307,7 +308,7 @@ toc = true
     - [Short Branching：短分支诊断早期可解性](../../updates/2026-12-08/#short-branching) · 2026-12-08
     - [Evidence Interpretation：检查证据边界判定](../../updates/2026-11-19/#evidence-interpretation) · 2026-11-19
     - [终止滞后：编程智能体早已解题却迟迟不停](../../updates/2026-11-13/#item-32) · 2026-11-13
-<!-- experience-seen: 2026-12-10/graph-grounded-llm-agent 2026-12-10/revolta 2026-12-11/acemd-engine 2026-12-11/auto-kforge 2026-12-11/coding2anything 2026-12-11/item-32 2026-12-11/mars 2026-12-11/openfrognano 2026-12-11/spec2repo 2026-12-12/auto-evolved-kits 2026-12-12/bcos 2026-12-12/errorbook-rsi 2026-12-12/flip-graphs 2026-12-12/item-19 2026-12-12/labevolve 2026-12-12/physcoder 2026-12-12/rubric-reward 2026-12-12/stackevolve 2026-12-15/agentic-ai 2026-12-15/claude-code-eval-builder-bug 2026-12-15/deepseek-v4-1-flash-1214 2026-12-15/dragstrip-gpu 2026-12-15/kcert-gpu 2026-12-15/marlin 2026-12-15/premortem 2026-12-15/qimeng-kernelagent 2026-12-15/rescue 2026-12-15/sakana-code-fugu-max-v2 2026-12-16/agencode 2026-12-16/autokt 2026-12-16/item-30 2026-12-16/sara 2026-12-17/physagentgym 2026-12-17/seed 2026-12-17/stir 2026-12-17/verima -->
+<!-- experience-seen: 2026-12-10/graph-grounded-llm-agent 2026-12-10/revolta 2026-12-11/acemd-engine 2026-12-11/auto-kforge 2026-12-11/coding2anything 2026-12-11/item-32 2026-12-11/mars 2026-12-11/openfrognano 2026-12-11/spec2repo 2026-12-12/auto-evolved-kits 2026-12-12/bcos 2026-12-12/errorbook-rsi 2026-12-12/flip-graphs 2026-12-12/item-19 2026-12-12/labevolve 2026-12-12/physcoder 2026-12-12/rubric-reward 2026-12-12/stackevolve 2026-12-15/agentic-ai 2026-12-15/claude-code-eval-builder-bug 2026-12-15/deepseek-v4-1-flash-1214 2026-12-15/dragstrip-gpu 2026-12-15/kcert-gpu 2026-12-15/marlin 2026-12-15/premortem 2026-12-15/qimeng-kernelagent 2026-12-15/rescue 2026-12-15/sakana-code-fugu-max-v2 2026-12-16/agencode 2026-12-16/autokt 2026-12-16/item-30 2026-12-16/sara 2026-12-17/meako 2026-12-17/physagentgym 2026-12-17/seed 2026-12-17/stir 2026-12-17/verima -->
 <!-- research-experience:end -->
 
 ## 相关工作

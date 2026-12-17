@@ -87,8 +87,9 @@ toc = true
    - [CAR：文献溯源式创意迭代](../../updates/2026-11-20/#car) · 2026-11-20
    - [CLAIMNOV：基于原子主张的科研创意新颖性评估](../../updates/2026-11-06/#claimnov) · 2026-11-06
    - [Ai2 发布新颖性评判基准，揭示 LLM 裁判高度不稳定](../../updates/2026-10-29/#ai2-llm) · 2026-10-29
-3. **执行与控制评测**：评测应拆分模型开发、候选筛选与真实执行，采用真实任务、隔离复测、对照和捷径基线；按效应—噪声比验收，报告成功率、误报率与校准，审计可识别性和控制权并按风险红队。
+3. **执行与控制评测**：评测应分报模型权重、脚手架、跨步状态、测试时算力、候选筛选与真实执行；采用真实任务、隔离复测、对照和捷径基线，报告成功率、误报率与校准并审计控制权。
    - [宇宙学波函数实验室：科学发现驱动智能体演化](../../updates/2026-12-17/#item-28) · 2026-12-17
+   - [GPT-6.3 Astra：框架敏感的ARC新纪录](../../updates/2026-12-17/#gpt-6-3-astra-arc) · 2026-12-17
    - [FEAL：实验室智能体安全评测](../../updates/2026-12-17/#feal) · 2026-12-17
    - [Audited Discovery：留出审计控制假发现](../../updates/2026-12-17/#audited-discovery) · 2026-12-17
    - [PDBench：蛋白质设计双轨评测](../../updates/2026-12-16/#pdbench) · 2026-12-16
@@ -149,6 +150,7 @@ toc = true
    - [Few Shots 开放 Agent 出题与可验证科学挑战](../../updates/2026-10-31/#few-shots-agent) · 2026-10-31
    - [PAPERBENCHX：跨学科科学复现实验基准](../../updates/2026-10-30/#paperbenchx) · 2026-10-30
 4. **结构化持久记忆**：持久化状态与可溯源知识能提效但不保证更优；记忆应区分假设缺陷与执行干扰，记录证据、失败及边界，并把诊断落实为动作纠正。
+   - [EDL：证据驱动发现闭环](../../updates/2026-12-17/#edl) · 2026-12-17
    - [DiME：原则蒸馏式记忆演化](../../updates/2026-12-17/#dime) · 2026-12-17
    - [Zevo：反馈驱动的自主模型演化](../../updates/2026-12-16/#zevo) · 2026-12-16
    - [DEC-MEM：反事实去混淆记忆](../../updates/2026-12-10/#dec-mem) · 2026-12-10
@@ -405,7 +407,7 @@ toc = true
     - [AI编码、拟合与迭代科学模型](../../updates/2026-11-08/#item-22) · 2026-11-08
     - [SAGE：LLM 智能体发现复杂网络的分层控制方程](../../updates/2026-11-06/#sage-llm) · 2026-11-06
     - [RecRSI：机制引导的推荐算法自动发现框架](../../updates/2026-11-06/#recrsi) · 2026-11-06
-<!-- experience-seen: 2026-12-10/asi 2026-12-10/astra 2026-12-10/dec-mem 2026-12-10/decodingtrust-lab 2026-12-11/item-25 2026-12-11/mars 2026-12-11/pesto 2026-12-12/auto-evolved-kits 2026-12-12/caad-tcer 2026-12-12/d-test 2026-12-12/flip-graphs 2026-12-12/frontierecon 2026-12-12/item-88 2026-12-12/mini-frontier-lab 2026-12-12/model-7 2026-12-12/recthry 2026-12-12/rsi-exam 2026-12-12/seek-math 2026-12-13/openai 2026-12-15/agentic-tph 2026-12-15/automating-auditing-games-of-sandbagging 2026-12-15/chemverse 2026-12-15/eartharena 2026-12-15/el-agente-creativo 2026-12-15/fantasticml 2026-12-15/item-1 2026-12-15/item-106 2026-12-15/item-127 2026-12-15/item-15 2026-12-15/m-rsi 2026-12-15/openphysics-bench 2026-12-15/owl-auraid-2-0 2026-12-15/pfe 2026-12-15/rna 2026-12-16/item-55 2026-12-16/item-61 2026-12-16/openai-math 2026-12-16/pdbench 2026-12-16/polycosci 2026-12-16/zevo 2026-12-17/ai-science-navigator 2026-12-17/audited-discovery 2026-12-17/dime 2026-12-17/effective-physics 2026-12-17/falselead 2026-12-17/feal 2026-12-17/foamrsi 2026-12-17/item-17 2026-12-17/item-28 2026-12-17/item-52 2026-12-17/wiscientist -->
+<!-- experience-seen: 2026-12-10/asi 2026-12-10/astra 2026-12-10/dec-mem 2026-12-10/decodingtrust-lab 2026-12-11/item-25 2026-12-11/mars 2026-12-11/pesto 2026-12-12/auto-evolved-kits 2026-12-12/caad-tcer 2026-12-12/d-test 2026-12-12/flip-graphs 2026-12-12/frontierecon 2026-12-12/item-88 2026-12-12/mini-frontier-lab 2026-12-12/model-7 2026-12-12/recthry 2026-12-12/rsi-exam 2026-12-12/seek-math 2026-12-13/openai 2026-12-15/agentic-tph 2026-12-15/automating-auditing-games-of-sandbagging 2026-12-15/chemverse 2026-12-15/eartharena 2026-12-15/el-agente-creativo 2026-12-15/fantasticml 2026-12-15/item-1 2026-12-15/item-106 2026-12-15/item-127 2026-12-15/item-15 2026-12-15/m-rsi 2026-12-15/openphysics-bench 2026-12-15/owl-auraid-2-0 2026-12-15/pfe 2026-12-15/rna 2026-12-16/item-55 2026-12-16/item-61 2026-12-16/openai-math 2026-12-16/pdbench 2026-12-16/polycosci 2026-12-16/zevo 2026-12-17/ai-science-navigator 2026-12-17/audited-discovery 2026-12-17/dime 2026-12-17/edl 2026-12-17/effective-physics 2026-12-17/falselead 2026-12-17/feal 2026-12-17/foamrsi 2026-12-17/gpt-6-3-astra-arc 2026-12-17/item-17 2026-12-17/item-28 2026-12-17/item-52 2026-12-17/wiscientist -->
 <!-- research-experience:end -->
 
 ## 相关工作

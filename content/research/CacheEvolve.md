@@ -147,7 +147,8 @@ toc = true
    - [粗粒度语义块实现免训练稀疏注意力加速](../../updates/2026-11-06/#item-69) · 2026-11-06
    - [递归稀疏注意力：以对数成本外推至百万词元](../../updates/2026-11-06/#item-22) · 2026-11-06
    - [CISA：用分块索引稀疏注意力改造稠密注意力模型](../../updates/2026-11-06/#cisa) · 2026-11-06
-6. **自适应压缩决策**：按读出、风险和条件增益决定构建、保留、刷新或压缩，未知查询用代理前瞻；低冗余证据与几何锚优先留存。优化须计入额外轮次、工具调用、漂移和未来占用，并保护前缀复用。
+6. **自适应压缩决策**：按读出、风险、条件增益和衰减重频决定保留、刷新或压缩；未知查询用代理前瞻，低冗余证据与几何锚优先保留，重频事实分槽存放。优化须计入额外计算、漂移、未来占用与前缀复用。
+   - [Tally：重频项保证式缓存](../../updates/2026-12-17/#tally) · 2026-12-17
    - [Selective Memory：问题引导式选择记忆](../../updates/2026-12-17/#selective-memory) · 2026-12-17
    - [TailKeep：谱尾选择式视觉缓存压缩](../../updates/2026-12-15/#tailkeep) · 2026-12-15
    - [KV-Cheese：主动学习式KV淘汰](../../updates/2026-12-15/#kv-cheese-kv) · 2026-12-15
@@ -234,9 +235,10 @@ toc = true
     - [AuthorityKV：权限保持式缓存压缩](../../updates/2026-12-10/#authoritykv) · 2026-12-10
     - [共享系统提示免驱逐](../../updates/2026-12-03/#item-65) · 2026-12-03
     - [ARCBench：智能体上下文压缩后的规则遵循评测](../../updates/2026-11-06/#arcbench) · 2026-11-06
-11. **缓存复用契约**：缓存复用先验证字节、位置与上下文兼容性；插删生成须分别校正旋转相位与语义漂移，跨前缀工具缓存可用低维方向修正。仍应按命中收益与重建成本分预算。
+11. **缓存复用契约**：缓存复用先验证字节、位置与上下文兼容性；成本应按字节稳定性、重写频率、命中收益与重建开销核算。插删生成须校正旋转相位与语义漂移，跨前缀工具缓存可用低维方向修正。
     - [TideCache：插删感知KV缓存](../../updates/2026-12-17/#tidecache-kv) · 2026-12-17
     - [Reprise：投影转向恢复工具缓存](../../updates/2026-12-17/#reprise) · 2026-12-17
+    - [Frames：可版本化提示缓存帧](../../updates/2026-12-17/#frames) · 2026-12-17
     - [QwenKeep：两阶段工作集调度](../../updates/2026-12-16/#qwenkeep) · 2026-12-16
     - [Portal：词元可见性缓存复用](../../updates/2026-12-15/#portal) · 2026-12-15
     - [CoRE与APP：全局缓存驻留与自适应淘汰](../../updates/2026-12-12/#core-app) · 2026-12-12
@@ -262,7 +264,8 @@ toc = true
     - [PrefixChain：链式低秩前缀缓存](../../updates/2026-12-01/#prefixchain) · 2026-12-01
     - [FrontierReplay：无切分精确前缀缓存](../../updates/2026-11-20/#frontierreplay) · 2026-11-20
     - [HST：混合线性注意力 LLM 的跨模型状态移交](../../updates/2026-11-08/#hst-llm) · 2026-11-08
-14. **在线记忆更新**：在线记忆更新须前缀对齐、归一化且非扩张；反复编辑应解耦擦写，或用带时序的可寻址单元防更新信号被历史稀释。删除须传播反事实状态。
+14. **在线记忆更新**：在线记忆更新须前缀对齐、归一化且非扩张；高频复用上下文可随推理蒸馏为轻量参数。反复编辑应解耦擦写或采用时序可寻址单元，删除须传播反事实状态。
+    - [Online Context Distillation：单前向在线LoRA蒸馏](../../updates/2026-12-17/#online-context-distillation-lora) · 2026-12-17
     - [Delta-Softmax Attention：键选择性擦除](../../updates/2026-12-15/#delta-softmax-attention) · 2026-12-15
     - [Cell Cache（C²）：可寻址单元更新记忆](../../updates/2026-12-15/#cell-cache-c) · 2026-12-15
     - [SDA：通道分组衰减门控](../../updates/2026-12-09/#sda) · 2026-12-09
@@ -286,7 +289,7 @@ toc = true
     - [LoopCache：置信更新与循环KV缓存](../../updates/2026-11-19/#loopcache-kv) · 2026-11-19
     - [KV Replay：跨迭代缓存复用](../../updates/2026-11-17/#kv-replay) · 2026-11-17
     - [Looped CED：零轮次 KV 增长的递归深度架构](../../updates/2026-11-12/#looped-ced-kv) · 2026-11-12
-<!-- experience-seen: 2026-12-10/authoritykv 2026-12-10/carta 2026-12-10/hidraft-kv 2026-12-10/kvbytepack 2026-12-10/proofkv-kv 2026-12-11/causalvit 2026-12-11/healing-kv 2026-12-12/aptmem 2026-12-12/bitonic-fp8-nvfp4 2026-12-12/core-app 2026-12-12/kvcc-kv 2026-12-12/refill 2026-12-12/revision-ready-memory 2026-12-12/sgf 2026-12-12/trans-kv 2026-12-12/tree-msa 2026-12-13/loopexit 2026-12-15/activim 2026-12-15/attention-spoils-recurrence 2026-12-15/bca 2026-12-15/birch-tc 2026-12-15/build-on-recall 2026-12-15/calibrated-canary-kv 2026-12-15/canopy 2026-12-15/cell-cache-c 2026-12-15/clocked-hrm 2026-12-15/cw-kdn 2026-12-15/defect-kv 2026-12-15/delta-softmax-attention 2026-12-15/downshift-kv 2026-12-15/item-48 2026-12-15/kv-cheese-kv 2026-12-15/ledger 2026-12-15/loopdelta 2026-12-15/methodoff-kv 2026-12-15/portal 2026-12-15/premix 2026-12-15/prismcache 2026-12-15/pro-kv 2026-12-15/scaleshift 2026-12-15/sinkround 2026-12-15/st-dag 2026-12-15/tailkeep 2026-12-16/latentjoin 2026-12-16/page-parcels 2026-12-16/qwenkeep 2026-12-17/best 2026-12-17/item-72 2026-12-17/item-77 2026-12-17/msa2 2026-12-17/reprise 2026-12-17/selective-memory 2026-12-17/sinkloop-kv 2026-12-17/spillkv 2026-12-17/tidecache-kv -->
+<!-- experience-seen: 2026-12-10/authoritykv 2026-12-10/carta 2026-12-10/hidraft-kv 2026-12-10/kvbytepack 2026-12-10/proofkv-kv 2026-12-11/causalvit 2026-12-11/healing-kv 2026-12-12/aptmem 2026-12-12/bitonic-fp8-nvfp4 2026-12-12/core-app 2026-12-12/kvcc-kv 2026-12-12/refill 2026-12-12/revision-ready-memory 2026-12-12/sgf 2026-12-12/trans-kv 2026-12-12/tree-msa 2026-12-13/loopexit 2026-12-15/activim 2026-12-15/attention-spoils-recurrence 2026-12-15/bca 2026-12-15/birch-tc 2026-12-15/build-on-recall 2026-12-15/calibrated-canary-kv 2026-12-15/canopy 2026-12-15/cell-cache-c 2026-12-15/clocked-hrm 2026-12-15/cw-kdn 2026-12-15/defect-kv 2026-12-15/delta-softmax-attention 2026-12-15/downshift-kv 2026-12-15/item-48 2026-12-15/kv-cheese-kv 2026-12-15/ledger 2026-12-15/loopdelta 2026-12-15/methodoff-kv 2026-12-15/portal 2026-12-15/premix 2026-12-15/prismcache 2026-12-15/pro-kv 2026-12-15/scaleshift 2026-12-15/sinkround 2026-12-15/st-dag 2026-12-15/tailkeep 2026-12-16/latentjoin 2026-12-16/page-parcels 2026-12-16/qwenkeep 2026-12-17/best 2026-12-17/frames 2026-12-17/item-72 2026-12-17/item-77 2026-12-17/msa2 2026-12-17/online-context-distillation-lora 2026-12-17/reprise 2026-12-17/selective-memory 2026-12-17/sinkloop-kv 2026-12-17/spillkv 2026-12-17/tally 2026-12-17/tidecache-kv -->
 <!-- research-experience:end -->
 
 ## 相关工作
