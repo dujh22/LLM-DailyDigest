@@ -206,6 +206,7 @@ toc = true
    - [Principia：测试时假设与原理构建驱动科学发现](../../updates/2026-10-29/#principia) · 2026-10-29
    - [LLM 能否通过自由探索发现隐藏物理定律？](../../updates/2026-10-29/#llm) · 2026-10-29
 7. **提议池决定上限**：达到学习饱和后，先审计剩余改进空间与关键工具；单纯延长搜索难跨概念瓶颈。应显式设定方向选择、预算分配和停止规则，再扩展多样候选、分阶段验证并用反馈校准排序。
+   - [AI Science Navigator：证据驱动科研选题](../../updates/2026-12-17/#ai-science-navigator) · 2026-12-17
    - [PolyCoSci：循环反馈式聚合物发现](../../updates/2026-12-16/#polycosci) · 2026-12-16
    - [三层闭环管理工程科研智能体](../../updates/2026-12-16/#item-55) · 2026-12-16
    - [AI辅助数学发现剖析：前瞻审计揭示突破边界](../../updates/2026-12-15/#item-127) · 2026-12-15
@@ -394,7 +395,7 @@ toc = true
     - [AI编码、拟合与迭代科学模型](../../updates/2026-11-08/#item-22) · 2026-11-08
     - [SAGE：LLM 智能体发现复杂网络的分层控制方程](../../updates/2026-11-06/#sage-llm) · 2026-11-06
     - [RecRSI：机制引导的推荐算法自动发现框架](../../updates/2026-11-06/#recrsi) · 2026-11-06
-<!-- experience-seen: 2026-12-09/agentic-science-playground 2026-12-09/ai4sci-bench 2026-12-09/gwskills-jev 2026-12-09/haribo 2026-12-09/llm 2026-12-09/opticslab 2026-12-09/qscientist 2026-12-09/quantcrew 2026-12-09/r2l 2026-12-09/rsi-exam-1-0 2026-12-09/search-pathology-diagnosis 2026-12-09/specdeck 2026-12-09/terminal-bench-science 2026-12-10/asi 2026-12-10/astra 2026-12-10/dec-mem 2026-12-10/decodingtrust-lab 2026-12-11/item-25 2026-12-11/mars 2026-12-11/pesto 2026-12-12/auto-evolved-kits 2026-12-12/caad-tcer 2026-12-12/d-test 2026-12-12/flip-graphs 2026-12-12/frontierecon 2026-12-12/item-88 2026-12-12/mini-frontier-lab 2026-12-12/model-7 2026-12-12/recthry 2026-12-12/rsi-exam 2026-12-12/seek-math 2026-12-13/openai 2026-12-15/agentic-tph 2026-12-15/automating-auditing-games-of-sandbagging 2026-12-15/chemverse 2026-12-15/eartharena 2026-12-15/el-agente-creativo 2026-12-15/fantasticml 2026-12-15/item-1 2026-12-15/item-106 2026-12-15/item-127 2026-12-15/item-15 2026-12-15/m-rsi 2026-12-15/openphysics-bench 2026-12-15/owl-auraid-2-0 2026-12-15/pfe 2026-12-15/rna 2026-12-16/item-55 2026-12-16/item-61 2026-12-16/openai-math 2026-12-16/pdbench 2026-12-16/polycosci 2026-12-16/zevo -->
+<!-- experience-seen: 2026-12-10/asi 2026-12-10/astra 2026-12-10/dec-mem 2026-12-10/decodingtrust-lab 2026-12-11/item-25 2026-12-11/mars 2026-12-11/pesto 2026-12-12/auto-evolved-kits 2026-12-12/caad-tcer 2026-12-12/d-test 2026-12-12/flip-graphs 2026-12-12/frontierecon 2026-12-12/item-88 2026-12-12/mini-frontier-lab 2026-12-12/model-7 2026-12-12/recthry 2026-12-12/rsi-exam 2026-12-12/seek-math 2026-12-13/openai 2026-12-15/agentic-tph 2026-12-15/automating-auditing-games-of-sandbagging 2026-12-15/chemverse 2026-12-15/eartharena 2026-12-15/el-agente-creativo 2026-12-15/fantasticml 2026-12-15/item-1 2026-12-15/item-106 2026-12-15/item-127 2026-12-15/item-15 2026-12-15/m-rsi 2026-12-15/openphysics-bench 2026-12-15/owl-auraid-2-0 2026-12-15/pfe 2026-12-15/rna 2026-12-16/item-55 2026-12-16/item-61 2026-12-16/openai-math 2026-12-16/pdbench 2026-12-16/polycosci 2026-12-16/zevo 2026-12-17/ai-science-navigator -->
 <!-- research-experience:end -->
 
 ## 相关工作

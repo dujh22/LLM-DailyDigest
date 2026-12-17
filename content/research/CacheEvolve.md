@@ -184,6 +184,7 @@ toc = true
    - [MaxIM：基于强化学习的最大信息增量摘要](../../updates/2026-11-12/#maxim) · 2026-11-12
    - [KV Cache 淘汰的门控机制](../../updates/2026-11-08/#kv-cache) · 2026-11-08
 8. **层头稀疏配置**：稀疏预算应随词元、层、头和阶段动态配置，关键层保留全局通路；用位置重映射和高熵刷新修复失效头。提速须匹配GPU计算、通信及分层存储，并训练访问模式以掩护慢存储。
+   - [MSA2：硬件感知稀疏注意力](../../updates/2026-12-17/#msa2) · 2026-12-17
    - [AptMem：逐头自适应记忆](../../updates/2026-12-12/#aptmem) · 2026-12-12
    - [MSA2：软硬件协同稀疏注意力](../../updates/2026-12-08/#msa2) · 2026-12-08
    - [MFlashKV：SSD分层KV缓存](../../updates/2026-12-08/#mflashkv-ssd-kv) · 2026-12-08
@@ -278,7 +279,7 @@ toc = true
     - [LoopCache：置信更新与循环KV缓存](../../updates/2026-11-19/#loopcache-kv) · 2026-11-19
     - [KV Replay：跨迭代缓存复用](../../updates/2026-11-17/#kv-replay) · 2026-11-17
     - [Looped CED：零轮次 KV 增长的递归深度架构](../../updates/2026-11-12/#looped-ced-kv) · 2026-11-12
-<!-- experience-seen: 2026-12-09/corrected-fisher 2026-12-09/exact-diff 2026-12-09/flashmem-kv 2026-12-09/item-123 2026-12-09/item-27 2026-12-09/lt-flt-kv 2026-12-09/rider 2026-12-09/scale 2026-12-09/sda 2026-12-10/authoritykv 2026-12-10/carta 2026-12-10/hidraft-kv 2026-12-10/kvbytepack 2026-12-10/proofkv-kv 2026-12-11/causalvit 2026-12-11/healing-kv 2026-12-12/aptmem 2026-12-12/bitonic-fp8-nvfp4 2026-12-12/core-app 2026-12-12/kvcc-kv 2026-12-12/refill 2026-12-12/revision-ready-memory 2026-12-12/sgf 2026-12-12/trans-kv 2026-12-12/tree-msa 2026-12-13/loopexit 2026-12-15/activim 2026-12-15/attention-spoils-recurrence 2026-12-15/bca 2026-12-15/birch-tc 2026-12-15/build-on-recall 2026-12-15/calibrated-canary-kv 2026-12-15/canopy 2026-12-15/cell-cache-c 2026-12-15/clocked-hrm 2026-12-15/cw-kdn 2026-12-15/defect-kv 2026-12-15/delta-softmax-attention 2026-12-15/downshift-kv 2026-12-15/item-48 2026-12-15/kv-cheese-kv 2026-12-15/ledger 2026-12-15/loopdelta 2026-12-15/methodoff-kv 2026-12-15/portal 2026-12-15/premix 2026-12-15/prismcache 2026-12-15/pro-kv 2026-12-15/scaleshift 2026-12-15/sinkround 2026-12-15/st-dag 2026-12-15/tailkeep 2026-12-16/latentjoin 2026-12-16/page-parcels 2026-12-16/qwenkeep -->
+<!-- experience-seen: 2026-12-10/authoritykv 2026-12-10/carta 2026-12-10/hidraft-kv 2026-12-10/kvbytepack 2026-12-10/proofkv-kv 2026-12-11/causalvit 2026-12-11/healing-kv 2026-12-12/aptmem 2026-12-12/bitonic-fp8-nvfp4 2026-12-12/core-app 2026-12-12/kvcc-kv 2026-12-12/refill 2026-12-12/revision-ready-memory 2026-12-12/sgf 2026-12-12/trans-kv 2026-12-12/tree-msa 2026-12-13/loopexit 2026-12-15/activim 2026-12-15/attention-spoils-recurrence 2026-12-15/bca 2026-12-15/birch-tc 2026-12-15/build-on-recall 2026-12-15/calibrated-canary-kv 2026-12-15/canopy 2026-12-15/cell-cache-c 2026-12-15/clocked-hrm 2026-12-15/cw-kdn 2026-12-15/defect-kv 2026-12-15/delta-softmax-attention 2026-12-15/downshift-kv 2026-12-15/item-48 2026-12-15/kv-cheese-kv 2026-12-15/ledger 2026-12-15/loopdelta 2026-12-15/methodoff-kv 2026-12-15/portal 2026-12-15/premix 2026-12-15/prismcache 2026-12-15/pro-kv 2026-12-15/scaleshift 2026-12-15/sinkround 2026-12-15/st-dag 2026-12-15/tailkeep 2026-12-16/latentjoin 2026-12-16/page-parcels 2026-12-16/qwenkeep 2026-12-17/msa2 -->
 <!-- research-experience:end -->
 
 ## 相关工作

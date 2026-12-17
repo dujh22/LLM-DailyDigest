@@ -84,6 +84,7 @@ toc = true
    - [PhysicalRSI 1.0通过具身递归自我改进登顶RoboDojo](../../updates/2026-11-01/#physicalrsi-1-0-robodojo) · 2026-11-01
    - [智元 Genie Master 在便利店跑通具身递归自我改进](../../updates/2026-10-29/#genie-master) · 2026-10-29
 2. **潜在未来建模**：规划用视觉或稠密4D几何，控制对齐动作分块，鲁棒表征用未来结构。测试时适应须快慢分治；候选共享物理校正但保留接触差异，并覆盖反事实与长时域，以回报门控。
+   - [TouchCompass：分层视触觉闭环](../../updates/2026-12-17/#touchcompass) · 2026-12-17
    - [TAM：点追踪器迁移操作策略](../../updates/2026-12-16/#tam) · 2026-12-16
    - [MRAS-WM：动作反馈式测试时适应](../../updates/2026-12-16/#mras-wm) · 2026-12-16
    - [AuxGeoWAM：非依赖式几何去噪监督](../../updates/2026-12-16/#auxgeowam) · 2026-12-16
@@ -278,7 +279,7 @@ toc = true
     - [OVOGO：离线价值引导生成优化](../../updates/2026-11-25/#ovogo) · 2026-11-25
     - [JKO-GRPO：Wasserstein近端更新](../../updates/2026-11-25/#jko-grpo-wasserstein) · 2026-11-25
     - [强化学习扩展通用机器人策略的多任务改进能力](../../updates/2026-11-06/#item-25) · 2026-11-06
-<!-- experience-seen: 2026-12-09/game2bot 2026-12-09/kinex 2026-12-09/patch-don-t-retrain 2026-12-09/pivot 2026-12-09/raem 2026-12-09/reembody 2026-12-09/robocommons 2026-12-09/s-mem 2026-12-10/adarsi 2026-12-10/dexwam 2026-12-10/edit 2026-12-10/herm-vla 2026-12-10/hy-embodied-apexio-1-0 2026-12-10/robomemo 2026-12-11/kairos-3-2 2026-12-11/phycoder 2026-12-11/robot-daily-exam 2026-12-11/roma 2026-12-12/aha-3d 2026-12-12/ec-scac 2026-12-12/emelia 2026-12-12/graphgit 2026-12-12/midivla 2026-12-12/pyrua-coder-1-0 2026-12-12/real2worlds2real 2026-12-12/the-vase-test 2026-12-13/driveverse 2026-12-15/echo-roboworld 2026-12-15/item-113 2026-12-15/opal 2026-12-15/opensauce 2026-12-15/repract 2026-12-15/reshaping-action-flow 2026-12-15/robotic-reward-r1 2026-12-15/superart 2026-12-15/thinker-rsi 2026-12-15/worldedit 2026-12-16/agencode 2026-12-16/atomharness 2026-12-16/auxgeowam 2026-12-16/gist 2026-12-16/inspatio-r2s2r 2026-12-16/lento-1-0 2026-12-16/mras-wm 2026-12-16/self-shot 2026-12-16/tam 2026-12-16/wb-rsi -->
+<!-- experience-seen: 2026-12-10/adarsi 2026-12-10/dexwam 2026-12-10/edit 2026-12-10/herm-vla 2026-12-10/hy-embodied-apexio-1-0 2026-12-10/robomemo 2026-12-11/kairos-3-2 2026-12-11/phycoder 2026-12-11/robot-daily-exam 2026-12-11/roma 2026-12-12/aha-3d 2026-12-12/ec-scac 2026-12-12/emelia 2026-12-12/graphgit 2026-12-12/midivla 2026-12-12/pyrua-coder-1-0 2026-12-12/real2worlds2real 2026-12-12/the-vase-test 2026-12-13/driveverse 2026-12-15/echo-roboworld 2026-12-15/item-113 2026-12-15/opal 2026-12-15/opensauce 2026-12-15/repract 2026-12-15/reshaping-action-flow 2026-12-15/robotic-reward-r1 2026-12-15/superart 2026-12-15/thinker-rsi 2026-12-15/worldedit 2026-12-16/agencode 2026-12-16/atomharness 2026-12-16/auxgeowam 2026-12-16/gist 2026-12-16/inspatio-r2s2r 2026-12-16/lento-1-0 2026-12-16/mras-wm 2026-12-16/self-shot 2026-12-16/tam 2026-12-16/wb-rsi 2026-12-17/touchcompass -->
 <!-- research-experience:end -->
 
 ## 相关工作

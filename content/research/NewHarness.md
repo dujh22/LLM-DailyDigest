@@ -70,7 +70,9 @@ NewHarness（new harness product watch）是本站的横向跟踪方向。与 [H
     - [Sakana Code 与 Fugu Max v2：模型框架协同编排](../../updates/2026-12-15/#sakana-code-fugu-max-v2) · 2026-12-15
 11. **连续视觉反馈**：电脑操作型 Harness 宜用实时视频流替代离散截屏，降低观察延迟并缩短交互任务耗时。
     - [Skydive：实时视频流电脑操作](../../updates/2026-12-16/#skydive) · 2026-12-16
-<!-- experience-seen: 2026-12-09/claude-skills-token 2026-12-09/decidergraph 2026-12-09/minimax-code 2026-12-10/claude-code 2026-12-10/gemini-agent-for-business 2026-12-10/minimax-code 2026-12-10/swarm 2026-12-12/aha-3d 2026-12-12/code-as-pixels 2026-12-12/codex 2026-12-12/mobilerua 2026-12-12/penguinharness-harness 2026-12-15/sakana-code-fugu-max-v2 2026-12-15/trae-agent-team 2026-12-15/yimao 2026-12-16/atomharness 2026-12-16/camel 2026-12-16/polycosci 2026-12-16/racer 2026-12-16/skydive -->
+12. **跨环境统一接口**：多 Harness 平台应统一执行、轨迹采集、环境评分与数据导出接口，并记录决策时可见上下文，以减少重复适配并保证复现。
+    - [Roller：跨Harness轨迹采评一体化](../../updates/2026-12-17/#roller-harness) · 2026-12-17
+<!-- experience-seen: 2026-12-10/claude-code 2026-12-10/gemini-agent-for-business 2026-12-10/minimax-code 2026-12-10/swarm 2026-12-12/aha-3d 2026-12-12/code-as-pixels 2026-12-12/codex 2026-12-12/mobilerua 2026-12-12/penguinharness-harness 2026-12-15/sakana-code-fugu-max-v2 2026-12-15/trae-agent-team 2026-12-15/yimao 2026-12-16/atomharness 2026-12-16/camel 2026-12-16/polycosci 2026-12-16/racer 2026-12-16/skydive 2026-12-17/roller-harness -->
 <!-- research-experience:end -->
 
 ## 相关工作

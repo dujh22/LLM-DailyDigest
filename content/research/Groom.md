@@ -74,7 +74,8 @@ toc = true
    - [MemUse：在使用点评估智能体记忆](../../updates/2026-11-03/#memuse) · 2026-11-03
    - [TauIndianBankBench：银行工具智能体的流程感知评测](../../updates/2026-10-30/#tauindianbankbench) · 2026-10-30
    - [前缀可执行性：超越最终成功的工具智能体评估](../../updates/2026-10-30/#item-38) · 2026-10-30
-2. **组合体是验证单元**：同一模型会因提示、工具、记忆和审查流程而改变合规、成本乃至排名；横评应锁定组合，能力归因则需模型与脚手架充分交叉。
+2. **组合体是验证单元**：同一模型会因提示、工具、记忆、审查流程和执行环境而改变合规、成本乃至排名；横评应锁定完整组合，能力归因则需模型与脚手架充分交叉。
+   - [Roller：跨Harness轨迹采评一体化](../../updates/2026-12-17/#roller-harness) · 2026-12-17
    - [HarnessTax：编程框架成本税评测](../../updates/2026-12-09/#harnesstax) · 2026-12-09
    - [harness-audit：过时脚手架自动审计](../../updates/2026-12-09/#harness-audit) · 2026-12-09
    - [HSA：脚手架敏感性审计](../../updates/2026-12-08/#hsa) · 2026-12-08
@@ -218,7 +219,7 @@ toc = true
     - [Transport-Safe Evaluation：轨迹感知的随时有效审计](../../updates/2026-11-25/#transport-safe-evaluation) · 2026-11-25
     - [Verification Transport：抽象边界验证迁移](../../updates/2026-11-16/#verification-transport) · 2026-11-16
     - [EnvOS：动态环境下计算机使用智能体的审计与证据评估](../../updates/2026-10-30/#envos) · 2026-10-30
-<!-- experience-seen: 2026-12-09/claude-skills-token 2026-12-09/harness-audit 2026-12-09/harnesstax 2026-12-09/item-63 2026-12-09/minimax-code 2026-12-09/puq-code 2026-12-09/retry-repeat-or-quit 2026-12-09/trace-aligned-diagnostics 2026-12-09/tracemetis 2026-12-10/minimax-code 2026-12-11/item-18 2026-12-12/item-78 2026-12-15/item-105 2026-12-15/item-48 2026-12-15/rsi 2026-12-15/swarms-as-hot-molecules 2026-12-16/kerf 2026-12-16/scaling-agents -->
+<!-- experience-seen: 2026-12-10/minimax-code 2026-12-11/item-18 2026-12-12/item-78 2026-12-15/item-105 2026-12-15/item-48 2026-12-15/rsi 2026-12-15/swarms-as-hot-molecules 2026-12-16/kerf 2026-12-16/scaling-agents 2026-12-17/roller-harness -->
 <!-- research-experience:end -->
 
 ## 相关工作

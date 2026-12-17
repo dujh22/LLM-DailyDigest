@@ -110,6 +110,7 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
    - [TT-RSI：测试时递归自我改进](../../updates/2026-11-25/#tt-rsi) · 2026-11-25
    - [LCE：失败模式多样性诊断](../../updates/2026-11-25/#lce) · 2026-11-25
 4. **推理资源动态分配**：缓存、注意力、搜索、辩论与验证应按反事实答案影响和预期纠错净收益动态配置；多智能体共识不作正确性证据，优先采用可验证修复与语义回跳。
+   - [EvoReasoner：隐状态几何专家级联](../../updates/2026-12-17/#evoreasoner) · 2026-12-17
    - [MAD：验证感知的选择性辩论](../../updates/2026-12-16/#mad) · 2026-12-16
    - [Circuit：反事实影响路由推理](../../updates/2026-12-16/#circuit) · 2026-12-16
    - [AJuG：求解器验证约束修复](../../updates/2026-12-16/#ajug) · 2026-12-16
@@ -288,7 +289,7 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
     - [Online Learning for LLMs：激活保留免重放训练](../../updates/2026-12-01/#online-learning-for-llms) · 2026-12-01
     - [Gemini 4 Neon：低成本高分推理](../../updates/2026-11-25/#gemini-4-neon) · 2026-11-25
     - [Gemini 4 Hydrogen：半量Token高分推理](../../updates/2026-11-21/#gemini-4-hydrogen-token) · 2026-11-21
-<!-- experience-seen: 2026-12-09/ager 2026-12-09/carat 2026-12-09/item-116 2026-12-09/item-71 2026-12-09/loopmax 2026-12-09/lore 2026-12-09/lt-flt-kv 2026-12-09/pairs 2026-12-09/push 2026-12-09/recentering 2026-12-09/relpo 2026-12-09/rv-wsp 2026-12-09/valuebranch 2026-12-09/visor 2026-12-10/double-take-grpo 2026-12-10/edit 2026-12-10/knack 2026-12-10/proofkv-kv 2026-12-10/readmi 2026-12-10/sophon-realtime-v2 2026-12-10/stopped-sum 2026-12-10/vec-tta 2026-12-10/vectaix-c1 2026-12-11/cored 2026-12-11/mimimo 2026-12-12/explain-first-abstain-less 2026-12-12/fm-pochi-32b 2026-12-12/heco 2026-12-12/item-46 2026-12-12/loopbit 2026-12-12/opsd 2026-12-12/processlid 2026-12-12/rti 2026-12-13/openai 2026-12-13/wise-grpo 2026-12-15/apex 2026-12-15/beyond-loop-escape 2026-12-15/bop 2026-12-15/bubbletune 2026-12-15/entropy-ledger 2026-12-15/flex 2026-12-15/in-place-ttt 2026-12-15/item-128 2026-12-15/item-129 2026-12-15/item-81 2026-12-15/livespace 2026-12-15/mo3 2026-12-15/notes-to-self 2026-12-15/prm 2026-12-15/riverbio 2026-12-15/sens 2026-12-15/steernavy 2026-12-15/tasr 2026-12-15/tfm-as-policy 2026-12-15/variable-loop-transformer 2026-12-16/ajug 2026-12-16/bdrl 2026-12-16/circuit 2026-12-16/item-50 2026-12-16/kerf 2026-12-16/mad 2026-12-16/mincpsd 2026-12-16/mras-wm 2026-12-16/sumeru-4b 2026-12-16/videogym -->
+<!-- experience-seen: 2026-12-10/double-take-grpo 2026-12-10/edit 2026-12-10/knack 2026-12-10/proofkv-kv 2026-12-10/readmi 2026-12-10/sophon-realtime-v2 2026-12-10/stopped-sum 2026-12-10/vec-tta 2026-12-10/vectaix-c1 2026-12-11/cored 2026-12-11/mimimo 2026-12-12/explain-first-abstain-less 2026-12-12/fm-pochi-32b 2026-12-12/heco 2026-12-12/item-46 2026-12-12/loopbit 2026-12-12/opsd 2026-12-12/processlid 2026-12-12/rti 2026-12-13/openai 2026-12-13/wise-grpo 2026-12-15/apex 2026-12-15/beyond-loop-escape 2026-12-15/bop 2026-12-15/bubbletune 2026-12-15/entropy-ledger 2026-12-15/flex 2026-12-15/in-place-ttt 2026-12-15/item-128 2026-12-15/item-129 2026-12-15/item-81 2026-12-15/livespace 2026-12-15/mo3 2026-12-15/notes-to-self 2026-12-15/prm 2026-12-15/riverbio 2026-12-15/sens 2026-12-15/steernavy 2026-12-15/tasr 2026-12-15/tfm-as-policy 2026-12-15/variable-loop-transformer 2026-12-16/ajug 2026-12-16/bdrl 2026-12-16/circuit 2026-12-16/item-50 2026-12-16/kerf 2026-12-16/mad 2026-12-16/mincpsd 2026-12-16/mras-wm 2026-12-16/sumeru-4b 2026-12-16/videogym 2026-12-17/evoreasoner -->
 <!-- research-experience:end -->
 
 ## 相关工作

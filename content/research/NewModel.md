@@ -87,6 +87,7 @@ toc = true
    - [长上下文混合架构：线性注意力与滑窗注意力的协同机制](../../updates/2026-11-01/#item-11) · 2026-11-01
    - [文心 Unlimited OCR 2 开源：KV 缓存降低 96%](../../updates/2026-10-29/#unlimited-ocr-2-kv-96) · 2026-10-29
 2. **模型看有效算力**：评估大模型应看激活参数、每Token计算、通信、缓存与全任务成本。结构、分片、量化和算子须适配硬件；低比特时优先校准近输入不变的注意力汇点，避免昂贵的全局旋转。
+   - [MSA2：硬件感知稀疏注意力](../../updates/2026-12-17/#msa2) · 2026-12-17
    - [SinkRound：注意力汇点学习舍入](../../updates/2026-12-15/#sinkround) · 2026-12-15
    - [SDA：通道分组衰减门控](../../updates/2026-12-09/#sda) · 2026-12-09
    - [MSA2：软硬件协同稀疏注意力](../../updates/2026-12-08/#msa2) · 2026-12-08
@@ -149,7 +150,8 @@ toc = true
    - [LOWN：证书引导视觉路由加速扩散视觉语言模型](../../updates/2026-10-31/#lown) · 2026-10-31
    - [扩散智能发布350亿参数Agent模型Clover-35B-A3B](../../updates/2026-10-30/#350-agent-clover-35b-a3b) · 2026-10-30
    - [GUI-JEPA：基于候选条件潜变量的移动端 GUI 智能体快速动作策略](../../updates/2026-10-29/#gui-jepa-gui) · 2026-10-29
-4. **训练配方分步验证**：规模训练应联动容量、数据难度、学习率与通信，用早期检查点预测轨迹，并将人工质量标准编码为全语料管线验收。含离散或量化算子时，反向估计须保留前向结构。
+4. **训练配方分步验证**：规模训练应联动容量、数据难度、学习率与通信，用早期检查点预测轨迹。数据保留、配比和信用应由任务失败、人工标准与可核验证据校准；离散算子反向须保留前向结构。
+   - [InnovatorVL-v2：全流程多模态数据策展](../../updates/2026-12-17/#innovatorvl-v2) · 2026-12-17
    - [N3-266B-Base：全语料管线级监督](../../updates/2026-12-15/#n3-266b-base) · 2026-12-15
    - [JoyAI-Retail-VL：电商原生多模态基础模型](../../updates/2026-12-12/#joyai-retail-vl) · 2026-12-12
    - [RFS：结构感知量化梯度估计](../../updates/2026-12-10/#rfs) · 2026-12-10
@@ -346,7 +348,8 @@ toc = true
     - [Zuse：面向欧洲语言的决策模型](../../updates/2026-11-05/#zuse) · 2026-11-05
     - [ReLift：将稠密三维跟踪转化为轨迹修复](../../updates/2026-11-03/#relift) · 2026-11-03
     - [FrameForge：借助视频基础模型先验统一图像生成](../../updates/2026-11-03/#frameforge) · 2026-11-03
-15. **推理预算应可调**：循环模型应按输入和词元调节深度，共享核心可抑制死记硬背；长提示可预填充早退并共享KV，历史缓存可因果地吸收已观测右文。极低比特下用逐轮低秩纠错换回长链推理。
+15. **推理预算应可调**：循环模型应按输入、词元和隐状态失败信号调节深度或路由难例专家，共享核心抑制死记硬背。长提示可预填充早退并共享KV；低比特用逐轮低秩纠错维持长链推理。
+    - [EvoReasoner：隐状态几何专家级联](../../updates/2026-12-17/#evoreasoner) · 2026-12-17
     - [BCA：自更新缓存双向解码](../../updates/2026-12-15/#bca) · 2026-12-15
     - [LoopExit：预填充早退与缓存共享](../../updates/2026-12-13/#loopexit) · 2026-12-13
     - [LoopBit：低比特循环精炼](../../updates/2026-12-12/#loopbit) · 2026-12-12
@@ -375,7 +378,7 @@ toc = true
     - [商汤开源循环架构模型 SenseNova Loop-9B-Preview](../../updates/2026-11-03/#sensenova-loop-9b-preview) · 2026-11-03
     - [LARC：统一多模态模型的连续空间潜在推理](../../updates/2026-11-03/#larc) · 2026-11-03
     - [Mistral发布万亿参数开放权重模型Large 4](../../updates/2026-10-31/#mistral-large-4) · 2026-10-31
-<!-- experience-seen: 2026-12-09/causilo-1-5 2026-12-09/lt-flt-kv 2026-12-09/manyup 2026-12-09/nullspan 2026-12-09/relpo 2026-12-09/rv-wsp 2026-12-09/scale 2026-12-09/sda 2026-12-09/unified-continuous-diffusion 2026-12-09/unigaussiangpt 2026-12-09/vidu-s3 2026-12-10/code-any-shape 2026-12-10/edenlive 2026-12-10/fuxi 2026-12-10/metromesh 2026-12-10/rfs 2026-12-10/sophon-realtime-v2 2026-12-10/vectaix-c1 2026-12-11/activation-contexts 2026-12-11/causalvit 2026-12-11/crossbow 2026-12-11/kairos-3-2 2026-12-11/mimimo 2026-12-11/samtok-v2 2026-12-11/wemm-embedding-omni 2026-12-12/aixdecision-4b 2026-12-12/fm-pochi-32b 2026-12-12/gpt-6-3-astra 2026-12-12/joyai-retail-vl 2026-12-12/loopbit 2026-12-12/midivla 2026-12-12/object-anchor 2026-12-12/pyrua-coder-1-0 2026-12-12/qbs 2026-12-12/qwen-svg 2026-12-12/struc-svg 2026-12-13/gpt-6-3-astra 2026-12-13/gpt-6-3-astra-24 2026-12-13/lingsante-3-1-flash 2026-12-13/loopexit 2026-12-15/attention-spoils-recurrence 2026-12-15/bca 2026-12-15/clocked-hrm 2026-12-15/cw-kdn 2026-12-15/deepseek-v4-1-flash-1214 2026-12-15/gpt-6-3-astra 2026-12-15/lento-1-0 2026-12-15/martelo-1 2026-12-15/n3-266b-base 2026-12-15/nanbeige4-3-3b 2026-12-15/qwen-image-2-1 2026-12-15/sakana-code-fugu-max-v2 2026-12-15/siliconcoder 2026-12-15/sinkround 2026-12-15/streamjit 2026-12-15/waverl 2026-12-16/archeone-3d 2026-12-16/gemini-decision-2 2026-12-16/hidream-video 2026-12-16/jit-world 2026-12-16/lento-1-0 2026-12-16/nemotron-3-5-decision 2026-12-16/openocrv2 2026-12-16/post-training-arithmetic 2026-12-16/sumeru-4b -->
+<!-- experience-seen: 2026-12-10/code-any-shape 2026-12-10/edenlive 2026-12-10/fuxi 2026-12-10/metromesh 2026-12-10/rfs 2026-12-10/sophon-realtime-v2 2026-12-10/vectaix-c1 2026-12-11/activation-contexts 2026-12-11/causalvit 2026-12-11/crossbow 2026-12-11/kairos-3-2 2026-12-11/mimimo 2026-12-11/samtok-v2 2026-12-11/wemm-embedding-omni 2026-12-12/aixdecision-4b 2026-12-12/fm-pochi-32b 2026-12-12/gpt-6-3-astra 2026-12-12/joyai-retail-vl 2026-12-12/loopbit 2026-12-12/midivla 2026-12-12/object-anchor 2026-12-12/pyrua-coder-1-0 2026-12-12/qbs 2026-12-12/qwen-svg 2026-12-12/struc-svg 2026-12-13/gpt-6-3-astra 2026-12-13/gpt-6-3-astra-24 2026-12-13/lingsante-3-1-flash 2026-12-13/loopexit 2026-12-15/attention-spoils-recurrence 2026-12-15/bca 2026-12-15/clocked-hrm 2026-12-15/cw-kdn 2026-12-15/deepseek-v4-1-flash-1214 2026-12-15/gpt-6-3-astra 2026-12-15/lento-1-0 2026-12-15/martelo-1 2026-12-15/n3-266b-base 2026-12-15/nanbeige4-3-3b 2026-12-15/qwen-image-2-1 2026-12-15/sakana-code-fugu-max-v2 2026-12-15/siliconcoder 2026-12-15/sinkround 2026-12-15/streamjit 2026-12-15/waverl 2026-12-16/archeone-3d 2026-12-16/gemini-decision-2 2026-12-16/hidream-video 2026-12-16/jit-world 2026-12-16/lento-1-0 2026-12-16/nemotron-3-5-decision 2026-12-16/openocrv2 2026-12-16/post-training-arithmetic 2026-12-16/sumeru-4b 2026-12-17/evoreasoner 2026-12-17/innovatorvl-v2 2026-12-17/msa2 -->
 <!-- research-experience:end -->
 
 ## 相关工作

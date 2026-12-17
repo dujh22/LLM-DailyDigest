@@ -52,7 +52,8 @@ EvolveLLM 是关于**大语言模型自我进化 / 自我改进**的通用研究
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **可审计改进闭环**：递归改进须记录知识状态与失败归因，并以同起点同预算、无泄漏外评检验跨模型与环境迁移；单轮提分或平均收益不能证明可累积自增强，且可能局部退化。
+1. **可审计改进闭环**：递归改进须记录知识状态与失败归因，并以与训练隔离、动态刷新的黑盒外评检验跨模型与环境迁移；固定基准单轮提分不能证明可累积自增强。
+   - [Sage Evolve：黑盒动态观测自进化](../../updates/2026-12-17/#sage-evolve) · 2026-12-17
    - [Variable-Loop Transformer：深层自教浅层](../../updates/2026-12-15/#variable-loop-transformer) · 2026-12-15
    - [M-RSI：元研究双循环自进化](../../updates/2026-12-15/#m-rsi) · 2026-12-15
    - [RSI元分析：递归增益不加速](../../updates/2026-12-11/#rsi) · 2026-12-11
@@ -182,7 +183,8 @@ EvolveLLM 是关于**大语言模型自我进化 / 自我改进**的通用研究
    - [O³PD：仅基于排序的在策略蒸馏](../../updates/2026-11-04/#o-pd) · 2026-11-04
    - [Youtu-Parsing-Omni：统一编码器与模式的全模态解析器](../../updates/2026-10-31/#youtu-parsing-omni) · 2026-10-31
    - [RISE：交错 RLVR 与在策略蒸馏实现递归自我改进](../../updates/2026-10-31/#rise-rlvr) · 2026-10-31
-8. **选择性测试时更新**：推理与跨会话适应宜冻结主干，把查询相关更新写入快速权重、持久潜状态或固定容量适配器；复用前向激活可降延迟，但须限制驻留显存并先验证再版本化。
+8. **选择性持续更新**：持续适应应先按领域接入与时间漂移判断知识是否必须写入权重；外部支架足够时冻结主干，仅将查询相关更新写入有界适配器并验收版本。
+   - [When Does Continual Learning Require Learning：双轴持续学习评测](../../updates/2026-12-17/#when-does-continual-learning-require-lea) · 2026-12-17
    - [Online Learning for LLMs：激活保留免重放训练](../../updates/2026-12-01/#online-learning-for-llms) · 2026-12-01
    - [CLAM：单次前向权重记忆固化](../../updates/2026-11-17/#clam) · 2026-11-17
    - [Recursive SALM：基于持久潜在状态的预训练语言模型适配](../../updates/2026-11-14/#recursive-salm) · 2026-11-14
@@ -250,7 +252,7 @@ EvolveLLM 是关于**大语言模型自我进化 / 自我改进**的通用研究
     - [CoEvoBench：模型与脚手架协同演化](../../updates/2026-11-23/#coevobench) · 2026-11-23
     - [Piccolo：模型数据协同自进化](../../updates/2026-11-20/#piccolo) · 2026-11-20
     - [Evo²：权重与Harness协同进化](../../updates/2026-11-20/#evo-harness) · 2026-11-20
-<!-- experience-seen: 2026-12-09/ecos 2026-12-09/item-71 2026-12-09/recentering 2026-12-09/sled-lora 2026-12-09/trsd 2026-12-10/double-take-grpo 2026-12-10/knack 2026-12-10/rgsp 2026-12-11/c-vis 2026-12-11/cored 2026-12-11/erasure-index 2026-12-11/rsi 2026-12-12/opsd 2026-12-12/r-lora-lora 2026-12-12/topolearner 2026-12-15/astraforge 2026-12-15/aware 2026-12-15/deepseek-v4-1-flash-1214 2026-12-15/delay-aware-opd 2026-12-15/item-129 2026-12-15/m-rsi 2026-12-15/ra-eval 2026-12-15/rubric-as-a-variable 2026-12-15/sens 2026-12-15/tasr 2026-12-15/variable-loop-transformer 2026-12-15/waverl 2026-12-16/core-alignment 2026-12-16/zevo -->
+<!-- experience-seen: 2026-12-10/double-take-grpo 2026-12-10/knack 2026-12-10/rgsp 2026-12-11/c-vis 2026-12-11/cored 2026-12-11/erasure-index 2026-12-11/rsi 2026-12-12/opsd 2026-12-12/r-lora-lora 2026-12-12/topolearner 2026-12-15/astraforge 2026-12-15/aware 2026-12-15/deepseek-v4-1-flash-1214 2026-12-15/delay-aware-opd 2026-12-15/item-129 2026-12-15/m-rsi 2026-12-15/ra-eval 2026-12-15/rubric-as-a-variable 2026-12-15/sens 2026-12-15/tasr 2026-12-15/variable-loop-transformer 2026-12-15/waverl 2026-12-16/core-alignment 2026-12-16/zevo 2026-12-17/sage-evolve 2026-12-17/when-does-continual-learning-require-lea -->
 <!-- research-experience:end -->
 
 ## 相关工作
