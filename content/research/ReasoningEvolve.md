@@ -63,6 +63,9 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
 1. **无梯度能力写入**：无梯度写入可改写激活、表示或参数；局部关联更新与联合元训练可补偿低质伪梯度。须拆分格式、截断收益与内容能力，并审计目标子空间及解码可达性。
    - [WSP：终止与格式修复](../../updates/2026-12-17/#wsp) · 2026-12-17
    - [Tacit：前向伪梯度文档内化](../../updates/2026-12-17/#tacit) · 2026-12-17
+   - [Online Context Distillation：单前向在线LoRA蒸馏](../../updates/2026-12-17/#online-context-distillation-lora) · 2026-12-17
+   - [MBCC：答案竞争式内部纠偏](../../updates/2026-12-17/#mbcc) · 2026-12-17
+   - [Looped Delta N-gram：复述寻址前向记忆](../../updates/2026-12-17/#looped-delta-n-gram) · 2026-12-17
    - [Hebbian Update：推理时关联学习](../../updates/2026-12-17/#hebbian-update) · 2026-12-17
    - [In-Place TTT：快权重利用受限](../../updates/2026-12-15/#in-place-ttt) · 2026-12-15
    - [Beyond Loop Escape：循环视野截断编辑](../../updates/2026-12-15/#beyond-loop-escape) · 2026-12-15
@@ -81,6 +84,7 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
    - [Forward-Only Passes：角度集中度引导降秩](../../updates/2026-11-21/#forward-only-passes) · 2026-11-21
 2. **测试时更新安全**：测试时参数可作离窗记忆；状态与规则宜快慢解耦，并检测漂移、淘汰旧经验。监督优先用接地标签；被动基准不足以证明主动适应，用户通道须隔离审计。
    - [SOFT：会话快权重自蒸馏](../../updates/2026-12-17/#soft) · 2026-12-17
+   - [Looped Delta N-gram：复述寻址前向记忆](../../updates/2026-12-17/#looped-delta-n-gram) · 2026-12-17
    - [MRAS-WM：动作反馈式测试时适应](../../updates/2026-12-16/#mras-wm) · 2026-12-16
    - [TFM-as-Policy：表格模型上下文策略学习](../../updates/2026-12-15/#tfm-as-policy) · 2026-12-15
    - [TASR：任务感知自回放](../../updates/2026-12-15/#tasr) · 2026-12-15
@@ -300,7 +304,7 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
     - [Online Learning for LLMs：激活保留免重放训练](../../updates/2026-12-01/#online-learning-for-llms) · 2026-12-01
     - [Gemini 4 Neon：低成本高分推理](../../updates/2026-11-25/#gemini-4-neon) · 2026-11-25
     - [Gemini 4 Hydrogen：半量Token高分推理](../../updates/2026-11-21/#gemini-4-hydrogen-token) · 2026-11-21
-<!-- experience-seen: 2026-12-10/double-take-grpo 2026-12-10/edit 2026-12-10/knack 2026-12-10/proofkv-kv 2026-12-10/readmi 2026-12-10/sophon-realtime-v2 2026-12-10/stopped-sum 2026-12-10/vec-tta 2026-12-10/vectaix-c1 2026-12-11/cored 2026-12-11/mimimo 2026-12-12/explain-first-abstain-less 2026-12-12/fm-pochi-32b 2026-12-12/heco 2026-12-12/item-46 2026-12-12/loopbit 2026-12-12/opsd 2026-12-12/processlid 2026-12-12/rti 2026-12-13/openai 2026-12-13/wise-grpo 2026-12-15/apex 2026-12-15/beyond-loop-escape 2026-12-15/bop 2026-12-15/bubbletune 2026-12-15/entropy-ledger 2026-12-15/flex 2026-12-15/in-place-ttt 2026-12-15/item-128 2026-12-15/item-129 2026-12-15/item-81 2026-12-15/livespace 2026-12-15/mo3 2026-12-15/notes-to-self 2026-12-15/prm 2026-12-15/riverbio 2026-12-15/sens 2026-12-15/steernavy 2026-12-15/tasr 2026-12-15/tfm-as-policy 2026-12-15/variable-loop-transformer 2026-12-16/ajug 2026-12-16/bdrl 2026-12-16/circuit 2026-12-16/item-50 2026-12-16/kerf 2026-12-16/mad 2026-12-16/mincpsd 2026-12-16/mras-wm 2026-12-16/sumeru-4b 2026-12-16/videogym 2026-12-17/ca-val 2026-12-17/evoreasoner 2026-12-17/fidelity-resolution-principle 2026-12-17/gpt-6-3-astra-arc 2026-12-17/hebbian-update 2026-12-17/item-95 2026-12-17/rulezero 2026-12-17/skipstop 2026-12-17/soft 2026-12-17/tacit 2026-12-17/visualreasoninggym 2026-12-17/wsp -->
+<!-- experience-seen: 2026-12-10/double-take-grpo 2026-12-10/edit 2026-12-10/knack 2026-12-10/proofkv-kv 2026-12-10/readmi 2026-12-10/sophon-realtime-v2 2026-12-10/stopped-sum 2026-12-10/vec-tta 2026-12-10/vectaix-c1 2026-12-11/cored 2026-12-11/mimimo 2026-12-12/explain-first-abstain-less 2026-12-12/fm-pochi-32b 2026-12-12/heco 2026-12-12/item-46 2026-12-12/loopbit 2026-12-12/opsd 2026-12-12/processlid 2026-12-12/rti 2026-12-13/openai 2026-12-13/wise-grpo 2026-12-15/apex 2026-12-15/beyond-loop-escape 2026-12-15/bop 2026-12-15/bubbletune 2026-12-15/entropy-ledger 2026-12-15/flex 2026-12-15/in-place-ttt 2026-12-15/item-128 2026-12-15/item-129 2026-12-15/item-81 2026-12-15/livespace 2026-12-15/mo3 2026-12-15/notes-to-self 2026-12-15/prm 2026-12-15/riverbio 2026-12-15/sens 2026-12-15/steernavy 2026-12-15/tasr 2026-12-15/tfm-as-policy 2026-12-15/variable-loop-transformer 2026-12-16/ajug 2026-12-16/bdrl 2026-12-16/circuit 2026-12-16/item-50 2026-12-16/kerf 2026-12-16/mad 2026-12-16/mincpsd 2026-12-16/mras-wm 2026-12-16/sumeru-4b 2026-12-16/videogym 2026-12-17/ca-val 2026-12-17/evoreasoner 2026-12-17/fidelity-resolution-principle 2026-12-17/gpt-6-3-astra-arc 2026-12-17/hebbian-update 2026-12-17/item-95 2026-12-17/looped-delta-n-gram 2026-12-17/mbcc 2026-12-17/online-context-distillation-lora 2026-12-17/rulezero 2026-12-17/skipstop 2026-12-17/soft 2026-12-17/tacit 2026-12-17/visualreasoninggym 2026-12-17/wsp -->
 <!-- research-experience:end -->
 
 ## 相关工作
