@@ -45,6 +45,7 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **混合记忆分工**：长上下文用滑窗保局部、快慢循环承载全局，以结构锚点或内容记忆补检索；须防局部捷径，以因果干预和服务测量核验恒定记忆收益。树路由解耦容量与延迟，跨层状态须可重置。
+   - [BeST：窗口外递归状态记忆](../../updates/2026-12-17/#best) · 2026-12-17
    - [Ledger：驱逐前写入定长账本](../../updates/2026-12-15/#ledger) · 2026-12-15
    - [CW-KDN：协方差白化递归记忆](../../updates/2026-12-15/#cw-kdn) · 2026-12-15
    - [Clocked HRM：双时标分层推理](../../updates/2026-12-15/#clocked-hrm) · 2026-12-15
@@ -147,6 +148,7 @@ toc = true
    - [递归稀疏注意力：以对数成本外推至百万词元](../../updates/2026-11-06/#item-22) · 2026-11-06
    - [CISA：用分块索引稀疏注意力改造稠密注意力模型](../../updates/2026-11-06/#cisa) · 2026-11-06
 6. **自适应压缩决策**：按读出、风险和条件增益决定构建、保留、刷新或压缩，未知查询用代理前瞻；低冗余证据与几何锚优先留存。优化须计入额外轮次、工具调用、漂移和未来占用，并保护前缀复用。
+   - [Selective Memory：问题引导式选择记忆](../../updates/2026-12-17/#selective-memory) · 2026-12-17
    - [TailKeep：谱尾选择式视觉缓存压缩](../../updates/2026-12-15/#tailkeep) · 2026-12-15
    - [KV-Cheese：主动学习式KV淘汰](../../updates/2026-12-15/#kv-cheese-kv) · 2026-12-15
    - [Build on Recall：按需构建与前缀复用](../../updates/2026-12-15/#build-on-recall) · 2026-12-15
@@ -184,6 +186,7 @@ toc = true
    - [MaxIM：基于强化学习的最大信息增量摘要](../../updates/2026-11-12/#maxim) · 2026-11-12
    - [KV Cache 淘汰的门控机制](../../updates/2026-11-08/#kv-cache) · 2026-11-08
 8. **层头稀疏配置**：稀疏预算应随词元、层、头和阶段动态配置，关键层保留全局通路；用位置重映射和高熵刷新修复失效头。提速须匹配GPU计算、通信及分层存储，并训练访问模式以掩护慢存储。
+   - [SpillKV：可恢复遗忘的四级缓存](../../updates/2026-12-17/#spillkv) · 2026-12-17
    - [MSA2：硬件感知稀疏注意力](../../updates/2026-12-17/#msa2) · 2026-12-17
    - [AptMem：逐头自适应记忆](../../updates/2026-12-12/#aptmem) · 2026-12-12
    - [MSA2：软硬件协同稀疏注意力](../../updates/2026-12-08/#msa2) · 2026-12-08
@@ -231,7 +234,9 @@ toc = true
     - [AuthorityKV：权限保持式缓存压缩](../../updates/2026-12-10/#authoritykv) · 2026-12-10
     - [共享系统提示免驱逐](../../updates/2026-12-03/#item-65) · 2026-12-03
     - [ARCBench：智能体上下文压缩后的规则遵循评测](../../updates/2026-11-06/#arcbench) · 2026-11-06
-11. **缓存复用契约**：缓存复用先验证字节、位置与上下文兼容性；可分离逻辑可见性与物理驻留，裁剪历史而不破坏前缀命中。多实例按前缀收益与重建成本分预算，随上下文增长切换并发策略。
+11. **缓存复用契约**：缓存复用先验证字节、位置与上下文兼容性；插删生成须分别校正旋转相位与语义漂移，跨前缀工具缓存可用低维方向修正。仍应按命中收益与重建成本分预算。
+    - [TideCache：插删感知KV缓存](../../updates/2026-12-17/#tidecache-kv) · 2026-12-17
+    - [Reprise：投影转向恢复工具缓存](../../updates/2026-12-17/#reprise) · 2026-12-17
     - [QwenKeep：两阶段工作集调度](../../updates/2026-12-16/#qwenkeep) · 2026-12-16
     - [Portal：词元可见性缓存复用](../../updates/2026-12-15/#portal) · 2026-12-15
     - [CoRE与APP：全局缓存驻留与自适应淘汰](../../updates/2026-12-12/#core-app) · 2026-12-12
@@ -249,7 +254,8 @@ toc = true
     - [Flide：以精确状态分叉加速决策推理](../../updates/2026-11-12/#flide) · 2026-11-12
     - [Q64：共享上下文候选评分与联合适配读出网络](../../updates/2026-11-06/#q64) · 2026-11-06
     - [Octopus：基于潜在 KV 分支的单模型多智能体强化学习框架](../../updates/2026-11-06/#octopus-kv) · 2026-11-06
-13. **混合状态移交**：混合架构须联合管理注意力KV、循环状态和卷积历史，并按跨层依赖评估复用与淘汰，避免逐类局部最优。跨模移交可用边界检查点或稀疏锚点按需重建。
+13. **混合状态移交**：混合架构须联合管理注意力KV、循环状态和卷积历史；信息归属应按预填充期跨模块写入路径判定，不能只看查询终态。复用与淘汰须按依赖评估，跨模移交可用检查点或锚点重建。
+    - [混合模型的计算—提交—检索链路](../../updates/2026-12-17/#item-77) · 2026-12-17
     - [Premix：依赖感知混合缓存](../../updates/2026-12-15/#premix) · 2026-12-15
     - [CrossReplay：混合模型跨模前缀缓存](../../updates/2026-12-08/#crossreplay) · 2026-12-08
     - [WEAVE：原生状态增量压缩](../../updates/2026-12-01/#weave) · 2026-12-01
@@ -269,7 +275,8 @@ toc = true
     - [Toaster：目标传播式非线性记忆](../../updates/2026-11-19/#toaster) · 2026-11-19
     - [KRA：协方差引导选择性遗忘](../../updates/2026-11-19/#kra) · 2026-11-19
     - [Falcon快速权重注意力实现持续学习](../../updates/2026-11-02/#falcon) · 2026-11-02
-15. **递归深度共享缓存**：深度递归可共享潜变量或同组KV，但冻结KV会阻碍多步通信；训练匹配共享拓扑并随机深度。长提示预填充可早退，后段仅留末端滑窗以降首词延迟。
+15. **递归深度共享缓存**：深度递归可共享潜变量或同组KV，但冻结KV会阻碍多步通信；浅层复用须保留注意力沉降结构并按需加深少量词元。训练需匹配共享拓扑，质量应以自由生成核验。
+    - [SinkLoop：沉降点保持式KV复用](../../updates/2026-12-17/#sinkloop-kv) · 2026-12-17
     - [LoopExit：预填充早退与缓存共享](../../updates/2026-12-13/#loopexit) · 2026-12-13
     - [LT/FLT：跨循环更新揭示冻结KV瓶颈](../../updates/2026-12-09/#lt-flt-kv) · 2026-12-09
     - [GALA：跨循环共享式KV压缩](../../updates/2026-12-08/#gala-kv) · 2026-12-08
@@ -279,7 +286,7 @@ toc = true
     - [LoopCache：置信更新与循环KV缓存](../../updates/2026-11-19/#loopcache-kv) · 2026-11-19
     - [KV Replay：跨迭代缓存复用](../../updates/2026-11-17/#kv-replay) · 2026-11-17
     - [Looped CED：零轮次 KV 增长的递归深度架构](../../updates/2026-11-12/#looped-ced-kv) · 2026-11-12
-<!-- experience-seen: 2026-12-10/authoritykv 2026-12-10/carta 2026-12-10/hidraft-kv 2026-12-10/kvbytepack 2026-12-10/proofkv-kv 2026-12-11/causalvit 2026-12-11/healing-kv 2026-12-12/aptmem 2026-12-12/bitonic-fp8-nvfp4 2026-12-12/core-app 2026-12-12/kvcc-kv 2026-12-12/refill 2026-12-12/revision-ready-memory 2026-12-12/sgf 2026-12-12/trans-kv 2026-12-12/tree-msa 2026-12-13/loopexit 2026-12-15/activim 2026-12-15/attention-spoils-recurrence 2026-12-15/bca 2026-12-15/birch-tc 2026-12-15/build-on-recall 2026-12-15/calibrated-canary-kv 2026-12-15/canopy 2026-12-15/cell-cache-c 2026-12-15/clocked-hrm 2026-12-15/cw-kdn 2026-12-15/defect-kv 2026-12-15/delta-softmax-attention 2026-12-15/downshift-kv 2026-12-15/item-48 2026-12-15/kv-cheese-kv 2026-12-15/ledger 2026-12-15/loopdelta 2026-12-15/methodoff-kv 2026-12-15/portal 2026-12-15/premix 2026-12-15/prismcache 2026-12-15/pro-kv 2026-12-15/scaleshift 2026-12-15/sinkround 2026-12-15/st-dag 2026-12-15/tailkeep 2026-12-16/latentjoin 2026-12-16/page-parcels 2026-12-16/qwenkeep 2026-12-17/msa2 -->
+<!-- experience-seen: 2026-12-10/authoritykv 2026-12-10/carta 2026-12-10/hidraft-kv 2026-12-10/kvbytepack 2026-12-10/proofkv-kv 2026-12-11/causalvit 2026-12-11/healing-kv 2026-12-12/aptmem 2026-12-12/bitonic-fp8-nvfp4 2026-12-12/core-app 2026-12-12/kvcc-kv 2026-12-12/refill 2026-12-12/revision-ready-memory 2026-12-12/sgf 2026-12-12/trans-kv 2026-12-12/tree-msa 2026-12-13/loopexit 2026-12-15/activim 2026-12-15/attention-spoils-recurrence 2026-12-15/bca 2026-12-15/birch-tc 2026-12-15/build-on-recall 2026-12-15/calibrated-canary-kv 2026-12-15/canopy 2026-12-15/cell-cache-c 2026-12-15/clocked-hrm 2026-12-15/cw-kdn 2026-12-15/defect-kv 2026-12-15/delta-softmax-attention 2026-12-15/downshift-kv 2026-12-15/item-48 2026-12-15/kv-cheese-kv 2026-12-15/ledger 2026-12-15/loopdelta 2026-12-15/methodoff-kv 2026-12-15/portal 2026-12-15/premix 2026-12-15/prismcache 2026-12-15/pro-kv 2026-12-15/scaleshift 2026-12-15/sinkround 2026-12-15/st-dag 2026-12-15/tailkeep 2026-12-16/latentjoin 2026-12-16/page-parcels 2026-12-16/qwenkeep 2026-12-17/best 2026-12-17/item-72 2026-12-17/item-77 2026-12-17/msa2 2026-12-17/reprise 2026-12-17/selective-memory 2026-12-17/sinkloop-kv 2026-12-17/spillkv 2026-12-17/tidecache-kv -->
 <!-- research-experience:end -->
 
 ## 相关工作

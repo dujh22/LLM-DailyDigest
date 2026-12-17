@@ -69,6 +69,7 @@ toc = true
 6. **上下文资源化**：并发常驻任务应隔离、调度并验证合并上下文，而非依赖追加路由层；这能减少任务串扰与排队阻塞。
    - [ClonAct：无路由上下文虚拟化](../../updates/2026-11-20/#clonact) · 2026-11-20
 7. **副作用状态化约束**：安全策略应把外部触发载荷视为不可信，跨动作约束实际副作用与记忆复用，并对高风险动作设置人审；触发权不等于操作授权。
+   - [Claude Code /ship：七日PR闭环跟进](../../updates/2026-12-17/#claude-code-ship-pr) · 2026-12-17
    - [GPT-6.3 Astra：原生音视频与持续执行](../../updates/2026-12-12/#gpt-6-3-astra) · 2026-12-12
    - [Claude Duet：全天候主动办公](../../updates/2026-12-12/#claude-duet) · 2026-12-12
    - [Claude Duet：云端常驻办公智能体](../../updates/2026-12-11/#claude-duet) · 2026-12-11
@@ -89,10 +90,12 @@ toc = true
 10. **演员级故障隔离**：边缘常驻 Agent 应将状态与执行单元解耦，通过演员级重启、迁移和修复延续任务，避免整套系统重启。
     - [Wactorz：自编写边缘智能体运行时](../../updates/2026-11-25/#wactorz) · 2026-11-25
 11. **任务状态即协作接口**：后台 Agent 应提供可快速恢复的任务表征，让用户间歇检查、调整和接管，而非要求持续监督执行过程。
+    - [Claude Code /ship：七日PR闭环跟进](../../updates/2026-12-17/#claude-code-ship-pr) · 2026-12-17
     - [DeepSeek Super-agent：工单驱动持续跟进](../../updates/2026-12-08/#deepseek-super-agent) · 2026-12-08
     - [QBot：云端常驻多智能体协作](../../updates/2026-12-03/#qbot) · 2026-12-03
     - [Calm Agent：间歇注意式交互](../../updates/2026-11-25/#calm-agent) · 2026-11-25
 12. **无重置任务流评测**：持续性与演化应在无重置、时间推进的依赖任务流或真实纵向轨迹中评测，分测状态、时机、能力形成、干扰与守规；具身任务另验物理结果。
+    - [CapabilityBench：持续生活具身评测](../../updates/2026-12-17/#capabilitybench) · 2026-12-17
     - [PSIVal：长期生活智能体评测](../../updates/2026-12-12/#psival) · 2026-12-12
     - [Robot Daily Exam：跨日自改进机器人评测](../../updates/2026-12-11/#robot-daily-exam) · 2026-12-11
     - [Make No Mistakes：自主公司实战验证](../../updates/2026-12-09/#make-no-mistakes) · 2026-12-09
@@ -114,7 +117,7 @@ toc = true
     - [Proact-VL2：开放式主动交互强化学习](../../updates/2026-12-05/#proact-vl2) · 2026-12-05
     - [ρ-bench：角色智能体主动性评测](../../updates/2026-12-05/#bench) · 2026-12-05
     - [DriveStreamBench：用户条件驾驶流告警评测](../../updates/2026-12-02/#drivestreambench) · 2026-12-02
-<!-- experience-seen: 2026-12-09/make-no-mistakes 2026-12-09/pipa 2026-12-10/claude-code 2026-12-10/gemini-agent-for-business 2026-12-10/hy-embodied-apexio-1-0 2026-12-10/post-graph-rag 2026-12-11/claude-duet 2026-12-11/minis 2026-12-11/robot-daily-exam 2026-12-12/claude-duet 2026-12-12/codex 2026-12-12/gpt-6-3-astra 2026-12-12/psival 2026-12-13/gpt-6-3-astra 2026-12-15/gemini-agent 2026-12-15/habitcontroller 2026-12-15/item-21 2026-12-15/workmem 2026-12-15/yimao 2026-12-16/simpl -->
+<!-- experience-seen: 2026-12-10/claude-code 2026-12-10/gemini-agent-for-business 2026-12-10/hy-embodied-apexio-1-0 2026-12-10/post-graph-rag 2026-12-11/claude-duet 2026-12-11/minis 2026-12-11/robot-daily-exam 2026-12-12/claude-duet 2026-12-12/codex 2026-12-12/gpt-6-3-astra 2026-12-12/psival 2026-12-13/gpt-6-3-astra 2026-12-15/gemini-agent 2026-12-15/habitcontroller 2026-12-15/item-21 2026-12-15/workmem 2026-12-15/yimao 2026-12-16/simpl 2026-12-17/capabilitybench 2026-12-17/claude-code-ship-pr -->
 <!-- research-experience:end -->
 
 ## 相关工作

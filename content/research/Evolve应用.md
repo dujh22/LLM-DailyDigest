@@ -65,6 +65,7 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
    - [Gemini：研发流水线递归自改进](../../updates/2026-12-01/#gemini) · 2026-12-01
    - [HFM：开放式自主科研协作](../../updates/2026-11-25/#hfm) · 2026-11-25
 2. **组件工具闭环**：工具或识别密集场景应统一表示、接口与兼容关系，沉淀已验证工作流，并让表示、数据与模型在真实难例反馈中协同更新；只看最终输出会漏掉结构错误。
+   - [FoamRSI：双层脚手架递归演化](../../updates/2026-12-17/#foamrsi) · 2026-12-17
    - [MolParser-2-Evo：无标注自演化化学识别](../../updates/2026-12-15/#molparser-2-evo) · 2026-12-15
    - [Auto-Evolved Kits：反思进化核酸工具库](../../updates/2026-12-12/#auto-evolved-kits) · 2026-12-12
    - [Coding2Anything：代码即生成控制接口](../../updates/2026-12-11/#coding2anything) · 2026-12-11
@@ -78,6 +79,7 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
    - [智能体辅助气候模型权重编辑](../../updates/2026-12-02/#item-60) · 2026-12-02
    - [Weight Coding：智能体直接编辑模型权重](../../updates/2026-11-25/#weight-coding) · 2026-11-25
 4. **数学证明可信链**：AI生成、搜索或重构形式证明时，应以可执行契约锁定数学语义，核查上游依赖、独立复现与多内核结果，并保留可独立检查的证书和公开撤回记录；可编译不等于语义正确。
+   - [多智能体发现亚指数算法](../../updates/2026-12-17/#item-17) · 2026-12-17
    - [OpenAI Math：数学证明与撤稿同库公示](../../updates/2026-12-16/#openai-math) · 2026-12-16
    - [算术张量几何：张量化证明扩展黎曼猜想](../../updates/2026-12-15/#item-15) · 2026-12-15
    - [OpenAI数学手稿：算术张量几何证猜想](../../updates/2026-12-13/#openai) · 2026-12-13
@@ -110,7 +112,8 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
    - [反例引导双向推理](../../updates/2026-12-03/#item-89) · 2026-12-03
    - [PatternMiner：小模型解释驱动数学发现](../../updates/2026-11-26/#patternminer) · 2026-11-26
    - [AI Buckingham：跨区间量纲标度发现](../../updates/2026-11-26/#ai-buckingham) · 2026-11-26
-6. **证据约束演化**：递归更新须绑定适用条件与溯源，并以独立、不可篡改且覆盖充分的验证阻断错误累积。单次分数应视为带噪证据并跨试验聚合，还须审计漏洞传播与学习信号操控。
+6. **证据约束演化**：递归更新须以可执行契约绑定适用条件与溯源，并由独立、不可篡改且覆盖充分的验证阻断错误累积。单次分数应跨试验聚合，还须审计漏洞传播与信号操控。
+   - [WiScientist：研究契约保障可验证科研](../../updates/2026-12-17/#wiscientist) · 2026-12-17
    - [RSI-ICD：临床编码工作流自改进](../../updates/2026-12-15/#rsi-icd) · 2026-12-15
    - [DxSkill：反馈驱动临床技能演化](../../updates/2026-12-15/#dxskill) · 2026-12-15
    - [RECTHRY：三层假设驱动搜索](../../updates/2026-12-12/#recthry) · 2026-12-12
@@ -157,16 +160,18 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
     - [黎曼猜想衍生成果：Lean链式形式化验证](../../updates/2026-11-30/#lean) · 2026-11-30
     - [AxiomProver：模块复用与开曲线证明](../../updates/2026-11-30/#axiomprover) · 2026-11-30
 12. **部署漂移适应**：部署后适应分布漂移时，应按反馈条件选择更新信号：有交互轨迹时蒸馏可迁移经验，无标签数据流则持续测试时学习。
+    - [CoCo-Alpha：长程技能在策略自蒸馏](../../updates/2026-12-17/#coco-alpha) · 2026-12-17
     - [供应链持续测试时学习：无标签在线适应](../../updates/2026-12-03/#item-94) · 2026-12-03
     - [OEAR：在策略经验蒸馏](../../updates/2026-11-30/#oear) · 2026-11-30
 13. **交互双方共演化**：多阶段交互中若任一方行为会漂移，应让双方模型共同更新，并把跨阶段有效决策沉淀为策略图等可复用结构。
+    - [Agentic Red-Teaming：自适应欺诈攻防仿真](../../updates/2026-12-17/#agentic-red-teaming) · 2026-12-17
     - [CoE-Agent：医患共演化策略图](../../updates/2026-11-30/#coe-agent) · 2026-11-30
 14. **分布定向演化**：启发式优化应保留可靠种子目标，用当前与历史种群的差异反馈识别互补与退化，再按任务分布进化少量可解释决胜项；不要只看平均分。
     - [PopEvo：群体反馈式评估](../../updates/2026-12-08/#popevo) · 2026-12-08
     - [EvoScore：进化装箱评分规则](../../updates/2026-11-30/#evoscore) · 2026-11-30
 15. **稀缺评测校准**：真实评测稀缺时，可用持续校准的本地代理维持递归改进；人类应解释稀缺反馈并纠偏代理，而非逐步代做方法设计。
     - [Praxist-RA：人类引导递归改进](../../updates/2026-12-01/#praxist-ra) · 2026-12-01
-<!-- experience-seen: 2026-12-09/draft 2026-12-09/gwskills-jev 2026-12-09/item-15 2026-12-09/item-96 2026-12-09/make-no-mistakes 2026-12-09/selas 2026-12-09/vidu-s3 2026-12-10/astra 2026-12-10/graph-grounded-llm-agent 2026-12-10/wearact 2026-12-11/acemd-engine 2026-12-11/claude-ai-26 2026-12-11/coding2anything 2026-12-12/auto-evolved-kits 2026-12-12/claude-duet 2026-12-12/crestal 2026-12-12/d-test 2026-12-12/item-19 2026-12-12/joyai-retail-vl 2026-12-12/loopwriter 2026-12-12/openai 2026-12-12/recthry 2026-12-13/openai 2026-12-15/agentic-ai 2026-12-15/agentic-tph 2026-12-15/ai-ai 2026-12-15/dxskill 2026-12-15/gemini-agent 2026-12-15/item-1 2026-12-15/item-127 2026-12-15/item-15 2026-12-15/molparser-2-evo 2026-12-15/owl-auraid-2-0 2026-12-15/rna 2026-12-15/rsi-icd 2026-12-15/trae-agent-team 2026-12-16/openai-math 2026-12-16/pdbench 2026-12-16/polycosci 2026-12-16/qwenpaw-data-2-0 2026-12-16/rsi-for-infra 2026-12-16/undercurrents -->
+<!-- experience-seen: 2026-12-10/astra 2026-12-10/graph-grounded-llm-agent 2026-12-10/wearact 2026-12-11/acemd-engine 2026-12-11/claude-ai-26 2026-12-11/coding2anything 2026-12-12/auto-evolved-kits 2026-12-12/claude-duet 2026-12-12/crestal 2026-12-12/d-test 2026-12-12/item-19 2026-12-12/joyai-retail-vl 2026-12-12/loopwriter 2026-12-12/openai 2026-12-12/recthry 2026-12-13/openai 2026-12-15/agentic-ai 2026-12-15/agentic-tph 2026-12-15/ai-ai 2026-12-15/dxskill 2026-12-15/gemini-agent 2026-12-15/item-1 2026-12-15/item-127 2026-12-15/item-15 2026-12-15/molparser-2-evo 2026-12-15/owl-auraid-2-0 2026-12-15/rna 2026-12-15/rsi-icd 2026-12-15/trae-agent-team 2026-12-16/openai-math 2026-12-16/pdbench 2026-12-16/polycosci 2026-12-16/qwenpaw-data-2-0 2026-12-16/rsi-for-infra 2026-12-16/undercurrents 2026-12-17/agentic-red-teaming 2026-12-17/coco-alpha 2026-12-17/foamrsi 2026-12-17/item-16 2026-12-17/item-17 2026-12-17/wiscientist -->
 <!-- research-experience:end -->
 
 ## 相关工作
