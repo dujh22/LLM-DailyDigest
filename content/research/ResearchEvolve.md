@@ -43,6 +43,7 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **形式化不替代审验**：重大主张应公开源码、依赖、可独立编译的机器证据及版本撤稿记录；形式化只保证已编码链条，仍需专家核对命题语义、假设、可信基及原稿一致性。
+   - [Lean4Human：形式验证式自主科研](../../updates/2026-12-18/#lean4human) · 2026-12-18
    - [多智能体发现亚指数算法](../../updates/2026-12-17/#item-17) · 2026-12-17
    - [OpenAI Math：数学证明与撤稿同库公示](../../updates/2026-12-16/#openai-math) · 2026-12-16
    - [算术张量几何：张量化证明扩展黎曼猜想](../../updates/2026-12-15/#item-15) · 2026-12-15
@@ -408,7 +409,7 @@ toc = true
     - [AI编码、拟合与迭代科学模型](../../updates/2026-11-08/#item-22) · 2026-11-08
     - [SAGE：LLM 智能体发现复杂网络的分层控制方程](../../updates/2026-11-06/#sage-llm) · 2026-11-06
     - [RecRSI：机制引导的推荐算法自动发现框架](../../updates/2026-11-06/#recrsi) · 2026-11-06
-<!-- experience-seen: 2026-12-10/asi 2026-12-10/astra 2026-12-10/dec-mem 2026-12-10/decodingtrust-lab 2026-12-11/item-25 2026-12-11/mars 2026-12-11/pesto 2026-12-12/auto-evolved-kits 2026-12-12/caad-tcer 2026-12-12/d-test 2026-12-12/flip-graphs 2026-12-12/frontierecon 2026-12-12/item-88 2026-12-12/mini-frontier-lab 2026-12-12/model-7 2026-12-12/recthry 2026-12-12/rsi-exam 2026-12-12/seek-math 2026-12-13/openai 2026-12-15/agentic-tph 2026-12-15/automating-auditing-games-of-sandbagging 2026-12-15/chemverse 2026-12-15/eartharena 2026-12-15/el-agente-creativo 2026-12-15/fantasticml 2026-12-15/item-1 2026-12-15/item-106 2026-12-15/item-127 2026-12-15/item-15 2026-12-15/m-rsi 2026-12-15/openphysics-bench 2026-12-15/owl-auraid-2-0 2026-12-15/pfe 2026-12-15/rna 2026-12-16/item-55 2026-12-16/item-61 2026-12-16/openai-math 2026-12-16/pdbench 2026-12-16/polycosci 2026-12-16/zevo 2026-12-17/ai-science-navigator 2026-12-17/audited-discovery 2026-12-17/codar-bio-bench 2026-12-17/dime 2026-12-17/edl 2026-12-17/effective-physics 2026-12-17/falselead 2026-12-17/feal 2026-12-17/foamrsi 2026-12-17/gpt-6-3-astra-arc 2026-12-17/item-17 2026-12-17/item-28 2026-12-17/item-52 2026-12-17/wiscientist -->
+<!-- experience-seen: 2026-12-11/item-25 2026-12-11/mars 2026-12-11/pesto 2026-12-12/auto-evolved-kits 2026-12-12/caad-tcer 2026-12-12/d-test 2026-12-12/flip-graphs 2026-12-12/frontierecon 2026-12-12/item-88 2026-12-12/mini-frontier-lab 2026-12-12/model-7 2026-12-12/recthry 2026-12-12/rsi-exam 2026-12-12/seek-math 2026-12-13/openai 2026-12-15/agentic-tph 2026-12-15/automating-auditing-games-of-sandbagging 2026-12-15/chemverse 2026-12-15/eartharena 2026-12-15/el-agente-creativo 2026-12-15/fantasticml 2026-12-15/item-1 2026-12-15/item-106 2026-12-15/item-127 2026-12-15/item-15 2026-12-15/m-rsi 2026-12-15/openphysics-bench 2026-12-15/owl-auraid-2-0 2026-12-15/pfe 2026-12-15/rna 2026-12-16/item-55 2026-12-16/item-61 2026-12-16/openai-math 2026-12-16/pdbench 2026-12-16/polycosci 2026-12-16/zevo 2026-12-17/ai-science-navigator 2026-12-17/audited-discovery 2026-12-17/codar-bio-bench 2026-12-17/dime 2026-12-17/edl 2026-12-17/effective-physics 2026-12-17/falselead 2026-12-17/feal 2026-12-17/foamrsi 2026-12-17/gpt-6-3-astra-arc 2026-12-17/item-17 2026-12-17/item-28 2026-12-17/item-52 2026-12-17/wiscientist 2026-12-18/lean4human -->
 <!-- research-experience:end -->
 
 ## 相关工作

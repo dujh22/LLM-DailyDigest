@@ -352,7 +352,8 @@ toc = true
     - [EvoTrias：智能体程序进化的权力分立架构](../../updates/2026-11-13/#evotrias) · 2026-11-13
     - [快慢双环：长程智能体部署的控制论监督框架](../../updates/2026-11-12/#item-210) · 2026-11-12
     - [BadEvolve：通过失败感知任务优化投毒自进化智能体](../../updates/2026-11-12/#badevolve) · 2026-11-12
-15. **评测分辨率优先**：候选扩容前先确认评测能稳定区分小幅真实改进；开放式任务可协同演化量规，但须用不变性、暴露度与独立校验防止标准漂移。
+15. **评测分辨率优先**：候选扩容前先确认评测能从运行噪声中稳定区分小幅真实改进；优先采用低噪声的细粒度行为检查，并将提议与选择分开评测。
+    - [分辨率假说：评估分辨率诊断进化](../../updates/2026-12-18/#item-2) · 2026-12-18
     - [Rubric-as-a-Variable：受控改写审计评判可靠性](../../updates/2026-12-15/#rubric-as-a-variable) · 2026-12-15
     - [BISCUIT：双层解答量规协同演化](../../updates/2026-12-05/#biscuit) · 2026-12-05
     - [RSI年度清单：自改进真实性验证](../../updates/2026-12-01/#rsi) · 2026-12-01
@@ -362,7 +363,7 @@ toc = true
     - [Sage-Evolve-Preview：自适应观测驱动持续改进](../../updates/2026-11-20/#sage-evolve-preview) · 2026-11-20
     - [Resolution Hypothesis：评测分辨率瓶颈](../../updates/2026-11-19/#resolution-hypothesis) · 2026-11-19
     - [EVA-RSI：代理考试驱动视频评估自改进](../../updates/2026-11-19/#eva-rsi) · 2026-11-19
-<!-- experience-seen: 2026-12-10/adarsi 2026-12-10/rgsp 2026-12-10/rhi 2026-12-11/claude-ai-26 2026-12-11/harnessworld 2026-12-11/item-32 2026-12-11/rci 2026-12-11/rsi 2026-12-11/searchevo 2026-12-12/errorbook-rsi 2026-12-12/item-19 2026-12-12/mini-frontier-lab 2026-12-12/rsi-exam 2026-12-13/agentopt 2026-12-13/rsigames-playbench 2026-12-13/weight-space-misfolding 2026-12-15/artrl 2026-12-15/aware 2026-12-15/clover 2026-12-15/deepseek-v4-1-flash-1214 2026-12-15/m-rsi 2026-12-15/onus 2026-12-15/redrsi-rl 2026-12-15/redrsi-serve 2026-12-15/rsi 2026-12-15/rsi-audit 2026-12-15/rsi-drift 2026-12-15/rsi-icd 2026-12-15/rsi-verifier 2026-12-15/rubric-as-a-variable 2026-12-15/variable-loop-transformer 2026-12-15/vel 2026-12-16/core-alignment 2026-12-16/llm-inference 2026-12-16/zevo 2026-12-17/borsi 2026-12-17/falselead 2026-12-17/kernelrank 2026-12-17/navrsi 2026-12-17/reckless-self-improvement-ai 2026-12-17/roborsibench 2026-12-17/roversi 2026-12-17/rsi-index -->
+<!-- experience-seen: 2026-12-11/claude-ai-26 2026-12-11/harnessworld 2026-12-11/item-32 2026-12-11/rci 2026-12-11/rsi 2026-12-11/searchevo 2026-12-12/errorbook-rsi 2026-12-12/item-19 2026-12-12/mini-frontier-lab 2026-12-12/rsi-exam 2026-12-13/agentopt 2026-12-13/rsigames-playbench 2026-12-13/weight-space-misfolding 2026-12-15/artrl 2026-12-15/aware 2026-12-15/clover 2026-12-15/deepseek-v4-1-flash-1214 2026-12-15/m-rsi 2026-12-15/onus 2026-12-15/redrsi-rl 2026-12-15/redrsi-serve 2026-12-15/rsi 2026-12-15/rsi-audit 2026-12-15/rsi-drift 2026-12-15/rsi-icd 2026-12-15/rsi-verifier 2026-12-15/rubric-as-a-variable 2026-12-15/variable-loop-transformer 2026-12-15/vel 2026-12-16/core-alignment 2026-12-16/llm-inference 2026-12-16/zevo 2026-12-17/borsi 2026-12-17/falselead 2026-12-17/kernelrank 2026-12-17/navrsi 2026-12-17/reckless-self-improvement-ai 2026-12-17/roborsibench 2026-12-17/roversi 2026-12-17/rsi-index 2026-12-18/item-2 -->
 <!-- research-experience:end -->
 
 ## 相关工作

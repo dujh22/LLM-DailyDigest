@@ -114,6 +114,7 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
    - [PatternMiner：小模型解释驱动数学发现](../../updates/2026-11-26/#patternminer) · 2026-11-26
    - [AI Buckingham：跨区间量纲标度发现](../../updates/2026-11-26/#ai-buckingham) · 2026-11-26
 6. **证据约束演化**：递归更新须以可执行契约绑定适用条件与溯源，并由独立、不可篡改且覆盖充分的验证阻断错误累积。单次分数应跨试验聚合，还须审计漏洞传播与信号操控。
+   - [Apriel Agent：可验证任务驱动后训练](../../updates/2026-12-18/#apriel-agent) · 2026-12-18
    - [WiScientist：研究契约保障可验证科研](../../updates/2026-12-17/#wiscientist) · 2026-12-17
    - [RSI-ICD：临床编码工作流自改进](../../updates/2026-12-15/#rsi-icd) · 2026-12-15
    - [DxSkill：反馈驱动临床技能演化](../../updates/2026-12-15/#dxskill) · 2026-12-15
@@ -173,7 +174,7 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
     - [EvoScore：进化装箱评分规则](../../updates/2026-11-30/#evoscore) · 2026-11-30
 15. **稀缺评测校准**：真实评测稀缺时，可用持续校准的本地代理维持递归改进；人类应解释稀缺反馈并纠偏代理，而非逐步代做方法设计。
     - [Praxist-RA：人类引导递归改进](../../updates/2026-12-01/#praxist-ra) · 2026-12-01
-<!-- experience-seen: 2026-12-10/astra 2026-12-10/graph-grounded-llm-agent 2026-12-10/wearact 2026-12-11/acemd-engine 2026-12-11/claude-ai-26 2026-12-11/coding2anything 2026-12-12/auto-evolved-kits 2026-12-12/claude-duet 2026-12-12/crestal 2026-12-12/d-test 2026-12-12/item-19 2026-12-12/joyai-retail-vl 2026-12-12/loopwriter 2026-12-12/openai 2026-12-12/recthry 2026-12-13/openai 2026-12-15/agentic-ai 2026-12-15/agentic-tph 2026-12-15/ai-ai 2026-12-15/dxskill 2026-12-15/gemini-agent 2026-12-15/item-1 2026-12-15/item-127 2026-12-15/item-15 2026-12-15/molparser-2-evo 2026-12-15/owl-auraid-2-0 2026-12-15/rna 2026-12-15/rsi-icd 2026-12-15/trae-agent-team 2026-12-16/openai-math 2026-12-16/pdbench 2026-12-16/polycosci 2026-12-16/qwenpaw-data-2-0 2026-12-16/rsi-for-infra 2026-12-16/undercurrents 2026-12-17/agentic-red-teaming 2026-12-17/coco-alpha 2026-12-17/foamrsi 2026-12-17/gpt-6-3-astra-arc 2026-12-17/item-16 2026-12-17/item-17 2026-12-17/tutorforge 2026-12-17/wiscientist -->
+<!-- experience-seen: 2026-12-11/acemd-engine 2026-12-11/claude-ai-26 2026-12-11/coding2anything 2026-12-12/auto-evolved-kits 2026-12-12/claude-duet 2026-12-12/crestal 2026-12-12/d-test 2026-12-12/item-19 2026-12-12/joyai-retail-vl 2026-12-12/loopwriter 2026-12-12/openai 2026-12-12/recthry 2026-12-13/openai 2026-12-15/agentic-ai 2026-12-15/agentic-tph 2026-12-15/ai-ai 2026-12-15/dxskill 2026-12-15/gemini-agent 2026-12-15/item-1 2026-12-15/item-127 2026-12-15/item-15 2026-12-15/molparser-2-evo 2026-12-15/owl-auraid-2-0 2026-12-15/rna 2026-12-15/rsi-icd 2026-12-15/trae-agent-team 2026-12-16/openai-math 2026-12-16/pdbench 2026-12-16/polycosci 2026-12-16/qwenpaw-data-2-0 2026-12-16/rsi-for-infra 2026-12-16/undercurrents 2026-12-17/agentic-red-teaming 2026-12-17/coco-alpha 2026-12-17/foamrsi 2026-12-17/gpt-6-3-astra-arc 2026-12-17/item-16 2026-12-17/item-17 2026-12-17/tutorforge 2026-12-17/wiscientist 2026-12-18/apriel-agent -->
 <!-- research-experience:end -->
 
 ## 相关工作

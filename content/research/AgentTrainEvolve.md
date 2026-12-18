@@ -44,6 +44,7 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **可验证环境闭环**：扩展任务前先保证环境、权限与版本可追溯重建，以反事实探针、执行证据和提交后状态判分；修复奖励捷径，安全控制置于智能体权限外，并用未见攻击独立验收。
+   - [Apriel Agent：可验证任务驱动后训练](../../updates/2026-12-18/#apriel-agent) · 2026-12-18
    - [PhysAgentGym：物理定律自动验真](../../updates/2026-12-17/#physagentgym) · 2026-12-17
    - [DualContract-Bench：双契约安全审计](../../updates/2026-12-15/#dualcontract-bench) · 2026-12-15
    - [OfficeRL：可验证任务合成训练](../../updates/2026-12-09/#officerl) · 2026-12-09
@@ -106,6 +107,7 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
    - [Trajectory2Gym：面向工具使用智能体的决策驱动交互合成](../../updates/2026-10-29/#trajectory2gym) · 2026-10-29
    - [可控环境合成揭示工具使用智能体缩放定律](../../updates/2026-10-29/#item-58) · 2026-10-29
 3. **信息增益课程**：优先采样能力边界、低覆盖或仍可能改变结果的任务，并为弱能力保留机会配额；从关键状态分支，用中间进度定位瓶颈，同时监测价值排序与表征多样性退化。
+   - [Apriel Agent：可验证任务驱动后训练](../../updates/2026-12-18/#apriel-agent) · 2026-12-18
    - [OpenFrogNano：循环强化学习训练编码智能体](../../updates/2026-12-11/#openfrognano) · 2026-12-11
    - [C-Vis：自主课程定向自进化](../../updates/2026-12-11/#c-vis) · 2026-12-11
    - [RTE：学习者引导的递归任务构造](../../updates/2026-12-08/#rte) · 2026-12-08
@@ -383,7 +385,7 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
     - [NorthCUA：以规模化经验加速计算机操作智能体](../../updates/2026-11-04/#northcua) · 2026-11-04
     - [CUA-Master：开放世界双循环递归改进计算机使用智能体](../../updates/2026-11-04/#cua-master) · 2026-11-04
     - [百度搜索通过在线反馈闭环实现递归自我进化](../../updates/2026-11-01/#item-1) · 2026-11-01
-<!-- experience-seen: 2026-12-10/g-rft 2026-12-10/rgsp 2026-12-11/c-vis 2026-12-11/evohint 2026-12-11/openfrognano 2026-12-11/pesto 2026-12-11/phycoder 2026-12-11/rci 2026-12-11/sg-grpo 2026-12-11/trace 2026-12-12/adabfm 2026-12-12/cf-moe 2026-12-12/crestal 2026-12-12/emelia 2026-12-12/rubric-reward 2026-12-12/tree-msa 2026-12-13/coroll 2026-12-13/rsigames-playbench 2026-12-15/artrl 2026-12-15/astraforge 2026-12-15/autorl 2026-12-15/bubbletune 2026-12-15/cogrow 2026-12-15/colorgui 2026-12-15/cowise 2026-12-15/dualcontract-bench 2026-12-15/harvest 2026-12-15/hinttrees 2026-12-15/nanbeige4-3-3b 2026-12-15/opal 2026-12-15/rescue 2026-12-15/st-dag 2026-12-15/vel 2026-12-16/agentic-cpt 2026-12-16/camel 2026-12-16/compass 2026-12-16/qwenkeep 2026-12-16/racer 2026-12-16/who-selects 2026-12-17/coco-alpha 2026-12-17/fidelity-resolution-principle 2026-12-17/gemta 2026-12-17/hinge 2026-12-17/hprm 2026-12-17/memforage 2026-12-17/molmoweb2 2026-12-17/morl 2026-12-17/physagentgym 2026-12-17/sage-evolve 2026-12-17/stir 2026-12-17/tracegym 2026-12-17/tutorforge -->
+<!-- experience-seen: 2026-12-11/c-vis 2026-12-11/evohint 2026-12-11/openfrognano 2026-12-11/pesto 2026-12-11/phycoder 2026-12-11/rci 2026-12-11/sg-grpo 2026-12-11/trace 2026-12-12/adabfm 2026-12-12/cf-moe 2026-12-12/crestal 2026-12-12/emelia 2026-12-12/rubric-reward 2026-12-12/tree-msa 2026-12-13/coroll 2026-12-13/rsigames-playbench 2026-12-15/artrl 2026-12-15/astraforge 2026-12-15/autorl 2026-12-15/bubbletune 2026-12-15/cogrow 2026-12-15/colorgui 2026-12-15/cowise 2026-12-15/dualcontract-bench 2026-12-15/harvest 2026-12-15/hinttrees 2026-12-15/nanbeige4-3-3b 2026-12-15/opal 2026-12-15/rescue 2026-12-15/st-dag 2026-12-15/vel 2026-12-16/agentic-cpt 2026-12-16/camel 2026-12-16/compass 2026-12-16/qwenkeep 2026-12-16/racer 2026-12-16/who-selects 2026-12-17/coco-alpha 2026-12-17/fidelity-resolution-principle 2026-12-17/gemta 2026-12-17/hinge 2026-12-17/hprm 2026-12-17/memforage 2026-12-17/molmoweb2 2026-12-17/morl 2026-12-17/physagentgym 2026-12-17/sage-evolve 2026-12-17/stir 2026-12-17/tracegym 2026-12-17/tutorforge 2026-12-18/apriel-agent -->
 <!-- research-experience:end -->
 
 ## 相关工作

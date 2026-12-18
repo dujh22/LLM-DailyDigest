@@ -131,6 +131,7 @@ toc = true
    - [OpenAI与Anthropic模型被曝独立证伪指数时间假设](../../updates/2026-10-29/#openai-anthropic) · 2026-10-29
    - [OpenAI多智能体生成纳维－斯托克斯证明，人类启动解读与核查](../../updates/2026-10-29/#openai) · 2026-10-29
 8. **分工式形式化**：超大证明工程适合按检索、翻译、证明、反例和核验分工并行，但入库仍须逐项检查原论证与形式命题的忠实对应。
+   - [Lean4Human：形式验证式自主科研](../../updates/2026-12-18/#lean4human) · 2026-12-18
    - [Riemann Proof Atlas：分布式形式证明审计](../../updates/2026-12-08/#riemann-proof-atlas) · 2026-12-08
    - [Cogentic：多智能体定理证明](../../updates/2026-12-08/#cogentic) · 2026-12-08
    - [Left to Solve：众包智能体证明流水线](../../updates/2026-11-30/#left-to-solve) · 2026-11-30
@@ -139,6 +140,7 @@ toc = true
    - [AxiomProver 多智能体形式化有限单群分类定理](../../updates/2026-10-31/#axiomprover) · 2026-10-31
    - [数十个 AI Agent 24 天形式化有限单群分类定理](../../updates/2026-10-29/#ai-agent-24) · 2026-10-29
 9. **形式化驱动发现**：形式化不应只作事后验收；将失败引理与可检验规格反馈给搜索，在实测昂贵时以证明替代实验评价，可发现反例、替代方案与更紧界。
+   - [Lean4Human：形式验证式自主科研](../../updates/2026-12-18/#lean4human) · 2026-12-18
    - [Prompt, Prove, Patch：反例驱动策略合成](../../updates/2026-12-08/#prompt-prove-patch) · 2026-12-08
    - [希尔伯特ISP：微扰耦合构造反例](../../updates/2026-12-04/#isp) · 2026-12-04
    - [反例引导双向推理](../../updates/2026-12-03/#item-89) · 2026-12-03
@@ -172,7 +174,7 @@ toc = true
 15. **符号化逻辑评测**：逻辑翻译不宜仅按文本相似度或答案正确率评分；应规范化为一阶逻辑图，并联合检查结构蕴含、执行条件、前提一致性与参考标注。
     - [FOL翻译评测：相似度与证明准确率失真](../../updates/2026-12-16/#fol) · 2026-12-16
     - [FOLBench：一阶逻辑图语义评测](../../updates/2026-12-01/#folbench) · 2026-12-01
-<!-- experience-seen: 2026-12-10/revolta 2026-12-10/the-factorization-was-the-circuit-crt 2026-12-12/d-test 2026-12-13/openai 2026-12-13/play2evolve 2026-12-13/wise-grpo 2026-12-15/item-15 2026-12-16/fol 2026-12-16/openai-math 2026-12-17/evoreasoner -->
+<!-- experience-seen: 2026-12-12/d-test 2026-12-13/openai 2026-12-13/play2evolve 2026-12-13/wise-grpo 2026-12-15/item-15 2026-12-16/fol 2026-12-16/openai-math 2026-12-17/evoreasoner 2026-12-18/lean4human -->
 <!-- research-experience:end -->
 
 ## 相关工作
