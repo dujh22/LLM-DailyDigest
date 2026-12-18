@@ -219,7 +219,8 @@ toc = true
 14. **反馈吞吐扩展**：大规模并行搜索扩容前，先用高可信代理筛选，再提升实机正确性验证与稳定测速吞吐；生成快于反馈时，增加智能体只会堆积待测实验。
     - [A2Optimizer：仿真替代GPU评测](../../updates/2026-12-01/#a2optimizer-gpu) · 2026-12-01
     - [CompoundingKernel：谱系归档式内核进化](../../updates/2026-11-17/#compoundingkernel) · 2026-11-17
-15. **安全有状态运行时**：生产级智能体应以稳定API隔离模型与运行时迭代，以最小权限执行不可信操作；状态、失败语义、权限和任务版本须可追溯重建，支持扩缩容、恢复与回滚迁移。
+15. **安全有状态运行时**：生产级智能体应以事件驱动状态机承接等待、唤醒与恢复，让模型只在高信息节点执行短事务；并以稳定API、最小权限和版本化状态支持追溯回滚。
+    - [Mojo：事件驱动的智能体研发底座](../../updates/2026-12-18/#mojo) · 2026-12-18
     - [火山MA：一站式智能体托管](../../updates/2026-12-17/#item-15) · 2026-12-17
     - [RedRSI-Serve：双演化可信服务优化](../../updates/2026-12-15/#redrsi-serve) · 2026-12-15
     - [Nacra：确定性智能体评测控制面](../../updates/2026-12-08/#nacra) · 2026-12-08
@@ -229,7 +230,7 @@ toc = true
     - [OpenShell：可定制权限的智能体安全运行时](../../updates/2026-12-02/#openshell) · 2026-12-02
     - [Codex 沙箱：跨平台权限隔离](../../updates/2026-11-19/#codex) · 2026-11-19
     - [CubeSandbox：状态化微虚拟机沙箱](../../updates/2026-11-18/#cubesandbox) · 2026-11-18
-<!-- experience-seen: 2026-12-10/carta 2026-12-10/revolta 2026-12-10/shadowsched 2026-12-11/acemd-engine 2026-12-11/auto-kforge 2026-12-12/bitonic-fp8-nvfp4 2026-12-12/core-app 2026-12-12/kvcc-kv 2026-12-12/stackevolve 2026-12-13/coroll 2026-12-15/agentic-infra 2026-12-15/birch-tc 2026-12-15/downshift-kv 2026-12-15/dragstrip-gpu 2026-12-15/itersim 2026-12-15/kcert-gpu 2026-12-15/kernelfuser 2026-12-15/marlin 2026-12-15/methodoff-kv 2026-12-15/portal 2026-12-15/premix 2026-12-15/qimeng-kernelagent 2026-12-15/redrsi-rl 2026-12-15/redrsi-serve 2026-12-15/scaleshift 2026-12-15/swe-kernel-bench 2026-12-16/camel 2026-12-16/inframaint-npu 2026-12-16/inspatio-r2s2r 2026-12-16/lento-1-0 2026-12-16/nextron 2026-12-16/page-parcels 2026-12-16/rsi-for-infra 2026-12-17/item-15 2026-12-17/kernelrank 2026-12-17/meako 2026-12-17/msa2 2026-12-17/rsi-index 2026-12-17/seed -->
+<!-- experience-seen: 2026-12-11/acemd-engine 2026-12-11/auto-kforge 2026-12-12/bitonic-fp8-nvfp4 2026-12-12/core-app 2026-12-12/kvcc-kv 2026-12-12/stackevolve 2026-12-13/coroll 2026-12-15/agentic-infra 2026-12-15/birch-tc 2026-12-15/downshift-kv 2026-12-15/dragstrip-gpu 2026-12-15/itersim 2026-12-15/kcert-gpu 2026-12-15/kernelfuser 2026-12-15/marlin 2026-12-15/methodoff-kv 2026-12-15/portal 2026-12-15/premix 2026-12-15/qimeng-kernelagent 2026-12-15/redrsi-rl 2026-12-15/redrsi-serve 2026-12-15/scaleshift 2026-12-15/swe-kernel-bench 2026-12-16/camel 2026-12-16/inframaint-npu 2026-12-16/inspatio-r2s2r 2026-12-16/lento-1-0 2026-12-16/nextron 2026-12-16/page-parcels 2026-12-16/rsi-for-infra 2026-12-17/item-15 2026-12-17/kernelrank 2026-12-17/meako 2026-12-17/msa2 2026-12-17/rsi-index 2026-12-17/seed 2026-12-18/mojo -->
 <!-- research-experience:end -->
 
 ## 相关工作
