@@ -182,6 +182,7 @@ toc = true
     - [可审计人机团队自主开展同步辐射 X 射线实验](../../updates/2026-11-12/#item-199) · 2026-11-12
     - [OpenAI多智能体生成纳维－斯托克斯证明，人类启动解读与核查](../../updates/2026-10-29/#openai) · 2026-10-29
 12. **可回退持续演化**：允许智能体自改训练、工具和流程时，应把方向选择、资源分配、停止规则与状态触发干预显式化；扩展须版本化、沙箱验收和可回退，并将运维能力与算法创新分开评测。
+    - [RTLStrategist：任务自适应可修订工作流](../../updates/2026-12-18/#rtlstrategist) · 2026-12-18
     - [Zevo：反馈驱动的自主模型演化](../../updates/2026-12-16/#zevo) · 2026-12-16
     - [三层闭环管理工程科研智能体](../../updates/2026-12-16/#item-55) · 2026-12-16
     - [RedRSI-Serve：双演化可信服务优化](../../updates/2026-12-15/#redrsi-serve) · 2026-12-15
@@ -205,7 +206,7 @@ toc = true
     - [多准则攻防种群竞争共演化](../../updates/2026-11-17/#item-83) · 2026-11-17
 15. **异构能力分层委派**：保留强模型负责规划与验收，将低难度、可验证子任务委派给本地小模型；按难度路由可降成本而不损害质量。
     - [Delegent：小模型子任务委派](../../updates/2026-11-26/#delegent) · 2026-11-26
-<!-- experience-seen: 2026-12-10/astra 2026-12-10/swarm 2026-12-11/acemd-engine 2026-12-11/item-1 2026-12-11/item-45 2026-12-11/mars 2026-12-11/rci 2026-12-12/m-claw 2026-12-12/romem 2026-12-15/agentic-tph 2026-12-15/anthropic 2026-12-15/autorl 2026-12-15/item-1 2026-12-15/redrsi-serve 2026-12-15/swarms-as-hot-molecules 2026-12-15/trae-agent-team 2026-12-16/ajug 2026-12-16/camel 2026-12-16/constructionbench 2026-12-16/evo-mapf 2026-12-16/item-52 2026-12-16/item-55 2026-12-16/latentjoin 2026-12-16/mad 2026-12-16/scaling-agents 2026-12-16/zevo 2026-12-17/agensh-1-5 2026-12-17/agentecho 2026-12-17/agentic-red-teaming 2026-12-17/item-17 -->
+<!-- experience-seen: 2026-12-11/acemd-engine 2026-12-11/item-1 2026-12-11/item-45 2026-12-11/mars 2026-12-11/rci 2026-12-12/m-claw 2026-12-12/romem 2026-12-15/agentic-tph 2026-12-15/anthropic 2026-12-15/autorl 2026-12-15/item-1 2026-12-15/redrsi-serve 2026-12-15/swarms-as-hot-molecules 2026-12-15/trae-agent-team 2026-12-16/ajug 2026-12-16/camel 2026-12-16/constructionbench 2026-12-16/evo-mapf 2026-12-16/item-52 2026-12-16/item-55 2026-12-16/latentjoin 2026-12-16/mad 2026-12-16/scaling-agents 2026-12-16/zevo 2026-12-17/agensh-1-5 2026-12-17/agentecho 2026-12-17/agentic-red-teaming 2026-12-17/item-17 2026-12-18/rtlstrategist -->
 <!-- research-experience:end -->
 
 ## 相关工作
