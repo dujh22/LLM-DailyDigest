@@ -144,7 +144,8 @@ toc = true
    - [DRAP：面向物理 AI 持续学习的动力学风险自适应可塑性](../../updates/2026-11-06/#drap-ai) · 2026-11-06
    - [Google「睡眠框架」缓解大模型灾难性遗忘](../../updates/2026-10-31/#google) · 2026-10-31
    - [Google 为大模型引入「睡眠」机制，缓解灾难性遗忘](../../updates/2026-10-30/#google) · 2026-10-30
-5. **选择性自训练适应**：自训练或测试时更新须筛查写入样本并核验方向；信号可来自伪标签、语义约束、可验证变化、失败反馈或局部关联，无可靠改进信号则不更新。
+5. **选择性自训练适应**：测试时更新须先元训练可从稀疏纠错获益的初始化，再筛查写入样本并核验方向；信号可来自伪标签、语义约束、可验证变化或失败反馈，无可靠信号则不更新。
+   - [TTT-E2E：稀疏纠错式测试时训练](../../updates/2026-12-18/#ttt-e2e) · 2026-12-18
    - [Hebbian Update：推理时关联学习](../../updates/2026-12-17/#hebbian-update) · 2026-12-17
    - [MRAS-WM：动作反馈式测试时适应](../../updates/2026-12-16/#mras-wm) · 2026-12-16
    - [RoAR：未知先验鲁棒测试时优化](../../updates/2026-12-15/#roar) · 2026-12-15
@@ -193,6 +194,7 @@ toc = true
    - [Falcon快速权重注意力实现持续学习](../../updates/2026-11-02/#falcon) · 2026-11-02
    - [Select-TTT：查询条件化的选择性快速权重更新](../../updates/2026-10-29/#select-ttt) · 2026-10-29
 7. **先测可恢复能力边界**：RLVR潜力不由偶然成功轨迹决定；训练前应测完整解、原子技能、步骤协调及策略承载力。诱导未见能力时须证明行为超出专家技能组合闭包，并施加兼容约束。
+   - [在岗学习评测：小模型工具学习潜力](../../updates/2026-12-18/#item-36) · 2026-12-18
    - [精确运气基线判别能力扩展](../../updates/2026-12-15/#item-128) · 2026-12-15
    - [Skill Discovery：专家闭包外技能发现](../../updates/2026-12-10/#skill-discovery) · 2026-12-10
    - [兼容约束池：诱导未见能力形成](../../updates/2026-12-08/#item-131) · 2026-12-08
@@ -314,7 +316,7 @@ toc = true
     - [SelfImprove-Bench：自改进智能体泛化能力评测](../../updates/2026-11-06/#selfimprove-bench) · 2026-11-06
     - [SARBLOH：空间感知主导 ARC-AGI-3 交互推理](../../updates/2026-11-06/#sarbloh-arc-agi-3) · 2026-11-06
     - [规模化 ConceptARC：评估推理模型的概念理解](../../updates/2026-11-06/#conceptarc) · 2026-11-06
-<!-- experience-seen: 2026-12-10/skill-discovery 2026-12-10/the-factorization-was-the-circuit-crt 2026-12-10/vac 2026-12-10/vec-tta 2026-12-11/cored 2026-12-11/erasure-index 2026-12-12/adabfm 2026-12-12/errorbook-rsi 2026-12-12/explain-first-abstain-less 2026-12-12/item-46 2026-12-12/item-62 2026-12-12/item-67 2026-12-12/opsd 2026-12-12/r-lora-lora 2026-12-12/rsi-exam 2026-12-12/topolearner 2026-12-13/isocal-tta 2026-12-13/scepa 2026-12-15/astraforge 2026-12-15/beyond-loop-escape 2026-12-15/delay-aware-opd 2026-12-15/illusion-of-progress 2026-12-15/in-place-ttt 2026-12-15/item-106 2026-12-15/item-128 2026-12-15/item-64 2026-12-15/ra-eval 2026-12-15/roar 2026-12-15/rsi-drift 2026-12-15/rsi-verifier 2026-12-15/sza 2026-12-15/tasr 2026-12-15/variable-loop-transformer 2026-12-16/compass 2026-12-16/freta 2026-12-16/manifold-recrystallization 2026-12-16/mras-wm 2026-12-16/post-training-arithmetic 2026-12-16/tam 2026-12-16/videogym 2026-12-17/arma 2026-12-17/borsi 2026-12-17/coordinate-mortality 2026-12-17/gpt-6-3-astra-arc 2026-12-17/gsd 2026-12-17/hebbian-update 2026-12-17/item-32 2026-12-17/item-69 2026-12-17/morl 2026-12-17/r2g 2026-12-17/roborsibench 2026-12-17/sage-evolve 2026-12-17/soft 2026-12-17/when-does-continual-learning-require-lea -->
+<!-- experience-seen: 2026-12-11/cored 2026-12-11/erasure-index 2026-12-12/adabfm 2026-12-12/errorbook-rsi 2026-12-12/explain-first-abstain-less 2026-12-12/item-46 2026-12-12/item-62 2026-12-12/item-67 2026-12-12/opsd 2026-12-12/r-lora-lora 2026-12-12/rsi-exam 2026-12-12/topolearner 2026-12-13/isocal-tta 2026-12-13/scepa 2026-12-15/astraforge 2026-12-15/beyond-loop-escape 2026-12-15/delay-aware-opd 2026-12-15/illusion-of-progress 2026-12-15/in-place-ttt 2026-12-15/item-106 2026-12-15/item-128 2026-12-15/item-64 2026-12-15/ra-eval 2026-12-15/roar 2026-12-15/rsi-drift 2026-12-15/rsi-verifier 2026-12-15/sza 2026-12-15/tasr 2026-12-15/variable-loop-transformer 2026-12-16/compass 2026-12-16/freta 2026-12-16/manifold-recrystallization 2026-12-16/mras-wm 2026-12-16/post-training-arithmetic 2026-12-16/tam 2026-12-16/videogym 2026-12-17/arma 2026-12-17/borsi 2026-12-17/coordinate-mortality 2026-12-17/gpt-6-3-astra-arc 2026-12-17/gsd 2026-12-17/hebbian-update 2026-12-17/item-32 2026-12-17/item-69 2026-12-17/morl 2026-12-17/r2g 2026-12-17/roborsibench 2026-12-17/sage-evolve 2026-12-17/soft 2026-12-17/when-does-continual-learning-require-lea 2026-12-18/item-36 2026-12-18/ttt-e2e -->
 <!-- research-experience:end -->
 
 ## 相关工作

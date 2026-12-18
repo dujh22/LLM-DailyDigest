@@ -45,6 +45,7 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **持续学习多维评测**：连续任务流应分开评估知识更新、能力形成与静默环境漂移，并测有效边界、可塑性、稳定性、遗忘、故障诊修及未见迁移；持久状态提效不等于可追溯泛化。
+   - [在岗学习评测：小模型工具学习潜力](../../updates/2026-12-18/#item-36) · 2026-12-18
    - [RSI-Drift：静默漂移下的演化评测](../../updates/2026-12-15/#rsi-drift) · 2026-12-15
    - [FDABench2：数据空间学习评测](../../updates/2026-12-12/#fdabench2) · 2026-12-12
    - [Robot Daily Exam：跨日自改进机器人评测](../../updates/2026-12-11/#robot-daily-exam) · 2026-12-11
@@ -101,6 +102,7 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
    - [CMU开源Hermit：统一Harness层RSI与持续学习框架](../../updates/2026-10-30/#cmu-hermit-harness-rsi) · 2026-10-30
    - [TTME：测试时记忆演化以更低成本助力科学发现](../../updates/2026-10-29/#ttme) · 2026-10-29
 3. **经验验真再入库**：经验入库须经执行、溯源、留出证伪与对照核验，失败轨迹也可拆出已验证的局部成功；用反事实区分假设缺陷与执行干扰。资产与假设分层存放，按后续效用分配信用并保留版本。
+   - [EviMem：跨患者证据治理记忆](../../updates/2026-12-18/#evimem) · 2026-12-18
    - [EDL：证据驱动发现闭环](../../updates/2026-12-17/#edl) · 2026-12-17
    - [Self-Shot：自生示范式上下文学习](../../updates/2026-12-16/#self-shot) · 2026-12-16
    - [SARA：反事实假设修复](../../updates/2026-12-16/#sara) · 2026-12-16
@@ -209,6 +211,8 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
    - [CausGround：基于因果交互定位的自适应具身规划](../../updates/2026-10-30/#causground) · 2026-10-30
    - [TAM：以任务推进状态与监督增强 GUI 智能体能力](../../updates/2026-10-29/#tam-gui) · 2026-10-29
 5. **按状态路由资源**：按任务、进度、环境信念、预期收益与伤害及接管边界路由记忆、模型与规划；允许拒用高相关但高风险的记忆，变化稀疏时仅沿失败方向恢复不确定性。
+   - [VERGE-Mem：动作条件式记忆干预](../../updates/2026-12-18/#verge-mem) · 2026-12-18
+   - [PRISM-DS：任务画像驱动技能检索](../../updates/2026-12-18/#prism-ds) · 2026-12-18
    - [T²-Cache：风险感知记忆干预](../../updates/2026-12-17/#t-cache) · 2026-12-17
    - [MSFC：效用感知上下文选择](../../updates/2026-12-16/#msfc) · 2026-12-16
    - [HabitController：亚线性不确定性唤醒](../../updates/2026-12-15/#habitcontroller) · 2026-12-15
@@ -350,6 +354,7 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
    - [LegalEvolver：量规引导自进化的法律判决预测智能体](../../updates/2026-11-05/#legalevolver) · 2026-11-05
    - [RuHarness：评判准则与智能体脚手架协同演化](../../updates/2026-10-29/#ruharness) · 2026-10-29
 9. **闭环必须可验证**：自进化闭环须由执行器、硬件或独立任务提供可复核反馈；监督含噪时将改动生成与后续验证解耦。用反事实重放拆分故障，反例纳入回归集，验证器须独测。
+   - [EvoInf：智能体驱动软硬协同优化](../../updates/2026-12-18/#evoinf) · 2026-12-18
    - [SEED：执行证据引导的预取器进化](../../updates/2026-12-17/#seed) · 2026-12-17
    - [RoVeRSI：滚动验证式递归自改进](../../updates/2026-12-17/#roversi) · 2026-12-17
    - [Onus：配对验收式智能体自进化](../../updates/2026-12-15/#onus) · 2026-12-15
@@ -400,6 +405,7 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
    - [The Trinity：能力驱动的多模态智能体递归自我改进](../../updates/2026-10-29/#the-trinity) · 2026-10-29
    - [无问芯穹算子优化Agent斩获SOL-ExecBench 88项第一](../../updates/2026-10-29/#agent-sol-execbench-88) · 2026-10-29
 10. **长程上下文分段**：长程执行应分离可寻址的完整记录与决策用紧凑状态；将等待、状态和唤醒交给事件系统，让模型仅在高信息节点执行短事务。
+    - [Penro Loop：语义成本感知上下文管理](../../updates/2026-12-18/#penro-loop) · 2026-12-18
     - [Mojo：事件驱动的智能体研发底座](../../updates/2026-12-18/#mojo) · 2026-12-18
     - [队列栈提醒增强状态追踪](../../updates/2026-12-16/#item-35) · 2026-12-16
     - [WorkMem：证据溯源式工作区记忆](../../updates/2026-12-15/#workmem) · 2026-12-15
@@ -429,6 +435,7 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
     - [CORAL：面向长程智能体的认知资源自分配](../../updates/2026-10-30/#coral) · 2026-10-30
 11. **增益归因控制噪声**：评估更新须用细粒度行为检查、配对重复、置换对照与样本外验证校准噪声，分开评测提议与选择。统一基线和成本，测自主/引导执行及技能发现到执行的转化，分解组件边际贡献。
     - [分辨率假说：评估分辨率诊断进化](../../updates/2026-12-18/#item-2) · 2026-12-18
+    - [acumen：迭代评测优化包专属技能](../../updates/2026-12-18/#acumen) · 2026-12-18
     - [SkillSkepticBench：反事实技能适用性审计](../../updates/2026-12-17/#skillskepticbench) · 2026-12-17
     - [Onus：配对验收式智能体自进化](../../updates/2026-12-15/#onus) · 2026-12-15
     - [Notes to Self：自写记忆效应解耦](../../updates/2026-12-15/#notes-to-self) · 2026-12-15
@@ -534,7 +541,7 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
     - [智能体机器人自学习中的模型、技能、反馈与课程控制研究](../../updates/2026-11-12/#item-202) · 2026-11-12
     - [SARBLOH：空间感知主导 ARC-AGI-3 交互推理](../../updates/2026-11-06/#sarbloh-arc-agi-3) · 2026-11-06
     - [Reviso：面向视频字幕生成的优先级引导主动观察](../../updates/2026-11-04/#reviso) · 2026-11-04
-<!-- experience-seen: 2026-12-11/experiencereaderbench 2026-12-11/harnessworld 2026-12-11/robot-daily-exam 2026-12-11/sacd 2026-12-12/assay 2026-12-12/b-mem 2026-12-12/caad-tcer 2026-12-12/fdabench2 2026-12-12/harnessweaver 2026-12-12/loopwriter 2026-12-12/moa 2026-12-12/real2worlds2real 2026-12-12/romem 2026-12-12/rsigames-play 2026-12-13/agentopt 2026-12-15/admit 2026-12-15/agentic-ai 2026-12-15/airun-mcp 2026-12-15/bop 2026-12-15/build-on-recall 2026-12-15/cogrow 2026-12-15/deepseek-v4-1-flash-1214 2026-12-15/dxskill 2026-12-15/endless-harness 2026-12-15/experiencecompiler 2026-12-15/habitcontroller 2026-12-15/harnesskg 2026-12-15/item-129 2026-12-15/notes-to-self 2026-12-15/onus 2026-12-15/rai 2026-12-15/redrsi-rl 2026-12-15/rsi-drift 2026-12-15/sbx 2026-12-15/skill-sec 2026-12-15/tfm-as-policy 2026-12-15/thinker-rsi 2026-12-15/vel 2026-12-15/workmem 2026-12-15/worldedit 2026-12-16/agencode 2026-12-16/autokt 2026-12-16/camel 2026-12-16/item-35 2026-12-16/msfc 2026-12-16/qwenpaw-data-2-0 2026-12-16/sara 2026-12-16/self-shot 2026-12-16/wb-rsi 2026-12-17/arise 2026-12-17/borsi 2026-12-17/dime 2026-12-17/edl 2026-12-17/frames 2026-12-17/icsl 2026-12-17/item-59 2026-12-17/navrsi 2026-12-17/pinpatch 2026-12-17/roversi 2026-12-17/seed 2026-12-17/skillskepticbench 2026-12-17/t-cache 2026-12-18/item-2 2026-12-18/mojo -->
+<!-- experience-seen: 2026-12-11/experiencereaderbench 2026-12-11/harnessworld 2026-12-11/robot-daily-exam 2026-12-11/sacd 2026-12-12/assay 2026-12-12/b-mem 2026-12-12/caad-tcer 2026-12-12/fdabench2 2026-12-12/harnessweaver 2026-12-12/loopwriter 2026-12-12/moa 2026-12-12/real2worlds2real 2026-12-12/romem 2026-12-12/rsigames-play 2026-12-13/agentopt 2026-12-15/admit 2026-12-15/agentic-ai 2026-12-15/airun-mcp 2026-12-15/bop 2026-12-15/build-on-recall 2026-12-15/cogrow 2026-12-15/deepseek-v4-1-flash-1214 2026-12-15/dxskill 2026-12-15/endless-harness 2026-12-15/experiencecompiler 2026-12-15/habitcontroller 2026-12-15/harnesskg 2026-12-15/item-129 2026-12-15/notes-to-self 2026-12-15/onus 2026-12-15/rai 2026-12-15/redrsi-rl 2026-12-15/rsi-drift 2026-12-15/sbx 2026-12-15/skill-sec 2026-12-15/tfm-as-policy 2026-12-15/thinker-rsi 2026-12-15/vel 2026-12-15/workmem 2026-12-15/worldedit 2026-12-16/agencode 2026-12-16/autokt 2026-12-16/camel 2026-12-16/item-35 2026-12-16/msfc 2026-12-16/qwenpaw-data-2-0 2026-12-16/sara 2026-12-16/self-shot 2026-12-16/wb-rsi 2026-12-17/arise 2026-12-17/borsi 2026-12-17/dime 2026-12-17/edl 2026-12-17/frames 2026-12-17/icsl 2026-12-17/item-59 2026-12-17/navrsi 2026-12-17/pinpatch 2026-12-17/roversi 2026-12-17/seed 2026-12-17/skillskepticbench 2026-12-17/t-cache 2026-12-18/acumen 2026-12-18/evimem 2026-12-18/evoinf 2026-12-18/item-2 2026-12-18/item-36 2026-12-18/mojo 2026-12-18/penro-loop 2026-12-18/prism-ds 2026-12-18/verge-mem -->
 <!-- research-experience:end -->
 
 ## 相关工作

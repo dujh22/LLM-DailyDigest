@@ -46,6 +46,7 @@ toc = true
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **混合记忆分工**：长上下文用滑窗保局部、快慢循环承载全局，以结构锚点或内容记忆补检索；须防局部捷径，以因果干预和服务测量核验恒定记忆收益。树路由解耦容量与延迟，跨层状态须可重置。
    - [StreamDuo：互补式在策略自蒸馏](../../updates/2026-12-18/#streamduo) · 2026-12-18
+   - [FaithKV：反捷径异构缓存协作](../../updates/2026-12-18/#faithkv) · 2026-12-18
    - [BeST：窗口外递归状态记忆](../../updates/2026-12-17/#best) · 2026-12-17
    - [Ledger：驱逐前写入定长账本](../../updates/2026-12-15/#ledger) · 2026-12-15
    - [CW-KDN：协方差白化递归记忆](../../updates/2026-12-15/#cw-kdn) · 2026-12-15
@@ -95,7 +96,8 @@ toc = true
    - [LowRAM：可组合的测试时 KV Cache 压缩](../../updates/2026-11-06/#lowram-kv-cache) · 2026-11-06
    - [BasisKV：面向通信优化与键路由的 Value 潜表示](../../updates/2026-11-06/#basiskv-value) · 2026-11-06
    - [SEED：浅层编码生成深层记忆](../../updates/2026-11-05/#seed) · 2026-11-05
-4. **状态演化感知量化**：KV量化应按查询、RoPE几何、层与寿命混精并沿状态演化校准；近乎输入不变的注意力汇点可学习静态舍入偏移，替代全局旋转。低位收益须以原生链路和任务准确率核验。
+4. **状态演化感知量化**：KV量化应按查询、RoPE几何、层与寿命混精，并以未来续写行为而非瞬时注意力校准；注意力汇点可学静态舍入偏移。低位收益须用原生链路和任务准确率核验。
+   - [AOD：续写感知缓存压缩](../../updates/2026-12-18/#aod) · 2026-12-18
    - [SinkRound：注意力汇点学习舍入](../../updates/2026-12-15/#sinkround) · 2026-12-15
    - [ScaleShift：块尺度移位解码加速](../../updates/2026-12-15/#scaleshift) · 2026-12-15
    - [PRO-KV：旋转前均值消除](../../updates/2026-12-15/#pro-kv) · 2026-12-15
@@ -149,6 +151,9 @@ toc = true
    - [递归稀疏注意力：以对数成本外推至百万词元](../../updates/2026-11-06/#item-22) · 2026-11-06
    - [CISA：用分块索引稀疏注意力改造稠密注意力模型](../../updates/2026-11-06/#cisa) · 2026-11-06
 6. **自适应压缩决策**：按读出、风险、条件增益和衰减重频决定保留、刷新或压缩；未知查询用代理前瞻，低冗余证据与几何锚优先保留，重频事实分槽存放。优化须计入额外计算、漂移、未来占用与前缀复用。
+   - [ROCC：检索导向对话压缩](../../updates/2026-12-18/#rocc) · 2026-12-18
+   - [Penro Loop：语义成本感知上下文管理](../../updates/2026-12-18/#penro-loop) · 2026-12-18
+   - [质量预测式KV缓存压缩](../../updates/2026-12-18/#item-39) · 2026-12-18
    - [Tally：重频项保证式缓存](../../updates/2026-12-17/#tally) · 2026-12-17
    - [Selective Memory：问题引导式选择记忆](../../updates/2026-12-17/#selective-memory) · 2026-12-17
    - [TailKeep：谱尾选择式视觉缓存压缩](../../updates/2026-12-15/#tailkeep) · 2026-12-15
@@ -257,7 +262,8 @@ toc = true
     - [Flide：以精确状态分叉加速决策推理](../../updates/2026-11-12/#flide) · 2026-11-12
     - [Q64：共享上下文候选评分与联合适配读出网络](../../updates/2026-11-06/#q64) · 2026-11-06
     - [Octopus：基于潜在 KV 分支的单模型多智能体强化学习框架](../../updates/2026-11-06/#octopus-kv) · 2026-11-06
-13. **混合状态移交**：混合架构须联合管理注意力KV、循环状态和卷积历史；信息归属应按预填充期跨模块写入路径判定，不能只看查询终态。复用与淘汰须按依赖评估，跨模移交可用检查点或锚点重建。
+13. **混合状态移交**：混合架构须联合管理注意力KV、循环状态和卷积历史，按预填充写入路径判定信息归属；循环状态低秩压缩须在线追踪漂移基，复用、淘汰和跨模重建均按依赖评估。
+    - [ReBasis：在线低秩状态压缩](../../updates/2026-12-18/#rebasis) · 2026-12-18
     - [混合模型的计算—提交—检索链路](../../updates/2026-12-17/#item-77) · 2026-12-17
     - [Premix：依赖感知混合缓存](../../updates/2026-12-15/#premix) · 2026-12-15
     - [CrossReplay：混合模型跨模前缀缓存](../../updates/2026-12-08/#crossreplay) · 2026-12-08
@@ -290,7 +296,7 @@ toc = true
     - [LoopCache：置信更新与循环KV缓存](../../updates/2026-11-19/#loopcache-kv) · 2026-11-19
     - [KV Replay：跨迭代缓存复用](../../updates/2026-11-17/#kv-replay) · 2026-11-17
     - [Looped CED：零轮次 KV 增长的递归深度架构](../../updates/2026-11-12/#looped-ced-kv) · 2026-11-12
-<!-- experience-seen: 2026-12-11/causalvit 2026-12-11/healing-kv 2026-12-12/aptmem 2026-12-12/bitonic-fp8-nvfp4 2026-12-12/core-app 2026-12-12/kvcc-kv 2026-12-12/refill 2026-12-12/revision-ready-memory 2026-12-12/sgf 2026-12-12/trans-kv 2026-12-12/tree-msa 2026-12-13/loopexit 2026-12-15/activim 2026-12-15/attention-spoils-recurrence 2026-12-15/bca 2026-12-15/birch-tc 2026-12-15/build-on-recall 2026-12-15/calibrated-canary-kv 2026-12-15/canopy 2026-12-15/cell-cache-c 2026-12-15/clocked-hrm 2026-12-15/cw-kdn 2026-12-15/defect-kv 2026-12-15/delta-softmax-attention 2026-12-15/downshift-kv 2026-12-15/item-48 2026-12-15/kv-cheese-kv 2026-12-15/ledger 2026-12-15/loopdelta 2026-12-15/methodoff-kv 2026-12-15/portal 2026-12-15/premix 2026-12-15/prismcache 2026-12-15/pro-kv 2026-12-15/scaleshift 2026-12-15/sinkround 2026-12-15/st-dag 2026-12-15/tailkeep 2026-12-16/latentjoin 2026-12-16/page-parcels 2026-12-16/qwenkeep 2026-12-17/best 2026-12-17/frames 2026-12-17/item-72 2026-12-17/item-77 2026-12-17/msa2 2026-12-17/online-context-distillation-lora 2026-12-17/reprise 2026-12-17/selective-memory 2026-12-17/sinkloop-kv 2026-12-17/spillkv 2026-12-17/tally 2026-12-17/tidecache-kv 2026-12-18/streamduo -->
+<!-- experience-seen: 2026-12-11/causalvit 2026-12-11/healing-kv 2026-12-12/aptmem 2026-12-12/bitonic-fp8-nvfp4 2026-12-12/core-app 2026-12-12/kvcc-kv 2026-12-12/refill 2026-12-12/revision-ready-memory 2026-12-12/sgf 2026-12-12/trans-kv 2026-12-12/tree-msa 2026-12-13/loopexit 2026-12-15/activim 2026-12-15/attention-spoils-recurrence 2026-12-15/bca 2026-12-15/birch-tc 2026-12-15/build-on-recall 2026-12-15/calibrated-canary-kv 2026-12-15/canopy 2026-12-15/cell-cache-c 2026-12-15/clocked-hrm 2026-12-15/cw-kdn 2026-12-15/defect-kv 2026-12-15/delta-softmax-attention 2026-12-15/downshift-kv 2026-12-15/item-48 2026-12-15/kv-cheese-kv 2026-12-15/ledger 2026-12-15/loopdelta 2026-12-15/methodoff-kv 2026-12-15/portal 2026-12-15/premix 2026-12-15/prismcache 2026-12-15/pro-kv 2026-12-15/scaleshift 2026-12-15/sinkround 2026-12-15/st-dag 2026-12-15/tailkeep 2026-12-16/latentjoin 2026-12-16/page-parcels 2026-12-16/qwenkeep 2026-12-17/best 2026-12-17/frames 2026-12-17/item-72 2026-12-17/item-77 2026-12-17/msa2 2026-12-17/online-context-distillation-lora 2026-12-17/reprise 2026-12-17/selective-memory 2026-12-17/sinkloop-kv 2026-12-17/spillkv 2026-12-17/tally 2026-12-17/tidecache-kv 2026-12-18/aod 2026-12-18/faithkv 2026-12-18/item-39 2026-12-18/penro-loop 2026-12-18/rebasis 2026-12-18/rocc 2026-12-18/streamduo -->
 <!-- research-experience:end -->
 
 ## 相关工作
