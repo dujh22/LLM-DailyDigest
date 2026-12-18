@@ -46,10 +46,12 @@ NewHarness（new harness product watch）是本站的横向跟踪方向。与 [H
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **运行时可控性**：开发者型 Harness 应提供运行中介入、子智能体干预与失败原因展示，避免自主执行成为不可控黑箱。
    - [Claude Code：本地配置起草与子智能体干预](../../updates/2026-12-05/#claude-code) · 2026-12-05
-2. **结构化工具边界**：面向小模型的 Harness 宜用封装工具与有状态环境约束行动空间，同时保留代码扩展性，以提高工作流可靠性与迁移性。
+2. **结构化工具边界**：Harness 宜先以封装工具和有状态环境收窄行动空间，再保留代码扩展；在小模型或具身跨任务场景中，这比堆叠任务模块更利于可靠迁移。
+   - [ATHENA：任务无关具身导航脚手架](../../updates/2026-12-18/#athena) · 2026-12-18
    - [DeciderGraph：程序图约束的低成本执行](../../updates/2026-12-09/#decidergraph) · 2026-12-09
    - [VideoPkg：代码即行动视频工具包](../../updates/2026-12-08/#videopkg) · 2026-12-08
-3. **技能渐进披露**：大规模技能库应按任务分级加载，而非让技能常驻提示词；路由描述须具体，否则上下文节省会转化为技能误选。
+3. **技能渐进披露**：大规模技能库应先将任务诊断转成结构化查询，按任务与流水线阶段动态检索；路由描述须具体，否则上下文节省会转化为技能误选。
+   - [PRISM-DS：任务画像驱动技能检索](../../updates/2026-12-18/#prism-ds) · 2026-12-18
    - [Claude Skills：三级按需加载省Token](../../updates/2026-12-09/#claude-skills-token) · 2026-12-09
 4. **多智能体编排约束**：多智能体 Harness 应明确任务边界、状态通信与独立验收；扩容前先强化环境与状态管理，再将智能体数量作为测试时扩展轴权衡成本与性能。
    - [Agensh 1.5：多智能体成本性能扩展](../../updates/2026-12-17/#agensh-1-5) · 2026-12-17
@@ -74,7 +76,7 @@ NewHarness（new harness product watch）是本站的横向跟踪方向。与 [H
     - [Skydive：实时视频流电脑操作](../../updates/2026-12-16/#skydive) · 2026-12-16
 12. **跨环境统一接口**：多 Harness 平台应统一执行、轨迹采集、环境评分与数据导出接口，并记录决策时可见上下文，以减少重复适配并保证复现。
     - [Roller：跨Harness轨迹采评一体化](../../updates/2026-12-17/#roller-harness) · 2026-12-17
-<!-- experience-seen: 2026-12-10/claude-code 2026-12-10/gemini-agent-for-business 2026-12-10/minimax-code 2026-12-10/swarm 2026-12-12/aha-3d 2026-12-12/code-as-pixels 2026-12-12/codex 2026-12-12/mobilerua 2026-12-12/penguinharness-harness 2026-12-15/sakana-code-fugu-max-v2 2026-12-15/trae-agent-team 2026-12-15/yimao 2026-12-16/atomharness 2026-12-16/camel 2026-12-16/polycosci 2026-12-16/racer 2026-12-16/skydive 2026-12-17/agensh-1-5 2026-12-17/item-15 2026-12-17/roller-harness -->
+<!-- experience-seen: 2026-12-12/aha-3d 2026-12-12/code-as-pixels 2026-12-12/codex 2026-12-12/mobilerua 2026-12-12/penguinharness-harness 2026-12-15/sakana-code-fugu-max-v2 2026-12-15/trae-agent-team 2026-12-15/yimao 2026-12-16/atomharness 2026-12-16/camel 2026-12-16/polycosci 2026-12-16/racer 2026-12-16/skydive 2026-12-17/agensh-1-5 2026-12-17/item-15 2026-12-17/roller-harness 2026-12-18/athena 2026-12-18/prism-ds -->
 <!-- research-experience:end -->
 
 ## 相关工作
