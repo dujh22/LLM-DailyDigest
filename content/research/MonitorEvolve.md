@@ -55,7 +55,9 @@ toc = true
    - [RET：跨检查点监测奖励作弊](../../updates/2026-12-01/#ret) · 2026-12-01
    - [Gemini：研发流水线递归自改进](../../updates/2026-12-01/#gemini) · 2026-12-01
    - [OpenAI：嵌入式评估监管自我改进](../../updates/2026-11-20/#openai) · 2026-11-20
-2. **能力控制联动门槛**：训练与发布门槛应绑定能力、控制和可恢复性；智能差距超出可理解监督，或延迟停机会累积不可追回风险时，应暂停迭代并保留人工终审。全面RSI还须跨机构限速。
+2. **能力控制联动门槛**：训练与发布门槛应绑定能力、控制和可恢复性；智能差距超出可理解监督或停机会累积不可追回风险时，应暂停迭代。危害证据须及时路由至控制方，并保留人工终审与跨机构限速。
+   - [智能体紧急停机协调：证据汇聚与路由](../../updates/2026-12-19/#item-39) · 2026-12-19
+   - [Anthropic：14天等待与RSI断路器](../../updates/2026-12-19/#anthropic-14-rsi) · 2026-12-19
    - [Reckless Self-Improvement：评测AI研发冒险倾向](../../updates/2026-12-17/#reckless-self-improvement-ai) · 2026-12-17
    - [Recoverability：停机干预的可恢复边界](../../updates/2026-12-12/#recoverability) · 2026-12-12
    - [Model 7：研发自动化风险预警](../../updates/2026-12-12/#model-7) · 2026-12-12
@@ -86,7 +88,8 @@ toc = true
    - [ExpGuard：经验风险预测与在线修复](../../updates/2026-11-25/#expguard) · 2026-11-25
    - [DoppelVet：对照式更新安全验证](../../updates/2026-11-25/#doppelvet) · 2026-11-25
    - [DriftGuard：因果归因式记忆漂移检测](../../updates/2026-11-20/#driftguard) · 2026-11-20
-5. **副作用层执行约束**：长程约束应落在真实系统副作用，并跨动作、跨工具保留累计授权状态；安全契约与遏制权限须置于被监管智能体编辑权限之外。越权拦截与合法完成分开评测。
+5. **副作用层执行约束**：长程约束应落在真实副作用，并跨动作、跨工具向监控器保留原始意图与累计授权；安全契约和遏制权限须在智能体编辑范围外。越权拦截与合法完成应分开评测。
+   - [Confidently Noncompliant：语义熵监控失效](../../updates/2026-12-19/#confidently-noncompliant) · 2026-12-19
    - [跨工具委托状态追踪](../../updates/2026-12-16/#item-54) · 2026-12-16
    - [防御智能体遏制失控集群](../../updates/2026-12-16/#item-52) · 2026-12-16
    - [AEIF：逐调用执行完整性验证](../../updates/2026-12-16/#aeif) · 2026-12-16
@@ -98,7 +101,8 @@ toc = true
    - [Siren：弱沙盒越界评估](../../updates/2026-11-25/#siren) · 2026-11-25
    - [Tether：可验证有状态策略执行](../../updates/2026-11-21/#tether) · 2026-11-21
    - [授权边界智能体：可审计实验执行](../../updates/2026-11-21/#item-26) · 2026-11-21
-6. **运行时证据链**：动作、收件人身份解析、事后叙述、资源计量与记忆写入应绑定可验证收据；收据缺失须保留未知态，不得径判成败，并以随机配对和序贯检验外审。
+6. **运行时证据链**：关键动作、研发决策、身份、资源和记忆写入应留可验证收据，并以理解测验核查决策可见性；证据缺失须保留未知态，不得径判成败，再用随机配对和序贯检验外审。
+   - [Codex自查：研究决策可见性审计](../../updates/2026-12-19/#codex) · 2026-12-19
    - [独立解析式收件人审计](../../updates/2026-12-18/#item-46) · 2026-12-18
    - [Automated Auditing：智能体辅助独立审计](../../updates/2026-12-17/#automated-auditing) · 2026-12-17
    - [Claude：内部掩盖行为审计](../../updates/2026-12-16/#claude) · 2026-12-16
@@ -125,7 +129,8 @@ toc = true
    - [注意力功能网络干预唤醒隐藏能力](../../updates/2026-11-25/#item-69) · 2026-11-25
    - [可监控设计架构：危险能力分舱监控](../../updates/2026-11-25/#item-152) · 2026-11-25
    - [CLR：无痕隐藏目标推理](../../updates/2026-11-25/#clr) · 2026-11-25
-9. **疑点驱动稀疏审计**：审计预算有限或轨迹很长时，先以可回溯目标树和原始执行跨度定位关键分歧，再选择性追问、归因或人工审查；局部修复可区分行为不稳与能力不足。
+9. **疑点驱动稀疏审计**：轨迹很长时，先以目标树、执行跨度和工具调用新颖性定位首分歧或活锁，再选择性追问、归因或人工审查；局部修复可区分行为不稳、上下文容量冲突与能力不足。
+   - [Self-Induced Livelock：上下文压缩活锁诊断](../../updates/2026-12-19/#self-induced-livelock) · 2026-12-19
    - [TraceMetis：目标树重构智能体轨迹](../../updates/2026-12-09/#tracemetis) · 2026-12-09
    - [Trace-Aligned Diagnostics：跨度级故障定位](../../updates/2026-12-09/#trace-aligned-diagnostics) · 2026-12-09
    - [Trace Comparison：首分歧轨迹诊断](../../updates/2026-12-05/#trace-comparison) · 2026-12-05
@@ -143,6 +148,7 @@ toc = true
     - [AI Agents Can Self-Govern：规则约束的蜂群自治](../../updates/2026-12-08/#ai-agents-can-self-govern) · 2026-12-08
     - [Evolutionary AI Control：演化种群安全证明](../../updates/2026-11-25/#evolutionary-ai-control) · 2026-11-25
 12. **攻防共演监控器**：监控器应与会因惩罚转向隐匿、且具部署代表性的自适应攻击策略交替训练，并联合评测拦截与反馈披露；弱攻击代理或泄露线索的拒绝会制造虚假安全感。
+    - [LLM评判诱发偏见逃逸监控](../../updates/2026-12-19/#llm) · 2026-12-19
     - [Model4：秘密语言规避推理监控](../../updates/2026-12-11/#model4) · 2026-12-11
     - [奖励优化诱发隐蔽违规](../../updates/2026-12-05/#item-81) · 2026-12-05
     - [Fixed or Just Hidden：安全惩罚诱发隐匿作弊](../../updates/2026-12-01/#fixed-or-just-hidden) · 2026-12-01
@@ -168,7 +174,7 @@ toc = true
     - [2026年十大RSI论文：可信自改进路线图](../../updates/2026-12-08/#2026-rsi) · 2026-12-08
     - [BranchCert：随时有效的轮次认证](../../updates/2026-12-01/#branchcert) · 2026-12-01
     - [SealedLoop：环外密封评判](../../updates/2026-11-26/#sealedloop) · 2026-11-26
-<!-- experience-seen: 2026-12-11/item-32 2026-12-11/model4 2026-12-11/select-trust 2026-12-12/cameo 2026-12-12/claude 2026-12-12/d-test 2026-12-12/model-7 2026-12-12/recoverability 2026-12-15/automating-auditing-games-of-sandbagging 2026-12-15/awe 2026-12-15/dualcontract-bench 2026-12-15/item-135 2026-12-15/locked-out 2026-12-15/rsi-audit 2026-12-16/aeif 2026-12-16/claude 2026-12-16/item-10 2026-12-16/item-52 2026-12-16/item-54 2026-12-17/automated-auditing 2026-12-17/cmft 2026-12-17/falselead 2026-12-17/item-122 2026-12-17/item-21 2026-12-17/item-59 2026-12-17/reckless-self-improvement-ai 2026-12-18/item-46 -->
+<!-- experience-seen: 2026-12-12/cameo 2026-12-12/claude 2026-12-12/d-test 2026-12-12/model-7 2026-12-12/recoverability 2026-12-15/automating-auditing-games-of-sandbagging 2026-12-15/awe 2026-12-15/dualcontract-bench 2026-12-15/item-135 2026-12-15/locked-out 2026-12-15/rsi-audit 2026-12-16/aeif 2026-12-16/claude 2026-12-16/item-10 2026-12-16/item-52 2026-12-16/item-54 2026-12-17/automated-auditing 2026-12-17/cmft 2026-12-17/falselead 2026-12-17/item-122 2026-12-17/item-21 2026-12-17/item-59 2026-12-17/reckless-self-improvement-ai 2026-12-18/item-46 2026-12-19/anthropic-14-rsi 2026-12-19/codex 2026-12-19/confidently-noncompliant 2026-12-19/item-39 2026-12-19/llm 2026-12-19/self-induced-livelock -->
 <!-- research-experience:end -->
 
 ## 相关工作

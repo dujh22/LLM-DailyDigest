@@ -76,8 +76,9 @@ toc = true
    - [LLM 智能体改进地球系统模型参数化](../../updates/2026-11-06/#llm-4) · 2026-11-06
    - [自递归软硬件脚手架驱动自主光学实验](../../updates/2026-11-06/#item-64) · 2026-11-06
    - [EvoSim：自进化多物理场建模系统](../../updates/2026-11-01/#evosim) · 2026-11-01
-2. **多层递归改进**：将策略、训练程序、记忆、验证器及物理本体分层演化；跨具身先改为与视觉直接对应的共享动作接口或高层技能，权重修补只重校已有能力，新技能须改训练程序。
+2. **多层递归改进**：将策略、训练程序、记忆、验证器及物理本体分层演化；跨具身先把形态差异封装到共享动作、决策接口或高层技能，权重修补只重校已有能力，新技能须改训练程序。
    - [RoboForcing：跨具身流式动作世界模型](../../updates/2026-12-19/#roboforcing) · 2026-12-19
+   - [Refit：进化式路径算法适配](../../updates/2026-12-19/#refit) · 2026-12-19
    - [WB-RSI：冻结权重的全身自进化](../../updates/2026-12-16/#wb-rsi) · 2026-12-16
    - [AGenCode：智能体合成泛化代码策略](../../updates/2026-12-16/#agencode) · 2026-12-16
    - [AstraForge：行为引导式权重修复](../../updates/2026-12-15/#astraforge) · 2026-12-15
@@ -214,6 +215,8 @@ toc = true
    - [DRAP：面向物理 AI 持续学习的动力学风险自适应可塑性](../../updates/2026-11-06/#drap-ai) · 2026-11-06
    - [智元发布具身智能模型 GO-3 Preview](../../updates/2026-11-02/#go-3-preview) · 2026-11-02
 9. **人机经验联合预训**：用第一人称人类视频扩大语义覆盖并学习操作先验；机器人数据优先保质量、多样性与自动配比。多模态标注宜由共享时空先验统一预测，跨本体表征须编码运动学与三维关系。
+   - [Persim Labs：递归仿真到现实](../../updates/2026-12-19/#persim-labs) · 2026-12-19
+   - [IAP：模仿式自主玩耍采数](../../updates/2026-12-19/#iap) · 2026-12-19
    - [π₁：动作视觉语言联合预训练](../../updates/2026-12-17/#item-19) · 2026-12-17
    - [ARMA：尺度等变三维度量](../../updates/2026-12-17/#arma) · 2026-12-17
    - [Anneal：单世界模型统一具身标注](../../updates/2026-12-17/#anneal) · 2026-12-17
@@ -234,6 +237,7 @@ toc = true
    - [DreamX：视频扩散模型驱动的通用潜在动作学习](../../updates/2026-11-05/#dreamx) · 2026-11-05
    - [智元发布具身智能模型 GO-3 Preview](../../updates/2026-11-02/#go-3-preview) · 2026-11-02
 10. **真机锚定仿真数据**：仿真迁移须用真实干预校准“有效物理”，优先拟合会改变策略决策的响应，而非全面复刻。纯仿真零样本迁移须验证物理与部署域视觉覆盖；扩展数据优先补空间结构并双向约束几何。
+    - [Persim Labs：递归仿真到现实](../../updates/2026-12-19/#persim-labs) · 2026-12-19
     - [AOE：动力学驱动的虚实协同演化](../../updates/2026-12-18/#aoe) · 2026-12-18
     - [Effective Physics：架构诱导有效物理](../../updates/2026-12-17/#effective-physics) · 2026-12-17
     - [INSPATIO-R2S2R：纯仿真零样本真机迁移](../../updates/2026-12-16/#inspatio-r2s2r) · 2026-12-16
@@ -276,6 +280,7 @@ toc = true
     - [REA：异步脑-小脑控制的路由式具身智能体运行时](../../updates/2026-11-03/#rea) · 2026-11-03
     - [OSWAM：单步动作生成的世界动作模型](../../updates/2026-11-03/#oswam) · 2026-11-03
 12. **经验结构化复用**：把成败轨迹编译成经证据审查、可检索的记忆、任务程序或技能，并保留原始观测；环境变化时联动更新经验及依赖，用动作读出验执行，长状态分层压缩。
+    - [ReSoccer：人机递归改进足球技能](../../updates/2026-12-19/#resoccer) · 2026-12-19
     - [Act2See：关节结构记忆驱动操控](../../updates/2026-12-17/#act2see) · 2026-12-17
     - [WB-RSI：冻结权重的全身自进化](../../updates/2026-12-16/#wb-rsi) · 2026-12-16
     - [LiveSpace：在线空间记忆推理](../../updates/2026-12-15/#livespace) · 2026-12-15
@@ -361,7 +366,7 @@ toc = true
 15. **检索基线先行**：评估VLA学习或自进化前应先做近邻动作复用基线；高分可能来自演示检索，而非形成了可迁移的新策略。
     - [MXI-MemICL：自检索交互记忆](../../updates/2026-11-25/#mxi-memicl) · 2026-11-25
     - [VLA 有多少能力来自 kNN 检索？](../../updates/2026-11-12/#vla-knn) · 2026-11-12
-<!-- experience-seen: 2026-12-12/3d-coding 2026-12-12/adabfm 2026-12-12/aha-3d 2026-12-12/ec-scac 2026-12-12/emelia 2026-12-12/graphgit 2026-12-12/mobilerua 2026-12-12/openai 2026-12-12/physcoder 2026-12-12/pyrua-coder-1-0 2026-12-12/real2worlds2real 2026-12-12/the-vase-test 2026-12-13/driveverse 2026-12-15/astraforge 2026-12-15/echo-roboworld 2026-12-15/fermata 2026-12-15/habitcontroller 2026-12-15/item-113 2026-12-15/lento-1-0 2026-12-15/livespace 2026-12-15/opal 2026-12-15/openphysics-bench 2026-12-15/pfe 2026-12-15/repract 2026-12-15/reshaping-action-flow 2026-12-15/robotic-reward-r1 2026-12-15/superart 2026-12-15/worldedit 2026-12-16/agencode 2026-12-16/apxinf-race 2026-12-16/archeone-3d 2026-12-16/atomharness 2026-12-16/auxgeowam 2026-12-16/constructionbench 2026-12-16/hidream-video 2026-12-16/inspatio-r2s2r 2026-12-16/lento-1-0 2026-12-16/polycosci 2026-12-16/wb-rsi 2026-12-17/act2see 2026-12-17/anneal 2026-12-17/arma 2026-12-17/capabilitybench 2026-12-17/edge-expert-vla 2026-12-17/effective-physics 2026-12-17/glancer 2026-12-17/item-13 2026-12-17/item-19 2026-12-17/roborsibench 2026-12-17/touchcompass 2026-12-18/aoe 2026-12-18/athena 2026-12-18/cosmos-latent-policy 2026-12-18/embodied-safeworld 2026-12-18/ttt-e2e 2026-12-19/arc-agi-3d 2026-12-19/roboforcing -->
+<!-- experience-seen: 2026-12-12/3d-coding 2026-12-12/adabfm 2026-12-12/aha-3d 2026-12-12/ec-scac 2026-12-12/emelia 2026-12-12/graphgit 2026-12-12/mobilerua 2026-12-12/openai 2026-12-12/physcoder 2026-12-12/pyrua-coder-1-0 2026-12-12/real2worlds2real 2026-12-12/the-vase-test 2026-12-13/driveverse 2026-12-15/astraforge 2026-12-15/echo-roboworld 2026-12-15/fermata 2026-12-15/habitcontroller 2026-12-15/item-113 2026-12-15/lento-1-0 2026-12-15/livespace 2026-12-15/opal 2026-12-15/openphysics-bench 2026-12-15/pfe 2026-12-15/repract 2026-12-15/reshaping-action-flow 2026-12-15/robotic-reward-r1 2026-12-15/superart 2026-12-15/worldedit 2026-12-16/agencode 2026-12-16/apxinf-race 2026-12-16/archeone-3d 2026-12-16/atomharness 2026-12-16/auxgeowam 2026-12-16/constructionbench 2026-12-16/hidream-video 2026-12-16/inspatio-r2s2r 2026-12-16/lento-1-0 2026-12-16/polycosci 2026-12-16/wb-rsi 2026-12-17/act2see 2026-12-17/anneal 2026-12-17/arma 2026-12-17/capabilitybench 2026-12-17/edge-expert-vla 2026-12-17/effective-physics 2026-12-17/glancer 2026-12-17/item-13 2026-12-17/item-19 2026-12-17/roborsibench 2026-12-17/touchcompass 2026-12-18/aoe 2026-12-18/athena 2026-12-18/cosmos-latent-policy 2026-12-18/embodied-safeworld 2026-12-18/ttt-e2e 2026-12-19/arc-agi-3d 2026-12-19/iap 2026-12-19/persim-labs 2026-12-19/refit 2026-12-19/resoccer 2026-12-19/roboforcing -->
 <!-- research-experience:end -->
 
 ## 相关工作

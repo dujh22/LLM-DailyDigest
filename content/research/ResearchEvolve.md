@@ -43,6 +43,8 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **形式化不替代审验**：重大主张应公开源码、依赖、可独立编译的机器证据及版本撤稿记录；形式化只保证已编码链条，仍需专家核对命题语义、假设、可信基及原稿一致性。
+   - [FormalEcon：分工式经济理论验证](../../updates/2026-12-19/#formalecon) · 2026-12-19
+   - [AFTD：Lean裁决的自主形式化](../../updates/2026-12-19/#aftd-lean) · 2026-12-19
    - [Lean4Human：形式验证式自主科研](../../updates/2026-12-18/#lean4human) · 2026-12-18
    - [多智能体发现亚指数算法](../../updates/2026-12-17/#item-17) · 2026-12-17
    - [OpenAI Math：数学证明与撤稿同库公示](../../updates/2026-12-16/#openai-math) · 2026-12-16
@@ -88,7 +90,8 @@ toc = true
    - [CAR：文献溯源式创意迭代](../../updates/2026-11-20/#car) · 2026-11-20
    - [CLAIMNOV：基于原子主张的科研创意新颖性评估](../../updates/2026-11-06/#claimnov) · 2026-11-06
    - [Ai2 发布新颖性评判基准，揭示 LLM 裁判高度不稳定](../../updates/2026-10-29/#ai2-llm) · 2026-10-29
-3. **执行与控制评测**：评测应分报模型权重、脚手架、跨步状态、测试时算力、候选筛选与真实执行；采用真实任务、隔离复测、对照和捷径基线，报告成功率、误报率与校准并审计控制权。
+3. **执行与控制评测**：评测应分报模型、脚手架、跨步状态、测试算力、筛选与真实执行；采用真实任务、隔离复测和捷径基线，报告成功率与误报率，并以决策分级和理解测验审计控制权。
+   - [Codex自查：研究决策可见性审计](../../updates/2026-12-19/#codex) · 2026-12-19
    - [宇宙学波函数实验室：科学发现驱动智能体演化](../../updates/2026-12-17/#item-28) · 2026-12-17
    - [GPT-6.3 Astra：框架敏感的ARC新纪录](../../updates/2026-12-17/#gpt-6-3-astra-arc) · 2026-12-17
    - [FEAL：实验室智能体安全评测](../../updates/2026-12-17/#feal) · 2026-12-17
@@ -179,6 +182,7 @@ toc = true
    - [MEMIG：面向抗体优化的自演化结构化记忆](../../updates/2026-11-02/#memig) · 2026-11-02
    - [TTME：测试时记忆演化以更低成本助力科学发现](../../updates/2026-10-29/#ttme) · 2026-10-29
 5. **闭环必须可证伪**：实验闭环应包含竞争假设、未知空隙探查与反驳性实验，并把成败转化为对生成假设的证据更新；允许否决初步结论，避免循环固化错误。
+   - [TriLoupe：自进化三模态物种鉴定](../../updates/2026-12-19/#triloupe) · 2026-12-19
    - [Owl-AuraID 2.0：科学理解驱动闭环仪器](../../updates/2026-12-15/#owl-auraid-2-0) · 2026-12-15
    - [Agentic-TPH：多智能体虚拟干湿闭环](../../updates/2026-12-15/#agentic-tph) · 2026-12-15
    - [LLM-mW：智能体闭环改写水势](../../updates/2026-12-08/#llm-mw) · 2026-12-08
@@ -214,7 +218,9 @@ toc = true
    - [科学智能体为何能治表却无法识因](../../updates/2026-11-06/#item-65) · 2026-11-06
    - [Principia：测试时假设与原理构建驱动科学发现](../../updates/2026-10-29/#principia) · 2026-10-29
    - [LLM 能否通过自由探索发现隐藏物理定律？](../../updates/2026-10-29/#llm) · 2026-10-29
-7. **提议与验证定上限**：达到学习饱和或候选生成廉价后，先审计剩余空间、关键工具与验证吞吐；单纯延长搜索难跨概念或实验瓶颈。应分配生成与验证预算，分阶段实测并公开阴性结果，以反馈校准排序和停止。
+7. **提议与验证定上限**：候选生成廉价后，先审计剩余空间、无效循环与验证吞吐；单纯延长搜索难跨概念或实验瓶颈。应分配生成和验证预算，用分阶段实测及阴性结果校准排序与停止。
+   - [daVinci-Searcher：循环感知轨迹筛选](../../updates/2026-12-19/#davinci-searcher) · 2026-12-19
+   - [Claude猜想：智能体集群挖掘生物学假设](../../updates/2026-12-19/#claude) · 2026-12-19
    - [Claude Conjectures：基因猜想生成与验证](../../updates/2026-12-18/#claude-conjectures) · 2026-12-18
    - [AI Science Navigator：证据驱动科研选题](../../updates/2026-12-17/#ai-science-navigator) · 2026-12-17
    - [PolyCoSci：循环反馈式聚合物发现](../../updates/2026-12-16/#polycosci) · 2026-12-16
@@ -236,7 +242,8 @@ toc = true
    - [TIGER：学习研究者品味以生成个性化科研创意](../../updates/2026-11-06/#tiger) · 2026-11-06
    - [验证器更强不等于发现质量更高：提议池构成才是关键](../../updates/2026-11-06/#item-66) · 2026-11-06
    - [rTaste：科研智能体是否具有研究品味？早期科研判断评测](../../updates/2026-10-30/#rtaste) · 2026-10-30
-8. **多智能体需协作机制**：增加智能体通常只缩短并行搜索时间，不保证效率或质量；同构脚手架与自主选项选择会放大方法同质化，应隔离候选演化、非对称审查，并在关键决策点保留人类选择权。
+8. **多智能体需协作机制**：增加智能体通常只缩短并行搜索，不保证质量；应把奖励、信息共享与贡献归因规则纳入演化，隔离候选演化并设非对称审查，在关键决策点保留人类选择权。
+   - [AMMA：机制规则驱动集体搜索](../../updates/2026-12-19/#amma) · 2026-12-19
    - [昆仑博：自组织对抗协同科研](../../updates/2026-12-15/#item-1) · 2026-12-15
    - [El Agente Creativo：独立写作式创意生成](../../updates/2026-12-15/#el-agente-creativo) · 2026-12-15
    - [方法选择干预：缓解科研同质化](../../updates/2026-12-12/#item-88) · 2026-12-12
@@ -323,6 +330,7 @@ toc = true
     - [腾讯混元发布 Hyra 2.0：通用 Agent 研发可复用科学工具](../../updates/2026-11-03/#hyra-2-0-agent) · 2026-11-03
     - [MoLRSI：面向分子发现的递归自我改进智能体](../../updates/2026-10-30/#molrsi) · 2026-10-30
 11. **模拟筛选真实验**：可用世界模型筛选实验，但须把架构与训练偏差视为模拟条件并做现实校准；跨部件优化须闭合因果链，关键结论再实证。
+    - [Makker：结果驱动的仿真智能体](../../updates/2026-12-19/#makker) · 2026-12-19
     - [Effective Physics：架构诱导有效物理](../../updates/2026-12-17/#effective-physics) · 2026-12-17
     - [Astra：仿真闭环汽车设计优化](../../updates/2026-12-10/#astra) · 2026-12-10
     - [TWINE：独立证据驱动孪生修订](../../updates/2026-12-08/#twine) · 2026-12-08
@@ -410,7 +418,7 @@ toc = true
     - [AI编码、拟合与迭代科学模型](../../updates/2026-11-08/#item-22) · 2026-11-08
     - [SAGE：LLM 智能体发现复杂网络的分层控制方程](../../updates/2026-11-06/#sage-llm) · 2026-11-06
     - [RecRSI：机制引导的推荐算法自动发现框架](../../updates/2026-11-06/#recrsi) · 2026-11-06
-<!-- experience-seen: 2026-12-11/item-25 2026-12-11/mars 2026-12-11/pesto 2026-12-12/auto-evolved-kits 2026-12-12/caad-tcer 2026-12-12/d-test 2026-12-12/flip-graphs 2026-12-12/frontierecon 2026-12-12/item-88 2026-12-12/mini-frontier-lab 2026-12-12/model-7 2026-12-12/recthry 2026-12-12/rsi-exam 2026-12-12/seek-math 2026-12-13/openai 2026-12-15/agentic-tph 2026-12-15/automating-auditing-games-of-sandbagging 2026-12-15/chemverse 2026-12-15/eartharena 2026-12-15/el-agente-creativo 2026-12-15/fantasticml 2026-12-15/item-1 2026-12-15/item-106 2026-12-15/item-127 2026-12-15/item-15 2026-12-15/m-rsi 2026-12-15/openphysics-bench 2026-12-15/owl-auraid-2-0 2026-12-15/pfe 2026-12-15/rna 2026-12-16/item-55 2026-12-16/item-61 2026-12-16/openai-math 2026-12-16/pdbench 2026-12-16/polycosci 2026-12-16/zevo 2026-12-17/ai-science-navigator 2026-12-17/audited-discovery 2026-12-17/codar-bio-bench 2026-12-17/dime 2026-12-17/edl 2026-12-17/effective-physics 2026-12-17/falselead 2026-12-17/feal 2026-12-17/foamrsi 2026-12-17/gpt-6-3-astra-arc 2026-12-17/item-17 2026-12-17/item-28 2026-12-17/item-52 2026-12-17/wiscientist 2026-12-18/claude-conjectures 2026-12-18/lean4human -->
+<!-- experience-seen: 2026-12-12/auto-evolved-kits 2026-12-12/caad-tcer 2026-12-12/d-test 2026-12-12/flip-graphs 2026-12-12/frontierecon 2026-12-12/item-88 2026-12-12/mini-frontier-lab 2026-12-12/model-7 2026-12-12/recthry 2026-12-12/rsi-exam 2026-12-12/seek-math 2026-12-13/openai 2026-12-15/agentic-tph 2026-12-15/automating-auditing-games-of-sandbagging 2026-12-15/chemverse 2026-12-15/eartharena 2026-12-15/el-agente-creativo 2026-12-15/fantasticml 2026-12-15/item-1 2026-12-15/item-106 2026-12-15/item-127 2026-12-15/item-15 2026-12-15/m-rsi 2026-12-15/openphysics-bench 2026-12-15/owl-auraid-2-0 2026-12-15/pfe 2026-12-15/rna 2026-12-16/item-55 2026-12-16/item-61 2026-12-16/openai-math 2026-12-16/pdbench 2026-12-16/polycosci 2026-12-16/zevo 2026-12-17/ai-science-navigator 2026-12-17/audited-discovery 2026-12-17/codar-bio-bench 2026-12-17/dime 2026-12-17/edl 2026-12-17/effective-physics 2026-12-17/falselead 2026-12-17/feal 2026-12-17/foamrsi 2026-12-17/gpt-6-3-astra-arc 2026-12-17/item-17 2026-12-17/item-28 2026-12-17/item-52 2026-12-17/wiscientist 2026-12-18/claude-conjectures 2026-12-18/lean4human 2026-12-19/2026-ai 2026-12-19/aftd-lean 2026-12-19/amma 2026-12-19/claude 2026-12-19/codex 2026-12-19/davinci-searcher 2026-12-19/formalecon 2026-12-19/makker 2026-12-19/triloupe -->
 <!-- research-experience:end -->
 
 ## 相关工作

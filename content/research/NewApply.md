@@ -185,7 +185,8 @@ toc = true
     - [EmbedGym：虚拟硬件闭环调试](../../updates/2026-11-18/#embedgym) · 2026-11-18
     - [uni-robot-agent：面向开源机器人智能体的统一 Harness](../../updates/2026-11-04/#uni-robot-agent-harness) · 2026-11-04
     - [优必选发布Thinker-Sim具身智能仿真平台](../../updates/2026-11-03/#thinker-sim) · 2026-11-03
-14. **常驻事务托管**：常驻智能体需打通私有上下文与跨应用连接，使后台任务与前台交互并行并由事件唤醒；以独立身份、最小权限和高风险审批限定自治，并评估完成率与接管率。
+14. **常驻事务托管**：常驻智能体需贯通私有上下文、跨终端与跨应用连接，以事件唤醒并并行处理后台任务；用独立身份、最小权限和高风险审批限定自治，评估完成率与接管率。
+    - [ChatGPT Dot：苹果生态常驻执行](../../updates/2026-12-19/#chatgpt-dot) · 2026-12-19
     - [Claude Code /ship：七日PR闭环跟进](../../updates/2026-12-17/#claude-code-ship-pr) · 2026-12-17
     - [Gemini桌面版：后台计算机使用](../../updates/2026-12-16/#gemini) · 2026-12-16
     - [Gemini Agent：连续对话跨应用执行](../../updates/2026-12-15/#gemini-agent) · 2026-12-15
@@ -211,7 +212,7 @@ toc = true
     - [Grok Bot：约束验证驱动开发](../../updates/2026-11-23/#grok-bot) · 2026-11-23
     - [编程基准高分不等于实际产出](../../updates/2026-11-19/#item-49) · 2026-11-19
     - [GPT-6.2 Astra：基准满分却实务失灵](../../updates/2026-11-18/#gpt-6-2-astra) · 2026-11-18
-<!-- experience-seen: 2026-12-12/claude-duet 2026-12-12/resistancefeedback 2026-12-12/typed-decision-models 2026-12-15/airun-mcp 2026-12-15/chatgpt 2026-12-15/colorgui 2026-12-15/gemini-agent 2026-12-15/skydive 2026-12-16/gemini 2026-12-16/qwenpaw-data-2-0 2026-12-16/skydive 2026-12-16/sota 2026-12-17/claude-code-ship-pr 2026-12-17/gemini-titanium 2026-12-19/agent-365 2026-12-19/espa -->
+<!-- experience-seen: 2026-12-12/claude-duet 2026-12-12/resistancefeedback 2026-12-12/typed-decision-models 2026-12-15/airun-mcp 2026-12-15/chatgpt 2026-12-15/colorgui 2026-12-15/gemini-agent 2026-12-15/skydive 2026-12-16/gemini 2026-12-16/qwenpaw-data-2-0 2026-12-16/skydive 2026-12-16/sota 2026-12-17/claude-code-ship-pr 2026-12-17/gemini-titanium 2026-12-19/agent-365 2026-12-19/chatgpt-dot 2026-12-19/espa -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -47,6 +47,7 @@ NewHarness（new harness product watch）是本站的横向跟踪方向。与 [H
 1. **运行时可控性**：开发者型 Harness 应提供运行中介入、子智能体干预与失败原因展示，避免自主执行成为不可控黑箱。
    - [Claude Code：本地配置起草与子智能体干预](../../updates/2026-12-05/#claude-code) · 2026-12-05
 2. **结构化工具边界**：Harness 宜先以封装工具和有状态环境收窄行动空间，再保留代码扩展；在小模型或具身跨任务场景中，这比堆叠任务模块更利于可靠迁移。
+   - [KEEL：脚手架替代模型容量](../../updates/2026-12-19/#keel) · 2026-12-19
    - [ATHENA：任务无关具身导航脚手架](../../updates/2026-12-18/#athena) · 2026-12-18
    - [DeciderGraph：程序图约束的低成本执行](../../updates/2026-12-09/#decidergraph) · 2026-12-09
    - [VideoPkg：代码即行动视频工具包](../../updates/2026-12-08/#videopkg) · 2026-12-08
@@ -58,11 +59,13 @@ NewHarness（new harness product watch）是本站的横向跟踪方向。与 [H
    - [CAMEL：可演化多智能体框架](../../updates/2026-12-16/#camel) · 2026-12-16
    - [TRAE Agent Team：职能智能体协作](../../updates/2026-12-15/#trae-agent-team) · 2026-12-15
    - [Swarm：五层原生多智能体编排](../../updates/2026-12-10/#swarm) · 2026-12-10
-5. **上下文生命周期管理**：Harness 应结合上下文冻结、历史压缩与程序化工具调用优化交互拓扑，避免靠堆叠功能换取效率。
+5. **上下文生命周期管理**：Harness 应结合上下文冻结、历史压缩与程序化工具调用优化交互拓扑；压缩后监控工具调用新颖性，防止关键上下文缺失引发活锁。
+   - [Self-Induced Livelock：上下文压缩活锁诊断](../../updates/2026-12-19/#self-induced-livelock) · 2026-12-19
    - [MiniMax Code：上下文拓扑优化](../../updates/2026-12-10/#minimax-code) · 2026-12-10
 6. **触发载荷隔离**：事件驱动型 Harness 应将外部载荷视为不可信数据，并仅允许预存流程显式授权其用途，降低自动执行中的提示注入风险。
    - [Claude Code：云端多触发定时任务](../../updates/2026-12-10/#claude-code) · 2026-12-10
 7. **模型与治理解耦**：企业 Harness 应将沙盒、网络中继与审计存储置于模型和智能体之外的不可篡改控制面，以支持灵活选模、规模化运行与追责。
+   - [Claude Managed Agents：自托管会话与沙箱](../../updates/2026-12-19/#claude-managed-agents) · 2026-12-19
    - [Agent 365：四层外部控制架构](../../updates/2026-12-19/#agent-365) · 2026-12-19
    - [火山MA：一站式智能体托管](../../updates/2026-12-17/#item-15) · 2026-12-17
    - [Gemini agent for business：企业多模型通用智能体](../../updates/2026-12-10/#gemini-agent-for-business) · 2026-12-10
@@ -77,7 +80,7 @@ NewHarness（new harness product watch）是本站的横向跟踪方向。与 [H
     - [Skydive：实时视频流电脑操作](../../updates/2026-12-16/#skydive) · 2026-12-16
 12. **跨环境统一接口**：多 Harness 平台应统一执行、轨迹采集、环境评分与数据导出接口，并记录决策时可见上下文，以减少重复适配并保证复现。
     - [Roller：跨Harness轨迹采评一体化](../../updates/2026-12-17/#roller-harness) · 2026-12-17
-<!-- experience-seen: 2026-12-12/aha-3d 2026-12-12/code-as-pixels 2026-12-12/codex 2026-12-12/mobilerua 2026-12-12/penguinharness-harness 2026-12-15/sakana-code-fugu-max-v2 2026-12-15/trae-agent-team 2026-12-15/yimao 2026-12-16/atomharness 2026-12-16/camel 2026-12-16/polycosci 2026-12-16/racer 2026-12-16/skydive 2026-12-17/agensh-1-5 2026-12-17/item-15 2026-12-17/roller-harness 2026-12-18/athena 2026-12-18/prism-ds 2026-12-19/agent-365 -->
+<!-- experience-seen: 2026-12-12/aha-3d 2026-12-12/code-as-pixels 2026-12-12/codex 2026-12-12/mobilerua 2026-12-12/penguinharness-harness 2026-12-15/sakana-code-fugu-max-v2 2026-12-15/trae-agent-team 2026-12-15/yimao 2026-12-16/atomharness 2026-12-16/camel 2026-12-16/polycosci 2026-12-16/racer 2026-12-16/skydive 2026-12-17/agensh-1-5 2026-12-17/item-15 2026-12-17/roller-harness 2026-12-18/athena 2026-12-18/prism-ds 2026-12-19/agent-365 2026-12-19/claude-managed-agents 2026-12-19/cuverflo 2026-12-19/keel 2026-12-19/self-induced-livelock -->
 <!-- research-experience:end -->
 
 ## 相关工作

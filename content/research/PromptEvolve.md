@@ -82,7 +82,8 @@ toc = true
    - [PRECEPT：失误驱动的安全原则演化](../../updates/2026-11-26/#precept) · 2026-11-26
    - [Safe Personal RSI：回滚修复式安全更新](../../updates/2026-11-19/#safe-personal-rsi) · 2026-11-19
    - [CPS与CRISP：风险认证提示优化](../../updates/2026-11-17/#cps-crisp) · 2026-11-17
-8. **先学技能再编译**：先用不惩罚长度的提示学会并验证可靠技能，再以准确率护栏删减指令或蒸馏进轻量权重；过早压缩更易牺牲能力。
+8. **先学技能再编译**：先用不惩罚长度的提示学会并验证可靠技能，再以准确率护栏压缩；压缩目标应计入前缀缓存复用、失效代价与未来收益，而非只看词元数。
+   - [SkillZip Pro MAX：缓存感知技能压缩](../../updates/2026-12-19/#skillzip-pro-max) · 2026-12-19
    - [IPD：迭代提示蒸馏域适配](../../updates/2026-12-08/#ipd) · 2026-12-08
    - [EfficientSkill：准确率护栏式技能压缩](../../updates/2026-11-17/#efficientskill) · 2026-11-17
 9. **反馈器独立审计**：更强评论器或复杂搜索都不保证更新有益；须与简单重写基线比较，并以实际加载、故障注入、隐藏留出及跨模型迁移审计，淘汰无效规则。
@@ -113,7 +114,7 @@ toc = true
     - [PS-Harness：预算约束式提示优化](../../updates/2026-12-15/#ps-harness) · 2026-12-15
     - [BCOS：预算约束算子调度](../../updates/2026-12-12/#bcos) · 2026-12-12
     - [ReAPO：ReAct式提示优化](../../updates/2026-11-30/#reapo-react) · 2026-11-30
-<!-- experience-seen: 2026-12-12/bcos 2026-12-12/loopwriter 2026-12-15/ich 2026-12-15/propo 2026-12-15/ps-harness 2026-12-17/item-99 2026-12-18/acumen 2026-12-19/alphapok -->
+<!-- experience-seen: 2026-12-12/bcos 2026-12-12/loopwriter 2026-12-15/ich 2026-12-15/propo 2026-12-15/ps-harness 2026-12-17/item-99 2026-12-18/acumen 2026-12-19/alphapok 2026-12-19/skillzip-pro-max -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -87,7 +87,8 @@ toc = true
    - [面壁智能开源 MiniCPM-OCR 高效可信文档解析模型](../../updates/2026-10-30/#minicpm-ocr) · 2026-10-30
    - [决策模型作为幻觉检测评判器](../../updates/2026-10-29/#item-65) · 2026-10-29
    - [GUI-JEPA：基于候选条件潜变量的移动端 GUI 智能体快速动作策略](../../updates/2026-10-29/#gui-jepa-gui) · 2026-10-29
-2. **共享状态摊销**：同一上下文含多候选或多问题时，应共享预填充并隔离各分支状态；混合循环架构不能只靠注意力掩码。候选交互仅在任务确有依赖且经定向训练时启用。
+2. **共享状态摊销**：同一上下文含多候选时，应共享预填充并隔离分支状态；混合循环架构不能只靠注意力掩码。排序等相对任务宜先筛证据再联合比较，其他交互仅在确有依赖且经定向训练时启用。
+   - [J2List：双层列表式长文档重排](../../updates/2026-12-19/#j2list) · 2026-12-19
    - [Rev：隔离循环状态消除位置偏差](../../updates/2026-12-15/#rev) · 2026-12-15
    - [多模态决策模型：统一接口工业分类](../../updates/2026-12-08/#item-111) · 2026-12-08
    - [Voyag：多意图与执行关系联合判定](../../updates/2026-11-25/#voyag) · 2026-11-25
@@ -311,7 +312,7 @@ toc = true
     - [RELOAD：通过层循环扩展类型化决策模型推理](../../updates/2026-11-08/#reload) · 2026-11-08
 15. **日志反馈校准**：只有已选动作反馈时，应采用适合日志化Bandit的评分规则训练决策头，避免把未观测候选当负例，并同步监控校准与选择性风险。
     - [基于日志化 Bandit 反馈学习校准决策头](../../updates/2026-11-13/#bandit) · 2026-11-13
-<!-- experience-seen: 2026-12-11/decisionscore 2026-12-11/jevpts 2026-12-12/aixdecision-4b 2026-12-12/decision-models 2026-12-12/decision-sink 2026-12-12/qbs 2026-12-12/tool-prune 2026-12-12/typed-decision-models 2026-12-13/jev 2026-12-15/as1bench 2026-12-15/efficientjev 2026-12-15/glance 2026-12-15/habitcontroller 2026-12-15/martelo-1 2026-12-15/moer-moe 2026-12-15/rev 2026-12-15/shield-jev-1-0 2026-12-15/steernavy 2026-12-15/system-one 2026-12-15/tfm-as-policy 2026-12-16/apxinf-race 2026-12-16/cg-dis 2026-12-16/gemini-decision-2 2026-12-16/item-50 2026-12-16/lento-1-0 2026-12-16/nemotron-3-5-decision 2026-12-17/glancer 2026-12-17/item-72 2026-12-17/item-99 2026-12-17/jina-decision-v1 2026-12-17/lingdt-decision-extract 2026-12-17/nemotron-3-5-decision 2026-12-17/skipstop 2026-12-17/why-llm-routing-is-hard 2026-12-18/cobir -->
+<!-- experience-seen: 2026-12-12/aixdecision-4b 2026-12-12/decision-models 2026-12-12/decision-sink 2026-12-12/qbs 2026-12-12/tool-prune 2026-12-12/typed-decision-models 2026-12-13/jev 2026-12-15/as1bench 2026-12-15/efficientjev 2026-12-15/glance 2026-12-15/habitcontroller 2026-12-15/martelo-1 2026-12-15/moer-moe 2026-12-15/rev 2026-12-15/shield-jev-1-0 2026-12-15/steernavy 2026-12-15/system-one 2026-12-15/tfm-as-policy 2026-12-16/apxinf-race 2026-12-16/cg-dis 2026-12-16/gemini-decision-2 2026-12-16/item-50 2026-12-16/lento-1-0 2026-12-16/nemotron-3-5-decision 2026-12-17/glancer 2026-12-17/item-72 2026-12-17/item-99 2026-12-17/jina-decision-v1 2026-12-17/lingdt-decision-extract 2026-12-17/nemotron-3-5-decision 2026-12-17/skipstop 2026-12-17/why-llm-routing-is-hard 2026-12-18/cobir 2026-12-19/j2list -->
 <!-- research-experience:end -->
 
 ## 相关工作

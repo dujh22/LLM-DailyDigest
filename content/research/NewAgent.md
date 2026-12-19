@@ -61,12 +61,14 @@ NewAgent（new agent product watch）是本站的横向跟踪方向，与 [NewMo
    - [Gemini Tasks：免费后台任务智能体](../../updates/2026-12-05/#gemini-tasks) · 2026-12-05
    - [Sage-Interaction：异步前后台任务委派](../../updates/2026-12-03/#sage-interaction) · 2026-12-03
    - [QBot：云端常驻多智能体协作](../../updates/2026-12-03/#qbot) · 2026-12-03
-4. **个人执行闭环**：个人 Agent 代办跨应用任务时，应整合长期记忆、服务连接与可监控执行环境，并采用可撤销的最小权限和可验证履约；仅靠对话和推理难以稳定交付。
+4. **个人执行闭环**：个人 Agent 代办任务时，应整合跨终端连续性、长期记忆、服务连接与可监控执行环境，并采用可撤销的最小权限和可验证履约；仅靠对话难以稳定交付。
+   - [ChatGPT Dot：苹果生态常驻执行](../../updates/2026-12-19/#chatgpt-dot) · 2026-12-19
    - [Gemini Agent：跨应用自主执行](../../updates/2026-12-16/#gemini-agent) · 2026-12-16
    - [Gemini Agent：连续对话跨应用执行](../../updates/2026-12-15/#gemini-agent) · 2026-12-15
    - [Personal Agent：权限与安全拖慢商业化](../../updates/2026-12-05/#personal-agent) · 2026-12-05
    - [Dots：万款插件与虚拟执行](../../updates/2026-12-03/#dots) · 2026-12-03
-5. **企业责任闭环**：企业 Agent 应从单次内容生成转向持续负责、结果可验证的岗位级任务，将业务上下文、执行状态与治理层独立于底层模型，并嵌入既有工作流与 IT 预算。
+5. **企业责任闭环**：企业 Agent 应转向结果可验证的岗位级任务，并嵌入既有工作流与 IT 预算。会话状态、执行沙箱和治理层宜留在组织控制域，仅外包模型推理。
+   - [Claude Managed Agents：自托管会话与沙箱](../../updates/2026-12-19/#claude-managed-agents) · 2026-12-19
    - [豆包工作：企业AI同事规模化落地](../../updates/2026-12-17/#item-16) · 2026-12-17
    - [Claude Code /ship：七日PR闭环跟进](../../updates/2026-12-17/#claude-code-ship-pr) · 2026-12-17
    - [TRAE Agent Team：职能智能体协作](../../updates/2026-12-15/#trae-agent-team) · 2026-12-15
@@ -86,7 +88,7 @@ NewAgent（new agent product watch）是本站的横向跟踪方向，与 [NewMo
    - [ChatGPT：统一对话自适应推理](../../updates/2026-12-15/#chatgpt) · 2026-12-15
 10. **可审计意图原型**：主动 Agent 判断何时介入时，可用可命名、可分解的稀疏意图原型压缩活动历史；具体协助内容仍需实例记忆补足。
     - [SIMPL：稀疏意图原型干预](../../updates/2026-12-16/#simpl) · 2026-12-16
-<!-- experience-seen: 2026-12-12/caad-tcer 2026-12-12/claude-duet 2026-12-12/codex 2026-12-12/psival 2026-12-13/gpt-6-3-astra 2026-12-15/chatgpt 2026-12-15/gemini-agent 2026-12-15/qimeng-kernelagent 2026-12-15/sakana-code-fugu-max-v2 2026-12-15/skydive 2026-12-15/trae-agent-team 2026-12-16/gemini 2026-12-16/gemini-agent 2026-12-16/simpl 2026-12-16/skydive 2026-12-17/claude-code-ship-pr 2026-12-17/item-16 2026-12-17/molmoweb2 2026-12-19/autocv-bench -->
+<!-- experience-seen: 2026-12-12/caad-tcer 2026-12-12/claude-duet 2026-12-12/codex 2026-12-12/psival 2026-12-13/gpt-6-3-astra 2026-12-15/chatgpt 2026-12-15/gemini-agent 2026-12-15/qimeng-kernelagent 2026-12-15/sakana-code-fugu-max-v2 2026-12-15/skydive 2026-12-15/trae-agent-team 2026-12-16/gemini 2026-12-16/gemini-agent 2026-12-16/simpl 2026-12-16/skydive 2026-12-17/claude-code-ship-pr 2026-12-17/item-16 2026-12-17/molmoweb2 2026-12-19/autocv-bench 2026-12-19/chatgpt-dot 2026-12-19/claude-managed-agents -->
 <!-- research-experience:end -->
 
 ## 相关工作

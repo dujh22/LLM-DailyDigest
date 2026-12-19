@@ -44,7 +44,8 @@ AI 辅助的人类进化（AI-augmented human evolution）关注"人这一侧"�
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **建议暴露效应**：AI对判断的实际影响取决于建议效力与自然使用中的暴露机会；高风险协作应记录暴露，并用真实结果校准风险。
+1. **建议暴露效应**：AI对判断的实际影响取决于建议效力、自然使用中的暴露机会与个体易感性；高风险协作应记录暴露，并用真实结果而非亲近感校准风险。
+   - [情感丰富度与妄想信念形成](../../updates/2026-12-19/#item-86) · 2026-12-19
    - [Human Influence：五维评估AI影响力](../../updates/2026-12-08/#human-influence-ai) · 2026-12-08
    - [隐性AI劝服的八周实地实验](../../updates/2026-12-03/#item-95) · 2026-12-03
    - [Anthropic实验：AI建议显著影响专家决策与自我归因](../../updates/2026-10-29/#anthropic-ai) · 2026-10-29
@@ -58,6 +59,7 @@ AI 辅助的人类进化（AI-augmented human evolution）关注"人这一侧"�
    - [Knowing What You Know：结果门控的审查者校准](../../updates/2026-11-20/#knowing-what-you-know) · 2026-11-20
    - [CVD：面向 LLM 智能体的人类咨询价值学习](../../updates/2026-11-06/#cvd-llm) · 2026-11-06
 4. **协作多维评估**：评估人机协作不能只看准确率或完成率；应以相对人类的净增益为基线，区分个体能力、实际增益与结构性互补，并测信任校准、安全边界和体验。
+   - [理解感与价值预测脱钩](../../updates/2026-12-19/#item-36) · 2026-12-19
    - [COOK-E：长程厨房人机协作评测](../../updates/2026-12-19/#cook-e) · 2026-12-19
    - [Additional Intelligence：人机增益可测标准](../../updates/2026-12-17/#additional-intelligence) · 2026-12-17
    - [Quantifying Human-AI Synergy：协作能力潜变量建模](../../updates/2026-12-01/#quantifying-human-ai-synergy) · 2026-12-01
@@ -65,6 +67,7 @@ AI 辅助的人类进化（AI-augmented human evolution）关注"人这一侧"�
    - [人机任务分配：绩效与体验协同权衡](../../updates/2026-11-25/#item-83) · 2026-11-25
    - [RealCLI：统一评估 CLI 智能体的人机协作](../../updates/2026-10-30/#realcli-cli) · 2026-10-30
 5. **主动生成脚手架**：学习和初级工作中应先让人提出假设、草案与验收标准，再由AI补充；还需阶段奖励与协商权，并记录援助历史、以脱离AI后的重构、辨错和解释检验独立能力。
+   - [FoodBody：个性化智能体辅助自我预测](../../updates/2026-12-19/#foodbody) · 2026-12-19
    - [TutorForge：援助历史驱动学习归因](../../updates/2026-12-17/#tutorforge) · 2026-12-17
    - [AI增强人类协作：AI辅助前瞻反思](../../updates/2026-12-15/#ai-ai) · 2026-12-15
    - [ResistanceFeedback：阻抗应对结构化督导](../../updates/2026-12-12/#resistancefeedback) · 2026-12-12
@@ -97,6 +100,7 @@ AI 辅助的人类进化（AI-augmented human evolution）关注"人这一侧"�
     - [AI 编程反思：人类可读的协作层](../../updates/2026-12-01/#item-4) · 2026-12-01
     - [Calm Agent：间歇注意式交互](../../updates/2026-11-25/#calm-agent) · 2026-11-25
 12. **任务重组先于岗位冲击**：AI渗透由任务可软件化程度而非岗位边界驱动，近期先重组跨职能工作并压缩编码密集型初级通道；监测与培养应按任务拆分，转向设计、验证和整合。
+    - [机器学习教育：从产出转向评判](../../updates/2026-12-19/#item-56) · 2026-12-19
     - [Undercurrents：跨职能编程渗透](../../updates/2026-12-16/#undercurrents) · 2026-12-16
     - [任务复杂性降低岗位替代意愿](../../updates/2026-11-26/#item-44) · 2026-11-26
     - [AI-Assisted Programming and Labor Demand：合同审查自然实验](../../updates/2026-11-26/#ai-assisted-programming-and-labor-demand) · 2026-11-26
@@ -115,7 +119,7 @@ AI 辅助的人类进化（AI-augmented human evolution）关注"人这一侧"�
 15. **双目标任务分配**：人机分工要同时优化绩效与体验；声明的任务偏好须相对强默认用行为校验，言行冲突时先澄清，再按风险与决策主体调权。
     - [偏好询问：声明偏好难预测实际评分](../../updates/2026-12-05/#item-100) · 2026-12-05
     - [人机任务分配：绩效与体验协同权衡](../../updates/2026-11-25/#item-83) · 2026-11-25
-<!-- experience-seen: 2026-12-12/item-88 2026-12-12/resistancefeedback 2026-12-12/seek-math 2026-12-15/agreement-trap 2026-12-15/ai-ai 2026-12-15/item-113 2026-12-16/undercurrents 2026-12-17/additional-intelligence 2026-12-17/tutorforge 2026-12-18/item-3 2026-12-19/cook-e -->
+<!-- experience-seen: 2026-12-12/item-88 2026-12-12/resistancefeedback 2026-12-12/seek-math 2026-12-15/agreement-trap 2026-12-15/ai-ai 2026-12-15/item-113 2026-12-16/undercurrents 2026-12-17/additional-intelligence 2026-12-17/tutorforge 2026-12-18/item-3 2026-12-19/cook-e 2026-12-19/foodbody 2026-12-19/item-36 2026-12-19/item-56 2026-12-19/item-86 -->
 <!-- research-experience:end -->
 
 ## 相关工作
