@@ -46,6 +46,7 @@ toc = true
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **混合记忆分工**：长上下文用滑窗保局部、快慢循环承载全局，以结构锚点或内容记忆补检索；须防局部捷径，以因果干预和服务测量核验恒定记忆收益。树路由解耦容量与延迟，跨层状态须可重置。
    - [Kwen：后训练模型定长递归化](../../updates/2026-12-19/#kwen) · 2026-12-19
+   - [混合语言模型：注意力与循环态记忆分工](../../updates/2026-12-19/#item-95) · 2026-12-19
    - [StreamDuo：互补式在策略自蒸馏](../../updates/2026-12-18/#streamduo) · 2026-12-18
    - [FaithKV：反捷径异构缓存协作](../../updates/2026-12-18/#faithkv) · 2026-12-18
    - [BeST：窗口外递归状态记忆](../../updates/2026-12-17/#best) · 2026-12-17
@@ -250,8 +251,9 @@ toc = true
     - [AuthorityKV：权限保持式缓存压缩](../../updates/2026-12-10/#authoritykv) · 2026-12-10
     - [共享系统提示免驱逐](../../updates/2026-12-03/#item-65) · 2026-12-03
     - [ARCBench：智能体上下文压缩后的规则遵循评测](../../updates/2026-11-06/#arcbench) · 2026-11-06
-11. **缓存复用契约**：缓存复用先验证字节、位置与上下文兼容性；成本应按字节稳定性、重写频率、命中收益与重建开销核算。插删生成须校正旋转相位与语义漂移，跨前缀工具缓存可用低维方向修正。
+11. **缓存复用与准入**：缓存复用先验证字节、位置与上下文兼容性，并核算命中、重建与重写成本。并发须以全未命中处理能力为准入边界，越界会触发命中自毁式抖动。
     - [SkillZip Pro MAX：缓存感知技能压缩](../../updates/2026-12-19/#skillzip-pro-max) · 2026-12-19
+    - [Prefix-Cache Thrashing：并发准入抑制缓存抖动](../../updates/2026-12-19/#prefix-cache-thrashing) · 2026-12-19
     - [TideCache：插删感知KV缓存](../../updates/2026-12-17/#tidecache-kv) · 2026-12-17
     - [Reprise：投影转向恢复工具缓存](../../updates/2026-12-17/#reprise) · 2026-12-17
     - [Frames：可版本化提示缓存帧](../../updates/2026-12-17/#frames) · 2026-12-17
@@ -308,7 +310,7 @@ toc = true
     - [LoopCache：置信更新与循环KV缓存](../../updates/2026-11-19/#loopcache-kv) · 2026-11-19
     - [KV Replay：跨迭代缓存复用](../../updates/2026-11-17/#kv-replay) · 2026-11-17
     - [Looped CED：零轮次 KV 增长的递归深度架构](../../updates/2026-11-12/#looped-ced-kv) · 2026-11-12
-<!-- experience-seen: 2026-12-12/aptmem 2026-12-12/bitonic-fp8-nvfp4 2026-12-12/core-app 2026-12-12/kvcc-kv 2026-12-12/refill 2026-12-12/revision-ready-memory 2026-12-12/sgf 2026-12-12/trans-kv 2026-12-12/tree-msa 2026-12-13/loopexit 2026-12-15/activim 2026-12-15/attention-spoils-recurrence 2026-12-15/bca 2026-12-15/birch-tc 2026-12-15/build-on-recall 2026-12-15/calibrated-canary-kv 2026-12-15/canopy 2026-12-15/cell-cache-c 2026-12-15/clocked-hrm 2026-12-15/cw-kdn 2026-12-15/defect-kv 2026-12-15/delta-softmax-attention 2026-12-15/downshift-kv 2026-12-15/item-48 2026-12-15/kv-cheese-kv 2026-12-15/ledger 2026-12-15/loopdelta 2026-12-15/methodoff-kv 2026-12-15/portal 2026-12-15/premix 2026-12-15/prismcache 2026-12-15/pro-kv 2026-12-15/scaleshift 2026-12-15/sinkround 2026-12-15/st-dag 2026-12-15/tailkeep 2026-12-16/latentjoin 2026-12-16/page-parcels 2026-12-16/qwenkeep 2026-12-17/best 2026-12-17/frames 2026-12-17/item-72 2026-12-17/item-77 2026-12-17/msa2 2026-12-17/online-context-distillation-lora 2026-12-17/reprise 2026-12-17/selective-memory 2026-12-17/sinkloop-kv 2026-12-17/spillkv 2026-12-17/tally 2026-12-17/tidecache-kv 2026-12-18/aod 2026-12-18/ark 2026-12-18/faithkv 2026-12-18/item-39 2026-12-18/penro-loop 2026-12-18/rebasis 2026-12-18/rocc 2026-12-18/streamduo 2026-12-19/closed-book-thinking-kv 2026-12-19/diffcontext 2026-12-19/duck 2026-12-19/duplexkv 2026-12-19/espa 2026-12-19/fastrebase 2026-12-19/inmem 2026-12-19/kwen 2026-12-19/place 2026-12-19/rnp 2026-12-19/skillzip-pro-max -->
+<!-- experience-seen: 2026-12-12/aptmem 2026-12-12/bitonic-fp8-nvfp4 2026-12-12/core-app 2026-12-12/kvcc-kv 2026-12-12/refill 2026-12-12/revision-ready-memory 2026-12-12/sgf 2026-12-12/trans-kv 2026-12-12/tree-msa 2026-12-13/loopexit 2026-12-15/activim 2026-12-15/attention-spoils-recurrence 2026-12-15/bca 2026-12-15/birch-tc 2026-12-15/build-on-recall 2026-12-15/calibrated-canary-kv 2026-12-15/canopy 2026-12-15/cell-cache-c 2026-12-15/clocked-hrm 2026-12-15/cw-kdn 2026-12-15/defect-kv 2026-12-15/delta-softmax-attention 2026-12-15/downshift-kv 2026-12-15/item-48 2026-12-15/kv-cheese-kv 2026-12-15/ledger 2026-12-15/loopdelta 2026-12-15/methodoff-kv 2026-12-15/portal 2026-12-15/premix 2026-12-15/prismcache 2026-12-15/pro-kv 2026-12-15/scaleshift 2026-12-15/sinkround 2026-12-15/st-dag 2026-12-15/tailkeep 2026-12-16/latentjoin 2026-12-16/page-parcels 2026-12-16/qwenkeep 2026-12-17/best 2026-12-17/frames 2026-12-17/item-72 2026-12-17/item-77 2026-12-17/msa2 2026-12-17/online-context-distillation-lora 2026-12-17/reprise 2026-12-17/selective-memory 2026-12-17/sinkloop-kv 2026-12-17/spillkv 2026-12-17/tally 2026-12-17/tidecache-kv 2026-12-18/aod 2026-12-18/ark 2026-12-18/faithkv 2026-12-18/item-39 2026-12-18/penro-loop 2026-12-18/rebasis 2026-12-18/rocc 2026-12-18/streamduo 2026-12-19/closed-book-thinking-kv 2026-12-19/diffcontext 2026-12-19/duck 2026-12-19/duplexkv 2026-12-19/espa 2026-12-19/fastrebase 2026-12-19/inmem 2026-12-19/item-95 2026-12-19/kwen 2026-12-19/place 2026-12-19/prefix-cache-thrashing 2026-12-19/rnp 2026-12-19/skillzip-pro-max -->
 <!-- research-experience:end -->
 
 ## 相关工作

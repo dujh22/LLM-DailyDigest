@@ -167,6 +167,7 @@ toc = true
     - [FINCOSMOS：金融智能体的开放世界评测范式](../../updates/2026-11-08/#fincosmos) · 2026-11-08
     - [EnergyBench：欧洲电力市场日前预测实时评测基准](../../updates/2026-11-08/#energybench) · 2026-11-08
 11. **异构角色协作**：角色的工具、知识源、部件或时间尺度不同时，可让专业智能体异步并行，仅在依赖出现时协调，并以共享状态汇合结果。
+    - [AGENTBOX：状态保持式智能体协作](../../updates/2026-12-19/#agentbox) · 2026-12-19
     - [Sophon-Realtime v2：主播—制片人边想边说](../../updates/2026-12-10/#sophon-realtime-v2) · 2026-12-10
     - [Sage-Interaction：异步前后台任务委派](../../updates/2026-12-03/#sage-interaction) · 2026-12-03
     - [ACAP：异步多智能体机器人控制](../../updates/2026-11-26/#acap) · 2026-11-26
@@ -212,7 +213,7 @@ toc = true
     - [Grok Bot：约束验证驱动开发](../../updates/2026-11-23/#grok-bot) · 2026-11-23
     - [编程基准高分不等于实际产出](../../updates/2026-11-19/#item-49) · 2026-11-19
     - [GPT-6.2 Astra：基准满分却实务失灵](../../updates/2026-11-18/#gpt-6-2-astra) · 2026-11-18
-<!-- experience-seen: 2026-12-12/claude-duet 2026-12-12/resistancefeedback 2026-12-12/typed-decision-models 2026-12-15/airun-mcp 2026-12-15/chatgpt 2026-12-15/colorgui 2026-12-15/gemini-agent 2026-12-15/skydive 2026-12-16/gemini 2026-12-16/qwenpaw-data-2-0 2026-12-16/skydive 2026-12-16/sota 2026-12-17/claude-code-ship-pr 2026-12-17/gemini-titanium 2026-12-19/agent-365 2026-12-19/chatgpt-dot 2026-12-19/espa -->
+<!-- experience-seen: 2026-12-12/claude-duet 2026-12-12/resistancefeedback 2026-12-12/typed-decision-models 2026-12-15/airun-mcp 2026-12-15/chatgpt 2026-12-15/colorgui 2026-12-15/gemini-agent 2026-12-15/skydive 2026-12-16/gemini 2026-12-16/qwenpaw-data-2-0 2026-12-16/skydive 2026-12-16/sota 2026-12-17/claude-code-ship-pr 2026-12-17/gemini-titanium 2026-12-19/agent-365 2026-12-19/agentbox 2026-12-19/chatgpt-dot 2026-12-19/espa -->
 <!-- research-experience:end -->
 
 ## 相关工作

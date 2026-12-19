@@ -172,7 +172,8 @@ toc = true
    - [Infrathon：真实世界长程 AI 基础设施优化智能体基准](../../updates/2026-11-12/#infrathon-ai) · 2026-11-12
    - [ServerBench：编码智能体设计专用 LLM 服务系统的评测基准](../../updates/2026-11-06/#serverbench-llm) · 2026-11-06
    - [RSIGym：面向递归自我改进的真实训练环境](../../updates/2026-11-05/#rsigym) · 2026-11-05
-8. **端到端SLO调度**：服务应按端到端SLO、内存压力和跨层依赖，联合调度路由、缓存精度、淘汰、批处理与在线训练；异步RL只需轨迹内策略一致，便可用稀疏增量重构混批相邻版本。
+8. **端到端SLO调度**：服务应按端到端SLO、内存压力和跨层依赖，联合调度准入、路由、缓存、批处理与在线训练；并发须低于全未命中处理能力，否则缓存抖动会转为持续拥塞。
+   - [Prefix-Cache Thrashing：并发准入抑制缓存抖动](../../updates/2026-12-19/#prefix-cache-thrashing) · 2026-12-19
    - [Premix：依赖感知混合缓存](../../updates/2026-12-15/#premix) · 2026-12-15
    - [Downshift：动态KV精度调度](../../updates/2026-12-15/#downshift-kv) · 2026-12-15
    - [CoRoll：混合版本轨迹批处理](../../updates/2026-12-13/#coroll) · 2026-12-13
@@ -238,7 +239,7 @@ toc = true
     - [OpenShell：可定制权限的智能体安全运行时](../../updates/2026-12-02/#openshell) · 2026-12-02
     - [Codex 沙箱：跨平台权限隔离](../../updates/2026-11-19/#codex) · 2026-11-19
     - [CubeSandbox：状态化微虚拟机沙箱](../../updates/2026-11-18/#cubesandbox) · 2026-11-18
-<!-- experience-seen: 2026-12-12/bitonic-fp8-nvfp4 2026-12-12/core-app 2026-12-12/kvcc-kv 2026-12-12/stackevolve 2026-12-13/coroll 2026-12-15/agentic-infra 2026-12-15/birch-tc 2026-12-15/downshift-kv 2026-12-15/dragstrip-gpu 2026-12-15/itersim 2026-12-15/kcert-gpu 2026-12-15/kernelfuser 2026-12-15/marlin 2026-12-15/methodoff-kv 2026-12-15/portal 2026-12-15/premix 2026-12-15/qimeng-kernelagent 2026-12-15/redrsi-rl 2026-12-15/redrsi-serve 2026-12-15/scaleshift 2026-12-15/swe-kernel-bench 2026-12-16/camel 2026-12-16/inframaint-npu 2026-12-16/inspatio-r2s2r 2026-12-16/lento-1-0 2026-12-16/nextron 2026-12-16/page-parcels 2026-12-16/rsi-for-infra 2026-12-17/item-15 2026-12-17/kernelrank 2026-12-17/meako 2026-12-17/msa2 2026-12-17/rsi-index 2026-12-17/seed 2026-12-18/ageval 2026-12-18/evoinf 2026-12-18/mojo 2026-12-19/agent-365 2026-12-19/claude-managed-agents 2026-12-19/cuverflo 2026-12-19/recurva 2026-12-19/veritile-llm -->
+<!-- experience-seen: 2026-12-12/bitonic-fp8-nvfp4 2026-12-12/core-app 2026-12-12/kvcc-kv 2026-12-12/stackevolve 2026-12-13/coroll 2026-12-15/agentic-infra 2026-12-15/birch-tc 2026-12-15/downshift-kv 2026-12-15/dragstrip-gpu 2026-12-15/itersim 2026-12-15/kcert-gpu 2026-12-15/kernelfuser 2026-12-15/marlin 2026-12-15/methodoff-kv 2026-12-15/portal 2026-12-15/premix 2026-12-15/qimeng-kernelagent 2026-12-15/redrsi-rl 2026-12-15/redrsi-serve 2026-12-15/scaleshift 2026-12-15/swe-kernel-bench 2026-12-16/camel 2026-12-16/inframaint-npu 2026-12-16/inspatio-r2s2r 2026-12-16/lento-1-0 2026-12-16/nextron 2026-12-16/page-parcels 2026-12-16/rsi-for-infra 2026-12-17/item-15 2026-12-17/kernelrank 2026-12-17/meako 2026-12-17/msa2 2026-12-17/rsi-index 2026-12-17/seed 2026-12-18/ageval 2026-12-18/evoinf 2026-12-18/mojo 2026-12-19/agent-365 2026-12-19/claude-managed-agents 2026-12-19/cuverflo 2026-12-19/prefix-cache-thrashing 2026-12-19/recurva 2026-12-19/veritile-llm -->
 <!-- research-experience:end -->
 
 ## 相关工作

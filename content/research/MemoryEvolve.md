@@ -133,6 +133,7 @@ toc = true
    - [ETAMem：面向长期对话智能体的异构记忆解耦与对齐](../../updates/2026-10-29/#etamem) · 2026-10-29
 3. **证据溯源与验真**：长期记忆应保留来源、时态、原始证据及执行结果；未验证输出可供当步使用，但跨步复用须经更严格准入，未决假设持续修订，证据不足时拒绝裁决。
    - [Proxiima：溯源类型化连续记忆](../../updates/2026-12-19/#proxiima) · 2026-12-19
+   - [ALICE：投机发声式全双工伴侣](../../updates/2026-12-19/#alice) · 2026-12-19
    - [CertMem：确定答案式可靠记忆](../../updates/2026-12-17/#certmem) · 2026-12-17
    - [DGMA：去相关门控记忆修复](../../updates/2026-12-15/#dgma) · 2026-12-15
    - [ADMIT：证据门控记忆准入](../../updates/2026-12-15/#admit) · 2026-12-15
@@ -463,8 +464,9 @@ toc = true
     - [SimplEvo：通过文本记忆演化提升具身智能体](../../updates/2026-11-12/#simplevo) · 2026-11-12
     - [SUMONE：即插即用智能体记忆摘要器](../../updates/2026-11-06/#sumone) · 2026-11-06
     - [ModelBlaster：跨模型、内核与硬件后端的学习增强优化智能体](../../updates/2026-11-06/#modelblaster) · 2026-11-06
-12. **评测链路校准**：记忆评测应分解查询规划—写入—保留—检索—使用—执行，并以反事实、存储审计和通路隔离定位失效；长周期环境须累积历史并以实际结果验真。
+12. **评测链路校准**：记忆评测应分解查询规划—写入—保留—检索—使用—执行，以因果干预、存储审计和通路隔离区分“可解码”与“实际使用”；长周期环境以结果验真。
     - [LifeArcBench：跨月生活委托评测](../../updates/2026-12-19/#lifearcbench) · 2026-12-19
+    - [混合语言模型：注意力与循环态记忆分工](../../updates/2026-12-19/#item-95) · 2026-12-19
     - [LCM-X：消息出现契约与存储审计](../../updates/2026-12-17/#lcm-x) · 2026-12-17
     - [混合模型的计算—提交—检索链路](../../updates/2026-12-17/#item-77) · 2026-12-17
     - [CapabilityBench：持续生活具身评测](../../updates/2026-12-17/#capabilitybench) · 2026-12-17
@@ -517,7 +519,8 @@ toc = true
     - [Memory Tax：剖析智能体记忆的净价值](../../updates/2026-10-29/#memory-tax) · 2026-10-29
     - [HABIT-Bench：评估智能体从长期弱证据中归纳用户习惯](../../updates/2026-10-29/#habit-bench) · 2026-10-29
     - [CLE：LLM 智能体长时程持续学习与经验学习基准](../../updates/2026-10-29/#cle-llm) · 2026-10-29
-13. **责任化记忆治理**：个人、共享及跨工具记忆须评测隐私、撤回与投毒，并以声明级支持来源审计读写；不得合并撤回边界不同的声明，撤回后还须清除派生影响并测试残留推导。
+13. **责任化记忆治理**：个人、共享、参数及外部记忆须评测隐私、撤回与投毒，并以声明级来源审计读写；遗忘须覆盖所有可组合召回路径，清除派生影响并测试残留推导。
+    - [MUTE：双路径协同遗忘](../../updates/2026-12-19/#mute) · 2026-12-19
     - [Losing Track of Sources：来源支持集防撤销错误](../../updates/2026-12-18/#losing-track-of-sources) · 2026-12-18
     - [跨工具委托状态追踪](../../updates/2026-12-16/#item-54) · 2026-12-16
     - [Uproot：黑盒推导路径切断](../../updates/2026-12-15/#uproot) · 2026-12-15
@@ -614,7 +617,7 @@ toc = true
     - [智能体需要睡眠吗？睡眠启发的记忆巩固](../../updates/2026-11-06/#item-129) · 2026-11-06
     - [Reglos：递归自我改进的自演化个人记忆智能体](../../updates/2026-11-05/#reglos) · 2026-11-05
     - [EvoGuard：缓解在线技能演化中的性能退化](../../updates/2026-11-05/#evoguard) · 2026-11-05
-<!-- experience-seen: 2026-12-12/aptmem 2026-12-12/b-mem 2026-12-12/claude 2026-12-12/fdabench2 2026-12-12/graphgit 2026-12-12/guardmem 2026-12-12/heco 2026-12-12/item-90 2026-12-12/llm 2026-12-12/loopwriter 2026-12-12/r-lora-lora 2026-12-12/revision-ready-memory 2026-12-12/romem 2026-12-12/rsigames-play 2026-12-12/sgf 2026-12-15/activim 2026-12-15/admit 2026-12-15/attention-spoils-recurrence 2026-12-15/beyond-recall 2026-12-15/bop 2026-12-15/bubbletune 2026-12-15/build-on-recall 2026-12-15/cell-cache-c 2026-12-15/cw-kdn 2026-12-15/delta-softmax-attention 2026-12-15/dgma 2026-12-15/dxskill 2026-12-15/endless-harness 2026-12-15/experiencecompiler 2026-12-15/harnesskg 2026-12-15/impliread 2026-12-15/in-place-ttt 2026-12-15/item-168 2026-12-15/item-48 2026-12-15/langstate 2026-12-15/ledger 2026-12-15/livespace 2026-12-15/notes-to-self 2026-12-15/rai 2026-12-15/redrsi-rl 2026-12-15/ssgm 2026-12-15/uproot 2026-12-15/vel 2026-12-15/workmem 2026-12-16/item-35 2026-12-16/item-54 2026-12-16/msfc 2026-12-16/sara 2026-12-17/act2see 2026-12-17/best 2026-12-17/borsi 2026-12-17/capabilitybench 2026-12-17/certmem 2026-12-17/dime 2026-12-17/fwem 2026-12-17/hebbian-update 2026-12-17/icsl 2026-12-17/item-77 2026-12-17/lcm-x 2026-12-17/looped-delta-n-gram 2026-12-17/memforage 2026-12-17/my-mom-is-not-your-mom 2026-12-17/online-context-distillation-lora 2026-12-17/selective-memory 2026-12-17/soft 2026-12-17/t-cache 2026-12-17/tacit 2026-12-17/verima 2026-12-18/evimem 2026-12-18/item-36 2026-12-18/losing-track-of-sources 2026-12-18/mrp 2026-12-18/penro-loop 2026-12-18/rocc 2026-12-18/streamduo 2026-12-18/verge-mem 2026-12-18/wela 2026-12-19/energygradmem 2026-12-19/evograph 2026-12-19/inmem 2026-12-19/item-43 2026-12-19/lifearcbench 2026-12-19/memdirector 2026-12-19/proxiima 2026-12-19/rnp 2026-12-19/skillzip-pro-max 2026-12-19/tenet 2026-12-19/ttt 2026-12-19/vam -->
+<!-- experience-seen: 2026-12-12/aptmem 2026-12-12/b-mem 2026-12-12/claude 2026-12-12/fdabench2 2026-12-12/graphgit 2026-12-12/guardmem 2026-12-12/heco 2026-12-12/item-90 2026-12-12/llm 2026-12-12/loopwriter 2026-12-12/r-lora-lora 2026-12-12/revision-ready-memory 2026-12-12/romem 2026-12-12/rsigames-play 2026-12-12/sgf 2026-12-15/activim 2026-12-15/admit 2026-12-15/attention-spoils-recurrence 2026-12-15/beyond-recall 2026-12-15/bop 2026-12-15/bubbletune 2026-12-15/build-on-recall 2026-12-15/cell-cache-c 2026-12-15/cw-kdn 2026-12-15/delta-softmax-attention 2026-12-15/dgma 2026-12-15/dxskill 2026-12-15/endless-harness 2026-12-15/experiencecompiler 2026-12-15/harnesskg 2026-12-15/impliread 2026-12-15/in-place-ttt 2026-12-15/item-168 2026-12-15/item-48 2026-12-15/langstate 2026-12-15/ledger 2026-12-15/livespace 2026-12-15/notes-to-self 2026-12-15/rai 2026-12-15/redrsi-rl 2026-12-15/ssgm 2026-12-15/uproot 2026-12-15/vel 2026-12-15/workmem 2026-12-16/item-35 2026-12-16/item-54 2026-12-16/msfc 2026-12-16/sara 2026-12-17/act2see 2026-12-17/best 2026-12-17/borsi 2026-12-17/capabilitybench 2026-12-17/certmem 2026-12-17/dime 2026-12-17/fwem 2026-12-17/hebbian-update 2026-12-17/icsl 2026-12-17/item-77 2026-12-17/lcm-x 2026-12-17/looped-delta-n-gram 2026-12-17/memforage 2026-12-17/my-mom-is-not-your-mom 2026-12-17/online-context-distillation-lora 2026-12-17/selective-memory 2026-12-17/soft 2026-12-17/t-cache 2026-12-17/tacit 2026-12-17/verima 2026-12-18/evimem 2026-12-18/item-36 2026-12-18/losing-track-of-sources 2026-12-18/mrp 2026-12-18/penro-loop 2026-12-18/rocc 2026-12-18/streamduo 2026-12-18/verge-mem 2026-12-18/wela 2026-12-19/alice 2026-12-19/energygradmem 2026-12-19/evograph 2026-12-19/ffm 2026-12-19/inmem 2026-12-19/item-43 2026-12-19/item-95 2026-12-19/lifearcbench 2026-12-19/memdirector 2026-12-19/mute 2026-12-19/proxiima 2026-12-19/rnp 2026-12-19/skillzip-pro-max 2026-12-19/tenet 2026-12-19/ttt 2026-12-19/vam -->
 <!-- research-experience:end -->
 
 ## 相关工作

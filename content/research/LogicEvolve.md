@@ -68,6 +68,7 @@ toc = true
    - [CREDO：面向时序推理智能体的证据条件信用分配](../../updates/2026-11-03/#credo) · 2026-11-03
    - [H²R：基于分层提示奖励的数学推理强化学习](../../updates/2026-10-30/#h-r) · 2026-10-30
 3. **忠实性单独优化**：答案正确或推理简短都不代表模型真实依赖所述步骤；训练与评测需单列依赖忠实性，也可用固定弱伙伴检验解释是否可理解、可利用。
+   - [思维链规划信号与行动控制解耦](../../updates/2026-12-19/#item-99) · 2026-12-19
    - [WISE-GRPO：弱模型证据可恢复奖励](../../updates/2026-12-13/#wise-grpo) · 2026-12-13
    - [思维链错误自激级联诊断](../../updates/2026-12-09/#item-116) · 2026-12-09
    - [Tandem Training：弱伙伴协同训练](../../updates/2026-12-08/#tandem-training) · 2026-12-08
@@ -183,7 +184,7 @@ toc = true
 15. **符号化逻辑评测**：逻辑翻译不宜仅按文本相似度或答案正确率评分；应规范化为一阶逻辑图，并联合检查结构蕴含、执行条件、前提一致性与参考标注。
     - [FOL翻译评测：相似度与证明准确率失真](../../updates/2026-12-16/#fol) · 2026-12-16
     - [FOLBench：一阶逻辑图语义评测](../../updates/2026-12-01/#folbench) · 2026-12-01
-<!-- experience-seen: 2026-12-12/d-test 2026-12-13/openai 2026-12-13/play2evolve 2026-12-13/wise-grpo 2026-12-15/item-15 2026-12-16/fol 2026-12-16/openai-math 2026-12-17/evoreasoner 2026-12-18/claude 2026-12-18/item-16 2026-12-18/lean4human 2026-12-19/aftd-lean 2026-12-19/formalecon 2026-12-19/veritile-llm -->
+<!-- experience-seen: 2026-12-12/d-test 2026-12-13/openai 2026-12-13/play2evolve 2026-12-13/wise-grpo 2026-12-15/item-15 2026-12-16/fol 2026-12-16/openai-math 2026-12-17/evoreasoner 2026-12-18/claude 2026-12-18/item-16 2026-12-18/lean4human 2026-12-19/aftd-lean 2026-12-19/formalecon 2026-12-19/item-99 2026-12-19/veritile-llm -->
 <!-- research-experience:end -->
 
 ## 相关工作

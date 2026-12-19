@@ -116,6 +116,7 @@ toc = true
    - [APE：面向软件开发智能体的过程证据](../../updates/2026-10-30/#ape) · 2026-10-30
    - [TraceTrial-Bench：智能体运行框架可靠性与故障归因基准](../../updates/2026-10-29/#tracetrial-bench) · 2026-10-29
 4. **归因需要反事实**：失败原因和模块瓶颈不能由事后轨迹直接判定；优先在可恢复状态干预回放或逐模块替换，无法重放时再用静态干预图提出假设并以对照验证。
+   - [思维链规划信号与行动控制解耦](../../updates/2026-12-19/#item-99) · 2026-12-19
    - [工具调用：反事实回放揭示输出盲从](../../updates/2026-12-15/#item-105) · 2026-12-15
    - [Short Branching：短分支诊断早期可解性](../../updates/2026-12-08/#short-branching) · 2026-12-08
    - [PSE：工具使用分解定位规划瓶颈](../../updates/2026-12-03/#pse) · 2026-12-03
@@ -224,7 +225,7 @@ toc = true
     - [Transport-Safe Evaluation：轨迹感知的随时有效审计](../../updates/2026-11-25/#transport-safe-evaluation) · 2026-11-25
     - [Verification Transport：抽象边界验证迁移](../../updates/2026-11-16/#verification-transport) · 2026-11-16
     - [EnvOS：动态环境下计算机使用智能体的审计与证据评估](../../updates/2026-10-30/#envos) · 2026-10-30
-<!-- experience-seen: 2026-12-12/item-78 2026-12-15/item-105 2026-12-15/item-48 2026-12-15/rsi 2026-12-15/swarms-as-hot-molecules 2026-12-16/kerf 2026-12-16/scaling-agents 2026-12-17/docsqa 2026-12-17/roller-harness 2026-12-17/tracecoach 2026-12-18/item-46 2026-12-19/autocv-bench 2026-12-19/item-84 -->
+<!-- experience-seen: 2026-12-12/item-78 2026-12-15/item-105 2026-12-15/item-48 2026-12-15/rsi 2026-12-15/swarms-as-hot-molecules 2026-12-16/kerf 2026-12-16/scaling-agents 2026-12-17/docsqa 2026-12-17/roller-harness 2026-12-17/tracecoach 2026-12-18/item-46 2026-12-19/autocv-bench 2026-12-19/item-84 2026-12-19/item-99 -->
 <!-- research-experience:end -->
 
 ## 相关工作
