@@ -104,7 +104,8 @@ toc = true
    - [WorkRover：递归环境演化扩展长程协同智能体训练](../../updates/2026-10-30/#workrover) · 2026-10-30
    - [Gym-Anything：用编程智能体规模化构建机器人仿真](../../updates/2026-10-30/#gym-anything) · 2026-10-30
    - [WorkFactory：将职业意图转化为可执行任务以规模化训练智能体](../../updates/2026-10-29/#workfactory) · 2026-10-29
-5. **生成求解协同演化**：让任务提出者、求解器、验证器或环境模型分工，以执行反馈同步更新任务分布、证据边界和决策相关动力学；须审计协同更新造成的接口偏差传播。
+5. **生成求解协同演化**：让任务提出者、求解器、验证器、环境模型及协作制度分工演化，以执行反馈更新任务分布、证据边界和决策动力学；须审计接口偏差与归因失真。
+   - [AMMA：机制规则驱动集体搜索](../../updates/2026-12-19/#amma) · 2026-12-19
    - [AOE：动力学驱动的虚实协同演化](../../updates/2026-12-18/#aoe) · 2026-12-18
    - [DriveVerse：闭环驾驶世界模型](../../updates/2026-12-13/#driveverse) · 2026-12-13
    - [AgentOpt：智能体全栈递归优化](../../updates/2026-12-13/#agentopt) · 2026-12-13
@@ -193,7 +194,8 @@ toc = true
     - [WATERFALL：进化式奖励发现](../../updates/2026-11-19/#waterfall) · 2026-11-19
     - [奖励驱动的对撞机物理挑战：强化学习推动科研智能体自我改进](../../updates/2026-11-14/#item-42) · 2026-11-14
     - [WorkRover：递归环境演化扩展长程协同智能体训练](../../updates/2026-10-30/#workrover) · 2026-10-30
-14. **持续状态评测**：静态终态任务不足以评估适应性；生成与评测均应持久维护对象级状态，使前序动作影响后续，并用跨分支一致性与闭环重访检验环境记忆和动态改计划。
+14. **持续状态评测**：静态终态或单项演示不足以评估适应性；应持久维护对象级状态，并用跨分支一致性、闭环重访和跨活动隐藏测试检验环境记忆与功能复用。
+    - [3DSceneBench：功能型三维世界评测](../../updates/2026-12-19/#3dscenebench) · 2026-12-19
     - [JiT-World：对象框驱动即时世界](../../updates/2026-12-16/#jit-world) · 2026-12-16
     - [Seoul Drive Model：可编程真实交通世界](../../updates/2026-12-09/#seoul-drive-model) · 2026-12-09
     - [CohereWorld：双重奖励强化时空一致性](../../updates/2026-12-03/#cohereworld) · 2026-12-03
@@ -212,7 +214,7 @@ toc = true
     - [MobileGym-Lite：完整覆盖与功能裁剪](../../updates/2026-11-19/#mobilegym-lite) · 2026-11-19
     - [RISE：全图交互环境扩展](../../updates/2026-11-17/#rise) · 2026-11-17
     - [EnvOpt：自动优化智能体的固定环境](../../updates/2026-11-06/#envopt) · 2026-11-06
-<!-- experience-seen: 2026-12-11/roma 2026-12-12/crestal 2026-12-12/physcoder 2026-12-12/real2worlds2real 2026-12-13/agentopt 2026-12-13/driveverse 2026-12-15/artrl 2026-12-15/cyberplayground 2026-12-15/rsi-audit 2026-12-16/camel 2026-12-16/evo-mapf 2026-12-16/gist 2026-12-16/jit-world 2026-12-17/auraworld 2026-12-17/cybermaze-ctf 2026-12-17/ees 2026-12-17/physagentgym 2026-12-17/tracegym 2026-12-17/visualreasoninggym 2026-12-18/aoe 2026-12-18/apriel-agent 2026-12-18/cirrus-search -->
+<!-- experience-seen: 2026-12-12/crestal 2026-12-12/physcoder 2026-12-12/real2worlds2real 2026-12-13/agentopt 2026-12-13/driveverse 2026-12-15/artrl 2026-12-15/cyberplayground 2026-12-15/rsi-audit 2026-12-16/camel 2026-12-16/evo-mapf 2026-12-16/gist 2026-12-16/jit-world 2026-12-17/auraworld 2026-12-17/cybermaze-ctf 2026-12-17/ees 2026-12-17/physagentgym 2026-12-17/tracegym 2026-12-17/visualreasoninggym 2026-12-18/aoe 2026-12-18/apriel-agent 2026-12-18/cirrus-search 2026-12-19/3dscenebench 2026-12-19/amma -->
 <!-- research-experience:end -->
 
 ## 相关工作

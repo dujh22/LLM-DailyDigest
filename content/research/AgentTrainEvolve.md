@@ -43,7 +43,8 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **可验证环境闭环**：扩展任务前先保证环境、权限与版本可追溯重建，以反事实探针、执行证据和提交后状态判分；修复奖励捷径，安全控制置于智能体权限外，并用未见攻击独立验收。
+1. **可验证环境闭环**：扩展任务前先保证环境、权限与版本可追溯重建；判分应依赖执行证据、提交后状态与独立行为约束，而非测试数量。修复奖励捷径，安全控制置于智能体权限外，并用未见攻击验收。
+   - [约束计数：多样验证器提升RLVR](../../updates/2026-12-19/#rlvr) · 2026-12-19
    - [Apriel Agent：可验证任务驱动后训练](../../updates/2026-12-18/#apriel-agent) · 2026-12-18
    - [PhysAgentGym：物理定律自动验真](../../updates/2026-12-17/#physagentgym) · 2026-12-17
    - [DualContract-Bench：双契约安全审计](../../updates/2026-12-15/#dualcontract-bench) · 2026-12-15
@@ -128,7 +129,8 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
    - [R²Orch：通过技能内化与自博弈实现智能体编排的递归自我改进](../../updates/2026-11-03/#r-orch) · 2026-11-03
    - [GUI 智能体的高效自适应训练：学习位置与 rollout 范围联合优化](../../updates/2026-10-30/#gui-rollout) · 2026-10-30
    - [EnvSched：面向高效 Rollout 的环境感知智能体强化学习调度](../../updates/2026-10-29/#envsched-rollout) · 2026-10-29
-4. **采样复用与版本隔离**：采样加速可复用检查点、共享续程与KV状态，或让弱模型提议而由目标策略采纳。跨历史复用须验证状态等价；回放随阶段切换，异步单轨迹策略一致。
+4. **采样复用与版本隔离**：采样加速可复用检查点、共享续程与KV状态，或让弱模型提议、目标策略采纳。跨历史须验状态等价，跨引擎以局部数值契约固定语义；回放随阶段切换，异步单轨迹保持策略一致。
+   - [IsoExec：契约式确定性执行](../../updates/2026-12-19/#isoexec) · 2026-12-19
    - [SAKI-RL：提议验证解耦采样](../../updates/2026-12-18/#saki-rl) · 2026-12-18
    - [QwenKeep：两阶段工作集调度](../../updates/2026-12-16/#qwenkeep) · 2026-12-16
    - [ST-DAG：验证状态转移缓存](../../updates/2026-12-15/#st-dag) · 2026-12-15
@@ -144,6 +146,10 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
    - [GUI 智能体的高效自适应训练：学习位置与 rollout 范围联合优化](../../updates/2026-10-30/#gui-rollout) · 2026-10-30
    - [ConCal：通过续程共享校准长程智能体动作价值](../../updates/2026-10-29/#concal) · 2026-10-29
 5. **长程信用细化**：先用奖励跃迁阶刻画依赖拓扑；信用粒度须匹配估值保真度。步骤奖励应看完整后续因果，再借里程碑、动作后验或同状态比较下沉；局部惩罚由失败门控，并保留无偏终局反馈。
+   - [ReelBranch：缓存续轨局部信用分配](../../updates/2026-12-19/#reelbranch) · 2026-12-19
+   - [Lyncia-o1：交互强化学习咨询](../../updates/2026-12-19/#lyncia-o1) · 2026-12-19
+   - [GSVPO：跨轨迹自验证定位](../../updates/2026-12-19/#gsvpo) · 2026-12-19
+   - [FOLIA：免额外展开的信用重归因](../../updates/2026-12-19/#folia) · 2026-12-19
    - [Matched-Outcome Paradox：奖励跃迁刻画信用分配](../../updates/2026-12-18/#matched-outcome-paradox) · 2026-12-18
    - [HPRM：全轨迹后见过程奖励](../../updates/2026-12-17/#hprm) · 2026-12-17
    - [Hinge：压缩边界信用分配](../../updates/2026-12-17/#hinge) · 2026-12-17
@@ -200,7 +206,8 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
    - [CivHarness：以回放反馈训练长程 Freeciv 智能体](../../updates/2026-11-02/#civharness-freeciv) · 2026-11-02
    - [WorkRover：递归环境演化扩展长程协同智能体训练](../../updates/2026-10-30/#workrover) · 2026-10-30
    - [ConCal：通过续程共享校准长程智能体动作价值](../../updates/2026-10-29/#concal) · 2026-10-29
-6. **训练要素共演**：开放式训练中，任务、观测、奖励、脚手架与状态管理应随策略能力共演；探索时由模型构造语义信念，将随机采样与优化交给可验证算法，并用线上成败筛改动。
+6. **训练要素共演**：开放式训练中，任务、观测、奖励、脚手架与状态管理应随策略能力共演；探索由模型构造语义信念、可验证算法执行优化，并用线上成败筛改动。辅助预测须与动作目标因果对齐并分开归一化。
+   - [动作观测解耦与目标对齐](../../updates/2026-12-19/#item-65) · 2026-12-19
    - [MORL：多编排联合强化学习](../../updates/2026-12-17/#morl) · 2026-12-17
    - [RACER：角色对齐式探索规则构造](../../updates/2026-12-16/#racer) · 2026-12-16
    - [CAMEL：可演化多智能体框架](../../updates/2026-12-16/#camel) · 2026-12-16
@@ -304,6 +311,7 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
     - [稳定智能体强化学习中的在策略定向引导](../../updates/2026-11-06/#item-53) · 2026-11-06
     - [ActionOPD：面向智能体决策的动作级在策略蒸馏](../../updates/2026-11-01/#actionopd) · 2026-11-01
 11. **轨迹预热强化**：先用能力卡驱动的持续预训练补齐领域语义、知识与工具交互，再以可执行、覆盖部署接口的轨迹SFT塑形；保留调用前推理，筛除坏习惯后再做执行奖励RL。
+    - [daVinci-Searcher：循环感知轨迹筛选](../../updates/2026-12-19/#davinci-searcher) · 2026-12-19
     - [MolmoWeb2：实时网站强化训练](../../updates/2026-12-17/#molmoweb2) · 2026-12-17
     - [Agentic CPT：能力卡驱动持续预训练](../../updates/2026-12-16/#agentic-cpt) · 2026-12-16
     - [Harness Adapters：轻量权重适配Agent工具](../../updates/2026-12-09/#harness-adapters-agent) · 2026-12-09
@@ -388,7 +396,7 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
     - [NorthCUA：以规模化经验加速计算机操作智能体](../../updates/2026-11-04/#northcua) · 2026-11-04
     - [CUA-Master：开放世界双循环递归改进计算机使用智能体](../../updates/2026-11-04/#cua-master) · 2026-11-04
     - [百度搜索通过在线反馈闭环实现递归自我进化](../../updates/2026-11-01/#item-1) · 2026-11-01
-<!-- experience-seen: 2026-12-11/c-vis 2026-12-11/evohint 2026-12-11/openfrognano 2026-12-11/pesto 2026-12-11/phycoder 2026-12-11/rci 2026-12-11/sg-grpo 2026-12-11/trace 2026-12-12/adabfm 2026-12-12/cf-moe 2026-12-12/crestal 2026-12-12/emelia 2026-12-12/rubric-reward 2026-12-12/tree-msa 2026-12-13/coroll 2026-12-13/rsigames-playbench 2026-12-15/artrl 2026-12-15/astraforge 2026-12-15/autorl 2026-12-15/bubbletune 2026-12-15/cogrow 2026-12-15/colorgui 2026-12-15/cowise 2026-12-15/dualcontract-bench 2026-12-15/harvest 2026-12-15/hinttrees 2026-12-15/nanbeige4-3-3b 2026-12-15/opal 2026-12-15/rescue 2026-12-15/st-dag 2026-12-15/vel 2026-12-16/agentic-cpt 2026-12-16/camel 2026-12-16/compass 2026-12-16/qwenkeep 2026-12-16/racer 2026-12-16/who-selects 2026-12-17/coco-alpha 2026-12-17/fidelity-resolution-principle 2026-12-17/gemta 2026-12-17/hinge 2026-12-17/hprm 2026-12-17/memforage 2026-12-17/molmoweb2 2026-12-17/morl 2026-12-17/physagentgym 2026-12-17/sage-evolve 2026-12-17/stir 2026-12-17/tracegym 2026-12-17/tutorforge 2026-12-18/apriel-agent 2026-12-18/cirrus-search 2026-12-18/matched-outcome-paradox 2026-12-18/saki-rl -->
+<!-- experience-seen: 2026-12-12/adabfm 2026-12-12/cf-moe 2026-12-12/crestal 2026-12-12/emelia 2026-12-12/rubric-reward 2026-12-12/tree-msa 2026-12-13/coroll 2026-12-13/rsigames-playbench 2026-12-15/artrl 2026-12-15/astraforge 2026-12-15/autorl 2026-12-15/bubbletune 2026-12-15/cogrow 2026-12-15/colorgui 2026-12-15/cowise 2026-12-15/dualcontract-bench 2026-12-15/harvest 2026-12-15/hinttrees 2026-12-15/nanbeige4-3-3b 2026-12-15/opal 2026-12-15/rescue 2026-12-15/st-dag 2026-12-15/vel 2026-12-16/agentic-cpt 2026-12-16/camel 2026-12-16/compass 2026-12-16/qwenkeep 2026-12-16/racer 2026-12-16/who-selects 2026-12-17/coco-alpha 2026-12-17/fidelity-resolution-principle 2026-12-17/gemta 2026-12-17/hinge 2026-12-17/hprm 2026-12-17/memforage 2026-12-17/molmoweb2 2026-12-17/morl 2026-12-17/physagentgym 2026-12-17/sage-evolve 2026-12-17/stir 2026-12-17/tracegym 2026-12-17/tutorforge 2026-12-18/apriel-agent 2026-12-18/cirrus-search 2026-12-18/matched-outcome-paradox 2026-12-18/saki-rl 2026-12-19/davinci-searcher 2026-12-19/folia 2026-12-19/gsvpo 2026-12-19/isoexec 2026-12-19/item-65 2026-12-19/lyncia-o1 2026-12-19/reelbranch 2026-12-19/rlvr -->
 <!-- research-experience:end -->
 
 ## 相关工作

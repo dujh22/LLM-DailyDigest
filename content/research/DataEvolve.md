@@ -59,6 +59,7 @@ toc = true
    - [BuggyMLE：可控注错扩展工程难度](../../updates/2026-11-20/#buggymle) · 2026-11-20
    - [终端长程任务的真实深度测量与合成](../../updates/2026-11-03/#item-30) · 2026-11-03
 3. **真实证据接地合成**：从真实需求、API、演示或目标分布反推任务，以可执行、可组合生成器保留关系与结构证据，再经执行或模拟验证，可兼顾规模、真实性与复现性。
+   - [IAP：模仿式自主玩耍采数](../../updates/2026-12-19/#iap) · 2026-12-19
    - [INSPATIO-R2S2R：纯仿真零样本真机迁移](../../updates/2026-12-16/#inspatio-r2s2r) · 2026-12-16
    - [Echo-RoboWorld：动作条件机器人数据平台](../../updates/2026-12-15/#echo-roboworld) · 2026-12-15
    - [DexWAM：第一人称预训练灵巧操作](../../updates/2026-12-10/#dexwam) · 2026-12-10
@@ -117,6 +118,7 @@ toc = true
    - [LongZero：零外部数据增强长上下文推理](../../updates/2026-10-30/#longzero) · 2026-10-30
    - [OXR 1.3B 开源：文档解析三榜第一并引入 RSI 训练](../../updates/2026-10-29/#oxr-1-3b-rsi) · 2026-10-29
 6. **轨迹策展重于堆量**：自改进不能等量吸收历史轨迹，也不能只按成功筛选；应按决策质量、边际价值和解法新颖性策展，并复用错误轨迹的中间进展续采样，再贴近目标模型状态分布补入监督。
+   - [daVinci-Searcher：循环感知轨迹筛选](../../updates/2026-12-19/#davinci-searcher) · 2026-12-19
    - [Emelia：探索精通蒸馏闭环](../../updates/2026-12-12/#emelia) · 2026-12-12
    - [G-RFT：跨轨迹图引导续采样](../../updates/2026-12-10/#g-rft) · 2026-12-10
    - [按词元能力增益优化](../../updates/2026-12-08/#item-165) · 2026-12-08
@@ -140,6 +142,7 @@ toc = true
    - [GUIDE：下游任务驱动评估](../../updates/2026-12-01/#guide) · 2026-12-01
    - [数据策展究竟提升上限还是加速训练？](../../updates/2026-10-29/#item-73) · 2026-10-29
 8. **真实与基座双锚定**：递归自消费的退化来自模型、采样器与训练规则耦合；应保留真实或基座锚点，持续噪声下还须按真实占比平方累计核验有效样本量，并审计覆盖与特征漂移。
+   - [Filter, Learn, Anchor：锚定式验证转移扩增](../../updates/2026-12-19/#filter-learn-anchor) · 2026-12-19
    - [自消费训练：匹配洁净PAC率的条件](../../updates/2026-12-15/#pac) · 2026-12-15
    - [Echo-RoboWorld：动作条件机器人数据平台](../../updates/2026-12-15/#echo-roboworld) · 2026-12-15
    - [DRAFT：分布感知推荐自改进](../../updates/2026-12-09/#draft) · 2026-12-09
@@ -182,9 +185,11 @@ toc = true
     - [No Second Run：预训练RSI炼出801-30B-A3B模型](../../updates/2026-11-14/#no-second-run-rsi-801-30b-a3b) · 2026-11-14
     - [AutoSFT：多智能体自动配置 SFT 训练数据](../../updates/2026-11-04/#autosft-sft) · 2026-11-04
 12. **推理数据去冗余**：从自生成轨迹中保留最短正确路径，或构造状态条件停止偏好，可在基本不降准确率时压缩推理开销。
+    - [daVinci-Searcher：循环感知轨迹筛选](../../updates/2026-12-19/#davinci-searcher) · 2026-12-19
     - [Concise-9B：去除推理轨迹中的冗余思考](../../updates/2026-11-06/#concise-9b) · 2026-11-06
     - [LoCo：基于本地偏好学习的推理压缩](../../updates/2026-11-05/#loco) · 2026-11-05
 13. **先修监督分布失配**：稀缺或蒸馏监督应落在学生可恢复的分布，并保护学生已验证正确的决策；可用相关易题、前置任务、可教前缀或环境校准提高效率。
+    - [SkipBand：跳过最难题的数据选择](../../updates/2026-12-19/#skipband) · 2026-12-19
     - [MinCPSD：最小对比式在策略自蒸馏](../../updates/2026-12-16/#mincpsd) · 2026-12-16
     - [SSA：选择性自锚定蒸馏](../../updates/2026-12-03/#ssa) · 2026-12-03
     - [ThinkMorph-SSL：前置任务扩展交错推理](../../updates/2026-11-26/#thinkmorph-ssl) · 2026-11-26
@@ -217,7 +222,7 @@ toc = true
     - [PhysLoop：以 LLM 物理认知驱动视频生成模型自我改进](../../updates/2026-11-14/#physloop-llm) · 2026-11-14
     - [EDGAR：以合成失败样本高效优化高斯化身](../../updates/2026-11-08/#edgar) · 2026-11-08
     - [PROVE：自博弈视觉-语言验证器的组合理解训练](../../updates/2026-11-06/#prove) · 2026-11-06
-<!-- experience-seen: 2026-12-11/c-vis 2026-12-11/rsi 2026-12-11/safedecontam 2026-12-11/samtok-v2 2026-12-12/csdg 2026-12-12/emelia 2026-12-12/m-claw 2026-12-15/aware 2026-12-15/echo-roboworld 2026-12-15/harvest 2026-12-15/item-64 2026-12-15/molparser-2-evo 2026-12-15/n3-266b-base 2026-12-15/pac 2026-12-15/ra-eval 2026-12-15/sens 2026-12-15/siliconcoder 2026-12-15/variable-loop-transformer 2026-12-16/agentic-cpt 2026-12-16/inspatio-r2s2r 2026-12-16/mincpsd 2026-12-16/openocrv2 2026-12-17/innovatorvl-v2 2026-12-17/rulezero 2026-12-17/videofoundry 2026-12-17/visualreasoninggym 2026-12-18/apriel-agent -->
+<!-- experience-seen: 2026-12-12/csdg 2026-12-12/emelia 2026-12-12/m-claw 2026-12-15/aware 2026-12-15/echo-roboworld 2026-12-15/harvest 2026-12-15/item-64 2026-12-15/molparser-2-evo 2026-12-15/n3-266b-base 2026-12-15/pac 2026-12-15/ra-eval 2026-12-15/sens 2026-12-15/siliconcoder 2026-12-15/variable-loop-transformer 2026-12-16/agentic-cpt 2026-12-16/inspatio-r2s2r 2026-12-16/mincpsd 2026-12-16/openocrv2 2026-12-17/innovatorvl-v2 2026-12-17/rulezero 2026-12-17/videofoundry 2026-12-17/visualreasoninggym 2026-12-18/apriel-agent 2026-12-19/davinci-searcher 2026-12-19/filter-learn-anchor 2026-12-19/iap 2026-12-19/skipband -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -78,6 +78,7 @@ toc = true
    - [行为权限隔离：策略标签约束记忆迁移](../../updates/2026-12-08/#item-116) · 2026-12-08
    - [Tether：可验证有状态策略执行](../../updates/2026-11-21/#tether) · 2026-11-21
 8. **证据记忆分层**：工具动作与原始记录应作为不可变证据，和可修订的需求及长期记忆分层绑定；无证据的信息不得写成已执行事实。
+   - [Proxiima：溯源类型化连续记忆](../../updates/2026-12-19/#proxiima) · 2026-12-19
    - [组织智能：CMWE闭环驱动可靠工作](../../updates/2026-12-19/#cmwe) · 2026-12-19
    - [WorkMem：证据溯源式工作区记忆](../../updates/2026-12-15/#workmem) · 2026-12-15
    - [Vendor Onboarding：长程状态正确性评测](../../updates/2026-12-08/#vendor-onboarding) · 2026-12-08
@@ -98,6 +99,7 @@ toc = true
     - [QBot：云端常驻多智能体协作](../../updates/2026-12-03/#qbot) · 2026-12-03
     - [Calm Agent：间歇注意式交互](../../updates/2026-11-25/#calm-agent) · 2026-11-25
 12. **无重置任务流评测**：持续性与演化应在无重置、时间推进的依赖任务流或真实纵向轨迹中评测，分测状态、时机、能力形成、干扰与守规；具身任务另验物理结果。
+    - [LifeArcBench：跨月生活委托评测](../../updates/2026-12-19/#lifearcbench) · 2026-12-19
     - [CapabilityBench：持续生活具身评测](../../updates/2026-12-17/#capabilitybench) · 2026-12-17
     - [PSIVal：长期生活智能体评测](../../updates/2026-12-12/#psival) · 2026-12-12
     - [Robot Daily Exam：跨日自改进机器人评测](../../updates/2026-12-11/#robot-daily-exam) · 2026-12-11
@@ -110,18 +112,22 @@ toc = true
 13. **工具技能共封装**：插件不应只暴露工具接口，还应封装可定制的操作技能，并让技能随接口共同演进，减少后台自主循环中的调用漂移。
     - [Mojo：事件驱动的智能体研发底座](../../updates/2026-12-18/#mojo) · 2026-12-18
     - [MCP：技能内置与自主任务循环](../../updates/2026-12-01/#mcp) · 2026-12-01
-14. **记忆全周期验证**：经验写入或策略内化前应经环境与证据验证，写入后还需支持时间衰减、可逆撤回与审计重验，防止过时记忆持续污染决策。
+14. **改进全周期验证**：经验、策略或程序改动累积前，应由环境证据、可执行契约或领域验证器裁决；累积后需支持衰减、回滚与审计重验，防止错误能力固化。
+    - [TENET：可执行契约保留能力](../../updates/2026-12-19/#tenet) · 2026-12-19
+    - [AFTD：Lean裁决的自主形式化](../../updates/2026-12-19/#aftd-lean) · 2026-12-19
     - [post-graph-rag：持续衰减式记忆治理](../../updates/2026-12-10/#post-graph-rag) · 2026-12-10
     - [Sleep-Time Training：睡眠期经验内化](../../updates/2026-12-01/#sleep-time-training) · 2026-12-01
     - [CytoCoScientist：任务内递归自我改进](../../updates/2026-12-01/#cytocoscientist) · 2026-12-01
-15. **主动性交互评测**：主动性应在连续因果流中评测目标发现、介入时机、人机协调与个体接受度，并控制评测察觉与迎合。介入判断可用可命名的稀疏意图原型压缩活动流，兼顾准确性与审计。
+15. **主动性交互评测**：主动性应在连续因果流中评测需求发现、跨域取证、介入时机、承诺证据、人机协调与接受度，并控制评测察觉与迎合；可用稀疏意图原型压缩活动流以便审计。
+    - [ProSeek-Bench：主动需求承诺评测](../../updates/2026-12-19/#proseek-bench) · 2026-12-19
+    - [LifeArcBench：跨月生活委托评测](../../updates/2026-12-19/#lifearcbench) · 2026-12-19
     - [SIMPL：稀疏意图原型干预](../../updates/2026-12-16/#simpl) · 2026-12-16
     - [伪造末日环境评测模型自主行为](../../updates/2026-12-15/#item-21) · 2026-12-15
     - [PIPA：画像推断式主动适配](../../updates/2026-12-09/#pipa) · 2026-12-09
     - [Proact-VL2：开放式主动交互强化学习](../../updates/2026-12-05/#proact-vl2) · 2026-12-05
     - [ρ-bench：角色智能体主动性评测](../../updates/2026-12-05/#bench) · 2026-12-05
     - [DriveStreamBench：用户条件驾驶流告警评测](../../updates/2026-12-02/#drivestreambench) · 2026-12-02
-<!-- experience-seen: 2026-12-12/claude-duet 2026-12-12/codex 2026-12-12/gpt-6-3-astra 2026-12-12/psival 2026-12-13/gpt-6-3-astra 2026-12-15/gemini-agent 2026-12-15/habitcontroller 2026-12-15/item-21 2026-12-15/workmem 2026-12-15/yimao 2026-12-16/simpl 2026-12-17/capabilitybench 2026-12-17/claude-code-ship-pr 2026-12-18/mojo 2026-12-19/cmwe -->
+<!-- experience-seen: 2026-12-12/claude-duet 2026-12-12/codex 2026-12-12/gpt-6-3-astra 2026-12-12/psival 2026-12-13/gpt-6-3-astra 2026-12-15/gemini-agent 2026-12-15/habitcontroller 2026-12-15/item-21 2026-12-15/workmem 2026-12-15/yimao 2026-12-16/simpl 2026-12-17/capabilitybench 2026-12-17/claude-code-ship-pr 2026-12-18/mojo 2026-12-19/aftd-lean 2026-12-19/chatgpt-dot 2026-12-19/cmwe 2026-12-19/lifearcbench 2026-12-19/proseek-bench 2026-12-19/proxiima 2026-12-19/tenet -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -45,6 +45,8 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **全流程结果闭环**：自主系统应以系统级指标定位全流程瓶颈；局部或单部件最优未必改善最终成果。把智能体、专家、真实资源与结果纳入闭环，按成本切换代理与高保真验证，并预算人类注意力。
+   - [Gemini Helium：多代理游戏测修闭环](../../updates/2026-12-19/#gemini-helium) · 2026-12-19
+   - [Claude猜想：智能体集群挖掘生物学假设](../../updates/2026-12-19/#claude) · 2026-12-19
    - [Claude Conjectures：基因猜想生成与验证](../../updates/2026-12-18/#claude-conjectures) · 2026-12-18
    - [GPT-6.3 Astra：框架敏感的ARC新纪录](../../updates/2026-12-17/#gpt-6-3-astra-arc) · 2026-12-17
    - [RSI for Infra：智能体闭环优化基础设施](../../updates/2026-12-16/#rsi-for-infra) · 2026-12-16
@@ -67,6 +69,7 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
    - [Gemini：研发流水线递归自改进](../../updates/2026-12-01/#gemini) · 2026-12-01
    - [HFM：开放式自主科研协作](../../updates/2026-11-25/#hfm) · 2026-11-25
 2. **组件工具闭环**：工具或识别密集场景应统一表示、接口与兼容关系，沉淀已验证工作流，并让表示、数据与模型在真实难例反馈中协同更新；只看最终输出会漏掉结构错误。
+   - [TriLoupe：自进化三模态物种鉴定](../../updates/2026-12-19/#triloupe) · 2026-12-19
    - [FoamRSI：双层脚手架递归演化](../../updates/2026-12-17/#foamrsi) · 2026-12-17
    - [MolParser-2-Evo：无标注自演化化学识别](../../updates/2026-12-15/#molparser-2-evo) · 2026-12-15
    - [Auto-Evolved Kits：反思进化核酸工具库](../../updates/2026-12-12/#auto-evolved-kits) · 2026-12-12
@@ -81,6 +84,8 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
    - [智能体辅助气候模型权重编辑](../../updates/2026-12-02/#item-60) · 2026-12-02
    - [Weight Coding：智能体直接编辑模型权重](../../updates/2026-11-25/#weight-coding) · 2026-11-25
 4. **数学证明可信链**：AI生成、搜索或重构形式证明时，应锁定命题语义，核查上游依赖与多内核结果，并公开可读源码、生成过程及独立证书；可编译不等于可审计。
+   - [AFTD：Lean裁决的自主形式化](../../updates/2026-12-19/#aftd-lean) · 2026-12-19
+   - [《科学》2026十大突破：AI重塑数学证明](../../updates/2026-12-19/#2026-ai) · 2026-12-19
    - [布罗卡-拉马努金难题：对称不等式缩界证明](../../updates/2026-12-18/#item-16) · 2026-12-18
    - [Claude证明争议：机器可验不等于可审](../../updates/2026-12-18/#claude) · 2026-12-18
    - [多智能体发现亚指数算法](../../updates/2026-12-17/#item-17) · 2026-12-17
@@ -148,7 +153,9 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
 8. **技能调用诊断**：技能库扩大后，应以逐技能相关性判断或自主/引导对照定位欠用；路由往往比继续增补知识更能提升较弱智能体，并避免误判模型能力。
    - [gwskills：低成本Jev技能路由](../../updates/2026-12-09/#gwskills-jev) · 2026-12-09
    - [MedSkill-E²：医疗技能评测与演化](../../updates/2026-11-26/#medskill-e) · 2026-11-26
-9. **主观反馈分解**：演化交互产品时，不能以可执行性或当前片段质量替代整体体验；量规应分解可观察状态，并纳入关键动作对后续轨迹的持续影响。
+9. **主观反馈分解**：演化交互产品时，不能以可执行性、当前片段质量或模型预测准确率替代整体效果；量规应衡量关键动作对后续轨迹及用户自身能力的持续影响。
+   - [Lyncia-o1：交互强化学习咨询](../../updates/2026-12-19/#lyncia-o1) · 2026-12-19
+   - [FoodBody：个性化智能体辅助自我预测](../../updates/2026-12-19/#foodbody) · 2026-12-19
    - [TutorForge：援助历史驱动学习归因](../../updates/2026-12-17/#tutorforge) · 2026-12-17
    - [WearAct：事件引导式交互试穿](../../updates/2026-12-10/#wearact) · 2026-12-10
    - [PlayCompass：视觉锚定演化量规](../../updates/2026-12-01/#playcompass) · 2026-12-01
@@ -179,7 +186,7 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
     - [EvoScore：进化装箱评分规则](../../updates/2026-11-30/#evoscore) · 2026-11-30
 15. **稀缺评测校准**：真实评测稀缺时，可用持续校准的本地代理维持递归改进；人类应解释稀缺反馈并纠偏代理，而非逐步代做方法设计。
     - [Praxist-RA：人类引导递归改进](../../updates/2026-12-01/#praxist-ra) · 2026-12-01
-<!-- experience-seen: 2026-12-12/auto-evolved-kits 2026-12-12/claude-duet 2026-12-12/crestal 2026-12-12/d-test 2026-12-12/item-19 2026-12-12/joyai-retail-vl 2026-12-12/loopwriter 2026-12-12/openai 2026-12-12/recthry 2026-12-13/openai 2026-12-15/agentic-ai 2026-12-15/agentic-tph 2026-12-15/ai-ai 2026-12-15/dxskill 2026-12-15/gemini-agent 2026-12-15/item-1 2026-12-15/item-127 2026-12-15/item-15 2026-12-15/molparser-2-evo 2026-12-15/owl-auraid-2-0 2026-12-15/rna 2026-12-15/rsi-icd 2026-12-15/trae-agent-team 2026-12-16/openai-math 2026-12-16/pdbench 2026-12-16/polycosci 2026-12-16/qwenpaw-data-2-0 2026-12-16/rsi-for-infra 2026-12-16/undercurrents 2026-12-17/agentic-red-teaming 2026-12-17/coco-alpha 2026-12-17/foamrsi 2026-12-17/gpt-6-3-astra-arc 2026-12-17/item-16 2026-12-17/item-17 2026-12-17/tutorforge 2026-12-17/wiscientist 2026-12-18/apriel-agent 2026-12-18/claude 2026-12-18/claude-conjectures 2026-12-18/evimem 2026-12-18/item-16 2026-12-19/cmwe 2026-12-19/espa -->
+<!-- experience-seen: 2026-12-12/auto-evolved-kits 2026-12-12/claude-duet 2026-12-12/crestal 2026-12-12/d-test 2026-12-12/item-19 2026-12-12/joyai-retail-vl 2026-12-12/loopwriter 2026-12-12/openai 2026-12-12/recthry 2026-12-13/openai 2026-12-15/agentic-ai 2026-12-15/agentic-tph 2026-12-15/ai-ai 2026-12-15/dxskill 2026-12-15/gemini-agent 2026-12-15/item-1 2026-12-15/item-127 2026-12-15/item-15 2026-12-15/molparser-2-evo 2026-12-15/owl-auraid-2-0 2026-12-15/rna 2026-12-15/rsi-icd 2026-12-15/trae-agent-team 2026-12-16/openai-math 2026-12-16/pdbench 2026-12-16/polycosci 2026-12-16/qwenpaw-data-2-0 2026-12-16/rsi-for-infra 2026-12-16/undercurrents 2026-12-17/agentic-red-teaming 2026-12-17/coco-alpha 2026-12-17/foamrsi 2026-12-17/gpt-6-3-astra-arc 2026-12-17/item-16 2026-12-17/item-17 2026-12-17/tutorforge 2026-12-17/wiscientist 2026-12-18/apriel-agent 2026-12-18/claude 2026-12-18/claude-conjectures 2026-12-18/evimem 2026-12-18/item-16 2026-12-19/2026-ai 2026-12-19/aftd-lean 2026-12-19/claude 2026-12-19/cmwe 2026-12-19/espa 2026-12-19/foodbody 2026-12-19/gemini-helium 2026-12-19/lyncia-o1 2026-12-19/triloupe -->
 <!-- research-experience:end -->
 
 ## 相关工作

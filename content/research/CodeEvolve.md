@@ -70,7 +70,9 @@ toc = true
    - [EvoTrias：智能体程序进化的权力分立架构](../../updates/2026-11-13/#evotrias) · 2026-11-13
    - [AI 智能体自主优化原子模拟数值算法](../../updates/2026-11-12/#item-94) · 2026-11-12
    - [ServerBench：编码智能体设计专用 LLM 服务系统的评测基准](../../updates/2026-11-06/#serverbench-llm) · 2026-11-06
-2. **证据边界校准**：代码评判不能只看单一参考、模型分、可执行性或测试；测试须与实现独立生成，并联合规格、中间状态、产品质量和跨窗口复验。行为不可见或恢复失败，不等于底层信息已清除。
+2. **证据边界校准**：代码评判不能只看单一参考、模型分、可执行性或测试数量；测试须独立于实现，并联合规格、独立行为约束、中间状态、产品质量和跨窗口复验。行为不可见不等于信息已清除。
+   - [约束计数：多样验证器提升RLVR](../../updates/2026-12-19/#rlvr) · 2026-12-19
+   - [3DSceneBench：功能型三维世界评测](../../updates/2026-12-19/#3dscenebench) · 2026-12-19
    - [Rubric Reward：超越正确性的奖励设计](../../updates/2026-12-12/#rubric-reward) · 2026-12-12
    - [Spec2Repo：行为规范驱动仓库评测](../../updates/2026-12-11/#spec2repo) · 2026-12-11
    - [编码智能体的权重事实隐藏与恢复](../../updates/2026-12-11/#item-32) · 2026-12-11
@@ -138,7 +140,8 @@ toc = true
    - [腾讯混元发布终端智能体递归自我改进框架 Terminal-RSI](../../updates/2026-11-12/#terminal-rsi) · 2026-11-12
    - [VISTA：机器人通过自编程实现不动权重的具身自进化](../../updates/2026-11-08/#vista) · 2026-11-08
    - [HEMO：面向多目标组合优化的脚手架自演化](../../updates/2026-10-30/#hemo) · 2026-10-30
-5. **持久记忆复用**：开放式演化只保存带来源、采纳状态和实测结果的结构化经验、轨迹与工具；按作用域与共享算法信息检索，并在留出任务证伪、回滚无效规则。
+5. **持久记忆复用**：开放式演化只保存带来源、版本谱系、采纳状态和实测结果的结构化经验、轨迹与工具；按仓库作用域检索，并在留出任务证伪、回滚无效规则。
+   - [EvoGraph：历史感知的作用域技能演化](../../updates/2026-12-19/#evograph) · 2026-12-19
    - [VeriMA：分层记忆与波形修复](../../updates/2026-12-17/#verima) · 2026-12-17
    - [AutoKT：组合优化知识迁移](../../updates/2026-12-16/#autokt) · 2026-12-16
    - [Graph-grounded LLM Agent：图谱锚定测试台自进化](../../updates/2026-12-10/#graph-grounded-llm-agent) · 2026-12-10
@@ -165,6 +168,7 @@ toc = true
    - [HEMO：面向多目标组合优化的脚手架自演化](../../updates/2026-10-30/#hemo) · 2026-10-30
    - [Evolving Agent Teams：可演化智能体团队突破优化局部最优](../../updates/2026-10-29/#evolving-agent-teams) · 2026-10-29
 6. **群体保多样性**：固定单智能体或只按平均分筛选易陷入局部最优；收益饱和后应把预算转向创意多样性。并行群体主要缩短墙钟时间，须另报算力效率。
+   - [Gemini Helium：多代理游戏测修闭环](../../updates/2026-12-19/#gemini-helium) · 2026-12-19
    - [MARS：三维量化自主研究性能](../../updates/2026-12-11/#mars) · 2026-12-11
    - [BayesianAgent：贝叶斯优化引导演化](../../updates/2026-12-09/#bayesianagent) · 2026-12-09
    - [PopEvo：群体反馈式评估](../../updates/2026-12-08/#popevo) · 2026-12-08
@@ -252,6 +256,7 @@ toc = true
     - [Harness-of-Harness：证据驱动持续开发](../../updates/2026-11-17/#harness-of-harness) · 2026-11-17
     - [Soei：面向多智能体软件工程的证据与意图结构化可观测性](../../updates/2026-10-30/#soei) · 2026-10-30
 12. **机制引导搜索**：先把机制假设和设计意图编码为可编辑中间表示；高度耦合参数问题优先搜索求解算法，并用低层数值反馈或结构化反例约束，比直接改代码或猜参数更稳。
+    - [Refit：进化式路径算法适配](../../updates/2026-12-19/#refit) · 2026-12-19
     - [SEED：执行证据引导的预取器进化](../../updates/2026-12-17/#seed) · 2026-12-17
     - [SARA：反事实假设修复](../../updates/2026-12-16/#sara) · 2026-12-16
     - [QiMeng-KernelAgent：反馈动作闭环优化](../../updates/2026-12-15/#qimeng-kernelagent) · 2026-12-15
@@ -276,7 +281,8 @@ toc = true
     - [EngineAgent：感知推理栈层级与硬件能力的端侧推理引擎智能体](../../updates/2026-11-12/#engineagent) · 2026-11-12
     - [RecRSI：机制引导的推荐算法自动发现框架](../../updates/2026-11-06/#recrsi) · 2026-11-06
     - [KernelSeek：问题驱动的 GPU 内核优化智能体](../../updates/2026-11-06/#kernelseek-gpu) · 2026-11-06
-13. **端到端收益核算**：比较模型、搜索策略或技能自改写时，应固定其余脚手架，纳入强基线、无技能基线并消除参数偏差；统一有效计算口径，报告逐题重合、方差与边际收益。
+13. **端到端收益核算**：比较模型、搜索策略或技能自改写时，应固定脚手架与反馈数量，纳入强基线、无技能基线并消除参数偏差；统一计算口径，报告覆盖率、单位有效缺陷成本与边际收益。
+    - [AI代码审查：限评语成本效益评测](../../updates/2026-12-19/#item-84) · 2026-12-19
     - [PreMortem：代码变更收益预判](../../updates/2026-12-15/#premortem) · 2026-12-15
     - [OISA：动态核集参数优化](../../updates/2026-12-08/#oisa) · 2026-12-08
     - [程序搜索：强模型胜过复杂搜索](../../updates/2026-12-08/#item-24) · 2026-12-08
@@ -292,7 +298,9 @@ toc = true
     - [Context Has a Price：缓存感知上下文成本评测](../../updates/2026-11-18/#context-has-a-price) · 2026-11-18
     - [Thomson问题：智能体搜索与精确认证](../../updates/2026-11-16/#thomson) · 2026-11-16
     - [Pdb 还是 Bash：用 Pass_X@k 比较智能体调试接口](../../updates/2026-11-12/#pdb-bash-pass-x-k) · 2026-11-12
-14. **证明携带代码**：机器证书只保证相对公理与形式语法正确，不能替代预期数学语义；开放生成可限制在已证变换通道的组合内，大型重构仍须锁定语义契约、标明覆盖并分块审计。
+14. **证明携带代码**：机器证书只保证相对不可篡改规格与受信假设的正确性；生成代码还须审计编译后执行语义。大型重构须锁定语义契约并分块审计。
+    - [VeriTile：LLM代理形式化验证](../../updates/2026-12-19/#veritile-llm) · 2026-12-19
+    - [CuVerFlo：形式验证内核生成框架](../../updates/2026-12-19/#cuverflo) · 2026-12-19
     - [KCert：验证式GPU内核优化](../../updates/2026-12-15/#kcert-gpu) · 2026-12-15
     - [Riemann Proof Atlas：分布式形式证明审计](../../updates/2026-12-08/#riemann-proof-atlas) · 2026-12-08
     - [OPAL：指标驱动的库级证明优化](../../updates/2026-12-02/#opal) · 2026-12-02
@@ -313,7 +321,7 @@ toc = true
     - [Short Branching：短分支诊断早期可解性](../../updates/2026-12-08/#short-branching) · 2026-12-08
     - [Evidence Interpretation：检查证据边界判定](../../updates/2026-11-19/#evidence-interpretation) · 2026-11-19
     - [终止滞后：编程智能体早已解题却迟迟不停](../../updates/2026-11-13/#item-32) · 2026-11-13
-<!-- experience-seen: 2026-12-11/acemd-engine 2026-12-11/auto-kforge 2026-12-11/coding2anything 2026-12-11/item-32 2026-12-11/mars 2026-12-11/openfrognano 2026-12-11/spec2repo 2026-12-12/auto-evolved-kits 2026-12-12/bcos 2026-12-12/errorbook-rsi 2026-12-12/flip-graphs 2026-12-12/item-19 2026-12-12/labevolve 2026-12-12/physcoder 2026-12-12/rubric-reward 2026-12-12/stackevolve 2026-12-15/agentic-ai 2026-12-15/claude-code-eval-builder-bug 2026-12-15/deepseek-v4-1-flash-1214 2026-12-15/dragstrip-gpu 2026-12-15/kcert-gpu 2026-12-15/marlin 2026-12-15/premortem 2026-12-15/qimeng-kernelagent 2026-12-15/rescue 2026-12-15/sakana-code-fugu-max-v2 2026-12-16/agencode 2026-12-16/autokt 2026-12-16/item-30 2026-12-16/sara 2026-12-17/hinge 2026-12-17/meako 2026-12-17/physagentgym 2026-12-17/seed 2026-12-17/stir 2026-12-17/verima 2026-12-18/acumen 2026-12-18/boxbox 2026-12-18/gameevobench 2026-12-18/rtlstrategist -->
+<!-- experience-seen: 2026-12-12/auto-evolved-kits 2026-12-12/bcos 2026-12-12/errorbook-rsi 2026-12-12/flip-graphs 2026-12-12/item-19 2026-12-12/labevolve 2026-12-12/physcoder 2026-12-12/rubric-reward 2026-12-12/stackevolve 2026-12-15/agentic-ai 2026-12-15/claude-code-eval-builder-bug 2026-12-15/deepseek-v4-1-flash-1214 2026-12-15/dragstrip-gpu 2026-12-15/kcert-gpu 2026-12-15/marlin 2026-12-15/premortem 2026-12-15/qimeng-kernelagent 2026-12-15/rescue 2026-12-15/sakana-code-fugu-max-v2 2026-12-16/agencode 2026-12-16/autokt 2026-12-16/item-30 2026-12-16/sara 2026-12-17/hinge 2026-12-17/meako 2026-12-17/physagentgym 2026-12-17/seed 2026-12-17/stir 2026-12-17/verima 2026-12-18/acumen 2026-12-18/boxbox 2026-12-18/gameevobench 2026-12-18/rtlstrategist 2026-12-19/3dscenebench 2026-12-19/cuverflo 2026-12-19/evograph 2026-12-19/gemini-helium 2026-12-19/item-84 2026-12-19/refit 2026-12-19/rlvr 2026-12-19/veritile-llm -->
 <!-- research-experience:end -->
 
 ## 相关工作

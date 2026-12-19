@@ -81,6 +81,8 @@ toc = true
    - [RLVR 无免费午餐：pass@1 提升必付出 pass@k 代价](../../updates/2026-10-30/#rlvr-pass-1-pass-k) · 2026-10-30
    - [PSN-RLVR：参数空间噪声恢复强化学习模型探索能力](../../updates/2026-10-30/#psn-rlvr) · 2026-10-30
 3. **能力难度分离调度**：混合训练应按目标任务联合调度领域、轨迹长度、原子技能、协调质量与成功率，把预算投向可学边界；小模型配比规律可先做规模外推。
+   - [SkipBand：跳过最难题的数据选择](../../updates/2026-12-19/#skipband) · 2026-12-19
+   - [SAFER：饱和感知监督分配](../../updates/2026-12-19/#safer) · 2026-12-19
    - [Matched-Outcome Paradox：奖励跃迁刻画信用分配](../../updates/2026-12-18/#matched-outcome-paradox) · 2026-12-18
    - [EvoReasoner：隐状态几何专家级联](../../updates/2026-12-17/#evoreasoner) · 2026-12-17
    - [Sumeru-4B：熵保留式多教师蒸馏](../../updates/2026-12-16/#sumeru-4b) · 2026-12-16
@@ -107,7 +109,8 @@ toc = true
    - [POLPO：多验证器帕累托策略优化](../../updates/2026-11-17/#polpo) · 2026-11-17
    - [TACE：多模态 RLVR 的分布式奖励校准与预算中性信用分配](../../updates/2026-10-30/#tace-rlvr) · 2026-10-30
    - [跨任务耦合驱动无监督 RLVR 策略坍缩](../../updates/2026-10-29/#rlvr) · 2026-10-29
-5. **验证奖励防投机**：验证器缺口的方向、暴露度及模型对错误奖励的更新易感性比均值误差更关键；须交叉评分，并用训练早期更新和独立执行检查校准增益。
+5. **验证奖励防投机**：验证器质量取决于缺口方向、暴露度与独立行为约束，而非用例数或均值误差；须交叉评分，并用训练早期更新和独立执行检查校准增益。
+   - [约束计数：多样验证器提升RLVR](../../updates/2026-12-19/#rlvr) · 2026-12-19
    - [梯度几何预测RLVR奖励作弊](../../updates/2026-12-17/#rlvr) · 2026-12-17
    - [GRPO：高效奖励操纵攻击](../../updates/2026-12-15/#grpo) · 2026-12-15
    - [AWE：验证器真值差距预警](../../updates/2026-12-15/#awe) · 2026-12-15
@@ -138,7 +141,8 @@ toc = true
    - [后训练如何影响语言模型的显式算法推理](../../updates/2026-11-12/#item-80) · 2026-11-12
    - [Chain of Faith：策略内部奖励增强推理依赖](../../updates/2026-11-06/#chain-of-faith) · 2026-11-06
    - [视频 RLVR 中的捷径放大与感知不确定性坍缩](../../updates/2026-10-29/#rlvr-2) · 2026-10-29
-7. **泛化须测策略与溯源**：后训练改进须先确认基线确有目标失效模式；再跨提示、新题、结构与采样预算评测，并用盲猜基线、中间检查点、配对显著性和多评判器区分搜索收益、忠实度与能力扩展。
+7. **泛化须测策略与溯源**：后训练改进须先确认基线确有目标失效模式；再跨提示、新题、结构与预算评测，并对语料、错误位置和长度等干扰条件匹配，用盲猜基线、配对检验和多评判器区分搜索收益、忠实度与能力扩展。
+   - [Curse of Corpus：条件匹配首错评测](../../updates/2026-12-19/#curse-of-corpus) · 2026-12-19
    - [VideoGym：七级视频推理泛化评测](../../updates/2026-12-16/#videogym) · 2026-12-16
    - [PROF-GRPO：过程一致性过滤诊断](../../updates/2026-12-16/#prof-grpo) · 2026-12-16
    - [精确运气基线判别能力扩展](../../updates/2026-12-15/#item-128) · 2026-12-15
@@ -192,6 +196,7 @@ toc = true
    - [A-RSI：零数据多模态递归自我改进的自适应任务刷新](../../updates/2026-10-31/#a-rsi) · 2026-10-31
    - [LongZero：零外部数据增强长上下文推理](../../updates/2026-10-30/#longzero) · 2026-10-30
 10. **测试时扩展保多样**：训练采样预算分布会塑造单次准确率与多次覆盖率的权衡；目标变化须联合保留概率与条件梯度判断。搜索按反事实答案影响分配算力，并保留探索分工与回溯候选。
+    - [Inference Scaling：多样本反馈式推理搜索](../../updates/2026-12-19/#inference-scaling) · 2026-12-19
     - [Circuit：反事实影响路由推理](../../updates/2026-12-16/#circuit) · 2026-12-16
     - [BDRL：按采样预算分布优化](../../updates/2026-12-16/#bdrl) · 2026-12-16
     - [FLEx：失败差分式对比解码](../../updates/2026-12-15/#flex) · 2026-12-15
@@ -293,7 +298,7 @@ toc = true
     - [AGN：自适应组数抑制遗忘](../../updates/2026-12-08/#agn) · 2026-12-08
     - [U-Statistics-Powered LLM Reasoning：悲观估计自适应组规模](../../updates/2026-11-26/#u-statistics-powered-llm-reasoning) · 2026-11-26
     - [群体依赖奖励下，GRPO会演变为零和锦标赛](../../updates/2026-11-06/#grpo) · 2026-11-06
-<!-- experience-seen: 2026-12-11/trace 2026-12-12/explain-first-abstain-less 2026-12-12/fm-pochi-32b 2026-12-12/loopbit 2026-12-12/opsd 2026-12-12/processlid 2026-12-12/rti 2026-12-13/coroll 2026-12-13/wise-grpo 2026-12-15/apex 2026-12-15/awe 2026-12-15/beyond-loop-escape 2026-12-15/entropy-ledger 2026-12-15/fantasticml 2026-12-15/flex 2026-12-15/grpo 2026-12-15/item-128 2026-12-15/item-81 2026-12-15/mo3 2026-12-15/prm 2026-12-15/tasr 2026-12-16/bdrl 2026-12-16/circuit 2026-12-16/mad 2026-12-16/mincpsd 2026-12-16/post-training-arithmetic 2026-12-16/prof-grpo 2026-12-16/sumeru-4b 2026-12-16/videogym 2026-12-17/ca-val 2026-12-17/evoreasoner 2026-12-17/fidelity-resolution-principle 2026-12-17/item-95 2026-12-17/physagentgym 2026-12-17/rlvr 2026-12-17/rulezero 2026-12-17/skipstop 2026-12-17/visualreasoninggym 2026-12-18/forge 2026-12-18/matched-outcome-paradox 2026-12-18/saki-rl 2026-12-18/vdra -->
+<!-- experience-seen: 2026-12-12/explain-first-abstain-less 2026-12-12/fm-pochi-32b 2026-12-12/loopbit 2026-12-12/opsd 2026-12-12/processlid 2026-12-12/rti 2026-12-13/coroll 2026-12-13/wise-grpo 2026-12-15/apex 2026-12-15/awe 2026-12-15/beyond-loop-escape 2026-12-15/entropy-ledger 2026-12-15/fantasticml 2026-12-15/flex 2026-12-15/grpo 2026-12-15/item-128 2026-12-15/item-81 2026-12-15/mo3 2026-12-15/prm 2026-12-15/tasr 2026-12-16/bdrl 2026-12-16/circuit 2026-12-16/mad 2026-12-16/mincpsd 2026-12-16/post-training-arithmetic 2026-12-16/prof-grpo 2026-12-16/sumeru-4b 2026-12-16/videogym 2026-12-17/ca-val 2026-12-17/evoreasoner 2026-12-17/fidelity-resolution-principle 2026-12-17/item-95 2026-12-17/physagentgym 2026-12-17/rlvr 2026-12-17/rulezero 2026-12-17/skipstop 2026-12-17/visualreasoninggym 2026-12-18/forge 2026-12-18/matched-outcome-paradox 2026-12-18/saki-rl 2026-12-18/vdra 2026-12-19/curse-of-corpus 2026-12-19/inference-scaling 2026-12-19/isoexec 2026-12-19/rlvr 2026-12-19/safer 2026-12-19/skipband -->
 <!-- research-experience:end -->
 
 ## 相关工作

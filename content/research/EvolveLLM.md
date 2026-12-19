@@ -118,7 +118,8 @@ EvolveLLM 是关于**大语言模型自我进化 / 自我改进**的通用研究
    - [Recursa：递归自我改进的基础模型系统](../../updates/2026-11-06/#recursa) · 2026-11-06
    - [跨任务耦合驱动无监督 RLVR 策略坍缩](../../updates/2026-10-29/#rlvr) · 2026-10-29
    - [CaLLM：基于非参数适配器路由的持续适应](../../updates/2026-10-29/#callm) · 2026-10-29
-5. **巩固与能力回放**：持续更新要先区分表征平移、读出错配、塑性丧失与真实遗忘；回放应覆盖旧任务完整输出分布。无回放时可用梯度技能分解保护旧能力，并审计坐标级冲突，避免全局抵消掩盖偏好漂移。
+5. **巩固与能力回放**：持续更新要先区分表征平移、读出错配、塑性丧失与真实遗忘，并可用跨任务切线几何预判短期脆弱能力；再以完整输出回放或梯度技能分解保护旧能力。
+   - [Tangent Geometry：切线几何预判微调遗忘](../../updates/2026-12-19/#tangent-geometry) · 2026-12-19
    - [GSD：梯度技能方向防遗忘](../../updates/2026-12-17/#gsd) · 2026-12-17
    - [Coordinate Mortality：坐标级偏好漂移控制](../../updates/2026-12-17/#coordinate-mortality) · 2026-12-17
    - [TASR：任务感知自回放](../../updates/2026-12-15/#tasr) · 2026-12-15
@@ -150,7 +151,8 @@ EvolveLLM 是关于**大语言模型自我进化 / 自我改进**的通用研究
    - [在策略蒸馏用于强化学习后能力巩固的泛化局限](../../updates/2026-11-06/#item-14) · 2026-11-06
    - [Google「睡眠框架」缓解大模型灾难性遗忘](../../updates/2026-10-31/#google) · 2026-10-31
    - [Google 为大模型引入「睡眠」机制，缓解灾难性遗忘](../../updates/2026-10-30/#google) · 2026-10-30
-6. **合成数据边界**：合成数据短期增益可来自训练路径误差重组，不等于新增信息；递归回用仍会因采样漂移或学习误差侵蚀稀有知识。应审计联合动力学，并以单代响应预警坍缩。
+6. **合成数据边界**：合成数据短期增益不等于新增信息；递归回用会因采样漂移或学习误差侵蚀稀有知识。局部合法不足以保持覆盖，应以真实分布锚定扩增，并用单代响应预警坍缩。
+   - [Filter, Learn, Anchor：锚定式验证转移扩增](../../updates/2026-12-19/#filter-learn-anchor) · 2026-12-19
    - [AWARE：递归学习隐式检查点集成](../../updates/2026-12-15/#aware) · 2026-12-15
    - [Sampler Drift：解耦采样漂移与学习误差](../../updates/2026-12-02/#sampler-drift) · 2026-12-02
    - [反向自训练：熵几何判定采样补偿](../../updates/2026-12-02/#item-49) · 2026-12-02
@@ -160,6 +162,7 @@ EvolveLLM 是关于**大语言模型自我进化 / 自我改进**的通用研究
    - [谁为模型复制的知识买单？Rogers 悖论下的模型坍缩](../../updates/2026-11-05/#rogers) · 2026-11-05
    - [重新审视合成数据预预训练](../../updates/2026-10-30/#item-52) · 2026-10-30
 7. **可审计选择性蒸馏**：蒸馏应按学生收益选择轨迹与词元，并保留教师策略多样性；后续强化须锚定更新。奖励作弊时先外显可审计语言洞见，表征不兼容时在共享输出空间验收。
+   - [SAFER：饱和感知监督分配](../../updates/2026-12-19/#safer) · 2026-12-19
    - [EvoDRL：稀疏反馈三阶段压缩](../../updates/2026-12-17/#evodrl) · 2026-12-17
    - [CORE Alignment：语言洞见可控蒸馏](../../updates/2026-12-16/#core-alignment) · 2026-12-16
    - [WaveRL：波形桥接式语音蒸馏](../../updates/2026-12-15/#waverl) · 2026-12-15
@@ -258,7 +261,7 @@ EvolveLLM 是关于**大语言模型自我进化 / 自我改进**的通用研究
     - [CoEvoBench：模型与脚手架协同演化](../../updates/2026-11-23/#coevobench) · 2026-11-23
     - [Piccolo：模型数据协同自进化](../../updates/2026-11-20/#piccolo) · 2026-11-20
     - [Evo²：权重与Harness协同进化](../../updates/2026-11-20/#evo-harness) · 2026-11-20
-<!-- experience-seen: 2026-12-10/double-take-grpo 2026-12-10/knack 2026-12-10/rgsp 2026-12-11/c-vis 2026-12-11/cored 2026-12-11/erasure-index 2026-12-11/rsi 2026-12-12/opsd 2026-12-12/r-lora-lora 2026-12-12/topolearner 2026-12-15/astraforge 2026-12-15/aware 2026-12-15/deepseek-v4-1-flash-1214 2026-12-15/delay-aware-opd 2026-12-15/item-129 2026-12-15/m-rsi 2026-12-15/ra-eval 2026-12-15/rubric-as-a-variable 2026-12-15/sens 2026-12-15/tasr 2026-12-15/variable-loop-transformer 2026-12-15/waverl 2026-12-16/core-alignment 2026-12-16/zevo 2026-12-17/coordinate-mortality 2026-12-17/evodrl 2026-12-17/gsd 2026-12-17/hebbian-update 2026-12-17/mbcc 2026-12-17/rulezero 2026-12-17/sage-evolve 2026-12-17/when-does-continual-learning-require-lea 2026-12-17/wsp -->
+<!-- experience-seen: 2026-12-12/opsd 2026-12-12/r-lora-lora 2026-12-12/topolearner 2026-12-15/astraforge 2026-12-15/aware 2026-12-15/deepseek-v4-1-flash-1214 2026-12-15/delay-aware-opd 2026-12-15/item-129 2026-12-15/m-rsi 2026-12-15/ra-eval 2026-12-15/rubric-as-a-variable 2026-12-15/sens 2026-12-15/tasr 2026-12-15/variable-loop-transformer 2026-12-15/waverl 2026-12-16/core-alignment 2026-12-16/zevo 2026-12-17/coordinate-mortality 2026-12-17/evodrl 2026-12-17/gsd 2026-12-17/hebbian-update 2026-12-17/mbcc 2026-12-17/rulezero 2026-12-17/sage-evolve 2026-12-17/when-does-continual-learning-require-lea 2026-12-17/wsp 2026-12-19/filter-learn-anchor 2026-12-19/kwen 2026-12-19/safer 2026-12-19/tangent-geometry -->
 <!-- research-experience:end -->
 
 ## 相关工作
