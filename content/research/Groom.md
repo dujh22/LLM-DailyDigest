@@ -189,6 +189,7 @@ toc = true
     - [CAREFUL-Bench：面向调用效果的多轮函数调用无评判器评测](../../updates/2026-11-06/#careful-bench) · 2026-11-06
     - [TauIndianBankBench：银行工具智能体的流程感知评测](../../updates/2026-10-30/#tauindianbankbench) · 2026-10-30
 13. **质量成本联合优化**：脚手架优化应以完整执行图为单元，联合考虑提示、上下文、工具控制流与运行资源；仅保留能改变可解边界的功能，并比较质量—成本帕累托面。
+    - [AutoCV-Bench：自主视觉工程评测](../../updates/2026-12-19/#autocv-bench) · 2026-12-19
     - [TraceCoach：轨迹指导式资源优化](../../updates/2026-12-17/#tracecoach) · 2026-12-17
     - [Scaling Agents：团队扩展因子量化协作](../../updates/2026-12-16/#scaling-agents) · 2026-12-16
     - [RSI评测：全任务词元效率优化](../../updates/2026-12-15/#rsi) · 2026-12-15
@@ -222,7 +223,7 @@ toc = true
     - [Transport-Safe Evaluation：轨迹感知的随时有效审计](../../updates/2026-11-25/#transport-safe-evaluation) · 2026-11-25
     - [Verification Transport：抽象边界验证迁移](../../updates/2026-11-16/#verification-transport) · 2026-11-16
     - [EnvOS：动态环境下计算机使用智能体的审计与证据评估](../../updates/2026-10-30/#envos) · 2026-10-30
-<!-- experience-seen: 2026-12-11/item-18 2026-12-12/item-78 2026-12-15/item-105 2026-12-15/item-48 2026-12-15/rsi 2026-12-15/swarms-as-hot-molecules 2026-12-16/kerf 2026-12-16/scaling-agents 2026-12-17/docsqa 2026-12-17/roller-harness 2026-12-17/tracecoach 2026-12-18/item-46 -->
+<!-- experience-seen: 2026-12-12/item-78 2026-12-15/item-105 2026-12-15/item-48 2026-12-15/rsi 2026-12-15/swarms-as-hot-molecules 2026-12-16/kerf 2026-12-16/scaling-agents 2026-12-17/docsqa 2026-12-17/roller-harness 2026-12-17/tracecoach 2026-12-18/item-46 2026-12-19/autocv-bench -->
 <!-- research-experience:end -->
 
 ## 相关工作

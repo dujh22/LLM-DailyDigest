@@ -58,6 +58,7 @@ AI 辅助的人类进化（AI-augmented human evolution）关注"人这一侧"�
    - [Knowing What You Know：结果门控的审查者校准](../../updates/2026-11-20/#knowing-what-you-know) · 2026-11-20
    - [CVD：面向 LLM 智能体的人类咨询价值学习](../../updates/2026-11-06/#cvd-llm) · 2026-11-06
 4. **协作多维评估**：评估人机协作不能只看准确率或完成率；应以相对人类的净增益为基线，区分个体能力、实际增益与结构性互补，并测信任校准、安全边界和体验。
+   - [COOK-E：长程厨房人机协作评测](../../updates/2026-12-19/#cook-e) · 2026-12-19
    - [Additional Intelligence：人机增益可测标准](../../updates/2026-12-17/#additional-intelligence) · 2026-12-17
    - [Quantifying Human-AI Synergy：协作能力潜变量建模](../../updates/2026-12-01/#quantifying-human-ai-synergy) · 2026-12-01
    - [Beyond Automation：人机协同渗透测试](../../updates/2026-12-01/#beyond-automation) · 2026-12-01
@@ -114,7 +115,7 @@ AI 辅助的人类进化（AI-augmented human evolution）关注"人这一侧"�
 15. **双目标任务分配**：人机分工要同时优化绩效与体验；声明的任务偏好须相对强默认用行为校验，言行冲突时先澄清，再按风险与决策主体调权。
     - [偏好询问：声明偏好难预测实际评分](../../updates/2026-12-05/#item-100) · 2026-12-05
     - [人机任务分配：绩效与体验协同权衡](../../updates/2026-11-25/#item-83) · 2026-11-25
-<!-- experience-seen: 2026-12-12/item-88 2026-12-12/resistancefeedback 2026-12-12/seek-math 2026-12-15/agreement-trap 2026-12-15/ai-ai 2026-12-15/item-113 2026-12-16/undercurrents 2026-12-17/additional-intelligence 2026-12-17/tutorforge 2026-12-18/item-3 -->
+<!-- experience-seen: 2026-12-12/item-88 2026-12-12/resistancefeedback 2026-12-12/seek-math 2026-12-15/agreement-trap 2026-12-15/ai-ai 2026-12-15/item-113 2026-12-16/undercurrents 2026-12-17/additional-intelligence 2026-12-17/tutorforge 2026-12-18/item-3 2026-12-19/cook-e -->
 <!-- research-experience:end -->
 
 ## 相关工作

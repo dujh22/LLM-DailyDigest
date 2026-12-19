@@ -161,6 +161,7 @@ toc = true
    - [Open-HumanWAM：扩展人类与机器人经验的开放具身基础模型方案](../../updates/2026-11-08/#open-humanwam) · 2026-11-08
    - [HuGe：基于自我中心经验的类人通用视觉-语言-动作模型](../../updates/2026-10-30/#huge) · 2026-10-30
 8. **跨本体接口解耦**：跨本体迁移先核查源覆盖与接口兼容，优先用最小完备、可标定的标准接口或平台无关显式技能解耦环境与本体；重生成行为须保留接触时序与控制频率差异。
+   - [RoboForcing：跨具身流式动作世界模型](../../updates/2026-12-19/#roboforcing) · 2026-12-19
    - [Lento 1.0：最小完备接口驱动迁移](../../updates/2026-12-16/#lento-1-0) · 2026-12-16
    - [OpenSauce：显式技能跨机器人迁移](../../updates/2026-12-15/#opensauce) · 2026-12-15
    - [RoMA：标定推理式零样本迁移](../../updates/2026-12-11/#roma) · 2026-12-11
@@ -220,7 +221,8 @@ toc = true
     - [Auto-Robotist：用可复用经验驱动机器人协同设计](../../updates/2026-11-08/#auto-robotist) · 2026-11-08
     - [HTCE：受同胚启发的跨场景导航经验规范化与复用](../../updates/2026-11-06/#htce) · 2026-11-06
     - [CausGround：基于因果交互定位的自适应具身规划](../../updates/2026-10-30/#causground) · 2026-10-30
-11. **多维真实评测**：评测应覆盖真机OOD、跨本体、接口故障、反事实、跨日运行与危害红队；安全按动作—目标—环境的现实后果而非物理合规判定。自改进须冻结经验后在相关新任务隔离考试。
+11. **多维真实评测**：评测应覆盖真机OOD、跨本体、接口故障、反事实、跨日运行、危害红队与真人协作；协作须联合衡量操作、规划、延迟及人类恢复成本。安全按现实后果判定，自改进须隔离考试。
+    - [COOK-E：长程厨房人机协作评测](../../updates/2026-12-19/#cook-e) · 2026-12-19
     - [Embodied-SafeWorld：危害世界生成与自演化红队](../../updates/2026-12-18/#embodied-safeworld) · 2026-12-18
     - [RoboRSIBench：具身自改进迁移评测](../../updates/2026-12-17/#roborsibench) · 2026-12-17
     - [CapabilityBench：持续生活具身评测](../../updates/2026-12-17/#capabilitybench) · 2026-12-17
@@ -257,6 +259,7 @@ toc = true
     - [VLA 有多少能力来自 kNN 检索？](../../updates/2026-11-12/#vla-knn) · 2026-11-12
     - [感觉运动对齐：具身策略成功的低成本代理指标](../../updates/2026-10-30/#item-18) · 2026-10-30
 14. **异步按需路由**：高层决策、运动生成与接触执行应分层异步解耦，接触层单独训练评测；按能力边界路由。完成与故障监控须轻量常驻，高不确定步骤再调用慢速复核。
+    - [PEAR-Go：原子任务式高效机器人学习](../../updates/2026-12-19/#pear-go) · 2026-12-19
     - [ATHENA：任务无关具身导航脚手架](../../updates/2026-12-18/#athena) · 2026-12-18
     - [灵巧操作：分层策略与接触执行](../../updates/2026-12-17/#item-13) · 2026-12-17
     - [Glancer：完成与故障在线判定](../../updates/2026-12-17/#glancer) · 2026-12-17
@@ -293,7 +296,7 @@ toc = true
     - [OVOGO：离线价值引导生成优化](../../updates/2026-11-25/#ovogo) · 2026-11-25
     - [JKO-GRPO：Wasserstein近端更新](../../updates/2026-11-25/#jko-grpo-wasserstein) · 2026-11-25
     - [强化学习扩展通用机器人策略的多任务改进能力](../../updates/2026-11-06/#item-25) · 2026-11-06
-<!-- experience-seen: 2026-12-11/kairos-3-2 2026-12-11/phycoder 2026-12-11/robot-daily-exam 2026-12-11/roma 2026-12-12/aha-3d 2026-12-12/ec-scac 2026-12-12/emelia 2026-12-12/graphgit 2026-12-12/midivla 2026-12-12/pyrua-coder-1-0 2026-12-12/real2worlds2real 2026-12-12/the-vase-test 2026-12-13/driveverse 2026-12-15/echo-roboworld 2026-12-15/item-113 2026-12-15/opal 2026-12-15/opensauce 2026-12-15/repract 2026-12-15/reshaping-action-flow 2026-12-15/robotic-reward-r1 2026-12-15/superart 2026-12-15/thinker-rsi 2026-12-15/worldedit 2026-12-16/agencode 2026-12-16/atomharness 2026-12-16/auxgeowam 2026-12-16/gist 2026-12-16/inspatio-r2s2r 2026-12-16/lento-1-0 2026-12-16/mras-wm 2026-12-16/self-shot 2026-12-16/tam 2026-12-16/wb-rsi 2026-12-17/act2see 2026-12-17/arise 2026-12-17/capabilitybench 2026-12-17/glancer 2026-12-17/item-13 2026-12-17/item-19 2026-12-17/roborsibench 2026-12-17/touchcompass 2026-12-18/aoe 2026-12-18/athena 2026-12-18/cosmos-latent-policy 2026-12-18/embodied-safeworld 2026-12-18/item-13 2026-12-18/srs 2026-12-18/ttt-e2e -->
+<!-- experience-seen: 2026-12-12/aha-3d 2026-12-12/ec-scac 2026-12-12/emelia 2026-12-12/graphgit 2026-12-12/midivla 2026-12-12/pyrua-coder-1-0 2026-12-12/real2worlds2real 2026-12-12/the-vase-test 2026-12-13/driveverse 2026-12-15/echo-roboworld 2026-12-15/item-113 2026-12-15/opal 2026-12-15/opensauce 2026-12-15/repract 2026-12-15/reshaping-action-flow 2026-12-15/robotic-reward-r1 2026-12-15/superart 2026-12-15/thinker-rsi 2026-12-15/worldedit 2026-12-16/agencode 2026-12-16/atomharness 2026-12-16/auxgeowam 2026-12-16/gist 2026-12-16/inspatio-r2s2r 2026-12-16/lento-1-0 2026-12-16/mras-wm 2026-12-16/self-shot 2026-12-16/tam 2026-12-16/wb-rsi 2026-12-17/act2see 2026-12-17/arise 2026-12-17/capabilitybench 2026-12-17/glancer 2026-12-17/item-13 2026-12-17/item-19 2026-12-17/roborsibench 2026-12-17/touchcompass 2026-12-18/aoe 2026-12-18/athena 2026-12-18/cosmos-latent-policy 2026-12-18/embodied-safeworld 2026-12-18/item-13 2026-12-18/srs 2026-12-18/ttt-e2e 2026-12-19/cook-e 2026-12-19/pear-go 2026-12-19/roboforcing -->
 <!-- research-experience:end -->
 
 ## 相关工作

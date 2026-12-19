@@ -170,6 +170,7 @@ toc = true
    - [RISE：交错 RLVR 与在策略蒸馏实现递归自我改进](../../updates/2026-10-31/#rise-rlvr) · 2026-10-31
    - [跨任务耦合驱动无监督 RLVR 策略坍缩](../../updates/2026-10-29/#rlvr) · 2026-10-29
 8. **多维轨迹评估**：应同预算分解任务能力、脚手架收益与改进器能力；冻结经验后用隔离的新任务检验迁移，并报告逐轮边际增益、退化、安全、成本与可验证性。
+   - [Recurva：嵌套循环显式递归改进](../../updates/2026-12-19/#recurva) · 2026-12-19
    - [RSI-Index：递归自改进统一评测](../../updates/2026-12-17/#rsi-index) · 2026-12-17
    - [RoboRSIBench：具身自改进迁移评测](../../updates/2026-12-17/#roborsibench) · 2026-12-17
    - [KernelRank：跨硬件内核优化评测](../../updates/2026-12-17/#kernelrank) · 2026-12-17
@@ -363,7 +364,7 @@ toc = true
     - [Sage-Evolve-Preview：自适应观测驱动持续改进](../../updates/2026-11-20/#sage-evolve-preview) · 2026-11-20
     - [Resolution Hypothesis：评测分辨率瓶颈](../../updates/2026-11-19/#resolution-hypothesis) · 2026-11-19
     - [EVA-RSI：代理考试驱动视频评估自改进](../../updates/2026-11-19/#eva-rsi) · 2026-11-19
-<!-- experience-seen: 2026-12-11/claude-ai-26 2026-12-11/harnessworld 2026-12-11/item-32 2026-12-11/rci 2026-12-11/rsi 2026-12-11/searchevo 2026-12-12/errorbook-rsi 2026-12-12/item-19 2026-12-12/mini-frontier-lab 2026-12-12/rsi-exam 2026-12-13/agentopt 2026-12-13/rsigames-playbench 2026-12-13/weight-space-misfolding 2026-12-15/artrl 2026-12-15/aware 2026-12-15/clover 2026-12-15/deepseek-v4-1-flash-1214 2026-12-15/m-rsi 2026-12-15/onus 2026-12-15/redrsi-rl 2026-12-15/redrsi-serve 2026-12-15/rsi 2026-12-15/rsi-audit 2026-12-15/rsi-drift 2026-12-15/rsi-icd 2026-12-15/rsi-verifier 2026-12-15/rubric-as-a-variable 2026-12-15/variable-loop-transformer 2026-12-15/vel 2026-12-16/core-alignment 2026-12-16/llm-inference 2026-12-16/zevo 2026-12-17/borsi 2026-12-17/falselead 2026-12-17/kernelrank 2026-12-17/navrsi 2026-12-17/reckless-self-improvement-ai 2026-12-17/roborsibench 2026-12-17/roversi 2026-12-17/rsi-index 2026-12-18/item-2 -->
+<!-- experience-seen: 2026-12-12/errorbook-rsi 2026-12-12/item-19 2026-12-12/mini-frontier-lab 2026-12-12/rsi-exam 2026-12-13/agentopt 2026-12-13/rsigames-playbench 2026-12-13/weight-space-misfolding 2026-12-15/artrl 2026-12-15/aware 2026-12-15/clover 2026-12-15/deepseek-v4-1-flash-1214 2026-12-15/m-rsi 2026-12-15/onus 2026-12-15/redrsi-rl 2026-12-15/redrsi-serve 2026-12-15/rsi 2026-12-15/rsi-audit 2026-12-15/rsi-drift 2026-12-15/rsi-icd 2026-12-15/rsi-verifier 2026-12-15/rubric-as-a-variable 2026-12-15/variable-loop-transformer 2026-12-15/vel 2026-12-16/core-alignment 2026-12-16/llm-inference 2026-12-16/zevo 2026-12-17/borsi 2026-12-17/falselead 2026-12-17/kernelrank 2026-12-17/navrsi 2026-12-17/reckless-self-improvement-ai 2026-12-17/roborsibench 2026-12-17/roversi 2026-12-17/rsi-index 2026-12-18/item-2 2026-12-19/recurva -->
 <!-- research-experience:end -->
 
 ## 相关工作

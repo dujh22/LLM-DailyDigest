@@ -305,7 +305,8 @@ toc = true
     - [示例解答会掩盖自生成训练数据中的规则组合能力成本](../../updates/2026-11-12/#item-106) · 2026-11-12
     - [数据策展究竟提升上限还是加速训练？](../../updates/2026-10-29/#item-73) · 2026-10-29
     - [BiPA：用二部归因重新评估智能体技能优化](../../updates/2026-10-29/#bipa) · 2026-10-29
-15. **抽象评测拆解瓶颈**：流体智能评测应按未见规则、任务模式及外推难度分级，拆分感知、创意、规划、记忆与表征瓶颈；同时披露测试框架和推理预算，单一总分不代表抽象迁移。
+15. **抽象评测拆解瓶颈**：流体智能评测应按未见规则、指令抽象度、控制粒度及外推难度分级，拆分感知、目标理解、规划、执行、记忆与表征瓶颈；披露脚手架和推理预算，单一总分不代表抽象迁移。
+    - [ARC-AGI-3D：抽象目标驱动的三维任务评测](../../updates/2026-12-19/#arc-agi-3d) · 2026-12-19
     - [GPT-6.3 Astra：框架敏感的ARC新纪录](../../updates/2026-12-17/#gpt-6-3-astra-arc) · 2026-12-17
     - [VideoGym：七级视频推理泛化评测](../../updates/2026-12-16/#videogym) · 2026-12-16
     - [Idea Gap：关键创意缺口测量](../../updates/2026-12-08/#idea-gap) · 2026-12-08
@@ -316,7 +317,7 @@ toc = true
     - [SelfImprove-Bench：自改进智能体泛化能力评测](../../updates/2026-11-06/#selfimprove-bench) · 2026-11-06
     - [SARBLOH：空间感知主导 ARC-AGI-3 交互推理](../../updates/2026-11-06/#sarbloh-arc-agi-3) · 2026-11-06
     - [规模化 ConceptARC：评估推理模型的概念理解](../../updates/2026-11-06/#conceptarc) · 2026-11-06
-<!-- experience-seen: 2026-12-11/cored 2026-12-11/erasure-index 2026-12-12/adabfm 2026-12-12/errorbook-rsi 2026-12-12/explain-first-abstain-less 2026-12-12/item-46 2026-12-12/item-62 2026-12-12/item-67 2026-12-12/opsd 2026-12-12/r-lora-lora 2026-12-12/rsi-exam 2026-12-12/topolearner 2026-12-13/isocal-tta 2026-12-13/scepa 2026-12-15/astraforge 2026-12-15/beyond-loop-escape 2026-12-15/delay-aware-opd 2026-12-15/illusion-of-progress 2026-12-15/in-place-ttt 2026-12-15/item-106 2026-12-15/item-128 2026-12-15/item-64 2026-12-15/ra-eval 2026-12-15/roar 2026-12-15/rsi-drift 2026-12-15/rsi-verifier 2026-12-15/sza 2026-12-15/tasr 2026-12-15/variable-loop-transformer 2026-12-16/compass 2026-12-16/freta 2026-12-16/manifold-recrystallization 2026-12-16/mras-wm 2026-12-16/post-training-arithmetic 2026-12-16/tam 2026-12-16/videogym 2026-12-17/arma 2026-12-17/borsi 2026-12-17/coordinate-mortality 2026-12-17/gpt-6-3-astra-arc 2026-12-17/gsd 2026-12-17/hebbian-update 2026-12-17/item-32 2026-12-17/item-69 2026-12-17/morl 2026-12-17/r2g 2026-12-17/roborsibench 2026-12-17/sage-evolve 2026-12-17/soft 2026-12-17/when-does-continual-learning-require-lea 2026-12-18/item-36 2026-12-18/ttt-e2e -->
+<!-- experience-seen: 2026-12-12/adabfm 2026-12-12/errorbook-rsi 2026-12-12/explain-first-abstain-less 2026-12-12/item-46 2026-12-12/item-62 2026-12-12/item-67 2026-12-12/opsd 2026-12-12/r-lora-lora 2026-12-12/rsi-exam 2026-12-12/topolearner 2026-12-13/isocal-tta 2026-12-13/scepa 2026-12-15/astraforge 2026-12-15/beyond-loop-escape 2026-12-15/delay-aware-opd 2026-12-15/illusion-of-progress 2026-12-15/in-place-ttt 2026-12-15/item-106 2026-12-15/item-128 2026-12-15/item-64 2026-12-15/ra-eval 2026-12-15/roar 2026-12-15/rsi-drift 2026-12-15/rsi-verifier 2026-12-15/sza 2026-12-15/tasr 2026-12-15/variable-loop-transformer 2026-12-16/compass 2026-12-16/freta 2026-12-16/manifold-recrystallization 2026-12-16/mras-wm 2026-12-16/post-training-arithmetic 2026-12-16/tam 2026-12-16/videogym 2026-12-17/arma 2026-12-17/borsi 2026-12-17/coordinate-mortality 2026-12-17/gpt-6-3-astra-arc 2026-12-17/gsd 2026-12-17/hebbian-update 2026-12-17/item-32 2026-12-17/item-69 2026-12-17/morl 2026-12-17/r2g 2026-12-17/roborsibench 2026-12-17/sage-evolve 2026-12-17/soft 2026-12-17/when-does-continual-learning-require-lea 2026-12-18/item-36 2026-12-18/ttt-e2e 2026-12-19/arc-agi-3d -->
 <!-- research-experience:end -->
 
 ## 相关工作

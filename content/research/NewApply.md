@@ -44,7 +44,9 @@ toc = true
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **生产级运行底座**：智能体落地应以可替换运行底座统一工具、沙箱、持久状态与评测；复杂约束先编译为可执行、可校验的中间表示，以隔离模型、硬件与引擎差异。
+1. **生产级运行底座**：智能体落地应由不可篡改的控制面统一沙箱、网络、状态与审计；本地推理以分层内存和上下文复用减少搬运。复杂约束编译为可校验中间表示，隔离模型与硬件差异。
+   - [ESPA：全内存层级端侧推理](../../updates/2026-12-19/#espa) · 2026-12-19
+   - [Agent 365：四层外部控制架构](../../updates/2026-12-19/#agent-365) · 2026-12-19
    - [Gemini agent for business：企业多模型通用智能体](../../updates/2026-12-10/#gemini-agent-for-business) · 2026-12-10
    - [Vidu S3：实时交互式视频生成](../../updates/2026-12-09/#vidu-s3) · 2026-12-09
    - [EwokOS/KUDA：跨GPU兼容微内核](../../updates/2026-12-08/#ewokos-kuda-gpu) · 2026-12-08
@@ -209,7 +211,7 @@ toc = true
     - [Grok Bot：约束验证驱动开发](../../updates/2026-11-23/#grok-bot) · 2026-11-23
     - [编程基准高分不等于实际产出](../../updates/2026-11-19/#item-49) · 2026-11-19
     - [GPT-6.2 Astra：基准满分却实务失灵](../../updates/2026-11-18/#gpt-6-2-astra) · 2026-11-18
-<!-- experience-seen: 2026-12-10/claude-code 2026-12-10/gemini-agent-for-business 2026-12-10/sophon-realtime-v2 2026-12-11/claude-duet 2026-12-11/clickwise-gui 2026-12-11/minis 2026-12-12/claude-duet 2026-12-12/resistancefeedback 2026-12-12/typed-decision-models 2026-12-15/airun-mcp 2026-12-15/chatgpt 2026-12-15/colorgui 2026-12-15/gemini-agent 2026-12-15/skydive 2026-12-16/gemini 2026-12-16/qwenpaw-data-2-0 2026-12-16/skydive 2026-12-16/sota 2026-12-17/claude-code-ship-pr 2026-12-17/gemini-titanium -->
+<!-- experience-seen: 2026-12-12/claude-duet 2026-12-12/resistancefeedback 2026-12-12/typed-decision-models 2026-12-15/airun-mcp 2026-12-15/chatgpt 2026-12-15/colorgui 2026-12-15/gemini-agent 2026-12-15/skydive 2026-12-16/gemini 2026-12-16/qwenpaw-data-2-0 2026-12-16/skydive 2026-12-16/sota 2026-12-17/claude-code-ship-pr 2026-12-17/gemini-titanium 2026-12-19/agent-365 2026-12-19/espa -->
 <!-- research-experience:end -->
 
 ## 相关工作

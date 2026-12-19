@@ -155,6 +155,7 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
    - [GameAnything：灵感驱动可玩世界生成](../../updates/2026-11-28/#gameanything) · 2026-11-28
    - [Play2Evolve：趣味反馈驱动游戏演化](../../updates/2026-11-27/#play2evolve) · 2026-11-27
 10. **中间状态资产化**：长程演化或生成应把设计意图与跨阶段差异编码为可验证、可复用、带版本的主动状态，由智能体协同更新；不要只改代码或无限扩充上下文。
+    - [组织智能：CMWE闭环驱动可靠工作](../../updates/2026-12-19/#cmwe) · 2026-12-19
     - [QwenPaw-Data 2.0：受审经验驱动企业分析](../../updates/2026-12-16/#qwenpaw-data-2-0) · 2026-12-16
     - [昆仑博：自组织对抗协同科研](../../updates/2026-12-15/#item-1) · 2026-12-15
     - [LoopWriter：关键点与本体闭环学习](../../updates/2026-12-12/#loopwriter) · 2026-12-12
@@ -178,7 +179,7 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
     - [EvoScore：进化装箱评分规则](../../updates/2026-11-30/#evoscore) · 2026-11-30
 15. **稀缺评测校准**：真实评测稀缺时，可用持续校准的本地代理维持递归改进；人类应解释稀缺反馈并纠偏代理，而非逐步代做方法设计。
     - [Praxist-RA：人类引导递归改进](../../updates/2026-12-01/#praxist-ra) · 2026-12-01
-<!-- experience-seen: 2026-12-11/acemd-engine 2026-12-11/claude-ai-26 2026-12-11/coding2anything 2026-12-12/auto-evolved-kits 2026-12-12/claude-duet 2026-12-12/crestal 2026-12-12/d-test 2026-12-12/item-19 2026-12-12/joyai-retail-vl 2026-12-12/loopwriter 2026-12-12/openai 2026-12-12/recthry 2026-12-13/openai 2026-12-15/agentic-ai 2026-12-15/agentic-tph 2026-12-15/ai-ai 2026-12-15/dxskill 2026-12-15/gemini-agent 2026-12-15/item-1 2026-12-15/item-127 2026-12-15/item-15 2026-12-15/molparser-2-evo 2026-12-15/owl-auraid-2-0 2026-12-15/rna 2026-12-15/rsi-icd 2026-12-15/trae-agent-team 2026-12-16/openai-math 2026-12-16/pdbench 2026-12-16/polycosci 2026-12-16/qwenpaw-data-2-0 2026-12-16/rsi-for-infra 2026-12-16/undercurrents 2026-12-17/agentic-red-teaming 2026-12-17/coco-alpha 2026-12-17/foamrsi 2026-12-17/gpt-6-3-astra-arc 2026-12-17/item-16 2026-12-17/item-17 2026-12-17/tutorforge 2026-12-17/wiscientist 2026-12-18/apriel-agent 2026-12-18/claude 2026-12-18/claude-conjectures 2026-12-18/evimem 2026-12-18/item-16 -->
+<!-- experience-seen: 2026-12-12/auto-evolved-kits 2026-12-12/claude-duet 2026-12-12/crestal 2026-12-12/d-test 2026-12-12/item-19 2026-12-12/joyai-retail-vl 2026-12-12/loopwriter 2026-12-12/openai 2026-12-12/recthry 2026-12-13/openai 2026-12-15/agentic-ai 2026-12-15/agentic-tph 2026-12-15/ai-ai 2026-12-15/dxskill 2026-12-15/gemini-agent 2026-12-15/item-1 2026-12-15/item-127 2026-12-15/item-15 2026-12-15/molparser-2-evo 2026-12-15/owl-auraid-2-0 2026-12-15/rna 2026-12-15/rsi-icd 2026-12-15/trae-agent-team 2026-12-16/openai-math 2026-12-16/pdbench 2026-12-16/polycosci 2026-12-16/qwenpaw-data-2-0 2026-12-16/rsi-for-infra 2026-12-16/undercurrents 2026-12-17/agentic-red-teaming 2026-12-17/coco-alpha 2026-12-17/foamrsi 2026-12-17/gpt-6-3-astra-arc 2026-12-17/item-16 2026-12-17/item-17 2026-12-17/tutorforge 2026-12-17/wiscientist 2026-12-18/apriel-agent 2026-12-18/claude 2026-12-18/claude-conjectures 2026-12-18/evimem 2026-12-18/item-16 2026-12-19/cmwe 2026-12-19/espa -->
 <!-- research-experience:end -->
 
 ## 相关工作

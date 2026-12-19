@@ -78,10 +78,12 @@ toc = true
    - [行为权限隔离：策略标签约束记忆迁移](../../updates/2026-12-08/#item-116) · 2026-12-08
    - [Tether：可验证有状态策略执行](../../updates/2026-11-21/#tether) · 2026-11-21
 8. **证据记忆分层**：工具动作与原始记录应作为不可变证据，和可修订的需求及长期记忆分层绑定；无证据的信息不得写成已执行事实。
+   - [组织智能：CMWE闭环驱动可靠工作](../../updates/2026-12-19/#cmwe) · 2026-12-19
    - [WorkMem：证据溯源式工作区记忆](../../updates/2026-12-15/#workmem) · 2026-12-15
    - [Vendor Onboarding：长程状态正确性评测](../../updates/2026-12-08/#vendor-onboarding) · 2026-12-08
    - [Epistemic Guard：收据绑定运行时验证](../../updates/2026-11-23/#epistemic-guard) · 2026-11-23
 9. **目标状态持久化**：长程运行应将持久目标与局部执行解耦，保存结构化任务状态和环境事实，并以环境证据判定完成；会话快照仅在工具结果完整外化时可无损续跑。
+   - [组织智能：CMWE闭环驱动可靠工作](../../updates/2026-12-19/#cmwe) · 2026-12-19
    - [Yimao：目标中心式长程执行](../../updates/2026-12-15/#yimao) · 2026-12-15
    - [GPT-6.3 Astra：持久自主执行](../../updates/2026-12-13/#gpt-6-3-astra) · 2026-12-13
    - [Codex 持久模式：无间断长程执行](../../updates/2026-12-12/#codex) · 2026-12-12
@@ -119,7 +121,7 @@ toc = true
     - [Proact-VL2：开放式主动交互强化学习](../../updates/2026-12-05/#proact-vl2) · 2026-12-05
     - [ρ-bench：角色智能体主动性评测](../../updates/2026-12-05/#bench) · 2026-12-05
     - [DriveStreamBench：用户条件驾驶流告警评测](../../updates/2026-12-02/#drivestreambench) · 2026-12-02
-<!-- experience-seen: 2026-12-11/claude-duet 2026-12-11/minis 2026-12-11/robot-daily-exam 2026-12-12/claude-duet 2026-12-12/codex 2026-12-12/gpt-6-3-astra 2026-12-12/psival 2026-12-13/gpt-6-3-astra 2026-12-15/gemini-agent 2026-12-15/habitcontroller 2026-12-15/item-21 2026-12-15/workmem 2026-12-15/yimao 2026-12-16/simpl 2026-12-17/capabilitybench 2026-12-17/claude-code-ship-pr 2026-12-18/mojo -->
+<!-- experience-seen: 2026-12-12/claude-duet 2026-12-12/codex 2026-12-12/gpt-6-3-astra 2026-12-12/psival 2026-12-13/gpt-6-3-astra 2026-12-15/gemini-agent 2026-12-15/habitcontroller 2026-12-15/item-21 2026-12-15/workmem 2026-12-15/yimao 2026-12-16/simpl 2026-12-17/capabilitybench 2026-12-17/claude-code-ship-pr 2026-12-18/mojo 2026-12-19/cmwe -->
 <!-- research-experience:end -->
 
 ## 相关工作

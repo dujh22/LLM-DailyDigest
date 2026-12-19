@@ -86,7 +86,7 @@ NewAgent（new agent product watch）是本站的横向跟踪方向，与 [NewMo
    - [ChatGPT：统一对话自适应推理](../../updates/2026-12-15/#chatgpt) · 2026-12-15
 10. **可审计意图原型**：主动 Agent 判断何时介入时，可用可命名、可分解的稀疏意图原型压缩活动历史；具体协助内容仍需实例记忆补足。
     - [SIMPL：稀疏意图原型干预](../../updates/2026-12-16/#simpl) · 2026-12-16
-<!-- experience-seen: 2026-12-10/gemini-agent-for-business 2026-12-11/claude-duet 2026-12-11/minis 2026-12-12/caad-tcer 2026-12-12/claude-duet 2026-12-12/codex 2026-12-12/psival 2026-12-13/gpt-6-3-astra 2026-12-15/chatgpt 2026-12-15/gemini-agent 2026-12-15/qimeng-kernelagent 2026-12-15/sakana-code-fugu-max-v2 2026-12-15/skydive 2026-12-15/trae-agent-team 2026-12-16/gemini 2026-12-16/gemini-agent 2026-12-16/simpl 2026-12-16/skydive 2026-12-17/claude-code-ship-pr 2026-12-17/item-16 2026-12-17/molmoweb2 -->
+<!-- experience-seen: 2026-12-12/caad-tcer 2026-12-12/claude-duet 2026-12-12/codex 2026-12-12/psival 2026-12-13/gpt-6-3-astra 2026-12-15/chatgpt 2026-12-15/gemini-agent 2026-12-15/qimeng-kernelagent 2026-12-15/sakana-code-fugu-max-v2 2026-12-15/skydive 2026-12-15/trae-agent-team 2026-12-16/gemini 2026-12-16/gemini-agent 2026-12-16/simpl 2026-12-16/skydive 2026-12-17/claude-code-ship-pr 2026-12-17/item-16 2026-12-17/molmoweb2 2026-12-19/autocv-bench -->
 <!-- research-experience:end -->
 
 ## 相关工作
