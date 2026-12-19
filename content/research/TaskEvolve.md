@@ -59,6 +59,7 @@ toc = true
    - [Multi-step SWE：编码智能体的长程持续开发评测](../../updates/2026-11-06/#multi-step-swe) · 2026-11-06
    - [终端长程任务的真实深度测量与合成](../../updates/2026-11-03/#item-30) · 2026-11-03
 4. **跨轮证据积累**：持续开发应保存版本状态、测试证据与未决缺陷，并让独立验收约束后续规划；单轮通过不能代表长期可维护。
+   - [TexAgent-Skills：仓库闭环写作验证](../../updates/2026-12-19/#texagent-skills) · 2026-12-19
    - [Harness-of-Harness：证据驱动持续开发](../../updates/2026-11-17/#harness-of-harness) · 2026-11-17
    - [Multi-step SWE：编码智能体的长程持续开发评测](../../updates/2026-11-06/#multi-step-swe) · 2026-11-06
 5. **功能体验双验收**：游戏等开放作品应先用功能测试守住可运行底线，再从可观察状态生成体验量规；量规需与候选作品协同演化，避免能力提升后失去区分力。
@@ -97,6 +98,7 @@ toc = true
 12. **真实轨迹锚定**：仿真评测应从真实执行与失败轨迹构造任务，并保留关键决策瓶颈；扩大纯合成题库不能替代现实有效性。
     - [Memphis：真实尝试播种仿真评测](../../updates/2026-11-28/#memphis) · 2026-11-28
 13. **显式技能沉淀**：跨任务经验应沉淀为含检查规则与工具调用的可执行技能流程，并用运行验证和评测反馈改写，以便跨任务、跨模型复用。
+    - [TexAgent-Skills：仓库闭环写作验证](../../updates/2026-12-19/#texagent-skills) · 2026-12-19
     - [USDCraft v2：物理类型化自改进建模](../../updates/2026-12-05/#usdcraft-v2) · 2026-12-05
     - [ARISE-GS：回放验证式技能演化](../../updates/2026-12-05/#arise-gs) · 2026-12-05
     - [AgentAssemble：双循环技能自进化](../../updates/2026-12-01/#agentassemble) · 2026-12-01
@@ -104,7 +106,7 @@ toc = true
     - [FACT：受控轨迹动作归因](../../updates/2026-12-01/#fact) · 2026-12-01
 15. **任务本体显式化**：目标与约束表达不全时，应将实例关键点归纳为可验证、可复用的任务本体，并随新任务演化，避免经验仅依赖提示或参数记忆。
     - [LoopWriter：关键点与本体闭环学习](../../updates/2026-12-12/#loopwriter) · 2026-12-12
-<!-- experience-seen: 2026-12-12/aha-3d 2026-12-12/loopwriter 2026-12-13/play2evolve 2026-12-15/artrl 2026-12-17/auraworld 2026-12-18/cirrus-search 2026-12-19/3dscenebench 2026-12-19/gemini-helium -->
+<!-- experience-seen: 2026-12-12/aha-3d 2026-12-12/loopwriter 2026-12-13/play2evolve 2026-12-15/artrl 2026-12-17/auraworld 2026-12-18/cirrus-search 2026-12-19/3dscenebench 2026-12-19/gemini-helium 2026-12-19/texagent-skills -->
 <!-- research-experience:end -->
 
 ## 相关工作
