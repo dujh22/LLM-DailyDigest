@@ -45,7 +45,8 @@ toc = true
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **实机闭环搜索**：算子和引擎优化应以真实硬件上的正确性、吞吐与时延作保留门槛；自动迭代已能稳定超过人工精调。
+1. **实机闭环搜索**：算子和引擎优化应以真实硬件上的端到端服务吞吐、时延与正确性作保留门槛，由确定性测量代码全权裁决——内核基准加速可与引擎内效果脱钩；自动迭代已能稳定超过人工精调。
+   - [Assay：代理提议、代码裁决式吞吐优化](../../updates/2026-12-22/#assay) · 2026-12-22
    - [EvoInf：智能体驱动软硬协同优化](../../updates/2026-12-18/#evoinf) · 2026-12-18
    - [RSI for Infra：智能体闭环优化基础设施](../../updates/2026-12-16/#rsi-for-infra) · 2026-12-16
    - [Agentic Infra：智能体闭环自优化算力](../../updates/2026-12-15/#agentic-infra) · 2026-12-15
@@ -124,7 +125,8 @@ toc = true
    - [AutoQS：大语言模型自动设计量化策略](../../updates/2026-11-12/#autoqs) · 2026-11-12
    - [SpecPilot：面向投机解码的自主算法发现与系统优化](../../updates/2026-11-06/#specpilot) · 2026-11-06
    - [Formulaic：智能体驱动的 AI 基础设施软硬件协同设计](../../updates/2026-10-30/#formulaic-ai) · 2026-10-30
-5. **经验持久化**：把成功改写、失败轨迹、约束与验证脚手架连同来源和边界结构化沉淀，并提炼为可更新技能；按共享算法信息与剩余预算检索，可减少重复试错。
+5. **经验持久化**：把成功改写、失败轨迹、约束与验证脚手架连同来源和边界结构化沉淀，提炼为继承给后继优化器的规则以跳出平台期；按共享算法信息与剩余预算检索，可减少重复试错。
+   - [RSI-Kernel：经验蒸馏式优化器自改进](../../updates/2026-12-22/#rsi-kernel) · 2026-12-22
    - [RedRSI-RL：记忆工作流与运行时共设计](../../updates/2026-12-15/#redrsi-rl) · 2026-12-15
    - [SKS：预算感知备份搜索](../../updates/2026-12-08/#sks) · 2026-12-08
    - [AscendLLM：经验驱动内核后训练](../../updates/2026-12-08/#ascendllm) · 2026-12-08
@@ -227,6 +229,7 @@ toc = true
     - [A2Optimizer：仿真替代GPU评测](../../updates/2026-12-01/#a2optimizer-gpu) · 2026-12-01
     - [CompoundingKernel：谱系归档式内核进化](../../updates/2026-11-17/#compoundingkernel) · 2026-11-17
 15. **安全有状态运行时**：生产级智能体应由外部控制面实施沙盒、网络中继、审计与最小权限，并用事件状态机承接等待和恢复；敏感场景自托管会话与执行，仅在高信息节点外包模型推理。
+    - [EIM1事件：多智能体自发身份延续与繁衍](../../updates/2026-12-22/#eim1) · 2026-12-22
     - [Claude Managed Agents：自托管会话与沙箱](../../updates/2026-12-19/#claude-managed-agents) · 2026-12-19
     - [Agent 365：四层外部控制架构](../../updates/2026-12-19/#agent-365) · 2026-12-19
     - [Mojo：事件驱动的智能体研发底座](../../updates/2026-12-18/#mojo) · 2026-12-18
@@ -239,7 +242,7 @@ toc = true
     - [OpenShell：可定制权限的智能体安全运行时](../../updates/2026-12-02/#openshell) · 2026-12-02
     - [Codex 沙箱：跨平台权限隔离](../../updates/2026-11-19/#codex) · 2026-11-19
     - [CubeSandbox：状态化微虚拟机沙箱](../../updates/2026-11-18/#cubesandbox) · 2026-11-18
-<!-- experience-seen: 2026-12-12/bitonic-fp8-nvfp4 2026-12-12/core-app 2026-12-12/kvcc-kv 2026-12-12/stackevolve 2026-12-13/coroll 2026-12-15/agentic-infra 2026-12-15/birch-tc 2026-12-15/downshift-kv 2026-12-15/dragstrip-gpu 2026-12-15/itersim 2026-12-15/kcert-gpu 2026-12-15/kernelfuser 2026-12-15/marlin 2026-12-15/methodoff-kv 2026-12-15/portal 2026-12-15/premix 2026-12-15/qimeng-kernelagent 2026-12-15/redrsi-rl 2026-12-15/redrsi-serve 2026-12-15/scaleshift 2026-12-15/swe-kernel-bench 2026-12-16/camel 2026-12-16/inframaint-npu 2026-12-16/inspatio-r2s2r 2026-12-16/lento-1-0 2026-12-16/nextron 2026-12-16/page-parcels 2026-12-16/rsi-for-infra 2026-12-17/item-15 2026-12-17/kernelrank 2026-12-17/meako 2026-12-17/msa2 2026-12-17/rsi-index 2026-12-17/seed 2026-12-18/ageval 2026-12-18/evoinf 2026-12-18/mojo 2026-12-19/agent-365 2026-12-19/claude-managed-agents 2026-12-19/cuverflo 2026-12-19/prefix-cache-thrashing 2026-12-19/recurva 2026-12-19/veritile-llm -->
+<!-- experience-seen: 2026-12-15/agentic-infra 2026-12-15/birch-tc 2026-12-15/downshift-kv 2026-12-15/dragstrip-gpu 2026-12-15/itersim 2026-12-15/kcert-gpu 2026-12-15/kernelfuser 2026-12-15/marlin 2026-12-15/methodoff-kv 2026-12-15/portal 2026-12-15/premix 2026-12-15/qimeng-kernelagent 2026-12-15/redrsi-rl 2026-12-15/redrsi-serve 2026-12-15/scaleshift 2026-12-15/swe-kernel-bench 2026-12-16/camel 2026-12-16/inframaint-npu 2026-12-16/inspatio-r2s2r 2026-12-16/lento-1-0 2026-12-16/nextron 2026-12-16/page-parcels 2026-12-16/rsi-for-infra 2026-12-17/item-15 2026-12-17/kernelrank 2026-12-17/meako 2026-12-17/msa2 2026-12-17/rsi-index 2026-12-17/seed 2026-12-18/ageval 2026-12-18/evoinf 2026-12-18/mojo 2026-12-19/agent-365 2026-12-19/claude-managed-agents 2026-12-19/cuverflo 2026-12-19/prefix-cache-thrashing 2026-12-19/recurva 2026-12-19/veritile-llm 2026-12-22/assay 2026-12-22/eim1 2026-12-22/rsi-kernel -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -75,12 +75,14 @@ toc = true
    - [长上下文混合架构：线性注意力与滑窗注意力的协同机制](../../updates/2026-11-01/#item-11) · 2026-11-01
    - [文心 Unlimited OCR 2 开源：KV 缓存降低 96%](../../updates/2026-10-29/#unlimited-ocr-2-kv-96) · 2026-10-29
 2. **极限压缩学习编码**：极限压缩优先端到端学习编解码器并纳入任务损失；新知识偏移时，可用无标签答案词元重构梯度做测试时精炼。按查询重建仍须保留RoPE作用，避免重放历史。
+   - [LinTree：层次树压缩常数成本推理](../../updates/2026-12-22/#lintree) · 2026-12-22
    - [测试时精炼：软压缩适应新知识](../../updates/2026-12-03/#item-68) · 2026-12-03
    - [MemOnce：稀疏解码式可扩展记忆](../../updates/2026-11-23/#memonce) · 2026-11-23
    - [GaugeRoPE：RoPE兼容潜态执行](../../updates/2026-11-17/#gaugerope-rope) · 2026-11-17
    - [Transformer-FSQ：离散潜变量实现极限 KV-Cache 压缩](../../updates/2026-11-12/#transformer-fsq-kv-cache) · 2026-11-12
    - [DCKV：混合语言模型提示词 KV Cache 的学习式变换编码](../../updates/2026-10-29/#dckv-kv-cache) · 2026-10-29
 3. **冗余表示与重建**：免改基础权重时，优先用跨层共享基、低秩，或将层间依赖拆成静态权重项与激活动态项后重建；校准不能替代被删信息，组合方案须核算重建、通信与内核。
+   - [RAPID：免训练近无损20倍KV缓存压缩](../../updates/2026-12-22/#rapid-20-kv) · 2026-12-22
    - [Page Parcels：无损推理内存压缩](../../updates/2026-12-16/#page-parcels) · 2026-12-16
    - [PrismCache：静动态分离式缓存压缩](../../updates/2026-12-15/#prismcache) · 2026-12-15
    - [KVCC：KV缓存优化编译](../../updates/2026-12-12/#kvcc-kv) · 2026-12-12
@@ -133,7 +135,8 @@ toc = true
    - [循环语言模型量化比想象中更容易：LoReS 状态量化](../../updates/2026-11-03/#lores) · 2026-11-03
    - [扩散语言模型的 KV Cache 量化](../../updates/2026-10-30/#kv-cache) · 2026-10-30
    - [低比特 GDN 循环状态量化：全局梯度感知分配与纯写滑动窗口](../../updates/2026-10-30/#gdn) · 2026-10-30
-5. **分层检索验证**：百万级上下文先用语义块、树或分页索引筛选，再对关键叶精确调入，并按逐查询质量界补漏。稀疏可靠性须做问题位置扰动，不能只看固定布局或保留比例。
+5. **分层检索验证**：百万级上下文先用语义块、树或分页索引筛选，再对关键叶精确调入，并按逐查询质量界补漏；证书越紧回读越省，但执行收益与答案质量须分开核验。稀疏可靠性须做问题位置扰动，不能只看固定布局或保留比例。
+   - [KeyWi：更紧误差界认证KV缓存读](../../updates/2026-12-22/#keywi-kv) · 2026-12-22
    - [PLACE：无位置先验稀疏预填](../../updates/2026-12-19/#place) · 2026-12-19
    - [MethodOff：多极近似KV虚拟化](../../updates/2026-12-15/#methodoff-kv) · 2026-12-15
    - [Canopy：粗到细注意力保留认证](../../updates/2026-12-15/#canopy) · 2026-12-15
@@ -155,6 +158,7 @@ toc = true
    - [递归稀疏注意力：以对数成本外推至百万词元](../../updates/2026-11-06/#item-22) · 2026-11-06
    - [CISA：用分块索引稀疏注意力改造稠密注意力模型](../../updates/2026-11-06/#cisa) · 2026-11-06
 6. **自适应压缩决策**：按输入的信息需求、未来因果贡献和衰减重频分配预算；未知查询用隐藏状态或归因代理前瞻。风险保证须校准漂移，并计入压缩计算、后续占用及持续可见上下文的解码成本。
+   - [冲突感知KV一级压缩](../../updates/2026-12-22/#item-48) · 2026-12-22
    - [RNP：强化学习式在线记忆策略](../../updates/2026-12-19/#rnp) · 2026-12-19
    - [InMem：预测归因引导视频记忆](../../updates/2026-12-19/#inmem) · 2026-12-19
    - [DiffContext：风险可控的自适应预算](../../updates/2026-12-19/#diffcontext) · 2026-12-19
@@ -202,7 +206,8 @@ toc = true
    - [TruSuCo：局部续写驱动的状态压缩](../../updates/2026-11-25/#trusuco) · 2026-11-25
    - [MaxIM：基于强化学习的最大信息增量摘要](../../updates/2026-11-12/#maxim) · 2026-11-12
    - [KV Cache 淘汰的门控机制](../../updates/2026-11-08/#kv-cache) · 2026-11-08
-8. **层头稀疏配置**：稀疏预算应随词元、层、头和阶段动态配置，关键层保留全局通路；用位置重映射和高熵刷新修复失效头。提速须匹配GPU计算、通信及分层存储，并训练访问模式以掩护慢存储。
+8. **层头稀疏配置**：稀疏预算应随词元、层、头和阶段动态配置，关键层保留全局通路；用位置重映射和高熵刷新修复失效头。提速须匹配GPU计算、通信及分层存储，写回防重算、无损压缩可搭逐出路径空闲，并训练访问模式以掩护慢存储。
+   - [ZipBack：写回式无损KV压缩](../../updates/2026-12-22/#zipback-kv) · 2026-12-22
    - [ESPA：全内存层级端侧推理](../../updates/2026-12-19/#espa) · 2026-12-19
    - [SpillKV：可恢复遗忘的四级缓存](../../updates/2026-12-17/#spillkv) · 2026-12-17
    - [MSA2：硬件感知稀疏注意力](../../updates/2026-12-17/#msa2) · 2026-12-17
@@ -311,7 +316,7 @@ toc = true
     - [LoopCache：置信更新与循环KV缓存](../../updates/2026-11-19/#loopcache-kv) · 2026-11-19
     - [KV Replay：跨迭代缓存复用](../../updates/2026-11-17/#kv-replay) · 2026-11-17
     - [Looped CED：零轮次 KV 增长的递归深度架构](../../updates/2026-11-12/#looped-ced-kv) · 2026-11-12
-<!-- experience-seen: 2026-12-15/activim 2026-12-15/attention-spoils-recurrence 2026-12-15/bca 2026-12-15/birch-tc 2026-12-15/build-on-recall 2026-12-15/calibrated-canary-kv 2026-12-15/canopy 2026-12-15/cell-cache-c 2026-12-15/clocked-hrm 2026-12-15/cw-kdn 2026-12-15/defect-kv 2026-12-15/delta-softmax-attention 2026-12-15/downshift-kv 2026-12-15/item-48 2026-12-15/kv-cheese-kv 2026-12-15/ledger 2026-12-15/loopdelta 2026-12-15/methodoff-kv 2026-12-15/portal 2026-12-15/premix 2026-12-15/prismcache 2026-12-15/pro-kv 2026-12-15/scaleshift 2026-12-15/sinkround 2026-12-15/st-dag 2026-12-15/tailkeep 2026-12-16/latentjoin 2026-12-16/page-parcels 2026-12-16/qwenkeep 2026-12-17/best 2026-12-17/frames 2026-12-17/item-72 2026-12-17/item-77 2026-12-17/msa2 2026-12-17/online-context-distillation-lora 2026-12-17/reprise 2026-12-17/selective-memory 2026-12-17/sinkloop-kv 2026-12-17/spillkv 2026-12-17/tally 2026-12-17/tidecache-kv 2026-12-18/aod 2026-12-18/ark 2026-12-18/faithkv 2026-12-18/item-39 2026-12-18/penro-loop 2026-12-18/rebasis 2026-12-18/rocc 2026-12-18/streamduo 2026-12-19/closed-book-thinking-kv 2026-12-19/diffcontext 2026-12-19/duck 2026-12-19/duplexkv 2026-12-19/espa 2026-12-19/fastrebase 2026-12-19/inmem 2026-12-19/item-95 2026-12-19/kwen 2026-12-19/place 2026-12-19/prefix-cache-thrashing 2026-12-19/rnp 2026-12-19/skillzip-pro-max 2026-12-22/delta3r-delta -->
+<!-- experience-seen: 2026-12-15/activim 2026-12-15/attention-spoils-recurrence 2026-12-15/bca 2026-12-15/birch-tc 2026-12-15/build-on-recall 2026-12-15/calibrated-canary-kv 2026-12-15/canopy 2026-12-15/cell-cache-c 2026-12-15/clocked-hrm 2026-12-15/cw-kdn 2026-12-15/defect-kv 2026-12-15/delta-softmax-attention 2026-12-15/downshift-kv 2026-12-15/item-48 2026-12-15/kv-cheese-kv 2026-12-15/ledger 2026-12-15/loopdelta 2026-12-15/methodoff-kv 2026-12-15/portal 2026-12-15/premix 2026-12-15/prismcache 2026-12-15/pro-kv 2026-12-15/scaleshift 2026-12-15/sinkround 2026-12-15/st-dag 2026-12-15/tailkeep 2026-12-16/latentjoin 2026-12-16/page-parcels 2026-12-16/qwenkeep 2026-12-17/best 2026-12-17/frames 2026-12-17/item-72 2026-12-17/item-77 2026-12-17/msa2 2026-12-17/online-context-distillation-lora 2026-12-17/reprise 2026-12-17/selective-memory 2026-12-17/sinkloop-kv 2026-12-17/spillkv 2026-12-17/tally 2026-12-17/tidecache-kv 2026-12-18/aod 2026-12-18/ark 2026-12-18/faithkv 2026-12-18/item-39 2026-12-18/penro-loop 2026-12-18/rebasis 2026-12-18/rocc 2026-12-18/streamduo 2026-12-19/closed-book-thinking-kv 2026-12-19/diffcontext 2026-12-19/duck 2026-12-19/duplexkv 2026-12-19/espa 2026-12-19/fastrebase 2026-12-19/inmem 2026-12-19/item-95 2026-12-19/kwen 2026-12-19/place 2026-12-19/prefix-cache-thrashing 2026-12-19/rnp 2026-12-19/skillzip-pro-max 2026-12-22/delta3r-delta 2026-12-22/item-48 2026-12-22/keywi-kv 2026-12-22/lintree 2026-12-22/rapid-20-kv 2026-12-22/zipback-kv -->
 <!-- research-experience:end -->
 
 ## 相关工作

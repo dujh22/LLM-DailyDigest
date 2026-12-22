@@ -80,7 +80,8 @@ NewAgent（new agent product watch）是本站的横向跟踪方向，与 [NewMo
    - [Cognition：企业级编程智能体扩张](../../updates/2026-12-05/#cognition) · 2026-12-05
 6. **长期动态评测**：常驻个人 Agent 不应只测记忆与单次成功率；应在事件驱动的跨月动态环境中检验行动时机、时间成本与权限守规。
    - [PSIVal：长期生活智能体评测](../../updates/2026-12-12/#psival) · 2026-12-12
-7. **多智能体协作编排**：职能 Agent 组队后，瓶颈会转向上下文交接、角色制衡与人类注意力；产品应统一编排任务状态、交接和审批。
+7. **多智能体协作编排**：职能 Agent 组队后，瓶颈会转向上下文交接、角色制衡与人类注意力；长程任务下组队权与共享上下文宜下放给成员平权自组织，单一编排者承载不了组织复杂度。
+   - [SMAT：全员平权的自组织团队](../../updates/2026-12-22/#smat) · 2026-12-22
    - [TRAE Agent Team：职能智能体协作](../../updates/2026-12-15/#trae-agent-team) · 2026-12-15
 8. **桌面连续共视**：桌面 Agent 应以连续感知—行动流替代离散截图式操作，并保留低延迟介入和接管；提速后可靠性与运行时安全成为主要约束。
    - [Skydive：实时视频流电脑操作](../../updates/2026-12-16/#skydive) · 2026-12-16
@@ -89,7 +90,7 @@ NewAgent（new agent product watch）是本站的横向跟踪方向，与 [NewMo
    - [ChatGPT：统一对话自适应推理](../../updates/2026-12-15/#chatgpt) · 2026-12-15
 10. **可审计意图原型**：主动 Agent 判断何时介入时，可用可命名、可分解的稀疏意图原型压缩活动历史；具体协助内容仍需实例记忆补足。
     - [SIMPL：稀疏意图原型干预](../../updates/2026-12-16/#simpl) · 2026-12-16
-<!-- experience-seen: 2026-12-12/caad-tcer 2026-12-12/claude-duet 2026-12-12/codex 2026-12-12/psival 2026-12-13/gpt-6-3-astra 2026-12-15/chatgpt 2026-12-15/gemini-agent 2026-12-15/qimeng-kernelagent 2026-12-15/sakana-code-fugu-max-v2 2026-12-15/skydive 2026-12-15/trae-agent-team 2026-12-16/gemini 2026-12-16/gemini-agent 2026-12-16/simpl 2026-12-16/skydive 2026-12-17/claude-code-ship-pr 2026-12-17/item-16 2026-12-17/molmoweb2 2026-12-19/alice 2026-12-19/autocv-bench 2026-12-19/chatgpt-dot 2026-12-19/claude-managed-agents -->
+<!-- experience-seen: 2026-12-15/chatgpt 2026-12-15/gemini-agent 2026-12-15/qimeng-kernelagent 2026-12-15/sakana-code-fugu-max-v2 2026-12-15/skydive 2026-12-15/trae-agent-team 2026-12-16/gemini 2026-12-16/gemini-agent 2026-12-16/simpl 2026-12-16/skydive 2026-12-17/claude-code-ship-pr 2026-12-17/item-16 2026-12-17/molmoweb2 2026-12-19/alice 2026-12-19/autocv-bench 2026-12-19/chatgpt-dot 2026-12-19/claude-managed-agents 2026-12-22/smat -->
 <!-- research-experience:end -->
 
 ## 相关工作

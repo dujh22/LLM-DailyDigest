@@ -171,7 +171,8 @@ toc = true
 10. **返回协议决定可靠性**：工具接口须显式声明交互与返回语义，否则假成功、超时和无效Token会被误算为推理失败。
     - [Beyond Plain MCP：代码模式压缩工具上下文](../../updates/2026-11-17/#beyond-plain-mcp) · 2026-11-17
     - [RECEIPT：测量并修复智能体工具调用的返回假设](../../updates/2026-11-03/#receipt) · 2026-11-03
-11. **首次解题到终止**：应回放定位首次满足任务状态与实际停止，并在预算耗尽时验证遗留产物；早停评测还须覆盖多个候选停点并控制预算分配，续跑可能无益甚至破坏结果。
+11. **首次解题到终止**：应回放定位首次满足任务状态与实际停止，预算耗尽时验证遗留产物；早停评测须按长度报告计数而非只报上限精度，方能认证等成本排名，续跑可能无益甚至破坏结果。
+    - [Same Cap, Twice the Tokens：榜单能否认证等成本排名](../../updates/2026-12-22/#same-cap-twice-the-tokens) · 2026-12-22
     - [Kerf：配对评估轨迹级早停](../../updates/2026-12-16/#kerf) · 2026-12-16
     - [Short Branching：短分支诊断早期可解性](../../updates/2026-12-08/#short-branching) · 2026-12-08
     - [CURVE：停止状态校正步限排名](../../updates/2026-12-08/#curve) · 2026-12-08
@@ -225,7 +226,7 @@ toc = true
     - [Transport-Safe Evaluation：轨迹感知的随时有效审计](../../updates/2026-11-25/#transport-safe-evaluation) · 2026-11-25
     - [Verification Transport：抽象边界验证迁移](../../updates/2026-11-16/#verification-transport) · 2026-11-16
     - [EnvOS：动态环境下计算机使用智能体的审计与证据评估](../../updates/2026-10-30/#envos) · 2026-10-30
-<!-- experience-seen: 2026-12-12/item-78 2026-12-15/item-105 2026-12-15/item-48 2026-12-15/rsi 2026-12-15/swarms-as-hot-molecules 2026-12-16/kerf 2026-12-16/scaling-agents 2026-12-17/docsqa 2026-12-17/roller-harness 2026-12-17/tracecoach 2026-12-18/item-46 2026-12-19/autocv-bench 2026-12-19/item-84 2026-12-19/item-99 -->
+<!-- experience-seen: 2026-12-15/item-105 2026-12-15/item-48 2026-12-15/rsi 2026-12-15/swarms-as-hot-molecules 2026-12-16/kerf 2026-12-16/scaling-agents 2026-12-17/docsqa 2026-12-17/roller-harness 2026-12-17/tracecoach 2026-12-18/item-46 2026-12-19/autocv-bench 2026-12-19/item-84 2026-12-19/item-99 2026-12-22/same-cap-twice-the-tokens -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -65,7 +65,8 @@ toc = true
    - [H²R：基于分层提示奖励的数学推理强化学习](../../updates/2026-10-30/#h-r) · 2026-10-30
    - [PICO：全失败采样下的策略兼容联合解码](../../updates/2026-10-29/#pico) · 2026-10-29
    - [Guided-RLVR：以引导式探索提升可验证奖励强化学习](../../updates/2026-10-29/#guided-rlvr) · 2026-10-29
-2. **约束异常熵漂移**：RLVR既会因只追求pass@1而过锐化、压低覆盖，也会因异常熵增长崩溃；控熵须分账固定状态内更新与策略访问状态变化，并按需正则或重置。
+2. **约束异常熵漂移**：RLVR只追pass@1会过锐化压低覆盖，也会因异常熵增长崩溃；控熵须分账状态内更新与访问变化；KL正则可被假多样性满足，防坍缩须将奖励锚定参考分布稀有模式。
+   - [GroupOT：锚定人类参考的奖励重分配](../../updates/2026-12-22/#groupot) · 2026-12-22
    - [Sumeru-4B：熵保留式多教师蒸馏](../../updates/2026-12-16/#sumeru-4b) · 2026-12-16
    - [PROF-GRPO：过程一致性过滤诊断](../../updates/2026-12-16/#prof-grpo) · 2026-12-16
    - [Entropy Ledger：状态内与选择熵分账](../../updates/2026-12-15/#entropy-ledger) · 2026-12-15
@@ -162,7 +163,8 @@ toc = true
    - [验证器强化学习相对 SFT 的边际价值评估](../../updates/2026-11-08/#sft) · 2026-11-08
    - [RLVR只优化解题路径选择，未提升内在推理能力](../../updates/2026-11-06/#rlvr-4) · 2026-11-06
    - [RLVR 推理策略并非都能泛化：可控方程求解案例](../../updates/2026-11-06/#rlvr-2) · 2026-11-06
-8. **后训练防漂移放大**：RL、递归蒸馏或轨迹复用会遗忘、固错、失稳或过度自动化思考；须用任务感知多样自回放保护旧任务输出分布，并校正重放偏差、上下文依赖与表征漂移。
+8. **后训练防漂移放大**：RL、递归蒸馏或轨迹复用会遗忘、固错、失稳或过度自动化思考；序贯遗忘常源于跨任务熵梯度对齐，把策略梯度对熵梯度正交投影即可阻断；其余漂移须任务感知自回放防护。
+   - [L-IPG：熵正交投影防跨任务坍缩](../../updates/2026-12-22/#l-ipg) · 2026-12-22
    - [TASR：任务感知自回放](../../updates/2026-12-15/#tasr) · 2026-12-15
    - [OPSD：自动化诱发思维坍缩](../../updates/2026-12-12/#opsd) · 2026-12-12
    - [Recentering：推理时激活再中心化](../../updates/2026-12-09/#recentering) · 2026-12-09
@@ -183,7 +185,8 @@ toc = true
    - [Shuffled OPSD：语义一致性何时损害在策略自蒸馏](../../updates/2026-11-06/#shuffled-opsd) · 2026-11-06
    - [在策略蒸馏用于强化学习后能力巩固的泛化局限](../../updates/2026-11-06/#item-14) · 2026-11-06
    - [RISE：交错 RLVR 与在策略蒸馏实现递归自我改进](../../updates/2026-10-31/#rise-rlvr) · 2026-10-31
-9. **自生成任务要可验**：自生成任务须以可执行规则、闭式规律或正逆闭环保证可验，并动态对齐当前能力边界；再分别验证总体进步、跨任务迁移与每词元可靠增益。
+9. **自生成任务要可验**：自生成任务须以可执行规则、闭式规律或正逆闭环保证可验，并动态对齐能力边界；验证器反事实变异可定位盲区、免依赖评判模型；再验证总体进步、跨任务迁移与每词元增益。
+   - [WitnessPlay：验证器反事实变异自博弈](../../updates/2026-12-22/#witnessplay) · 2026-12-22
    - [VisualReasoningGym：自适应可验证题目生成](../../updates/2026-12-17/#visualreasoninggym) · 2026-12-17
    - [RuleZero：规则优先视觉自博弈](../../updates/2026-12-17/#rulezero) · 2026-12-17
    - [PhysAgentGym：物理定律自动验真](../../updates/2026-12-17/#physagentgym) · 2026-12-17
@@ -290,7 +293,8 @@ toc = true
     - [TACE：多模态 RLVR 的分布式奖励校准与预算中性信用分配](../../updates/2026-10-30/#tace-rlvr) · 2026-10-30
     - [SCARL：序列置信度对齐强化学习](../../updates/2026-10-30/#scarl) · 2026-10-30
     - [H²R：基于分层提示奖励的数学推理强化学习](../../updates/2026-10-30/#h-r) · 2026-10-30
-14. **信息增益训练求知**：检索或实验设计中，奖励信息增益而非只奖最终答案，可把昂贵搜索摊销为可泛化的行动选择策略。
+14. **探索收益摊销复用**：昂贵探索的收益须摊销为可泛化、可复用资产：检索或实验设计奖励信息增益而非只奖最终答案；自我改进把成功经验抽象为可复用技能并与策略协同演化，免经验一次性消耗。
+    - [Skill-π：技能-策略协同演化](../../updates/2026-12-22/#skill) · 2026-12-22
     - [ECA：证据增益式信用分配](../../updates/2026-11-19/#eca) · 2026-11-19
     - [推理 LLM 中序贯实验设计的摊销学习](../../updates/2026-10-30/#llm) · 2026-10-30
     - [强化学习激励大语言模型自主学习长篇教材](../../updates/2026-10-30/#item-61) · 2026-10-30
@@ -298,7 +302,7 @@ toc = true
     - [AGN：自适应组数抑制遗忘](../../updates/2026-12-08/#agn) · 2026-12-08
     - [U-Statistics-Powered LLM Reasoning：悲观估计自适应组规模](../../updates/2026-11-26/#u-statistics-powered-llm-reasoning) · 2026-11-26
     - [群体依赖奖励下，GRPO会演变为零和锦标赛](../../updates/2026-11-06/#grpo) · 2026-11-06
-<!-- experience-seen: 2026-12-12/explain-first-abstain-less 2026-12-12/fm-pochi-32b 2026-12-12/loopbit 2026-12-12/opsd 2026-12-12/processlid 2026-12-12/rti 2026-12-13/coroll 2026-12-13/wise-grpo 2026-12-15/apex 2026-12-15/awe 2026-12-15/beyond-loop-escape 2026-12-15/entropy-ledger 2026-12-15/fantasticml 2026-12-15/flex 2026-12-15/grpo 2026-12-15/item-128 2026-12-15/item-81 2026-12-15/mo3 2026-12-15/prm 2026-12-15/tasr 2026-12-16/bdrl 2026-12-16/circuit 2026-12-16/mad 2026-12-16/mincpsd 2026-12-16/post-training-arithmetic 2026-12-16/prof-grpo 2026-12-16/sumeru-4b 2026-12-16/videogym 2026-12-17/ca-val 2026-12-17/evoreasoner 2026-12-17/fidelity-resolution-principle 2026-12-17/item-95 2026-12-17/physagentgym 2026-12-17/rlvr 2026-12-17/rulezero 2026-12-17/skipstop 2026-12-17/visualreasoninggym 2026-12-18/forge 2026-12-18/matched-outcome-paradox 2026-12-18/saki-rl 2026-12-18/vdra 2026-12-19/curse-of-corpus 2026-12-19/inference-scaling 2026-12-19/isoexec 2026-12-19/rlvr 2026-12-19/safer 2026-12-19/skipband -->
+<!-- experience-seen: 2026-12-15/apex 2026-12-15/awe 2026-12-15/beyond-loop-escape 2026-12-15/entropy-ledger 2026-12-15/fantasticml 2026-12-15/flex 2026-12-15/grpo 2026-12-15/item-128 2026-12-15/item-81 2026-12-15/mo3 2026-12-15/prm 2026-12-15/tasr 2026-12-16/bdrl 2026-12-16/circuit 2026-12-16/mad 2026-12-16/mincpsd 2026-12-16/post-training-arithmetic 2026-12-16/prof-grpo 2026-12-16/sumeru-4b 2026-12-16/videogym 2026-12-17/ca-val 2026-12-17/evoreasoner 2026-12-17/fidelity-resolution-principle 2026-12-17/item-95 2026-12-17/physagentgym 2026-12-17/rlvr 2026-12-17/rulezero 2026-12-17/skipstop 2026-12-17/visualreasoninggym 2026-12-18/forge 2026-12-18/matched-outcome-paradox 2026-12-18/saki-rl 2026-12-18/vdra 2026-12-19/curse-of-corpus 2026-12-19/inference-scaling 2026-12-19/isoexec 2026-12-19/rlvr 2026-12-19/safer 2026-12-19/skipband 2026-12-22/groupot 2026-12-22/l-ipg 2026-12-22/skill 2026-12-22/witnessplay -->
 <!-- research-experience:end -->
 
 ## 相关工作

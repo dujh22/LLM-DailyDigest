@@ -45,6 +45,8 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **可执行验证优先**：自进化优先用于可自动执行验证且模型具备工具能力的任务；分布漂移时按验证结果级联微调与脚手架。验证器须权限分离、只门控任务义务，代码在无密钥隔离环境运行。
+   - [从零自研击败商用EDA工具](../../updates/2026-12-22/#eda) · 2026-12-22
+   - [ATLAS：多智能体协同设计科学软件](../../updates/2026-12-22/#atlas) · 2026-12-22
    - [TexAgent-Skills：仓库闭环写作验证](../../updates/2026-12-19/#texagent-skills) · 2026-12-19
    - [PhysAgentGym：物理定律自动验真](../../updates/2026-12-17/#physagentgym) · 2026-12-17
    - [Agentic AI：验证闭环量子电路优化](../../updates/2026-12-15/#agentic-ai) · 2026-12-15
@@ -125,6 +127,9 @@ toc = true
    - [ForgeKernel零样本自进化生成算子，性能超越DeepSeek FlashMLA 9.8%](../../updates/2026-10-31/#forgekernel-deepseek-flashmla-9-8) · 2026-10-31
    - [ForgeKernel 登顶华为与英伟达算子评测榜](../../updates/2026-10-29/#forgekernel) · 2026-10-29
 4. **脚手架共同演化**：不要只搜索最终代码；将工具、工作流和干预策略纳入可修改脚手架，并用成败轨迹锚定修改、在留出任务与模型上检验迁移，固定权重也能获得能力增益。
+   - [RSI-Kernel：经验蒸馏式优化器自改进](../../updates/2026-12-22/#rsi-kernel) · 2026-12-22
+   - [MUSEA：多智能体自进化算法合成](../../updates/2026-12-22/#musea) · 2026-12-22
+   - [从零自研击败商用EDA工具](../../updates/2026-12-22/#eda) · 2026-12-22
    - [TexAgent-Skills：仓库闭环写作验证](../../updates/2026-12-19/#texagent-skills) · 2026-12-19
    - [RTLStrategist：任务自适应可修订工作流](../../updates/2026-12-18/#rtlstrategist) · 2026-12-18
    - [BOXBOX：上下文保持式脚手架自改进](../../updates/2026-12-18/#boxbox) · 2026-12-18
@@ -143,6 +148,8 @@ toc = true
    - [VISTA：机器人通过自编程实现不动权重的具身自进化](../../updates/2026-11-08/#vista) · 2026-11-08
    - [HEMO：面向多目标组合优化的脚手架自演化](../../updates/2026-10-30/#hemo) · 2026-10-30
 5. **持久记忆复用**：开放式演化只保存带来源、版本谱系、采纳状态和实测结果的结构化经验、轨迹与工具；按仓库作用域检索，并在留出任务证伪、回滚无效规则。
+   - [RSI-Kernel：经验蒸馏式优化器自改进](../../updates/2026-12-22/#rsi-kernel) · 2026-12-22
+   - [MUSEA：多智能体自进化算法合成](../../updates/2026-12-22/#musea) · 2026-12-22
    - [EvoGraph：历史感知的作用域技能演化](../../updates/2026-12-19/#evograph) · 2026-12-19
    - [VeriMA：分层记忆与波形修复](../../updates/2026-12-17/#verima) · 2026-12-17
    - [AutoKT：组合优化知识迁移](../../updates/2026-12-16/#autokt) · 2026-12-16
@@ -169,7 +176,8 @@ toc = true
    - [Group-Evolving Agents：经验共享驱动的开放式群体自进化](../../updates/2026-11-04/#group-evolving-agents) · 2026-11-04
    - [HEMO：面向多目标组合优化的脚手架自演化](../../updates/2026-10-30/#hemo) · 2026-10-30
    - [Evolving Agent Teams：可演化智能体团队突破优化局部最优](../../updates/2026-10-29/#evolving-agent-teams) · 2026-10-29
-6. **群体保多样性**：固定单智能体或只按平均分筛选易陷入局部最优；收益饱和后应把预算转向创意多样性。并行群体主要缩短墙钟时间，须另报算力效率。
+6. **分工与多样性**：固定单智能体或只按平均分筛选易陷入局部最优；多智能体分工加独立验证可大幅提升完成率；收益饱和后应把预算转向创意多样性。并行群体主要缩短墙钟，须另报算力效率。
+   - [ATLAS：多智能体协同设计科学软件](../../updates/2026-12-22/#atlas) · 2026-12-22
    - [Gemini Helium：多代理游戏测修闭环](../../updates/2026-12-19/#gemini-helium) · 2026-12-19
    - [MARS：三维量化自主研究性能](../../updates/2026-12-11/#mars) · 2026-12-11
    - [BayesianAgent：贝叶斯优化引导演化](../../updates/2026-12-09/#bayesianagent) · 2026-12-09
@@ -324,7 +332,7 @@ toc = true
     - [Short Branching：短分支诊断早期可解性](../../updates/2026-12-08/#short-branching) · 2026-12-08
     - [Evidence Interpretation：检查证据边界判定](../../updates/2026-11-19/#evidence-interpretation) · 2026-11-19
     - [终止滞后：编程智能体早已解题却迟迟不停](../../updates/2026-11-13/#item-32) · 2026-11-13
-<!-- experience-seen: 2026-12-12/auto-evolved-kits 2026-12-12/bcos 2026-12-12/errorbook-rsi 2026-12-12/flip-graphs 2026-12-12/item-19 2026-12-12/labevolve 2026-12-12/physcoder 2026-12-12/rubric-reward 2026-12-12/stackevolve 2026-12-15/agentic-ai 2026-12-15/claude-code-eval-builder-bug 2026-12-15/deepseek-v4-1-flash-1214 2026-12-15/dragstrip-gpu 2026-12-15/kcert-gpu 2026-12-15/marlin 2026-12-15/premortem 2026-12-15/qimeng-kernelagent 2026-12-15/rescue 2026-12-15/sakana-code-fugu-max-v2 2026-12-16/agencode 2026-12-16/autokt 2026-12-16/item-30 2026-12-16/sara 2026-12-17/hinge 2026-12-17/meako 2026-12-17/physagentgym 2026-12-17/seed 2026-12-17/stir 2026-12-17/verima 2026-12-18/acumen 2026-12-18/boxbox 2026-12-18/gameevobench 2026-12-18/rtlstrategist 2026-12-19/3dscenebench 2026-12-19/codeverifier 2026-12-19/cuverflo 2026-12-19/evograph 2026-12-19/gemini-helium 2026-12-19/item-84 2026-12-19/refit 2026-12-19/rlvr 2026-12-19/texagent-skills 2026-12-19/veritile-llm -->
+<!-- experience-seen: 2026-12-15/agentic-ai 2026-12-15/claude-code-eval-builder-bug 2026-12-15/deepseek-v4-1-flash-1214 2026-12-15/dragstrip-gpu 2026-12-15/kcert-gpu 2026-12-15/marlin 2026-12-15/premortem 2026-12-15/qimeng-kernelagent 2026-12-15/rescue 2026-12-15/sakana-code-fugu-max-v2 2026-12-16/agencode 2026-12-16/autokt 2026-12-16/item-30 2026-12-16/sara 2026-12-17/hinge 2026-12-17/meako 2026-12-17/physagentgym 2026-12-17/seed 2026-12-17/stir 2026-12-17/verima 2026-12-18/acumen 2026-12-18/boxbox 2026-12-18/gameevobench 2026-12-18/rtlstrategist 2026-12-19/3dscenebench 2026-12-19/codeverifier 2026-12-19/cuverflo 2026-12-19/evograph 2026-12-19/gemini-helium 2026-12-19/item-84 2026-12-19/refit 2026-12-19/rlvr 2026-12-19/texagent-skills 2026-12-19/veritile-llm 2026-12-22/atlas 2026-12-22/eda 2026-12-22/musea 2026-12-22/rsi-kernel -->
 <!-- research-experience:end -->
 
 ## 相关工作

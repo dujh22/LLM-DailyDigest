@@ -43,7 +43,8 @@ toc = true
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **双路径自进化**：部署后可冻结权重，用记忆、评论器或外接模块生成分布外候选并门控采用；缺失能力再训练策略或世界模型。内化须经不退化门控，危险约束不可破坏。
+1. **双路径自进化**：部署后可冻结权重，用记忆、评论器或外接模块生成分布外候选并门控；缺失能力再训练策略或世界模型。内化须经世界模型预演与实测双重验证且不退化，危险约束不可破坏。
+   - [Thinker-RSI：递归自改进机器人全身控制](../../updates/2026-12-22/#thinker-rsi) · 2026-12-22
    - [SRS：引导精炼与候选选择](../../updates/2026-12-18/#srs) · 2026-12-18
    - [WB-RSI：冻结权重的全身自进化](../../updates/2026-12-16/#wb-rsi) · 2026-12-16
    - [WorldEdit：世界模型校验权重编辑](../../updates/2026-12-15/#worldedit) · 2026-12-15
@@ -118,7 +119,8 @@ toc = true
    - [AeroRSI：续飞验证式递归自改进](../../updates/2026-11-19/#aerorsi) · 2026-11-19
    - [智能体机器人自学习中的模型、技能、反馈与课程控制研究](../../updates/2026-11-12/#item-202) · 2026-11-12
    - [Rollback：世界模型中的经验回溯与策略改进](../../updates/2026-10-29/#rollback) · 2026-10-29
-4. **自动仿真审计**：自动生成环境、资产与轨迹不能只扩量；应优先扩空间结构分布，并审计去重、可解性、动作可验证性、来源追溯、物理执行与接触时序；失败修复须沉淀为物理类型化规则。
+4. **自动仿真审计**：自动生成环境、资产与轨迹不能只扩量；优先扩空间结构分布，审计去重、可解性、动作可验证性、来源追溯、物理执行与接触时序；成败经验沉淀为规则，随证据精炼或退役。
+   - [VibeArena：代码构建的自进化可执行世界](../../updates/2026-12-22/#vibearena) · 2026-12-22
    - [Harness²：智能体自主搭建机器人操控脚手架](../../updates/2026-12-22/#harness) · 2026-12-22
    - [INSPATIO-R2S2R：纯仿真零样本真机迁移](../../updates/2026-12-16/#inspatio-r2s2r) · 2026-12-16
    - [Echo-RoboWorld：动作条件机器人数据平台](../../updates/2026-12-15/#echo-roboworld) · 2026-12-15
@@ -248,7 +250,8 @@ toc = true
     - [RoboColosseum：大规模真实场景物理智能评测框架](../../updates/2026-11-05/#robocolosseum) · 2026-11-05
     - [Motubrain 2.0 开启 Physical AI 全流程训练直播](../../updates/2026-10-30/#motubrain-2-0-physical-ai) · 2026-10-30
     - [Gym-Anything-RT：视觉语言智能体实时交互评测基准](../../updates/2026-10-29/#gym-anything-rt) · 2026-10-29
-12. **信息边界闭合**：训练、评测与工具须闭合部署信息边界；额外条件只补充策略不可观察或推断的信息，且训练部署匹配。可验证奖励须覆盖过程证据并独立校准，防止优化验证器。
+12. **信息边界闭合**：训练、评测与工具须闭合部署信息边界；额外条件只补策略不可观察或推断信息，训练部署匹配。可验证奖励须覆盖过程证据并由异构监督者校准，蒸馏可降本，防止优化验证器。
+    - [VLM 评判器防机器人奖励作弊](../../updates/2026-12-22/#vlm) · 2026-12-22
     - [不可见动作信息条件化](../../updates/2026-12-18/#item-13) · 2026-12-18
     - [Robotic Reward-R1：先推理后评分的通用奖励](../../updates/2026-12-15/#robotic-reward-r1) · 2026-12-15
     - [EviPilot：证据支撑式具身后训练](../../updates/2026-12-05/#evipilot) · 2026-12-05
@@ -301,7 +304,7 @@ toc = true
     - [OVOGO：离线价值引导生成优化](../../updates/2026-11-25/#ovogo) · 2026-11-25
     - [JKO-GRPO：Wasserstein近端更新](../../updates/2026-11-25/#jko-grpo-wasserstein) · 2026-11-25
     - [强化学习扩展通用机器人策略的多任务改进能力](../../updates/2026-11-06/#item-25) · 2026-11-06
-<!-- experience-seen: 2026-12-15/echo-roboworld 2026-12-15/item-113 2026-12-15/opal 2026-12-15/opensauce 2026-12-15/repract 2026-12-15/reshaping-action-flow 2026-12-15/robotic-reward-r1 2026-12-15/superart 2026-12-15/thinker-rsi 2026-12-15/worldedit 2026-12-16/agencode 2026-12-16/atomharness 2026-12-16/auxgeowam 2026-12-16/gist 2026-12-16/inspatio-r2s2r 2026-12-16/lento-1-0 2026-12-16/mras-wm 2026-12-16/self-shot 2026-12-16/tam 2026-12-16/wb-rsi 2026-12-17/act2see 2026-12-17/arise 2026-12-17/capabilitybench 2026-12-17/glancer 2026-12-17/item-13 2026-12-17/item-19 2026-12-17/roborsibench 2026-12-17/touchcompass 2026-12-18/aoe 2026-12-18/athena 2026-12-18/cosmos-latent-policy 2026-12-18/embodied-safeworld 2026-12-18/item-13 2026-12-18/srs 2026-12-18/ttt-e2e 2026-12-19/cook-e 2026-12-19/iap 2026-12-19/pear-go 2026-12-19/persim-labs 2026-12-19/resoccer 2026-12-19/roboforcing 2026-12-22/harness -->
+<!-- experience-seen: 2026-12-15/echo-roboworld 2026-12-15/item-113 2026-12-15/opal 2026-12-15/opensauce 2026-12-15/repract 2026-12-15/reshaping-action-flow 2026-12-15/robotic-reward-r1 2026-12-15/superart 2026-12-15/thinker-rsi 2026-12-15/worldedit 2026-12-16/agencode 2026-12-16/atomharness 2026-12-16/auxgeowam 2026-12-16/gist 2026-12-16/inspatio-r2s2r 2026-12-16/lento-1-0 2026-12-16/mras-wm 2026-12-16/self-shot 2026-12-16/tam 2026-12-16/wb-rsi 2026-12-17/act2see 2026-12-17/arise 2026-12-17/capabilitybench 2026-12-17/glancer 2026-12-17/item-13 2026-12-17/item-19 2026-12-17/roborsibench 2026-12-17/touchcompass 2026-12-18/aoe 2026-12-18/athena 2026-12-18/cosmos-latent-policy 2026-12-18/embodied-safeworld 2026-12-18/item-13 2026-12-18/srs 2026-12-18/ttt-e2e 2026-12-19/cook-e 2026-12-19/iap 2026-12-19/pear-go 2026-12-19/persim-labs 2026-12-19/resoccer 2026-12-19/roboforcing 2026-12-22/harness 2026-12-22/thinker-rsi 2026-12-22/vibearena 2026-12-22/vlm -->
 <!-- research-experience:end -->
 
 ## 相关工作

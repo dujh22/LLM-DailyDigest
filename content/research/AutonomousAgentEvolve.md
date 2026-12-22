@@ -67,7 +67,8 @@ toc = true
 5. **执行环境与授权分离**：异步跨应用任务需要持续可用的独立执行环境与身份，并将连接、数据和操作权限细分授权，避免后台能力等同全权访问。
    - [Minis：零代码企业数字同事](../../updates/2026-12-11/#minis) · 2026-12-11
    - [dots：云电脑后台执行](../../updates/2026-11-20/#dots) · 2026-11-20
-6. **上下文资源化**：并发常驻任务应隔离、调度并验证合并上下文，而非依赖追加路由层；这能减少任务串扰与排队阻塞。
+6. **上下文并发控制**：并发常驻任务可在共享快照上投机执行、提交前以语义可交换性裁决合并，多数任务可交换故能安全并发提速；不可交换时再回退隔离调度，均优于追加路由层。
+   - [O-Machine：异步多任务智能体脚手架](../../updates/2026-12-22/#o-machine) · 2026-12-22
    - [ClonAct：无路由上下文虚拟化](../../updates/2026-11-20/#clonact) · 2026-11-20
 7. **副作用状态化约束**：安全策略应把外部触发载荷视为不可信，跨动作约束实际副作用与记忆复用，并对高风险动作设置人审；触发权不等于操作授权。
    - [Claude Code /ship：七日PR闭环跟进](../../updates/2026-12-17/#claude-code-ship-pr) · 2026-12-17
@@ -127,7 +128,7 @@ toc = true
     - [Proact-VL2：开放式主动交互强化学习](../../updates/2026-12-05/#proact-vl2) · 2026-12-05
     - [ρ-bench：角色智能体主动性评测](../../updates/2026-12-05/#bench) · 2026-12-05
     - [DriveStreamBench：用户条件驾驶流告警评测](../../updates/2026-12-02/#drivestreambench) · 2026-12-02
-<!-- experience-seen: 2026-12-12/claude-duet 2026-12-12/codex 2026-12-12/gpt-6-3-astra 2026-12-12/psival 2026-12-13/gpt-6-3-astra 2026-12-15/gemini-agent 2026-12-15/habitcontroller 2026-12-15/item-21 2026-12-15/workmem 2026-12-15/yimao 2026-12-16/simpl 2026-12-17/capabilitybench 2026-12-17/claude-code-ship-pr 2026-12-18/mojo 2026-12-19/aftd-lean 2026-12-19/chatgpt-dot 2026-12-19/cmwe 2026-12-19/lifearcbench 2026-12-19/proseek-bench 2026-12-19/proxiima 2026-12-19/tenet -->
+<!-- experience-seen: 2026-12-15/gemini-agent 2026-12-15/habitcontroller 2026-12-15/item-21 2026-12-15/workmem 2026-12-15/yimao 2026-12-16/simpl 2026-12-17/capabilitybench 2026-12-17/claude-code-ship-pr 2026-12-18/mojo 2026-12-19/aftd-lean 2026-12-19/chatgpt-dot 2026-12-19/cmwe 2026-12-19/lifearcbench 2026-12-19/proseek-bench 2026-12-19/proxiima 2026-12-19/tenet 2026-12-22/o-machine -->
 <!-- research-experience:end -->
 
 ## 相关工作

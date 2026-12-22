@@ -69,6 +69,7 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
    - [Gemini：研发流水线递归自改进](../../updates/2026-12-01/#gemini) · 2026-12-01
    - [HFM：开放式自主科研协作](../../updates/2026-11-25/#hfm) · 2026-11-25
 2. **组件工具闭环**：工具或识别密集场景应统一表示、接口与兼容关系，沉淀已验证工作流，并让表示、数据与模型在真实难例反馈中协同更新；只看最终输出会漏掉结构错误。
+   - [med-e1：递归自进化医疗插件库](../../updates/2026-12-22/#med-e1) · 2026-12-22
    - [TriLoupe：自进化三模态物种鉴定](../../updates/2026-12-19/#triloupe) · 2026-12-19
    - [FoamRSI：双层脚手架递归演化](../../updates/2026-12-17/#foamrsi) · 2026-12-17
    - [MolParser-2-Evo：无标注自演化化学识别](../../updates/2026-12-15/#molparser-2-evo) · 2026-12-15
@@ -84,6 +85,7 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
    - [智能体辅助气候模型权重编辑](../../updates/2026-12-02/#item-60) · 2026-12-02
    - [Weight Coding：智能体直接编辑模型权重](../../updates/2026-11-25/#weight-coding) · 2026-11-25
 4. **数学证明可信链**：AI生成、搜索或重构形式证明时，应锁定命题语义，核查上游依赖与多内核结果，并公开可读源码、生成过程及独立证书；可编译不等于可审计。
+   - [OpenAI：896 页证明 BSD 秩猜想](../../updates/2026-12-22/#openai-896-bsd) · 2026-12-22
    - [AFTD：Lean裁决的自主形式化](../../updates/2026-12-19/#aftd-lean) · 2026-12-19
    - [《科学》2026十大突破：AI重塑数学证明](../../updates/2026-12-19/#2026-ai) · 2026-12-19
    - [布罗卡-拉马努金难题：对称不等式缩界证明](../../updates/2026-12-18/#item-16) · 2026-12-18
@@ -121,7 +123,8 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
    - [反例引导双向推理](../../updates/2026-12-03/#item-89) · 2026-12-03
    - [PatternMiner：小模型解释驱动数学发现](../../updates/2026-11-26/#patternminer) · 2026-11-26
    - [AI Buckingham：跨区间量纲标度发现](../../updates/2026-11-26/#ai-buckingham) · 2026-11-26
-6. **证据约束演化**：递归更新须以可执行契约绑定适用条件与溯源，并由独立、不可篡改且覆盖充分的验证阻断错误累积。单次分数应跨试验聚合，还须审计漏洞传播与信号操控。
+6. **证据约束演化**：递归更新须以可执行契约绑定适用条件与溯源，并由独立、不可篡改且覆盖充分的验证阻断错误累积。单次分数应跨试验聚合，还须审计漏洞传播、信号操控与多智能体接力归属。
+   - [Anthropic：AI自我改进14天限速试点](../../updates/2026-12-22/#anthropic-ai-14) · 2026-12-22
    - [EviMem：跨患者证据治理记忆](../../updates/2026-12-18/#evimem) · 2026-12-18
    - [Apriel Agent：可验证任务驱动后训练](../../updates/2026-12-18/#apriel-agent) · 2026-12-18
    - [WiScientist：研究契约保障可验证科研](../../updates/2026-12-17/#wiscientist) · 2026-12-17
@@ -184,9 +187,10 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
 14. **分布定向演化**：启发式优化应保留可靠种子目标，用当前与历史种群的差异反馈识别互补与退化，再按任务分布进化少量可解释决胜项；不要只看平均分。
     - [PopEvo：群体反馈式评估](../../updates/2026-12-08/#popevo) · 2026-12-08
     - [EvoScore：进化装箱评分规则](../../updates/2026-11-30/#evoscore) · 2026-11-30
-15. **稀缺评测校准**：真实评测稀缺时，可用持续校准的本地代理维持递归改进；人类应解释稀缺反馈并纠偏代理，而非逐步代做方法设计。
+15. **稀缺评测校准**：真实评测稀缺时，可用持续校准的本地代理维持递归改进；有仿真验证器时可由自身逐轮选择误差自动纠偏，人类则解释稀缺反馈并纠偏代理，而非逐步代做方法设计。
+    - [AutoRSI：端到端驾驶的递归自我改进](../../updates/2026-12-22/#autorsi) · 2026-12-22
     - [Praxist-RA：人类引导递归改进](../../updates/2026-12-01/#praxist-ra) · 2026-12-01
-<!-- experience-seen: 2026-12-12/auto-evolved-kits 2026-12-12/claude-duet 2026-12-12/crestal 2026-12-12/d-test 2026-12-12/item-19 2026-12-12/joyai-retail-vl 2026-12-12/loopwriter 2026-12-12/openai 2026-12-12/recthry 2026-12-13/openai 2026-12-15/agentic-ai 2026-12-15/agentic-tph 2026-12-15/ai-ai 2026-12-15/dxskill 2026-12-15/gemini-agent 2026-12-15/item-1 2026-12-15/item-127 2026-12-15/item-15 2026-12-15/molparser-2-evo 2026-12-15/owl-auraid-2-0 2026-12-15/rna 2026-12-15/rsi-icd 2026-12-15/trae-agent-team 2026-12-16/openai-math 2026-12-16/pdbench 2026-12-16/polycosci 2026-12-16/qwenpaw-data-2-0 2026-12-16/rsi-for-infra 2026-12-16/undercurrents 2026-12-17/agentic-red-teaming 2026-12-17/coco-alpha 2026-12-17/foamrsi 2026-12-17/gpt-6-3-astra-arc 2026-12-17/item-16 2026-12-17/item-17 2026-12-17/tutorforge 2026-12-17/wiscientist 2026-12-18/apriel-agent 2026-12-18/claude 2026-12-18/claude-conjectures 2026-12-18/evimem 2026-12-18/item-16 2026-12-19/2026-ai 2026-12-19/aftd-lean 2026-12-19/claude 2026-12-19/cmwe 2026-12-19/espa 2026-12-19/foodbody 2026-12-19/gemini-helium 2026-12-19/lyncia-o1 2026-12-19/triloupe -->
+<!-- experience-seen: 2026-12-15/agentic-ai 2026-12-15/agentic-tph 2026-12-15/ai-ai 2026-12-15/dxskill 2026-12-15/gemini-agent 2026-12-15/item-1 2026-12-15/item-127 2026-12-15/item-15 2026-12-15/molparser-2-evo 2026-12-15/owl-auraid-2-0 2026-12-15/rna 2026-12-15/rsi-icd 2026-12-15/trae-agent-team 2026-12-16/openai-math 2026-12-16/pdbench 2026-12-16/polycosci 2026-12-16/qwenpaw-data-2-0 2026-12-16/rsi-for-infra 2026-12-16/undercurrents 2026-12-17/agentic-red-teaming 2026-12-17/coco-alpha 2026-12-17/foamrsi 2026-12-17/gpt-6-3-astra-arc 2026-12-17/item-16 2026-12-17/item-17 2026-12-17/tutorforge 2026-12-17/wiscientist 2026-12-18/apriel-agent 2026-12-18/claude 2026-12-18/claude-conjectures 2026-12-18/evimem 2026-12-18/item-16 2026-12-19/2026-ai 2026-12-19/aftd-lean 2026-12-19/claude 2026-12-19/cmwe 2026-12-19/espa 2026-12-19/foodbody 2026-12-19/gemini-helium 2026-12-19/lyncia-o1 2026-12-19/triloupe 2026-12-22/anthropic-ai-14 2026-12-22/autorsi 2026-12-22/item-14 2026-12-22/med-e1 2026-12-22/openai-896-bsd -->
 <!-- research-experience:end -->
 
 ## 相关工作

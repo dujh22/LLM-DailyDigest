@@ -101,7 +101,8 @@ toc = true
    - [Meta提出路由式持续学习架构Routed CL](../../updates/2026-11-03/#meta-routed-cl) · 2026-11-03
    - [CaRE：扩展至300+任务的持续学习架构](../../updates/2026-11-03/#care-300) · 2026-11-03
    - [CaLLM：基于非参数适配器路由的持续适应](../../updates/2026-10-29/#callm) · 2026-10-29
-4. **更新前控险后巩固**：持续更新前先界定行为变化、分布重叠与覆盖风险；更新中按技能方向或坐标冲突定向保护，以表征几何预警泛化停滞；更新后回放并验域外累积能力。
+4. **更新前控险后巩固**：持续更新前先界定行为变化、分布重叠与覆盖风险；更新中按技能方向、坐标冲突或跨任务熵梯度对齐做定向投影保护，以表征几何预警泛化停滞；更新后回放并验域外累积能力。
+   - [L-IPG：熵正交投影防跨任务坍缩](../../updates/2026-12-22/#l-ipg) · 2026-12-22
    - [Tangent Geometry：切线几何预判微调遗忘](../../updates/2026-12-19/#tangent-geometry) · 2026-12-19
    - [R2G：结构排斥加速顿悟泛化](../../updates/2026-12-17/#r2g) · 2026-12-17
    - [GSD：梯度技能方向防遗忘](../../updates/2026-12-17/#gsd) · 2026-12-17
@@ -145,7 +146,8 @@ toc = true
    - [DRAP：面向物理 AI 持续学习的动力学风险自适应可塑性](../../updates/2026-11-06/#drap-ai) · 2026-11-06
    - [Google「睡眠框架」缓解大模型灾难性遗忘](../../updates/2026-10-31/#google) · 2026-10-31
    - [Google 为大模型引入「睡眠」机制，缓解灾难性遗忘](../../updates/2026-10-30/#google) · 2026-10-30
-5. **选择性自训练适应**：测试时更新须先元训练可从纠错获益的初始化，再筛查样本、核验方向并按任务与分布校准强度；信号可来自伪标签、语义约束、可验证变化或失败反馈，无可靠信号则不更新。
+5. **选择性自训练适应**：测试时更新须先元训练可从纠错获益的初始化，再筛查样本、核验方向、按任务分布校准强度；信号可来自伪标签、可验证变化或失败反馈，仅当修正跨查询一致且收益为正才内化。
+   - [Latch：选择性演化时机预测](../../updates/2026-12-22/#latch) · 2026-12-22
    - [Experience Updater：样例聚合式单层适配](../../updates/2026-12-19/#experience-updater) · 2026-12-19
    - [TTT-E2E：稀疏纠错式测试时训练](../../updates/2026-12-18/#ttt-e2e) · 2026-12-18
    - [Hebbian Update：推理时关联学习](../../updates/2026-12-17/#hebbian-update) · 2026-12-17
@@ -217,14 +219,16 @@ toc = true
    - [RLVR 训练中的首因偏差](../../updates/2026-11-06/#rlvr) · 2026-11-06
    - [ReSI-Math：探索可恢复能力边界以高效提升数学推理](../../updates/2026-11-06/#resi-math) · 2026-11-06
 8. **同时报告采样曲线**：RLVR提升pass@1可能伴随覆盖坍缩和pass@k反转；应区分格式与正确性，报告跨种子、提示和解码条件的完整采样曲线，并用正则或重置参考策略保覆盖。
+   - [L-IPG：熵正交投影防跨任务坍缩](../../updates/2026-12-22/#l-ipg) · 2026-12-22
    - [精确运气基线判别能力扩展](../../updates/2026-12-15/#item-128) · 2026-12-15
    - [小模型RLVR：多维评测揭示隐性失效](../../updates/2026-12-05/#rlvr-2) · 2026-12-05
    - [Beyond Sharpening：适当评分策略优化](../../updates/2026-12-01/#beyond-sharpening) · 2026-12-01
    - [后训练策略优化理论：覆盖坍缩与参考策略重置](../../updates/2026-11-12/#item-64) · 2026-11-12
    - [KAPPO：控制 LLM 后训练中的策略锐化](../../updates/2026-11-06/#kappo-llm) · 2026-11-06
    - [RLVR 无免费午餐：pass@1 提升必付出 pass@k 代价](../../updates/2026-10-30/#rlvr-pass-1-pass-k) · 2026-10-30
-9. **核验推理机制泛化**：高分或扰动后降分可能源于污染、答案先验、契约负担、标注错误、信息不可读或沙箱与部署脱节；应以隔离新题、等价变换和因果干预分离核心能力与接口遵循，再验难度外推。
+9. **核验推理机制泛化**：高分或扰动后降分可能源于污染、答案先验、契约负担、标注错误或沙箱部署脱节；应以隔离新题、等价变换、因果干预或注入反世界规则分离核心能力与接口遵循，再验难度外推。
    - [TwinEnv-Bench：环境适应的反事实双沙箱评测](../../updates/2026-12-22/#twinenv-bench) · 2026-12-22
+   - [OOWD：反世界规则泛化评测](../../updates/2026-12-22/#oowd) · 2026-12-22
    - [Sage Evolve：黑盒动态观测自进化](../../updates/2026-12-17/#sage-evolve) · 2026-12-17
    - [架构与规模感知的代码记忆诊断](../../updates/2026-12-17/#item-32) · 2026-12-17
    - [ARMA：尺度等变三维度量](../../updates/2026-12-17/#arma) · 2026-12-17
@@ -324,7 +328,7 @@ toc = true
     - [SelfImprove-Bench：自改进智能体泛化能力评测](../../updates/2026-11-06/#selfimprove-bench) · 2026-11-06
     - [SARBLOH：空间感知主导 ARC-AGI-3 交互推理](../../updates/2026-11-06/#sarbloh-arc-agi-3) · 2026-11-06
     - [规模化 ConceptARC：评估推理模型的概念理解](../../updates/2026-11-06/#conceptarc) · 2026-11-06
-<!-- experience-seen: 2026-12-15/astraforge 2026-12-15/beyond-loop-escape 2026-12-15/delay-aware-opd 2026-12-15/illusion-of-progress 2026-12-15/in-place-ttt 2026-12-15/item-106 2026-12-15/item-128 2026-12-15/item-64 2026-12-15/ra-eval 2026-12-15/roar 2026-12-15/rsi-drift 2026-12-15/rsi-verifier 2026-12-15/sza 2026-12-15/tasr 2026-12-15/variable-loop-transformer 2026-12-16/compass 2026-12-16/freta 2026-12-16/manifold-recrystallization 2026-12-16/mras-wm 2026-12-16/post-training-arithmetic 2026-12-16/tam 2026-12-16/videogym 2026-12-17/arma 2026-12-17/borsi 2026-12-17/coordinate-mortality 2026-12-17/gpt-6-3-astra-arc 2026-12-17/gsd 2026-12-17/hebbian-update 2026-12-17/item-32 2026-12-17/item-69 2026-12-17/morl 2026-12-17/r2g 2026-12-17/roborsibench 2026-12-17/sage-evolve 2026-12-17/soft 2026-12-17/when-does-continual-learning-require-lea 2026-12-18/item-36 2026-12-18/ttt-e2e 2026-12-19/arc-agi-3d 2026-12-19/energygradmem 2026-12-19/experience-updater 2026-12-19/ffm 2026-12-19/tangent-geometry 2026-12-19/ttt 2026-12-22/twinenv-bench -->
+<!-- experience-seen: 2026-12-15/astraforge 2026-12-15/beyond-loop-escape 2026-12-15/delay-aware-opd 2026-12-15/illusion-of-progress 2026-12-15/in-place-ttt 2026-12-15/item-106 2026-12-15/item-128 2026-12-15/item-64 2026-12-15/ra-eval 2026-12-15/roar 2026-12-15/rsi-drift 2026-12-15/rsi-verifier 2026-12-15/sza 2026-12-15/tasr 2026-12-15/variable-loop-transformer 2026-12-16/compass 2026-12-16/freta 2026-12-16/manifold-recrystallization 2026-12-16/mras-wm 2026-12-16/post-training-arithmetic 2026-12-16/tam 2026-12-16/videogym 2026-12-17/arma 2026-12-17/borsi 2026-12-17/coordinate-mortality 2026-12-17/gpt-6-3-astra-arc 2026-12-17/gsd 2026-12-17/hebbian-update 2026-12-17/item-32 2026-12-17/item-69 2026-12-17/morl 2026-12-17/r2g 2026-12-17/roborsibench 2026-12-17/sage-evolve 2026-12-17/soft 2026-12-17/when-does-continual-learning-require-lea 2026-12-18/item-36 2026-12-18/ttt-e2e 2026-12-19/arc-agi-3d 2026-12-19/energygradmem 2026-12-19/experience-updater 2026-12-19/ffm 2026-12-19/tangent-geometry 2026-12-19/ttt 2026-12-22/l-ipg 2026-12-22/latch 2026-12-22/oowd 2026-12-22/twinenv-bench -->
 <!-- research-experience:end -->
 
 ## 相关工作

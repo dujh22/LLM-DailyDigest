@@ -80,6 +80,7 @@ toc = true
    - [PyRUA-DataFarm：LLM 远程操作者驱动的真实场景机器人数据采集](../../updates/2026-11-06/#pyrua-datafarm-llm) · 2026-11-06
    - [WorkFactory：将职业意图转化为可执行任务以规模化训练智能体](../../updates/2026-10-29/#workfactory) · 2026-10-29
 4. **可验证闭环供数**：递归训练应优先生成答案可由执行规则或独立逆向观测验证、且可修复的任务；这类闭环能在无教师场景下减少错误累积。
+   - [WitnessPlay：验证器反事实变异自博弈](../../updates/2026-12-22/#witnessplay) · 2026-12-22
    - [Apriel Agent：可验证任务驱动后训练](../../updates/2026-12-18/#apriel-agent) · 2026-12-18
    - [VisualReasoningGym：自适应可验证题目生成](../../updates/2026-12-17/#visualreasoninggym) · 2026-12-17
    - [RuleZero：规则优先视觉自博弈](../../updates/2026-12-17/#rulezero) · 2026-12-17
@@ -104,6 +105,7 @@ toc = true
    - [A-RSI：零数据多模态递归自我改进的自适应任务刷新](../../updates/2026-10-31/#a-rsi) · 2026-10-31
 5. **靶向合成并刷新题池**：零外部数据时可围绕目标能力卡及当前未知边界自合成问题与工具轨迹，再按有效优势、正确率变化、模型分歧或风险预测刷新，避免静态题池失效。
    - [RTE：按模型弱点递归构建任务](../../updates/2026-12-22/#rte) · 2026-12-22
+   - [DOVAS：优化感知的动态数据选择](../../updates/2026-12-22/#dovas) · 2026-12-22
    - [VisualReasoningGym：自适应可验证题目生成](../../updates/2026-12-17/#visualreasoninggym) · 2026-12-17
    - [VideoFoundry：自演化视频数据引擎](../../updates/2026-12-17/#videofoundry) · 2026-12-17
    - [Agentic CPT：能力卡驱动持续预训练](../../updates/2026-12-16/#agentic-cpt) · 2026-12-16
@@ -143,7 +145,8 @@ toc = true
    - [固定预算下的数据选择价值](../../updates/2026-12-03/#item-98) · 2026-12-03
    - [GUIDE：下游任务驱动评估](../../updates/2026-12-01/#guide) · 2026-12-01
    - [数据策展究竟提升上限还是加速训练？](../../updates/2026-10-29/#item-73) · 2026-10-29
-8. **真实与基座双锚定**：递归自消费的退化来自模型、采样器与训练规则耦合；应保留真实或基座锚点，持续噪声下还须按真实占比平方累计核验有效样本量，并审计覆盖与特征漂移。
+8. **真实与基座双锚定**：递归自消费的退化来自模型、采样器与训练规则耦合；应保留真实或基座锚点——教师概率为权重下界、样本只估残差可保住尾部；持续噪声下按真实占比平方核验样本量并审计覆盖与特征漂移。
+   - [残差验证器权重蒸馏：抑制自训练模型坍缩](../../updates/2026-12-22/#item-67) · 2026-12-22
    - [Filter, Learn, Anchor：锚定式验证转移扩增](../../updates/2026-12-19/#filter-learn-anchor) · 2026-12-19
    - [自消费训练：匹配洁净PAC率的条件](../../updates/2026-12-15/#pac) · 2026-12-15
    - [Echo-RoboWorld：动作条件机器人数据平台](../../updates/2026-12-15/#echo-roboworld) · 2026-12-15
@@ -211,7 +214,8 @@ toc = true
     - [视觉语言模型中的潜意识学习与隐性偏好迁移](../../updates/2026-11-13/#item-14) · 2026-11-13
     - [批量生成具有意外副作用的训练数据](../../updates/2026-11-08/#item-46) · 2026-11-08
     - [SimpleLoRIF：沿梯度追溯安全性退化的训练数据](../../updates/2026-11-03/#simplelorif) · 2026-11-03
-15. **失败驱动反向供数**：把可诊断弱项或失败步骤转成定向分叉、扰动样本或修复轨迹；无法诊断时可检索跨任务已验证动作救援，回灌前后分别核验标签捷径、真实修复与跨任务退化。
+15. **失败驱动反向供数**：把可诊断弱项或失败步骤转成定向分叉、扰动样本或修复轨迹，用验证器反事实变异确定性复现失败、替代语言评判；无法诊断时检索跨任务已验证动作救援，回灌前后核验标签捷径与跨任务退化。
+    - [WitnessPlay：验证器反事实变异自博弈](../../updates/2026-12-22/#witnessplay) · 2026-12-22
     - [RTE：按模型弱点递归构建任务](../../updates/2026-12-22/#rte) · 2026-12-22
     - [EvoSynth：能力诊断式数据自演化](../../updates/2026-12-19/#evosynth) · 2026-12-19
     - [InnovatorVL-v2：全流程多模态数据策展](../../updates/2026-12-17/#innovatorvl-v2) · 2026-12-17
@@ -226,7 +230,7 @@ toc = true
     - [PhysLoop：以 LLM 物理认知驱动视频生成模型自我改进](../../updates/2026-11-14/#physloop-llm) · 2026-11-14
     - [EDGAR：以合成失败样本高效优化高斯化身](../../updates/2026-11-08/#edgar) · 2026-11-08
     - [PROVE：自博弈视觉-语言验证器的组合理解训练](../../updates/2026-11-06/#prove) · 2026-11-06
-<!-- experience-seen: 2026-12-15/aware 2026-12-15/echo-roboworld 2026-12-15/harvest 2026-12-15/item-64 2026-12-15/molparser-2-evo 2026-12-15/n3-266b-base 2026-12-15/pac 2026-12-15/ra-eval 2026-12-15/sens 2026-12-15/siliconcoder 2026-12-15/variable-loop-transformer 2026-12-16/agentic-cpt 2026-12-16/inspatio-r2s2r 2026-12-16/mincpsd 2026-12-16/openocrv2 2026-12-17/innovatorvl-v2 2026-12-17/rulezero 2026-12-17/videofoundry 2026-12-17/visualreasoninggym 2026-12-18/apriel-agent 2026-12-19/davinci-searcher 2026-12-19/evosynth 2026-12-19/filter-learn-anchor 2026-12-19/iap 2026-12-19/skipband 2026-12-22/rte 2026-12-22/web2longtraj -->
+<!-- experience-seen: 2026-12-15/aware 2026-12-15/echo-roboworld 2026-12-15/harvest 2026-12-15/item-64 2026-12-15/molparser-2-evo 2026-12-15/n3-266b-base 2026-12-15/pac 2026-12-15/ra-eval 2026-12-15/sens 2026-12-15/siliconcoder 2026-12-15/variable-loop-transformer 2026-12-16/agentic-cpt 2026-12-16/inspatio-r2s2r 2026-12-16/mincpsd 2026-12-16/openocrv2 2026-12-17/innovatorvl-v2 2026-12-17/rulezero 2026-12-17/videofoundry 2026-12-17/visualreasoninggym 2026-12-18/apriel-agent 2026-12-19/davinci-searcher 2026-12-19/evosynth 2026-12-19/filter-learn-anchor 2026-12-19/iap 2026-12-19/skipband 2026-12-22/dovas 2026-12-22/item-67 2026-12-22/rte 2026-12-22/web2longtraj 2026-12-22/witnessplay -->
 <!-- research-experience:end -->
 
 ## 相关工作
