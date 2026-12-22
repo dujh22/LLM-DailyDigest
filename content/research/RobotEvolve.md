@@ -291,7 +291,8 @@ toc = true
     - [JustRUA：GPT-6 机器人操作智能体的受控研究](../../updates/2026-11-14/#justrua-gpt-6) · 2026-11-14
     - [REA：异步脑-小脑控制的路由式具身智能体运行时](../../updates/2026-11-03/#rea) · 2026-11-03
     - [OSWAM：单步动作生成的世界动作模型](../../updates/2026-11-03/#oswam) · 2026-11-03
-15. **策略强化协同**：扩数据不应按时长均匀：预训练优化质量、多样性与配比；少量示范作缺失技能素材而非轨迹复制，种子化自主玩耍或微练习采数，塑造可从稀疏纠错适应的初始化。后训练按失败补缺、信赖域更新。
+15. **策略强化协同**：扩数据不应按时长均匀：预训练优化质量、多样性与配比；少量示范作缺失技能素材而非轨迹复制，种子化自主玩耍或微练习采数，塑造可从稀疏纠错适应的初始化。后训练按失败补缺、信赖域更新；但当任务与动作本身是可执行代码时，纯二值奖励的多轮RL即可免示教从头训练——瓶颈在动作表示而非数据规模。
+    - [PRIME：可编程物理世界多轮强化学习](../../updates/2026-12-22/#prime) · 2026-12-22
     - [AALS-1T：单演示自主习得操作技能](../../updates/2026-12-22/#aals-1t) · 2026-12-22
     - [IAP：模仿式自主玩耍采数](../../updates/2026-12-19/#iap) · 2026-12-19
     - [TTT-E2E：稀疏纠错式测试时训练](../../updates/2026-12-18/#ttt-e2e) · 2026-12-18
@@ -309,7 +310,7 @@ toc = true
     - [OVOGO：离线价值引导生成优化](../../updates/2026-11-25/#ovogo) · 2026-11-25
     - [JKO-GRPO：Wasserstein近端更新](../../updates/2026-11-25/#jko-grpo-wasserstein) · 2026-11-25
     - [强化学习扩展通用机器人策略的多任务改进能力](../../updates/2026-11-06/#item-25) · 2026-11-06
-<!-- experience-seen: 2026-12-15/echo-roboworld 2026-12-15/item-113 2026-12-15/opal 2026-12-15/opensauce 2026-12-15/repract 2026-12-15/reshaping-action-flow 2026-12-15/robotic-reward-r1 2026-12-15/superart 2026-12-15/thinker-rsi 2026-12-15/worldedit 2026-12-16/agencode 2026-12-16/atomharness 2026-12-16/auxgeowam 2026-12-16/gist 2026-12-16/inspatio-r2s2r 2026-12-16/lento-1-0 2026-12-16/mras-wm 2026-12-16/self-shot 2026-12-16/tam 2026-12-16/wb-rsi 2026-12-17/act2see 2026-12-17/arise 2026-12-17/capabilitybench 2026-12-17/glancer 2026-12-17/item-13 2026-12-17/item-19 2026-12-17/roborsibench 2026-12-17/touchcompass 2026-12-18/aoe 2026-12-18/athena 2026-12-18/cosmos-latent-policy 2026-12-18/embodied-safeworld 2026-12-18/item-13 2026-12-18/srs 2026-12-18/ttt-e2e 2026-12-19/cook-e 2026-12-19/iap 2026-12-19/pear-go 2026-12-19/persim-labs 2026-12-19/resoccer 2026-12-19/roboforcing 2026-12-22/aals-1t 2026-12-22/harness 2026-12-22/thinker-rsi 2026-12-22/vibearena 2026-12-22/vlm 2026-12-22/wbc-agent -->
+<!-- experience-seen: 2026-12-15/echo-roboworld 2026-12-15/item-113 2026-12-15/opal 2026-12-15/opensauce 2026-12-15/repract 2026-12-15/reshaping-action-flow 2026-12-15/robotic-reward-r1 2026-12-15/superart 2026-12-15/thinker-rsi 2026-12-15/worldedit 2026-12-16/agencode 2026-12-16/atomharness 2026-12-16/auxgeowam 2026-12-16/gist 2026-12-16/inspatio-r2s2r 2026-12-16/lento-1-0 2026-12-16/mras-wm 2026-12-16/self-shot 2026-12-16/tam 2026-12-16/wb-rsi 2026-12-17/act2see 2026-12-17/arise 2026-12-17/capabilitybench 2026-12-17/glancer 2026-12-17/item-13 2026-12-17/item-19 2026-12-17/roborsibench 2026-12-17/touchcompass 2026-12-18/aoe 2026-12-18/athena 2026-12-18/cosmos-latent-policy 2026-12-18/embodied-safeworld 2026-12-18/item-13 2026-12-18/srs 2026-12-18/ttt-e2e 2026-12-19/cook-e 2026-12-19/iap 2026-12-19/pear-go 2026-12-19/persim-labs 2026-12-19/resoccer 2026-12-19/roboforcing 2026-12-22/aals-1t 2026-12-22/harness 2026-12-22/prime 2026-12-22/thinker-rsi 2026-12-22/vibearena 2026-12-22/vlm 2026-12-22/wbc-agent -->
 <!-- research-experience:end -->
 
 ## 相关工作

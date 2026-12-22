@@ -182,7 +182,8 @@ toc = true
    - [Embodied First Exam：编码智能体具身控制综合评测](../../updates/2026-11-12/#embodied-first-exam) · 2026-11-12
    - [RoboColosseum：大规模真实场景物理智能评测框架](../../updates/2026-11-05/#robocolosseum) · 2026-11-05
    - [Motubrain 2.0 开启 Physical AI 全流程训练直播](../../updates/2026-10-30/#motubrain-2-0-physical-ai) · 2026-10-30
-7. **瓶颈驱动策略适配**：统一预算下没有课程、搜索域或控制策略稳定占优；先定位瓶颈，再按失败证据切换候选家族或路由通用、专用、免训练路径，避免在局部域盲目加练。
+7. **瓶颈驱动策略适配**：统一预算下课程、搜索域、控制策略无稳定占优；先定位瓶颈再路由，瓶颈常在动作表示而非数据——任务与动作皆程序时，二值奖励多轮 RL 即可让 VLM 涌现测量-规划-验证。
+   - [PRIME：可编程物理世界多轮强化学习](../../updates/2026-12-22/#prime) · 2026-12-22
    - [灵巧操作：分层策略与接触执行](../../updates/2026-12-17/#item-13) · 2026-12-17
    - [PolyCoSci：循环反馈式聚合物发现](../../updates/2026-12-16/#polycosci) · 2026-12-16
    - [RePract：自适应练习驱动装配恢复](../../updates/2026-12-15/#repract) · 2026-12-15
@@ -348,6 +349,7 @@ toc = true
     - [Jev-AD：基于语言世界模型的安全自动驾驶](../../updates/2026-11-06/#jev-ad) · 2026-11-06
 14. **可执行仿真验真**：物理内容与科研进展以可测量、可执行结构为契约；文献前沿作动态基线，程序验证增量、因果与意图保持，证据不足则拒绝认证；研究者守住目标与评估，研发闭环可交给智能体。
     - [ThermArena：智能体自主完成热模型研发](../../updates/2026-12-22/#thermarena) · 2026-12-22
+    - [PRIME：可编程物理世界多轮强化学习](../../updates/2026-12-22/#prime) · 2026-12-22
     - [HiDream Video：因果绑定与可编程世界](../../updates/2026-12-16/#hidream-video) · 2026-12-16
     - [OpenPhysics-Bench：可验证物理科研评测](../../updates/2026-12-15/#openphysics-bench) · 2026-12-15
     - [DriveVerse：闭环驾驶世界模型](../../updates/2026-12-13/#driveverse) · 2026-12-13
@@ -371,7 +373,7 @@ toc = true
 15. **检索基线先行**：评估VLA学习或自进化前应先做近邻动作复用基线；高分可能来自演示检索，而非形成了可迁移的新策略。
     - [MXI-MemICL：自检索交互记忆](../../updates/2026-11-25/#mxi-memicl) · 2026-11-25
     - [VLA 有多少能力来自 kNN 检索？](../../updates/2026-11-12/#vla-knn) · 2026-11-12
-<!-- experience-seen: 2026-12-15/astraforge 2026-12-15/echo-roboworld 2026-12-15/fermata 2026-12-15/habitcontroller 2026-12-15/item-113 2026-12-15/lento-1-0 2026-12-15/livespace 2026-12-15/opal 2026-12-15/openphysics-bench 2026-12-15/pfe 2026-12-15/repract 2026-12-15/reshaping-action-flow 2026-12-15/robotic-reward-r1 2026-12-15/superart 2026-12-15/worldedit 2026-12-16/agencode 2026-12-16/apxinf-race 2026-12-16/archeone-3d 2026-12-16/atomharness 2026-12-16/auxgeowam 2026-12-16/constructionbench 2026-12-16/hidream-video 2026-12-16/inspatio-r2s2r 2026-12-16/lento-1-0 2026-12-16/polycosci 2026-12-16/wb-rsi 2026-12-17/act2see 2026-12-17/anneal 2026-12-17/arma 2026-12-17/capabilitybench 2026-12-17/edge-expert-vla 2026-12-17/effective-physics 2026-12-17/glancer 2026-12-17/item-13 2026-12-17/item-19 2026-12-17/roborsibench 2026-12-17/touchcompass 2026-12-18/aoe 2026-12-18/athena 2026-12-18/cosmos-latent-policy 2026-12-18/embodied-safeworld 2026-12-18/ttt-e2e 2026-12-19/arc-agi-3d 2026-12-19/iap 2026-12-19/persim-labs 2026-12-19/refit 2026-12-19/resoccer 2026-12-19/roboforcing 2026-12-22/thermarena 2026-12-22/thinker-rsi -->
+<!-- experience-seen: 2026-12-15/astraforge 2026-12-15/echo-roboworld 2026-12-15/fermata 2026-12-15/habitcontroller 2026-12-15/item-113 2026-12-15/lento-1-0 2026-12-15/livespace 2026-12-15/opal 2026-12-15/openphysics-bench 2026-12-15/pfe 2026-12-15/repract 2026-12-15/reshaping-action-flow 2026-12-15/robotic-reward-r1 2026-12-15/superart 2026-12-15/worldedit 2026-12-16/agencode 2026-12-16/apxinf-race 2026-12-16/archeone-3d 2026-12-16/atomharness 2026-12-16/auxgeowam 2026-12-16/constructionbench 2026-12-16/hidream-video 2026-12-16/inspatio-r2s2r 2026-12-16/lento-1-0 2026-12-16/polycosci 2026-12-16/wb-rsi 2026-12-17/act2see 2026-12-17/anneal 2026-12-17/arma 2026-12-17/capabilitybench 2026-12-17/edge-expert-vla 2026-12-17/effective-physics 2026-12-17/glancer 2026-12-17/item-13 2026-12-17/item-19 2026-12-17/roborsibench 2026-12-17/touchcompass 2026-12-18/aoe 2026-12-18/athena 2026-12-18/cosmos-latent-policy 2026-12-18/embodied-safeworld 2026-12-18/ttt-e2e 2026-12-19/arc-agi-3d 2026-12-19/iap 2026-12-19/persim-labs 2026-12-19/refit 2026-12-19/resoccer 2026-12-19/roboforcing 2026-12-22/prime 2026-12-22/thermarena 2026-12-22/thinker-rsi -->
 <!-- research-experience:end -->
 
 ## 相关工作

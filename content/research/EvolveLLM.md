@@ -52,7 +52,8 @@ EvolveLLM 是关于**大语言模型自我进化 / 自我改进**的通用研究
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **可审计改进闭环**：递归改进宜以改进能力而非任务表现为进化目标，须记录知识状态与失败归因；以与训练隔离、动态刷新的黑盒外评检验跨模型与环境迁移，固定基准单轮提分不能证明可累积自增强。
+1. **可审计改进闭环**：递归改进宜以改进能力而非任务表现为进化目标；单独有益的机制共享学习者可联合致受保护目标退化而自评仍显示进展，审计须以耦合系统为单位，辅以路径分解与隔离外评。
+   - [RSD：多机制耦合致递归自退化](../../updates/2026-12-22/#rsd) · 2026-12-22
    - [R^3：改写改进者自身的递归自改进](../../updates/2026-12-22/#r-3) · 2026-12-22
    - [Sage Evolve：黑盒动态观测自进化](../../updates/2026-12-17/#sage-evolve) · 2026-12-17
    - [Variable-Loop Transformer：深层自教浅层](../../updates/2026-12-15/#variable-loop-transformer) · 2026-12-15
@@ -270,7 +271,7 @@ EvolveLLM 是关于**大语言模型自我进化 / 自我改进**的通用研究
     - [CoEvoBench：模型与脚手架协同演化](../../updates/2026-11-23/#coevobench) · 2026-11-23
     - [Piccolo：模型数据协同自进化](../../updates/2026-11-20/#piccolo) · 2026-11-20
     - [Evo²：权重与Harness协同进化](../../updates/2026-11-20/#evo-harness) · 2026-11-20
-<!-- experience-seen: 2026-12-15/astraforge 2026-12-15/aware 2026-12-15/deepseek-v4-1-flash-1214 2026-12-15/delay-aware-opd 2026-12-15/item-129 2026-12-15/m-rsi 2026-12-15/ra-eval 2026-12-15/rubric-as-a-variable 2026-12-15/sens 2026-12-15/tasr 2026-12-15/variable-loop-transformer 2026-12-15/waverl 2026-12-16/core-alignment 2026-12-16/zevo 2026-12-17/coordinate-mortality 2026-12-17/evodrl 2026-12-17/gsd 2026-12-17/hebbian-update 2026-12-17/mbcc 2026-12-17/rulezero 2026-12-17/sage-evolve 2026-12-17/when-does-continual-learning-require-lea 2026-12-17/wsp 2026-12-19/filter-learn-anchor 2026-12-19/item-95 2026-12-19/kwen 2026-12-19/safer 2026-12-19/tangent-geometry 2026-12-21/item-3 2026-12-22/evera 2026-12-22/groupot 2026-12-22/item-67 2026-12-22/l-ipg 2026-12-22/r-3 2026-12-22/ripple 2026-12-22/skill -->
+<!-- experience-seen: 2026-12-15/astraforge 2026-12-15/aware 2026-12-15/deepseek-v4-1-flash-1214 2026-12-15/delay-aware-opd 2026-12-15/item-129 2026-12-15/m-rsi 2026-12-15/ra-eval 2026-12-15/rubric-as-a-variable 2026-12-15/sens 2026-12-15/tasr 2026-12-15/variable-loop-transformer 2026-12-15/waverl 2026-12-16/core-alignment 2026-12-16/zevo 2026-12-17/coordinate-mortality 2026-12-17/evodrl 2026-12-17/gsd 2026-12-17/hebbian-update 2026-12-17/mbcc 2026-12-17/rulezero 2026-12-17/sage-evolve 2026-12-17/when-does-continual-learning-require-lea 2026-12-17/wsp 2026-12-19/filter-learn-anchor 2026-12-19/item-95 2026-12-19/kwen 2026-12-19/safer 2026-12-19/tangent-geometry 2026-12-21/item-3 2026-12-22/evera 2026-12-22/groupot 2026-12-22/item-67 2026-12-22/l-ipg 2026-12-22/r-3 2026-12-22/ripple 2026-12-22/rsd 2026-12-22/skill -->
 <!-- research-experience:end -->
 
 ## 相关工作

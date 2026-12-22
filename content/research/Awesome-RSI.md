@@ -258,8 +258,9 @@ toc = true
     - [PhysicalRSI 1.0通过具身递归自我改进登顶RoboDojo](../../updates/2026-11-01/#physicalrsi-1-0-robodojo) · 2026-11-01
     - [MoLRSI：面向分子发现的递归自我改进智能体](../../updates/2026-10-30/#molrsi) · 2026-10-30
     - [智元 Genie Master 在便利店跑通具身递归自我改进](../../updates/2026-10-29/#genie-master) · 2026-10-29
-11. **多层联合优化**：复杂任务中应把改进策略本身纳入反馈回路，联合优化组织、搜索、原语、模型、记忆及形态；固定改进器随剩余错误分布变化而封顶，改进能力比领域专长更通用、可跨域迁移。
+11. **多层联合优化**：复杂任务中应把改进策略本身纳入反馈回路、联合优化多层机制；但机制共享学习者即共享修正预算，单独有益的机制可联合致受保护目标退化而自评仍显进展，宜用路径分解预判。
     - [RSI-Kernel：经验蒸馏式优化器自改进](../../updates/2026-12-22/#rsi-kernel) · 2026-12-22
+    - [RSD：多机制耦合致递归自退化](../../updates/2026-12-22/#rsd) · 2026-12-22
     - [R^3：改写改进者自身的递归自改进](../../updates/2026-12-22/#r-3) · 2026-12-22
     - [MUSEA：多智能体自进化算法合成](../../updates/2026-12-22/#musea) · 2026-12-22
     - [Zevo：反馈驱动的自主模型演化](../../updates/2026-12-16/#zevo) · 2026-12-16
@@ -380,7 +381,7 @@ toc = true
     - [Sage-Evolve-Preview：自适应观测驱动持续改进](../../updates/2026-11-20/#sage-evolve-preview) · 2026-11-20
     - [Resolution Hypothesis：评测分辨率瓶颈](../../updates/2026-11-19/#resolution-hypothesis) · 2026-11-19
     - [EVA-RSI：代理考试驱动视频评估自改进](../../updates/2026-11-19/#eva-rsi) · 2026-11-19
-<!-- experience-seen: 2026-12-15/artrl 2026-12-15/aware 2026-12-15/clover 2026-12-15/deepseek-v4-1-flash-1214 2026-12-15/m-rsi 2026-12-15/onus 2026-12-15/redrsi-rl 2026-12-15/redrsi-serve 2026-12-15/rsi 2026-12-15/rsi-audit 2026-12-15/rsi-drift 2026-12-15/rsi-icd 2026-12-15/rsi-verifier 2026-12-15/rubric-as-a-variable 2026-12-15/variable-loop-transformer 2026-12-15/vel 2026-12-16/core-alignment 2026-12-16/llm-inference 2026-12-16/zevo 2026-12-17/borsi 2026-12-17/falselead 2026-12-17/kernelrank 2026-12-17/navrsi 2026-12-17/reckless-self-improvement-ai 2026-12-17/roborsibench 2026-12-17/roversi 2026-12-17/rsi-index 2026-12-18/item-2 2026-12-19/anthropic-14-rsi 2026-12-19/elsa 2026-12-19/recurva 2026-12-21/item-3 2026-12-22/anthropic-ai-14 2026-12-22/autorsi 2026-12-22/cls-rsi 2026-12-22/eim1 2026-12-22/item-45 2026-12-22/item-76 2026-12-22/med-e1 2026-12-22/musea 2026-12-22/r-3 2026-12-22/ripple 2026-12-22/rsi-kernel 2026-12-22/surge-rsi 2026-12-22/thinker-rsi -->
+<!-- experience-seen: 2026-12-15/artrl 2026-12-15/aware 2026-12-15/clover 2026-12-15/deepseek-v4-1-flash-1214 2026-12-15/m-rsi 2026-12-15/onus 2026-12-15/redrsi-rl 2026-12-15/redrsi-serve 2026-12-15/rsi 2026-12-15/rsi-audit 2026-12-15/rsi-drift 2026-12-15/rsi-icd 2026-12-15/rsi-verifier 2026-12-15/rubric-as-a-variable 2026-12-15/variable-loop-transformer 2026-12-15/vel 2026-12-16/core-alignment 2026-12-16/llm-inference 2026-12-16/zevo 2026-12-17/borsi 2026-12-17/falselead 2026-12-17/kernelrank 2026-12-17/navrsi 2026-12-17/reckless-self-improvement-ai 2026-12-17/roborsibench 2026-12-17/roversi 2026-12-17/rsi-index 2026-12-18/item-2 2026-12-19/anthropic-14-rsi 2026-12-19/elsa 2026-12-19/recurva 2026-12-21/item-3 2026-12-22/anthropic-ai-14 2026-12-22/autorsi 2026-12-22/cls-rsi 2026-12-22/eim1 2026-12-22/item-45 2026-12-22/item-76 2026-12-22/med-e1 2026-12-22/musea 2026-12-22/r-3 2026-12-22/ripple 2026-12-22/rsd 2026-12-22/rsi-kernel 2026-12-22/surge-rsi 2026-12-22/thinker-rsi -->
 <!-- research-experience:end -->
 
 ## 相关工作
