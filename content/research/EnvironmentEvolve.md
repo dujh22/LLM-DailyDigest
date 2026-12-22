@@ -120,6 +120,7 @@ toc = true
    - [ZEST-Search：零标签异构协同演化训练工具高效搜索智能体](../../updates/2026-10-30/#zest-search) · 2026-10-30
    - [The Trinity：能力驱动的多模态智能体递归自我改进](../../updates/2026-10-29/#the-trinity) · 2026-10-29
 6. **学习信号驱动课程**：课程应按技能覆盖、失败率和策略—专家差距动态选题；海量题池中用任务描述符传播稀疏反馈、补全能力地图，将可解但失败的反例改造成边界练习，停滞时刷新题池。
+   - [RTE：按模型弱点递归构建任务](../../updates/2026-12-22/#rte) · 2026-12-22
    - [Cirrus-Search：策略引导任务合成](../../updates/2026-12-18/#cirrus-search) · 2026-12-18
    - [Apriel Agent：可验证任务驱动后训练](../../updates/2026-12-18/#apriel-agent) · 2026-12-18
    - [VisualReasoningGym：自适应可验证题目生成](../../updates/2026-12-17/#visualreasoninggym) · 2026-12-17
@@ -214,7 +215,7 @@ toc = true
     - [MobileGym-Lite：完整覆盖与功能裁剪](../../updates/2026-11-19/#mobilegym-lite) · 2026-11-19
     - [RISE：全图交互环境扩展](../../updates/2026-11-17/#rise) · 2026-11-17
     - [EnvOpt：自动优化智能体的固定环境](../../updates/2026-11-06/#envopt) · 2026-11-06
-<!-- experience-seen: 2026-12-12/crestal 2026-12-12/physcoder 2026-12-12/real2worlds2real 2026-12-13/agentopt 2026-12-13/driveverse 2026-12-15/artrl 2026-12-15/cyberplayground 2026-12-15/rsi-audit 2026-12-16/camel 2026-12-16/evo-mapf 2026-12-16/gist 2026-12-16/jit-world 2026-12-17/auraworld 2026-12-17/cybermaze-ctf 2026-12-17/ees 2026-12-17/physagentgym 2026-12-17/tracegym 2026-12-17/visualreasoninggym 2026-12-18/aoe 2026-12-18/apriel-agent 2026-12-18/cirrus-search 2026-12-19/3dscenebench 2026-12-19/amma -->
+<!-- experience-seen: 2026-12-15/artrl 2026-12-15/cyberplayground 2026-12-15/rsi-audit 2026-12-16/camel 2026-12-16/evo-mapf 2026-12-16/gist 2026-12-16/jit-world 2026-12-17/auraworld 2026-12-17/cybermaze-ctf 2026-12-17/ees 2026-12-17/physagentgym 2026-12-17/tracegym 2026-12-17/visualreasoninggym 2026-12-18/aoe 2026-12-18/apriel-agent 2026-12-18/cirrus-search 2026-12-19/3dscenebench 2026-12-19/amma 2026-12-22/rte -->
 <!-- research-experience:end -->
 
 ## 相关工作
