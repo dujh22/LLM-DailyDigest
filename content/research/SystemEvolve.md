@@ -216,8 +216,10 @@ toc = true
    - [System-1 门控 System-2：以条件交互提升 AGI 扩展效率](../../updates/2026-10-30/#system-1-system-2-agi) · 2026-10-30
    - [LLM 智能体脚手架演化中的评估预算分配](../../updates/2026-10-29/#llm-2) · 2026-10-29
    - [批处理反思优化循环：并行候选让 GEPA 更快更优](../../updates/2026-10-29/#gepa) · 2026-10-29
-6. **验证随搜索加严**：搜索预算越大，指标漏洞、偶然收益与遗忘越易放大；须以同起点同预算基线证明增益，分开审计系统收益与改进机制在密封留出上的泛化，经跨环境迁移和旧任务回归后晋升。
+6. **验证随搜索加严**：搜索预算越大，指标漏洞、胜者诅咒与遗忘越易放大；选择与确证须用不同数据，以同起点同预算基线与密封留出分别审计系统与改进机制，经跨环境迁移和旧任务回归后晋升。
    - [RAS：闭环实验递归改进科研脚手架](../../updates/2026-12-22/#ras) · 2026-12-22
+   - [双检接受：自我改进中的胜者诅咒校正](../../updates/2026-12-22/#item-76) · 2026-12-22
+   - [CLS-RSI：快慢双速自改进更新](../../updates/2026-12-22/#cls-rsi) · 2026-12-22
    - [Recurva：嵌套循环显式递归改进](../../updates/2026-12-19/#recurva) · 2026-12-19
    - [PLACE：无位置先验稀疏预填](../../updates/2026-12-19/#place) · 2026-12-19
    - [FaithKV：反捷径异构缓存协作](../../updates/2026-12-18/#faithkv) · 2026-12-18
@@ -386,6 +388,7 @@ toc = true
     - [R²Orch：通过技能内化与自博弈实现智能体编排的递归自我改进](../../updates/2026-11-03/#r-orch) · 2026-11-03
     - [The Trinity：能力驱动的多模态智能体递归自我改进](../../updates/2026-10-29/#the-trinity) · 2026-10-29
 11. **多层协同进化**：规划、工作流、模型、记忆与运行时耦合时应联合优化；可归约为稳定原语的机制用编译接口解耦。异步训练须保持单轨迹策略一致，并建模引擎、精度与版本偏差。
+    - [Code2Anything：世界模型与脚手架协同演化](../../updates/2026-12-22/#code2anything) · 2026-12-22
     - [Kwen：后训练模型定长递归化](../../updates/2026-12-19/#kwen) · 2026-12-19
     - [IsoExec：契约式确定性执行](../../updates/2026-12-19/#isoexec) · 2026-12-19
     - [DUCK：跨块梯度解耦训练](../../updates/2026-12-19/#duck) · 2026-12-19
@@ -448,7 +451,8 @@ toc = true
     - [自递归软硬件脚手架驱动自主光学实验](../../updates/2026-11-06/#item-64) · 2026-11-06
     - [PhysicalRSI 1.0通过具身递归自我改进登顶RoboDojo](../../updates/2026-11-01/#physicalrsi-1-0-robodojo) · 2026-11-01
     - [MoLRSI：面向分子发现的递归自我改进智能体](../../updates/2026-10-30/#molrsi) · 2026-10-30
-12. **代码化工作流**：将成功轨迹编译为带适用条件和类型契约的工作流，仅把不可预定环节留给模型；常规按风险验证，生产在线演化则在稳定决策接口逐项检查。
+12. **代码化工作流**：将成功轨迹编译为带适用条件和类型契约的工作流，仅把不可预定环节留给模型；规范层与实现解耦，经验可跨环境复用；常规按风险验证，生产在线演化在稳定决策接口逐项检查。
+    - [RHE：行为量表驱动的脚手架自演化](../../updates/2026-12-22/#rhe) · 2026-12-22
     - [ELSA：逐决策验证的在线策略演化](../../updates/2026-12-19/#elsa) · 2026-12-19
     - [FoamRSI：双层脚手架递归演化](../../updates/2026-12-17/#foamrsi) · 2026-12-17
     - [ST-DAG：验证状态转移缓存](../../updates/2026-12-15/#st-dag) · 2026-12-15
@@ -605,7 +609,7 @@ toc = true
     - [MakoBORN：前瞻式量化程序合成](../../updates/2026-11-19/#makoborn) · 2026-11-19
     - [No Second Run：预训练RSI炼出801-30B-A3B模型](../../updates/2026-11-14/#no-second-run-rsi-801-30b-a3b) · 2026-11-14
     - [801-30B：将 RSI 引入前沿预训练](../../updates/2026-11-05/#801-30b-rsi) · 2026-11-05
-<!-- experience-seen: 2026-12-15/airun-mcp 2026-12-15/attention-spoils-recurrence 2026-12-15/autorl 2026-12-15/birch-tc 2026-12-15/bubbletune 2026-12-15/calibrated-canary-kv 2026-12-15/canopy 2026-12-15/clocked-hrm 2026-12-15/cogrow 2026-12-15/colorgui 2026-12-15/delay-aware-opd 2026-12-15/delta-softmax-attention 2026-12-15/downshift-kv 2026-12-15/glance 2026-12-15/habitcontroller 2026-12-15/ich 2026-12-15/item-106 2026-12-15/itersim 2026-12-15/kcert-gpu 2026-12-15/kernelfuser 2026-12-15/kv-cheese-kv 2026-12-15/ledger 2026-12-15/loopdelta 2026-12-15/m-rsi 2026-12-15/marlin 2026-12-15/methodoff-kv 2026-12-15/moer-moe 2026-12-15/onus 2026-12-15/opal 2026-12-15/portal 2026-12-15/premix 2026-12-15/premortem 2026-12-15/prismcache 2026-12-15/ps-harness 2026-12-15/qimeng-kernelagent 2026-12-15/redrsi-rl 2026-12-15/redrsi-serve 2026-12-15/rev 2026-12-15/rsi 2026-12-15/rsi-icd 2026-12-15/rsi-verifier 2026-12-15/sbx 2026-12-15/scaleshift 2026-12-15/sinkround 2026-12-15/st-dag 2026-12-15/streamjit 2026-12-15/thinker-rsi 2026-12-16/apxinf-race 2026-12-16/cg-dis 2026-12-16/llm-inference 2026-12-16/page-parcels 2026-12-16/qwenkeep 2026-12-16/toolvisor 2026-12-16/zevo 2026-12-17/agensh-1-5 2026-12-17/anchoropt 2026-12-17/auraworld 2026-12-17/edge-expert-vla 2026-12-17/evoreasoner 2026-12-17/foamrsi 2026-12-17/meako 2026-12-17/navrsi 2026-12-17/pinpatch 2026-12-17/reprise 2026-12-17/roversi 2026-12-17/seed 2026-12-17/sinkloop-kv 2026-12-17/tacit 2026-12-17/tilestream 2026-12-17/why-llm-routing-is-hard 2026-12-18/boxbox 2026-12-18/cobir 2026-12-18/cosmos-latent-policy 2026-12-18/evoinf 2026-12-18/faithkv 2026-12-18/item-2 2026-12-18/item-39 2026-12-18/penro-loop 2026-12-18/pixverse-omni 2026-12-18/rebasis 2026-12-18/rocc 2026-12-18/rtlstrategist 2026-12-18/saki-rl 2026-12-19/alice 2026-12-19/alphapok 2026-12-19/amma 2026-12-19/closed-book-thinking-kv 2026-12-19/cmwe 2026-12-19/diffcontext 2026-12-19/duck 2026-12-19/elsa 2026-12-19/espa 2026-12-19/fastrebase 2026-12-19/gemini-helium 2026-12-19/isoexec 2026-12-19/j2list 2026-12-19/kwen 2026-12-19/place 2026-12-19/prefix-cache-thrashing 2026-12-19/recurva 2026-12-19/scenecompiler 2026-12-19/subtlelens 2026-12-22/assay 2026-12-22/r-3 2026-12-22/ras 2026-12-22/smat -->
+<!-- experience-seen: 2026-12-15/airun-mcp 2026-12-15/attention-spoils-recurrence 2026-12-15/autorl 2026-12-15/birch-tc 2026-12-15/bubbletune 2026-12-15/calibrated-canary-kv 2026-12-15/canopy 2026-12-15/clocked-hrm 2026-12-15/cogrow 2026-12-15/colorgui 2026-12-15/delay-aware-opd 2026-12-15/delta-softmax-attention 2026-12-15/downshift-kv 2026-12-15/glance 2026-12-15/habitcontroller 2026-12-15/ich 2026-12-15/item-106 2026-12-15/itersim 2026-12-15/kcert-gpu 2026-12-15/kernelfuser 2026-12-15/kv-cheese-kv 2026-12-15/ledger 2026-12-15/loopdelta 2026-12-15/m-rsi 2026-12-15/marlin 2026-12-15/methodoff-kv 2026-12-15/moer-moe 2026-12-15/onus 2026-12-15/opal 2026-12-15/portal 2026-12-15/premix 2026-12-15/premortem 2026-12-15/prismcache 2026-12-15/ps-harness 2026-12-15/qimeng-kernelagent 2026-12-15/redrsi-rl 2026-12-15/redrsi-serve 2026-12-15/rev 2026-12-15/rsi 2026-12-15/rsi-icd 2026-12-15/rsi-verifier 2026-12-15/sbx 2026-12-15/scaleshift 2026-12-15/sinkround 2026-12-15/st-dag 2026-12-15/streamjit 2026-12-15/thinker-rsi 2026-12-16/apxinf-race 2026-12-16/cg-dis 2026-12-16/llm-inference 2026-12-16/page-parcels 2026-12-16/qwenkeep 2026-12-16/toolvisor 2026-12-16/zevo 2026-12-17/agensh-1-5 2026-12-17/anchoropt 2026-12-17/auraworld 2026-12-17/edge-expert-vla 2026-12-17/evoreasoner 2026-12-17/foamrsi 2026-12-17/meako 2026-12-17/navrsi 2026-12-17/pinpatch 2026-12-17/reprise 2026-12-17/roversi 2026-12-17/seed 2026-12-17/sinkloop-kv 2026-12-17/tacit 2026-12-17/tilestream 2026-12-17/why-llm-routing-is-hard 2026-12-18/boxbox 2026-12-18/cobir 2026-12-18/cosmos-latent-policy 2026-12-18/evoinf 2026-12-18/faithkv 2026-12-18/item-2 2026-12-18/item-39 2026-12-18/penro-loop 2026-12-18/pixverse-omni 2026-12-18/rebasis 2026-12-18/rocc 2026-12-18/rtlstrategist 2026-12-18/saki-rl 2026-12-19/alice 2026-12-19/alphapok 2026-12-19/amma 2026-12-19/closed-book-thinking-kv 2026-12-19/cmwe 2026-12-19/diffcontext 2026-12-19/duck 2026-12-19/elsa 2026-12-19/espa 2026-12-19/fastrebase 2026-12-19/gemini-helium 2026-12-19/isoexec 2026-12-19/j2list 2026-12-19/kwen 2026-12-19/place 2026-12-19/prefix-cache-thrashing 2026-12-19/recurva 2026-12-19/scenecompiler 2026-12-19/subtlelens 2026-12-22/assay 2026-12-22/cls-rsi 2026-12-22/code2anything 2026-12-22/item-76 2026-12-22/r-3 2026-12-22/ras 2026-12-22/rhe 2026-12-22/smat -->
 <!-- research-experience:end -->
 
 ## 相关工作

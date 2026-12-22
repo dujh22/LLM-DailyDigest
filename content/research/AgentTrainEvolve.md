@@ -211,6 +211,7 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
    - [WorkRover：递归环境演化扩展长程协同智能体训练](../../updates/2026-10-30/#workrover) · 2026-10-30
    - [ConCal：通过续程共享校准长程智能体动作价值](../../updates/2026-10-29/#concal) · 2026-10-29
 6. **训练要素共演**：开放式训练中，任务、观测、奖励、脚手架与状态管理应随策略能力共演；探索由模型构造语义信念、可验证算法执行优化，并用线上成败筛改动。辅助预测须与动作目标因果对齐并分开归一化。
+   - [Intellect-4：模型-脚手架联合后训练](../../updates/2026-12-22/#intellect-4) · 2026-12-22
    - [动作观测解耦与目标对齐](../../updates/2026-12-19/#item-65) · 2026-12-19
    - [EvoSynth：能力诊断式数据自演化](../../updates/2026-12-19/#evosynth) · 2026-12-19
    - [MORL：多编排联合强化学习](../../updates/2026-12-17/#morl) · 2026-12-17
@@ -278,6 +279,7 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
    - [多轮强化学习究竟提升了 LLM 智能体的什么能力？](../../updates/2026-11-05/#llm-3) · 2026-11-05
    - [ReTerm：让Code Agent从失败恢复中递归自我改进](../../updates/2026-11-04/#reterm-code-agent) · 2026-11-04
 9. **长程会话与记忆**：长程策略要混合交互预算、渐进式rollout、无重置会话及上下文缺失；记忆检索按难度与证据充分性多轮探索。缺失增强须过滤无监督依据动作，并按领域和掌握度配额。
+   - [Messi：记忆保留态信用分配](../../updates/2026-12-22/#messi) · 2026-12-22
    - [MemForage：强化学习记忆觅食](../../updates/2026-12-17/#memforage) · 2026-12-17
    - [VeilGRPO：观测掩码与响应过滤](../../updates/2026-12-05/#veilgrpo) · 2026-12-05
    - [No Reset：无重置序列强化学习](../../updates/2026-12-01/#no-reset) · 2026-12-01
@@ -285,6 +287,7 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
    - [多轮强化学习究竟提升了 LLM 智能体的什么能力？](../../updates/2026-11-05/#llm-3) · 2026-11-05
    - [GUI 智能体的高效自适应训练：学习位置与 rollout 范围联合优化](../../updates/2026-10-30/#gui-rollout) · 2026-10-30
 10. **在策略经验蒸馏**：蒸馏应在学生实际访问的状态上，以执行证据和下游进展校准监督；外推目标须限制探索熵过快收缩，前缀回放须校正可达性与生成一致性。只用部署可见信息，不复制隐藏思维链。
+    - [WorldOPD：教师模拟世界的在策略蒸馏](../../updates/2026-12-22/#worldopd) · 2026-12-22
     - [CoCo-Alpha：长程技能在策略自蒸馏](../../updates/2026-12-17/#coco-alpha) · 2026-12-17
     - [Nanbeige4.3-3B：奖励加权在策略蒸馏](../../updates/2026-12-15/#nanbeige4-3-3b) · 2026-12-15
     - [ECOS：探索校准式在策略自蒸馏](../../updates/2026-12-09/#ecos) · 2026-12-09
@@ -406,7 +409,7 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
     - [NorthCUA：以规模化经验加速计算机操作智能体](../../updates/2026-11-04/#northcua) · 2026-11-04
     - [CUA-Master：开放世界双循环递归改进计算机使用智能体](../../updates/2026-11-04/#cua-master) · 2026-11-04
     - [百度搜索通过在线反馈闭环实现递归自我进化](../../updates/2026-11-01/#item-1) · 2026-11-01
-<!-- experience-seen: 2026-12-15/artrl 2026-12-15/astraforge 2026-12-15/autorl 2026-12-15/bubbletune 2026-12-15/cogrow 2026-12-15/colorgui 2026-12-15/cowise 2026-12-15/dualcontract-bench 2026-12-15/harvest 2026-12-15/hinttrees 2026-12-15/nanbeige4-3-3b 2026-12-15/opal 2026-12-15/rescue 2026-12-15/st-dag 2026-12-15/vel 2026-12-16/agentic-cpt 2026-12-16/camel 2026-12-16/compass 2026-12-16/qwenkeep 2026-12-16/racer 2026-12-16/who-selects 2026-12-17/coco-alpha 2026-12-17/fidelity-resolution-principle 2026-12-17/gemta 2026-12-17/hinge 2026-12-17/hprm 2026-12-17/memforage 2026-12-17/molmoweb2 2026-12-17/morl 2026-12-17/physagentgym 2026-12-17/sage-evolve 2026-12-17/stir 2026-12-17/tracegym 2026-12-17/tutorforge 2026-12-18/apriel-agent 2026-12-18/cirrus-search 2026-12-18/matched-outcome-paradox 2026-12-18/saki-rl 2026-12-19/codeverifier 2026-12-19/davinci-searcher 2026-12-19/evosynth 2026-12-19/folia 2026-12-19/gsvpo 2026-12-19/isoexec 2026-12-19/item-65 2026-12-19/lyncia-o1 2026-12-19/reelbranch 2026-12-19/rlvr 2026-12-22/af-opd 2026-12-22/eca 2026-12-22/latch 2026-12-22/ripple 2026-12-22/rte 2026-12-22/scale 2026-12-22/web2longtraj -->
+<!-- experience-seen: 2026-12-15/artrl 2026-12-15/astraforge 2026-12-15/autorl 2026-12-15/bubbletune 2026-12-15/cogrow 2026-12-15/colorgui 2026-12-15/cowise 2026-12-15/dualcontract-bench 2026-12-15/harvest 2026-12-15/hinttrees 2026-12-15/nanbeige4-3-3b 2026-12-15/opal 2026-12-15/rescue 2026-12-15/st-dag 2026-12-15/vel 2026-12-16/agentic-cpt 2026-12-16/camel 2026-12-16/compass 2026-12-16/qwenkeep 2026-12-16/racer 2026-12-16/who-selects 2026-12-17/coco-alpha 2026-12-17/fidelity-resolution-principle 2026-12-17/gemta 2026-12-17/hinge 2026-12-17/hprm 2026-12-17/memforage 2026-12-17/molmoweb2 2026-12-17/morl 2026-12-17/physagentgym 2026-12-17/sage-evolve 2026-12-17/stir 2026-12-17/tracegym 2026-12-17/tutorforge 2026-12-18/apriel-agent 2026-12-18/cirrus-search 2026-12-18/matched-outcome-paradox 2026-12-18/saki-rl 2026-12-19/codeverifier 2026-12-19/davinci-searcher 2026-12-19/evosynth 2026-12-19/folia 2026-12-19/gsvpo 2026-12-19/isoexec 2026-12-19/item-65 2026-12-19/lyncia-o1 2026-12-19/reelbranch 2026-12-19/rlvr 2026-12-22/af-opd 2026-12-22/eca 2026-12-22/intellect-4 2026-12-22/latch 2026-12-22/messi 2026-12-22/ripple 2026-12-22/rte 2026-12-22/scale 2026-12-22/web2longtraj 2026-12-22/worldopd -->
 <!-- research-experience:end -->
 
 ## 相关工作

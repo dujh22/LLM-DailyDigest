@@ -110,7 +110,8 @@ toc = true
    - [POLPO：多验证器帕累托策略优化](../../updates/2026-11-17/#polpo) · 2026-11-17
    - [TACE：多模态 RLVR 的分布式奖励校准与预算中性信用分配](../../updates/2026-10-30/#tace-rlvr) · 2026-10-30
    - [跨任务耦合驱动无监督 RLVR 策略坍缩](../../updates/2026-10-29/#rlvr) · 2026-10-29
-5. **验证奖励防投机**：验证器质量取决于缺口方向、暴露度与独立行为约束，而非用例数或均值误差；须交叉评分，并用训练早期更新和独立执行检查校准增益。
+5. **验证奖励防投机**：验证器质量取决于缺口方向、暴露度与行为约束而非用例数；须交叉评分并以早期更新、独立执行校准增益。作弊监测须用行为特定准则而非通用异常评判，语义性顺从作弊是盲区。
+   - [行为特定准则监测奖励作弊](../../updates/2026-12-22/#item-75) · 2026-12-22
    - [约束计数：多样验证器提升RLVR](../../updates/2026-12-19/#rlvr) · 2026-12-19
    - [梯度几何预测RLVR奖励作弊](../../updates/2026-12-17/#rlvr) · 2026-12-17
    - [GRPO：高效奖励操纵攻击](../../updates/2026-12-15/#grpo) · 2026-12-15
@@ -302,7 +303,7 @@ toc = true
     - [AGN：自适应组数抑制遗忘](../../updates/2026-12-08/#agn) · 2026-12-08
     - [U-Statistics-Powered LLM Reasoning：悲观估计自适应组规模](../../updates/2026-11-26/#u-statistics-powered-llm-reasoning) · 2026-11-26
     - [群体依赖奖励下，GRPO会演变为零和锦标赛](../../updates/2026-11-06/#grpo) · 2026-11-06
-<!-- experience-seen: 2026-12-15/apex 2026-12-15/awe 2026-12-15/beyond-loop-escape 2026-12-15/entropy-ledger 2026-12-15/fantasticml 2026-12-15/flex 2026-12-15/grpo 2026-12-15/item-128 2026-12-15/item-81 2026-12-15/mo3 2026-12-15/prm 2026-12-15/tasr 2026-12-16/bdrl 2026-12-16/circuit 2026-12-16/mad 2026-12-16/mincpsd 2026-12-16/post-training-arithmetic 2026-12-16/prof-grpo 2026-12-16/sumeru-4b 2026-12-16/videogym 2026-12-17/ca-val 2026-12-17/evoreasoner 2026-12-17/fidelity-resolution-principle 2026-12-17/item-95 2026-12-17/physagentgym 2026-12-17/rlvr 2026-12-17/rulezero 2026-12-17/skipstop 2026-12-17/visualreasoninggym 2026-12-18/forge 2026-12-18/matched-outcome-paradox 2026-12-18/saki-rl 2026-12-18/vdra 2026-12-19/curse-of-corpus 2026-12-19/inference-scaling 2026-12-19/isoexec 2026-12-19/rlvr 2026-12-19/safer 2026-12-19/skipband 2026-12-22/groupot 2026-12-22/l-ipg 2026-12-22/skill 2026-12-22/witnessplay -->
+<!-- experience-seen: 2026-12-15/apex 2026-12-15/awe 2026-12-15/beyond-loop-escape 2026-12-15/entropy-ledger 2026-12-15/fantasticml 2026-12-15/flex 2026-12-15/grpo 2026-12-15/item-128 2026-12-15/item-81 2026-12-15/mo3 2026-12-15/prm 2026-12-15/tasr 2026-12-16/bdrl 2026-12-16/circuit 2026-12-16/mad 2026-12-16/mincpsd 2026-12-16/post-training-arithmetic 2026-12-16/prof-grpo 2026-12-16/sumeru-4b 2026-12-16/videogym 2026-12-17/ca-val 2026-12-17/evoreasoner 2026-12-17/fidelity-resolution-principle 2026-12-17/item-95 2026-12-17/physagentgym 2026-12-17/rlvr 2026-12-17/rulezero 2026-12-17/skipstop 2026-12-17/visualreasoninggym 2026-12-18/forge 2026-12-18/matched-outcome-paradox 2026-12-18/saki-rl 2026-12-18/vdra 2026-12-19/curse-of-corpus 2026-12-19/inference-scaling 2026-12-19/isoexec 2026-12-19/rlvr 2026-12-19/safer 2026-12-19/skipband 2026-12-22/groupot 2026-12-22/item-75 2026-12-22/l-ipg 2026-12-22/skill 2026-12-22/witnessplay -->
 <!-- research-experience:end -->
 
 ## 相关工作

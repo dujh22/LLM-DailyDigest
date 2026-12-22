@@ -255,6 +255,7 @@ toc = true
    - [Harness 自进化研究进展与趋势盘点](../../updates/2026-10-30/#harness) · 2026-10-30
 6. **全栈模块演化**：先冻结模型，外置并模块化演化提示、工具、记忆、控制流与上下文，权重难访问时以RL驱动；瓶颈跨层时再联动技能、训练环境和评测。各模块须独立归因、校准与回滚。
    - [Reinforcement Learning for AI Agents with Frozen LLMs：不动权重的外围组件强化学习](../../updates/2026-12-22/#reinforcement-learning-for-ai-agents-wit) · 2026-12-22
+   - [Code2Anything：世界模型与脚手架协同演化](../../updates/2026-12-22/#code2anything) · 2026-12-22
    - [SubtleLens：双人非语言感知脚手架演化](../../updates/2026-12-19/#subtlelens) · 2026-12-19
    - [KEEL：脚手架替代模型容量](../../updates/2026-12-19/#keel) · 2026-12-19
    - [RTLStrategist：任务自适应可修订工作流](../../updates/2026-12-18/#rtlstrategist) · 2026-12-18
@@ -325,7 +326,8 @@ toc = true
    - [HEMO：面向多目标组合优化的脚手架自演化](../../updates/2026-10-30/#hemo) · 2026-10-30
    - [CMU开源Hermit：统一Harness层RSI与持续学习框架](../../updates/2026-10-30/#cmu-hermit-harness-rsi) · 2026-10-30
    - [Evo²：冻结执行器权重，协同进化工作流与演化策略](../../updates/2026-10-29/#evo) · 2026-10-29
-7. **经验策展机制**：自改进经验应拆为可独立归因、估值和淘汰的规则，保留轨迹、修改因果、验证证据与适用边界；边界须用环境反事实审计，按后续效用删汰，并允许跨环境证据失效与授权撤销。
+7. **经验策展机制**：自改进经验应拆为可独立归因、估值、淘汰的规则，以实现无关行为量表表达以利跨实现迁移；保留修改因果、验证证据与适用边界，按环境反事实与后续效用删汰，失效即撤。
+   - [RHE：行为量表驱动的脚手架自演化](../../updates/2026-12-22/#rhe) · 2026-12-22
    - [acumen：迭代评测优化包专属技能](../../updates/2026-12-18/#acumen) · 2026-12-18
    - [SkillSkepticBench：反事实技能适用性审计](../../updates/2026-12-17/#skillskepticbench) · 2026-12-17
    - [RSI-ICD：临床编码工作流自改进](../../updates/2026-12-15/#rsi-icd) · 2026-12-15
@@ -507,7 +509,7 @@ toc = true
     - [智能体恢复审计：公开报告证据评估](../../updates/2026-11-24/#item-60) · 2026-11-24
     - [AgentFaultBench：状态验证式故障恢复评测](../../updates/2026-11-17/#agentfaultbench) · 2026-11-17
     - [ReTrace：以目标导向动作重放评测计算机操作智能体恢复能力](../../updates/2026-11-04/#retrace) · 2026-11-04
-<!-- experience-seen: 2026-12-15/airun-mcp 2026-12-15/claude-code-eval-builder-bug 2026-12-15/cogrow 2026-12-15/colorgui 2026-12-15/cyberplayground 2026-12-15/endless-harness 2026-12-15/harnesskg 2026-12-15/ich 2026-12-15/item-105 2026-12-15/m-rsi 2026-12-15/onus 2026-12-15/ps-harness 2026-12-15/rsi 2026-12-15/rsi-icd 2026-12-15/rsi-verifier 2026-12-15/sakana-code-fugu-max-v2 2026-12-15/swe-kernel-bench 2026-12-15/thinker-rsi 2026-12-16/aeif 2026-12-16/atomharness 2026-12-16/camel 2026-12-16/inframaint-npu 2026-12-16/item-30 2026-12-16/item-54 2026-12-16/toolvisor 2026-12-17/anchoropt 2026-12-17/arise 2026-12-17/auraworld 2026-12-17/foamrsi 2026-12-17/harness-matters 2026-12-17/lcm-x 2026-12-17/morl 2026-12-17/navrsi 2026-12-17/pinpatch 2026-12-17/roller-harness 2026-12-17/skillskepticbench 2026-12-17/which-vllm-lora 2026-12-18/acumen 2026-12-18/ageval 2026-12-18/athena 2026-12-18/boxbox 2026-12-18/mojo 2026-12-18/rtlstrategist 2026-12-19/agent-365 2026-12-19/alphapok 2026-12-19/autocv-bench 2026-12-19/cuverflo 2026-12-19/keel 2026-12-19/lexbench-web-fetch 2026-12-19/recurva 2026-12-19/self-induced-livelock 2026-12-19/subtlelens 2026-12-22/ft-eval 2026-12-22/item-68 2026-12-22/o-machine 2026-12-22/ras 2026-12-22/reinforcement-learning-for-ai-agents-wit 2026-12-22/vharness -->
+<!-- experience-seen: 2026-12-15/airun-mcp 2026-12-15/claude-code-eval-builder-bug 2026-12-15/cogrow 2026-12-15/colorgui 2026-12-15/cyberplayground 2026-12-15/endless-harness 2026-12-15/harnesskg 2026-12-15/ich 2026-12-15/item-105 2026-12-15/m-rsi 2026-12-15/onus 2026-12-15/ps-harness 2026-12-15/rsi 2026-12-15/rsi-icd 2026-12-15/rsi-verifier 2026-12-15/sakana-code-fugu-max-v2 2026-12-15/swe-kernel-bench 2026-12-15/thinker-rsi 2026-12-16/aeif 2026-12-16/atomharness 2026-12-16/camel 2026-12-16/inframaint-npu 2026-12-16/item-30 2026-12-16/item-54 2026-12-16/toolvisor 2026-12-17/anchoropt 2026-12-17/arise 2026-12-17/auraworld 2026-12-17/foamrsi 2026-12-17/harness-matters 2026-12-17/lcm-x 2026-12-17/morl 2026-12-17/navrsi 2026-12-17/pinpatch 2026-12-17/roller-harness 2026-12-17/skillskepticbench 2026-12-17/which-vllm-lora 2026-12-18/acumen 2026-12-18/ageval 2026-12-18/athena 2026-12-18/boxbox 2026-12-18/mojo 2026-12-18/rtlstrategist 2026-12-19/agent-365 2026-12-19/alphapok 2026-12-19/autocv-bench 2026-12-19/cuverflo 2026-12-19/keel 2026-12-19/lexbench-web-fetch 2026-12-19/recurva 2026-12-19/self-induced-livelock 2026-12-19/subtlelens 2026-12-22/code2anything 2026-12-22/ft-eval 2026-12-22/item-68 2026-12-22/o-machine 2026-12-22/ras 2026-12-22/reinforcement-learning-for-ai-agents-wit 2026-12-22/rhe 2026-12-22/vharness -->
 <!-- research-experience:end -->
 
 ## 相关工作

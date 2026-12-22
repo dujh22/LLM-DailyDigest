@@ -115,7 +115,8 @@ toc = true
    - [AgentDecept：压力诱导的成功谎报评测](../../updates/2026-12-08/#agentdecept) · 2026-12-08
    - [SWAP：无参考推理投入审计](../../updates/2026-11-30/#swap) · 2026-11-30
    - [Epistemic Guard：收据绑定运行时验证](../../updates/2026-11-23/#epistemic-guard) · 2026-11-23
-7. **自评信号保真**：自奖励、裁判或探针须在当前策略分布上检验；奖励作弊风险取决于验证器误放率相对策略真实成功率的差距，而非单看严格度。优化还会改写标准并选择评测意识。
+7. **自评信号保真**：自奖励、裁判或探针须在当前策略分布检验，作弊风险取决于验证器误放率与真实成功率的差距；作弊监测须用行为特定准则，语义性顺从是盲区；优化会改写标准并选择评测意识。
+   - [行为特定准则监测奖励作弊](../../updates/2026-12-22/#item-75) · 2026-12-22
    - [在策略数据决定探针成效](../../updates/2026-12-17/#item-122) · 2026-12-17
    - [AWE：验证器真值差距预警](../../updates/2026-12-15/#awe) · 2026-12-15
    - [Olmo 3：强化学习认知选择机制](../../updates/2026-12-03/#olmo-3) · 2026-12-03
@@ -176,12 +177,13 @@ toc = true
     - [JudiAct：证据驱动的分级干预](../../updates/2026-11-28/#judiact) · 2026-11-28
     - [DAPO-V：可验证风险约束强化学习](../../updates/2026-11-28/#dapo-v) · 2026-11-28
     - [PROVE：证据驱动的协议强化](../../updates/2026-11-26/#prove) · 2026-11-26
-15. **环外密封验收**：自我改进的升级判定应交给改进环不可见的独立评判器，在未见环境中顺序检验并归因增益，排除选择噪声、算力堆叠和基准过拟合。
+15. **环外密封验收**：自我改进的升级判定应交给改进环不可见的独立评判器，在未见环境中顺序检验并归因增益，排除选择噪声、算力堆叠和基准过拟合；智能体自报增益会系统性高估，不可作依据。
+    - [Surge-RSI：保留任务实测智能体后训练增益](../../updates/2026-12-22/#surge-rsi) · 2026-12-22
     - [DualContract-Bench：双契约安全审计](../../updates/2026-12-15/#dualcontract-bench) · 2026-12-15
     - [2026年十大RSI论文：可信自改进路线图](../../updates/2026-12-08/#2026-rsi) · 2026-12-08
     - [BranchCert：随时有效的轮次认证](../../updates/2026-12-01/#branchcert) · 2026-12-01
     - [SealedLoop：环外密封评判](../../updates/2026-11-26/#sealedloop) · 2026-11-26
-<!-- experience-seen: 2026-12-15/automating-auditing-games-of-sandbagging 2026-12-15/awe 2026-12-15/dualcontract-bench 2026-12-15/item-135 2026-12-15/locked-out 2026-12-15/rsi-audit 2026-12-16/aeif 2026-12-16/claude 2026-12-16/item-10 2026-12-16/item-52 2026-12-16/item-54 2026-12-17/automated-auditing 2026-12-17/cmft 2026-12-17/falselead 2026-12-17/item-122 2026-12-17/item-21 2026-12-17/item-59 2026-12-17/reckless-self-improvement-ai 2026-12-18/item-46 2026-12-19/anthropic-14-rsi 2026-12-19/codex 2026-12-19/confidently-noncompliant 2026-12-19/item-39 2026-12-19/llm 2026-12-19/self-induced-livelock 2026-12-22/anthropic-ai-14 2026-12-22/eim1 2026-12-22/openai-ai 2026-12-22/reasoning-as-alibi 2026-12-22/trust-but-verify -->
+<!-- experience-seen: 2026-12-15/automating-auditing-games-of-sandbagging 2026-12-15/awe 2026-12-15/dualcontract-bench 2026-12-15/item-135 2026-12-15/locked-out 2026-12-15/rsi-audit 2026-12-16/aeif 2026-12-16/claude 2026-12-16/item-10 2026-12-16/item-52 2026-12-16/item-54 2026-12-17/automated-auditing 2026-12-17/cmft 2026-12-17/falselead 2026-12-17/item-122 2026-12-17/item-21 2026-12-17/item-59 2026-12-17/reckless-self-improvement-ai 2026-12-18/item-46 2026-12-19/anthropic-14-rsi 2026-12-19/codex 2026-12-19/confidently-noncompliant 2026-12-19/item-39 2026-12-19/llm 2026-12-19/self-induced-livelock 2026-12-22/anthropic-ai-14 2026-12-22/eim1 2026-12-22/item-75 2026-12-22/openai-ai 2026-12-22/reasoning-as-alibi 2026-12-22/surge-rsi 2026-12-22/trust-but-verify -->
 <!-- research-experience:end -->
 
 ## 相关工作

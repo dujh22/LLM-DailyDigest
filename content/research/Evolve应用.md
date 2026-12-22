@@ -44,7 +44,8 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **全流程结果闭环**：自主系统应以系统级指标定位全流程瓶颈；局部或单部件最优未必改善最终成果。把智能体、专家、真实资源与结果纳入闭环，按成本切换代理与高保真验证，并预算人类注意力。
+1. **全流程结果闭环**：自主系统应以系统级指标定位全流程瓶颈，局部最优未必改善成果；闭环纳入智能体、专家与真实结果，按成本切换验证；自动化深度随目标清晰度提升，注意力优先投向模糊目标。
+   - [Anthropic 研发报告：智能体支出年增约百倍](../../updates/2026-12-22/#anthropic) · 2026-12-22
    - [Gemini Helium：多代理游戏测修闭环](../../updates/2026-12-19/#gemini-helium) · 2026-12-19
    - [Claude猜想：智能体集群挖掘生物学假设](../../updates/2026-12-19/#claude) · 2026-12-19
    - [Claude Conjectures：基因猜想生成与验证](../../updates/2026-12-18/#claude-conjectures) · 2026-12-18
@@ -184,13 +185,14 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
 13. **交互双方共演化**：多阶段交互中若任一方行为会漂移，应让双方模型共同更新，并把跨阶段有效决策沉淀为策略图等可复用结构。
     - [Agentic Red-Teaming：自适应欺诈攻防仿真](../../updates/2026-12-17/#agentic-red-teaming) · 2026-12-17
     - [CoE-Agent：医患共演化策略图](../../updates/2026-11-30/#coe-agent) · 2026-11-30
-14. **分布定向演化**：启发式优化应保留可靠种子目标，用当前与历史种群的差异反馈识别互补与退化，再按任务分布进化少量可解释决胜项；不要只看平均分。
+14. **演化粒度与行为坐标**：启发式优化应保留可靠种子并用种群差异反馈识别互补与退化，不要只看平均分；演化粒度可小至可解释决胜项、大至整个求解器，多样性坐标应取逐实例可测行为而非代码文本。
+    - [EvoPart：LLM 演化整个超图分割求解器](../../updates/2026-12-22/#evopart-llm) · 2026-12-22
     - [PopEvo：群体反馈式评估](../../updates/2026-12-08/#popevo) · 2026-12-08
     - [EvoScore：进化装箱评分规则](../../updates/2026-11-30/#evoscore) · 2026-11-30
 15. **稀缺评测校准**：真实评测稀缺时，可用持续校准的本地代理维持递归改进；有仿真验证器时可由自身逐轮选择误差自动纠偏，人类则解释稀缺反馈并纠偏代理，而非逐步代做方法设计。
     - [AutoRSI：端到端驾驶的递归自我改进](../../updates/2026-12-22/#autorsi) · 2026-12-22
     - [Praxist-RA：人类引导递归改进](../../updates/2026-12-01/#praxist-ra) · 2026-12-01
-<!-- experience-seen: 2026-12-15/agentic-ai 2026-12-15/agentic-tph 2026-12-15/ai-ai 2026-12-15/dxskill 2026-12-15/gemini-agent 2026-12-15/item-1 2026-12-15/item-127 2026-12-15/item-15 2026-12-15/molparser-2-evo 2026-12-15/owl-auraid-2-0 2026-12-15/rna 2026-12-15/rsi-icd 2026-12-15/trae-agent-team 2026-12-16/openai-math 2026-12-16/pdbench 2026-12-16/polycosci 2026-12-16/qwenpaw-data-2-0 2026-12-16/rsi-for-infra 2026-12-16/undercurrents 2026-12-17/agentic-red-teaming 2026-12-17/coco-alpha 2026-12-17/foamrsi 2026-12-17/gpt-6-3-astra-arc 2026-12-17/item-16 2026-12-17/item-17 2026-12-17/tutorforge 2026-12-17/wiscientist 2026-12-18/apriel-agent 2026-12-18/claude 2026-12-18/claude-conjectures 2026-12-18/evimem 2026-12-18/item-16 2026-12-19/2026-ai 2026-12-19/aftd-lean 2026-12-19/claude 2026-12-19/cmwe 2026-12-19/espa 2026-12-19/foodbody 2026-12-19/gemini-helium 2026-12-19/lyncia-o1 2026-12-19/triloupe 2026-12-22/anthropic-ai-14 2026-12-22/autorsi 2026-12-22/item-14 2026-12-22/med-e1 2026-12-22/openai-896-bsd -->
+<!-- experience-seen: 2026-12-15/agentic-ai 2026-12-15/agentic-tph 2026-12-15/ai-ai 2026-12-15/dxskill 2026-12-15/gemini-agent 2026-12-15/item-1 2026-12-15/item-127 2026-12-15/item-15 2026-12-15/molparser-2-evo 2026-12-15/owl-auraid-2-0 2026-12-15/rna 2026-12-15/rsi-icd 2026-12-15/trae-agent-team 2026-12-16/openai-math 2026-12-16/pdbench 2026-12-16/polycosci 2026-12-16/qwenpaw-data-2-0 2026-12-16/rsi-for-infra 2026-12-16/undercurrents 2026-12-17/agentic-red-teaming 2026-12-17/coco-alpha 2026-12-17/foamrsi 2026-12-17/gpt-6-3-astra-arc 2026-12-17/item-16 2026-12-17/item-17 2026-12-17/tutorforge 2026-12-17/wiscientist 2026-12-18/apriel-agent 2026-12-18/claude 2026-12-18/claude-conjectures 2026-12-18/evimem 2026-12-18/item-16 2026-12-19/2026-ai 2026-12-19/aftd-lean 2026-12-19/claude 2026-12-19/cmwe 2026-12-19/espa 2026-12-19/foodbody 2026-12-19/gemini-helium 2026-12-19/lyncia-o1 2026-12-19/triloupe 2026-12-22/anthropic 2026-12-22/anthropic-ai-14 2026-12-22/autorsi 2026-12-22/evopart-llm 2026-12-22/item-14 2026-12-22/med-e1 2026-12-22/openai-896-bsd -->
 <!-- research-experience:end -->
 
 ## 相关工作

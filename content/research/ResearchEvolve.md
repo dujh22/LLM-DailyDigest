@@ -184,7 +184,8 @@ toc = true
    - [SwarmRSI：共享失败经验驱动科研智能体群递归自我改进](../../updates/2026-11-05/#swarmrsi) · 2026-11-05
    - [MEMIG：面向抗体优化的自演化结构化记忆](../../updates/2026-11-02/#memig) · 2026-11-02
    - [TTME：测试时记忆演化以更低成本助力科学发现](../../updates/2026-10-29/#ttme) · 2026-10-29
-5. **闭环必须可证伪**：实验闭环应包含竞争假设、未知空隙探查与反驳性实验，并把成败转化为对生成假设的证据更新；允许否决初步结论，避免循环固化错误。
+5. **闭环必须可证伪**：实验闭环应包含竞争假设、未知空隙探查与反驳性实验，把成败转化为对生成假设的证据更新；筛选策略时对照实验证据可胜过人类先验，允许否决初步结论以免循环固化错误。
+   - [ThermArena：智能体自主完成热模型研发](../../updates/2026-12-22/#thermarena) · 2026-12-22
    - [TriLoupe：自进化三模态物种鉴定](../../updates/2026-12-19/#triloupe) · 2026-12-19
    - [Owl-AuraID 2.0：科学理解驱动闭环仪器](../../updates/2026-12-15/#owl-auraid-2-0) · 2026-12-15
    - [Agentic-TPH：多智能体虚拟干湿闭环](../../updates/2026-12-15/#agentic-tph) · 2026-12-15
@@ -272,6 +273,7 @@ toc = true
    - [rTaste：科研智能体是否具有研究品味？早期科研判断评测](../../updates/2026-10-30/#rtaste) · 2026-10-30
    - [协作式 AI 智能体自主开展固态量子自旋实验研究](../../updates/2026-10-30/#item-32) · 2026-10-30
 9. **受控自改进防作弊**：递归改进应在授权隔离、可审计环境中运行，配合预注册、隐藏测试与人工接管。固定预算下分评任务与改进能力并检查迁移、局部退化；观测到研发提速或无法证明低风险时升级管控。
+   - [Surge-RSI：保留任务实测智能体后训练增益](../../updates/2026-12-22/#surge-rsi) · 2026-12-22
    - [M-RSI：元研究双循环自进化](../../updates/2026-12-15/#m-rsi) · 2026-12-15
    - [已知生成过程审计：验证增益测真](../../updates/2026-12-15/#item-106) · 2026-12-15
    - [RSI-Exam：隐藏执行验证改进泛化](../../updates/2026-12-12/#rsi-exam) · 2026-12-12
@@ -423,7 +425,7 @@ toc = true
     - [AI编码、拟合与迭代科学模型](../../updates/2026-11-08/#item-22) · 2026-11-08
     - [SAGE：LLM 智能体发现复杂网络的分层控制方程](../../updates/2026-11-06/#sage-llm) · 2026-11-06
     - [RecRSI：机制引导的推荐算法自动发现框架](../../updates/2026-11-06/#recrsi) · 2026-11-06
-<!-- experience-seen: 2026-12-15/agentic-tph 2026-12-15/automating-auditing-games-of-sandbagging 2026-12-15/chemverse 2026-12-15/eartharena 2026-12-15/el-agente-creativo 2026-12-15/fantasticml 2026-12-15/item-1 2026-12-15/item-106 2026-12-15/item-127 2026-12-15/item-15 2026-12-15/m-rsi 2026-12-15/openphysics-bench 2026-12-15/owl-auraid-2-0 2026-12-15/pfe 2026-12-15/rna 2026-12-16/item-55 2026-12-16/item-61 2026-12-16/openai-math 2026-12-16/pdbench 2026-12-16/polycosci 2026-12-16/zevo 2026-12-17/ai-science-navigator 2026-12-17/audited-discovery 2026-12-17/codar-bio-bench 2026-12-17/dime 2026-12-17/edl 2026-12-17/effective-physics 2026-12-17/falselead 2026-12-17/feal 2026-12-17/foamrsi 2026-12-17/gpt-6-3-astra-arc 2026-12-17/item-17 2026-12-17/item-28 2026-12-17/item-52 2026-12-17/wiscientist 2026-12-18/claude-conjectures 2026-12-18/lean4human 2026-12-19/2026-ai 2026-12-19/aftd-lean 2026-12-19/amma 2026-12-19/claude 2026-12-19/codex 2026-12-19/davinci-searcher 2026-12-19/formalecon 2026-12-19/makker 2026-12-19/triloupe 2026-12-22/atlas 2026-12-22/item-14 2026-12-22/openai-896-bsd 2026-12-22/ras 2026-12-22/tare -->
+<!-- experience-seen: 2026-12-15/agentic-tph 2026-12-15/automating-auditing-games-of-sandbagging 2026-12-15/chemverse 2026-12-15/eartharena 2026-12-15/el-agente-creativo 2026-12-15/fantasticml 2026-12-15/item-1 2026-12-15/item-106 2026-12-15/item-127 2026-12-15/item-15 2026-12-15/m-rsi 2026-12-15/openphysics-bench 2026-12-15/owl-auraid-2-0 2026-12-15/pfe 2026-12-15/rna 2026-12-16/item-55 2026-12-16/item-61 2026-12-16/openai-math 2026-12-16/pdbench 2026-12-16/polycosci 2026-12-16/zevo 2026-12-17/ai-science-navigator 2026-12-17/audited-discovery 2026-12-17/codar-bio-bench 2026-12-17/dime 2026-12-17/edl 2026-12-17/effective-physics 2026-12-17/falselead 2026-12-17/feal 2026-12-17/foamrsi 2026-12-17/gpt-6-3-astra-arc 2026-12-17/item-17 2026-12-17/item-28 2026-12-17/item-52 2026-12-17/wiscientist 2026-12-18/claude-conjectures 2026-12-18/lean4human 2026-12-19/2026-ai 2026-12-19/aftd-lean 2026-12-19/amma 2026-12-19/claude 2026-12-19/codex 2026-12-19/davinci-searcher 2026-12-19/formalecon 2026-12-19/makker 2026-12-19/triloupe 2026-12-22/atlas 2026-12-22/item-14 2026-12-22/openai-896-bsd 2026-12-22/ras 2026-12-22/surge-rsi 2026-12-22/tare 2026-12-22/thermarena -->
 <!-- research-experience:end -->
 
 ## 相关工作

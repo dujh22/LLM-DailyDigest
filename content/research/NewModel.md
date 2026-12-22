@@ -43,7 +43,8 @@ toc = true
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **混合长上下文架构**：混合长上下文宜用循环状态管全局、局部注意力保精度，并以信息屏障验证真实记忆。全注意力可低成本递归化，但须扩大关键层状态并复测复杂推理。
+1. **混合长上下文架构**：混合长上下文宜用循环状态管全局、局部注意力保精度，并以信息屏障验证真实记忆。全注意力递归化须扩状态并复测推理；递归层双向并行须解耦上下文与状态更新、草稿入旁路。
+   - [HALO：混合模型的块扩散并行生成](../../updates/2026-12-22/#halo) · 2026-12-22
    - [Kwen：后训练模型定长递归化](../../updates/2026-12-19/#kwen) · 2026-12-19
    - [FFM：因式分解快速记忆](../../updates/2026-12-19/#ffm) · 2026-12-19
    - [CW-KDN：协方差白化递归记忆](../../updates/2026-12-15/#cw-kdn) · 2026-12-15
@@ -158,7 +159,8 @@ toc = true
    - [LOWN：证书引导视觉路由加速扩散视觉语言模型](../../updates/2026-10-31/#lown) · 2026-10-31
    - [扩散智能发布350亿参数Agent模型Clover-35B-A3B](../../updates/2026-10-30/#350-agent-clover-35b-a3b) · 2026-10-30
    - [GUI-JEPA：基于候选条件潜变量的移动端 GUI 智能体快速动作策略](../../updates/2026-10-29/#gui-jepa-gui) · 2026-10-29
-4. **训练配方分步验证**：规模训练应联动容量、数据难度、学习率与通信，并用早期检查点预测轨迹。数据配比须由任务证据校准，离散梯度保留前向结构，信用分配覆盖交互延迟后果。
+4. **训练配方分步验证**：规模训练应联动容量、数据难度、学习率与通信，并用早期检查点预测轨迹。数据配比由任务证据校准，离散梯度保留前向结构，信用分配覆盖交互延迟后果；后训练与脚手架同栈。
+   - [Intellect-4：模型-脚手架联合后训练](../../updates/2026-12-22/#intellect-4) · 2026-12-22
    - [Lyncia-o1：交互强化学习咨询](../../updates/2026-12-19/#lyncia-o1) · 2026-12-19
    - [Apriel Agent：可验证任务驱动后训练](../../updates/2026-12-18/#apriel-agent) · 2026-12-18
    - [InnovatorVL-v2：全流程多模态数据策展](../../updates/2026-12-17/#innovatorvl-v2) · 2026-12-17
@@ -398,7 +400,7 @@ toc = true
     - [商汤开源循环架构模型 SenseNova Loop-9B-Preview](../../updates/2026-11-03/#sensenova-loop-9b-preview) · 2026-11-03
     - [LARC：统一多模态模型的连续空间潜在推理](../../updates/2026-11-03/#larc) · 2026-11-03
     - [Mistral发布万亿参数开放权重模型Large 4](../../updates/2026-10-31/#mistral-large-4) · 2026-10-31
-<!-- experience-seen: 2026-12-15/attention-spoils-recurrence 2026-12-15/bca 2026-12-15/clocked-hrm 2026-12-15/cw-kdn 2026-12-15/deepseek-v4-1-flash-1214 2026-12-15/gpt-6-3-astra 2026-12-15/lento-1-0 2026-12-15/martelo-1 2026-12-15/n3-266b-base 2026-12-15/nanbeige4-3-3b 2026-12-15/qwen-image-2-1 2026-12-15/sakana-code-fugu-max-v2 2026-12-15/siliconcoder 2026-12-15/sinkround 2026-12-15/streamjit 2026-12-15/waverl 2026-12-16/archeone-3d 2026-12-16/gemini-decision-2 2026-12-16/hidream-video 2026-12-16/jit-world 2026-12-16/lento-1-0 2026-12-16/nemotron-3-5-decision 2026-12-16/openocrv2 2026-12-16/post-training-arithmetic 2026-12-16/sumeru-4b 2026-12-17/360-jepa 2026-12-17/edge-expert-vla 2026-12-17/evoreasoner 2026-12-17/gemini-titanium 2026-12-17/gpt-6-3-astra-arc 2026-12-17/innovatorvl-v2 2026-12-17/item-19 2026-12-17/jina-decision-v1 2026-12-17/lingdt-decision-extract 2026-12-17/msa2 2026-12-17/nemotron-3-5-decision 2026-12-17/tilestream 2026-12-18/apriel-agent 2026-12-18/ark 2026-12-18/mistral-5 2026-12-18/pixverse-omni 2026-12-18/ppvq 2026-12-19/ffm 2026-12-19/gemini-helium 2026-12-19/kwen 2026-12-19/livoice-simul 2026-12-19/lyncia-o1 2026-12-19/muse-glimmer-1-5 2026-12-22/claude-5-6 -->
+<!-- experience-seen: 2026-12-15/attention-spoils-recurrence 2026-12-15/bca 2026-12-15/clocked-hrm 2026-12-15/cw-kdn 2026-12-15/deepseek-v4-1-flash-1214 2026-12-15/gpt-6-3-astra 2026-12-15/lento-1-0 2026-12-15/martelo-1 2026-12-15/n3-266b-base 2026-12-15/nanbeige4-3-3b 2026-12-15/qwen-image-2-1 2026-12-15/sakana-code-fugu-max-v2 2026-12-15/siliconcoder 2026-12-15/sinkround 2026-12-15/streamjit 2026-12-15/waverl 2026-12-16/archeone-3d 2026-12-16/gemini-decision-2 2026-12-16/hidream-video 2026-12-16/jit-world 2026-12-16/lento-1-0 2026-12-16/nemotron-3-5-decision 2026-12-16/openocrv2 2026-12-16/post-training-arithmetic 2026-12-16/sumeru-4b 2026-12-17/360-jepa 2026-12-17/edge-expert-vla 2026-12-17/evoreasoner 2026-12-17/gemini-titanium 2026-12-17/gpt-6-3-astra-arc 2026-12-17/innovatorvl-v2 2026-12-17/item-19 2026-12-17/jina-decision-v1 2026-12-17/lingdt-decision-extract 2026-12-17/msa2 2026-12-17/nemotron-3-5-decision 2026-12-17/tilestream 2026-12-18/apriel-agent 2026-12-18/ark 2026-12-18/mistral-5 2026-12-18/pixverse-omni 2026-12-18/ppvq 2026-12-19/ffm 2026-12-19/gemini-helium 2026-12-19/kwen 2026-12-19/livoice-simul 2026-12-19/lyncia-o1 2026-12-19/muse-glimmer-1-5 2026-12-22/claude-5-6 2026-12-22/halo 2026-12-22/intellect-4 -->
 <!-- research-experience:end -->
 
 ## 相关工作

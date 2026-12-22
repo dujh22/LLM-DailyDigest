@@ -213,7 +213,8 @@ toc = true
    - [Jev-as-a-Reward：概率安全评判验证](../../updates/2026-11-18/#jev-as-a-reward) · 2026-11-18
    - [行动者、评判者还是教师？长时程智能体中的决策模型](../../updates/2026-11-14/#item-11) · 2026-11-14
    - [RLiD：在决策平面强化学习语言智能体](../../updates/2026-11-06/#rlid) · 2026-11-06
-9. **呈现与注入鲁棒**：答案表征与读出应绑定候选语义，对数量、顺序、标签和同义拆分鲁棒，保留集合与先验。低成本监控仅作首道门，强复判应先推理后判决：评判偏见随问询方式而非模型而定。
+9. **呈现与注入鲁棒**：读出应绑定候选语义，对数量、顺序、标签和同义拆分鲁棒；顺序偏差须条目级与成对槽位审计：首尾测试会漏检，聚合准确率可掩盖两成翻转。评判偏见随问询方式而非模型而定。
+   - [Order-Blind：决策模型三种位置偏差](../../updates/2026-12-22/#order-blind) · 2026-12-22
    - [决策模型作评判：误导线索下的偏见审计](../../updates/2026-12-22/#item-45) · 2026-12-22
    - [决策提示优化：逐选项描述改写](../../updates/2026-12-17/#item-99) · 2026-12-17
    - [EfficientJev：二元均衡排列加速决策](../../updates/2026-12-15/#efficientjev) · 2026-12-15
@@ -313,7 +314,7 @@ toc = true
     - [RELOAD：通过层循环扩展类型化决策模型推理](../../updates/2026-11-08/#reload) · 2026-11-08
 15. **日志反馈校准**：只有已选动作反馈时，应采用适合日志化Bandit的评分规则训练决策头，避免把未观测候选当负例，并同步监控校准与选择性风险。
     - [基于日志化 Bandit 反馈学习校准决策头](../../updates/2026-11-13/#bandit) · 2026-11-13
-<!-- experience-seen: 2026-12-15/as1bench 2026-12-15/efficientjev 2026-12-15/glance 2026-12-15/habitcontroller 2026-12-15/martelo-1 2026-12-15/moer-moe 2026-12-15/rev 2026-12-15/shield-jev-1-0 2026-12-15/steernavy 2026-12-15/system-one 2026-12-15/tfm-as-policy 2026-12-16/apxinf-race 2026-12-16/cg-dis 2026-12-16/gemini-decision-2 2026-12-16/item-50 2026-12-16/lento-1-0 2026-12-16/nemotron-3-5-decision 2026-12-17/glancer 2026-12-17/item-72 2026-12-17/item-99 2026-12-17/jina-decision-v1 2026-12-17/lingdt-decision-extract 2026-12-17/nemotron-3-5-decision 2026-12-17/skipstop 2026-12-17/why-llm-routing-is-hard 2026-12-18/cobir 2026-12-19/j2list 2026-12-22/item-45 -->
+<!-- experience-seen: 2026-12-15/as1bench 2026-12-15/efficientjev 2026-12-15/glance 2026-12-15/habitcontroller 2026-12-15/martelo-1 2026-12-15/moer-moe 2026-12-15/rev 2026-12-15/shield-jev-1-0 2026-12-15/steernavy 2026-12-15/system-one 2026-12-15/tfm-as-policy 2026-12-16/apxinf-race 2026-12-16/cg-dis 2026-12-16/gemini-decision-2 2026-12-16/item-50 2026-12-16/lento-1-0 2026-12-16/nemotron-3-5-decision 2026-12-17/glancer 2026-12-17/item-72 2026-12-17/item-99 2026-12-17/jina-decision-v1 2026-12-17/lingdt-decision-extract 2026-12-17/nemotron-3-5-decision 2026-12-17/skipstop 2026-12-17/why-llm-routing-is-hard 2026-12-18/cobir 2026-12-19/j2list 2026-12-22/item-45 2026-12-22/order-blind -->
 <!-- research-experience:end -->
 
 ## 相关工作
