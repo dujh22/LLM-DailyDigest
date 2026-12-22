@@ -58,7 +58,8 @@ toc = true
 2. **模型无关的任务深度**：合成长程或工程任务时，用工作量、必要顺序交互深度和结构复杂度定义难度，避免依赖特定模型的轮数或成功率。
    - [BuggyMLE：可控注错扩展工程难度](../../updates/2026-11-20/#buggymle) · 2026-11-20
    - [终端长程任务的真实深度测量与合成](../../updates/2026-11-03/#item-30) · 2026-11-03
-3. **真实证据接地合成**：从真实需求、API、演示或目标分布反推任务，以可执行、可组合生成器保留关系与结构证据，再经执行或模拟验证，可兼顾规模、真实性与复现性。
+3. **真实证据接地合成**：从真实需求、API、演示、目标分布或网络多步记录反推或扩展任务，以可执行、可组合生成器保留关系与结构证据，再经执行或模拟验证；长时程数据优先挖语料，免先造环境。
+   - [Web2LongTraj：网络语料构建长时程轨迹](../../updates/2026-12-22/#web2longtraj) · 2026-12-22
    - [IAP：模仿式自主玩耍采数](../../updates/2026-12-19/#iap) · 2026-12-19
    - [INSPATIO-R2S2R：纯仿真零样本真机迁移](../../updates/2026-12-16/#inspatio-r2s2r) · 2026-12-16
    - [Echo-RoboWorld：动作条件机器人数据平台](../../updates/2026-12-15/#echo-roboworld) · 2026-12-15
@@ -102,6 +103,7 @@ toc = true
    - [CUA-Master：开放世界双循环递归改进计算机使用智能体](../../updates/2026-11-04/#cua-master) · 2026-11-04
    - [A-RSI：零数据多模态递归自我改进的自适应任务刷新](../../updates/2026-10-31/#a-rsi) · 2026-10-31
 5. **靶向合成并刷新题池**：零外部数据时可围绕目标能力卡及当前未知边界自合成问题与工具轨迹，再按有效优势、正确率变化、模型分歧或风险预测刷新，避免静态题池失效。
+   - [RTE：按模型弱点递归构建任务](../../updates/2026-12-22/#rte) · 2026-12-22
    - [VisualReasoningGym：自适应可验证题目生成](../../updates/2026-12-17/#visualreasoninggym) · 2026-12-17
    - [VideoFoundry：自演化视频数据引擎](../../updates/2026-12-17/#videofoundry) · 2026-12-17
    - [Agentic CPT：能力卡驱动持续预训练](../../updates/2026-12-16/#agentic-cpt) · 2026-12-16
@@ -210,6 +212,7 @@ toc = true
     - [批量生成具有意外副作用的训练数据](../../updates/2026-11-08/#item-46) · 2026-11-08
     - [SimpleLoRIF：沿梯度追溯安全性退化的训练数据](../../updates/2026-11-03/#simplelorif) · 2026-11-03
 15. **失败驱动反向供数**：把可诊断弱项或失败步骤转成定向分叉、扰动样本或修复轨迹；无法诊断时可检索跨任务已验证动作救援，回灌前后分别核验标签捷径、真实修复与跨任务退化。
+    - [RTE：按模型弱点递归构建任务](../../updates/2026-12-22/#rte) · 2026-12-22
     - [EvoSynth：能力诊断式数据自演化](../../updates/2026-12-19/#evosynth) · 2026-12-19
     - [InnovatorVL-v2：全流程多模态数据策展](../../updates/2026-12-17/#innovatorvl-v2) · 2026-12-17
     - [HARVEST：验证经验类比救援](../../updates/2026-12-15/#harvest) · 2026-12-15
@@ -223,7 +226,7 @@ toc = true
     - [PhysLoop：以 LLM 物理认知驱动视频生成模型自我改进](../../updates/2026-11-14/#physloop-llm) · 2026-11-14
     - [EDGAR：以合成失败样本高效优化高斯化身](../../updates/2026-11-08/#edgar) · 2026-11-08
     - [PROVE：自博弈视觉-语言验证器的组合理解训练](../../updates/2026-11-06/#prove) · 2026-11-06
-<!-- experience-seen: 2026-12-12/csdg 2026-12-12/emelia 2026-12-12/m-claw 2026-12-15/aware 2026-12-15/echo-roboworld 2026-12-15/harvest 2026-12-15/item-64 2026-12-15/molparser-2-evo 2026-12-15/n3-266b-base 2026-12-15/pac 2026-12-15/ra-eval 2026-12-15/sens 2026-12-15/siliconcoder 2026-12-15/variable-loop-transformer 2026-12-16/agentic-cpt 2026-12-16/inspatio-r2s2r 2026-12-16/mincpsd 2026-12-16/openocrv2 2026-12-17/innovatorvl-v2 2026-12-17/rulezero 2026-12-17/videofoundry 2026-12-17/visualreasoninggym 2026-12-18/apriel-agent 2026-12-19/davinci-searcher 2026-12-19/evosynth 2026-12-19/filter-learn-anchor 2026-12-19/iap 2026-12-19/skipband -->
+<!-- experience-seen: 2026-12-15/aware 2026-12-15/echo-roboworld 2026-12-15/harvest 2026-12-15/item-64 2026-12-15/molparser-2-evo 2026-12-15/n3-266b-base 2026-12-15/pac 2026-12-15/ra-eval 2026-12-15/sens 2026-12-15/siliconcoder 2026-12-15/variable-loop-transformer 2026-12-16/agentic-cpt 2026-12-16/inspatio-r2s2r 2026-12-16/mincpsd 2026-12-16/openocrv2 2026-12-17/innovatorvl-v2 2026-12-17/rulezero 2026-12-17/videofoundry 2026-12-17/visualreasoninggym 2026-12-18/apriel-agent 2026-12-19/davinci-searcher 2026-12-19/evosynth 2026-12-19/filter-learn-anchor 2026-12-19/iap 2026-12-19/skipband 2026-12-22/rte 2026-12-22/web2longtraj -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -107,7 +107,8 @@ toc = true
    - [HiFOR：动作引导世界锚定与分层前瞻的视觉-语言-动作模型](../../updates/2026-11-03/#hifor) · 2026-11-03
    - [PDRVLA：融合物理动力学表征的视觉-语言-动作模型](../../updates/2026-10-29/#pdrvla) · 2026-10-29
    - [视觉语言智能体在自身潜在世界中学习：Dwell框架](../../updates/2026-10-29/#dwell) · 2026-10-29
-3. **反事实经验回溯**：失败轨迹应分离事实、原因与推断，并用配对执行或反事实续跑定位最早关键点；已完成的局部交互可自举为示范，修正须在自身分布验证并沉淀为技能。
+3. **反事实经验回溯**：失败轨迹应分离事实、原因与推断，用配对执行或反事实续跑定位最早关键点并归因到控制或感知环节；已完成的局部交互可自举为示范，修正须在自身分布验证并沉淀为技能。
+   - [Harness²：智能体自主搭建机器人操控脚手架](../../updates/2026-12-22/#harness) · 2026-12-22
    - [Self-Shot：自生示范式上下文学习](../../updates/2026-12-16/#self-shot) · 2026-12-16
    - [Social Harness：交互监督式脚手架演化](../../updates/2026-12-08/#social-harness) · 2026-12-08
    - [四阶段证据化轨迹诊断](../../updates/2026-12-05/#item-40) · 2026-12-05
@@ -118,6 +119,7 @@ toc = true
    - [智能体机器人自学习中的模型、技能、反馈与课程控制研究](../../updates/2026-11-12/#item-202) · 2026-11-12
    - [Rollback：世界模型中的经验回溯与策略改进](../../updates/2026-10-29/#rollback) · 2026-10-29
 4. **自动仿真审计**：自动生成环境、资产与轨迹不能只扩量；应优先扩空间结构分布，并审计去重、可解性、动作可验证性、来源追溯、物理执行与接触时序；失败修复须沉淀为物理类型化规则。
+   - [Harness²：智能体自主搭建机器人操控脚手架](../../updates/2026-12-22/#harness) · 2026-12-22
    - [INSPATIO-R2S2R：纯仿真零样本真机迁移](../../updates/2026-12-16/#inspatio-r2s2r) · 2026-12-16
    - [Echo-RoboWorld：动作条件机器人数据平台](../../updates/2026-12-15/#echo-roboworld) · 2026-12-15
    - [DriveVerse：闭环驾驶世界模型](../../updates/2026-12-13/#driveverse) · 2026-12-13
@@ -299,7 +301,7 @@ toc = true
     - [OVOGO：离线价值引导生成优化](../../updates/2026-11-25/#ovogo) · 2026-11-25
     - [JKO-GRPO：Wasserstein近端更新](../../updates/2026-11-25/#jko-grpo-wasserstein) · 2026-11-25
     - [强化学习扩展通用机器人策略的多任务改进能力](../../updates/2026-11-06/#item-25) · 2026-11-06
-<!-- experience-seen: 2026-12-12/aha-3d 2026-12-12/ec-scac 2026-12-12/emelia 2026-12-12/graphgit 2026-12-12/midivla 2026-12-12/pyrua-coder-1-0 2026-12-12/real2worlds2real 2026-12-12/the-vase-test 2026-12-13/driveverse 2026-12-15/echo-roboworld 2026-12-15/item-113 2026-12-15/opal 2026-12-15/opensauce 2026-12-15/repract 2026-12-15/reshaping-action-flow 2026-12-15/robotic-reward-r1 2026-12-15/superart 2026-12-15/thinker-rsi 2026-12-15/worldedit 2026-12-16/agencode 2026-12-16/atomharness 2026-12-16/auxgeowam 2026-12-16/gist 2026-12-16/inspatio-r2s2r 2026-12-16/lento-1-0 2026-12-16/mras-wm 2026-12-16/self-shot 2026-12-16/tam 2026-12-16/wb-rsi 2026-12-17/act2see 2026-12-17/arise 2026-12-17/capabilitybench 2026-12-17/glancer 2026-12-17/item-13 2026-12-17/item-19 2026-12-17/roborsibench 2026-12-17/touchcompass 2026-12-18/aoe 2026-12-18/athena 2026-12-18/cosmos-latent-policy 2026-12-18/embodied-safeworld 2026-12-18/item-13 2026-12-18/srs 2026-12-18/ttt-e2e 2026-12-19/cook-e 2026-12-19/iap 2026-12-19/pear-go 2026-12-19/persim-labs 2026-12-19/resoccer 2026-12-19/roboforcing -->
+<!-- experience-seen: 2026-12-15/echo-roboworld 2026-12-15/item-113 2026-12-15/opal 2026-12-15/opensauce 2026-12-15/repract 2026-12-15/reshaping-action-flow 2026-12-15/robotic-reward-r1 2026-12-15/superart 2026-12-15/thinker-rsi 2026-12-15/worldedit 2026-12-16/agencode 2026-12-16/atomharness 2026-12-16/auxgeowam 2026-12-16/gist 2026-12-16/inspatio-r2s2r 2026-12-16/lento-1-0 2026-12-16/mras-wm 2026-12-16/self-shot 2026-12-16/tam 2026-12-16/wb-rsi 2026-12-17/act2see 2026-12-17/arise 2026-12-17/capabilitybench 2026-12-17/glancer 2026-12-17/item-13 2026-12-17/item-19 2026-12-17/roborsibench 2026-12-17/touchcompass 2026-12-18/aoe 2026-12-18/athena 2026-12-18/cosmos-latent-policy 2026-12-18/embodied-safeworld 2026-12-18/item-13 2026-12-18/srs 2026-12-18/ttt-e2e 2026-12-19/cook-e 2026-12-19/iap 2026-12-19/pear-go 2026-12-19/persim-labs 2026-12-19/resoccer 2026-12-19/roboforcing 2026-12-22/harness -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -78,6 +78,7 @@ toc = true
 7. **成功裕度评估**：二元成功率会掩盖脆弱方案；应记录成功轨迹的剩余预算或容错余量，以预测跨场景失败并优先修复。
    - [MARGIN：近失裕度驱动程序修复](../../updates/2026-11-25/#margin) · 2026-11-25
 8. **前沿自适应刷新**：任务提出与求解应协同演化，并按能力缺口、底层技能覆盖、正确率和证据覆盖刷新题池；题面相似或只增难度不能保证迁移。
+   - [RTE：按模型弱点递归构建任务](../../updates/2026-12-22/#rte) · 2026-12-22
    - [Cirrus-Search：策略引导任务合成](../../updates/2026-12-18/#cirrus-search) · 2026-12-18
    - [ArtRL：在线自适应任务重写](../../updates/2026-12-15/#artrl) · 2026-12-15
    - [ZGCM-1.5-27B：环境任务递归后训练](../../updates/2026-12-08/#zgcm-1-5-27b) · 2026-12-08
@@ -106,7 +107,7 @@ toc = true
     - [FACT：受控轨迹动作归因](../../updates/2026-12-01/#fact) · 2026-12-01
 15. **任务本体显式化**：目标与约束表达不全时，应将实例关键点归纳为可验证、可复用的任务本体，并随新任务演化，避免经验仅依赖提示或参数记忆。
     - [LoopWriter：关键点与本体闭环学习](../../updates/2026-12-12/#loopwriter) · 2026-12-12
-<!-- experience-seen: 2026-12-12/aha-3d 2026-12-12/loopwriter 2026-12-13/play2evolve 2026-12-15/artrl 2026-12-17/auraworld 2026-12-18/cirrus-search 2026-12-19/3dscenebench 2026-12-19/gemini-helium 2026-12-19/texagent-skills -->
+<!-- experience-seen: 2026-12-15/artrl 2026-12-17/auraworld 2026-12-18/cirrus-search 2026-12-19/3dscenebench 2026-12-19/gemini-helium 2026-12-19/texagent-skills 2026-12-22/rte -->
 <!-- research-experience:end -->
 
 ## 相关工作

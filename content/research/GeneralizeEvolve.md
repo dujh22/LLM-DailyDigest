@@ -223,7 +223,8 @@ toc = true
    - [后训练策略优化理论：覆盖坍缩与参考策略重置](../../updates/2026-11-12/#item-64) · 2026-11-12
    - [KAPPO：控制 LLM 后训练中的策略锐化](../../updates/2026-11-06/#kappo-llm) · 2026-11-06
    - [RLVR 无免费午餐：pass@1 提升必付出 pass@k 代价](../../updates/2026-10-30/#rlvr-pass-1-pass-k) · 2026-10-30
-9. **核验推理机制泛化**：高分或扰动后降分都可能源于污染、答案先验、契约负担、标注错误或信息不可读；应以隔离新题、等价变换和因果干预分离核心能力与接口遵循，再验难度外推。
+9. **核验推理机制泛化**：高分或扰动后降分可能源于污染、答案先验、契约负担、标注错误、信息不可读或沙箱与部署脱节；应以隔离新题、等价变换和因果干预分离核心能力与接口遵循，再验难度外推。
+   - [TwinEnv-Bench：环境适应的反事实双沙箱评测](../../updates/2026-12-22/#twinenv-bench) · 2026-12-22
    - [Sage Evolve：黑盒动态观测自进化](../../updates/2026-12-17/#sage-evolve) · 2026-12-17
    - [架构与规模感知的代码记忆诊断](../../updates/2026-12-17/#item-32) · 2026-12-17
    - [ARMA：尺度等变三维度量](../../updates/2026-12-17/#arma) · 2026-12-17
@@ -287,6 +288,7 @@ toc = true
 12. **按交互预算训练**：多轮RL主要增强错误恢复和长程韧性，且收益依赖交互预算；训练时混合预算，并按预算分层报告表现。
     - [多轮强化学习究竟提升了 LLM 智能体的什么能力？](../../updates/2026-11-05/#llm-3) · 2026-11-05
 13. **脚手架能力回迁**：脚手架演化应保留多种编排并对比成败轨迹，锚定当前执行证据；修改须门控复杂度、语义泛化与非回归，部署前将能力回迁到无辅助策略。
+    - [TwinEnv-Bench：环境适应的反事实双沙箱评测](../../updates/2026-12-22/#twinenv-bench) · 2026-12-22
     - [MORL：多编排联合强化学习](../../updates/2026-12-17/#morl) · 2026-12-17
     - [Variable-Loop Transformer：深层自教浅层](../../updates/2026-12-15/#variable-loop-transformer) · 2026-12-15
     - [RSI-Verifier：双阶段校准验证](../../updates/2026-12-15/#rsi-verifier) · 2026-12-15
@@ -322,7 +324,7 @@ toc = true
     - [SelfImprove-Bench：自改进智能体泛化能力评测](../../updates/2026-11-06/#selfimprove-bench) · 2026-11-06
     - [SARBLOH：空间感知主导 ARC-AGI-3 交互推理](../../updates/2026-11-06/#sarbloh-arc-agi-3) · 2026-11-06
     - [规模化 ConceptARC：评估推理模型的概念理解](../../updates/2026-11-06/#conceptarc) · 2026-11-06
-<!-- experience-seen: 2026-12-12/adabfm 2026-12-12/errorbook-rsi 2026-12-12/explain-first-abstain-less 2026-12-12/item-46 2026-12-12/item-62 2026-12-12/item-67 2026-12-12/opsd 2026-12-12/r-lora-lora 2026-12-12/rsi-exam 2026-12-12/topolearner 2026-12-13/isocal-tta 2026-12-13/scepa 2026-12-15/astraforge 2026-12-15/beyond-loop-escape 2026-12-15/delay-aware-opd 2026-12-15/illusion-of-progress 2026-12-15/in-place-ttt 2026-12-15/item-106 2026-12-15/item-128 2026-12-15/item-64 2026-12-15/ra-eval 2026-12-15/roar 2026-12-15/rsi-drift 2026-12-15/rsi-verifier 2026-12-15/sza 2026-12-15/tasr 2026-12-15/variable-loop-transformer 2026-12-16/compass 2026-12-16/freta 2026-12-16/manifold-recrystallization 2026-12-16/mras-wm 2026-12-16/post-training-arithmetic 2026-12-16/tam 2026-12-16/videogym 2026-12-17/arma 2026-12-17/borsi 2026-12-17/coordinate-mortality 2026-12-17/gpt-6-3-astra-arc 2026-12-17/gsd 2026-12-17/hebbian-update 2026-12-17/item-32 2026-12-17/item-69 2026-12-17/morl 2026-12-17/r2g 2026-12-17/roborsibench 2026-12-17/sage-evolve 2026-12-17/soft 2026-12-17/when-does-continual-learning-require-lea 2026-12-18/item-36 2026-12-18/ttt-e2e 2026-12-19/arc-agi-3d 2026-12-19/energygradmem 2026-12-19/experience-updater 2026-12-19/ffm 2026-12-19/tangent-geometry 2026-12-19/ttt -->
+<!-- experience-seen: 2026-12-15/astraforge 2026-12-15/beyond-loop-escape 2026-12-15/delay-aware-opd 2026-12-15/illusion-of-progress 2026-12-15/in-place-ttt 2026-12-15/item-106 2026-12-15/item-128 2026-12-15/item-64 2026-12-15/ra-eval 2026-12-15/roar 2026-12-15/rsi-drift 2026-12-15/rsi-verifier 2026-12-15/sza 2026-12-15/tasr 2026-12-15/variable-loop-transformer 2026-12-16/compass 2026-12-16/freta 2026-12-16/manifold-recrystallization 2026-12-16/mras-wm 2026-12-16/post-training-arithmetic 2026-12-16/tam 2026-12-16/videogym 2026-12-17/arma 2026-12-17/borsi 2026-12-17/coordinate-mortality 2026-12-17/gpt-6-3-astra-arc 2026-12-17/gsd 2026-12-17/hebbian-update 2026-12-17/item-32 2026-12-17/item-69 2026-12-17/morl 2026-12-17/r2g 2026-12-17/roborsibench 2026-12-17/sage-evolve 2026-12-17/soft 2026-12-17/when-does-continual-learning-require-lea 2026-12-18/item-36 2026-12-18/ttt-e2e 2026-12-19/arc-agi-3d 2026-12-19/energygradmem 2026-12-19/experience-updater 2026-12-19/ffm 2026-12-19/tangent-geometry 2026-12-19/ttt 2026-12-22/twinenv-bench -->
 <!-- research-experience:end -->
 
 ## 相关工作
