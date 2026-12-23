@@ -10,7 +10,7 @@
   python migrate_topic.py --topic 智能体 --max 100     # 本次最多处理 100 条（默认）
   python migrate_topic.py --all --workers 4            # 迁移全部主题，4 并发
 
-依赖 backend/app.py 的 LLM 与写入逻辑；API Key 读仓库根目录 api_key.txt。
+依赖 backend/app.py 的写入逻辑；LLM 配置与客户端来自 backend/model.py，API Key 读仓库根目录 api_key.txt。
 """
 import sys
 import re
@@ -21,7 +21,8 @@ from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import app  # noqa: E402  复用 load_api_key / valid_topics / append_item 等
+import app  # noqa: E402  复用 valid_topics / append_item 等
+import model  # noqa: E402
 
 # 顶级锚点（行首，无缩进）：日期 / **标题**。不按编号切，避免把「1.标题 2.链接 3.摘要」字段式条目切碎
 ANCHOR_RE = re.compile(
@@ -64,7 +65,7 @@ def build_prompt(chunk: str, topic: str, topics: list, research: list) -> str:
 def llm_structure(chunk: str, topic: str, topics: list, research: list, client) -> dict:
     """调用 LLM 把一个块结构化为 item（或 skip）。"""
     resp = client.chat.completions.create(
-        model=app.LLM_MODEL,
+        model=model.LLM_MODEL,
         messages=[
             {"role": "system", "content": build_prompt(chunk, topic, topics, research)},
             {"role": "user", "content": chunk[:4000]},  # 截断超长块
@@ -172,12 +173,11 @@ def main():
     ap.add_argument('--dry', action='store_true', help='只预览不写盘')
     args = ap.parse_args()
 
-    key = app.load_api_key()
+    key = model.load_api_key()
     if not key:
-        print(f'✗ 未找到 {app.API_KEY_FILE.relative_to(app.REPO_ROOT)}，请先创建并填入 api_key。')
+        print(f'✗ 未找到 {model.API_KEY_FILE.relative_to(model.REPO_ROOT)}，请先创建并填入 api_key。')
         sys.exit(1)
-    from openai import OpenAI
-    client = OpenAI(api_key=key, base_url=app.LLM_BASE_URL)
+    client = model.create_client(key)
     topics, research = app.valid_topics(), app.valid_research()
 
     if args.all:

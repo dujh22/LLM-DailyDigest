@@ -91,7 +91,7 @@ cp ../api_key.txt.example ../api_key.txt   # 仓库根目录，填入 key（已 
 python app.py          # → http://localhost:5050
 ```
 
-> 默认 GLM 网关 `https://api-gateway.glm.ai/v1`、模型 `gpt-5.6-sol`，可用 `LLM_BASE_URL` / `LLM_MODEL` 覆盖。
+> 默认 GLM 网关 `https://api-gateway.glm.ai/v1`、模型 `glm-5.3`；生产后端及脚本的统一配置位于 `backend/model.py`，可用 `LLM_BASE_URL` / `LLM_MODEL` 覆盖。
 
 **单条提交**：粘原始信息 →「🔗 解析链接」「✨ LLM 抽取」自动填表。原始信息含 github / arxiv / HuggingFace / 微信公众号等链接时会**自动抓取正文**供抽取；抓不到的链接可手动补充（补充内容仅用于抽取，不写入 `notes`）。核对后「➕ 提交」追加一条 `[[items]]`。建议同时开 `hugo server`，提交后刷新即见。
 

@@ -6,7 +6,7 @@ content/topic/ 下有一千多个细粒度主题，直接按主题画热度曲�
   {"tracks": [...], "map": {"<topic>": "<track>", ...}}
 - 增量：已在 map 里的主题不再询问 LLM，只对新主题补映射（--force 全量重算）。
 - 主题来源：全部日报条目的 topics 字段（按出现次数降序，出现 1 次的主题也映射，便于长尾归并）。
-- LLM 复用 backend/app.py 的 _llm_chat（api_key.txt + LLM_BASE_URL/LLM_MODEL）。
+- LLM 复用 backend/app.py 的 _llm_chat；API Key、网关与模型配置来自 backend/model.py。
 
 用法：backend/venv/bin/python tools/trends/build_tracks.py [--force] [--dry-run] [--chunk 150]
 """

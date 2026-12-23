@@ -21,6 +21,7 @@ import sys
 from concurrent.futures import ThreadPoolExecutor
 
 import app
+import model
 
 MERGE_TAG = "[合并自"
 WORKERS = 8
@@ -63,7 +64,6 @@ def scan_tagged_items():
 
 def llm_consolidate(entry, api_key) -> dict:
     """对单条目调用 LLM 整合解析字段，返回 {字段: 新值}（仅含通过校验的字段）。"""
-    from openai import OpenAI
     it = entry["item"]
     payload = {
         "标题": it.get("title", ""),
@@ -72,9 +72,9 @@ def llm_consolidate(entry, api_key) -> dict:
         "purpose": it.get("purpose", "") or "",
         "insight": it.get("insight", "") or "",
     }
-    client = OpenAI(api_key=api_key, base_url=app.LLM_BASE_URL)
+    client = model.create_client(api_key)
     resp = client.chat.completions.create(
-        model=app.LLM_MODEL,
+        model=model.LLM_MODEL,
         messages=[
             {"role": "system", "content": _SYSTEM_PROMPT},
             {"role": "user", "content": json.dumps(payload, ensure_ascii=False)},
@@ -140,7 +140,7 @@ def main():
     if not entries:
         return
 
-    api_key = app.load_api_key()
+    api_key = model.load_api_key()
     if not api_key:
         sys.exit("未找到 API Key（仓库根目录 api_key.txt）")
 

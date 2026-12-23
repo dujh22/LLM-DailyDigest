@@ -21,11 +21,11 @@ cp ../api_key.txt.example ../api_key.txt
 
 > `api_key.txt` 已被 `.gitignore` 忽略，**不会上传 git**。缺失时启动会提示，且 `/api/extract` 不可用（表单手动填写仍可用）。
 
-LLM 默认走 `https://api-gateway.glm.ai/v1`、模型 `gpt-5.6-sol`，可用环境变量覆盖：
+LLM 默认走 `https://api-gateway.glm.ai/v1`、模型 `glm-5.3`；生产后端及脚本的统一配置位于 `backend/model.py`，可用环境变量覆盖：
 
 ```bash
 export LLM_BASE_URL="https://api-gateway.glm.ai/v1"
-export LLM_MODEL="gpt-5.6-sol"
+export LLM_MODEL="glm-5.3"
 ```
 
 ## 运行

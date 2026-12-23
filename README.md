@@ -90,7 +90,7 @@ cp ../api_key.txt.example ../api_key.txt   # repo root; fill in key (gitignored)
 python app.py          # → http://localhost:5050
 ```
 
-> Default GLM gateway `https://api-gateway.glm.ai/v1`, model `gpt-5.6-sol`; override with `LLM_BASE_URL` / `LLM_MODEL`.
+> Default GLM gateway `https://api-gateway.glm.ai/v1`, model `glm-5.3`; shared production configuration lives in `backend/model.py`. Override with `LLM_BASE_URL` / `LLM_MODEL`.
 
 **Single submit**: paste raw text → "🔗 Resolve links" / "✨ LLM Extract" fills the form. Links to github / arxiv / HuggingFace / WeChat are **fetched automatically** and fed to the extractor; failed links can be supplemented manually (supplement text is used for extraction only, never written to `notes`). After review, "➕ Submit" appends one `[[items]]`. Keep `hugo server` running and refresh after submit.
 

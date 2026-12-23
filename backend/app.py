@@ -44,6 +44,14 @@ from bs4 import XMLParsedAsHTMLWarning
 import warnings
 warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 from flask import Flask, request, jsonify, render_template
+from model import (
+    API_KEY_FILE,
+    LLM_BASE_URL as LLM_BASE_URL,  # 兼容通过 app.LLM_BASE_URL 读取配置的外部脚本
+    LLM_MODEL,
+    REPO_ROOT,
+    create_client,
+    load_api_key,
+)
 
 # 自动部署：写入 content/ 后防抖 commit+push 触发 CI 重建（见 backend/deploy.py）。
 # 导入失败时降级为空操作，绝不影响内容写入本身。
@@ -69,16 +77,10 @@ except Exception:  # noqa: BLE001
     recommend_mod = None
 
 # ---- 路径 ----
-REPO_ROOT = Path(__file__).resolve().parents[1]
 UPDATES_DIR = REPO_ROOT / "content" / "updates"
 TOPIC_DIR = REPO_ROOT / "content" / "topic"
 RESEARCH_DIR = REPO_ROOT / "content" / "research"
-API_KEY_FILE = REPO_ROOT / "api_key.txt"
 BATCH_DIR = REPO_ROOT / ".batch_sessions"  # 批处理会话（运行时产物，已 gitignore）
-
-# ---- LLM 配置（可被环境变量覆盖）----
-LLM_BASE_URL = os.environ.get("LLM_BASE_URL", "https://api-gateway.glm.ai/v1")
-LLM_MODEL = os.environ.get("LLM_MODEL", "gpt-5.6-sol")
 
 # ---- 批处理并发配置 ----
 # 同时处理的条目数（每条可能触发 1 次链接抓取 + 1 次 LLM 调用）。
@@ -139,14 +141,6 @@ def invalidate_label_vocab():
     with _VOCAB_LOCK:
         _VOCAB_CACHE["ts"] = 0.0
         _VOCAB_CACHE["data"] = None
-
-
-def load_api_key():
-    """读取根目录 api_key.txt，返回 key 或 None。"""
-    if not API_KEY_FILE.exists():
-        return None
-    key = API_KEY_FILE.read_text(encoding="utf-8").strip()
-    return key or None
 
 
 def slugify(s: str) -> str:
@@ -977,7 +971,6 @@ def llm_merge_group(group: dict) -> dict:
     """对单个重复组调用 LLM 把各条目的解析字段（summary/content/purpose/insight）
     整合为一份连贯结果。返回 {"summary","content","purpose","insight"}；失败抛异常，
     由调用方回退规则合并。notes/title 等字段不经 LLM（原始笔记逐字保留）。"""
-    from openai import OpenAI
     api_key = load_api_key()
     if not api_key:
         raise RuntimeError("未找到 API Key")
@@ -1003,7 +996,7 @@ def llm_merge_group(group: dict) -> dict:
         "严格返回 JSON 对象（不要代码块、不要解释）："
         '{"summary": "...", "content": "...", "purpose": "...", "insight": "..."}'
     )
-    client = OpenAI(api_key=api_key, base_url=LLM_BASE_URL)
+    client = create_client(api_key)
     resp = client.chat.completions.create(
         model=LLM_MODEL,
         messages=[
@@ -1098,11 +1091,10 @@ if recommend_mod is not None:
 def _llm_chat(system_prompt: str, user_payload, want_json=False, retries: int = 2):
     """调用 LLM 返回文本（want_json=True 时解析为 JSON）。去代码块围栏；
     调用失败或 JSON 解析失败均退避重试，仍失败上抛。"""
-    from openai import OpenAI
     api_key = load_api_key()
     if not api_key:
         raise RuntimeError("未找到 API Key")
-    client = OpenAI(api_key=api_key, base_url=LLM_BASE_URL)
+    client = create_client(api_key)
     user = user_payload if isinstance(user_payload, str) \
         else json.dumps(user_payload, ensure_ascii=False)
     last = None
@@ -1963,7 +1955,6 @@ def _run_suggest_job(kind: str):
     """后台线程：对某一种标签做全量分批遍历，结果写回 _SUGGEST_JOBS[kind]。"""
     job = _SUGGEST_JOBS[kind]
     try:
-        from openai import OpenAI
         api_key = load_api_key()
         if not api_key:
             raise RuntimeError("未找到 API Key，无法调用 LLM")
@@ -1975,7 +1966,7 @@ def _run_suggest_job(kind: str):
         chunks = [labels[i:i + _SUGGEST_CHUNK]
                   for i in range(0, len(labels), _SUGGEST_CHUNK)]
         job["progress"] = {"done": 0, "total": len(chunks)}
-        client = OpenAI(api_key=api_key, base_url=LLM_BASE_URL)
+        client = create_client(api_key)
         mapping, vocab, warnings = {}, set(), []
         for ci, chunk in enumerate(chunks):
             pairs = [(l, freq[l]) for l in chunk]
@@ -2652,8 +2643,7 @@ def llm_extract(raw: str, extra: str = "") -> dict:
     content_str, errors = "", []
     for attempt in range(3):  # 限流/瞬断/偶发坏输出：退避重试，避免一有问题就待介入
         try:
-            from openai import OpenAI
-            client = OpenAI(api_key=api_key, base_url=LLM_BASE_URL)
+            client = create_client(api_key)
             resp = client.chat.completions.create(
                 model=LLM_MODEL,
                 messages=[

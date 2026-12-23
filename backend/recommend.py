@@ -28,6 +28,7 @@
 各采集源相互独立：单个源失败只记录 error，不影响其他源。
 """
 import json
+import os
 import re
 import glob
 import time
@@ -42,7 +43,9 @@ from bs4 import XMLParsedAsHTMLWarning
 import warnings
 warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
-REPO_ROOT = Path(__file__).resolve().parents[1]
+import model
+
+REPO_ROOT = model.REPO_ROOT
 RESEARCH_DIR = REPO_ROOT / "content" / "research"
 WECHAT_CRED_FILE = REPO_ROOT / "wechat_credentials.json"
 RECOMMEND_DIR = REPO_ROOT / ".recommend_cache"
@@ -116,10 +119,7 @@ ARXIV_NO_MARK_LOOKBACK_HOURS = 48  # 往日缓存都无 arXiv 条目时，起点
 # arXiv API 礼仪：UA 需含身份标识，请求间隔 ≥3s（下方分页 sleep）
 ARXIV_UA = "LLM-DailyDigest/1.0 (recommendation collector; github.com/dujh22/LLM-DailyDigest)"
 
-# LLM 配置与 app.py 保持一致（环境变量可覆盖）
-import os
-LLM_BASE_URL = os.environ.get("LLM_BASE_URL", "https://api-gateway.glm.ai/v1")
-LLM_MODEL = os.environ.get("LLM_MODEL", "gpt-5.6-sol")
+# LLM 配置与客户端统一由 backend/model.py 提供（环境变量可覆盖）。
 
 FILTER_CHUNK = 40          # 每次 LLM 判定的候选数
 FILTER_WORKERS = 8         # 判定并发数
@@ -861,20 +861,11 @@ def build_research_profile():
     return profile
 
 
-def _load_api_key():
-    key_file = REPO_ROOT / "api_key.txt"
-    if not key_file.exists():
-        return None
-    key = key_file.read_text(encoding="utf-8").strip()
-    return key or None
-
-
 # ============================================================
 # LLM 相关性判定
 # ============================================================
 def _filter_chunk(profile, chunk, api_key):
     """对一批候选（全局 idx 带在 item 里）调用 LLM 判定，返回 {idx: verdict}。"""
-    from openai import OpenAI
     prof_text = "\n".join(
         f"- {p['name']}：{p['direction']}" + (f"（范畴：{p['scope']}）" if p["scope"] else "")
         for p in profile)
@@ -894,9 +885,9 @@ def _filter_chunk(profile, chunk, api_key):
         '[{"idx":编号,"score":0~3,"research":["匹配的研究项目名",...],"reason":"一句中文理由"}]\n\n'
         f"研究项目列表：\n{prof_text}\n\n候选内容列表：\n{cand_text}"
     )
-    client = OpenAI(api_key=api_key, base_url=LLM_BASE_URL)
+    client = model.create_client(api_key)
     resp = client.chat.completions.create(
-        model=LLM_MODEL,
+        model=model.LLM_MODEL,
         messages=[{"role": "system", "content": "你是严谨的相关性判定助手，只输出 JSON。"},
                   {"role": "user", "content": prompt}])
     raw = (resp.choices[0].message.content or "").strip()
@@ -933,7 +924,7 @@ def filter_relevance(candidates, api_key=None):
     就地把结果合并进每个候选：score(0~3 / None)、relevant(True/False/None)、research、reason。
     relevant = score >= IMPORT_SCORE_MIN，仅为兼容旧前端/缓存保留。
     chunk 级失败 → 该批候选保持 score=None / relevant=None（前端显示「未判定」）。"""
-    api_key = api_key or _load_api_key()
+    api_key = api_key or model.load_api_key()
     if not api_key:
         for c in candidates:
             c.setdefault("score", None)
