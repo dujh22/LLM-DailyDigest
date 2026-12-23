@@ -45,6 +45,7 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **全流程结果闭环**：自主系统应以系统级指标定位全流程瓶颈，局部最优未必改善成果；闭环纳入智能体、专家与真实结果，按成本切换验证；自动化深度随目标清晰度提升，注意力优先投向模糊目标。
+   - [Anthropic：智能体接手半数AI研发](../../updates/2026-12-23/#anthropic-ai) · 2026-12-23
    - [Anthropic 研发报告：智能体支出年增约百倍](../../updates/2026-12-22/#anthropic) · 2026-12-22
    - [Gemini Helium：多代理游戏测修闭环](../../updates/2026-12-19/#gemini-helium) · 2026-12-19
    - [Claude猜想：智能体集群挖掘生物学假设](../../updates/2026-12-19/#claude) · 2026-12-19
@@ -85,7 +86,8 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
 3. **稀疏权重搜索**：成熟模型可优先搜索少量关键权重实现低成本自改进，不必默认采用端到端反向传播。
    - [智能体辅助气候模型权重编辑](../../updates/2026-12-02/#item-60) · 2026-12-02
    - [Weight Coding：智能体直接编辑模型权重](../../updates/2026-11-25/#weight-coding) · 2026-11-25
-4. **数学证明可信链**：AI生成、搜索或重构形式证明时，应锁定命题语义，核查上游依赖与多内核结果，并公开可读源码、生成过程及独立证书；可编译不等于可审计。
+4. **数学证明可信链**：AI生成、搜索或重构形式证明时，应锁定命题语义，核查上游依赖与多内核结果，公开源码、生成过程及独立证书；批量产出须再经第三方复验与同行评审，可编译不等于可审计。
+   - [crypto-notes：AI 独著 222 项密码学笔记](../../updates/2026-12-23/#crypto-notes-ai-222) · 2026-12-23
    - [OpenAI：896 页证明 BSD 秩猜想](../../updates/2026-12-22/#openai-896-bsd) · 2026-12-22
    - [AFTD：Lean裁决的自主形式化](../../updates/2026-12-19/#aftd-lean) · 2026-12-19
    - [《科学》2026十大突破：AI重塑数学证明](../../updates/2026-12-19/#2026-ai) · 2026-12-19
@@ -192,7 +194,7 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
 15. **稀缺评测校准**：真实评测稀缺时，可用持续校准的本地代理维持递归改进；有仿真验证器时可由自身逐轮选择误差自动纠偏，人类则解释稀缺反馈并纠偏代理，而非逐步代做方法设计。
     - [AutoRSI：端到端驾驶的递归自我改进](../../updates/2026-12-22/#autorsi) · 2026-12-22
     - [Praxist-RA：人类引导递归改进](../../updates/2026-12-01/#praxist-ra) · 2026-12-01
-<!-- experience-seen: 2026-12-15/agentic-ai 2026-12-15/agentic-tph 2026-12-15/ai-ai 2026-12-15/dxskill 2026-12-15/gemini-agent 2026-12-15/item-1 2026-12-15/item-127 2026-12-15/item-15 2026-12-15/molparser-2-evo 2026-12-15/owl-auraid-2-0 2026-12-15/rna 2026-12-15/rsi-icd 2026-12-15/trae-agent-team 2026-12-16/openai-math 2026-12-16/pdbench 2026-12-16/polycosci 2026-12-16/qwenpaw-data-2-0 2026-12-16/rsi-for-infra 2026-12-16/undercurrents 2026-12-17/agentic-red-teaming 2026-12-17/coco-alpha 2026-12-17/foamrsi 2026-12-17/gpt-6-3-astra-arc 2026-12-17/item-16 2026-12-17/item-17 2026-12-17/tutorforge 2026-12-17/wiscientist 2026-12-18/apriel-agent 2026-12-18/claude 2026-12-18/claude-conjectures 2026-12-18/evimem 2026-12-18/item-16 2026-12-19/2026-ai 2026-12-19/aftd-lean 2026-12-19/claude 2026-12-19/cmwe 2026-12-19/espa 2026-12-19/foodbody 2026-12-19/gemini-helium 2026-12-19/lyncia-o1 2026-12-19/triloupe 2026-12-22/anthropic 2026-12-22/anthropic-ai-14 2026-12-22/autorsi 2026-12-22/evopart-llm 2026-12-22/item-14 2026-12-22/med-e1 2026-12-22/openai-896-bsd -->
+<!-- experience-seen: 2026-12-16/openai-math 2026-12-16/pdbench 2026-12-16/polycosci 2026-12-16/qwenpaw-data-2-0 2026-12-16/rsi-for-infra 2026-12-16/undercurrents 2026-12-17/agentic-red-teaming 2026-12-17/coco-alpha 2026-12-17/foamrsi 2026-12-17/gpt-6-3-astra-arc 2026-12-17/item-16 2026-12-17/item-17 2026-12-17/tutorforge 2026-12-17/wiscientist 2026-12-18/apriel-agent 2026-12-18/claude 2026-12-18/claude-conjectures 2026-12-18/evimem 2026-12-18/item-16 2026-12-19/2026-ai 2026-12-19/aftd-lean 2026-12-19/claude 2026-12-19/cmwe 2026-12-19/espa 2026-12-19/foodbody 2026-12-19/gemini-helium 2026-12-19/lyncia-o1 2026-12-19/triloupe 2026-12-22/anthropic 2026-12-22/anthropic-ai-14 2026-12-22/autorsi 2026-12-22/evopart-llm 2026-12-22/item-14 2026-12-22/med-e1 2026-12-22/openai-896-bsd 2026-12-23/anthropic-ai 2026-12-23/crypto-notes-ai-222 -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -88,6 +88,7 @@ toc = true
    - [LegoEnv：通过模块化重组实现智能体环境自演化](../../updates/2026-11-03/#legoenv) · 2026-11-03
    - [从手工到自进化：Agent 环境扩展五篇论文](../../updates/2026-10-30/#agent) · 2026-10-30
 4. **闭环环境修复**：环境上线前应用探测执行、质量锚点和对抗审计排查缺陷；按错误的反事实影响排序修复，并将成功与修复经验沉淀为随证据精炼或退役的模板与条件规则，训练中异步修补验证器。
+   - [CSForge：自动构建可验证科研环境](../../updates/2026-12-23/#csforge) · 2026-12-23
    - [VibeArena：代码构建的自进化可执行世界](../../updates/2026-12-22/#vibearena) · 2026-12-22
    - [AuraWorld：智能体审修式世界演化](../../updates/2026-12-17/#auraworld) · 2026-12-17
    - [RSI-Audit：可执行反例式环境审计](../../updates/2026-12-15/#rsi-audit) · 2026-12-15
@@ -171,6 +172,7 @@ toc = true
     - [EnvOS：动态环境下计算机使用智能体的审计与证据评估](../../updates/2026-10-30/#envos) · 2026-10-30
 11. **真实来源合成**：从真实服务轨迹、职业工作流、多格式文件与真实扫描抽取结构再合成，可兼顾规模与真实性并支持分布外迁移；产物宜代码化、以原始观测一致性自动验证，保持可编辑。
     - [LLScenes：智能体建模可编辑3D场景](../../updates/2026-12-23/#llscenes-3d) · 2026-12-23
+    - [CSForge：自动构建可验证科研环境](../../updates/2026-12-23/#csforge) · 2026-12-23
     - [EES：手册驱动企业环境合成](../../updates/2026-12-17/#ees) · 2026-12-17
     - [Real2Worlds2Real：自建仿真反哺真机](../../updates/2026-12-12/#real2worlds2real) · 2026-12-12
     - [ProgramGen：双向编程环境构造](../../updates/2026-12-04/#programgen) · 2026-12-04
@@ -223,7 +225,7 @@ toc = true
     - [MobileGym-Lite：完整覆盖与功能裁剪](../../updates/2026-11-19/#mobilegym-lite) · 2026-11-19
     - [RISE：全图交互环境扩展](../../updates/2026-11-17/#rise) · 2026-11-17
     - [EnvOpt：自动优化智能体的固定环境](../../updates/2026-11-06/#envopt) · 2026-11-06
-<!-- experience-seen: 2026-12-16/camel 2026-12-16/evo-mapf 2026-12-16/gist 2026-12-16/jit-world 2026-12-17/auraworld 2026-12-17/cybermaze-ctf 2026-12-17/ees 2026-12-17/physagentgym 2026-12-17/tracegym 2026-12-17/visualreasoninggym 2026-12-18/aoe 2026-12-18/apriel-agent 2026-12-18/cirrus-search 2026-12-19/3dscenebench 2026-12-19/amma 2026-12-22/code2anything 2026-12-22/intellect-4 2026-12-22/prime 2026-12-22/rte 2026-12-22/vibearena 2026-12-22/witnessplay 2026-12-22/worldopd 2026-12-23/llscenes-3d -->
+<!-- experience-seen: 2026-12-16/camel 2026-12-16/evo-mapf 2026-12-16/gist 2026-12-16/jit-world 2026-12-17/auraworld 2026-12-17/cybermaze-ctf 2026-12-17/ees 2026-12-17/physagentgym 2026-12-17/tracegym 2026-12-17/visualreasoninggym 2026-12-18/aoe 2026-12-18/apriel-agent 2026-12-18/cirrus-search 2026-12-19/3dscenebench 2026-12-19/amma 2026-12-22/code2anything 2026-12-22/intellect-4 2026-12-22/prime 2026-12-22/rte 2026-12-22/vibearena 2026-12-22/witnessplay 2026-12-22/worldopd 2026-12-23/csforge 2026-12-23/llscenes-3d -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -94,7 +94,8 @@ toc = true
    - [MemUse：在使用点评估智能体记忆](../../updates/2026-11-03/#memuse) · 2026-11-03
    - [检索即遍历：面向有状态长上下文智能体的价值索引记忆](../../updates/2026-10-30/#item-68) · 2026-10-30
    - [Select-TTT：查询条件化的选择性快速权重更新](../../updates/2026-10-29/#select-ttt) · 2026-10-29
-2. **写入期结构化**：写入时完成事件、角色归属、目标约束、协作关系与跨模态证据绑定、保留原文并预物化键—会话访问路径；检索边界沿预建路径扩展，勿待查询时定作用域，避免预摘要丢细节。
+2. **写入期结构化**：写入时完成事件、角色归属、目标约束、协作关系与跨模态证据绑定，保留原文并预物化键—会话访问路径；检索沿预建路径分准入—排序—打包并留可查中间输出，使漏检可归因。
+   - [TagGraph v2：层级5W标签可审计记忆检索](../../updates/2026-12-23/#taggraph-v2-5w) · 2026-12-23
    - [RepeatMem：作用域感知的智能体记忆检索](../../updates/2026-12-22/#repeatmem) · 2026-12-22
    - [持续用户记忆：模态贡献量化与命题合并](../../updates/2026-12-19/#item-43) · 2026-12-19
    - [InMem：预测归因引导视频记忆](../../updates/2026-12-19/#inmem) · 2026-12-19
@@ -629,7 +630,7 @@ toc = true
     - [智能体需要睡眠吗？睡眠启发的记忆巩固](../../updates/2026-11-06/#item-129) · 2026-11-06
     - [Reglos：递归自我改进的自演化个人记忆智能体](../../updates/2026-11-05/#reglos) · 2026-11-05
     - [EvoGuard：缓解在线技能演化中的性能退化](../../updates/2026-11-05/#evoguard) · 2026-11-05
-<!-- experience-seen: 2026-12-16/item-35 2026-12-16/item-54 2026-12-16/msfc 2026-12-16/sara 2026-12-17/act2see 2026-12-17/best 2026-12-17/borsi 2026-12-17/capabilitybench 2026-12-17/certmem 2026-12-17/dime 2026-12-17/fwem 2026-12-17/hebbian-update 2026-12-17/icsl 2026-12-17/item-77 2026-12-17/lcm-x 2026-12-17/looped-delta-n-gram 2026-12-17/memforage 2026-12-17/my-mom-is-not-your-mom 2026-12-17/online-context-distillation-lora 2026-12-17/selective-memory 2026-12-17/soft 2026-12-17/t-cache 2026-12-17/tacit 2026-12-17/verima 2026-12-18/evimem 2026-12-18/item-36 2026-12-18/losing-track-of-sources 2026-12-18/mrp 2026-12-18/penro-loop 2026-12-18/rocc 2026-12-18/streamduo 2026-12-18/verge-mem 2026-12-18/wela 2026-12-19/alice 2026-12-19/energygradmem 2026-12-19/evograph 2026-12-19/ffm 2026-12-19/inmem 2026-12-19/item-43 2026-12-19/item-95 2026-12-19/lifearcbench 2026-12-19/memdirector 2026-12-19/mute 2026-12-19/proxiima 2026-12-19/rnp 2026-12-19/skillzip-pro-max 2026-12-19/tenet 2026-12-19/ttt 2026-12-19/vam 2026-12-22/cls-rsi 2026-12-22/comp 2026-12-22/egm 2026-12-22/item-56 2026-12-22/memdelta-delta 2026-12-22/memvista 2026-12-22/messi 2026-12-22/qmembench 2026-12-22/rashomon-recall 2026-12-22/repeatmem 2026-12-22/solm-llm 2026-12-23/ichnia -->
+<!-- experience-seen: 2026-12-16/item-35 2026-12-16/item-54 2026-12-16/msfc 2026-12-16/sara 2026-12-17/act2see 2026-12-17/best 2026-12-17/borsi 2026-12-17/capabilitybench 2026-12-17/certmem 2026-12-17/dime 2026-12-17/fwem 2026-12-17/hebbian-update 2026-12-17/icsl 2026-12-17/item-77 2026-12-17/lcm-x 2026-12-17/looped-delta-n-gram 2026-12-17/memforage 2026-12-17/my-mom-is-not-your-mom 2026-12-17/online-context-distillation-lora 2026-12-17/selective-memory 2026-12-17/soft 2026-12-17/t-cache 2026-12-17/tacit 2026-12-17/verima 2026-12-18/evimem 2026-12-18/item-36 2026-12-18/losing-track-of-sources 2026-12-18/mrp 2026-12-18/penro-loop 2026-12-18/rocc 2026-12-18/streamduo 2026-12-18/verge-mem 2026-12-18/wela 2026-12-19/alice 2026-12-19/energygradmem 2026-12-19/evograph 2026-12-19/ffm 2026-12-19/inmem 2026-12-19/item-43 2026-12-19/item-95 2026-12-19/lifearcbench 2026-12-19/memdirector 2026-12-19/mute 2026-12-19/proxiima 2026-12-19/rnp 2026-12-19/skillzip-pro-max 2026-12-19/tenet 2026-12-19/ttt 2026-12-19/vam 2026-12-22/cls-rsi 2026-12-22/comp 2026-12-22/egm 2026-12-22/item-56 2026-12-22/memdelta-delta 2026-12-22/memvista 2026-12-22/messi 2026-12-22/qmembench 2026-12-22/rashomon-recall 2026-12-22/repeatmem 2026-12-22/solm-llm 2026-12-23/ichnia 2026-12-23/taggraph-v2-5w -->
 <!-- research-experience:end -->
 
 ## 相关工作

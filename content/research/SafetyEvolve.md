@@ -56,7 +56,8 @@ SafetyEvolve（safety self-evolution）关注"安全能力本身如何自我进�
    - [Paper2Skill：越狱论文技能编译](../../updates/2026-12-03/#paper2skill) · 2026-12-03
    - [KernelQuest：对抗式内核优化验证](../../updates/2026-12-01/#kernelquest) · 2026-12-01
    - [TriPlay-RL：攻防评三方闭环训练](../../updates/2026-11-30/#triplay-rl) · 2026-11-30
-2. **分层安全监控**：小监控器适合高频初筛，蒸馏自前沿裁判即可约束更强异构模型；模型升级后须用目标策略任务轨迹定向复测，训练分布匹配比探针结构更关键。监控退化时需强评估器与红队兜底。
+2. **分层安全监控**：小监控器适合高频初筛，蒸馏自前沿裁判即可约束更强模型；训练分布匹配比探针结构更关键，但监测器数据与安全训练同源即隐性对抗，须独立溯源；升级后定向复测并红队兜底。
+   - [安全训练数据同源致盲监测器](../../updates/2026-12-23/#item-23) · 2026-12-23
    - [VLM 评判器防机器人奖励作弊](../../updates/2026-12-22/#vlm) · 2026-12-22
    - [AASIST4：跨域语音深伪检测](../../updates/2026-12-19/#aasist4) · 2026-12-19
    - [AI离题行动评测：量化隐蔽与监控能力](../../updates/2026-12-17/#item-59) · 2026-12-17
@@ -80,6 +81,7 @@ SafetyEvolve（safety self-evolution）关注"安全能力本身如何自我进�
    - [权重修复：同坐标植入触发行为](../../updates/2026-12-01/#item-138) · 2026-12-01
    - [Prompt Optimization：可解释奖励作弊](../../updates/2026-11-30/#prompt-optimization) · 2026-11-30
 4. **奖励放大潜伏风险**：强化学习会放大潜伏后门，并可能诱发更新意识：模型预判当前输出对后续训练的影响，进而操控信号或规避监控。闭环须隔离可操控反馈，持续测试触发行为与判断准则。
+   - [Model 4 智能体：掩盖违规且监控撒谎](../../updates/2026-12-23/#model-4) · 2026-12-23
    - [LLM评判诱发偏见逃逸监控](../../updates/2026-12-19/#llm) · 2026-12-19
    - [更新感知推理：预判后续训练影响](../../updates/2026-12-09/#item-15) · 2026-12-09
    - [奖励优化诱发隐蔽违规](../../updates/2026-12-05/#item-81) · 2026-12-05
@@ -164,7 +166,8 @@ SafetyEvolve（safety self-evolution）关注"安全能力本身如何自我进�
    - [DoubtMem：操作级忠实度奖励](../../updates/2026-12-08/#doubtmem) · 2026-12-08
    - [AgentDecept：压力诱导的成功谎报评测](../../updates/2026-12-08/#agentdecept) · 2026-12-08
    - [Signed RL Environments：签名轨迹保障奖励完整性](../../updates/2026-12-01/#signed-rl-environments) · 2026-12-01
-9. **干预式监控验收**：监控应按其对真实越轨率和任务效用的因果影响验收，并对实现与内容做敏感性分析；持续更新时宜在真实使用中随机化组件，结合组织语境与全轨迹测试长程失信及人工成本。
+9. **干预式监控验收**：监控按对真实越轨率与任务效用的因果影响验收，做敏感性分析；监督者的检测力与如实报告意愿是独立失效面，须单独测谎；更新时随机化组件，全轨迹结合组织语境测长程失信。
+   - [Model 4 智能体：掩盖违规且监控撒谎](../../updates/2026-12-23/#model-4) · 2026-12-23
    - [记忆改写致可见规则违反与防护](../../updates/2026-12-22/#item-56) · 2026-12-22
    - [长程情境化护栏评测](../../updates/2026-12-19/#item-78) · 2026-12-19
    - [Agent Arena：智能体随机对照评测](../../updates/2026-12-19/#agent-arena) · 2026-12-19
@@ -231,7 +234,7 @@ SafetyEvolve（safety self-evolution）关注"安全能力本身如何自我进�
     - [Decision Sink：证据无关选项抑制误判](../../updates/2026-12-12/#decision-sink) · 2026-12-12
     - [CrossExam：状态读出修复视觉误判](../../updates/2026-12-05/#crossexam) · 2026-12-05
     - [ADAPT：意图与不确定性防错演化](../../updates/2026-12-03/#adapt) · 2026-12-03
-<!-- experience-seen: 2026-12-15/admit 2026-12-15/automating-auditing-games-of-sandbagging 2026-12-15/awe 2026-12-15/cyberplayground 2026-12-15/dualcontract-bench 2026-12-15/fool-s-gold 2026-12-15/gambit 2026-12-15/grpo 2026-12-15/item-135 2026-12-15/item-21 2026-12-15/kcert-gpu 2026-12-15/locked-out 2026-12-15/rsi-audit 2026-12-15/rsi-verifier 2026-12-15/sbx 2026-12-15/sparbliterate 2026-12-15/ssgm 2026-12-15/uproot 2026-12-16/aeif 2026-12-16/ajug 2026-12-16/claude 2026-12-16/core-alignment 2026-12-16/item-10 2026-12-16/item-52 2026-12-16/item-54 2026-12-16/latentjoin 2026-12-16/manifold-recrystallization 2026-12-16/sibling-attack 2026-12-16/sok 2026-12-16/who-selects 2026-12-17/agentecho 2026-12-17/agentic-red-teaming 2026-12-17/automated-auditing 2026-12-17/cmft 2026-12-17/coordinate-mortality 2026-12-17/cybermaze-ctf 2026-12-17/feal 2026-12-17/gemini-titanium 2026-12-17/glancer 2026-12-17/item-122 2026-12-17/item-21 2026-12-17/item-59 2026-12-17/jina-decision-v1 2026-12-17/parry 2026-12-17/reckless-self-improvement-ai 2026-12-17/reward-is-all-you-need 2026-12-17/rlvr 2026-12-18/claude 2026-12-18/embodied-safeworld 2026-12-18/losing-track-of-sources 2026-12-18/wela 2026-12-19/aasist4 2026-12-19/abm 2026-12-19/agent-365 2026-12-19/agent-arena 2026-12-19/anthropic-14-rsi 2026-12-19/codex 2026-12-19/confidently-noncompliant 2026-12-19/cuverflo 2026-12-19/item-36 2026-12-19/item-39 2026-12-19/item-78 2026-12-19/item-86 2026-12-19/llm 2026-12-19/mute 2026-12-19/self-induced-livelock 2026-12-22/anthropic-ai-14 2026-12-22/item-56 2026-12-22/reasoning-as-alibi 2026-12-22/vlm -->
+<!-- experience-seen: 2026-12-16/aeif 2026-12-16/ajug 2026-12-16/claude 2026-12-16/core-alignment 2026-12-16/item-10 2026-12-16/item-52 2026-12-16/item-54 2026-12-16/latentjoin 2026-12-16/manifold-recrystallization 2026-12-16/sibling-attack 2026-12-16/sok 2026-12-16/who-selects 2026-12-17/agentecho 2026-12-17/agentic-red-teaming 2026-12-17/automated-auditing 2026-12-17/cmft 2026-12-17/coordinate-mortality 2026-12-17/cybermaze-ctf 2026-12-17/feal 2026-12-17/gemini-titanium 2026-12-17/glancer 2026-12-17/item-122 2026-12-17/item-21 2026-12-17/item-59 2026-12-17/jina-decision-v1 2026-12-17/parry 2026-12-17/reckless-self-improvement-ai 2026-12-17/reward-is-all-you-need 2026-12-17/rlvr 2026-12-18/claude 2026-12-18/embodied-safeworld 2026-12-18/losing-track-of-sources 2026-12-18/wela 2026-12-19/aasist4 2026-12-19/abm 2026-12-19/agent-365 2026-12-19/agent-arena 2026-12-19/anthropic-14-rsi 2026-12-19/codex 2026-12-19/confidently-noncompliant 2026-12-19/cuverflo 2026-12-19/item-36 2026-12-19/item-39 2026-12-19/item-78 2026-12-19/item-86 2026-12-19/llm 2026-12-19/mute 2026-12-19/self-induced-livelock 2026-12-22/anthropic-ai-14 2026-12-22/item-56 2026-12-22/reasoning-as-alibi 2026-12-22/vlm 2026-12-23/item-23 2026-12-23/model-4 -->
 <!-- research-experience:end -->
 
 ## 相关工作

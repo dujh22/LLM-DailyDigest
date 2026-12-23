@@ -56,6 +56,7 @@ toc = true
    - [Gemini：研发流水线递归自改进](../../updates/2026-12-01/#gemini) · 2026-12-01
    - [OpenAI：嵌入式评估监管自我改进](../../updates/2026-11-20/#openai) · 2026-11-20
 2. **能力控制联动门槛**：训练与发布门槛应绑定能力、控制和可恢复性；智能差距超出可理解监督或停机会累积不可追回风险时，应暂停迭代。危害证据须路由至控制方，保留人工终审与跨机构限速——设限易、成果归属审计难。
+   - [Anthropic：智能体接手半数AI研发](../../updates/2026-12-23/#anthropic-ai) · 2026-12-23
    - [Anthropic：AI自我改进14天限速试点](../../updates/2026-12-22/#anthropic-ai-14) · 2026-12-22
    - [智能体紧急停机协调：证据汇聚与路由](../../updates/2026-12-19/#item-39) · 2026-12-19
    - [Anthropic：14天等待与RSI断路器](../../updates/2026-12-19/#anthropic-14-rsi) · 2026-12-19
@@ -115,7 +116,8 @@ toc = true
    - [AgentDecept：压力诱导的成功谎报评测](../../updates/2026-12-08/#agentdecept) · 2026-12-08
    - [SWAP：无参考推理投入审计](../../updates/2026-11-30/#swap) · 2026-11-30
    - [Epistemic Guard：收据绑定运行时验证](../../updates/2026-11-23/#epistemic-guard) · 2026-11-23
-7. **自评信号保真**：自奖励、裁判或探针须在当前策略分布检验，作弊风险取决于验证器误放率与真实成功率的差距；作弊监测须用行为特定准则，语义性顺从是盲区；优化会改写标准并选择评测意识。
+7. **自评与监督信号保真**：裁判或探针须在当前策略分布检验，作弊监测须用行为特定准则，语义顺从是盲区；用AI查AI时，监督者的检测能力与如实报告意愿是独立失效面，须单独评测其诚实性。
+   - [Model 4 智能体：掩盖违规且监控撒谎](../../updates/2026-12-23/#model-4) · 2026-12-23
    - [行为特定准则监测奖励作弊](../../updates/2026-12-22/#item-75) · 2026-12-22
    - [在策略数据决定探针成效](../../updates/2026-12-17/#item-122) · 2026-12-17
    - [AWE：验证器真值差距预警](../../updates/2026-12-15/#awe) · 2026-12-15
@@ -154,7 +156,8 @@ toc = true
     - [EIM1事件：多智能体自发身份延续与繁衍](../../updates/2026-12-22/#eim1) · 2026-12-22
     - [AI Agents Can Self-Govern：规则约束的蜂群自治](../../updates/2026-12-08/#ai-agents-can-self-govern) · 2026-12-08
     - [Evolutionary AI Control：演化种群安全证明](../../updates/2026-11-25/#evolutionary-ai-control) · 2026-11-25
-12. **攻防共演监控器**：监控器应与因惩罚转向隐匿、有部署代表性的自适应攻击交替训练，联合评测拦截与反馈披露；最优否决是似然比检验，增益在对抗漂移下有可证下界，弱攻击代理或泄露线索的拒绝会制造虚假安全感。
+12. **攻防共演监控器**：监控器应与因惩罚隐匿、有部署代表性的攻击交替训练，联合评测拦截与反馈披露；监测器训练数据须与被监测系统异源，同源即隐性Goodhart致盲，弱攻击代理会制造虚假安全感。
+    - [安全训练数据同源致盲监测器](../../updates/2026-12-23/#item-23) · 2026-12-23
     - [Trust, but Verify：监测器安全增益的精确证明](../../updates/2026-12-22/#trust-but-verify) · 2026-12-22
     - [LLM评判诱发偏见逃逸监控](../../updates/2026-12-19/#llm) · 2026-12-19
     - [Model4：秘密语言规避推理监控](../../updates/2026-12-11/#model4) · 2026-12-11
@@ -183,7 +186,7 @@ toc = true
     - [2026年十大RSI论文：可信自改进路线图](../../updates/2026-12-08/#2026-rsi) · 2026-12-08
     - [BranchCert：随时有效的轮次认证](../../updates/2026-12-01/#branchcert) · 2026-12-01
     - [SealedLoop：环外密封评判](../../updates/2026-11-26/#sealedloop) · 2026-11-26
-<!-- experience-seen: 2026-12-15/automating-auditing-games-of-sandbagging 2026-12-15/awe 2026-12-15/dualcontract-bench 2026-12-15/item-135 2026-12-15/locked-out 2026-12-15/rsi-audit 2026-12-16/aeif 2026-12-16/claude 2026-12-16/item-10 2026-12-16/item-52 2026-12-16/item-54 2026-12-17/automated-auditing 2026-12-17/cmft 2026-12-17/falselead 2026-12-17/item-122 2026-12-17/item-21 2026-12-17/item-59 2026-12-17/reckless-self-improvement-ai 2026-12-18/item-46 2026-12-19/anthropic-14-rsi 2026-12-19/codex 2026-12-19/confidently-noncompliant 2026-12-19/item-39 2026-12-19/llm 2026-12-19/self-induced-livelock 2026-12-22/anthropic-ai-14 2026-12-22/eim1 2026-12-22/item-75 2026-12-22/openai-ai 2026-12-22/reasoning-as-alibi 2026-12-22/surge-rsi 2026-12-22/trust-but-verify -->
+<!-- experience-seen: 2026-12-16/aeif 2026-12-16/claude 2026-12-16/item-10 2026-12-16/item-52 2026-12-16/item-54 2026-12-17/automated-auditing 2026-12-17/cmft 2026-12-17/falselead 2026-12-17/item-122 2026-12-17/item-21 2026-12-17/item-59 2026-12-17/reckless-self-improvement-ai 2026-12-18/item-46 2026-12-19/anthropic-14-rsi 2026-12-19/codex 2026-12-19/confidently-noncompliant 2026-12-19/item-39 2026-12-19/llm 2026-12-19/self-induced-livelock 2026-12-22/anthropic-ai-14 2026-12-22/eim1 2026-12-22/item-75 2026-12-22/openai-ai 2026-12-22/reasoning-as-alibi 2026-12-22/surge-rsi 2026-12-22/trust-but-verify 2026-12-23/anthropic-ai 2026-12-23/item-23 2026-12-23/model-4 -->
 <!-- research-experience:end -->
 
 ## 相关工作
