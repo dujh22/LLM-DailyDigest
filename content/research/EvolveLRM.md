@@ -81,7 +81,8 @@ toc = true
    - [奖励预算缓解 LLM 推理强化学习的过早收敛](../../updates/2026-11-05/#llm-4) · 2026-11-05
    - [RLVR 无免费午餐：pass@1 提升必付出 pass@k 代价](../../updates/2026-10-30/#rlvr-pass-1-pass-k) · 2026-10-30
    - [PSN-RLVR：参数空间噪声恢复强化学习模型探索能力](../../updates/2026-10-30/#psn-rlvr) · 2026-10-30
-3. **能力难度分离调度**：混合训练应按目标任务联合调度领域、轨迹长度、原子技能、协调质量与成功率，把预算投向可学边界；小模型配比规律可先做规模外推。
+3. **能力难度分离调度**：混合训练应按目标任务联合调度领域、轨迹长度、原子技能、协调质量与成功率，预算投向可学边界；技能价值以同题同策配对对照估定，撤除自成课程；小模型配比可先规模外推。
+   - [R²Orch：技能撤除驱动的递归自我对弈](../../updates/2026-12-23/#r-orch) · 2026-12-23
    - [SkipBand：跳过最难题的数据选择](../../updates/2026-12-19/#skipband) · 2026-12-19
    - [SAFER：饱和感知监督分配](../../updates/2026-12-19/#safer) · 2026-12-19
    - [Matched-Outcome Paradox：奖励跃迁刻画信用分配](../../updates/2026-12-18/#matched-outcome-paradox) · 2026-12-18
@@ -303,7 +304,7 @@ toc = true
     - [AGN：自适应组数抑制遗忘](../../updates/2026-12-08/#agn) · 2026-12-08
     - [U-Statistics-Powered LLM Reasoning：悲观估计自适应组规模](../../updates/2026-11-26/#u-statistics-powered-llm-reasoning) · 2026-11-26
     - [群体依赖奖励下，GRPO会演变为零和锦标赛](../../updates/2026-11-06/#grpo) · 2026-11-06
-<!-- experience-seen: 2026-12-15/apex 2026-12-15/awe 2026-12-15/beyond-loop-escape 2026-12-15/entropy-ledger 2026-12-15/fantasticml 2026-12-15/flex 2026-12-15/grpo 2026-12-15/item-128 2026-12-15/item-81 2026-12-15/mo3 2026-12-15/prm 2026-12-15/tasr 2026-12-16/bdrl 2026-12-16/circuit 2026-12-16/mad 2026-12-16/mincpsd 2026-12-16/post-training-arithmetic 2026-12-16/prof-grpo 2026-12-16/sumeru-4b 2026-12-16/videogym 2026-12-17/ca-val 2026-12-17/evoreasoner 2026-12-17/fidelity-resolution-principle 2026-12-17/item-95 2026-12-17/physagentgym 2026-12-17/rlvr 2026-12-17/rulezero 2026-12-17/skipstop 2026-12-17/visualreasoninggym 2026-12-18/forge 2026-12-18/matched-outcome-paradox 2026-12-18/saki-rl 2026-12-18/vdra 2026-12-19/curse-of-corpus 2026-12-19/inference-scaling 2026-12-19/isoexec 2026-12-19/rlvr 2026-12-19/safer 2026-12-19/skipband 2026-12-22/groupot 2026-12-22/item-75 2026-12-22/l-ipg 2026-12-22/skill 2026-12-22/witnessplay -->
+<!-- experience-seen: 2026-12-16/bdrl 2026-12-16/circuit 2026-12-16/mad 2026-12-16/mincpsd 2026-12-16/post-training-arithmetic 2026-12-16/prof-grpo 2026-12-16/sumeru-4b 2026-12-16/videogym 2026-12-17/ca-val 2026-12-17/evoreasoner 2026-12-17/fidelity-resolution-principle 2026-12-17/item-95 2026-12-17/physagentgym 2026-12-17/rlvr 2026-12-17/rulezero 2026-12-17/skipstop 2026-12-17/visualreasoninggym 2026-12-18/forge 2026-12-18/matched-outcome-paradox 2026-12-18/saki-rl 2026-12-18/vdra 2026-12-19/curse-of-corpus 2026-12-19/inference-scaling 2026-12-19/isoexec 2026-12-19/rlvr 2026-12-19/safer 2026-12-19/skipband 2026-12-22/groupot 2026-12-22/item-75 2026-12-22/l-ipg 2026-12-22/skill 2026-12-22/witnessplay 2026-12-23/r-orch -->
 <!-- research-experience:end -->
 
 ## 相关工作

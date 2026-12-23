@@ -55,14 +55,16 @@ toc = true
    - [Gemini Helium：多代理游戏测修闭环](../../updates/2026-12-19/#gemini-helium) · 2026-12-19
    - [AHa-3D：三维工具反馈精修](../../updates/2026-12-12/#aha-3d) · 2026-12-12
    - [VibeGame：AI 原生引擎与自进化智能体团队实现提示词生成游戏](../../updates/2026-10-31/#vibegame-ai) · 2026-10-31
-3. **依赖深度度量**：长程难度应按必要顺序交互、工作量和需求依赖衡量，而非模型轮数；评测需在同一产物上串联依赖任务。
+3. **依赖深度度量**：长程难度应按必要顺序交互、工作量和需求依赖衡量，而非模型轮数；评测需在同一产物上串联依赖任务并显式分级难度，难度陡增处方能拉开模型差距。
+   - [MiaodaBench：端到端应用构建双轴评测](../../updates/2026-12-23/#miaodabench) · 2026-12-23
    - [Multi-step SWE：编码智能体的长程持续开发评测](../../updates/2026-11-06/#multi-step-swe) · 2026-11-06
    - [终端长程任务的真实深度测量与合成](../../updates/2026-11-03/#item-30) · 2026-11-03
 4. **跨轮证据积累**：持续开发应保存版本状态、测试证据与未决缺陷，并让独立验收约束后续规划；单轮通过不能代表长期可维护。
    - [TexAgent-Skills：仓库闭环写作验证](../../updates/2026-12-19/#texagent-skills) · 2026-12-19
    - [Harness-of-Harness：证据驱动持续开发](../../updates/2026-11-17/#harness-of-harness) · 2026-11-17
    - [Multi-step SWE：编码智能体的长程持续开发评测](../../updates/2026-11-06/#multi-step-swe) · 2026-11-06
-5. **功能体验双验收**：游戏等开放作品应先用功能测试守住可运行底线，再从可观察状态生成体验量规；量规需与候选作品协同演化，避免能力提升后失去区分力。
+5. **功能体验双验收**：游戏等开放作品应先用功能测试守住可运行底线，再从可观察状态生成体验量规，两轴须独立计分，单一综合分掩盖短板；量规需与候选作品协同演化，避免能力提升后失去区分力。
+   - [MiaodaBench：端到端应用构建双轴评测](../../updates/2026-12-23/#miaodabench) · 2026-12-23
    - [3DSceneBench：功能型三维世界评测](../../updates/2026-12-19/#3dscenebench) · 2026-12-19
    - [Play2Evolve：试玩反馈驱动游戏进化](../../updates/2026-12-13/#play2evolve) · 2026-12-13
    - [BISCUIT：双层解答量规协同演化](../../updates/2026-12-05/#biscuit) · 2026-12-05
@@ -109,7 +111,7 @@ toc = true
     - [FACT：受控轨迹动作归因](../../updates/2026-12-01/#fact) · 2026-12-01
 15. **任务本体显式化**：目标与约束表达不全时，应将实例关键点归纳为可验证、可复用的任务本体，并随新任务演化，避免经验仅依赖提示或参数记忆。
     - [LoopWriter：关键点与本体闭环学习](../../updates/2026-12-12/#loopwriter) · 2026-12-12
-<!-- experience-seen: 2026-12-15/artrl 2026-12-17/auraworld 2026-12-18/cirrus-search 2026-12-19/3dscenebench 2026-12-19/gemini-helium 2026-12-19/texagent-skills 2026-12-22/ripple 2026-12-22/rte 2026-12-22/witnessplay -->
+<!-- experience-seen: 2026-12-17/auraworld 2026-12-18/cirrus-search 2026-12-19/3dscenebench 2026-12-19/gemini-helium 2026-12-19/texagent-skills 2026-12-22/ripple 2026-12-22/rte 2026-12-22/witnessplay 2026-12-23/miaodabench -->
 <!-- research-experience:end -->
 
 ## 相关工作

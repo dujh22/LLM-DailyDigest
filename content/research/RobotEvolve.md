@@ -43,7 +43,8 @@ toc = true
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **双路径自进化**：部署后可冻结权重，用记忆、评论器或外接模块生成分布外候选并门控；缺失能力再训练策略或世界模型。内化须经世界模型预演与实测双重验证且不退化，危险约束不可破坏。
+1. **双路径自进化**：部署后可冻结权重，用记忆、评论器或外接模块生成分布外候选并门控，可行域可形式化为规范、执行前机械认证并允许有理由拒绝；缺失能力再训练策略或世界模型。内化须经预演与实测双重验证且不退化，危险约束不可破坏。
+   - [LEAP：Lean 4形式化可行动作集](../../updates/2026-12-23/#leap-lean-4) · 2026-12-23
    - [Thinker-RSI：递归自改进机器人全身控制](../../updates/2026-12-22/#thinker-rsi) · 2026-12-22
    - [SRS：引导精炼与候选选择](../../updates/2026-12-18/#srs) · 2026-12-18
    - [WB-RSI：冻结权重的全身自进化](../../updates/2026-12-16/#wb-rsi) · 2026-12-16
@@ -85,7 +86,8 @@ toc = true
    - [智元发布具身智能模型 GO-3 Preview](../../updates/2026-11-02/#go-3-preview) · 2026-11-02
    - [PhysicalRSI 1.0通过具身递归自我改进登顶RoboDojo](../../updates/2026-11-01/#physicalrsi-1-0-robodojo) · 2026-11-01
    - [智元 Genie Master 在便利店跑通具身递归自我改进](../../updates/2026-10-29/#genie-master) · 2026-10-29
-2. **潜在未来建模**：规划可直接用条件潜状态，需显式未来时再用视觉或稠密4D几何；控制对齐动作分块。测试时适应须快慢分治，候选共享物理校正但保留接触差异，并覆盖反事实与长时域，以回报门控。
+2. **潜在未来建模**：规划可直接用条件潜状态，需显式未来时再用视觉或稠密4D几何；控制对齐动作分块，域专用实时闭环用冻结紧凑特征上从零训练的轻量模型即可，无须十亿级骨干。测试时适应须快慢分治，候选共享物理校正但保留接触差异，并覆盖反事实与长时域，以回报门控。
+   - [SwiftWAM：从零训练的滚动世界-动作模型](../../updates/2026-12-23/#swiftwam) · 2026-12-23
    - [Cosmos-Latent-Policy：潜状态动作策略学习](../../updates/2026-12-18/#cosmos-latent-policy) · 2026-12-18
    - [TouchCompass：分层视触觉闭环](../../updates/2026-12-17/#touchcompass) · 2026-12-17
    - [ARISE：自进化技能树动作预演](../../updates/2026-12-17/#arise) · 2026-12-17
@@ -119,7 +121,8 @@ toc = true
    - [AeroRSI：续飞验证式递归自改进](../../updates/2026-11-19/#aerorsi) · 2026-11-19
    - [智能体机器人自学习中的模型、技能、反馈与课程控制研究](../../updates/2026-11-12/#item-202) · 2026-11-12
    - [Rollback：世界模型中的经验回溯与策略改进](../../updates/2026-10-29/#rollback) · 2026-10-29
-4. **自动仿真审计**：自动生成环境、资产与轨迹不能只扩量；优先扩空间结构分布，审计去重、可解性、动作可验证性、来源追溯、物理执行与接触时序；成败经验沉淀为规则，随证据精炼或退役。
+4. **自动仿真审计**：自动生成环境、资产与轨迹不能只扩量；优先扩空间结构分布，审计去重、可解性、动作可验证性、来源追溯、物理执行与接触时序；由真机扫描重建的场景可用原视角渲染一致性自动核验；成败经验沉淀为规则，随证据精炼或退役。
+   - [LLScenes：智能体建模可编辑3D场景](../../updates/2026-12-23/#llscenes-3d) · 2026-12-23
    - [VibeArena：代码构建的自进化可执行世界](../../updates/2026-12-22/#vibearena) · 2026-12-22
    - [Harness²：智能体自主搭建机器人操控脚手架](../../updates/2026-12-22/#harness) · 2026-12-22
    - [INSPATIO-R2S2R：纯仿真零样本真机迁移](../../updates/2026-12-16/#inspatio-r2s2r) · 2026-12-16
@@ -143,7 +146,8 @@ toc = true
    - [PyRUA-DataFarm：LLM 远程操作者驱动的真实场景机器人数据采集](../../updates/2026-11-06/#pyrua-datafarm-llm) · 2026-11-06
    - [优必选发布Thinker-Sim具身智能仿真平台](../../updates/2026-11-03/#thinker-sim) · 2026-11-03
    - [Gym-Anything：用编程智能体规模化构建机器人仿真](../../updates/2026-10-30/#gym-anything) · 2026-10-30
-5. **主动孪生校准**：sim-to-real应利用真实交互，优先校准会改变策略决策的动力学，而非全面复刻物理；再协同更新仿真与策略，复杂接触可用少量成功轨迹自举。
+5. **主动孪生校准**：sim-to-real应利用真实交互，优先校准会改变策略决策的动力学，而非全面复刻物理；物理保真交引擎、视觉逼真交生成渲染，级联承载可迁移的试错经验；再协同更新仿真与策略，复杂接触可用少量成功轨迹自举。
+   - [CoSiT：仿真试错经验迁移到真机](../../updates/2026-12-23/#cosit) · 2026-12-23
    - [AOE：动力学驱动的虚实协同演化](../../updates/2026-12-18/#aoe) · 2026-12-18
    - [Act2See：关节结构记忆驱动操控](../../updates/2026-12-17/#act2see) · 2026-12-17
    - [MXI-PhysICL：常规交互物理适应](../../updates/2026-12-08/#mxi-physicl) · 2026-12-08
@@ -310,7 +314,7 @@ toc = true
     - [OVOGO：离线价值引导生成优化](../../updates/2026-11-25/#ovogo) · 2026-11-25
     - [JKO-GRPO：Wasserstein近端更新](../../updates/2026-11-25/#jko-grpo-wasserstein) · 2026-11-25
     - [强化学习扩展通用机器人策略的多任务改进能力](../../updates/2026-11-06/#item-25) · 2026-11-06
-<!-- experience-seen: 2026-12-15/echo-roboworld 2026-12-15/item-113 2026-12-15/opal 2026-12-15/opensauce 2026-12-15/repract 2026-12-15/reshaping-action-flow 2026-12-15/robotic-reward-r1 2026-12-15/superart 2026-12-15/thinker-rsi 2026-12-15/worldedit 2026-12-16/agencode 2026-12-16/atomharness 2026-12-16/auxgeowam 2026-12-16/gist 2026-12-16/inspatio-r2s2r 2026-12-16/lento-1-0 2026-12-16/mras-wm 2026-12-16/self-shot 2026-12-16/tam 2026-12-16/wb-rsi 2026-12-17/act2see 2026-12-17/arise 2026-12-17/capabilitybench 2026-12-17/glancer 2026-12-17/item-13 2026-12-17/item-19 2026-12-17/roborsibench 2026-12-17/touchcompass 2026-12-18/aoe 2026-12-18/athena 2026-12-18/cosmos-latent-policy 2026-12-18/embodied-safeworld 2026-12-18/item-13 2026-12-18/srs 2026-12-18/ttt-e2e 2026-12-19/cook-e 2026-12-19/iap 2026-12-19/pear-go 2026-12-19/persim-labs 2026-12-19/resoccer 2026-12-19/roboforcing 2026-12-22/aals-1t 2026-12-22/harness 2026-12-22/prime 2026-12-22/thinker-rsi 2026-12-22/vibearena 2026-12-22/vlm 2026-12-22/wbc-agent -->
+<!-- experience-seen: 2026-12-16/agencode 2026-12-16/atomharness 2026-12-16/auxgeowam 2026-12-16/gist 2026-12-16/inspatio-r2s2r 2026-12-16/lento-1-0 2026-12-16/mras-wm 2026-12-16/self-shot 2026-12-16/tam 2026-12-16/wb-rsi 2026-12-17/act2see 2026-12-17/arise 2026-12-17/capabilitybench 2026-12-17/glancer 2026-12-17/item-13 2026-12-17/item-19 2026-12-17/roborsibench 2026-12-17/touchcompass 2026-12-18/aoe 2026-12-18/athena 2026-12-18/cosmos-latent-policy 2026-12-18/embodied-safeworld 2026-12-18/item-13 2026-12-18/srs 2026-12-18/ttt-e2e 2026-12-19/cook-e 2026-12-19/iap 2026-12-19/pear-go 2026-12-19/persim-labs 2026-12-19/resoccer 2026-12-19/roboforcing 2026-12-22/aals-1t 2026-12-22/harness 2026-12-22/prime 2026-12-22/thinker-rsi 2026-12-22/vibearena 2026-12-22/vlm 2026-12-22/wbc-agent 2026-12-23/cosit 2026-12-23/leap-lean-4 2026-12-23/llscenes-3d 2026-12-23/swiftwam -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -45,6 +45,7 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **执行验证共设计**：规模化合成任务须环境可执行、结果可验证、信息依赖可追踪，以必要状态变化而非预设轨迹定义成功。任务与动作皆代码化时，二值奖励即可免示教涌现；进步需隔离考试迁移。
+   - [LLScenes：智能体建模可编辑3D场景](../../updates/2026-12-23/#llscenes-3d) · 2026-12-23
    - [PRIME：可编程物理世界多轮强化学习](../../updates/2026-12-22/#prime) · 2026-12-22
    - [PhysAgentGym：物理定律自动验真](../../updates/2026-12-17/#physagentgym) · 2026-12-17
    - [OfficeRL：可验证任务合成训练](../../updates/2026-12-09/#officerl) · 2026-12-09
@@ -168,7 +169,8 @@ toc = true
     - [Veritas：面向智能体任务的自动验证器生成框架](../../updates/2026-11-12/#veritas) · 2026-11-12
     - [VeriCUA：以智能体探索验证计算机操作智能体](../../updates/2026-10-30/#vericua) · 2026-10-30
     - [EnvOS：动态环境下计算机使用智能体的审计与证据评估](../../updates/2026-10-30/#envos) · 2026-10-30
-11. **真实来源合成**：从真实服务轨迹、职业工作流和多格式文件抽取结构再合成，可兼顾规模与真实性，并支持合成训练向分布外任务迁移。
+11. **真实来源合成**：从真实服务轨迹、职业工作流、多格式文件与真实扫描抽取结构再合成，可兼顾规模与真实性并支持分布外迁移；产物宜代码化、以原始观测一致性自动验证，保持可编辑。
+    - [LLScenes：智能体建模可编辑3D场景](../../updates/2026-12-23/#llscenes-3d) · 2026-12-23
     - [EES：手册驱动企业环境合成](../../updates/2026-12-17/#ees) · 2026-12-17
     - [Real2Worlds2Real：自建仿真反哺真机](../../updates/2026-12-12/#real2worlds2real) · 2026-12-12
     - [ProgramGen：双向编程环境构造](../../updates/2026-12-04/#programgen) · 2026-12-04
@@ -221,7 +223,7 @@ toc = true
     - [MobileGym-Lite：完整覆盖与功能裁剪](../../updates/2026-11-19/#mobilegym-lite) · 2026-11-19
     - [RISE：全图交互环境扩展](../../updates/2026-11-17/#rise) · 2026-11-17
     - [EnvOpt：自动优化智能体的固定环境](../../updates/2026-11-06/#envopt) · 2026-11-06
-<!-- experience-seen: 2026-12-15/artrl 2026-12-15/cyberplayground 2026-12-15/rsi-audit 2026-12-16/camel 2026-12-16/evo-mapf 2026-12-16/gist 2026-12-16/jit-world 2026-12-17/auraworld 2026-12-17/cybermaze-ctf 2026-12-17/ees 2026-12-17/physagentgym 2026-12-17/tracegym 2026-12-17/visualreasoninggym 2026-12-18/aoe 2026-12-18/apriel-agent 2026-12-18/cirrus-search 2026-12-19/3dscenebench 2026-12-19/amma 2026-12-22/code2anything 2026-12-22/intellect-4 2026-12-22/prime 2026-12-22/rte 2026-12-22/vibearena 2026-12-22/witnessplay 2026-12-22/worldopd -->
+<!-- experience-seen: 2026-12-16/camel 2026-12-16/evo-mapf 2026-12-16/gist 2026-12-16/jit-world 2026-12-17/auraworld 2026-12-17/cybermaze-ctf 2026-12-17/ees 2026-12-17/physagentgym 2026-12-17/tracegym 2026-12-17/visualreasoninggym 2026-12-18/aoe 2026-12-18/apriel-agent 2026-12-18/cirrus-search 2026-12-19/3dscenebench 2026-12-19/amma 2026-12-22/code2anything 2026-12-22/intellect-4 2026-12-22/prime 2026-12-22/rte 2026-12-22/vibearena 2026-12-22/witnessplay 2026-12-22/worldopd 2026-12-23/llscenes-3d -->
 <!-- research-experience:end -->
 
 ## 相关工作
