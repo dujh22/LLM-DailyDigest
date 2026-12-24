@@ -92,7 +92,8 @@ toc = true
    - [CAR：文献溯源式创意迭代](../../updates/2026-11-20/#car) · 2026-11-20
    - [CLAIMNOV：基于原子主张的科研创意新颖性评估](../../updates/2026-11-06/#claimnov) · 2026-11-06
    - [Ai2 发布新颖性评判基准，揭示 LLM 裁判高度不稳定](../../updates/2026-10-29/#ai2-llm) · 2026-10-29
-3. **执行与控制评测**：评测应分报模型、脚手架、跨步状态、筛选与真实执行；用真实任务、隔离复测和捷径基线，报成功率与误报率；审视基准固定条件是否排除难例，对等审计双方搜索预算。
+3. **执行与控制评测**：评测应分报模型、脚手架、跨步状态、筛选与真实执行；用记忆外反事实任务、隔离复测和捷径基线剥离复述，报成功率与误报率；审视基准是否排除难例，对等审计搜索预算。
+   - [AlienLab：视觉实验发现反事实定律](../../updates/2026-12-24/#alienlab) · 2026-12-24
    - [CSForge：自动构建可验证科研环境](../../updates/2026-12-23/#csforge) · 2026-12-23
    - [Tare：搜索预算对等审计](../../updates/2026-12-22/#tare) · 2026-12-22
    - [三体问题计算难度：把逻辑题写进天体轨道](../../updates/2026-12-22/#item-14) · 2026-12-22
@@ -430,7 +431,7 @@ toc = true
     - [AI编码、拟合与迭代科学模型](../../updates/2026-11-08/#item-22) · 2026-11-08
     - [SAGE：LLM 智能体发现复杂网络的分层控制方程](../../updates/2026-11-06/#sage-llm) · 2026-11-06
     - [RecRSI：机制引导的推荐算法自动发现框架](../../updates/2026-11-06/#recrsi) · 2026-11-06
-<!-- experience-seen: 2026-12-16/item-55 2026-12-16/item-61 2026-12-16/openai-math 2026-12-16/pdbench 2026-12-16/polycosci 2026-12-16/zevo 2026-12-17/ai-science-navigator 2026-12-17/audited-discovery 2026-12-17/codar-bio-bench 2026-12-17/dime 2026-12-17/edl 2026-12-17/effective-physics 2026-12-17/falselead 2026-12-17/feal 2026-12-17/foamrsi 2026-12-17/gpt-6-3-astra-arc 2026-12-17/item-17 2026-12-17/item-28 2026-12-17/item-52 2026-12-17/wiscientist 2026-12-18/claude-conjectures 2026-12-18/lean4human 2026-12-19/2026-ai 2026-12-19/aftd-lean 2026-12-19/amma 2026-12-19/claude 2026-12-19/codex 2026-12-19/davinci-searcher 2026-12-19/formalecon 2026-12-19/makker 2026-12-19/triloupe 2026-12-22/atlas 2026-12-22/item-14 2026-12-22/openai-896-bsd 2026-12-22/ras 2026-12-22/surge-rsi 2026-12-22/tare 2026-12-22/thermarena 2026-12-23/crypto-notes-ai-222 2026-12-23/csforge 2026-12-23/ichnia 2026-12-23/mini-frontier-lab-rsi -->
+<!-- experience-seen: 2026-12-17/ai-science-navigator 2026-12-17/audited-discovery 2026-12-17/codar-bio-bench 2026-12-17/dime 2026-12-17/edl 2026-12-17/effective-physics 2026-12-17/falselead 2026-12-17/feal 2026-12-17/foamrsi 2026-12-17/gpt-6-3-astra-arc 2026-12-17/item-17 2026-12-17/item-28 2026-12-17/item-52 2026-12-17/wiscientist 2026-12-18/claude-conjectures 2026-12-18/lean4human 2026-12-19/2026-ai 2026-12-19/aftd-lean 2026-12-19/amma 2026-12-19/claude 2026-12-19/codex 2026-12-19/davinci-searcher 2026-12-19/formalecon 2026-12-19/makker 2026-12-19/triloupe 2026-12-22/atlas 2026-12-22/item-14 2026-12-22/openai-896-bsd 2026-12-22/ras 2026-12-22/surge-rsi 2026-12-22/tare 2026-12-22/thermarena 2026-12-23/crypto-notes-ai-222 2026-12-23/csforge 2026-12-23/ichnia 2026-12-23/mini-frontier-lab-rsi 2026-12-24/alienlab -->
 <!-- research-experience:end -->
 
 ## 相关工作

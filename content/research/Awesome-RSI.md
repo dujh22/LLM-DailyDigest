@@ -108,6 +108,7 @@ toc = true
    - [AI适应过程：达尔文式、拉马克式与智能体定向演化](../../updates/2026-11-06/#item-23) · 2026-11-06
    - [RSI 系统优化 Agent 的 Reward Hacking 与验证边界](../../updates/2026-11-04/#rsi-agent-reward-hacking) · 2026-11-04
 4. **脚手架协同演化**：协同演化提示、工具、记忆、控制流和模型比只改输出更持久，插件级改进可跨家族复用；编辑范围宜由小放大——基础能力常已足够，全量改写反易覆盖正确判断；准入须验有效性、局部性与泛化。
+   - [SIMON：智能体自改进运动合成](../../updates/2026-12-24/#simon) · 2026-12-24
    - [ICLR 2027 自进化趋势：296 篇论文六维拆解](../../updates/2026-12-23/#iclr-2027-296) · 2026-12-23
    - [FlashRSI：快照式统一RSI实验平台](../../updates/2026-12-23/#flashrsi-rsi) · 2026-12-23
    - [med-e1：递归自进化医疗插件库](../../updates/2026-12-22/#med-e1) · 2026-12-22
@@ -246,6 +247,7 @@ toc = true
    - [RSIGym：面向递归自我改进的真实训练环境](../../updates/2026-11-05/#rsigym) · 2026-11-05
    - [RSI-Master：受控实验驱动的自主模型改进](../../updates/2026-10-30/#rsi-master) · 2026-10-30
 10. **真实反馈闭环**：具身与科学任务应接入质量受控的真实执行或实验反馈，并先固定部署条件、排除调用流程故障，再把剩余失败归因于能力缺口；仅靠模拟自评难以发现执行误差。
+    - [SIMON：智能体自改进运动合成](../../updates/2026-12-24/#simon) · 2026-12-24
     - [Thinker-RSI：递归自改进机器人全身控制](../../updates/2026-12-22/#thinker-rsi) · 2026-12-22
     - [KernelRank：跨硬件内核优化评测](../../updates/2026-12-17/#kernelrank) · 2026-12-17
     - [AdaRSI：按需递归自我改进](../../updates/2026-12-10/#adarsi) · 2026-12-10
@@ -389,7 +391,7 @@ toc = true
     - [Sage-Evolve-Preview：自适应观测驱动持续改进](../../updates/2026-11-20/#sage-evolve-preview) · 2026-11-20
     - [Resolution Hypothesis：评测分辨率瓶颈](../../updates/2026-11-19/#resolution-hypothesis) · 2026-11-19
     - [EVA-RSI：代理考试驱动视频评估自改进](../../updates/2026-11-19/#eva-rsi) · 2026-11-19
-<!-- experience-seen: 2026-12-16/core-alignment 2026-12-16/llm-inference 2026-12-16/zevo 2026-12-17/borsi 2026-12-17/falselead 2026-12-17/kernelrank 2026-12-17/navrsi 2026-12-17/reckless-self-improvement-ai 2026-12-17/roborsibench 2026-12-17/roversi 2026-12-17/rsi-index 2026-12-18/item-2 2026-12-19/anthropic-14-rsi 2026-12-19/elsa 2026-12-19/recurva 2026-12-21/item-3 2026-12-22/anthropic-ai-14 2026-12-22/autorsi 2026-12-22/cls-rsi 2026-12-22/eim1 2026-12-22/item-45 2026-12-22/item-76 2026-12-22/med-e1 2026-12-22/musea 2026-12-22/r-3 2026-12-22/ripple 2026-12-22/rsd 2026-12-22/rsi-kernel 2026-12-22/surge-rsi 2026-12-22/thinker-rsi 2026-12-23/anthropic-ai 2026-12-23/flashrsi-rsi 2026-12-23/iclr-2027-296 2026-12-23/mini-frontier-lab-rsi -->
+<!-- experience-seen: 2026-12-17/borsi 2026-12-17/falselead 2026-12-17/kernelrank 2026-12-17/navrsi 2026-12-17/reckless-self-improvement-ai 2026-12-17/roborsibench 2026-12-17/roversi 2026-12-17/rsi-index 2026-12-18/item-2 2026-12-19/anthropic-14-rsi 2026-12-19/elsa 2026-12-19/recurva 2026-12-21/item-3 2026-12-22/anthropic-ai-14 2026-12-22/autorsi 2026-12-22/cls-rsi 2026-12-22/eim1 2026-12-22/item-45 2026-12-22/item-76 2026-12-22/med-e1 2026-12-22/musea 2026-12-22/r-3 2026-12-22/ripple 2026-12-22/rsd 2026-12-22/rsi-kernel 2026-12-22/surge-rsi 2026-12-22/thinker-rsi 2026-12-23/anthropic-ai 2026-12-23/flashrsi-rsi 2026-12-23/iclr-2027-296 2026-12-23/mini-frontier-lab-rsi 2026-12-24/simon -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -310,7 +310,8 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
    - [Anthropic公开Claude离线“做梦”长期记忆架构](../../updates/2026-11-08/#anthropic-claude) · 2026-11-08
    - [智能体需要睡眠吗？睡眠启发的记忆巩固](../../updates/2026-11-06/#item-129) · 2026-11-06
    - [MemEvolve：智能体记忆架构的元进化](../../updates/2026-11-02/#memevolve) · 2026-11-02
-7. **确定性技能程序化**：将确定性步骤编译为带适用条件的可验证程序，只把歧义决策留给模型，可提升稳定性、审计性和复用率。
+7. **确定性技能程序化**：将确定性步骤编译为带适用条件的可验证程序，只把歧义决策留给模型，可提升稳定性、审计性和复用率；该做法可延伸至全身运动等高维连续控制技能，免权重训练即可跨任务积累迁移。
+   - [SIMON：智能体自改进运动合成](../../updates/2026-12-24/#simon) · 2026-12-24
    - [AGenCode：智能体合成泛化代码策略](../../updates/2026-12-16/#agencode) · 2026-12-16
    - [ExperienceCompiler：可验证实例驱动经验编译](../../updates/2026-12-15/#experiencecompiler) · 2026-12-15
    - [BoP：可执行样例记忆复用](../../updates/2026-12-15/#bop) · 2026-12-15
@@ -376,6 +377,7 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
    - [LegalEvolver：量规引导自进化的法律判决预测智能体](../../updates/2026-11-05/#legalevolver) · 2026-11-05
    - [RuHarness：评判准则与智能体脚手架协同演化](../../updates/2026-10-29/#ruharness) · 2026-10-29
 9. **闭环必须可验证**：自进化闭环须由执行器、硬件或独立任务提供可复核反馈；监督含噪时将改动生成与后续验证解耦。用反事实重放或教师接管探针拆分故障，反例纳入回归集，验证器须独测。
+   - [SIMON：智能体自改进运动合成](../../updates/2026-12-24/#simon) · 2026-12-24
    - [RIPPLE：无监督三角色递归自改进](../../updates/2026-12-22/#ripple) · 2026-12-22
    - [Harness²：智能体自主搭建机器人操控脚手架](../../updates/2026-12-22/#harness) · 2026-12-22
    - [TexAgent-Skills：仓库闭环写作验证](../../updates/2026-12-19/#texagent-skills) · 2026-12-19
@@ -575,7 +577,7 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
     - [智能体机器人自学习中的模型、技能、反馈与课程控制研究](../../updates/2026-11-12/#item-202) · 2026-11-12
     - [SARBLOH：空间感知主导 ARC-AGI-3 交互推理](../../updates/2026-11-06/#sarbloh-arc-agi-3) · 2026-11-06
     - [Reviso：面向视频字幕生成的优先级引导主动观察](../../updates/2026-11-04/#reviso) · 2026-11-04
-<!-- experience-seen: 2026-12-16/agencode 2026-12-16/autokt 2026-12-16/camel 2026-12-16/item-35 2026-12-16/msfc 2026-12-16/qwenpaw-data-2-0 2026-12-16/sara 2026-12-16/self-shot 2026-12-16/wb-rsi 2026-12-17/arise 2026-12-17/borsi 2026-12-17/dime 2026-12-17/edl 2026-12-17/frames 2026-12-17/icsl 2026-12-17/item-59 2026-12-17/navrsi 2026-12-17/pinpatch 2026-12-17/roversi 2026-12-17/seed 2026-12-17/skillskepticbench 2026-12-17/t-cache 2026-12-18/acumen 2026-12-18/evimem 2026-12-18/evoinf 2026-12-18/item-2 2026-12-18/item-36 2026-12-18/mojo 2026-12-18/penro-loop 2026-12-18/prism-ds 2026-12-18/verge-mem 2026-12-19/alphapok 2026-12-19/evograph 2026-12-19/memdirector 2026-12-19/skillzip-pro-max 2026-12-19/subtlelens 2026-12-19/tenet 2026-12-19/texagent-skills 2026-12-19/triloupe 2026-12-19/vam 2026-12-22/aals-1t 2026-12-22/aeb 2026-12-22/cls-rsi 2026-12-22/eca 2026-12-22/egm 2026-12-22/harness 2026-12-22/item-56 2026-12-22/latch 2026-12-22/med-e1 2026-12-22/memdelta-delta 2026-12-22/reinforcement-learning-for-ai-agents-wit 2026-12-22/repeatmem 2026-12-22/ripple 2026-12-22/scale 2026-12-22/solm-llm 2026-12-23/flashrsi-rsi 2026-12-23/iclr-2027-296 2026-12-23/r-orch -->
+<!-- experience-seen: 2026-12-17/arise 2026-12-17/borsi 2026-12-17/dime 2026-12-17/edl 2026-12-17/frames 2026-12-17/icsl 2026-12-17/item-59 2026-12-17/navrsi 2026-12-17/pinpatch 2026-12-17/roversi 2026-12-17/seed 2026-12-17/skillskepticbench 2026-12-17/t-cache 2026-12-18/acumen 2026-12-18/evimem 2026-12-18/evoinf 2026-12-18/item-2 2026-12-18/item-36 2026-12-18/mojo 2026-12-18/penro-loop 2026-12-18/prism-ds 2026-12-18/verge-mem 2026-12-19/alphapok 2026-12-19/evograph 2026-12-19/memdirector 2026-12-19/skillzip-pro-max 2026-12-19/subtlelens 2026-12-19/tenet 2026-12-19/texagent-skills 2026-12-19/triloupe 2026-12-19/vam 2026-12-22/aals-1t 2026-12-22/aeb 2026-12-22/cls-rsi 2026-12-22/eca 2026-12-22/egm 2026-12-22/harness 2026-12-22/item-56 2026-12-22/latch 2026-12-22/med-e1 2026-12-22/memdelta-delta 2026-12-22/reinforcement-learning-for-ai-agents-wit 2026-12-22/repeatmem 2026-12-22/ripple 2026-12-22/scale 2026-12-22/solm-llm 2026-12-23/flashrsi-rsi 2026-12-23/iclr-2027-296 2026-12-23/r-orch 2026-12-24/simon -->
 <!-- research-experience:end -->
 
 ## 相关工作

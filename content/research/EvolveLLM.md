@@ -204,7 +204,8 @@ EvolveLLM 是关于**大语言模型自我进化 / 自我改进**的通用研究
    - [NCP：验证器引导的权重空间控制策略优化](../../updates/2026-11-12/#ncp) · 2026-11-12
    - [LatentWeave：面向多模态推理的测试时潜变量优化](../../updates/2026-10-30/#latentweave) · 2026-10-30
    - [Select-TTT：查询条件化的选择性快速权重更新](../../updates/2026-10-29/#select-ttt) · 2026-10-29
-9. **验证驱动测试扩展**：长上下文可先局部草拟再整体重写；单题适应可用失败反馈重塑解码。验证可靠时，显式呈现裁决、边际与一致性可减少误接受；口述置信度仍须独立验收。
+9. **验证驱动测试扩展**：长上下文先局部草拟再整体重写；单题适应用失败反馈重塑解码。验证可靠时显式裁决、边际与一致性可减少误接受；显式推理令对错答案同更自信，自我评估宜用隐式循环计算。
+   - [Looped LLM：循环深度改善自我评估](../../updates/2026-12-24/#looped-llm) · 2026-12-24
    - [MBCC：答案竞争式内部纠偏](../../updates/2026-12-17/#mbcc) · 2026-12-17
    - [显式裁决驱动自纠错](../../updates/2026-12-15/#item-129) · 2026-12-15
    - [CoRed：失败驱动的分布重塑](../../updates/2026-12-11/#cored) · 2026-12-11
@@ -271,7 +272,7 @@ EvolveLLM 是关于**大语言模型自我进化 / 自我改进**的通用研究
     - [CoEvoBench：模型与脚手架协同演化](../../updates/2026-11-23/#coevobench) · 2026-11-23
     - [Piccolo：模型数据协同自进化](../../updates/2026-11-20/#piccolo) · 2026-11-20
     - [Evo²：权重与Harness协同进化](../../updates/2026-11-20/#evo-harness) · 2026-11-20
-<!-- experience-seen: 2026-12-15/astraforge 2026-12-15/aware 2026-12-15/deepseek-v4-1-flash-1214 2026-12-15/delay-aware-opd 2026-12-15/item-129 2026-12-15/m-rsi 2026-12-15/ra-eval 2026-12-15/rubric-as-a-variable 2026-12-15/sens 2026-12-15/tasr 2026-12-15/variable-loop-transformer 2026-12-15/waverl 2026-12-16/core-alignment 2026-12-16/zevo 2026-12-17/coordinate-mortality 2026-12-17/evodrl 2026-12-17/gsd 2026-12-17/hebbian-update 2026-12-17/mbcc 2026-12-17/rulezero 2026-12-17/sage-evolve 2026-12-17/when-does-continual-learning-require-lea 2026-12-17/wsp 2026-12-19/filter-learn-anchor 2026-12-19/item-95 2026-12-19/kwen 2026-12-19/safer 2026-12-19/tangent-geometry 2026-12-21/item-3 2026-12-22/evera 2026-12-22/groupot 2026-12-22/item-67 2026-12-22/l-ipg 2026-12-22/r-3 2026-12-22/ripple 2026-12-22/rsd 2026-12-22/skill -->
+<!-- experience-seen: 2026-12-17/coordinate-mortality 2026-12-17/evodrl 2026-12-17/gsd 2026-12-17/hebbian-update 2026-12-17/mbcc 2026-12-17/rulezero 2026-12-17/sage-evolve 2026-12-17/when-does-continual-learning-require-lea 2026-12-17/wsp 2026-12-19/filter-learn-anchor 2026-12-19/item-95 2026-12-19/kwen 2026-12-19/safer 2026-12-19/tangent-geometry 2026-12-21/item-3 2026-12-22/evera 2026-12-22/groupot 2026-12-22/item-67 2026-12-22/l-ipg 2026-12-22/r-3 2026-12-22/ripple 2026-12-22/rsd 2026-12-22/skill 2026-12-24/looped-llm -->
 <!-- research-experience:end -->
 
 ## 相关工作

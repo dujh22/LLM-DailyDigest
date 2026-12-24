@@ -347,7 +347,8 @@ toc = true
     - [OpenAI GPT-6.2 Astra与Claude 5.5旗舰模型曝光](../../updates/2026-11-03/#openai-gpt-6-2-astra-claude-5-5) · 2026-11-03
     - [Google DeepMind 发布旗舰模型 Gemini 4 Carbon](../../updates/2026-10-30/#google-deepmind-gemini-4-carbon) · 2026-10-30
     - [Gemini 4 Carbon发布：强化长程编程、安全防御与成本效率](../../updates/2026-10-29/#gemini-4-carbon) · 2026-10-29
-14. **结构化复用模型先验**：新任务或架构应按结构差异复用基座；仅投影变化时，优先对齐同一物理实体的潜表征，而非另造专用架构。蒸馏与后训练更新须贴近接收模型分布。
+14. **结构化复用模型先验**：新任务或架构按结构差异复用基座；多档内存预算宜由一份MoE展开嵌套专家子集；仅投影变化时对齐同一实体潜表征，而非另造专用架构。蒸馏、后训练须贴近接收模型分布。
+    - [Nested-MoE：嵌套专家族适配内存预算](../../updates/2026-12-24/#nested-moe) · 2026-12-24
     - [360°-JEPA：潜在射线对齐预测](../../updates/2026-12-17/#360-jepa) · 2026-12-17
     - [Sumeru-4B：熵保留式多教师蒸馏](../../updates/2026-12-16/#sumeru-4b) · 2026-12-16
     - [Post-Training Arithmetic：状态依赖式更新迁移](../../updates/2026-12-16/#post-training-arithmetic) · 2026-12-16
@@ -370,7 +371,8 @@ toc = true
     - [Zuse：面向欧洲语言的决策模型](../../updates/2026-11-05/#zuse) · 2026-11-05
     - [ReLift：将稠密三维跟踪转化为轨迹修复](../../updates/2026-11-03/#relift) · 2026-11-03
     - [FrameForge：借助视频基础模型先验统一图像生成](../../updates/2026-11-03/#frameforge) · 2026-11-03
-15. **推理预算应可调**：循环模型应按输入、词元和隐状态失败信号调节深度或路由难例专家，共享核心抑制死记硬背。长提示可预填充早退并共享KV；低比特用逐轮低秩纠错维持长链推理。
+15. **推理预算应可调**：循环按输入到隐状态失败信号调节深度或路由难例专家，共享核心抑制死记硬背；只买推理深度、买不来静态知识，收益4–8轮饱和。预填充早退共享KV，低比特逐轮低秩纠错。
+    - [智谱Loop+RSI：循环换深度，自演化算成本](../../updates/2026-12-24/#loop-rsi) · 2026-12-24
     - [EvoReasoner：隐状态几何专家级联](../../updates/2026-12-17/#evoreasoner) · 2026-12-17
     - [BCA：自更新缓存双向解码](../../updates/2026-12-15/#bca) · 2026-12-15
     - [LoopExit：预填充早退与缓存共享](../../updates/2026-12-13/#loopexit) · 2026-12-13
@@ -400,7 +402,7 @@ toc = true
     - [商汤开源循环架构模型 SenseNova Loop-9B-Preview](../../updates/2026-11-03/#sensenova-loop-9b-preview) · 2026-11-03
     - [LARC：统一多模态模型的连续空间潜在推理](../../updates/2026-11-03/#larc) · 2026-11-03
     - [Mistral发布万亿参数开放权重模型Large 4](../../updates/2026-10-31/#mistral-large-4) · 2026-10-31
-<!-- experience-seen: 2026-12-15/attention-spoils-recurrence 2026-12-15/bca 2026-12-15/clocked-hrm 2026-12-15/cw-kdn 2026-12-15/deepseek-v4-1-flash-1214 2026-12-15/gpt-6-3-astra 2026-12-15/lento-1-0 2026-12-15/martelo-1 2026-12-15/n3-266b-base 2026-12-15/nanbeige4-3-3b 2026-12-15/qwen-image-2-1 2026-12-15/sakana-code-fugu-max-v2 2026-12-15/siliconcoder 2026-12-15/sinkround 2026-12-15/streamjit 2026-12-15/waverl 2026-12-16/archeone-3d 2026-12-16/gemini-decision-2 2026-12-16/hidream-video 2026-12-16/jit-world 2026-12-16/lento-1-0 2026-12-16/nemotron-3-5-decision 2026-12-16/openocrv2 2026-12-16/post-training-arithmetic 2026-12-16/sumeru-4b 2026-12-17/360-jepa 2026-12-17/edge-expert-vla 2026-12-17/evoreasoner 2026-12-17/gemini-titanium 2026-12-17/gpt-6-3-astra-arc 2026-12-17/innovatorvl-v2 2026-12-17/item-19 2026-12-17/jina-decision-v1 2026-12-17/lingdt-decision-extract 2026-12-17/msa2 2026-12-17/nemotron-3-5-decision 2026-12-17/tilestream 2026-12-18/apriel-agent 2026-12-18/ark 2026-12-18/mistral-5 2026-12-18/pixverse-omni 2026-12-18/ppvq 2026-12-19/ffm 2026-12-19/gemini-helium 2026-12-19/kwen 2026-12-19/livoice-simul 2026-12-19/lyncia-o1 2026-12-19/muse-glimmer-1-5 2026-12-22/claude-5-6 2026-12-22/halo 2026-12-22/intellect-4 -->
+<!-- experience-seen: 2026-12-17/360-jepa 2026-12-17/edge-expert-vla 2026-12-17/evoreasoner 2026-12-17/gemini-titanium 2026-12-17/gpt-6-3-astra-arc 2026-12-17/innovatorvl-v2 2026-12-17/item-19 2026-12-17/jina-decision-v1 2026-12-17/lingdt-decision-extract 2026-12-17/msa2 2026-12-17/nemotron-3-5-decision 2026-12-17/tilestream 2026-12-18/apriel-agent 2026-12-18/ark 2026-12-18/mistral-5 2026-12-18/pixverse-omni 2026-12-18/ppvq 2026-12-19/ffm 2026-12-19/gemini-helium 2026-12-19/kwen 2026-12-19/livoice-simul 2026-12-19/lyncia-o1 2026-12-19/muse-glimmer-1-5 2026-12-22/claude-5-6 2026-12-22/halo 2026-12-22/intellect-4 2026-12-24/loop-rsi 2026-12-24/nested-moe -->
 <!-- research-experience:end -->
 
 ## 相关工作

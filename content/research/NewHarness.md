@@ -71,7 +71,8 @@ NewHarness（new harness product watch）是本站的横向跟踪方向。与 [H
    - [Agent 365：四层外部控制架构](../../updates/2026-12-19/#agent-365) · 2026-12-19
    - [火山MA：一站式智能体托管](../../updates/2026-12-17/#item-15) · 2026-12-17
    - [Gemini agent for business：企业多模型通用智能体](../../updates/2026-12-10/#gemini-agent-for-business) · 2026-12-10
-8. **组件外置演进**：Harness 平台可将执行组件文件化并接入评测反馈，使能力调优脱离模型权重更新，降低应用迭代成本。
+8. **组件外置演进**：Harness 平台可将执行组件文件化并接入评测反馈，使能力调优脱离模型权重更新；自演化须把成本摆上计分板、按性能-成本帕累托择优，锁定评测集只评不训。
+   - [智谱Loop+RSI：循环换深度，自演化算成本](../../updates/2026-12-24/#loop-rsi) · 2026-12-24
    - [PenguinHarness：Harness组件持续自进化](../../updates/2026-12-12/#penguinharness-harness) · 2026-12-12
 9. **持久执行模式**：长程任务 Harness 应将持久目标与局部执行解耦，保持跨时段状态，并用环境证据验收完成，抑制目标漂移与虚假完成。
    - [Yimao：目标中心式长程执行](../../updates/2026-12-15/#yimao) · 2026-12-15
@@ -84,7 +85,9 @@ NewHarness（new harness product watch）是本站的横向跟踪方向。与 [H
     - [Roller：跨Harness轨迹采评一体化](../../updates/2026-12-17/#roller-harness) · 2026-12-17
 13. **单智能体乐观并发**：并发任务可移植数据库乐观并发控制：多数任务语义可交换，单常驻智能体在共享快照上投机执行，提交前检查可交换性、效果不可撤销前合并即可，无需多智能体编排。
     - [O-Machine：异步多任务智能体脚手架](../../updates/2026-12-22/#o-machine) · 2026-12-22
-<!-- experience-seen: 2026-12-15/sakana-code-fugu-max-v2 2026-12-15/trae-agent-team 2026-12-15/yimao 2026-12-16/atomharness 2026-12-16/camel 2026-12-16/polycosci 2026-12-16/racer 2026-12-16/skydive 2026-12-17/agensh-1-5 2026-12-17/item-15 2026-12-17/roller-harness 2026-12-18/athena 2026-12-18/prism-ds 2026-12-19/agent-365 2026-12-19/agentbox 2026-12-19/claude-managed-agents 2026-12-19/cuverflo 2026-12-19/keel 2026-12-19/self-induced-livelock 2026-12-21/how-agentic 2026-12-22/o-machine -->
+14. **双速率实时运行时**：实时人机场景的 Harness 宜把深思与交互分置不同速率层，并用显式不变量约束运行时：并发深推理不拖慢前台应答，不换更强模型也能长期稳定应对变化环境。
+    - [AstraBrain-Agent：双速率容错实时机器人架构](../../updates/2026-12-24/#astrabrain-agent) · 2026-12-24
+<!-- experience-seen: 2026-12-17/agensh-1-5 2026-12-17/item-15 2026-12-17/roller-harness 2026-12-18/athena 2026-12-18/prism-ds 2026-12-19/agent-365 2026-12-19/agentbox 2026-12-19/claude-managed-agents 2026-12-19/cuverflo 2026-12-19/keel 2026-12-19/self-induced-livelock 2026-12-21/how-agentic 2026-12-22/o-machine 2026-12-24/astrabrain-agent 2026-12-24/loop-rsi -->
 <!-- research-experience:end -->
 
 ## 相关工作

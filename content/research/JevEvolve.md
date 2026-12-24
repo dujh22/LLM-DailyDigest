@@ -149,7 +149,8 @@ toc = true
    - [开放视觉语言模型在放射学任务中的零样本 System 1 决策评测](../../updates/2026-11-03/#system-1) · 2026-11-03
    - [Decision 与 System One 模型的风湿病学准确率和校准评测](../../updates/2026-10-30/#decision-system-one) · 2026-10-30
    - [决策模型作为幻觉检测评判器](../../updates/2026-10-29/#item-65) · 2026-10-29
-5. **按需路由与程序搜索**：路由前先审计候选互补性、宿主能力与工作流，确认增益非评测噪声且可由上线信息预测；升级优先看答案置信度，并按后继净收益在风险、覆盖和预算约束下更新。
+5. **按需路由与程序搜索**：路由前先审计互补性、宿主能力与工作流，确认增益非评测噪声且可在线预测；升级看答案置信度，按净收益在风险、覆盖与预算下更新。切换可细到每轮，共享执行历史即保连贯。
+   - [WorkX：按复杂度路由端云模型](../../updates/2026-12-24/#workx) · 2026-12-24
    - [Why LLM Routing Is Hard：专精增益三重校验](../../updates/2026-12-17/#why-llm-routing-is-hard) · 2026-12-17
    - [Nemotron 3.5 Decision：单次前向概率决策](../../updates/2026-12-17/#nemotron-3-5-decision) · 2026-12-17
    - [Nemotron 3.5 Decision：双模式开放决策模型](../../updates/2026-12-16/#nemotron-3-5-decision) · 2026-12-16
@@ -315,7 +316,7 @@ toc = true
     - [RELOAD：通过层循环扩展类型化决策模型推理](../../updates/2026-11-08/#reload) · 2026-11-08
 15. **日志反馈校准**：只有已选动作反馈时，应采用适合日志化Bandit的评分规则训练决策头，避免把未观测候选当负例，并同步监控校准与选择性风险。
     - [基于日志化 Bandit 反馈学习校准决策头](../../updates/2026-11-13/#bandit) · 2026-11-13
-<!-- experience-seen: 2026-12-16/apxinf-race 2026-12-16/cg-dis 2026-12-16/gemini-decision-2 2026-12-16/item-50 2026-12-16/lento-1-0 2026-12-16/nemotron-3-5-decision 2026-12-17/glancer 2026-12-17/item-72 2026-12-17/item-99 2026-12-17/jina-decision-v1 2026-12-17/lingdt-decision-extract 2026-12-17/nemotron-3-5-decision 2026-12-17/skipstop 2026-12-17/why-llm-routing-is-hard 2026-12-18/cobir 2026-12-19/j2list 2026-12-22/item-45 2026-12-22/order-blind 2026-12-23/jev -->
+<!-- experience-seen: 2026-12-17/glancer 2026-12-17/item-72 2026-12-17/item-99 2026-12-17/jina-decision-v1 2026-12-17/lingdt-decision-extract 2026-12-17/nemotron-3-5-decision 2026-12-17/skipstop 2026-12-17/why-llm-routing-is-hard 2026-12-18/cobir 2026-12-19/j2list 2026-12-22/item-45 2026-12-22/order-blind 2026-12-23/jev 2026-12-24/workx -->
 <!-- research-experience:end -->
 
 ## 相关工作
