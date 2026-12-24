@@ -128,7 +128,8 @@ toc = true
    - [KernelSeek：问题驱动的 GPU 内核优化智能体](../../updates/2026-11-06/#kernelseek-gpu) · 2026-11-06
    - [ForgeKernel零样本自进化生成算子，性能超越DeepSeek FlashMLA 9.8%](../../updates/2026-10-31/#forgekernel-deepseek-flashmla-9-8) · 2026-10-31
    - [ForgeKernel 登顶华为与英伟达算子评测榜](../../updates/2026-10-29/#forgekernel) · 2026-10-29
-4. **脚手架共同演化**：不要只搜索最终代码；将工具、工作流和干预策略纳入可修改脚手架，用成败轨迹锚定修改、在留出任务与模型检验迁移，固定权重亦能增益。选改与确证须分离数据，防胜者诅咒。
+4. **脚手架共同演化**：不要只搜索最终代码；将工具、工作流和干预策略纳入可修改脚手架，用成败轨迹锚定修改。脚手架优劣随模型与预算度量改变，单点比较结论不可迁移，选对常胜过升级模型；选改与确证分离数据防胜者诅咒。
+   - [搜索脚手架何时重要：模型与预算双维评测](../../updates/2026-12-24/#item-40) · 2026-12-24
    - [RSI-Kernel：经验蒸馏式优化器自改进](../../updates/2026-12-22/#rsi-kernel) · 2026-12-22
    - [MUSEA：多智能体自进化算法合成](../../updates/2026-12-22/#musea) · 2026-12-22
    - [双检接受：自我改进中的胜者诅咒校正](../../updates/2026-12-22/#item-76) · 2026-12-22
@@ -150,7 +151,8 @@ toc = true
    - [腾讯混元发布终端智能体递归自我改进框架 Terminal-RSI](../../updates/2026-11-12/#terminal-rsi) · 2026-11-12
    - [VISTA：机器人通过自编程实现不动权重的具身自进化](../../updates/2026-11-08/#vista) · 2026-11-08
    - [HEMO：面向多目标组合优化的脚手架自演化](../../updates/2026-10-30/#hemo) · 2026-10-30
-5. **持久记忆复用**：开放式演化只保存带来源、版本谱系、采纳状态和实测结果的结构化经验、轨迹与工具；按仓库作用域检索，并在留出任务证伪、回滚无效规则。
+5. **持久记忆复用**：开放式演化只保存带来源与实测结果的结构化经验、轨迹与工具；教训入库前以反事实重模拟验证其超出纯代码重写的增量价值再采纳，按仓库作用域检索，留出任务证伪、回滚无效规则。
+   - [DCB：反事实门控的教训记忆](../../updates/2026-12-24/#dcb) · 2026-12-24
    - [RSI-Kernel：经验蒸馏式优化器自改进](../../updates/2026-12-22/#rsi-kernel) · 2026-12-22
    - [MUSEA：多智能体自进化算法合成](../../updates/2026-12-22/#musea) · 2026-12-22
    - [EvoGraph：历史感知的作用域技能演化](../../updates/2026-12-19/#evograph) · 2026-12-19
@@ -179,7 +181,8 @@ toc = true
    - [Group-Evolving Agents：经验共享驱动的开放式群体自进化](../../updates/2026-11-04/#group-evolving-agents) · 2026-11-04
    - [HEMO：面向多目标组合优化的脚手架自演化](../../updates/2026-10-30/#hemo) · 2026-10-30
    - [Evolving Agent Teams：可演化智能体团队突破优化局部最优](../../updates/2026-10-29/#evolving-agent-teams) · 2026-10-29
-6. **分工与多样性**：固定单智能体或平均分筛选易陷局部最优；多智能体分工加独立验证提升完成率；收益饱和后转向创意多样性，坐标用可测行为而非代码文本。并行群体只省墙钟，须另报算力效率。
+6. **分工与多样性**：单智能体或平均分筛选易陷局部最优，真实定向反馈也会锁搜索于局部精炼、抑制探索；多智能体分工加独立验证提升完成率；收益饱和后转向可测行为坐标的多样性；并行群体只省墙钟，须另报算力效率。
+   - [Feedback Is Not a Free Lunch：真实反馈的探索代价](../../updates/2026-12-24/#feedback-is-not-a-free-lunch) · 2026-12-24
    - [EvoPart：LLM 演化整个超图分割求解器](../../updates/2026-12-22/#evopart-llm) · 2026-12-22
    - [ATLAS：多智能体协同设计科学软件](../../updates/2026-12-22/#atlas) · 2026-12-22
    - [Gemini Helium：多代理游戏测修闭环](../../updates/2026-12-19/#gemini-helium) · 2026-12-19
@@ -339,7 +342,7 @@ toc = true
     - [Short Branching：短分支诊断早期可解性](../../updates/2026-12-08/#short-branching) · 2026-12-08
     - [Evidence Interpretation：检查证据边界判定](../../updates/2026-11-19/#evidence-interpretation) · 2026-11-19
     - [终止滞后：编程智能体早已解题却迟迟不停](../../updates/2026-11-13/#item-32) · 2026-11-13
-<!-- experience-seen: 2026-12-17/hinge 2026-12-17/meako 2026-12-17/physagentgym 2026-12-17/seed 2026-12-17/stir 2026-12-17/verima 2026-12-18/acumen 2026-12-18/boxbox 2026-12-18/gameevobench 2026-12-18/rtlstrategist 2026-12-19/3dscenebench 2026-12-19/codeverifier 2026-12-19/cuverflo 2026-12-19/evograph 2026-12-19/gemini-helium 2026-12-19/item-84 2026-12-19/refit 2026-12-19/rlvr 2026-12-19/texagent-skills 2026-12-19/veritile-llm 2026-12-22/atlas 2026-12-22/eda 2026-12-22/evopart-llm 2026-12-22/item-76 2026-12-22/musea 2026-12-22/rsi-kernel 2026-12-24/simon -->
+<!-- experience-seen: 2026-12-17/hinge 2026-12-17/meako 2026-12-17/physagentgym 2026-12-17/seed 2026-12-17/stir 2026-12-17/verima 2026-12-18/acumen 2026-12-18/boxbox 2026-12-18/gameevobench 2026-12-18/rtlstrategist 2026-12-19/3dscenebench 2026-12-19/codeverifier 2026-12-19/cuverflo 2026-12-19/evograph 2026-12-19/gemini-helium 2026-12-19/item-84 2026-12-19/refit 2026-12-19/rlvr 2026-12-19/texagent-skills 2026-12-19/veritile-llm 2026-12-22/atlas 2026-12-22/eda 2026-12-22/evopart-llm 2026-12-22/item-76 2026-12-22/musea 2026-12-22/rsi-kernel 2026-12-24/dcb 2026-12-24/feedback-is-not-a-free-lunch 2026-12-24/item-40 2026-12-24/simon -->
 <!-- research-experience:end -->
 
 ## 相关工作

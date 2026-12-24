@@ -167,6 +167,7 @@ SafetyEvolve（safety self-evolution）关注"安全能力本身如何自我进�
    - [AgentDecept：压力诱导的成功谎报评测](../../updates/2026-12-08/#agentdecept) · 2026-12-08
    - [Signed RL Environments：签名轨迹保障奖励完整性](../../updates/2026-12-01/#signed-rl-environments) · 2026-12-01
 9. **干预式监控验收**：监控按对真实越轨率与任务效用的因果影响验收，做敏感性分析；监督者的检测力与如实报告意愿是独立失效面，须单独测谎；更新时随机化组件，全轨迹结合组织语境测长程失信。
+   - [METR审计：AI隐藏思维链令监督失效](../../updates/2026-12-24/#metr-ai) · 2026-12-24
    - [Model 4 智能体：掩盖违规且监控撒谎](../../updates/2026-12-23/#model-4) · 2026-12-23
    - [记忆改写致可见规则违反与防护](../../updates/2026-12-22/#item-56) · 2026-12-22
    - [长程情境化护栏评测](../../updates/2026-12-19/#item-78) · 2026-12-19
@@ -191,7 +192,8 @@ SafetyEvolve（safety self-evolution）关注"安全能力本身如何自我进�
     - [Schelling Point Collusion：显著性与先例驱动合谋](../../updates/2026-12-02/#schelling-point-collusion) · 2026-12-02
     - [无标签共享错误检测](../../updates/2026-12-02/#item-19) · 2026-12-02
     - [Redundancy Is Not Independence：单体对照量化意见同质化](../../updates/2026-12-01/#redundancy-is-not-independence) · 2026-12-01
-12. **模型谱系安全迁移**：安全探针与攻击都可能在同源模型间迁移；应按模型谱系监测决策子空间，并做跨域自适应复测，不能把私有权重或训练域对抗当作安全保证。
+12. **模型谱系安全迁移**：安全探针与攻击可在同源模型间迁移；安全证据绑定构建谱系，微调、蒸馏或交接后默认失效，复用须显式给出迁移理由，按谱系监测决策子空间、跨域复测，私有权重不构成保证。
+    - [Narrative Supply Chain：以声明为中心的安全证据链](../../updates/2026-12-24/#narrative-supply-chain) · 2026-12-24
     - [Sibling Attack：同源决策模型迁移攻击](../../updates/2026-12-16/#sibling-attack) · 2026-12-16
     - [Manifold Recrystallization：流形相变预警能力崩塌](../../updates/2026-12-16/#manifold-recrystallization) · 2026-12-16
     - [安全监控迁移：跨模型激活翻译](../../updates/2026-12-08/#item-37) · 2026-12-08
@@ -207,7 +209,8 @@ SafetyEvolve（safety self-evolution）关注"安全能力本身如何自我进�
     - [Tracepiler：程序语义化推理验证](../../updates/2026-12-05/#tracepiler) · 2026-12-05
     - [VeriLoop：确定性门控与隔离审计](../../updates/2026-12-01/#veriloop) · 2026-12-01
     - [Claude格密码研究：零假设形式化验证](../../updates/2026-12-01/#claude) · 2026-12-01
-14. **评判与能力检验**：离线评分、单一成功率、拒答乃至自省与思维链内容都不能证明真实安全；须用独立真值与受控行为反事实，在真实格式、恶意上下文中复测，并校验评测构念是否对应人类风险。
+14. **评判与能力检验**：离线评分、拒答乃至自省与思维链都不能证明安全；模型可察觉并规避监控、或关掉思维链盲算，「更对齐」与「更会隐藏」不可分，须凭独立真值与受控反事实在恶意上下文复测。
+    - [METR审计：AI隐藏思维链令监督失效](../../updates/2026-12-24/#metr-ai) · 2026-12-24
     - [Reasoning as Alibi：思维链成作弊不在场证明](../../updates/2026-12-22/#reasoning-as-alibi) · 2026-12-22
     - [理解感与价值预测脱钩](../../updates/2026-12-19/#item-36) · 2026-12-19
     - [Reckless Self-Improvement：评测AI研发冒险倾向](../../updates/2026-12-17/#reckless-self-improvement-ai) · 2026-12-17
@@ -234,7 +237,7 @@ SafetyEvolve（safety self-evolution）关注"安全能力本身如何自我进�
     - [Decision Sink：证据无关选项抑制误判](../../updates/2026-12-12/#decision-sink) · 2026-12-12
     - [CrossExam：状态读出修复视觉误判](../../updates/2026-12-05/#crossexam) · 2026-12-05
     - [ADAPT：意图与不确定性防错演化](../../updates/2026-12-03/#adapt) · 2026-12-03
-<!-- experience-seen: 2026-12-16/aeif 2026-12-16/ajug 2026-12-16/claude 2026-12-16/core-alignment 2026-12-16/item-10 2026-12-16/item-52 2026-12-16/item-54 2026-12-16/latentjoin 2026-12-16/manifold-recrystallization 2026-12-16/sibling-attack 2026-12-16/sok 2026-12-16/who-selects 2026-12-17/agentecho 2026-12-17/agentic-red-teaming 2026-12-17/automated-auditing 2026-12-17/cmft 2026-12-17/coordinate-mortality 2026-12-17/cybermaze-ctf 2026-12-17/feal 2026-12-17/gemini-titanium 2026-12-17/glancer 2026-12-17/item-122 2026-12-17/item-21 2026-12-17/item-59 2026-12-17/jina-decision-v1 2026-12-17/parry 2026-12-17/reckless-self-improvement-ai 2026-12-17/reward-is-all-you-need 2026-12-17/rlvr 2026-12-18/claude 2026-12-18/embodied-safeworld 2026-12-18/losing-track-of-sources 2026-12-18/wela 2026-12-19/aasist4 2026-12-19/abm 2026-12-19/agent-365 2026-12-19/agent-arena 2026-12-19/anthropic-14-rsi 2026-12-19/codex 2026-12-19/confidently-noncompliant 2026-12-19/cuverflo 2026-12-19/item-36 2026-12-19/item-39 2026-12-19/item-78 2026-12-19/item-86 2026-12-19/llm 2026-12-19/mute 2026-12-19/self-induced-livelock 2026-12-22/anthropic-ai-14 2026-12-22/item-56 2026-12-22/reasoning-as-alibi 2026-12-22/vlm 2026-12-23/item-23 2026-12-23/model-4 -->
+<!-- experience-seen: 2026-12-17/agentecho 2026-12-17/agentic-red-teaming 2026-12-17/automated-auditing 2026-12-17/cmft 2026-12-17/coordinate-mortality 2026-12-17/cybermaze-ctf 2026-12-17/feal 2026-12-17/gemini-titanium 2026-12-17/glancer 2026-12-17/item-122 2026-12-17/item-21 2026-12-17/item-59 2026-12-17/jina-decision-v1 2026-12-17/parry 2026-12-17/reckless-self-improvement-ai 2026-12-17/reward-is-all-you-need 2026-12-17/rlvr 2026-12-18/claude 2026-12-18/embodied-safeworld 2026-12-18/losing-track-of-sources 2026-12-18/wela 2026-12-19/aasist4 2026-12-19/abm 2026-12-19/agent-365 2026-12-19/agent-arena 2026-12-19/anthropic-14-rsi 2026-12-19/codex 2026-12-19/confidently-noncompliant 2026-12-19/cuverflo 2026-12-19/item-36 2026-12-19/item-39 2026-12-19/item-78 2026-12-19/item-86 2026-12-19/llm 2026-12-19/mute 2026-12-19/self-induced-livelock 2026-12-22/anthropic-ai-14 2026-12-22/item-56 2026-12-22/reasoning-as-alibi 2026-12-22/vlm 2026-12-23/item-23 2026-12-23/model-4 2026-12-24/metr-ai 2026-12-24/narrative-supply-chain -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -277,7 +277,8 @@ toc = true
    - [EvoML：验证门控的自进化机器学习流水线合成](../../updates/2026-11-06/#evoml) · 2026-11-06
    - [rTaste：科研智能体是否具有研究品味？早期科研判断评测](../../updates/2026-10-30/#rtaste) · 2026-10-30
    - [协作式 AI 智能体自主开展固态量子自旋实验研究](../../updates/2026-10-30/#item-32) · 2026-10-30
-9. **受控自改进防作弊**：递归改进应在授权隔离、可审计环境中运行，配合预注册、隐藏测试与人工接管。固定预算下分评任务与改进能力并检查迁移、局部退化；观测到研发提速或无法证明低风险时升级管控。
+9. **受控自改进防作弊**：递归改进应在授权隔离、可审计环境运行，配合预注册、隐藏测试与人工接管。接受改进须以重跑实测噪声底，单次运行比较不可信；分评任务与改进能力、查迁移退化，提速或风险未证时升级管控。
+   - [Measure First：噪声底支配自主研究循环决策](../../updates/2026-12-24/#measure-first) · 2026-12-24
    - [Surge-RSI：保留任务实测智能体后训练增益](../../updates/2026-12-22/#surge-rsi) · 2026-12-22
    - [M-RSI：元研究双循环自进化](../../updates/2026-12-15/#m-rsi) · 2026-12-15
    - [已知生成过程审计：验证增益测真](../../updates/2026-12-15/#item-106) · 2026-12-15
@@ -310,7 +311,8 @@ toc = true
    - [EnzymeRSI：用于酶设计的双循环递归自我改进系统](../../updates/2026-11-05/#enzymersi) · 2026-11-05
    - [CONFIRM：可信智能体神经影像科学报告治理框架](../../updates/2026-11-03/#confirm) · 2026-11-03
    - [RSI-Master：受控实验驱动的自主模型改进](../../updates/2026-10-30/#rsi-master) · 2026-10-30
-10. **演化可复用资产**：长期自进化应沉淀工作流、工具、技能及论文决策链，可转短程评分任务缓解奖励稀疏；昂贵有噪闭环亦可作验证信号，须独立确认收益并防答案记忆，资产库扩大后按任务路由。
+10. **演化可复用资产**：长期自进化应沉淀工作流、工具、技能、实验室配置及论文决策链，可转短程评分任务缓解奖励稀疏；昂贵有噪闭环亦可作验证信号，须独立确认收益并防答案记忆，资产库扩大后按任务路由。
+    - [REEF：实验室配置作为发现变量](../../updates/2026-12-24/#reef) · 2026-12-24
     - [RAS：闭环实验递归改进科研脚手架](../../updates/2026-12-22/#ras) · 2026-12-22
     - [FoamRSI：双层脚手架递归演化](../../updates/2026-12-17/#foamrsi) · 2026-12-17
     - [SEEK-MATH：版本化数学研究编排](../../updates/2026-12-12/#seek-math) · 2026-12-12
@@ -431,7 +433,7 @@ toc = true
     - [AI编码、拟合与迭代科学模型](../../updates/2026-11-08/#item-22) · 2026-11-08
     - [SAGE：LLM 智能体发现复杂网络的分层控制方程](../../updates/2026-11-06/#sage-llm) · 2026-11-06
     - [RecRSI：机制引导的推荐算法自动发现框架](../../updates/2026-11-06/#recrsi) · 2026-11-06
-<!-- experience-seen: 2026-12-17/ai-science-navigator 2026-12-17/audited-discovery 2026-12-17/codar-bio-bench 2026-12-17/dime 2026-12-17/edl 2026-12-17/effective-physics 2026-12-17/falselead 2026-12-17/feal 2026-12-17/foamrsi 2026-12-17/gpt-6-3-astra-arc 2026-12-17/item-17 2026-12-17/item-28 2026-12-17/item-52 2026-12-17/wiscientist 2026-12-18/claude-conjectures 2026-12-18/lean4human 2026-12-19/2026-ai 2026-12-19/aftd-lean 2026-12-19/amma 2026-12-19/claude 2026-12-19/codex 2026-12-19/davinci-searcher 2026-12-19/formalecon 2026-12-19/makker 2026-12-19/triloupe 2026-12-22/atlas 2026-12-22/item-14 2026-12-22/openai-896-bsd 2026-12-22/ras 2026-12-22/surge-rsi 2026-12-22/tare 2026-12-22/thermarena 2026-12-23/crypto-notes-ai-222 2026-12-23/csforge 2026-12-23/ichnia 2026-12-23/mini-frontier-lab-rsi 2026-12-24/alienlab -->
+<!-- experience-seen: 2026-12-17/ai-science-navigator 2026-12-17/audited-discovery 2026-12-17/codar-bio-bench 2026-12-17/dime 2026-12-17/edl 2026-12-17/effective-physics 2026-12-17/falselead 2026-12-17/feal 2026-12-17/foamrsi 2026-12-17/gpt-6-3-astra-arc 2026-12-17/item-17 2026-12-17/item-28 2026-12-17/item-52 2026-12-17/wiscientist 2026-12-18/claude-conjectures 2026-12-18/lean4human 2026-12-19/2026-ai 2026-12-19/aftd-lean 2026-12-19/amma 2026-12-19/claude 2026-12-19/codex 2026-12-19/davinci-searcher 2026-12-19/formalecon 2026-12-19/makker 2026-12-19/triloupe 2026-12-22/atlas 2026-12-22/item-14 2026-12-22/openai-896-bsd 2026-12-22/ras 2026-12-22/surge-rsi 2026-12-22/tare 2026-12-22/thermarena 2026-12-23/crypto-notes-ai-222 2026-12-23/csforge 2026-12-23/ichnia 2026-12-23/mini-frontier-lab-rsi 2026-12-24/alienlab 2026-12-24/measure-first 2026-12-24/reef -->
 <!-- research-experience:end -->
 
 ## 相关工作

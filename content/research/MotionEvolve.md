@@ -62,6 +62,6 @@ MoveBench 与 MotionEvolve 互补而非直接可比：前者评 LLM 是否真正
 
 **动作质量评估 / 反馈方法**
 
-- [FineDiving: A Fine-Grained Dataset for Procedure-Aware Action Quality Assessment](https://openaccess.thecvf.com/content/CVPR2022/html/Xu_FineDiving_A_Fine-Grained_Dataset_for_Procedure-Aware_Action_Quality_Assessment_CVPR_2022_paper.html) — CVPR 2022 的细粒度动作质量评估数据集，强调过程感知与可解释评分；MotionEvolve 借鉴其“输出分数 / 判定之外，还要追查测量与决策依据”的问题意识。
-- [AIFit: Automatic 3D Human-Interpretable Feedback Models for Fitness Training](https://openaccess.thecvf.com/content/CVPR2021/html/Fieraru_AIFit_Automatic_3D_Human-Interpretable_Feedback_Models_for_Fitness_Training_CVPR_2021_paper.html) — CVPR 2021 的健身训练自动反馈工作，以 3D 人体动作生成可解释反馈；MotionEvolve 将相关思想落到单目手机视频，并进一步拆分测量、阈值与拒判。
+- [FineDiving: A Fine-Grained Dataset for Procedure-Aware Action Quality Assessment](https://openaccess.thecvf.com/content/CVPR2022/html/Xu_FineDiving_A_Fine-Grained_Dataset_for_Procedure-Aware_Action_Quality_Assessment_CVPR_2022_paper.html) — CVPR 2022 的细粒度动作质量评估数据集，强调过程感知与可解释评分；与本项目共享“动作评估需要过程级证据”的问题意识。
+- [AIFit: Automatic 3D Human-Interpretable Feedback Models for Fitness Training](https://openaccess.thecvf.com/content/CVPR2021/html/Fieraru_AIFit_Automatic_3D_Human-Interpretable_Feedback_Models_for_Fitness_Training_CVPR_2021_paper.html) — CVPR 2021 的健身训练自动反馈工作，以 3D 人体动作生成可解释反馈；MotionEvolve 则聚焦单目手机视频，并进一步拆分测量、阈值与拒判。
 - [RICA²: Rubric-Informed, Calibrated Assessment of Actions](https://doi.org/10.1007/978-3-031-73036-8_9) — ECCV 2024 用评分 rubric 表示动作评估并估计预测不确定性，代表“规则 / 量规 + 校准”的动作评估路线。

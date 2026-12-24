@@ -89,7 +89,8 @@ toc = true
    - [ServerBench：编码智能体设计专用 LLM 服务系统的评测基准](../../updates/2026-11-06/#serverbench-llm) · 2026-11-06
    - [LARK：用 Lean 形式化验证 LLM 生成的 GPU Kernel](../../updates/2026-11-06/#lark-lean-llm-gpu-kernel) · 2026-11-06
    - [CompressionBench：编码智能体自主压缩 LLM 评测](../../updates/2026-11-06/#compressionbench-llm) · 2026-11-06
-3. **跨栈联合优化**：先建模层级依赖和硬件能力，以稳定原语和编译接口解耦算法创新与引擎演进，再联动各层优化；单层最优常非端到端最优。
+3. **跨栈联合优化**：先建模层级依赖和硬件能力，以稳定原语和编译接口解耦算法创新与引擎演进，再联动各层优化；结构变更会使既有调度失效、worker 闲置，单层最优常非端到端最优。
+   - [MAGOS：智能体联合优化巨型内核](../../updates/2026-12-24/#magos) · 2026-12-24
    - [EvoInf：智能体驱动软硬协同优化](../../updates/2026-12-18/#evoinf) · 2026-12-18
    - [MSA2：硬件感知稀疏注意力](../../updates/2026-12-17/#msa2) · 2026-12-17
    - [Page Parcels：无损推理内存压缩](../../updates/2026-12-16/#page-parcels) · 2026-12-16
@@ -245,7 +246,7 @@ toc = true
     - [OpenShell：可定制权限的智能体安全运行时](../../updates/2026-12-02/#openshell) · 2026-12-02
     - [Codex 沙箱：跨平台权限隔离](../../updates/2026-11-19/#codex) · 2026-11-19
     - [CubeSandbox：状态化微虚拟机沙箱](../../updates/2026-11-18/#cubesandbox) · 2026-11-18
-<!-- experience-seen: 2026-12-16/camel 2026-12-16/inframaint-npu 2026-12-16/inspatio-r2s2r 2026-12-16/lento-1-0 2026-12-16/nextron 2026-12-16/page-parcels 2026-12-16/rsi-for-infra 2026-12-17/item-15 2026-12-17/kernelrank 2026-12-17/meako 2026-12-17/msa2 2026-12-17/rsi-index 2026-12-17/seed 2026-12-18/ageval 2026-12-18/evoinf 2026-12-18/mojo 2026-12-19/agent-365 2026-12-19/claude-managed-agents 2026-12-19/cuverflo 2026-12-19/prefix-cache-thrashing 2026-12-19/recurva 2026-12-19/veritile-llm 2026-12-22/assay 2026-12-22/eim1 2026-12-22/evopart-llm 2026-12-22/rsi-kernel 2026-12-23/artisan -->
+<!-- experience-seen: 2026-12-17/item-15 2026-12-17/kernelrank 2026-12-17/meako 2026-12-17/msa2 2026-12-17/rsi-index 2026-12-17/seed 2026-12-18/ageval 2026-12-18/evoinf 2026-12-18/mojo 2026-12-19/agent-365 2026-12-19/claude-managed-agents 2026-12-19/cuverflo 2026-12-19/prefix-cache-thrashing 2026-12-19/recurva 2026-12-19/veritile-llm 2026-12-22/assay 2026-12-22/eim1 2026-12-22/evopart-llm 2026-12-22/rsi-kernel 2026-12-23/artisan 2026-12-24/magos -->
 <!-- research-experience:end -->
 
 ## 相关工作

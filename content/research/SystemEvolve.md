@@ -307,7 +307,8 @@ toc = true
    - [Veritas：面向智能体任务的自动验证器生成框架](../../updates/2026-11-12/#veritas) · 2026-11-12
    - [RSI 系统优化 Agent 的 Reward Hacking 与验证边界](../../updates/2026-11-04/#rsi-agent-reward-hacking) · 2026-11-04
    - [RuHarness：评判准则与智能体脚手架协同演化](../../updates/2026-10-29/#ruharness) · 2026-10-29
-8. **证据归因式修复**：结合轨迹、分支、反事实与候选溯源，将成败或专家-智能体分歧归因到偏离点或具体修改；据此窄化验证分歧区、保护稳定区、去除重复探索，并将分歧提炼为经实测复现的知识。
+8. **证据归因式修复**：结合轨迹、分支、反事实、候选溯源、状态对比与清单证据将成败或分歧归因到转移级步骤，勿以状态改变当进展、成败当步骤优劣；据此窄化验证、保护稳定区并提炼可复现知识。
+   - [ProcEvo：过程引导的转移级信用分配](../../updates/2026-12-24/#procevo) · 2026-12-24
    - [ARTISAN：专家差异驱动的内核优化知识获取](../../updates/2026-12-23/#artisan) · 2026-12-23
    - [PinPatch：免自诊断的程序修补](../../updates/2026-12-17/#pinpatch) · 2026-12-17
    - [MEAKO：决策归属式内捆外交](../../updates/2026-12-17/#meako) · 2026-12-17
@@ -391,7 +392,8 @@ toc = true
     - [TMin：自适应任务池高效后训练](../../updates/2026-12-05/#tmin) · 2026-12-05
     - [R²Orch：通过技能内化与自博弈实现智能体编排的递归自我改进](../../updates/2026-11-03/#r-orch) · 2026-11-03
     - [The Trinity：能力驱动的多模态智能体递归自我改进](../../updates/2026-10-29/#the-trinity) · 2026-10-29
-11. **多层协同进化**：规划、工作流、模型、记忆与运行时耦合时应联合优化，脚手架修订按下游行为分配信用；稳定原语用编译接口解耦，异步训练须保持单轨迹策略一致并建模引擎、精度与版本偏差。
+11. **多层协同进化**：规划、工作流、模型、记忆、运行时及任务图—算子—调度等强耦合层应联合优化，忌分层调优；脚手架修订按下游行为分配信用，异步训练保持单轨迹策略一致并建模版本偏差。
+    - [MAGOS：智能体联合优化巨型内核](../../updates/2026-12-24/#magos) · 2026-12-24
     - [LEAH：动作与脚手架修订联合训练](../../updates/2026-12-23/#leah) · 2026-12-23
     - [Code2Anything：世界模型与脚手架协同演化](../../updates/2026-12-22/#code2anything) · 2026-12-22
     - [Kwen：后训练模型定长递归化](../../updates/2026-12-19/#kwen) · 2026-12-19
@@ -614,7 +616,7 @@ toc = true
     - [MakoBORN：前瞻式量化程序合成](../../updates/2026-11-19/#makoborn) · 2026-11-19
     - [No Second Run：预训练RSI炼出801-30B-A3B模型](../../updates/2026-11-14/#no-second-run-rsi-801-30b-a3b) · 2026-11-14
     - [801-30B：将 RSI 引入前沿预训练](../../updates/2026-11-05/#801-30b-rsi) · 2026-11-05
-<!-- experience-seen: 2026-12-16/apxinf-race 2026-12-16/cg-dis 2026-12-16/llm-inference 2026-12-16/page-parcels 2026-12-16/qwenkeep 2026-12-16/toolvisor 2026-12-16/zevo 2026-12-17/agensh-1-5 2026-12-17/anchoropt 2026-12-17/auraworld 2026-12-17/edge-expert-vla 2026-12-17/evoreasoner 2026-12-17/foamrsi 2026-12-17/meako 2026-12-17/navrsi 2026-12-17/pinpatch 2026-12-17/reprise 2026-12-17/roversi 2026-12-17/seed 2026-12-17/sinkloop-kv 2026-12-17/tacit 2026-12-17/tilestream 2026-12-17/why-llm-routing-is-hard 2026-12-18/boxbox 2026-12-18/cobir 2026-12-18/cosmos-latent-policy 2026-12-18/evoinf 2026-12-18/faithkv 2026-12-18/item-2 2026-12-18/item-39 2026-12-18/penro-loop 2026-12-18/pixverse-omni 2026-12-18/rebasis 2026-12-18/rocc 2026-12-18/rtlstrategist 2026-12-18/saki-rl 2026-12-19/alice 2026-12-19/alphapok 2026-12-19/amma 2026-12-19/closed-book-thinking-kv 2026-12-19/cmwe 2026-12-19/diffcontext 2026-12-19/duck 2026-12-19/elsa 2026-12-19/espa 2026-12-19/fastrebase 2026-12-19/gemini-helium 2026-12-19/isoexec 2026-12-19/j2list 2026-12-19/kwen 2026-12-19/place 2026-12-19/prefix-cache-thrashing 2026-12-19/recurva 2026-12-19/scenecompiler 2026-12-19/subtlelens 2026-12-22/assay 2026-12-22/cls-rsi 2026-12-22/code2anything 2026-12-22/item-76 2026-12-22/r-3 2026-12-22/ras 2026-12-22/rhe 2026-12-22/smat 2026-12-23/artisan 2026-12-23/iclr-2027-296 2026-12-23/leah -->
+<!-- experience-seen: 2026-12-17/agensh-1-5 2026-12-17/anchoropt 2026-12-17/auraworld 2026-12-17/edge-expert-vla 2026-12-17/evoreasoner 2026-12-17/foamrsi 2026-12-17/meako 2026-12-17/navrsi 2026-12-17/pinpatch 2026-12-17/reprise 2026-12-17/roversi 2026-12-17/seed 2026-12-17/sinkloop-kv 2026-12-17/tacit 2026-12-17/tilestream 2026-12-17/why-llm-routing-is-hard 2026-12-18/boxbox 2026-12-18/cobir 2026-12-18/cosmos-latent-policy 2026-12-18/evoinf 2026-12-18/faithkv 2026-12-18/item-2 2026-12-18/item-39 2026-12-18/penro-loop 2026-12-18/pixverse-omni 2026-12-18/rebasis 2026-12-18/rocc 2026-12-18/rtlstrategist 2026-12-18/saki-rl 2026-12-19/alice 2026-12-19/alphapok 2026-12-19/amma 2026-12-19/closed-book-thinking-kv 2026-12-19/cmwe 2026-12-19/diffcontext 2026-12-19/duck 2026-12-19/elsa 2026-12-19/espa 2026-12-19/fastrebase 2026-12-19/gemini-helium 2026-12-19/isoexec 2026-12-19/j2list 2026-12-19/kwen 2026-12-19/place 2026-12-19/prefix-cache-thrashing 2026-12-19/recurva 2026-12-19/scenecompiler 2026-12-19/subtlelens 2026-12-22/assay 2026-12-22/cls-rsi 2026-12-22/code2anything 2026-12-22/item-76 2026-12-22/r-3 2026-12-22/ras 2026-12-22/rhe 2026-12-22/smat 2026-12-23/artisan 2026-12-23/iclr-2027-296 2026-12-23/leah 2026-12-24/magos 2026-12-24/procevo -->
 <!-- research-experience:end -->
 
 ## 相关工作

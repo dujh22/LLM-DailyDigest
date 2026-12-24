@@ -98,7 +98,8 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
    - [P-TAP：会话适配器渐进投毒](../../updates/2026-11-25/#p-tap) · 2026-11-25
    - [RoTTT：旋转监督式测试时训练](../../updates/2026-11-24/#rottt) · 2026-11-24
    - [LoCo-WAM：测试时训练延展长上下文](../../updates/2026-11-23/#loco-wam) · 2026-11-23
-3. **累积式自改进**：独立重采样不形成自进化；答案验证可闭环，数据与奖励应追踪策略盲区：可执行验证器反事实变异确定性定位盲区，免语言评判。全错轨迹可提炼子问题；跨题复用须变量化认证。
+3. **累积式自改进**：独立重采样不形成自进化，自我投票固化系统性错误，验证闭环须外部锚定：单标签识别正确程序即可重建全量真值奖励。可执行验证器反事实变异定位盲区；全错轨迹可提炼子问题；跨题复用须变量化认证。
+   - [DTR：单标签识别而非监督](../../updates/2026-12-24/#dtr) · 2026-12-24
    - [WitnessPlay：验证器反事实变异自博弈](../../updates/2026-12-22/#witnessplay) · 2026-12-22
    - [FORGE：失败轨迹引导式推理探索](../../updates/2026-12-18/#forge) · 2026-12-18
    - [VisualReasoningGym：自适应可验证题目生成](../../updates/2026-12-17/#visualreasoninggym) · 2026-12-17
@@ -318,7 +319,7 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
     - [Online Learning for LLMs：激活保留免重放训练](../../updates/2026-12-01/#online-learning-for-llms) · 2026-12-01
     - [Gemini 4 Neon：低成本高分推理](../../updates/2026-11-25/#gemini-4-neon) · 2026-11-25
     - [Gemini 4 Hydrogen：半量Token高分推理](../../updates/2026-11-21/#gemini-4-hydrogen-token) · 2026-11-21
-<!-- experience-seen: 2026-12-15/apex 2026-12-15/beyond-loop-escape 2026-12-15/bop 2026-12-15/bubbletune 2026-12-15/entropy-ledger 2026-12-15/flex 2026-12-15/in-place-ttt 2026-12-15/item-128 2026-12-15/item-129 2026-12-15/item-81 2026-12-15/livespace 2026-12-15/mo3 2026-12-15/notes-to-self 2026-12-15/prm 2026-12-15/riverbio 2026-12-15/sens 2026-12-15/steernavy 2026-12-15/tasr 2026-12-15/tfm-as-policy 2026-12-15/variable-loop-transformer 2026-12-16/ajug 2026-12-16/bdrl 2026-12-16/circuit 2026-12-16/item-50 2026-12-16/kerf 2026-12-16/mad 2026-12-16/mincpsd 2026-12-16/mras-wm 2026-12-16/sumeru-4b 2026-12-16/videogym 2026-12-17/ca-val 2026-12-17/evoreasoner 2026-12-17/fidelity-resolution-principle 2026-12-17/gemta 2026-12-17/gpt-6-3-astra-arc 2026-12-17/hebbian-update 2026-12-17/item-95 2026-12-17/looped-delta-n-gram 2026-12-17/mbcc 2026-12-17/online-context-distillation-lora 2026-12-17/rulezero 2026-12-17/skipstop 2026-12-17/soft 2026-12-17/tacit 2026-12-17/visualreasoninggym 2026-12-17/wsp 2026-12-18/cobir 2026-12-18/forge 2026-12-18/item-16 2026-12-18/matched-outcome-paradox 2026-12-18/vdra 2026-12-19/2026-ai 2026-12-19/closed-book-thinking-kv 2026-12-19/experience-updater 2026-12-19/inference-scaling 2026-12-19/rlvr 2026-12-19/safer 2026-12-19/scenecompiler 2026-12-22/atg 2026-12-22/openai-896-bsd 2026-12-22/witnessplay -->
+<!-- experience-seen: 2026-12-17/ca-val 2026-12-17/evoreasoner 2026-12-17/fidelity-resolution-principle 2026-12-17/gemta 2026-12-17/gpt-6-3-astra-arc 2026-12-17/hebbian-update 2026-12-17/item-95 2026-12-17/looped-delta-n-gram 2026-12-17/mbcc 2026-12-17/online-context-distillation-lora 2026-12-17/rulezero 2026-12-17/skipstop 2026-12-17/soft 2026-12-17/tacit 2026-12-17/visualreasoninggym 2026-12-17/wsp 2026-12-18/cobir 2026-12-18/forge 2026-12-18/item-16 2026-12-18/matched-outcome-paradox 2026-12-18/vdra 2026-12-19/2026-ai 2026-12-19/closed-book-thinking-kv 2026-12-19/experience-updater 2026-12-19/inference-scaling 2026-12-19/rlvr 2026-12-19/safer 2026-12-19/scenecompiler 2026-12-22/atg 2026-12-22/openai-896-bsd 2026-12-22/witnessplay 2026-12-24/dtr -->
 <!-- research-experience:end -->
 
 ## 相关工作

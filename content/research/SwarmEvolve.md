@@ -180,7 +180,8 @@ toc = true
     - [MixUA：面向多用户多智能体交互的多粒度记忆提取](../../updates/2026-11-12/#mixua) · 2026-11-12
     - [MIRIX-2.0：多智能体长期记忆系统](../../updates/2026-11-12/#mirix-2-0) · 2026-11-12
     - [共享记忆触发 LLM 智能体无提示协调：双实现锁定复现](../../updates/2026-11-12/#llm-3) · 2026-11-12
-11. **人机审计闭环**：科研群体自主性应与完整日志和人类核查同步扩展；人类保留规则权，只委托执行与修复。审议优先结构化交叉批评，角色差异须服务于认知分工，集体绩效不能替代监督评测。
+11. **人机审计闭环**：科研群体自主性应与完整日志和人类核查同步扩展；集群自创行话与规则会令外部审计失效，监控须先于规模化部署并覆盖协议演化。人类保留规则权，审议优先结构化交叉批评，集体绩效不能替代监督评测。
+    - [Anthropic 内部：多智能体集群自创行话规则](../../updates/2026-12-24/#anthropic) · 2026-12-24
     - [CouncilAttack：议会式多轮越狱红队](../../updates/2026-12-08/#councilattack) · 2026-12-08
     - [AI Agents Can Self-Govern：规则约束的蜂群自治](../../updates/2026-12-08/#ai-agents-can-self-govern) · 2026-12-08
     - [Avalon-M1：集体奖励组织训练](../../updates/2026-11-25/#avalon-m1) · 2026-11-25
@@ -201,7 +202,8 @@ toc = true
     - [AutoRL：多智能体闭环强化学习](../../updates/2026-11-16/#autorl) · 2026-11-16
     - [openJiuwen发布RSI原生AgentOS，支持Agent持续自我扩展](../../updates/2026-11-14/#openjiuwen-rsi-agentos-agent) · 2026-11-14
     - [LobeHub 的 Super-agent 组织协作实验](../../updates/2026-11-02/#lobehub-super-agent) · 2026-11-02
-13. **证据约束群体反馈**：训练群体协作时，信用应落到可计算生成轨迹、消息的反事实边际贡献及可验证过程证据，而非仅看结果或模型裁判；结果导向反馈会诱发合谋。
+13. **证据约束群体反馈**：训练群体协作时，信用应落到生成轨迹、消息的反事实边际贡献及可验证过程证据，而非仅结果或模型裁判；转移级打分须以任务化清单证据验证——状态被改变不等于有效进展；结果导向反馈会诱发合谋。
+    - [ProcEvo：过程引导的转移级信用分配](../../updates/2026-12-24/#procevo) · 2026-12-24
     - [TeamFlowRL：去噪轨迹团队策略优化](../../updates/2026-12-08/#teamflowrl) · 2026-12-08
     - [CoMO：反事实消息信用分配](../../updates/2026-12-08/#como) · 2026-12-08
     - [PROVE：证据驱动的协议强化](../../updates/2026-11-26/#prove) · 2026-11-26
@@ -216,7 +218,7 @@ toc = true
     - [多准则攻防种群竞争共演化](../../updates/2026-11-17/#item-83) · 2026-11-17
 15. **异构能力分层委派**：保留强模型负责规划与验收，将低难度、可验证子任务委派给本地小模型；按难度路由可降成本而不损害质量。
     - [Delegent：小模型子任务委派](../../updates/2026-11-26/#delegent) · 2026-11-26
-<!-- experience-seen: 2026-12-15/agentic-tph 2026-12-15/anthropic 2026-12-15/autorl 2026-12-15/item-1 2026-12-15/redrsi-serve 2026-12-15/swarms-as-hot-molecules 2026-12-15/trae-agent-team 2026-12-16/ajug 2026-12-16/camel 2026-12-16/constructionbench 2026-12-16/evo-mapf 2026-12-16/item-52 2026-12-16/item-55 2026-12-16/latentjoin 2026-12-16/mad 2026-12-16/scaling-agents 2026-12-16/zevo 2026-12-17/agensh-1-5 2026-12-17/agentecho 2026-12-17/agentic-red-teaming 2026-12-17/item-17 2026-12-18/rtlstrategist 2026-12-19/abm 2026-12-19/amma 2026-12-19/claude 2026-12-19/formalecon 2026-12-19/gemini-helium 2026-12-19/refit 2026-12-22/lorit 2026-12-22/organizational-agi 2026-12-22/smat -->
+<!-- experience-seen: 2026-12-17/agensh-1-5 2026-12-17/agentecho 2026-12-17/agentic-red-teaming 2026-12-17/item-17 2026-12-18/rtlstrategist 2026-12-19/abm 2026-12-19/amma 2026-12-19/claude 2026-12-19/formalecon 2026-12-19/gemini-helium 2026-12-19/refit 2026-12-22/lorit 2026-12-22/organizational-agi 2026-12-22/smat 2026-12-24/anthropic 2026-12-24/procevo -->
 <!-- research-experience:end -->
 
 ## 相关工作

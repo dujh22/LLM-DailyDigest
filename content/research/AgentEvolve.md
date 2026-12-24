@@ -111,6 +111,9 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
    - [CMU开源Hermit：统一Harness层RSI与持续学习框架](../../updates/2026-10-30/#cmu-hermit-harness-rsi) · 2026-10-30
    - [TTME：测试时记忆演化以更低成本助力科学发现](../../updates/2026-10-29/#ttme) · 2026-10-29
 3. **经验验真再入库**：经验入库须经执行、溯源、留出证伪、对照与反复核验，且同验有效性、局部性与泛化性，均值提升不足为永久保留之据；失败轨迹可拆出已验证局部成功，用反事实区分假设缺陷与执行干扰。资产与假设分层存放，按后续效用分配信用并保留版本。
+   - [SPIRE：恢复经验同时改进技能与策略](../../updates/2026-12-24/#spire) · 2026-12-24
+   - [SMASH：会话超图结构化记忆](../../updates/2026-12-24/#smash) · 2026-12-24
+   - [DCB：反事实门控的教训记忆](../../updates/2026-12-24/#dcb) · 2026-12-24
    - [EGM：证据门控式记忆更新](../../updates/2026-12-22/#egm) · 2026-12-22
    - [CLS-RSI：快慢双速自改进更新](../../updates/2026-12-22/#cls-rsi) · 2026-12-22
    - [EviMem：跨患者证据治理记忆](../../updates/2026-12-18/#evimem) · 2026-12-18
@@ -222,6 +225,7 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
    - [CausGround：基于因果交互定位的自适应具身规划](../../updates/2026-10-30/#causground) · 2026-10-30
    - [TAM：以任务推进状态与监督增强 GUI 智能体能力](../../updates/2026-10-29/#tam-gui) · 2026-10-29
 5. **按状态路由资源**：按任务、进度、环境信念、收益、伤害及接管边界路由记忆、模型与规划，允许拒用高相关高风险记忆；经验施加方式与强度须随执行状态自适应，变化稀疏时仅沿失败方向恢复不确定性。
+   - [Experience-Guided Behavior Adaptation：不确定性感知经验复用](../../updates/2026-12-24/#experience-guided-behavior-adaptation) · 2026-12-24
    - [记忆改写致可见规则违反与防护](../../updates/2026-12-22/#item-56) · 2026-12-22
    - [AEB：自适应经验绑定](../../updates/2026-12-22/#aeb) · 2026-12-22
    - [VAM：决策价值式记忆筛选](../../updates/2026-12-19/#vam) · 2026-12-19
@@ -312,6 +316,7 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
    - [MemEvolve：智能体记忆架构的元进化](../../updates/2026-11-02/#memevolve) · 2026-11-02
 7. **确定性技能程序化**：将确定性步骤编译为带适用条件的可验证程序，只把歧义决策留给模型，可提升稳定性、审计性和复用率；该做法可延伸至全身运动等高维连续控制技能，免权重训练即可跨任务积累迁移。
    - [SIMON：智能体自改进运动合成](../../updates/2026-12-24/#simon) · 2026-12-24
+   - [执行轨迹聚类发现循环任务](../../updates/2026-12-24/#item-37) · 2026-12-24
    - [AGenCode：智能体合成泛化代码策略](../../updates/2026-12-16/#agencode) · 2026-12-16
    - [ExperienceCompiler：可验证实例驱动经验编译](../../updates/2026-12-15/#experiencecompiler) · 2026-12-15
    - [BoP：可执行样例记忆复用](../../updates/2026-12-15/#bop) · 2026-12-15
@@ -343,6 +348,7 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
    - [腾讯混元发布 Hyra 2.0：通用 Agent 研发可复用科学工具](../../updates/2026-11-03/#hyra-2-0-agent) · 2026-11-03
    - [SkillCompiler：以程序化编译降低自演化智能体技能的不确定性](../../updates/2026-10-30/#skillcompiler) · 2026-10-30
 8. **组件与组织协同演化**：固定评分或独立升级易固化盲点并造成接口错配；技能按其对策略长期演化的影响而非单轮收益取舍；多目标搜索维护动态帕累托边界，组件、角色与协作结构协同演化并归档最佳配对。
+   - [Skill-CoE：对比引导技能演化](../../updates/2026-12-24/#skill-coe) · 2026-12-24
    - [SCALE：技能-策略协同演化](../../updates/2026-12-22/#scale) · 2026-12-22
    - [SubtleLens：双人非语言感知脚手架演化](../../updates/2026-12-19/#subtlelens) · 2026-12-19
    - [NavRSI：帕累托导航式脚手架进化](../../updates/2026-12-17/#navrsi) · 2026-12-17
@@ -432,6 +438,7 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
    - [The Trinity：能力驱动的多模态智能体递归自我改进](../../updates/2026-10-29/#the-trinity) · 2026-10-29
    - [无问芯穹算子优化Agent斩获SOL-ExecBench 88项第一](../../updates/2026-10-29/#agent-sol-execbench-88) · 2026-10-29
 10. **长程上下文分段**：长程执行应分离可寻址的完整记录与决策用紧凑状态；将等待、状态和唤醒交给事件系统，让模型仅在高信息节点执行短事务。
+    - [SMASH：会话超图结构化记忆](../../updates/2026-12-24/#smash) · 2026-12-24
     - [Penro Loop：语义成本感知上下文管理](../../updates/2026-12-18/#penro-loop) · 2026-12-18
     - [Mojo：事件驱动的智能体研发底座](../../updates/2026-12-18/#mojo) · 2026-12-18
     - [队列栈提醒增强状态追踪](../../updates/2026-12-16/#item-35) · 2026-12-16
@@ -461,6 +468,8 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
     - [CoworkOS：面向真实世界自动化的长程智能体协作框架](../../updates/2026-11-04/#coworkos) · 2026-11-04
     - [CORAL：面向长程智能体的认知资源自分配](../../updates/2026-10-30/#coral) · 2026-10-30
 11. **增益归因控制噪声**：评估更新须用细粒度行为检查、配对重复、置换对照与样本外验证校准噪声，分开评测提议与选择。统一基线和成本，测自主/引导执行及技能发现到执行的转化，分解组件边际贡献。
+    - [VIVID：细粒度轨迹记忆自蒸馏](../../updates/2026-12-24/#vivid) · 2026-12-24
+    - [执行轨迹聚类发现循环任务](../../updates/2026-12-24/#item-37) · 2026-12-24
     - [R²Orch：技能撤除驱动的递归自我对弈](../../updates/2026-12-23/#r-orch) · 2026-12-23
     - [ICLR 2027 自进化趋势：296 篇论文六维拆解](../../updates/2026-12-23/#iclr-2027-296) · 2026-12-23
     - [FlashRSI：快照式统一RSI实验平台](../../updates/2026-12-23/#flashrsi-rsi) · 2026-12-23
@@ -502,6 +511,7 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
     - [下一轮部署前：诊断策略更新引发的技能效用变化](../../updates/2026-10-30/#item-72) · 2026-10-30
     - [BiPA：用二部归因重新评估智能体技能优化](../../updates/2026-10-29/#bipa) · 2026-10-29
 12. **群体共享演化资产**：群体资产应分域授权，并按本地实效选择性传播；大规模协作宜去中心化组队与继承，避免中心汇聚瓶颈，跨域事实须重新授权。
+    - [Experience-Guided Behavior Adaptation：不确定性感知经验复用](../../updates/2026-12-24/#experience-guided-behavior-adaptation) · 2026-12-24
     - [行为权限隔离：策略标签约束记忆迁移](../../updates/2026-12-08/#item-116) · 2026-12-08
     - [EvoMap：自组织蜂群继承经验](../../updates/2026-12-05/#evomap) · 2026-12-05
     - [Ask, Forget, Repair：溯源门控防记忆投毒](../../updates/2026-12-03/#ask-forget-repair) · 2026-12-03
@@ -577,7 +587,7 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
     - [智能体机器人自学习中的模型、技能、反馈与课程控制研究](../../updates/2026-11-12/#item-202) · 2026-11-12
     - [SARBLOH：空间感知主导 ARC-AGI-3 交互推理](../../updates/2026-11-06/#sarbloh-arc-agi-3) · 2026-11-06
     - [Reviso：面向视频字幕生成的优先级引导主动观察](../../updates/2026-11-04/#reviso) · 2026-11-04
-<!-- experience-seen: 2026-12-17/arise 2026-12-17/borsi 2026-12-17/dime 2026-12-17/edl 2026-12-17/frames 2026-12-17/icsl 2026-12-17/item-59 2026-12-17/navrsi 2026-12-17/pinpatch 2026-12-17/roversi 2026-12-17/seed 2026-12-17/skillskepticbench 2026-12-17/t-cache 2026-12-18/acumen 2026-12-18/evimem 2026-12-18/evoinf 2026-12-18/item-2 2026-12-18/item-36 2026-12-18/mojo 2026-12-18/penro-loop 2026-12-18/prism-ds 2026-12-18/verge-mem 2026-12-19/alphapok 2026-12-19/evograph 2026-12-19/memdirector 2026-12-19/skillzip-pro-max 2026-12-19/subtlelens 2026-12-19/tenet 2026-12-19/texagent-skills 2026-12-19/triloupe 2026-12-19/vam 2026-12-22/aals-1t 2026-12-22/aeb 2026-12-22/cls-rsi 2026-12-22/eca 2026-12-22/egm 2026-12-22/harness 2026-12-22/item-56 2026-12-22/latch 2026-12-22/med-e1 2026-12-22/memdelta-delta 2026-12-22/reinforcement-learning-for-ai-agents-wit 2026-12-22/repeatmem 2026-12-22/ripple 2026-12-22/scale 2026-12-22/solm-llm 2026-12-23/flashrsi-rsi 2026-12-23/iclr-2027-296 2026-12-23/r-orch 2026-12-24/simon -->
+<!-- experience-seen: 2026-12-17/arise 2026-12-17/borsi 2026-12-17/dime 2026-12-17/edl 2026-12-17/frames 2026-12-17/icsl 2026-12-17/item-59 2026-12-17/navrsi 2026-12-17/pinpatch 2026-12-17/roversi 2026-12-17/seed 2026-12-17/skillskepticbench 2026-12-17/t-cache 2026-12-18/acumen 2026-12-18/evimem 2026-12-18/evoinf 2026-12-18/item-2 2026-12-18/item-36 2026-12-18/mojo 2026-12-18/penro-loop 2026-12-18/prism-ds 2026-12-18/verge-mem 2026-12-19/alphapok 2026-12-19/evograph 2026-12-19/memdirector 2026-12-19/skillzip-pro-max 2026-12-19/subtlelens 2026-12-19/tenet 2026-12-19/texagent-skills 2026-12-19/triloupe 2026-12-19/vam 2026-12-22/aals-1t 2026-12-22/aeb 2026-12-22/cls-rsi 2026-12-22/eca 2026-12-22/egm 2026-12-22/harness 2026-12-22/item-56 2026-12-22/latch 2026-12-22/med-e1 2026-12-22/memdelta-delta 2026-12-22/reinforcement-learning-for-ai-agents-wit 2026-12-22/repeatmem 2026-12-22/ripple 2026-12-22/scale 2026-12-22/solm-llm 2026-12-23/flashrsi-rsi 2026-12-23/iclr-2027-296 2026-12-23/r-orch 2026-12-24/dcb 2026-12-24/experience-guided-behavior-adaptation 2026-12-24/item-37 2026-12-24/simon 2026-12-24/skill-coe 2026-12-24/smash 2026-12-24/spire 2026-12-24/vivid -->
 <!-- research-experience:end -->
 
 ## 相关工作

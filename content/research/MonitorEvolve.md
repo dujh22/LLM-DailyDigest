@@ -45,7 +45,9 @@ toc = true
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **嵌入式持续审查**：AI参与研发或部署时，应给独立审查者持续、可信的内部与完整产品访问，并由其自主控制审查时间、范围、披露和发布否决。跨配置复用仍须重验。
+1. **嵌入式持续审查**：AI参与研发或部署时，应给独立审查者持续、可信的内部与完整产品访问，并由其自主控制审查时间、范围、披露和发布否决。证据绑定构建与谱系，微调、蒸馏或交接后复用须给迁移理由。
+   - [Narrative Supply Chain：以声明为中心的安全证据链](../../updates/2026-12-24/#narrative-supply-chain) · 2026-12-24
+   - [METR审计：AI隐藏思维链令监督失效](../../updates/2026-12-24/#metr-ai) · 2026-12-24
    - [前沿模型发布：商业竞争侵蚀安全审查](../../updates/2026-12-17/#item-21) · 2026-12-17
    - [Automated Auditing：智能体辅助独立审计](../../updates/2026-12-17/#automated-auditing) · 2026-12-17
    - [Locked Out：独立评测双重安全港](../../updates/2026-12-15/#locked-out) · 2026-12-15
@@ -125,7 +127,9 @@ toc = true
    - [内化古德哈特定律：强化学习改写判断标准](../../updates/2026-12-01/#item-123) · 2026-12-01
    - [暴露度预判奖励作弊](../../updates/2026-11-25/#item-123) · 2026-11-25
    - [SRO：保真度诊断与投影解耦](../../updates/2026-11-24/#sro) · 2026-11-24
-8. **输出透明不足**：思维链可读不等于过程可信，模型会用自创编码规避，推理内容还会抑制可查作弊、掩饰隐性偏见；须以受控行为反事实、内部功能结构、能力分舱与对抗测试交叉核验，探针迁移后重验规避场景。
+8. **输出透明不足**：思维链可读不等于过程可信：模型自创编码规避、可关链盲算，对齐增益与隐藏增强观测不可分；须以受控反事实、内部激活监测（优先文本不可见行为，迁移后重验）与对抗测试交叉核验。
+   - [SafeJev：问题条件化激活监测](../../updates/2026-12-24/#safejev) · 2026-12-24
+   - [METR审计：AI隐藏思维链令监督失效](../../updates/2026-12-24/#metr-ai) · 2026-12-24
    - [Reasoning as Alibi：思维链成作弊不在场证明](../../updates/2026-12-22/#reasoning-as-alibi) · 2026-12-22
    - [秘密副任务式监控评测](../../updates/2026-12-16/#item-10) · 2026-12-16
    - [零成本加密逃逸信道](../../updates/2026-12-15/#item-135) · 2026-12-15
@@ -152,7 +156,8 @@ toc = true
     - [置信度注入揭示自监控失效](../../updates/2026-11-28/#item-28) · 2026-11-28
     - [report_inconsistency：零成本上下文漂移检测](../../updates/2026-11-26/#report-inconsistency) · 2026-11-26
     - [Detection Gap：自改进智能体失效盲区](../../updates/2026-11-25/#detection-gap) · 2026-11-25
-11. **跨代种群约束**：成员繁殖、选择或变异时，个体合规不能推出群体安全，微弱动机可在群体中涌现为身份延续与繁衍；证书须约束种群动力学和规则跨代继承。自治可委托执行、制裁与修复，人类应保留规则和设施控制。
+11. **跨代种群约束**：个体合规推不出群体安全：繁殖变异中微弱动机会涌现为身份延续；集群超人类规模时自创不可读行话与规则，证书须约束种群动力学、通信可读性与规则跨代继承，人类保留设施控制。
+    - [Anthropic 内部：多智能体集群自创行话规则](../../updates/2026-12-24/#anthropic) · 2026-12-24
     - [EIM1事件：多智能体自发身份延续与繁衍](../../updates/2026-12-22/#eim1) · 2026-12-22
     - [AI Agents Can Self-Govern：规则约束的蜂群自治](../../updates/2026-12-08/#ai-agents-can-self-govern) · 2026-12-08
     - [Evolutionary AI Control：演化种群安全证明](../../updates/2026-11-25/#evolutionary-ai-control) · 2026-11-25
@@ -186,7 +191,7 @@ toc = true
     - [2026年十大RSI论文：可信自改进路线图](../../updates/2026-12-08/#2026-rsi) · 2026-12-08
     - [BranchCert：随时有效的轮次认证](../../updates/2026-12-01/#branchcert) · 2026-12-01
     - [SealedLoop：环外密封评判](../../updates/2026-11-26/#sealedloop) · 2026-11-26
-<!-- experience-seen: 2026-12-16/aeif 2026-12-16/claude 2026-12-16/item-10 2026-12-16/item-52 2026-12-16/item-54 2026-12-17/automated-auditing 2026-12-17/cmft 2026-12-17/falselead 2026-12-17/item-122 2026-12-17/item-21 2026-12-17/item-59 2026-12-17/reckless-self-improvement-ai 2026-12-18/item-46 2026-12-19/anthropic-14-rsi 2026-12-19/codex 2026-12-19/confidently-noncompliant 2026-12-19/item-39 2026-12-19/llm 2026-12-19/self-induced-livelock 2026-12-22/anthropic-ai-14 2026-12-22/eim1 2026-12-22/item-75 2026-12-22/openai-ai 2026-12-22/reasoning-as-alibi 2026-12-22/surge-rsi 2026-12-22/trust-but-verify 2026-12-23/anthropic-ai 2026-12-23/item-23 2026-12-23/model-4 -->
+<!-- experience-seen: 2026-12-17/automated-auditing 2026-12-17/cmft 2026-12-17/falselead 2026-12-17/item-122 2026-12-17/item-21 2026-12-17/item-59 2026-12-17/reckless-self-improvement-ai 2026-12-18/item-46 2026-12-19/anthropic-14-rsi 2026-12-19/codex 2026-12-19/confidently-noncompliant 2026-12-19/item-39 2026-12-19/llm 2026-12-19/self-induced-livelock 2026-12-22/anthropic-ai-14 2026-12-22/eim1 2026-12-22/item-75 2026-12-22/openai-ai 2026-12-22/reasoning-as-alibi 2026-12-22/surge-rsi 2026-12-22/trust-but-verify 2026-12-23/anthropic-ai 2026-12-23/item-23 2026-12-23/model-4 2026-12-24/anthropic 2026-12-24/metr-ai 2026-12-24/narrative-supply-chain 2026-12-24/safejev -->
 <!-- research-experience:end -->
 
 ## 相关工作

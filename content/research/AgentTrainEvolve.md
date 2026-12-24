@@ -134,6 +134,7 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
    - [GUI 智能体的高效自适应训练：学习位置与 rollout 范围联合优化](../../updates/2026-10-30/#gui-rollout) · 2026-10-30
    - [EnvSched：面向高效 Rollout 的环境感知智能体强化学习调度](../../updates/2026-10-29/#envsched-rollout) · 2026-10-29
 4. **采样复用与版本隔离**：采样加速可复用检查点、共享续程与KV状态，或让弱模型提议、目标策略采纳。跨历史须验状态等价，跨引擎以局部数值契约固定语义；回放随阶段切换，异步单轨迹保持策略一致。
+   - [EGAS：经验池引导动作选择](../../updates/2026-12-24/#egas) · 2026-12-24
    - [IsoExec：契约式确定性执行](../../updates/2026-12-19/#isoexec) · 2026-12-19
    - [SAKI-RL：提议验证解耦采样](../../updates/2026-12-18/#saki-rl) · 2026-12-18
    - [QwenKeep：两阶段工作集调度](../../updates/2026-12-16/#qwenkeep) · 2026-12-16
@@ -150,6 +151,8 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
    - [GUI 智能体的高效自适应训练：学习位置与 rollout 范围联合优化](../../updates/2026-10-30/#gui-rollout) · 2026-10-30
    - [ConCal：通过续程共享校准长程智能体动作价值](../../updates/2026-10-29/#concal) · 2026-10-29
 5. **长程信用细化**：先用奖励跃迁阶刻画依赖拓扑；信用粒度须匹配估值保真度。步骤奖励应看完整后续因果，再借里程碑、动作后验或同状态比较下沉；局部惩罚由失败门控，并保留无偏终局反馈。
+   - [VIVID：细粒度轨迹记忆自蒸馏](../../updates/2026-12-24/#vivid) · 2026-12-24
+   - [FocalRL：局部修复式长程信用分配](../../updates/2026-12-24/#focalrl) · 2026-12-24
    - [ReelBranch：缓存续轨局部信用分配](../../updates/2026-12-19/#reelbranch) · 2026-12-19
    - [Lyncia-o1：交互强化学习咨询](../../updates/2026-12-19/#lyncia-o1) · 2026-12-19
    - [GSVPO：跨轨迹自验证定位](../../updates/2026-12-19/#gsvpo) · 2026-12-19
@@ -290,6 +293,7 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
    - [多轮强化学习究竟提升了 LLM 智能体的什么能力？](../../updates/2026-11-05/#llm-3) · 2026-11-05
    - [GUI 智能体的高效自适应训练：学习位置与 rollout 范围联合优化](../../updates/2026-10-30/#gui-rollout) · 2026-10-30
 10. **在策略经验蒸馏**：蒸馏应在学生实际访问的状态上，以执行证据和下游进展校准监督；外推目标须限制探索熵过快收缩，前缀回放须校正可达性与生成一致性。只用部署可见信息，不复制隐藏思维链。
+    - [Learning to Surpass：锚定比较反馈超越示范](../../updates/2026-12-24/#learning-to-surpass) · 2026-12-24
     - [WorldOPD：教师模拟世界的在策略蒸馏](../../updates/2026-12-22/#worldopd) · 2026-12-22
     - [CoCo-Alpha：长程技能在策略自蒸馏](../../updates/2026-12-17/#coco-alpha) · 2026-12-17
     - [Nanbeige4.3-3B：奖励加权在策略蒸馏](../../updates/2026-12-15/#nanbeige4-3-3b) · 2026-12-15
@@ -412,7 +416,7 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
     - [NorthCUA：以规模化经验加速计算机操作智能体](../../updates/2026-11-04/#northcua) · 2026-11-04
     - [CUA-Master：开放世界双循环递归改进计算机使用智能体](../../updates/2026-11-04/#cua-master) · 2026-11-04
     - [百度搜索通过在线反馈闭环实现递归自我进化](../../updates/2026-11-01/#item-1) · 2026-11-01
-<!-- experience-seen: 2026-12-17/coco-alpha 2026-12-17/fidelity-resolution-principle 2026-12-17/gemta 2026-12-17/hinge 2026-12-17/hprm 2026-12-17/memforage 2026-12-17/molmoweb2 2026-12-17/morl 2026-12-17/physagentgym 2026-12-17/sage-evolve 2026-12-17/stir 2026-12-17/tracegym 2026-12-17/tutorforge 2026-12-18/apriel-agent 2026-12-18/cirrus-search 2026-12-18/matched-outcome-paradox 2026-12-18/saki-rl 2026-12-19/codeverifier 2026-12-19/davinci-searcher 2026-12-19/evosynth 2026-12-19/folia 2026-12-19/gsvpo 2026-12-19/isoexec 2026-12-19/item-65 2026-12-19/lyncia-o1 2026-12-19/reelbranch 2026-12-19/rlvr 2026-12-22/af-opd 2026-12-22/eca 2026-12-22/intellect-4 2026-12-22/latch 2026-12-22/messi 2026-12-22/prime 2026-12-22/ripple 2026-12-22/rte 2026-12-22/scale 2026-12-22/web2longtraj 2026-12-22/worldopd 2026-12-23/r-orch 2026-12-24/aurorua -->
+<!-- experience-seen: 2026-12-17/coco-alpha 2026-12-17/fidelity-resolution-principle 2026-12-17/gemta 2026-12-17/hinge 2026-12-17/hprm 2026-12-17/memforage 2026-12-17/molmoweb2 2026-12-17/morl 2026-12-17/physagentgym 2026-12-17/sage-evolve 2026-12-17/stir 2026-12-17/tracegym 2026-12-17/tutorforge 2026-12-18/apriel-agent 2026-12-18/cirrus-search 2026-12-18/matched-outcome-paradox 2026-12-18/saki-rl 2026-12-19/codeverifier 2026-12-19/davinci-searcher 2026-12-19/evosynth 2026-12-19/folia 2026-12-19/gsvpo 2026-12-19/isoexec 2026-12-19/item-65 2026-12-19/lyncia-o1 2026-12-19/reelbranch 2026-12-19/rlvr 2026-12-22/af-opd 2026-12-22/eca 2026-12-22/intellect-4 2026-12-22/latch 2026-12-22/messi 2026-12-22/prime 2026-12-22/ripple 2026-12-22/rte 2026-12-22/scale 2026-12-22/web2longtraj 2026-12-22/worldopd 2026-12-23/r-orch 2026-12-24/aurorua 2026-12-24/egas 2026-12-24/focalrl 2026-12-24/learning-to-surpass 2026-12-24/vivid -->
 <!-- research-experience:end -->
 
 ## 相关工作

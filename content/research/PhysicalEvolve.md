@@ -347,7 +347,8 @@ toc = true
     - [BirdDreams：联合透视与 BEV 视频生成的驾驶世界模型](../../updates/2026-11-14/#birddreams-bev) · 2026-11-14
     - [DexForesight：以隐式空间预见增强灵巧操作策略](../../updates/2026-11-12/#dexforesight) · 2026-11-12
     - [Jev-AD：基于语言世界模型的安全自动驾驶](../../updates/2026-11-06/#jev-ad) · 2026-11-06
-14. **可执行仿真验真**：物理内容与科研进展以可测量、可执行结构为契约；文献前沿作动态基线，程序验证增量、因果与意图保持，证据不足则拒绝认证；研究者守住目标与评估，研发闭环可交给智能体。
+14. **科研闭环与实验配置**：物理内容与科研进展以可执行结构为契约，程序验证增量与因果、证据不足则拒绝；目标评估归研究者，闭环与实验配置交给智能体——实验序列不确定时模块化重构优于一次性预装。
+    - [REEF：实验室配置作为发现变量](../../updates/2026-12-24/#reef) · 2026-12-24
     - [ThermArena：智能体自主完成热模型研发](../../updates/2026-12-22/#thermarena) · 2026-12-22
     - [PRIME：可编程物理世界多轮强化学习](../../updates/2026-12-22/#prime) · 2026-12-22
     - [HiDream Video：因果绑定与可编程世界](../../updates/2026-12-16/#hidream-video) · 2026-12-16
@@ -373,7 +374,7 @@ toc = true
 15. **检索基线先行**：评估VLA学习或自进化前应先做近邻动作复用基线；高分可能来自演示检索，而非形成了可迁移的新策略。
     - [MXI-MemICL：自检索交互记忆](../../updates/2026-11-25/#mxi-memicl) · 2026-11-25
     - [VLA 有多少能力来自 kNN 检索？](../../updates/2026-11-12/#vla-knn) · 2026-11-12
-<!-- experience-seen: 2026-12-15/astraforge 2026-12-15/echo-roboworld 2026-12-15/fermata 2026-12-15/habitcontroller 2026-12-15/item-113 2026-12-15/lento-1-0 2026-12-15/livespace 2026-12-15/opal 2026-12-15/openphysics-bench 2026-12-15/pfe 2026-12-15/repract 2026-12-15/reshaping-action-flow 2026-12-15/robotic-reward-r1 2026-12-15/superart 2026-12-15/worldedit 2026-12-16/agencode 2026-12-16/apxinf-race 2026-12-16/archeone-3d 2026-12-16/atomharness 2026-12-16/auxgeowam 2026-12-16/constructionbench 2026-12-16/hidream-video 2026-12-16/inspatio-r2s2r 2026-12-16/lento-1-0 2026-12-16/polycosci 2026-12-16/wb-rsi 2026-12-17/act2see 2026-12-17/anneal 2026-12-17/arma 2026-12-17/capabilitybench 2026-12-17/edge-expert-vla 2026-12-17/effective-physics 2026-12-17/glancer 2026-12-17/item-13 2026-12-17/item-19 2026-12-17/roborsibench 2026-12-17/touchcompass 2026-12-18/aoe 2026-12-18/athena 2026-12-18/cosmos-latent-policy 2026-12-18/embodied-safeworld 2026-12-18/ttt-e2e 2026-12-19/arc-agi-3d 2026-12-19/iap 2026-12-19/persim-labs 2026-12-19/refit 2026-12-19/resoccer 2026-12-19/roboforcing 2026-12-22/prime 2026-12-22/thermarena 2026-12-22/thinker-rsi -->
+<!-- experience-seen: 2026-12-17/act2see 2026-12-17/anneal 2026-12-17/arma 2026-12-17/capabilitybench 2026-12-17/edge-expert-vla 2026-12-17/effective-physics 2026-12-17/glancer 2026-12-17/item-13 2026-12-17/item-19 2026-12-17/roborsibench 2026-12-17/touchcompass 2026-12-18/aoe 2026-12-18/athena 2026-12-18/cosmos-latent-policy 2026-12-18/embodied-safeworld 2026-12-18/ttt-e2e 2026-12-19/arc-agi-3d 2026-12-19/iap 2026-12-19/persim-labs 2026-12-19/refit 2026-12-19/resoccer 2026-12-19/roboforcing 2026-12-22/prime 2026-12-22/thermarena 2026-12-22/thinker-rsi 2026-12-24/reef -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -78,7 +78,8 @@ toc = true
    - [Claude Code：云端多触发定时任务](../../updates/2026-12-10/#claude-code) · 2026-12-10
    - [行为权限隔离：策略标签约束记忆迁移](../../updates/2026-12-08/#item-116) · 2026-12-08
    - [Tether：可验证有状态策略执行](../../updates/2026-11-21/#tether) · 2026-11-21
-8. **证据记忆分层**：工具动作与原始记录应作为不可变证据，和可修订的需求及长期记忆分层绑定；无证据的信息不得写成已执行事实。
+8. **证据分层与数据库治理**：工具动作与原始记录应作为不可变证据，和可修订的需求及长期记忆分层绑定；长期记忆的巩固、更新、遗忘、检索应按数据库负载治理；无证据的信息不得写成已执行事实。
+   - [长期记忆即数据库负载：五库范式承载六任务](../../updates/2026-12-24/#item-34) · 2026-12-24
    - [Proxiima：溯源类型化连续记忆](../../updates/2026-12-19/#proxiima) · 2026-12-19
    - [组织智能：CMWE闭环驱动可靠工作](../../updates/2026-12-19/#cmwe) · 2026-12-19
    - [WorkMem：证据溯源式工作区记忆](../../updates/2026-12-15/#workmem) · 2026-12-15
@@ -128,7 +129,7 @@ toc = true
     - [Proact-VL2：开放式主动交互强化学习](../../updates/2026-12-05/#proact-vl2) · 2026-12-05
     - [ρ-bench：角色智能体主动性评测](../../updates/2026-12-05/#bench) · 2026-12-05
     - [DriveStreamBench：用户条件驾驶流告警评测](../../updates/2026-12-02/#drivestreambench) · 2026-12-02
-<!-- experience-seen: 2026-12-15/gemini-agent 2026-12-15/habitcontroller 2026-12-15/item-21 2026-12-15/workmem 2026-12-15/yimao 2026-12-16/simpl 2026-12-17/capabilitybench 2026-12-17/claude-code-ship-pr 2026-12-18/mojo 2026-12-19/aftd-lean 2026-12-19/chatgpt-dot 2026-12-19/cmwe 2026-12-19/lifearcbench 2026-12-19/proseek-bench 2026-12-19/proxiima 2026-12-19/tenet 2026-12-22/o-machine -->
+<!-- experience-seen: 2026-12-17/capabilitybench 2026-12-17/claude-code-ship-pr 2026-12-18/mojo 2026-12-19/aftd-lean 2026-12-19/chatgpt-dot 2026-12-19/cmwe 2026-12-19/lifearcbench 2026-12-19/proseek-bench 2026-12-19/proxiima 2026-12-19/tenet 2026-12-22/o-machine 2026-12-24/item-34 -->
 <!-- research-experience:end -->
 
 ## 相关工作
