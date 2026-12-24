@@ -218,7 +218,8 @@ toc = true
    - [RLVR只优化解题路径选择，未提升内在推理能力](../../updates/2026-11-06/#rlvr-4) · 2026-11-06
    - [RLVR 训练中的首因偏差](../../updates/2026-11-06/#rlvr) · 2026-11-06
    - [ReSI-Math：探索可恢复能力边界以高效提升数学推理](../../updates/2026-11-06/#resi-math) · 2026-11-06
-8. **同时报告采样曲线**：RLVR提升pass@1可能伴随覆盖坍缩和pass@k反转；应区分格式与正确性，报告跨种子、提示和解码条件的完整采样曲线，并用正则或重置参考策略保覆盖。
+8. **同时报告采样曲线**：RLVR提升pass@1可能伴随覆盖坍缩和pass@k反转；应区分格式与正确性，报告跨条件采样曲线，并按奖励水平对基策略KL做信息投影，沿KL–准确率前沿权衡。
+   - [βBPO：信息投影保持解法多样性](../../updates/2026-12-24/#bpo) · 2026-12-24
    - [L-IPG：熵正交投影防跨任务坍缩](../../updates/2026-12-22/#l-ipg) · 2026-12-22
    - [精确运气基线判别能力扩展](../../updates/2026-12-15/#item-128) · 2026-12-15
    - [小模型RLVR：多维评测揭示隐性失效](../../updates/2026-12-05/#rlvr-2) · 2026-12-05
@@ -329,7 +330,7 @@ toc = true
     - [SelfImprove-Bench：自改进智能体泛化能力评测](../../updates/2026-11-06/#selfimprove-bench) · 2026-11-06
     - [SARBLOH：空间感知主导 ARC-AGI-3 交互推理](../../updates/2026-11-06/#sarbloh-arc-agi-3) · 2026-11-06
     - [规模化 ConceptARC：评估推理模型的概念理解](../../updates/2026-11-06/#conceptarc) · 2026-11-06
-<!-- experience-seen: 2026-12-15/astraforge 2026-12-15/beyond-loop-escape 2026-12-15/delay-aware-opd 2026-12-15/illusion-of-progress 2026-12-15/in-place-ttt 2026-12-15/item-106 2026-12-15/item-128 2026-12-15/item-64 2026-12-15/ra-eval 2026-12-15/roar 2026-12-15/rsi-drift 2026-12-15/rsi-verifier 2026-12-15/sza 2026-12-15/tasr 2026-12-15/variable-loop-transformer 2026-12-16/compass 2026-12-16/freta 2026-12-16/manifold-recrystallization 2026-12-16/mras-wm 2026-12-16/post-training-arithmetic 2026-12-16/tam 2026-12-16/videogym 2026-12-17/arma 2026-12-17/borsi 2026-12-17/coordinate-mortality 2026-12-17/gpt-6-3-astra-arc 2026-12-17/gsd 2026-12-17/hebbian-update 2026-12-17/item-32 2026-12-17/item-69 2026-12-17/morl 2026-12-17/r2g 2026-12-17/roborsibench 2026-12-17/sage-evolve 2026-12-17/soft 2026-12-17/when-does-continual-learning-require-lea 2026-12-18/item-36 2026-12-18/ttt-e2e 2026-12-19/arc-agi-3d 2026-12-19/energygradmem 2026-12-19/experience-updater 2026-12-19/ffm 2026-12-19/tangent-geometry 2026-12-19/ttt 2026-12-22/evera 2026-12-22/l-ipg 2026-12-22/latch 2026-12-22/oowd 2026-12-22/twinenv-bench -->
+<!-- experience-seen: 2026-12-17/arma 2026-12-17/borsi 2026-12-17/coordinate-mortality 2026-12-17/gpt-6-3-astra-arc 2026-12-17/gsd 2026-12-17/hebbian-update 2026-12-17/item-32 2026-12-17/item-69 2026-12-17/morl 2026-12-17/r2g 2026-12-17/roborsibench 2026-12-17/sage-evolve 2026-12-17/soft 2026-12-17/when-does-continual-learning-require-lea 2026-12-18/item-36 2026-12-18/ttt-e2e 2026-12-19/arc-agi-3d 2026-12-19/energygradmem 2026-12-19/experience-updater 2026-12-19/ffm 2026-12-19/tangent-geometry 2026-12-19/ttt 2026-12-22/evera 2026-12-22/l-ipg 2026-12-22/latch 2026-12-22/oowd 2026-12-22/twinenv-bench 2026-12-24/bpo -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -171,8 +171,9 @@ toc = true
    - [智能体自写交接摘要何时变成无依据指令？](../../updates/2026-11-06/#item-33) · 2026-11-06
    - [MemSteer：从用户历史生成监督信号以优化智能体记忆](../../updates/2026-10-30/#memsteer) · 2026-10-30
    - [ProactMem：面向事件驱动 LLM 智能体的主动记忆](../../updates/2026-10-29/#proactmem-llm) · 2026-10-29
-4. **可恢复记忆压缩**：压缩应分离原始证据与可恢复索引，按任务证据分布选择摘要、原文或定长账本，并保留规则身份、参数语义和推理依赖闭包；以证据留存而非压缩率选型。
+4. **可恢复记忆压缩**：压缩应分离原始证据与可恢复索引，按任务证据分布选择摘要、原文或定长账本，并保留规则身份、参数语义和推理依赖闭包；以证据留存而非压缩率选型，内部压缩须按功能分区。
    - [SMASH：会话超图结构化记忆](../../updates/2026-12-24/#smash) · 2026-12-24
+   - [Duo-NTK：双域分工式KV记忆压缩](../../updates/2026-12-24/#duo-ntk-kv) · 2026-12-24
    - [WeLA：可验证证据瓶颈](../../updates/2026-12-18/#wela) · 2026-12-18
    - [StreamDuo：互补式在策略自蒸馏](../../updates/2026-12-18/#streamduo) · 2026-12-18
    - [ROCC：检索导向对话压缩](../../updates/2026-12-18/#rocc) · 2026-12-18
@@ -345,6 +346,7 @@ toc = true
    - [Meta提出路由式持续学习架构Routed CL](../../updates/2026-11-03/#meta-routed-cl) · 2026-11-03
 8. **双时标记忆协同**：易变状态与证据宜留在外部快记忆，稳定规律经学习价值筛选固化入慢状态或参数；持续写入须解耦修订方向与强度，保持有界更新、正遗忘与秩监测，防跨会话干扰和静默坍缩。
    - [VIVID：细粒度轨迹记忆自蒸馏](../../updates/2026-12-24/#vivid) · 2026-12-24
+   - [Duo-NTK：双域分工式KV记忆压缩](../../updates/2026-12-24/#duo-ntk-kv) · 2026-12-24
    - [MemDelta：选择性Delta规则长期记忆](../../updates/2026-12-22/#memdelta-delta) · 2026-12-22
    - [CoMP：选择性记忆固化进参数](../../updates/2026-12-22/#comp) · 2026-12-22
    - [深度TTT记忆：有界写入与秩监测](../../updates/2026-12-19/#ttt) · 2026-12-19
@@ -385,6 +387,7 @@ toc = true
    - [TTME：测试时记忆演化以更低成本助力科学发现](../../updates/2026-10-29/#ttme) · 2026-10-29
    - [Select-TTT：查询条件化的选择性快速权重更新](../../updates/2026-10-29/#select-ttt) · 2026-10-29
 9. **记忆策略自动优化**：记忆策略可联合学习、程序搜索或分别蒸馏；奖励宜锚定操作后保留态的可答性而非检索命中；单样本优化宜聚合跨轮重复错误降噪，脚手架须随失效模式演化，组合前验证接口。
+   - [MemoraX W1：两阶段RL专用记忆写入器](../../updates/2026-12-24/#memorax-w1-rl) · 2026-12-24
    - [Messi：记忆保留态信用分配](../../updates/2026-12-22/#messi) · 2026-12-22
    - [MemVista：误差驱动的用户记忆演化](../../updates/2026-12-22/#memvista) · 2026-12-22
    - [MemDirector：实例条件记忆策略路由](../../updates/2026-12-19/#memdirector) · 2026-12-19
@@ -419,6 +422,7 @@ toc = true
    - [MoLRSI：面向分子发现的递归自我改进智能体](../../updates/2026-10-30/#molrsi) · 2026-10-30
    - [MemSteer：从用户历史生成监督信号以优化智能体记忆](../../updates/2026-10-30/#memsteer) · 2026-10-30
 10. **成本内化决策**：记忆与技能策略应优化全生命周期成本而非词元数，计入成功率、延迟、前缀缓存复用与失效代价；仅当未来收益覆盖重压缩成本时更新，构建成本勿随记忆量线性增长。
+    - [MemoraX W1：两阶段RL专用记忆写入器](../../updates/2026-12-24/#memorax-w1-rl) · 2026-12-24
     - [SOLM：零LLM调用的自组织格状记忆](../../updates/2026-12-22/#solm-llm) · 2026-12-22
     - [SkillZip Pro MAX：缓存感知技能压缩](../../updates/2026-12-19/#skillzip-pro-max) · 2026-12-19
     - [Penro Loop：语义成本感知上下文管理](../../updates/2026-12-18/#penro-loop) · 2026-12-18
@@ -641,7 +645,7 @@ toc = true
     - [智能体需要睡眠吗？睡眠启发的记忆巩固](../../updates/2026-11-06/#item-129) · 2026-11-06
     - [Reglos：递归自我改进的自演化个人记忆智能体](../../updates/2026-11-05/#reglos) · 2026-11-05
     - [EvoGuard：缓解在线技能演化中的性能退化](../../updates/2026-11-05/#evoguard) · 2026-11-05
-<!-- experience-seen: 2026-12-17/act2see 2026-12-17/best 2026-12-17/borsi 2026-12-17/capabilitybench 2026-12-17/certmem 2026-12-17/dime 2026-12-17/fwem 2026-12-17/hebbian-update 2026-12-17/icsl 2026-12-17/item-77 2026-12-17/lcm-x 2026-12-17/looped-delta-n-gram 2026-12-17/memforage 2026-12-17/my-mom-is-not-your-mom 2026-12-17/online-context-distillation-lora 2026-12-17/selective-memory 2026-12-17/soft 2026-12-17/t-cache 2026-12-17/tacit 2026-12-17/verima 2026-12-18/evimem 2026-12-18/item-36 2026-12-18/losing-track-of-sources 2026-12-18/mrp 2026-12-18/penro-loop 2026-12-18/rocc 2026-12-18/streamduo 2026-12-18/verge-mem 2026-12-18/wela 2026-12-19/alice 2026-12-19/energygradmem 2026-12-19/evograph 2026-12-19/ffm 2026-12-19/inmem 2026-12-19/item-43 2026-12-19/item-95 2026-12-19/lifearcbench 2026-12-19/memdirector 2026-12-19/mute 2026-12-19/proxiima 2026-12-19/rnp 2026-12-19/skillzip-pro-max 2026-12-19/tenet 2026-12-19/ttt 2026-12-19/vam 2026-12-22/cls-rsi 2026-12-22/comp 2026-12-22/egm 2026-12-22/item-56 2026-12-22/memdelta-delta 2026-12-22/memvista 2026-12-22/messi 2026-12-22/qmembench 2026-12-22/rashomon-recall 2026-12-22/repeatmem 2026-12-22/solm-llm 2026-12-23/ichnia 2026-12-23/taggraph-v2-5w 2026-12-24/beliefgraph 2026-12-24/dcb 2026-12-24/experience-guided-behavior-adaptation 2026-12-24/item-34 2026-12-24/item-37 2026-12-24/smash 2026-12-24/vivid -->
+<!-- experience-seen: 2026-12-17/act2see 2026-12-17/best 2026-12-17/borsi 2026-12-17/capabilitybench 2026-12-17/certmem 2026-12-17/dime 2026-12-17/fwem 2026-12-17/hebbian-update 2026-12-17/icsl 2026-12-17/item-77 2026-12-17/lcm-x 2026-12-17/looped-delta-n-gram 2026-12-17/memforage 2026-12-17/my-mom-is-not-your-mom 2026-12-17/online-context-distillation-lora 2026-12-17/selective-memory 2026-12-17/soft 2026-12-17/t-cache 2026-12-17/tacit 2026-12-17/verima 2026-12-18/evimem 2026-12-18/item-36 2026-12-18/losing-track-of-sources 2026-12-18/mrp 2026-12-18/penro-loop 2026-12-18/rocc 2026-12-18/streamduo 2026-12-18/verge-mem 2026-12-18/wela 2026-12-19/alice 2026-12-19/energygradmem 2026-12-19/evograph 2026-12-19/ffm 2026-12-19/inmem 2026-12-19/item-43 2026-12-19/item-95 2026-12-19/lifearcbench 2026-12-19/memdirector 2026-12-19/mute 2026-12-19/proxiima 2026-12-19/rnp 2026-12-19/skillzip-pro-max 2026-12-19/tenet 2026-12-19/ttt 2026-12-19/vam 2026-12-22/cls-rsi 2026-12-22/comp 2026-12-22/egm 2026-12-22/item-56 2026-12-22/memdelta-delta 2026-12-22/memvista 2026-12-22/messi 2026-12-22/qmembench 2026-12-22/rashomon-recall 2026-12-22/repeatmem 2026-12-22/solm-llm 2026-12-23/ichnia 2026-12-23/taggraph-v2-5w 2026-12-24/beliefgraph 2026-12-24/dcb 2026-12-24/duo-ntk-kv 2026-12-24/experience-guided-behavior-adaptation 2026-12-24/item-34 2026-12-24/item-37 2026-12-24/memorax-w1-rl 2026-12-24/smash 2026-12-24/vivid -->
 <!-- research-experience:end -->
 
 ## 相关工作

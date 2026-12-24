@@ -102,7 +102,8 @@ toc = true
    - [RSI 系统优化 Agent 的 Reward Hacking 与验证边界](../../updates/2026-11-04/#rsi-agent-reward-hacking) · 2026-11-04
    - [不可能代码，评分几乎不变：代码评判模型复现实验](../../updates/2026-11-03/#item-39) · 2026-11-03
    - [RSI Arena：基于人类反馈的递归自我改进实验](../../updates/2026-10-30/#rsi-arena) · 2026-10-30
-3. **验证随搜索扩容**：迭代次数和候选规模增大时，应同步提高验证覆盖、强度与独立性，并检查早期更新对错误奖励的敏感度；静态正确率不足以排除奖励作弊。
+3. **验证随搜索扩容**：迭代次数和候选规模增大时，应同步提高验证覆盖、强度与独立性，并检查早期更新对错误奖励的敏感度；静态正确率不足以排除奖励作弊，评测器须随系统加固、沙箱隔离防篡改。
+   - [Lightspeed：可信反馈驱动的内核优化](../../updates/2026-12-24/#lightspeed) · 2026-12-24
    - [早期更新预测奖励黑客](../../updates/2026-12-08/#item-73) · 2026-12-08
    - [RET：跨检查点监测奖励作弊](../../updates/2026-12-01/#ret) · 2026-12-01
    - [BranchCert：随时有效的轮次认证](../../updates/2026-12-01/#branchcert) · 2026-12-01
@@ -251,6 +252,7 @@ toc = true
    - [RSI-Master：受控实验驱动的自主模型改进](../../updates/2026-10-30/#rsi-master) · 2026-10-30
 10. **真实反馈闭环**：具身与科学任务应接入质量受控的真实执行或实验反馈，并先固定部署条件、排除调用流程故障，再把剩余失败归因于能力缺口；仅靠模拟自评难以发现执行误差。
     - [SIMON：智能体自改进运动合成](../../updates/2026-12-24/#simon) · 2026-12-24
+    - [Lightspeed：可信反馈驱动的内核优化](../../updates/2026-12-24/#lightspeed) · 2026-12-24
     - [Thinker-RSI：递归自改进机器人全身控制](../../updates/2026-12-22/#thinker-rsi) · 2026-12-22
     - [KernelRank：跨硬件内核优化评测](../../updates/2026-12-17/#kernelrank) · 2026-12-17
     - [AdaRSI：按需递归自我改进](../../updates/2026-12-10/#adarsi) · 2026-12-10
@@ -385,6 +387,7 @@ toc = true
     - [BadEvolve：通过失败感知任务优化投毒自进化智能体](../../updates/2026-11-12/#badevolve) · 2026-11-12
 15. **评测分辨率优先**：候选扩容前先在循环所用硬件原样重跑评测≥10次自估噪声底；单次运行即接受变更属常见失效，增益仅以循环停止后的运行计；优先低噪声细粒度检查，并将提议与选择分开评测。
     - [Measure First：噪声底支配自主研究循环决策](../../updates/2026-12-24/#measure-first) · 2026-12-24
+    - [Lightspeed：可信反馈驱动的内核优化](../../updates/2026-12-24/#lightspeed) · 2026-12-24
     - [分辨率假说：评估分辨率诊断进化](../../updates/2026-12-18/#item-2) · 2026-12-18
     - [Rubric-as-a-Variable：受控改写审计评判可靠性](../../updates/2026-12-15/#rubric-as-a-variable) · 2026-12-15
     - [BISCUIT：双层解答量规协同演化](../../updates/2026-12-05/#biscuit) · 2026-12-05
@@ -395,7 +398,7 @@ toc = true
     - [Sage-Evolve-Preview：自适应观测驱动持续改进](../../updates/2026-11-20/#sage-evolve-preview) · 2026-11-20
     - [Resolution Hypothesis：评测分辨率瓶颈](../../updates/2026-11-19/#resolution-hypothesis) · 2026-11-19
     - [EVA-RSI：代理考试驱动视频评估自改进](../../updates/2026-11-19/#eva-rsi) · 2026-11-19
-<!-- experience-seen: 2026-12-17/borsi 2026-12-17/falselead 2026-12-17/kernelrank 2026-12-17/navrsi 2026-12-17/reckless-self-improvement-ai 2026-12-17/roborsibench 2026-12-17/roversi 2026-12-17/rsi-index 2026-12-18/item-2 2026-12-19/anthropic-14-rsi 2026-12-19/elsa 2026-12-19/recurva 2026-12-21/item-3 2026-12-22/anthropic-ai-14 2026-12-22/autorsi 2026-12-22/cls-rsi 2026-12-22/eim1 2026-12-22/item-45 2026-12-22/item-76 2026-12-22/med-e1 2026-12-22/musea 2026-12-22/r-3 2026-12-22/ripple 2026-12-22/rsd 2026-12-22/rsi-kernel 2026-12-22/surge-rsi 2026-12-22/thinker-rsi 2026-12-23/anthropic-ai 2026-12-23/flashrsi-rsi 2026-12-23/iclr-2027-296 2026-12-23/mini-frontier-lab-rsi 2026-12-24/dtr 2026-12-24/measure-first 2026-12-24/simon -->
+<!-- experience-seen: 2026-12-17/borsi 2026-12-17/falselead 2026-12-17/kernelrank 2026-12-17/navrsi 2026-12-17/reckless-self-improvement-ai 2026-12-17/roborsibench 2026-12-17/roversi 2026-12-17/rsi-index 2026-12-18/item-2 2026-12-19/anthropic-14-rsi 2026-12-19/elsa 2026-12-19/recurva 2026-12-21/item-3 2026-12-22/anthropic-ai-14 2026-12-22/autorsi 2026-12-22/cls-rsi 2026-12-22/eim1 2026-12-22/item-45 2026-12-22/item-76 2026-12-22/med-e1 2026-12-22/musea 2026-12-22/r-3 2026-12-22/ripple 2026-12-22/rsd 2026-12-22/rsi-kernel 2026-12-22/surge-rsi 2026-12-22/thinker-rsi 2026-12-23/anthropic-ai 2026-12-23/flashrsi-rsi 2026-12-23/iclr-2027-296 2026-12-23/mini-frontier-lab-rsi 2026-12-24/dtr 2026-12-24/lightspeed 2026-12-24/measure-first 2026-12-24/simon -->
 <!-- research-experience:end -->
 
 ## 相关工作

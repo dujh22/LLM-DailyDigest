@@ -145,7 +145,8 @@ toc = true
    - [EvoTeam：通过团队演化增强多智能体协作](../../updates/2026-10-30/#evoteam) · 2026-10-30
    - [Evolving Agent Teams：可演化智能体团队突破优化局部最优](../../updates/2026-10-29/#evolving-agent-teams) · 2026-10-29
    - [DynaFlow：学习自由形式的多智能体编排](../../updates/2026-10-29/#dynaflow) · 2026-10-29
-4. **执行反馈闭环**：代码与基础设施进化应以真实端到端执行、硬件与领域约束作最终适应度，勿信代理基准，昂贵有噪的闭环实验亦可作信号；仿真只用于初筛，扩大搜索前须扩展可靠测量吞吐。
+4. **执行反馈闭环**：代码与基础设施进化应以真实端到端执行、硬件与领域约束作最终适应度，勿信代理基准；扩大搜索前须扩展防博弈的测量吞吐：能进步者亦能扭曲测量，评测器与系统同设计验证。
+   - [Lightspeed：可信反馈驱动的内核优化](../../updates/2026-12-24/#lightspeed) · 2026-12-24
    - [ARTISAN：专家差异驱动的内核优化知识获取](../../updates/2026-12-23/#artisan) · 2026-12-23
    - [RAS：闭环实验递归改进科研脚手架](../../updates/2026-12-22/#ras) · 2026-12-22
    - [Assay：代理提议、代码裁决式吞吐优化](../../updates/2026-12-22/#assay) · 2026-12-22
@@ -219,6 +220,7 @@ toc = true
    - [LLM 智能体脚手架演化中的评估预算分配](../../updates/2026-10-29/#llm-2) · 2026-10-29
    - [批处理反思优化循环：并行候选让 GEPA 更快更优](../../updates/2026-10-29/#gepa) · 2026-10-29
 6. **验证随搜索加严**：搜索预算越大，指标漏洞、胜者诅咒与遗忘越易放大；选择与确证须用不同数据，以同起点同预算基线与密封留出分别审计系统与改进机制，经跨环境迁移和旧任务回归后晋升。
+   - [Lightspeed：可信反馈驱动的内核优化](../../updates/2026-12-24/#lightspeed) · 2026-12-24
    - [ICLR 2027 自进化趋势：296 篇论文六维拆解](../../updates/2026-12-23/#iclr-2027-296) · 2026-12-23
    - [RAS：闭环实验递归改进科研脚手架](../../updates/2026-12-22/#ras) · 2026-12-22
    - [双检接受：自我改进中的胜者诅咒校正](../../updates/2026-12-22/#item-76) · 2026-12-22
@@ -616,7 +618,7 @@ toc = true
     - [MakoBORN：前瞻式量化程序合成](../../updates/2026-11-19/#makoborn) · 2026-11-19
     - [No Second Run：预训练RSI炼出801-30B-A3B模型](../../updates/2026-11-14/#no-second-run-rsi-801-30b-a3b) · 2026-11-14
     - [801-30B：将 RSI 引入前沿预训练](../../updates/2026-11-05/#801-30b-rsi) · 2026-11-05
-<!-- experience-seen: 2026-12-17/agensh-1-5 2026-12-17/anchoropt 2026-12-17/auraworld 2026-12-17/edge-expert-vla 2026-12-17/evoreasoner 2026-12-17/foamrsi 2026-12-17/meako 2026-12-17/navrsi 2026-12-17/pinpatch 2026-12-17/reprise 2026-12-17/roversi 2026-12-17/seed 2026-12-17/sinkloop-kv 2026-12-17/tacit 2026-12-17/tilestream 2026-12-17/why-llm-routing-is-hard 2026-12-18/boxbox 2026-12-18/cobir 2026-12-18/cosmos-latent-policy 2026-12-18/evoinf 2026-12-18/faithkv 2026-12-18/item-2 2026-12-18/item-39 2026-12-18/penro-loop 2026-12-18/pixverse-omni 2026-12-18/rebasis 2026-12-18/rocc 2026-12-18/rtlstrategist 2026-12-18/saki-rl 2026-12-19/alice 2026-12-19/alphapok 2026-12-19/amma 2026-12-19/closed-book-thinking-kv 2026-12-19/cmwe 2026-12-19/diffcontext 2026-12-19/duck 2026-12-19/elsa 2026-12-19/espa 2026-12-19/fastrebase 2026-12-19/gemini-helium 2026-12-19/isoexec 2026-12-19/j2list 2026-12-19/kwen 2026-12-19/place 2026-12-19/prefix-cache-thrashing 2026-12-19/recurva 2026-12-19/scenecompiler 2026-12-19/subtlelens 2026-12-22/assay 2026-12-22/cls-rsi 2026-12-22/code2anything 2026-12-22/item-76 2026-12-22/r-3 2026-12-22/ras 2026-12-22/rhe 2026-12-22/smat 2026-12-23/artisan 2026-12-23/iclr-2027-296 2026-12-23/leah 2026-12-24/magos 2026-12-24/procevo -->
+<!-- experience-seen: 2026-12-17/agensh-1-5 2026-12-17/anchoropt 2026-12-17/auraworld 2026-12-17/edge-expert-vla 2026-12-17/evoreasoner 2026-12-17/foamrsi 2026-12-17/meako 2026-12-17/navrsi 2026-12-17/pinpatch 2026-12-17/reprise 2026-12-17/roversi 2026-12-17/seed 2026-12-17/sinkloop-kv 2026-12-17/tacit 2026-12-17/tilestream 2026-12-17/why-llm-routing-is-hard 2026-12-18/boxbox 2026-12-18/cobir 2026-12-18/cosmos-latent-policy 2026-12-18/evoinf 2026-12-18/faithkv 2026-12-18/item-2 2026-12-18/item-39 2026-12-18/penro-loop 2026-12-18/pixverse-omni 2026-12-18/rebasis 2026-12-18/rocc 2026-12-18/rtlstrategist 2026-12-18/saki-rl 2026-12-19/alice 2026-12-19/alphapok 2026-12-19/amma 2026-12-19/closed-book-thinking-kv 2026-12-19/cmwe 2026-12-19/diffcontext 2026-12-19/duck 2026-12-19/elsa 2026-12-19/espa 2026-12-19/fastrebase 2026-12-19/gemini-helium 2026-12-19/isoexec 2026-12-19/j2list 2026-12-19/kwen 2026-12-19/place 2026-12-19/prefix-cache-thrashing 2026-12-19/recurva 2026-12-19/scenecompiler 2026-12-19/subtlelens 2026-12-22/assay 2026-12-22/cls-rsi 2026-12-22/code2anything 2026-12-22/item-76 2026-12-22/r-3 2026-12-22/ras 2026-12-22/rhe 2026-12-22/smat 2026-12-23/artisan 2026-12-23/iclr-2027-296 2026-12-23/leah 2026-12-24/lightspeed 2026-12-24/magos 2026-12-24/procevo -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -207,7 +207,8 @@ toc = true
    - [TruSuCo：局部续写驱动的状态压缩](../../updates/2026-11-25/#trusuco) · 2026-11-25
    - [MaxIM：基于强化学习的最大信息增量摘要](../../updates/2026-11-12/#maxim) · 2026-11-12
    - [KV Cache 淘汰的门控机制](../../updates/2026-11-08/#kv-cache) · 2026-11-08
-8. **层头稀疏配置**：稀疏预算应随词元、层、头和阶段动态配置，关键层保留全局通路；用位置重映射和高熵刷新修复失效头。提速须匹配GPU计算、通信及分层存储：相邻解码步查询所选KV高度重合，检索可降为周期性全批对齐而非逐查询触发，兼顾精度与批量扩展；写回防重算、无损压缩可搭逐出路径空闲，并训练访问模式以掩护慢存储。
+8. **层头稀疏配置**：稀疏预算应随词元、层、头和阶段动态配置，头预算按功能分工：稀疏检索头集中保KV、平滑流头压为参数算子，一刀切静态压缩在逐字召回必崩；关键层保留全局通路；用位置重映射和高熵刷新修复失效头。提速须匹配GPU计算、通信及分层存储：相邻解码步查询所选KV高度重合，检索可降为周期性全批对齐而非逐查询触发，兼顾精度与批量扩展；写回防重算、无损压缩可搭逐出路径空闲，并训练访问模式以掩护慢存储。
+   - [Duo-NTK：双域分工式KV记忆压缩](../../updates/2026-12-24/#duo-ntk-kv) · 2026-12-24
    - [ZipBack：写回式无损KV压缩](../../updates/2026-12-22/#zipback-kv) · 2026-12-22
    - [StrideKV：周期性复用检索式KV缓存](../../updates/2026-12-22/#stridekv-kv) · 2026-12-22
    - [ESPA：全内存层级端侧推理](../../updates/2026-12-19/#espa) · 2026-12-19
@@ -319,7 +320,7 @@ toc = true
     - [LoopCache：置信更新与循环KV缓存](../../updates/2026-11-19/#loopcache-kv) · 2026-11-19
     - [KV Replay：跨迭代缓存复用](../../updates/2026-11-17/#kv-replay) · 2026-11-17
     - [Looped CED：零轮次 KV 增长的递归深度架构](../../updates/2026-11-12/#looped-ced-kv) · 2026-11-12
-<!-- experience-seen: 2026-12-16/latentjoin 2026-12-16/page-parcels 2026-12-16/qwenkeep 2026-12-17/best 2026-12-17/frames 2026-12-17/item-72 2026-12-17/item-77 2026-12-17/msa2 2026-12-17/online-context-distillation-lora 2026-12-17/reprise 2026-12-17/selective-memory 2026-12-17/sinkloop-kv 2026-12-17/spillkv 2026-12-17/tally 2026-12-17/tidecache-kv 2026-12-18/aod 2026-12-18/ark 2026-12-18/faithkv 2026-12-18/item-39 2026-12-18/penro-loop 2026-12-18/rebasis 2026-12-18/rocc 2026-12-18/streamduo 2026-12-19/closed-book-thinking-kv 2026-12-19/diffcontext 2026-12-19/duck 2026-12-19/duplexkv 2026-12-19/espa 2026-12-19/fastrebase 2026-12-19/inmem 2026-12-19/item-95 2026-12-19/kwen 2026-12-19/place 2026-12-19/prefix-cache-thrashing 2026-12-19/rnp 2026-12-19/skillzip-pro-max 2026-12-22/delta3r-delta 2026-12-22/halo 2026-12-22/item-48 2026-12-22/keywi-kv 2026-12-22/lintree 2026-12-22/rapid-20-kv 2026-12-22/stridekv-kv 2026-12-22/zipback-kv 2026-12-23/bridgechain -->
+<!-- experience-seen: 2026-12-17/best 2026-12-17/frames 2026-12-17/item-72 2026-12-17/item-77 2026-12-17/msa2 2026-12-17/online-context-distillation-lora 2026-12-17/reprise 2026-12-17/selective-memory 2026-12-17/sinkloop-kv 2026-12-17/spillkv 2026-12-17/tally 2026-12-17/tidecache-kv 2026-12-18/aod 2026-12-18/ark 2026-12-18/faithkv 2026-12-18/item-39 2026-12-18/penro-loop 2026-12-18/rebasis 2026-12-18/rocc 2026-12-18/streamduo 2026-12-19/closed-book-thinking-kv 2026-12-19/diffcontext 2026-12-19/duck 2026-12-19/duplexkv 2026-12-19/espa 2026-12-19/fastrebase 2026-12-19/inmem 2026-12-19/item-95 2026-12-19/kwen 2026-12-19/place 2026-12-19/prefix-cache-thrashing 2026-12-19/rnp 2026-12-19/skillzip-pro-max 2026-12-22/delta3r-delta 2026-12-22/halo 2026-12-22/item-48 2026-12-22/keywi-kv 2026-12-22/lintree 2026-12-22/rapid-20-kv 2026-12-22/stridekv-kv 2026-12-22/zipback-kv 2026-12-23/bridgechain 2026-12-24/duo-ntk-kv -->
 <!-- research-experience:end -->
 
 ## 相关工作

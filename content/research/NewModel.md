@@ -286,7 +286,8 @@ toc = true
     - [MLLM 检索头的跨模态机制与优化](../../updates/2026-10-31/#mllm) · 2026-10-31
     - [面壁智能开源 MiniCPM-OCR 高效可信文档解析模型](../../updates/2026-10-30/#minicpm-ocr) · 2026-10-30
     - [文心 Unlimited OCR 2 开源：KV 缓存降低 96%](../../updates/2026-10-29/#unlimited-ocr-2-kv-96) · 2026-10-29
-12. **小模型靠任务化补偿**：边界明确的任务上，专用数据、非生成式评分、置信校准与弃权可让小模型接近大模型；少类别任务可只编辑输出词表行。选项任务仍须检查格式、克隆不变性与跨数据稳定性。
+12. **小模型靠任务化补偿**：边界明确的任务上，跳过解码、评分头或动作头直出，配专用数据、置信校准与弃权，小模型可低延迟接近大模型；少类别任务只改词表行，选项任务查格式、克隆不变性与跨数据稳定性。
+    - [SenseNova-Decision-4B：跳过解码直出动作](../../updates/2026-12-24/#sensenova-decision-4b) · 2026-12-24
     - [Nemotron 3.5 Decision：单次前向概率决策](../../updates/2026-12-17/#nemotron-3-5-decision) · 2026-12-17
     - [LingDT-Decision-Extract：统一多粒度决策学习](../../updates/2026-12-17/#lingdt-decision-extract) · 2026-12-17
     - [jina-decision-v1：无生成闭式决策](../../updates/2026-12-17/#jina-decision-v1) · 2026-12-17
@@ -404,7 +405,7 @@ toc = true
     - [商汤开源循环架构模型 SenseNova Loop-9B-Preview](../../updates/2026-11-03/#sensenova-loop-9b-preview) · 2026-11-03
     - [LARC：统一多模态模型的连续空间潜在推理](../../updates/2026-11-03/#larc) · 2026-11-03
     - [Mistral发布万亿参数开放权重模型Large 4](../../updates/2026-10-31/#mistral-large-4) · 2026-10-31
-<!-- experience-seen: 2026-12-17/360-jepa 2026-12-17/edge-expert-vla 2026-12-17/evoreasoner 2026-12-17/gemini-titanium 2026-12-17/gpt-6-3-astra-arc 2026-12-17/innovatorvl-v2 2026-12-17/item-19 2026-12-17/jina-decision-v1 2026-12-17/lingdt-decision-extract 2026-12-17/msa2 2026-12-17/nemotron-3-5-decision 2026-12-17/tilestream 2026-12-18/apriel-agent 2026-12-18/ark 2026-12-18/mistral-5 2026-12-18/pixverse-omni 2026-12-18/ppvq 2026-12-19/ffm 2026-12-19/gemini-helium 2026-12-19/kwen 2026-12-19/livoice-simul 2026-12-19/lyncia-o1 2026-12-19/muse-glimmer-1-5 2026-12-22/claude-5-6 2026-12-22/halo 2026-12-22/intellect-4 2026-12-24/glm-5-4 2026-12-24/loop-rsi 2026-12-24/nested-moe -->
+<!-- experience-seen: 2026-12-17/360-jepa 2026-12-17/edge-expert-vla 2026-12-17/evoreasoner 2026-12-17/gemini-titanium 2026-12-17/gpt-6-3-astra-arc 2026-12-17/innovatorvl-v2 2026-12-17/item-19 2026-12-17/jina-decision-v1 2026-12-17/lingdt-decision-extract 2026-12-17/msa2 2026-12-17/nemotron-3-5-decision 2026-12-17/tilestream 2026-12-18/apriel-agent 2026-12-18/ark 2026-12-18/mistral-5 2026-12-18/pixverse-omni 2026-12-18/ppvq 2026-12-19/ffm 2026-12-19/gemini-helium 2026-12-19/kwen 2026-12-19/livoice-simul 2026-12-19/lyncia-o1 2026-12-19/muse-glimmer-1-5 2026-12-22/claude-5-6 2026-12-22/halo 2026-12-22/intellect-4 2026-12-24/glm-5-4 2026-12-24/loop-rsi 2026-12-24/nested-moe 2026-12-24/sensenova-decision-4b -->
 <!-- research-experience:end -->
 
 ## 相关工作

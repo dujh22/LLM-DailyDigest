@@ -45,7 +45,8 @@ toc = true
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **实机闭环搜索**：算子、引擎乃至整套求解器优化，应以真实硬件端到端测量作保留门槛、由确定性测量代码全权裁决；以可测行为而非代码相似度作多样性坐标，自动迭代已能稳定超过人工精调。
+1. **实机闭环搜索**：算子、引擎优化以实机端到端测量作保留门槛，评测器须与优化对象同设计并用沙箱隔离、锁频、配对检验防其作弊——能进步的智能体也能扭曲测量；多样性取可测行为坐标。
+   - [Lightspeed：可信反馈驱动的内核优化](../../updates/2026-12-24/#lightspeed) · 2026-12-24
    - [ARTISAN：专家差异驱动的内核优化知识获取](../../updates/2026-12-23/#artisan) · 2026-12-23
    - [EvoPart：LLM 演化整个超图分割求解器](../../updates/2026-12-22/#evopart-llm) · 2026-12-22
    - [Assay：代理提议、代码裁决式吞吐优化](../../updates/2026-12-22/#assay) · 2026-12-22
@@ -246,7 +247,7 @@ toc = true
     - [OpenShell：可定制权限的智能体安全运行时](../../updates/2026-12-02/#openshell) · 2026-12-02
     - [Codex 沙箱：跨平台权限隔离](../../updates/2026-11-19/#codex) · 2026-11-19
     - [CubeSandbox：状态化微虚拟机沙箱](../../updates/2026-11-18/#cubesandbox) · 2026-11-18
-<!-- experience-seen: 2026-12-17/item-15 2026-12-17/kernelrank 2026-12-17/meako 2026-12-17/msa2 2026-12-17/rsi-index 2026-12-17/seed 2026-12-18/ageval 2026-12-18/evoinf 2026-12-18/mojo 2026-12-19/agent-365 2026-12-19/claude-managed-agents 2026-12-19/cuverflo 2026-12-19/prefix-cache-thrashing 2026-12-19/recurva 2026-12-19/veritile-llm 2026-12-22/assay 2026-12-22/eim1 2026-12-22/evopart-llm 2026-12-22/rsi-kernel 2026-12-23/artisan 2026-12-24/magos -->
+<!-- experience-seen: 2026-12-17/item-15 2026-12-17/kernelrank 2026-12-17/meako 2026-12-17/msa2 2026-12-17/rsi-index 2026-12-17/seed 2026-12-18/ageval 2026-12-18/evoinf 2026-12-18/mojo 2026-12-19/agent-365 2026-12-19/claude-managed-agents 2026-12-19/cuverflo 2026-12-19/prefix-cache-thrashing 2026-12-19/recurva 2026-12-19/veritile-llm 2026-12-22/assay 2026-12-22/eim1 2026-12-22/evopart-llm 2026-12-22/rsi-kernel 2026-12-23/artisan 2026-12-24/lightspeed 2026-12-24/magos -->
 <!-- research-experience:end -->
 
 ## 相关工作

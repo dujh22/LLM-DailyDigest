@@ -44,6 +44,7 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **约束空间直接评分**：输出可约束时，优先外置最小完备的合法动作、选项或跨度接口并单次前向评分；仍须评估候选召回，为缺失或无证据设置出口。
+   - [SenseNova-Decision-4B：跳过解码直出动作](../../updates/2026-12-24/#sensenova-decision-4b) · 2026-12-24
    - [Nemotron 3.5 Decision：单次前向概率决策](../../updates/2026-12-17/#nemotron-3-5-decision) · 2026-12-17
    - [jina-decision-v1：无生成闭式决策](../../updates/2026-12-17/#jina-decision-v1) · 2026-12-17
    - [Lento 1.0：最小完备接口驱动迁移](../../updates/2026-12-16/#lento-1-0) · 2026-12-16
@@ -99,7 +100,8 @@ toc = true
    - [Flide：以精确状态分叉加速决策推理](../../updates/2026-11-12/#flide) · 2026-11-12
    - [Q64：共享上下文候选评分与联合适配读出网络](../../updates/2026-11-06/#q64) · 2026-11-06
    - [Glance：生成器即重排器](../../updates/2026-10-30/#glance) · 2026-10-30
-3. **轻量读出与蒸馏**：冻结或复用骨干时可训练轻量读出、接口或蒸馏软分布；数值读出须约束推理一致性。跨格式、生成者及模态接入均应验证证据可读性与空间对应。
+3. **轻量读出与蒸馏**：冻结或复用骨干时训练轻量读出、接口或蒸馏软分布；标签稀缺时仅重校准分数可胜过微调。数值读出须约束推理一致性；跨格式、生成者及模态接入须验证证据可读性与空间对应。
+   - [Translate and Refit：冻结模型重校准选项分数](../../updates/2026-12-24/#translate-and-refit) · 2026-12-24
    - [SafeJev：问题条件化激活监测](../../updates/2026-12-24/#safejev) · 2026-12-24
    - [LingDT-Decision-Extract：统一多粒度决策学习](../../updates/2026-12-17/#lingdt-decision-extract) · 2026-12-17
    - [KV缓存并行决策探针](../../updates/2026-12-17/#item-72) · 2026-12-17
@@ -319,7 +321,7 @@ toc = true
     - [RELOAD：通过层循环扩展类型化决策模型推理](../../updates/2026-11-08/#reload) · 2026-11-08
 15. **日志反馈校准**：只有已选动作反馈时，应采用适合日志化Bandit的评分规则训练决策头，避免把未观测候选当负例，并同步监控校准与选择性风险。
     - [基于日志化 Bandit 反馈学习校准决策头](../../updates/2026-11-13/#bandit) · 2026-11-13
-<!-- experience-seen: 2026-12-17/glancer 2026-12-17/item-72 2026-12-17/item-99 2026-12-17/jina-decision-v1 2026-12-17/lingdt-decision-extract 2026-12-17/nemotron-3-5-decision 2026-12-17/skipstop 2026-12-17/why-llm-routing-is-hard 2026-12-18/cobir 2026-12-19/j2list 2026-12-22/item-45 2026-12-22/order-blind 2026-12-23/jev 2026-12-24/af-jev 2026-12-24/miniskydive 2026-12-24/safejev 2026-12-24/workx -->
+<!-- experience-seen: 2026-12-17/glancer 2026-12-17/item-72 2026-12-17/item-99 2026-12-17/jina-decision-v1 2026-12-17/lingdt-decision-extract 2026-12-17/nemotron-3-5-decision 2026-12-17/skipstop 2026-12-17/why-llm-routing-is-hard 2026-12-18/cobir 2026-12-19/j2list 2026-12-22/item-45 2026-12-22/order-blind 2026-12-23/jev 2026-12-24/af-jev 2026-12-24/miniskydive 2026-12-24/safejev 2026-12-24/sensenova-decision-4b 2026-12-24/translate-and-refit 2026-12-24/workx -->
 <!-- research-experience:end -->
 
 ## 相关工作

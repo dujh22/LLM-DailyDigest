@@ -65,7 +65,8 @@ toc = true
    - [H²R：基于分层提示奖励的数学推理强化学习](../../updates/2026-10-30/#h-r) · 2026-10-30
    - [PICO：全失败采样下的策略兼容联合解码](../../updates/2026-10-29/#pico) · 2026-10-29
    - [Guided-RLVR：以引导式探索提升可验证奖励强化学习](../../updates/2026-10-29/#guided-rlvr) · 2026-10-29
-2. **约束异常熵漂移**：RLVR只追pass@1会过锐化压低覆盖，也会因异常熵增长崩溃；控熵须分账状态内更新与访问变化；KL正则可被假多样性满足，防坍缩须将奖励锚定参考分布稀有模式。
+2. **约束异常熵漂移**：RLVR只追pass@1会过锐化压低覆盖，也会因异常熵增长崩溃；控熵须分账状态内更新与访问变化；软KL正则可被假多样性满足，防坍缩须锚定参考分布稀有模式，或按奖励水平对基策略做信息投影、取最保守解。
+   - [βBPO：信息投影保持解法多样性](../../updates/2026-12-24/#bpo) · 2026-12-24
    - [GroupOT：锚定人类参考的奖励重分配](../../updates/2026-12-22/#groupot) · 2026-12-22
    - [Sumeru-4B：熵保留式多教师蒸馏](../../updates/2026-12-16/#sumeru-4b) · 2026-12-16
    - [PROF-GRPO：过程一致性过滤诊断](../../updates/2026-12-16/#prof-grpo) · 2026-12-16
@@ -304,7 +305,7 @@ toc = true
     - [AGN：自适应组数抑制遗忘](../../updates/2026-12-08/#agn) · 2026-12-08
     - [U-Statistics-Powered LLM Reasoning：悲观估计自适应组规模](../../updates/2026-11-26/#u-statistics-powered-llm-reasoning) · 2026-11-26
     - [群体依赖奖励下，GRPO会演变为零和锦标赛](../../updates/2026-11-06/#grpo) · 2026-11-06
-<!-- experience-seen: 2026-12-16/bdrl 2026-12-16/circuit 2026-12-16/mad 2026-12-16/mincpsd 2026-12-16/post-training-arithmetic 2026-12-16/prof-grpo 2026-12-16/sumeru-4b 2026-12-16/videogym 2026-12-17/ca-val 2026-12-17/evoreasoner 2026-12-17/fidelity-resolution-principle 2026-12-17/item-95 2026-12-17/physagentgym 2026-12-17/rlvr 2026-12-17/rulezero 2026-12-17/skipstop 2026-12-17/visualreasoninggym 2026-12-18/forge 2026-12-18/matched-outcome-paradox 2026-12-18/saki-rl 2026-12-18/vdra 2026-12-19/curse-of-corpus 2026-12-19/inference-scaling 2026-12-19/isoexec 2026-12-19/rlvr 2026-12-19/safer 2026-12-19/skipband 2026-12-22/groupot 2026-12-22/item-75 2026-12-22/l-ipg 2026-12-22/skill 2026-12-22/witnessplay 2026-12-23/r-orch -->
+<!-- experience-seen: 2026-12-17/ca-val 2026-12-17/evoreasoner 2026-12-17/fidelity-resolution-principle 2026-12-17/item-95 2026-12-17/physagentgym 2026-12-17/rlvr 2026-12-17/rulezero 2026-12-17/skipstop 2026-12-17/visualreasoninggym 2026-12-18/forge 2026-12-18/matched-outcome-paradox 2026-12-18/saki-rl 2026-12-18/vdra 2026-12-19/curse-of-corpus 2026-12-19/inference-scaling 2026-12-19/isoexec 2026-12-19/rlvr 2026-12-19/safer 2026-12-19/skipband 2026-12-22/groupot 2026-12-22/item-75 2026-12-22/l-ipg 2026-12-22/skill 2026-12-22/witnessplay 2026-12-23/r-orch 2026-12-24/bpo -->
 <!-- research-experience:end -->
 
 ## 相关工作
