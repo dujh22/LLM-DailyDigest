@@ -191,7 +191,8 @@ toc = true
    - [实时全双工语音模型的后训练专家路由](../../updates/2026-11-03/#item-41) · 2026-11-03
    - [System-1 门控 System-2：以条件交互提升 AGI 扩展效率](../../updates/2026-10-30/#system-1-system-2-agi) · 2026-10-30
    - [单一紧凑解码器联合决策辅助时机与记忆提示生成](../../updates/2026-10-30/#item-31) · 2026-10-30
-6. **异步分层控制**：实时智能体应让快层持续运行，按错误可修正性异步选择慢层指导或接管，优先保留局部正确轨迹并蒸馏有效干预；稀疏漂移可定向恢复不确定性，停滞须硬预算兜底。
+6. **异步分层控制**：快层持续运行，按可修正性异步选慢层指导或接管并保留局部轨迹、蒸馏干预；漂移定向恢复、停滞硬预算兜底。全双工与打断响应可由感知执行解耦、快慢共享上下文免训练获得。
+   - [MiniSkydive：免训练全双工实时桌面智能体](../../updates/2026-12-24/#miniskydive) · 2026-12-24
    - [COBIR：反事实干预模式路由](../../updates/2026-12-18/#cobir) · 2026-12-18
    - [Glancer：完成与故障在线判定](../../updates/2026-12-17/#glancer) · 2026-12-17
    - [HabitController：亚线性不确定性唤醒](../../updates/2026-12-15/#habitcontroller) · 2026-12-15
@@ -316,7 +317,7 @@ toc = true
     - [RELOAD：通过层循环扩展类型化决策模型推理](../../updates/2026-11-08/#reload) · 2026-11-08
 15. **日志反馈校准**：只有已选动作反馈时，应采用适合日志化Bandit的评分规则训练决策头，避免把未观测候选当负例，并同步监控校准与选择性风险。
     - [基于日志化 Bandit 反馈学习校准决策头](../../updates/2026-11-13/#bandit) · 2026-11-13
-<!-- experience-seen: 2026-12-17/glancer 2026-12-17/item-72 2026-12-17/item-99 2026-12-17/jina-decision-v1 2026-12-17/lingdt-decision-extract 2026-12-17/nemotron-3-5-decision 2026-12-17/skipstop 2026-12-17/why-llm-routing-is-hard 2026-12-18/cobir 2026-12-19/j2list 2026-12-22/item-45 2026-12-22/order-blind 2026-12-23/jev 2026-12-24/workx -->
+<!-- experience-seen: 2026-12-17/glancer 2026-12-17/item-72 2026-12-17/item-99 2026-12-17/jina-decision-v1 2026-12-17/lingdt-decision-extract 2026-12-17/nemotron-3-5-decision 2026-12-17/skipstop 2026-12-17/why-llm-routing-is-hard 2026-12-18/cobir 2026-12-19/j2list 2026-12-22/item-45 2026-12-22/order-blind 2026-12-23/jev 2026-12-24/miniskydive 2026-12-24/workx -->
 <!-- research-experience:end -->
 
 ## 相关工作
