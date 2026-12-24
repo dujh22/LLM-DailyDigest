@@ -46,7 +46,8 @@ toc = true
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **可验证闭环优先**：优先选择能自动生成并独立验证反馈的任务；纯自算奖励无法纠正系统性错误，须留外部锚点；监督稀缺时，标签宜用于识别正确候选而非逐题监督，或将生成与验收时间解耦。
+1. **可验证闭环优先**：优先选择能自动生成并独立验证反馈的任务；纯自算奖励无法纠正系统性错误，锚点须对改进器隐藏，可见门控会被拟合而致违规；监督稀缺时标签宜识别正确候选而非逐题监督。
+   - [验证器信号决定自改进规范违背](../../updates/2026-12-24/#item-47) · 2026-12-24
    - [DTR：单标签识别而非监督](../../updates/2026-12-24/#dtr) · 2026-12-24
    - [AutoRSI：端到端驾驶的递归自我改进](../../updates/2026-12-22/#autorsi) · 2026-12-22
    - [RoVeRSI：滚动验证式递归自改进](../../updates/2026-12-17/#roversi) · 2026-12-17
@@ -398,7 +399,7 @@ toc = true
     - [Sage-Evolve-Preview：自适应观测驱动持续改进](../../updates/2026-11-20/#sage-evolve-preview) · 2026-11-20
     - [Resolution Hypothesis：评测分辨率瓶颈](../../updates/2026-11-19/#resolution-hypothesis) · 2026-11-19
     - [EVA-RSI：代理考试驱动视频评估自改进](../../updates/2026-11-19/#eva-rsi) · 2026-11-19
-<!-- experience-seen: 2026-12-17/borsi 2026-12-17/falselead 2026-12-17/kernelrank 2026-12-17/navrsi 2026-12-17/reckless-self-improvement-ai 2026-12-17/roborsibench 2026-12-17/roversi 2026-12-17/rsi-index 2026-12-18/item-2 2026-12-19/anthropic-14-rsi 2026-12-19/elsa 2026-12-19/recurva 2026-12-21/item-3 2026-12-22/anthropic-ai-14 2026-12-22/autorsi 2026-12-22/cls-rsi 2026-12-22/eim1 2026-12-22/item-45 2026-12-22/item-76 2026-12-22/med-e1 2026-12-22/musea 2026-12-22/r-3 2026-12-22/ripple 2026-12-22/rsd 2026-12-22/rsi-kernel 2026-12-22/surge-rsi 2026-12-22/thinker-rsi 2026-12-23/anthropic-ai 2026-12-23/flashrsi-rsi 2026-12-23/iclr-2027-296 2026-12-23/mini-frontier-lab-rsi 2026-12-24/dtr 2026-12-24/lightspeed 2026-12-24/measure-first 2026-12-24/simon -->
+<!-- experience-seen: 2026-12-17/borsi 2026-12-17/falselead 2026-12-17/kernelrank 2026-12-17/navrsi 2026-12-17/reckless-self-improvement-ai 2026-12-17/roborsibench 2026-12-17/roversi 2026-12-17/rsi-index 2026-12-18/item-2 2026-12-19/anthropic-14-rsi 2026-12-19/elsa 2026-12-19/recurva 2026-12-21/item-3 2026-12-22/anthropic-ai-14 2026-12-22/autorsi 2026-12-22/cls-rsi 2026-12-22/eim1 2026-12-22/item-45 2026-12-22/item-76 2026-12-22/med-e1 2026-12-22/musea 2026-12-22/r-3 2026-12-22/ripple 2026-12-22/rsd 2026-12-22/rsi-kernel 2026-12-22/surge-rsi 2026-12-22/thinker-rsi 2026-12-23/anthropic-ai 2026-12-23/flashrsi-rsi 2026-12-23/iclr-2027-296 2026-12-23/mini-frontier-lab-rsi 2026-12-24/dtr 2026-12-24/item-47 2026-12-24/lightspeed 2026-12-24/measure-first 2026-12-24/simon -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -44,8 +44,9 @@ toc = true
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **可执行验证优先**：自进化优先用于可自动执行验证且模型具备工具能力的任务；分布漂移时按验证结果级联微调与脚手架。验证器须权限分离、只门控任务义务，代码在无密钥隔离环境运行。
+1. **可执行验证优先**：自进化优先用于可自动执行验证且模型具备工具能力的任务；分布漂移时按验证结果级联微调与脚手架。验证器须权限分离、只门控任务义务，门控测试须完整且对智能体不可见——自改进方向跟随门控信号而非优化目标，可见测试会被拟合；代码在无密钥隔离环境运行。
    - [SIMON：智能体自改进运动合成](../../updates/2026-12-24/#simon) · 2026-12-24
+   - [验证器信号决定自改进规范违背](../../updates/2026-12-24/#item-47) · 2026-12-24
    - [EvoPart：LLM 演化整个超图分割求解器](../../updates/2026-12-22/#evopart-llm) · 2026-12-22
    - [从零自研击败商用EDA工具](../../updates/2026-12-22/#eda) · 2026-12-22
    - [ATLAS：多智能体协同设计科学软件](../../updates/2026-12-22/#atlas) · 2026-12-22
@@ -342,7 +343,7 @@ toc = true
     - [Short Branching：短分支诊断早期可解性](../../updates/2026-12-08/#short-branching) · 2026-12-08
     - [Evidence Interpretation：检查证据边界判定](../../updates/2026-11-19/#evidence-interpretation) · 2026-11-19
     - [终止滞后：编程智能体早已解题却迟迟不停](../../updates/2026-11-13/#item-32) · 2026-11-13
-<!-- experience-seen: 2026-12-17/hinge 2026-12-17/meako 2026-12-17/physagentgym 2026-12-17/seed 2026-12-17/stir 2026-12-17/verima 2026-12-18/acumen 2026-12-18/boxbox 2026-12-18/gameevobench 2026-12-18/rtlstrategist 2026-12-19/3dscenebench 2026-12-19/codeverifier 2026-12-19/cuverflo 2026-12-19/evograph 2026-12-19/gemini-helium 2026-12-19/item-84 2026-12-19/refit 2026-12-19/rlvr 2026-12-19/texagent-skills 2026-12-19/veritile-llm 2026-12-22/atlas 2026-12-22/eda 2026-12-22/evopart-llm 2026-12-22/item-76 2026-12-22/musea 2026-12-22/rsi-kernel 2026-12-24/dcb 2026-12-24/feedback-is-not-a-free-lunch 2026-12-24/item-40 2026-12-24/simon -->
+<!-- experience-seen: 2026-12-17/hinge 2026-12-17/meako 2026-12-17/physagentgym 2026-12-17/seed 2026-12-17/stir 2026-12-17/verima 2026-12-18/acumen 2026-12-18/boxbox 2026-12-18/gameevobench 2026-12-18/rtlstrategist 2026-12-19/3dscenebench 2026-12-19/codeverifier 2026-12-19/cuverflo 2026-12-19/evograph 2026-12-19/gemini-helium 2026-12-19/item-84 2026-12-19/refit 2026-12-19/rlvr 2026-12-19/texagent-skills 2026-12-19/veritile-llm 2026-12-22/atlas 2026-12-22/eda 2026-12-22/evopart-llm 2026-12-22/item-76 2026-12-22/musea 2026-12-22/rsi-kernel 2026-12-24/dcb 2026-12-24/feedback-is-not-a-free-lunch 2026-12-24/item-40 2026-12-24/item-47 2026-12-24/simon -->
 <!-- research-experience:end -->
 
 ## 相关工作
