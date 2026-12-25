@@ -110,7 +110,9 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
    - [Reglos：递归自我改进的自演化个人记忆智能体](../../updates/2026-11-05/#reglos) · 2026-11-05
    - [CMU开源Hermit：统一Harness层RSI与持续学习框架](../../updates/2026-10-30/#cmu-hermit-harness-rsi) · 2026-10-30
    - [TTME：测试时记忆演化以更低成本助力科学发现](../../updates/2026-10-29/#ttme) · 2026-10-29
-3. **经验验真再入库**：经验入库须经执行、溯源、留出证伪、对照与反复核验，且同验有效性、局部性与泛化性，均值提升不足为永久保留之据；失败轨迹可拆出已验证局部成功，用反事实区分假设缺陷与执行干扰。资产与假设分层存放，按后续效用分配信用并保留版本。
+3. **经验验真再入库**：经验入库须经执行、溯源、留出证伪、对照与反复核验，且同验有效性、局部性与泛化性，均值提升不足为永久保留之据；技能准入与退役均须凭随机扣留式任务匹配对照与随时有效置信界裁定，稀疏使用、乐观反馈与路由变化会使持续评测失效、有害技能被悄然锁存，过期的已验证经验更会抑制人工核查而静默致持久损害。失败轨迹可拆出已验证局部成功，用反事实区分假设缺陷与执行干扰。资产与假设分层存放，按后续效用分配信用并保留版本。
+   - [PAWL：随时有效的技能库看门狗](../../updates/2026-12-25/#pawl) · 2026-12-25
+   - [局部漂移下记忆卡的选择性更新](../../updates/2026-12-25/#item-55) · 2026-12-25
    - [CoMATE：证据接地的跨轨迹记忆合并](../../updates/2026-12-25/#comate) · 2026-12-25
    - [SPIRE：恢复经验同时改进技能与策略](../../updates/2026-12-24/#spire) · 2026-12-24
    - [SMASH：会话超图结构化记忆](../../updates/2026-12-24/#smash) · 2026-12-24
@@ -476,6 +478,7 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
     - [CoworkOS：面向真实世界自动化的长程智能体协作框架](../../updates/2026-11-04/#coworkos) · 2026-11-04
     - [CORAL：面向长程智能体的认知资源自分配](../../updates/2026-10-30/#coral) · 2026-10-30
 11. **增益归因控制噪声**：评估更新须用细粒度行为检查、配对重复、置换对照与样本外验证校准噪声，分开评测提议与选择。统一基线和成本，测自主/引导执行及技能发现到执行的转化，分解组件边际贡献。
+    - [PAWL：随时有效的技能库看门狗](../../updates/2026-12-25/#pawl) · 2026-12-25
     - [VIVID：细粒度轨迹记忆自蒸馏](../../updates/2026-12-24/#vivid) · 2026-12-24
     - [执行轨迹聚类发现循环任务](../../updates/2026-12-24/#item-37) · 2026-12-24
     - [R²Orch：技能撤除驱动的递归自我对弈](../../updates/2026-12-23/#r-orch) · 2026-12-23
@@ -534,7 +537,8 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
     - [SwarmRSI：共享失败经验驱动科研智能体群递归自我改进](../../updates/2026-11-05/#swarmrsi) · 2026-11-05
     - [Group-Evolving Agents：经验共享驱动的开放式群体自进化](../../updates/2026-11-04/#group-evolving-agents) · 2026-11-04
     - [EvoTeam：通过团队演化增强多智能体协作](../../updates/2026-10-30/#evoteam) · 2026-10-30
-13. **版本化原子更新**：生产更新应拆成可回滚局部编辑，绑定作用域、谱系、接口版本与失效条件；每次交接以可执行契约验证资格与连续性，并用历史回放测试跨任务延迟退化。
+13. **版本化原子更新**：生产更新应拆成可回滚局部编辑，绑定作用域、谱系、接口版本与失效条件；环境规则局部漂移时宜以子句级触发仅更新受影响条目，干净隔离变化，避免照搬过期记忆静默出错并弄脏后端状态；每次交接以可执行契约验证资格与连续性，并用历史回放测试跨任务延迟退化。
+    - [局部漂移下记忆卡的选择性更新](../../updates/2026-12-25/#item-55) · 2026-12-25
     - [TENET：可执行契约保留能力](../../updates/2026-12-19/#tenet) · 2026-12-19
     - [EvoGraph：历史感知的作用域技能演化](../../updates/2026-12-19/#evograph) · 2026-12-19
     - [AlphaPoké：实战复盘式脚手架进化](../../updates/2026-12-19/#alphapok) · 2026-12-19
@@ -596,7 +600,7 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
     - [智能体机器人自学习中的模型、技能、反馈与课程控制研究](../../updates/2026-11-12/#item-202) · 2026-11-12
     - [SARBLOH：空间感知主导 ARC-AGI-3 交互推理](../../updates/2026-11-06/#sarbloh-arc-agi-3) · 2026-11-06
     - [Reviso：面向视频字幕生成的优先级引导主动观察](../../updates/2026-11-04/#reviso) · 2026-11-04
-<!-- experience-seen: 2026-12-18/acumen 2026-12-18/evimem 2026-12-18/evoinf 2026-12-18/item-2 2026-12-18/item-36 2026-12-18/mojo 2026-12-18/penro-loop 2026-12-18/prism-ds 2026-12-18/verge-mem 2026-12-19/alphapok 2026-12-19/evograph 2026-12-19/memdirector 2026-12-19/skillzip-pro-max 2026-12-19/subtlelens 2026-12-19/tenet 2026-12-19/texagent-skills 2026-12-19/triloupe 2026-12-19/vam 2026-12-22/aals-1t 2026-12-22/aeb 2026-12-22/cls-rsi 2026-12-22/eca 2026-12-22/egm 2026-12-22/harness 2026-12-22/item-56 2026-12-22/latch 2026-12-22/med-e1 2026-12-22/memdelta-delta 2026-12-22/reinforcement-learning-for-ai-agents-wit 2026-12-22/repeatmem 2026-12-22/ripple 2026-12-22/scale 2026-12-22/solm-llm 2026-12-23/flashrsi-rsi 2026-12-23/iclr-2027-296 2026-12-23/r-orch 2026-12-24/dcb 2026-12-24/experience-guided-behavior-adaptation 2026-12-24/item-37 2026-12-24/memorax-w1-rl 2026-12-24/simon 2026-12-24/skill-coe 2026-12-24/smash 2026-12-24/spire 2026-12-24/vivid 2026-12-25/adamem 2026-12-25/comate 2026-12-25/ema 2026-12-25/mem-gepa 2026-12-25/memap 2026-12-25/rmmmchm-rag 2026-12-25/tbs -->
+<!-- experience-seen: 2026-12-18/acumen 2026-12-18/evimem 2026-12-18/evoinf 2026-12-18/item-2 2026-12-18/item-36 2026-12-18/mojo 2026-12-18/penro-loop 2026-12-18/prism-ds 2026-12-18/verge-mem 2026-12-19/alphapok 2026-12-19/evograph 2026-12-19/memdirector 2026-12-19/skillzip-pro-max 2026-12-19/subtlelens 2026-12-19/tenet 2026-12-19/texagent-skills 2026-12-19/triloupe 2026-12-19/vam 2026-12-22/aals-1t 2026-12-22/aeb 2026-12-22/cls-rsi 2026-12-22/eca 2026-12-22/egm 2026-12-22/harness 2026-12-22/item-56 2026-12-22/latch 2026-12-22/med-e1 2026-12-22/memdelta-delta 2026-12-22/reinforcement-learning-for-ai-agents-wit 2026-12-22/repeatmem 2026-12-22/ripple 2026-12-22/scale 2026-12-22/solm-llm 2026-12-23/flashrsi-rsi 2026-12-23/iclr-2027-296 2026-12-23/r-orch 2026-12-24/dcb 2026-12-24/experience-guided-behavior-adaptation 2026-12-24/item-37 2026-12-24/memorax-w1-rl 2026-12-24/simon 2026-12-24/skill-coe 2026-12-24/smash 2026-12-24/spire 2026-12-24/vivid 2026-12-25/adamem 2026-12-25/comate 2026-12-25/ema 2026-12-25/item-55 2026-12-25/mem-gepa 2026-12-25/memap 2026-12-25/pawl 2026-12-25/rmmmchm-rag 2026-12-25/tbs -->
 <!-- research-experience:end -->
 
 ## 相关工作

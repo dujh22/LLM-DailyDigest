@@ -88,7 +88,8 @@ toc = true
    - [OriGent：可执行硬件环境合成](../../updates/2026-12-01/#origent) · 2026-12-01
    - [LegoEnv：通过模块化重组实现智能体环境自演化](../../updates/2026-11-03/#legoenv) · 2026-11-03
    - [从手工到自进化：Agent 环境扩展五篇论文](../../updates/2026-10-30/#agent) · 2026-10-30
-4. **闭环环境修复**：环境上线前应用探测执行、质量锚点和对抗审计排查缺陷；按错误的反事实影响排序修复，并将成功与修复经验沉淀为随证据精炼或退役的模板与条件规则，训练中异步修补验证器。
+4. **闭环环境修复**：环境上线前用探测执行、质量锚点、对抗审计排查缺陷；按反事实影响排序修复，训练中异步修补验证器。沉淀的经验模板须带显式适用边界、子句级触发范围化更新，过期「已验证」抑制复核、静默致损。
+   - [局部漂移下记忆卡的选择性更新](../../updates/2026-12-25/#item-55) · 2026-12-25
    - [CSForge：自动构建可验证科研环境](../../updates/2026-12-23/#csforge) · 2026-12-23
    - [VibeArena：代码构建的自进化可执行世界](../../updates/2026-12-22/#vibearena) · 2026-12-22
    - [AuraWorld：智能体审修式世界演化](../../updates/2026-12-17/#auraworld) · 2026-12-17
@@ -229,7 +230,7 @@ toc = true
     - [MobileGym-Lite：完整覆盖与功能裁剪](../../updates/2026-11-19/#mobilegym-lite) · 2026-11-19
     - [RISE：全图交互环境扩展](../../updates/2026-11-17/#rise) · 2026-11-17
     - [EnvOpt：自动优化智能体的固定环境](../../updates/2026-11-06/#envopt) · 2026-11-06
-<!-- experience-seen: 2026-12-18/aoe 2026-12-18/apriel-agent 2026-12-18/cirrus-search 2026-12-19/3dscenebench 2026-12-19/amma 2026-12-22/code2anything 2026-12-22/intellect-4 2026-12-22/prime 2026-12-22/rte 2026-12-22/vibearena 2026-12-22/witnessplay 2026-12-22/worldopd 2026-12-23/csforge 2026-12-23/llscenes-3d 2026-12-25/cdup 2026-12-25/metaenv 2026-12-25/s1bylsense-s1 2026-12-25/tracecraft -->
+<!-- experience-seen: 2026-12-18/aoe 2026-12-18/apriel-agent 2026-12-18/cirrus-search 2026-12-19/3dscenebench 2026-12-19/amma 2026-12-22/code2anything 2026-12-22/intellect-4 2026-12-22/prime 2026-12-22/rte 2026-12-22/vibearena 2026-12-22/witnessplay 2026-12-22/worldopd 2026-12-23/csforge 2026-12-23/llscenes-3d 2026-12-25/cdup 2026-12-25/item-55 2026-12-25/metaenv 2026-12-25/s1bylsense-s1 2026-12-25/tracecraft -->
 <!-- research-experience:end -->
 
 ## 相关工作

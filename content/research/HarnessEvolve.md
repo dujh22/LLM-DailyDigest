@@ -45,8 +45,9 @@ toc = true
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **模型接口耦合**：固定模型跨Harness比较混淆接口上限与策略适配；报告同接口横比、跨模型跨预算迁移矩阵。选对脚手架收益可超换模型；复用评测等预算同迁经验，训练保留多种编排。
+1. **模型接口耦合**：固定模型跨Harness比较混淆接口上限与策略适配；报告同接口横比、跨模型跨预算迁移矩阵。选对脚手架收益可超换模型；缺快验证新域极简外壳常胜，专用框架须证增益。
    - [Model and Harness：反事实回放归因与框架修复](../../updates/2026-12-25/#model-and-harness) · 2026-12-25
+   - [Freehand：极简外壳胜过专用逆合成框架](../../updates/2026-12-25/#freehand) · 2026-12-25
    - [搜索脚手架何时重要：模型与预算双维评测](../../updates/2026-12-24/#item-40) · 2026-12-24
    - [FT-Eval：脚手架跨模型可迁移性评测](../../updates/2026-12-22/#ft-eval) · 2026-12-22
    - [acumen：迭代评测优化包专属技能](../../updates/2026-12-18/#acumen) · 2026-12-18
@@ -517,7 +518,7 @@ toc = true
     - [智能体恢复审计：公开报告证据评估](../../updates/2026-11-24/#item-60) · 2026-11-24
     - [AgentFaultBench：状态验证式故障恢复评测](../../updates/2026-11-17/#agentfaultbench) · 2026-11-17
     - [ReTrace：以目标导向动作重放评测计算机操作智能体恢复能力](../../updates/2026-11-04/#retrace) · 2026-11-04
-<!-- experience-seen: 2026-12-18/acumen 2026-12-18/ageval 2026-12-18/athena 2026-12-18/boxbox 2026-12-18/mojo 2026-12-18/rtlstrategist 2026-12-19/agent-365 2026-12-19/alphapok 2026-12-19/autocv-bench 2026-12-19/cuverflo 2026-12-19/keel 2026-12-19/lexbench-web-fetch 2026-12-19/recurva 2026-12-19/self-induced-livelock 2026-12-19/subtlelens 2026-12-22/code2anything 2026-12-22/ft-eval 2026-12-22/item-68 2026-12-22/o-machine 2026-12-22/ras 2026-12-22/reinforcement-learning-for-ai-agents-wit 2026-12-22/rhe 2026-12-22/vharness 2026-12-24/item-40 2026-12-24/loop-rsi 2026-12-25/diffscope 2026-12-25/item-45 2026-12-25/model-and-harness 2026-12-25/onecritic-rl -->
+<!-- experience-seen: 2026-12-18/acumen 2026-12-18/ageval 2026-12-18/athena 2026-12-18/boxbox 2026-12-18/mojo 2026-12-18/rtlstrategist 2026-12-19/agent-365 2026-12-19/alphapok 2026-12-19/autocv-bench 2026-12-19/cuverflo 2026-12-19/keel 2026-12-19/lexbench-web-fetch 2026-12-19/recurva 2026-12-19/self-induced-livelock 2026-12-19/subtlelens 2026-12-22/code2anything 2026-12-22/ft-eval 2026-12-22/item-68 2026-12-22/o-machine 2026-12-22/ras 2026-12-22/reinforcement-learning-for-ai-agents-wit 2026-12-22/rhe 2026-12-22/vharness 2026-12-24/item-40 2026-12-24/loop-rsi 2026-12-25/diffscope 2026-12-25/freehand 2026-12-25/item-45 2026-12-25/model-and-harness 2026-12-25/onecritic-rl -->
 <!-- research-experience:end -->
 
 ## 相关工作
