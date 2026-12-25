@@ -71,11 +71,11 @@ reused_by = []     # 被哪些 content/research 研究二次利用，如 ['Evolv
 
 - 识别出"自改进的治理级测量"（governance-grade measurement of self-improvement）是该领域最未被充分研究的空白——即如何提供可审计的证据证明训练循环未超过特定改进阈值，这对可信的减缓（slowdown）提案至关重要。
 
-**Q2**: 有哪些相关研究？
+#### **Q2**: 有哪些相关研究？
 
 与本文主题**递归自改进（Recursive Self-Improvement, RSI）**相关的研究可从以下六个维度系统梳理，均基于论文第1-7章的文献综述：
 
-### 1. 理论基础与早期构想
+##### 1. 理论基础与早期构想
 
 | 研究                       | 核心贡献                                                     |
 | -------------------------- | ------------------------------------------------------------ |
@@ -83,7 +83,7 @@ reused_by = []     # 被哪些 content/research 研究二次利用，如 ['Evolv
 | **Schmidhuber (2003)** [2] | Gödel Machines：可证明最优的自我改进通用问题解决器，首次形式化自指性优化 |
 | **Schaul (2024)** [185]    | "Boundless Socratic Learning"：提出自我改进持续进行的条件（反馈充分性、经验覆盖度、容量充足） |
 
-### 2. 部署时自进化（Deployment-time Self-Evolution）
+##### 2. 部署时自进化（Deployment-time Self-Evolution）
 
 **输出精炼与自我纠正：**
 
@@ -103,7 +103,7 @@ reused_by = []     # 被哪些 content/research 研究二次利用，如 ['Evolv
 
 - 近期87篇论文的快速增长线程（§3.4），包括查询特定自适应训练与记忆固化机制
 
-### 3. 训练时自迭代（Training-time Self-Iteration）
+##### 3. 训练时自迭代（Training-time Self-Iteration）
 
 **自举与自奖励：**
 
