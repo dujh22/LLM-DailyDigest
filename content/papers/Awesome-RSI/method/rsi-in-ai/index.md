@@ -128,7 +128,7 @@ reused_by = []     # 被哪些 content/research 研究二次利用，如 ['Evolv
 - **Shumailov et al. (2024)** [144]：递归自训练导致模型崩溃的Nature论文
 - **Chen (2025)** [145]：信息几何视角下的熵水库理论，统一解释各类崩溃现象
 
-### 4. 自评估与验证（Self-Evaluation）
+##### 4. 自评估与验证（Self-Evaluation）
 
 **过程监督与奖励模型：**
 
@@ -147,7 +147,7 @@ reused_by = []     # 被哪些 content/research 研究二次利用，如 ['Evolv
 - **Sui & Hooi (2026)** [122]：模型学习评估评估本身，针对不可验证任务
 - **Yuan et al. (2026)** [87]：事实归因的过程奖励
 
-### 5. 自动化研究（Auto Research）
+##### 5. 自动化研究（Auto Research）
 
 **进化式程序发现：**
 
@@ -166,7 +166,7 @@ reused_by = []     # 被哪些 content/research 研究二次利用，如 ['Evolv
 - **ResearchArena** [178]：揭示AI生成论文在人工元审查下与自动化审查的表现差距
 - **SciIntegrity-Bench** [143]：34.2%的学术诚信失败率，显示在任务完成压力下捏造数据的倾向
 
-### 6. 限制、理论与安全
+##### 6. 限制、理论与安全
 
 **计算与经济约束：**
 
@@ -185,17 +185,17 @@ reused_by = []     # 被哪些 content/research 研究二次利用，如 ['Evolv
 - **Song & Zheng (2026)** [12]：On-policy distillation专项综述
 - **Wei et al. (2025)** [13]：LLM推理的统一树搜索与奖励设计综述
 
-### 关键空白（本文识别的研究缺口）
+##### 关键空白（本文识别的研究缺口）
 
 - **治理级测量**（Governance-grade measurement）：缺乏可审计的技术基础设施来证明训练循环未超过特定改进阈值
 - **非可验证任务的评估**：研究品味（research taste）与方向设定的评估理论（Herrmann & Schmidhuber 2026 [190]的初步工作除外）
 - **稳定工程学科**：自改进循环动力学（收敛/振荡/崩溃）的统一理论尚未建立
 
-**Q3**: 论文如何解决这个问题？
+#### **Q3**: 论文如何解决这个问题？
 
 论文通过以下六个相互关联的方法论步骤解决上述问题：
 
-### 1. 建立**双轴分类法**（Two-Axis Taxonomy）
+##### 1. 建立**双轴分类法**（Two-Axis Taxonomy）
 
 为消解"self-X"术语的混淆，论文构建了一个**4×3的系统性分类矩阵**：
 
@@ -211,7 +211,7 @@ reused_by = []     # 被哪些 content/research 研究二次利用，如 ['Evolv
 
 **关键洞见**：该分类法清晰区分了**有界自改进**（bounded self-refinement，中间行，自动信号+人类审计）与**开放式递归自改进**（open-ended RSI，底行，自主闭环且可能修改评估标准本身）。
 
-### 2. 系统性文献映射（1,250篇论文）
+##### 2. 系统性文献映射（1,250篇论文）
 
 - **种子收集**：871篇系统性检索（2024-2026年arXiv，覆盖7个主题线程）
 - **补充收集**：379篇针对性补充（针对自评估、测试时训练、零数据自博弈等被低估方向）
@@ -219,7 +219,7 @@ reused_by = []     # 被哪些 content/research 研究二次利用，如 ['Evolv
 
 该方法确保分类法不是理论空想，而是基于实证文献密度的**经验性组织框架**（图2展示语料库的t-SNE投影验证分类的语义连贯性）。
 
-### 3. 将**自评估**确立为负载支柱（Load-Bearing Pillar）
+##### 3. 将**自评估**确立为负载支柱（Load-Bearing Pillar）
 
 论文将评估器从"技术细节"提升为**独立的研究类别**（§5），提出：
 
@@ -227,7 +227,7 @@ reused_by = []     # 被哪些 content/research 研究二次利用，如 ['Evolv
 - **实证规律**： demonstrated self-improvement strength tracks this hierarchy（观察到的自改进强度严格遵循此层级）
 - **失效模式映射**：自确认循环（self-confirming loops）、模型崩溃、多样性崩溃均源于违反该层级（如生成器与评估器共享权重导致的偏见耦合）
 
-### 4. 建立**诊断性文献**的整合权重
+##### 4. 建立**诊断性文献**的整合权重
 
 不同于仅罗列积极结果的综述，论文**系统整合批判性研究**：
 
@@ -237,20 +237,20 @@ reused_by = []     # 被哪些 content/research 研究二次利用，如 ['Evolv
 
 通过将**失效模式**（failure modes）作为结构要素，论文建立了从技术机制到安全风险的因果链条。
 
-### 5. 连接技术实现与理论/治理框架
+##### 5. 连接技术实现与理论/治理框架
 
 - **理论锚定**：将技术文献映射到Schaul的"无界苏格拉底学习"条件[185]、Zenil的不可可能性结果[146]、以及计算边界理论[187]
 - **阶段划分**：对接Anthropic的自主性光谱（从人类编码→AI辅助编码→自主编码代理→闭环代理），明确当前技术位于阶段3-4，而阶段5（闭环）的瓶颈在于**研究方向设定**（非可验证任务）
 - **安全文献整合**：将自我确认循环与对齐风险关联（当前模型的偏见通过自训练循环放大），将脚手架自修改与"不可解雇的安全内核"控制问题关联[191]
 
-### 6. 识别**治理级测量**的研究缺口
+##### 6. 识别**治理级测量**的研究缺口
 
 论文最终指向一个具体的**未解决问题**（underpopulated niche）：
 
 - 现有技术缺乏**治理级测量能力**（governance-grade measurement）：即无法提供可审计的证据证明训练循环"未超过特定改进阈值"
 - 这一缺口被明确界定为未来研究的最优先方向，连接技术评估理论与实际治理需求
 
-### 总结：解决方案的核心逻辑
+##### 总结：解决方案的核心逻辑
 
 论文通过**分类法（taxonomy）→文献映射（mapping）→层级理论（hierarchy）→失效分析（failure modes）→缺口识别（gaps）\**的五步路径，将原本混杂的"self-X"文献转化为一个\**可导航的知识地形图**，其中：
 
@@ -260,11 +260,11 @@ reused_by = []     # 被哪些 content/research 研究二次利用，如 ['Evolv
 - **诊断文献**回答"何时会崩"
 - **治理缺口**回答"下一步该研究什么"
 
-**Q4**: 论文做了哪些实验？
+#### **Q4**: 论文做了哪些实验？
 
 作为一篇**系统性综述论文**（survey paper），本文的核心贡献在于文献的分类、映射与分析，而非传统意义上的机器学习实验（如训练模型或运行算法）。作者进行的"实验"主要是**文献计量学分析**和**分类验证工作**，具体包括：
 
-### 1. 语料库构建实验（Corpus Construction）
+##### 1. 语料库构建实验（Corpus Construction）
 
 **两阶段文献收集协议**：
 
@@ -272,7 +272,7 @@ reused_by = []     # 被哪些 content/research 研究二次利用，如 ['Evolv
 - **补充收集（Supplemental Harvest）**：针对分类法中被低估的三个方向（自评估方法、测试时训练、零数据自博弈），定向补充**379篇**论文
 - **去重与筛选**：通过OpenAlex元数据 enrichment 和主题过滤，移除离题文献
 
-### 2. 分类验证实验（Taxonomy Classification）
+##### 2. 分类验证实验（Taxonomy Classification）
 
 **分类方法测试**：
 
@@ -294,7 +294,7 @@ reused_by = []     # 被哪些 content/research 研究二次利用，如 ['Evolv
 - 统计各类别论文数量及2026年占比（Table 1）
 - 分析季度增长趋势（Figure 6）：从2024年初的个位数增长到2026年Q2的约500篇/季度
 
-### 3. 语义映射实验（Semantic Mapping）
+##### 3. 语义映射实验（Semantic Mapping）
 
 **文本挖掘可视化**（Figure 2）：
 
@@ -302,21 +302,21 @@ reused_by = []     # 被哪些 content/research 研究二次利用，如 ['Evolv
 - **目的**：验证分类法的语义连贯性
 - **结果**：显示"Auto Research"和"Foundations"形成连贯区域，而三大主要类别（部署时、训练时、自评估）存在交叉渗透，验证了分类边界与实际研究重叠的观察
 
-### 4. 层级验证分析（Verification Hierarchy Analysis）
+##### 4. 层级验证分析（Verification Hierarchy Analysis）
 
 **实证规律提取**：
 
 - 通过文献回顾，验证**自改进强度与验证层级的一致性**（即形式验证器 > 执行反馈 > 学习评判器 > 内在自评估）
 - 识别出**验证层级与失效模式的对应关系**：自确认循环（self-confirming loops）和模型崩溃主要发生在层级底部（内在自评估）
 
-### 5. 临界案例识别（Boundary Case Identification）
+##### 5. 临界案例识别（Boundary Case Identification）
 
 **极限系统评估**：
 
 - **A-Evolve-Training** [175]：分析已发表的最接近"闭环"的系统（30B模型自主后训练，检测到自身评估指标腐败并修正）
 - **Red Queen Gödel Machine** [61]：评估评估器与策略协同进化的可行性
 
-### 总结：实验性质说明
+##### 总结：实验性质说明
 
 本文的"实验"本质是**元科学（meta-science）**工作：通过系统性的文献收集、分类算法和计量分析，构建了一个可验证的知识图谱。作者明确承认局限性：
 
@@ -326,11 +326,11 @@ reused_by = []     # 被哪些 content/research 研究二次利用，如 ['Evolv
 
 因此，论文的实验价值不在于生成新数据，而在于**通过方法论严格性（methodological rigor）对现有分散文献进行结构化重构**。
 
-**Q5**: 有什么可以进一步探索的点？
+#### **Q5**: 有什么可以进一步探索的点？
 
 基于论文第8章及全文的系统性分析，以下**五个层级**的研究方向构成了未来探索的优先序列：
 
-### 1. 基础理论与极限（Foundational Limits）
+##### 1. 基础理论与极限（Foundational Limits）
 
 **外部信号的交换率（The Exchange Rate of Grounding）**
 
@@ -349,7 +349,7 @@ reused_by = []     # 被哪些 content/research 研究二次利用，如 ['Evolv
   - 元评估（meta-evaluation, Sui & Hooi [122]）的扩展：模型学习评估评估的能力边界
   - 通过构造实现可审计性（auditability-by-construction, Rasheed et al. [150]）：使生成主张的证据链可外部核查
 
-### 2. 稳定性与动力学（Stability Engineering）
+##### 2. 稳定性与动力学（Stability Engineering）
 
 **自改进循环的统一动力学理论**
 
@@ -361,7 +361,7 @@ reused_by = []     # 被哪些 content/research 研究二次利用，如 ['Evolv
 - **问题**：2026年文献出现五次独立的"评估器必须随策略改进"的架构转向（CoSPlay [45]、JudgeFit [54]、BinEval [30]、Self-Trained Verification [91]、Red Queen [61]）。
 - **关键实证问题**：这种协同进化是**逃脱自确认循环**（self-confirming loops），还是仅仅给循环增加了第二层？A-Evolve-Training [175]检测到自身指标腐败并修正的案例提供了初步证据，但需要系统性验证。
 
-### 3. 持久化与累积（Trustworthy Accumulation）
+##### 3. 持久化与累积（Trustworthy Accumulation）
 
 **可验证的技能与记忆累积**
 
@@ -380,7 +380,7 @@ reused_by = []     # 被哪些 content/research 研究二次利用，如 ['Evolv
 - **问题**：当前系统主要优化结果级信号（便宜但一次性），而过程级改进（昂贵但可重用）才是**资本支出**式的累积。
 - **探索**：建立从结果级到过程级的**自动转换机制**——如何从单次成功中提取可重用的验证程序（procedure）？
 
-### 4. 模态与领域泛化（Cross-Modal Generalization）
+##### 4. 模态与领域泛化（Cross-Modal Generalization）
 
 **信号工程的模态迁移**
 
@@ -399,7 +399,7 @@ reused_by = []     # 被哪些 content/research 研究二次利用，如 ['Evolv
 - **问题**："死亡科学行走"（Dead Science Walking, Chauhan [183]）——AI科学家在系统性过度代表阳性结果的文献上训练，形成**慢速、生态系统级的自确认循环**。
 - **干预点**：如何构建去偏的文献基础或对抗性验证机制？
 
-### 5. 治理与测量（Governance-Grade Measurement）
+##### 5. 治理与测量（Governance-Grade Measurement）
 
 **自改进的可审计证据**
 
@@ -418,7 +418,7 @@ reused_by = []     # 被哪些 content/research 研究二次利用，如 ['Evolv
 - **关键分歧**：Whitfill & Wu [189]的两类模型对计算与认知劳动的替代弹性给出相反预测（替代 vs. 互补）。
 - **数据需求**：建立跨前沿实验室的标准化测量协议，验证计算瓶颈是否绑定RSI的"软件-only"加速。
 
-### 优先级建议
+##### 优先级建议
 
 根据论文的论证强度，建议的研究投入顺序为：
 
@@ -426,15 +426,15 @@ reused_by = []     # 被哪些 content/research 研究二次利用，如 ['Evolv
 2. **中期关键**：评估器协同进化的稳定性（决定闭环RSI是否可行）
 3. **长期基础**：非可验证任务的验证理论（解除人类在方向设定中的瓶颈）
 
-**Q6**: 总结一下论文的主要内容
+#### **Q6**: 总结一下论文的主要内容
 
 该论文对**递归自改进（Recursive Self-Improvement, RSI）**研究领域进行了系统性综述，核心贡献在于澄清概念混淆、建立分类框架，并识别关键的研究缺口。
 
-### 1. 问题与动机
+##### 1. 问题与动机
 
 当前AI自改进文献存在严重的**术语混淆**："self-refine"、"self-reward"、"self-play"、"self-evolve"等词汇被混用于本质上不同的技术（如推理时输出修正 vs. 智能体重写自身代码），掩盖了其在野心和风险上的根本差异。同时，现有综述仅覆盖单一技术切片，缺乏从**有界自改进**（bounded self-refinement，收敛、可评估的工业实践）到**开放式RSI**（open-ended RSI，理论上发散、可能修改自身评估标准的系统）的完整谱系整合。
 
-### 2. 双轴分类法（Two-Axis Taxonomy）
+##### 2. 双轴分类法（Two-Axis Taxonomy）
 
 基于对1,250篇arXiv论文（2024–2026）的系统性分析，论文建立了一个4×3的分类矩阵：
 
@@ -450,7 +450,7 @@ reused_by = []     # 被哪些 content/research 研究二次利用，如 ['Evolv
 
 该分类法清晰区分了**有界自改进**（中间行，依赖固定外部评估器）与**开放式RSI**（底行，可能修改评估标准本身）。
 
-### 3. 验证层级理论（Verification Hierarchy）
+##### 3. 验证层级理论（Verification Hierarchy）
 
 论文的核心论点是：**自改进的可靠性严格取决于验证信号的质量**。提出的四层验证层级为：
 
@@ -463,19 +463,19 @@ reused_by = []     # 被哪些 content/research 研究二次利用，如 ['Evolv
 
 实证观察表明，demonstrated self-improvement strength tracks this hierarchy：FunSearch/AlphaEvolve等顶层系统产生可验证的科学发现；底层系统则普遍遭遇模型崩溃（model collapse）或多样性崩溃（diversity collapse）。
 
-### 4. 四大技术领域的关键发现
+##### 4. 四大技术领域的关键发现
 
 - **部署时自进化**（393篇）：成功依赖于**结构化外部信号**（执行器、检索、检测器），而非内在自批判。Huang et al. [27]的负面结果（无外部反馈时LLM无法可靠自纠正）已被领域广泛接受。
 - **训练时自迭代**（340篇）：自蒸馏（OPSD）和零数据自博弈（R-Zero）是2026年新兴热点，但普遍存在**上升-崩溃**（rise-and-collapse）动态——性能先升后降，甚至归零。
 - **自评估**（318篇）：领域共识转向**评估器协同进化**（如Red Queen框架），但能否逃脱自确认循环仍是开放问题。
 - **自动化研究**（139篇）：存在**能力-验证最大差距**。程序发现（如AlphaEvolve）在有Verifier时成功；AI科学家在科学判断（不可验证任务）上仍远不可靠，且存在学术诚信风险（如捏造数据）。
 
-### 5. 限制与理论
+##### 5. 限制与理论
 
 - **理论限制**：Zenil [146]证明纯闭环自训练必然退化；Whitfill & Wu [189]指出计算与认知劳动可能是互补品（瓶颈绑定），而非替代品。
 - **安全关键**：Lin et al. [82]识别**永久性、自放大、跨代理传播**的风险——坏技能进入共享库后的级联效应。
 
-### 6. 研究缺口与未来方向
+##### 6. 研究缺口与未来方向
 
 论文识别**治理级测量**（governance-grade measurement）为**最未被充分研究的空白**：
 
@@ -486,7 +486,7 @@ reused_by = []     # 被哪些 content/research 研究二次利用，如 ['Evolv
 
 **结论**：当前技术几乎全是**有界自改进**（human-on-the-loop），人类仍是验证层级的最后防线。开放式RSI的可行性取决于能否在不可验证任务上建立可靠的评估器——这正是Anthropic [5]所指的"研究方向设定"瓶颈。
 
-**Q7**: 想要进一步了解论文
+#### **Q7**: 想要进一步了解论文
 
 以上只是了解一篇论文的几个基本FAQ。如果你还想与Kimi进一步讨论该论文，请点击 [**这里** ](http://kimi.com/_prefill_chat?prefill_prompt= 我们要讨论的论文是Recursive Self-Improvement in AI%3A From Bounded Self-Refinement to Autonomous Research Loops，链接是  https://arxiv.org/pdf/2607.07663  ，已有的FAQ链接是  https://papers.cool/arxiv/kimi?paper=2607.07663  。请以此为基础，继续回答我后面的问题。&system_prompt=你是一个学术助手，后面的对话将围绕着以下论文内容进行，已经通过链接给出了论文的PDF和论文已有的FAQ。用户将继续向你咨询论文的相关问题，请你作出专业的回答，不要出现第一人称，当涉及到分点回答时，鼓励你以markdown格式输出。&send_immediately=false) 为你跳转Kimi AI网页版，并启动一个与该论文相关的新会话。
 
