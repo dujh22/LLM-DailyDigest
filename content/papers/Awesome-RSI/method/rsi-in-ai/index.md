@@ -18,8 +18,8 @@ reused_by = []     # 被哪些 content/research 研究二次利用，如 ['Evolv
 ## 论文信息
 
 - **论文**：https://arxiv.org/abs/2607.07663v2
-- **代码**：
-- **作者 / 机构 / 发表**：
+- **代码**：https://github.com/deepgrounding/recursive-self-improvement
+- **作者 / 机构 / 发表**：DeepGrounding
 - **所属研究**：[Awesome-RSI](/research/awesome-rsi/) · method（方法）
 
 ## 论文要点
@@ -33,6 +33,13 @@ reused_by = []     # 被哪些 content/research 研究二次利用，如 ['Evolv
 #### 关键结果
 
 #### 局限
+
+#### 其他
+
+1. 研究来自DeepGrounding，是一家独立研究机构，致力于研究随着规划时程不断延长，自我改进的 AI 系统如何保持诚实、校准良好并发挥实用价值。可通过https://deepgrounding.org/ 追其最新的相关研究
+   1. AI 中的递归式自我改进：对 1,250 篇 arXiv 论文（2024–2026）进行综述，区分有界自我精炼——收敛、可评估且已成为工业实践——与开放式递归自我改进，并将自我评估视为其他循环赖以成立的类别：每个改进循环都意味着某种信号可以替代人类判断。[arXiv:2607.07663](https://arxiv.org/abs/2607.07663)[代码和数据](https://github.com/deepgrounding/recursive-self-improvement)
+   2. 校准下限：在中小规模下，格式修复可能伪装成自我纠正：LLM 自我修订所报告的增益，往往源于答案变得可提取，而非推理能力提升。我们分解了这一效应并进行因果检验，结果显示，在能力较强的模型规模下，格式效应占主导；而真正发生在内容层面的变化则集中于下限规模，且往往有害。[arXiv:2608.04355](https://arxiv.org/abs/2608.04355)[代码与数据](https://github.com/deepgrounding/calibration-floor)
+   3. 地平线鸿沟 对 1,547 篇 arXiv 论文（2024–2026）的综述，梳理该领域对单步模型能力与可靠完成长时程任务之间鸿沟的应对，涵盖规划、记忆、执行、训练与评估。[arXiv:2608.06663](https://arxiv.org/abs/2608.06663)[代码与数据](https://github.com/deepgrounding/long-horizon-task)
 
 ### AI总结
 
