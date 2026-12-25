@@ -123,7 +123,8 @@ EvolveLLM 是关于**大语言模型自我进化 / 自我改进**的通用研究
    - [Recursa：递归自我改进的基础模型系统](../../updates/2026-11-06/#recursa) · 2026-11-06
    - [跨任务耦合驱动无监督 RLVR 策略坍缩](../../updates/2026-10-29/#rlvr) · 2026-10-29
    - [CaLLM：基于非参数适配器路由的持续适应](../../updates/2026-10-29/#callm) · 2026-10-29
-5. **巩固与能力回放**：持续更新要先区分表征平移、读出错配、塑性丧失与真实遗忘，用跨任务切线几何预判脆弱能力；熵梯度在深层跨任务对齐是遗忘根因，以熵正交投影、输出回放或梯度技能分解保护旧能力。
+5. **巩固与能力回放**：持续更新先区分表征平移、读出错配、塑性丧失与真实遗忘；遗忘取决于新任务梯度在旧敏感参数的集中度而非共享，可按近期梯度主导方向在线预测，以投影或回放保护旧能力。
+   - [DiGPro：主导方向梯度投影抗遗忘](../../updates/2026-12-25/#digpro) · 2026-12-25
    - [L-IPG：熵正交投影防跨任务坍缩](../../updates/2026-12-22/#l-ipg) · 2026-12-22
    - [Tangent Geometry：切线几何预判微调遗忘](../../updates/2026-12-19/#tangent-geometry) · 2026-12-19
    - [GSD：梯度技能方向防遗忘](../../updates/2026-12-17/#gsd) · 2026-12-17
@@ -274,7 +275,7 @@ EvolveLLM 是关于**大语言模型自我进化 / 自我改进**的通用研究
     - [CoEvoBench：模型与脚手架协同演化](../../updates/2026-11-23/#coevobench) · 2026-11-23
     - [Piccolo：模型数据协同自进化](../../updates/2026-11-20/#piccolo) · 2026-11-20
     - [Evo²：权重与Harness协同进化](../../updates/2026-11-20/#evo-harness) · 2026-11-20
-<!-- experience-seen: 2026-12-17/coordinate-mortality 2026-12-17/evodrl 2026-12-17/gsd 2026-12-17/hebbian-update 2026-12-17/mbcc 2026-12-17/rulezero 2026-12-17/sage-evolve 2026-12-17/when-does-continual-learning-require-lea 2026-12-17/wsp 2026-12-19/filter-learn-anchor 2026-12-19/item-95 2026-12-19/kwen 2026-12-19/safer 2026-12-19/tangent-geometry 2026-12-21/item-3 2026-12-22/evera 2026-12-22/groupot 2026-12-22/item-67 2026-12-22/l-ipg 2026-12-22/r-3 2026-12-22/ripple 2026-12-22/rsd 2026-12-22/skill 2026-12-24/dtr 2026-12-24/experience-guided-behavior-adaptation 2026-12-24/looped-llm -->
+<!-- experience-seen: 2026-12-19/filter-learn-anchor 2026-12-19/item-95 2026-12-19/kwen 2026-12-19/safer 2026-12-19/tangent-geometry 2026-12-21/item-3 2026-12-22/evera 2026-12-22/groupot 2026-12-22/item-67 2026-12-22/l-ipg 2026-12-22/r-3 2026-12-22/ripple 2026-12-22/rsd 2026-12-22/skill 2026-12-24/dtr 2026-12-24/experience-guided-behavior-adaptation 2026-12-24/looped-llm 2026-12-25/digpro -->
 <!-- research-experience:end -->
 
 ## 相关工作

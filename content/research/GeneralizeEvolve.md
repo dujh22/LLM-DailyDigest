@@ -101,7 +101,8 @@ toc = true
    - [Meta提出路由式持续学习架构Routed CL](../../updates/2026-11-03/#meta-routed-cl) · 2026-11-03
    - [CaRE：扩展至300+任务的持续学习架构](../../updates/2026-11-03/#care-300) · 2026-11-03
    - [CaLLM：基于非参数适配器路由的持续适应](../../updates/2026-10-29/#callm) · 2026-10-29
-4. **更新前控险后巩固**：持续更新前先界定行为变化、分布重叠与覆盖风险；更新中按技能方向、坐标冲突或跨任务熵梯度对齐做定向投影保护，以表征几何预警泛化停滞；更新后回放并验域外累积能力。
+4. **更新前控险后巩固**：更新前界定行为变化、分布重叠与覆盖风险；更新中按技能方向、坐标冲突、熵梯度或近期梯度主导方向（无需旧数据）定向投影，以几何预警泛化停滞；更新后回放验域外累积。
+   - [DiGPro：主导方向梯度投影抗遗忘](../../updates/2026-12-25/#digpro) · 2026-12-25
    - [L-IPG：熵正交投影防跨任务坍缩](../../updates/2026-12-22/#l-ipg) · 2026-12-22
    - [Tangent Geometry：切线几何预判微调遗忘](../../updates/2026-12-19/#tangent-geometry) · 2026-12-19
    - [R2G：结构排斥加速顿悟泛化](../../updates/2026-12-17/#r2g) · 2026-12-17
@@ -330,7 +331,7 @@ toc = true
     - [SelfImprove-Bench：自改进智能体泛化能力评测](../../updates/2026-11-06/#selfimprove-bench) · 2026-11-06
     - [SARBLOH：空间感知主导 ARC-AGI-3 交互推理](../../updates/2026-11-06/#sarbloh-arc-agi-3) · 2026-11-06
     - [规模化 ConceptARC：评估推理模型的概念理解](../../updates/2026-11-06/#conceptarc) · 2026-11-06
-<!-- experience-seen: 2026-12-17/arma 2026-12-17/borsi 2026-12-17/coordinate-mortality 2026-12-17/gpt-6-3-astra-arc 2026-12-17/gsd 2026-12-17/hebbian-update 2026-12-17/item-32 2026-12-17/item-69 2026-12-17/morl 2026-12-17/r2g 2026-12-17/roborsibench 2026-12-17/sage-evolve 2026-12-17/soft 2026-12-17/when-does-continual-learning-require-lea 2026-12-18/item-36 2026-12-18/ttt-e2e 2026-12-19/arc-agi-3d 2026-12-19/energygradmem 2026-12-19/experience-updater 2026-12-19/ffm 2026-12-19/tangent-geometry 2026-12-19/ttt 2026-12-22/evera 2026-12-22/l-ipg 2026-12-22/latch 2026-12-22/oowd 2026-12-22/twinenv-bench 2026-12-24/bpo -->
+<!-- experience-seen: 2026-12-18/item-36 2026-12-18/ttt-e2e 2026-12-19/arc-agi-3d 2026-12-19/energygradmem 2026-12-19/experience-updater 2026-12-19/ffm 2026-12-19/tangent-geometry 2026-12-19/ttt 2026-12-22/evera 2026-12-22/l-ipg 2026-12-22/latch 2026-12-22/oowd 2026-12-22/twinenv-bench 2026-12-24/bpo 2026-12-25/digpro -->
 <!-- research-experience:end -->
 
 ## 相关工作
