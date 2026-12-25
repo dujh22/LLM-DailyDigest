@@ -79,7 +79,8 @@ toc = true
    - [SessionFarmer：从真实 Vibe Coding 会话构建 SWE 评测基准](../../updates/2026-11-06/#sessionfarmer-vibe-coding-swe) · 2026-11-06
    - [PyRUA-DataFarm：LLM 远程操作者驱动的真实场景机器人数据采集](../../updates/2026-11-06/#pyrua-datafarm-llm) · 2026-11-06
    - [WorkFactory：将职业意图转化为可执行任务以规模化训练智能体](../../updates/2026-10-29/#workfactory) · 2026-10-29
-4. **可验证闭环供数**：递归训练应优先生成答案可由执行规则或独立逆向观测验证、且可修复的任务；自生成样本价值由外部验证裁决而非模型自评，这类闭环能在无教师场景下减少错误累积。
+4. **可验证闭环供数**：递归训练应优先生成答案可由执行规则或逆向观测验证且可修复的任务；多步轨迹数据须将任务、成功规格与初始状态联合接地，并对中间动作做不变式校验而非只看最终成败；样本价值由外部验证而非模型自评裁决。
+   - [TraceCraft：可执行环境轨迹合成与验证](../../updates/2026-12-25/#tracecraft) · 2026-12-25
    - [WitnessPlay：验证器反事实变异自博弈](../../updates/2026-12-22/#witnessplay) · 2026-12-22
    - [EVERA：可验证经验驱动的免数据自进化](../../updates/2026-12-22/#evera) · 2026-12-22
    - [Apriel Agent：可验证任务驱动后训练](../../updates/2026-12-18/#apriel-agent) · 2026-12-18
@@ -231,7 +232,7 @@ toc = true
     - [PhysLoop：以 LLM 物理认知驱动视频生成模型自我改进](../../updates/2026-11-14/#physloop-llm) · 2026-11-14
     - [EDGAR：以合成失败样本高效优化高斯化身](../../updates/2026-11-08/#edgar) · 2026-11-08
     - [PROVE：自博弈视觉-语言验证器的组合理解训练](../../updates/2026-11-06/#prove) · 2026-11-06
-<!-- experience-seen: 2026-12-15/aware 2026-12-15/echo-roboworld 2026-12-15/harvest 2026-12-15/item-64 2026-12-15/molparser-2-evo 2026-12-15/n3-266b-base 2026-12-15/pac 2026-12-15/ra-eval 2026-12-15/sens 2026-12-15/siliconcoder 2026-12-15/variable-loop-transformer 2026-12-16/agentic-cpt 2026-12-16/inspatio-r2s2r 2026-12-16/mincpsd 2026-12-16/openocrv2 2026-12-17/innovatorvl-v2 2026-12-17/rulezero 2026-12-17/videofoundry 2026-12-17/visualreasoninggym 2026-12-18/apriel-agent 2026-12-19/davinci-searcher 2026-12-19/evosynth 2026-12-19/filter-learn-anchor 2026-12-19/iap 2026-12-19/skipband 2026-12-22/dovas 2026-12-22/evera 2026-12-22/item-67 2026-12-22/rte 2026-12-22/web2longtraj 2026-12-22/witnessplay -->
+<!-- experience-seen: 2026-12-18/apriel-agent 2026-12-19/davinci-searcher 2026-12-19/evosynth 2026-12-19/filter-learn-anchor 2026-12-19/iap 2026-12-19/skipband 2026-12-22/dovas 2026-12-22/evera 2026-12-22/item-67 2026-12-22/rte 2026-12-22/web2longtraj 2026-12-22/witnessplay 2026-12-25/tracecraft -->
 <!-- research-experience:end -->
 
 ## 相关工作

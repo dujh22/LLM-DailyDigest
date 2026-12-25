@@ -46,6 +46,7 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **模型接口耦合**：固定模型跨Harness比较混淆接口上限与策略适配；报告同接口横比、跨模型跨预算迁移矩阵。选对脚手架收益可超换模型；复用评测等预算同迁经验，训练保留多种编排。
+   - [Model and Harness：反事实回放归因与框架修复](../../updates/2026-12-25/#model-and-harness) · 2026-12-25
    - [搜索脚手架何时重要：模型与预算双维评测](../../updates/2026-12-24/#item-40) · 2026-12-24
    - [FT-Eval：脚手架跨模型可迁移性评测](../../updates/2026-12-22/#ft-eval) · 2026-12-22
    - [acumen：迭代评测优化包专属技能](../../updates/2026-12-18/#acumen) · 2026-12-18
@@ -89,6 +90,7 @@ toc = true
    - [EnvOS：动态环境下计算机使用智能体的审计与证据评估](../../updates/2026-10-30/#envos) · 2026-10-30
    - [智能体接口的决策几何：策略如何内化 Harness 偏好](../../updates/2026-10-29/#harness) · 2026-10-29
 2. **分层故障归因**：分层评分结果、Harness机制、轨迹、运行时遥测及隐藏状态探针，将事实与原因推断分开审计；用反事实回放或反馈锚定，区分源头失误、传播效应、执行失真及资源瓶颈。
+   - [Model and Harness：反事实回放归因与框架修复](../../updates/2026-12-25/#model-and-harness) · 2026-12-25
    - [PinPatch：免自诊断的程序修补](../../updates/2026-12-17/#pinpatch) · 2026-12-17
    - [RSI-ICD：临床编码工作流自改进](../../updates/2026-12-15/#rsi-icd) · 2026-12-15
    - [工具调用：反事实回放揭示输出盲从](../../updates/2026-12-15/#item-105) · 2026-12-15
@@ -363,7 +365,8 @@ toc = true
    - [冻结权重智能体从失败轨迹中自我改进的价值与局限](../../updates/2026-11-12/#item-134) · 2026-11-12
    - [EvoGroup：面向共享上下文群体智能体的自演化脚手架](../../updates/2026-11-06/#evogroup) · 2026-11-06
    - [GEPA-Curator：面向自改进智能体的经验策展学习](../../updates/2026-10-29/#gepa-curator) · 2026-10-29
-8. **评判器协同演化**：固定或显露目标易诱发定向适配；评判器可提案但不得自验。须预注册配对检验与负对照，以访问控制和不可重置账本隔离隐藏结果，再验语义泛化与非回归。
+8. **评判器协同演化**：固定或显露目标易诱发定向适配，评判器可提案但不得自验，须配对检验与负对照、账本隔离隐藏结果，再验泛化。目标漂移使评判器过时：脚手架快改、RL内化权重、再精简外挂，交替承载。
+   - [OneCritic：脚手架-RL双向自进化视频评测](../../updates/2026-12-25/#onecritic-rl) · 2026-12-25
    - [RSI-Verifier：双阶段校准验证](../../updates/2026-12-15/#rsi-verifier) · 2026-12-15
    - [Onus：配对验收式智能体自进化](../../updates/2026-12-15/#onus) · 2026-12-15
    - [EvidenceTree：可审计证据确认框架](../../updates/2026-12-03/#evidencetree) · 2026-12-03
@@ -389,6 +392,7 @@ toc = true
    - [CivHarness：以回放反馈训练长程 Freeciv 智能体](../../updates/2026-11-02/#civharness-freeciv) · 2026-11-02
    - [WorkRover：递归环境演化扩展长程协同智能体训练](../../updates/2026-10-30/#workrover) · 2026-10-30
 10. **分层预算与剪枝**：效率优化须按完整执行图核算信息复用、前置条件与反馈分支，避免局部省算反增总成本；按需检索工具，搜索先广筛再确认，按状态分配深度且剪枝须验等价。步限耗尽按遗留可用成果计分。
+    - [开源智能体系统成本审计：协作调用无增益](../../updates/2026-12-25/#item-45) · 2026-12-25
     - [AutoCV-Bench：自主视觉工程评测](../../updates/2026-12-19/#autocv-bench) · 2026-12-19
     - [AtomHarness：原子动作分层执行](../../updates/2026-12-16/#atomharness) · 2026-12-16
     - [RSI评测：全任务词元效率优化](../../updates/2026-12-15/#rsi) · 2026-12-15
@@ -433,6 +437,7 @@ toc = true
     - [uni-robot-agent：面向开源机器人智能体的统一 Harness](../../updates/2026-11-04/#uni-robot-agent-harness) · 2026-11-04
     - [CMU开源Hermit：统一Harness层RSI与持续学习框架](../../updates/2026-10-30/#cmu-hermit-harness-rsi) · 2026-10-30
 12. **工具执行协议**：Harness应将来源、可见性、权限及累计委托编码为可验证状态，由执行层强制边界；逐调用核验允许/拒绝与宿主真实副作用一致，并分测越权拒绝和合法完成，证据不足不判安全。
+    - [DiffScope：外壳越权行为差分测试](../../updates/2026-12-25/#diffscope) · 2026-12-25
     - [vHarness：微内核形式化验证智能体框架](../../updates/2026-12-22/#vharness) · 2026-12-22
     - [Agent 365：四层外部控制架构](../../updates/2026-12-19/#agent-365) · 2026-12-19
     - [跨工具委托状态追踪](../../updates/2026-12-16/#item-54) · 2026-12-16
@@ -512,7 +517,7 @@ toc = true
     - [智能体恢复审计：公开报告证据评估](../../updates/2026-11-24/#item-60) · 2026-11-24
     - [AgentFaultBench：状态验证式故障恢复评测](../../updates/2026-11-17/#agentfaultbench) · 2026-11-17
     - [ReTrace：以目标导向动作重放评测计算机操作智能体恢复能力](../../updates/2026-11-04/#retrace) · 2026-11-04
-<!-- experience-seen: 2026-12-17/anchoropt 2026-12-17/arise 2026-12-17/auraworld 2026-12-17/foamrsi 2026-12-17/harness-matters 2026-12-17/lcm-x 2026-12-17/morl 2026-12-17/navrsi 2026-12-17/pinpatch 2026-12-17/roller-harness 2026-12-17/skillskepticbench 2026-12-17/which-vllm-lora 2026-12-18/acumen 2026-12-18/ageval 2026-12-18/athena 2026-12-18/boxbox 2026-12-18/mojo 2026-12-18/rtlstrategist 2026-12-19/agent-365 2026-12-19/alphapok 2026-12-19/autocv-bench 2026-12-19/cuverflo 2026-12-19/keel 2026-12-19/lexbench-web-fetch 2026-12-19/recurva 2026-12-19/self-induced-livelock 2026-12-19/subtlelens 2026-12-22/code2anything 2026-12-22/ft-eval 2026-12-22/item-68 2026-12-22/o-machine 2026-12-22/ras 2026-12-22/reinforcement-learning-for-ai-agents-wit 2026-12-22/rhe 2026-12-22/vharness 2026-12-24/item-40 2026-12-24/loop-rsi -->
+<!-- experience-seen: 2026-12-18/acumen 2026-12-18/ageval 2026-12-18/athena 2026-12-18/boxbox 2026-12-18/mojo 2026-12-18/rtlstrategist 2026-12-19/agent-365 2026-12-19/alphapok 2026-12-19/autocv-bench 2026-12-19/cuverflo 2026-12-19/keel 2026-12-19/lexbench-web-fetch 2026-12-19/recurva 2026-12-19/self-induced-livelock 2026-12-19/subtlelens 2026-12-22/code2anything 2026-12-22/ft-eval 2026-12-22/item-68 2026-12-22/o-machine 2026-12-22/ras 2026-12-22/reinforcement-learning-for-ai-agents-wit 2026-12-22/rhe 2026-12-22/vharness 2026-12-24/item-40 2026-12-24/loop-rsi 2026-12-25/diffscope 2026-12-25/item-45 2026-12-25/model-and-harness 2026-12-25/onecritic-rl -->
 <!-- research-experience:end -->
 
 ## 相关工作

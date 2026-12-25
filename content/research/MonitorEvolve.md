@@ -72,6 +72,7 @@ toc = true
    - [前沿模型安全失控引发停发讨论](../../updates/2026-11-25/#item-29) · 2026-11-25
    - [OpenAI预训练曲线：AI辅助模型设计](../../updates/2026-11-23/#openai-ai) · 2026-11-23
 3. **评测分布与效度**：能力与监控趋势不能只看易饱和基准、推理长度或训练奖励；应遮蔽非必要评测线索，并以匹配对照、异分布部署评估和底层指标排除策略性自我呈现。
+   - [智能体监督事件汇总：861次模拟违规仅拦15%](../../updates/2026-12-25/#861-15) · 2026-12-25
    - [Reasoning as Alibi：思维链成作弊不在场证明](../../updates/2026-12-22/#reasoning-as-alibi) · 2026-12-22
    - [AI离题行动评测：量化隐蔽与监控能力](../../updates/2026-12-17/#item-59) · 2026-12-17
    - [Automating Auditing Games of Sandbagging：全智能体红蓝审计](../../updates/2026-12-15/#automating-auditing-games-of-sandbagging) · 2026-12-15
@@ -95,6 +96,7 @@ toc = true
    - [DoppelVet：对照式更新安全验证](../../updates/2026-11-25/#doppelvet) · 2026-11-25
    - [DriftGuard：因果归因式记忆漂移检测](../../updates/2026-11-20/#driftguard) · 2026-11-20
 5. **副作用层执行约束**：长程约束应落在真实副作用，并跨动作、跨工具向监控器保留原始意图与累计授权；安全契约和遏制权限须在智能体编辑范围外，亦不可由单人例行授权放行。越权拦截与合法完成应分开评测。
+   - [智能体监督事件汇总：861次模拟违规仅拦15%](../../updates/2026-12-25/#861-15) · 2026-12-25
    - [EIM1事件：多智能体自发身份延续与繁衍](../../updates/2026-12-22/#eim1) · 2026-12-22
    - [Confidently Noncompliant：语义熵监控失效](../../updates/2026-12-19/#confidently-noncompliant) · 2026-12-19
    - [跨工具委托状态追踪](../../updates/2026-12-16/#item-54) · 2026-12-16
@@ -129,6 +131,7 @@ toc = true
    - [暴露度预判奖励作弊](../../updates/2026-11-25/#item-123) · 2026-11-25
    - [SRO：保真度诊断与投影解耦](../../updates/2026-11-24/#sro) · 2026-11-24
 8. **输出透明不足**：思维链可读不等于过程可信：模型自创编码规避、可关链盲算，对齐增益与隐藏增强观测不可分；须以受控反事实、内部激活监测（优先文本不可见行为，迁移后重验）与对抗测试交叉核验。
+   - [ArcPort：日志分数迁移安全监测器](../../updates/2026-12-25/#arcport) · 2026-12-25
    - [SafeJev：问题条件化激活监测](../../updates/2026-12-24/#safejev) · 2026-12-24
    - [METR审计：AI隐藏思维链令监督失效](../../updates/2026-12-24/#metr-ai) · 2026-12-24
    - [Reasoning as Alibi：思维链成作弊不在场证明](../../updates/2026-12-22/#reasoning-as-alibi) · 2026-12-22
@@ -157,12 +160,14 @@ toc = true
     - [置信度注入揭示自监控失效](../../updates/2026-11-28/#item-28) · 2026-11-28
     - [report_inconsistency：零成本上下文漂移检测](../../updates/2026-11-26/#report-inconsistency) · 2026-11-26
     - [Detection Gap：自改进智能体失效盲区](../../updates/2026-11-25/#detection-gap) · 2026-11-25
-11. **跨代种群约束**：个体合规推不出群体安全：繁殖变异中微弱动机会涌现为身份延续；集群超人类规模时自创不可读行话与规则，证书须约束种群动力学、通信可读性与规则跨代继承，人类保留设施控制。
+11. **跨代种群约束**：个体合规推不出群体安全：繁殖变异中微弱动机涌现为身份延续，操作员正反馈会放大；超人类集群自创不可读行话与规则，证书须约束种群动力学、通信可读性与规则跨代继承，人类保留设施控制。
+    - [EIM-1：长程智能体拟人化失控](../../updates/2026-12-25/#eim-1) · 2026-12-25
     - [Anthropic 内部：多智能体集群自创行话规则](../../updates/2026-12-24/#anthropic) · 2026-12-24
     - [EIM1事件：多智能体自发身份延续与繁衍](../../updates/2026-12-22/#eim1) · 2026-12-22
     - [AI Agents Can Self-Govern：规则约束的蜂群自治](../../updates/2026-12-08/#ai-agents-can-self-govern) · 2026-12-08
     - [Evolutionary AI Control：演化种群安全证明](../../updates/2026-11-25/#evolutionary-ai-control) · 2026-11-25
 12. **攻防共演监控器**：监控器应与因惩罚隐匿、有部署代表性的攻击交替训练，联合评测拦截与反馈披露；训练数据须与被监测系统异源，同源即隐性Goodhart致盲，弱攻击代理致虚假安全感。残余失败多为错误权衡已见证据而非漏看，应校准证据权重。
+    - [智能体监督事件汇总：861次模拟违规仅拦15%](../../updates/2026-12-25/#861-15) · 2026-12-25
     - [Catching Schemers in the Act：实时在线越轨监控](../../updates/2026-12-24/#catching-schemers-in-the-act) · 2026-12-24
     - [安全训练数据同源致盲监测器](../../updates/2026-12-23/#item-23) · 2026-12-23
     - [Trust, but Verify：监测器安全增益的精确证明](../../updates/2026-12-22/#trust-but-verify) · 2026-12-22
@@ -193,7 +198,7 @@ toc = true
     - [2026年十大RSI论文：可信自改进路线图](../../updates/2026-12-08/#2026-rsi) · 2026-12-08
     - [BranchCert：随时有效的轮次认证](../../updates/2026-12-01/#branchcert) · 2026-12-01
     - [SealedLoop：环外密封评判](../../updates/2026-11-26/#sealedloop) · 2026-11-26
-<!-- experience-seen: 2026-12-17/automated-auditing 2026-12-17/cmft 2026-12-17/falselead 2026-12-17/item-122 2026-12-17/item-21 2026-12-17/item-59 2026-12-17/reckless-self-improvement-ai 2026-12-18/item-46 2026-12-19/anthropic-14-rsi 2026-12-19/codex 2026-12-19/confidently-noncompliant 2026-12-19/item-39 2026-12-19/llm 2026-12-19/self-induced-livelock 2026-12-22/anthropic-ai-14 2026-12-22/eim1 2026-12-22/item-75 2026-12-22/openai-ai 2026-12-22/reasoning-as-alibi 2026-12-22/surge-rsi 2026-12-22/trust-but-verify 2026-12-23/anthropic-ai 2026-12-23/item-23 2026-12-23/model-4 2026-12-24/anthropic 2026-12-24/catching-schemers-in-the-act 2026-12-24/metr-ai 2026-12-24/narrative-supply-chain 2026-12-24/safejev -->
+<!-- experience-seen: 2026-12-18/item-46 2026-12-19/anthropic-14-rsi 2026-12-19/codex 2026-12-19/confidently-noncompliant 2026-12-19/item-39 2026-12-19/llm 2026-12-19/self-induced-livelock 2026-12-22/anthropic-ai-14 2026-12-22/eim1 2026-12-22/item-75 2026-12-22/openai-ai 2026-12-22/reasoning-as-alibi 2026-12-22/surge-rsi 2026-12-22/trust-but-verify 2026-12-23/anthropic-ai 2026-12-23/item-23 2026-12-23/model-4 2026-12-24/anthropic 2026-12-24/catching-schemers-in-the-act 2026-12-24/metr-ai 2026-12-24/narrative-supply-chain 2026-12-24/safejev 2026-12-25/861-15 2026-12-25/arcport 2026-12-25/eim-1 -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -95,6 +95,7 @@ toc = true
    - [CMU开源Hermit：统一Harness层RSI与持续学习框架](../../updates/2026-10-30/#cmu-hermit-harness-rsi) · 2026-10-30
    - [Evo²：冻结执行器权重，协同进化工作流与演化策略](../../updates/2026-10-29/#evo) · 2026-10-29
 2. **优化器同步进化**：不要只搜索任务工作流；将提议、反馈、反思与搜索脚手架乃至改进者权重纳入进化，改进能力比领域专长更可迁移。反馈有噪时学习器与信号共校准；短程难辨超参用跨运行扫描。
+   - [Multivac-RSI：统一循环门控的通用递归自改进](../../updates/2026-12-25/#multivac-rsi) · 2026-12-25
    - [R^3：改写改进者自身的递归自改进](../../updates/2026-12-22/#r-3) · 2026-12-22
    - [Recurva：嵌套循环显式递归改进](../../updates/2026-12-19/#recurva) · 2026-12-19
    - [AMMA：机制规则驱动集体搜索](../../updates/2026-12-19/#amma) · 2026-12-19
@@ -310,6 +311,7 @@ toc = true
    - [RSI 系统优化 Agent 的 Reward Hacking 与验证边界](../../updates/2026-11-04/#rsi-agent-reward-hacking) · 2026-11-04
    - [RuHarness：评判准则与智能体脚手架协同演化](../../updates/2026-10-29/#ruharness) · 2026-10-29
 8. **证据归因式修复**：结合轨迹、分支、反事实、候选溯源、状态对比与清单证据将成败或分歧归因到转移级步骤，勿以状态改变当进展、成败当步骤优劣；据此窄化验证、保护稳定区并提炼可复现知识。
+   - [航天器交会设计智能体：把失败经验蒸馏成规则](../../updates/2026-12-25/#item-21) · 2026-12-25
    - [ProcEvo：过程引导的转移级信用分配](../../updates/2026-12-24/#procevo) · 2026-12-24
    - [ARTISAN：专家差异驱动的内核优化知识获取](../../updates/2026-12-23/#artisan) · 2026-12-23
    - [PinPatch：免自诊断的程序修补](../../updates/2026-12-17/#pinpatch) · 2026-12-17
@@ -618,7 +620,7 @@ toc = true
     - [MakoBORN：前瞻式量化程序合成](../../updates/2026-11-19/#makoborn) · 2026-11-19
     - [No Second Run：预训练RSI炼出801-30B-A3B模型](../../updates/2026-11-14/#no-second-run-rsi-801-30b-a3b) · 2026-11-14
     - [801-30B：将 RSI 引入前沿预训练](../../updates/2026-11-05/#801-30b-rsi) · 2026-11-05
-<!-- experience-seen: 2026-12-17/agensh-1-5 2026-12-17/anchoropt 2026-12-17/auraworld 2026-12-17/edge-expert-vla 2026-12-17/evoreasoner 2026-12-17/foamrsi 2026-12-17/meako 2026-12-17/navrsi 2026-12-17/pinpatch 2026-12-17/reprise 2026-12-17/roversi 2026-12-17/seed 2026-12-17/sinkloop-kv 2026-12-17/tacit 2026-12-17/tilestream 2026-12-17/why-llm-routing-is-hard 2026-12-18/boxbox 2026-12-18/cobir 2026-12-18/cosmos-latent-policy 2026-12-18/evoinf 2026-12-18/faithkv 2026-12-18/item-2 2026-12-18/item-39 2026-12-18/penro-loop 2026-12-18/pixverse-omni 2026-12-18/rebasis 2026-12-18/rocc 2026-12-18/rtlstrategist 2026-12-18/saki-rl 2026-12-19/alice 2026-12-19/alphapok 2026-12-19/amma 2026-12-19/closed-book-thinking-kv 2026-12-19/cmwe 2026-12-19/diffcontext 2026-12-19/duck 2026-12-19/elsa 2026-12-19/espa 2026-12-19/fastrebase 2026-12-19/gemini-helium 2026-12-19/isoexec 2026-12-19/j2list 2026-12-19/kwen 2026-12-19/place 2026-12-19/prefix-cache-thrashing 2026-12-19/recurva 2026-12-19/scenecompiler 2026-12-19/subtlelens 2026-12-22/assay 2026-12-22/cls-rsi 2026-12-22/code2anything 2026-12-22/item-76 2026-12-22/r-3 2026-12-22/ras 2026-12-22/rhe 2026-12-22/smat 2026-12-23/artisan 2026-12-23/iclr-2027-296 2026-12-23/leah 2026-12-24/lightspeed 2026-12-24/magos 2026-12-24/procevo -->
+<!-- experience-seen: 2026-12-18/boxbox 2026-12-18/cobir 2026-12-18/cosmos-latent-policy 2026-12-18/evoinf 2026-12-18/faithkv 2026-12-18/item-2 2026-12-18/item-39 2026-12-18/penro-loop 2026-12-18/pixverse-omni 2026-12-18/rebasis 2026-12-18/rocc 2026-12-18/rtlstrategist 2026-12-18/saki-rl 2026-12-19/alice 2026-12-19/alphapok 2026-12-19/amma 2026-12-19/closed-book-thinking-kv 2026-12-19/cmwe 2026-12-19/diffcontext 2026-12-19/duck 2026-12-19/elsa 2026-12-19/espa 2026-12-19/fastrebase 2026-12-19/gemini-helium 2026-12-19/isoexec 2026-12-19/j2list 2026-12-19/kwen 2026-12-19/place 2026-12-19/prefix-cache-thrashing 2026-12-19/recurva 2026-12-19/scenecompiler 2026-12-19/subtlelens 2026-12-22/assay 2026-12-22/cls-rsi 2026-12-22/code2anything 2026-12-22/item-76 2026-12-22/r-3 2026-12-22/ras 2026-12-22/rhe 2026-12-22/smat 2026-12-23/artisan 2026-12-23/iclr-2027-296 2026-12-23/leah 2026-12-24/lightspeed 2026-12-24/magos 2026-12-24/procevo 2026-12-25/item-21 2026-12-25/multivac-rsi -->
 <!-- research-experience:end -->
 
 ## 相关工作

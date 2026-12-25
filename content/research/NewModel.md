@@ -375,6 +375,7 @@ toc = true
     - [ReLift：将稠密三维跟踪转化为轨迹修复](../../updates/2026-11-03/#relift) · 2026-11-03
     - [FrameForge：借助视频基础模型先验统一图像生成](../../updates/2026-11-03/#frameforge) · 2026-11-03
 15. **循环换深度与规模**：循环复用层既换深度也换参数规模：754B比肩2T–3T。推理按隐状态失败信号调深度、路由难例专家，共享核心抑制死记硬背；只买深度买不来静态知识，4–8轮饱和。
+    - [GLM-5.4：开放循环架构旗舰权重](../../updates/2026-12-25/#glm-5-4) · 2026-12-25
     - [智谱Loop+RSI：循环换深度，自演化算成本](../../updates/2026-12-24/#loop-rsi) · 2026-12-24
     - [GLM-5.4：循环架构开源旗舰](../../updates/2026-12-24/#glm-5-4) · 2026-12-24
     - [EvoReasoner：隐状态几何专家级联](../../updates/2026-12-17/#evoreasoner) · 2026-12-17
@@ -406,7 +407,7 @@ toc = true
     - [商汤开源循环架构模型 SenseNova Loop-9B-Preview](../../updates/2026-11-03/#sensenova-loop-9b-preview) · 2026-11-03
     - [LARC：统一多模态模型的连续空间潜在推理](../../updates/2026-11-03/#larc) · 2026-11-03
     - [Mistral发布万亿参数开放权重模型Large 4](../../updates/2026-10-31/#mistral-large-4) · 2026-10-31
-<!-- experience-seen: 2026-12-18/apriel-agent 2026-12-18/ark 2026-12-18/mistral-5 2026-12-18/pixverse-omni 2026-12-18/ppvq 2026-12-19/ffm 2026-12-19/gemini-helium 2026-12-19/kwen 2026-12-19/livoice-simul 2026-12-19/lyncia-o1 2026-12-19/muse-glimmer-1-5 2026-12-22/claude-5-6 2026-12-22/halo 2026-12-22/intellect-4 2026-12-24/glm-5-4 2026-12-24/loop-rsi 2026-12-24/nested-moe 2026-12-24/sensenova-decision-4b 2026-12-25/agent-venus-moe -->
+<!-- experience-seen: 2026-12-18/apriel-agent 2026-12-18/ark 2026-12-18/mistral-5 2026-12-18/pixverse-omni 2026-12-18/ppvq 2026-12-19/ffm 2026-12-19/gemini-helium 2026-12-19/kwen 2026-12-19/livoice-simul 2026-12-19/lyncia-o1 2026-12-19/muse-glimmer-1-5 2026-12-22/claude-5-6 2026-12-22/halo 2026-12-22/intellect-4 2026-12-24/glm-5-4 2026-12-24/loop-rsi 2026-12-24/nested-moe 2026-12-24/sensenova-decision-4b 2026-12-25/agent-venus-moe 2026-12-25/glm-5-4 -->
 <!-- research-experience:end -->
 
 ## 相关工作

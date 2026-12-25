@@ -85,7 +85,8 @@ toc = true
    - [WorkMem：证据溯源式工作区记忆](../../updates/2026-12-15/#workmem) · 2026-12-15
    - [Vendor Onboarding：长程状态正确性评测](../../updates/2026-12-08/#vendor-onboarding) · 2026-12-08
    - [Epistemic Guard：收据绑定运行时验证](../../updates/2026-11-23/#epistemic-guard) · 2026-11-23
-9. **目标状态持久化**：长程运行应将持久目标与局部执行解耦，保存结构化任务状态和环境事实，并以环境证据判定完成；会话快照仅在工具结果完整外化时可无损续跑。
+9. **目标状态持久化**：长程运行应将持久目标与局部执行解耦，保存结构化状态和环境事实，以环境证据判定完成；会话快照仅在工具结果完整外化时可无损续跑；只增决策账本可跨会话协调多智能体。
+   - [Session Master Kit：跨会话长程自主循环](../../updates/2026-12-25/#session-master-kit) · 2026-12-25
    - [组织智能：CMWE闭环驱动可靠工作](../../updates/2026-12-19/#cmwe) · 2026-12-19
    - [Yimao：目标中心式长程执行](../../updates/2026-12-15/#yimao) · 2026-12-15
    - [GPT-6.3 Astra：持久自主执行](../../updates/2026-12-13/#gpt-6-3-astra) · 2026-12-13
@@ -129,7 +130,7 @@ toc = true
     - [Proact-VL2：开放式主动交互强化学习](../../updates/2026-12-05/#proact-vl2) · 2026-12-05
     - [ρ-bench：角色智能体主动性评测](../../updates/2026-12-05/#bench) · 2026-12-05
     - [DriveStreamBench：用户条件驾驶流告警评测](../../updates/2026-12-02/#drivestreambench) · 2026-12-02
-<!-- experience-seen: 2026-12-17/capabilitybench 2026-12-17/claude-code-ship-pr 2026-12-18/mojo 2026-12-19/aftd-lean 2026-12-19/chatgpt-dot 2026-12-19/cmwe 2026-12-19/lifearcbench 2026-12-19/proseek-bench 2026-12-19/proxiima 2026-12-19/tenet 2026-12-22/o-machine 2026-12-24/item-34 -->
+<!-- experience-seen: 2026-12-18/mojo 2026-12-19/aftd-lean 2026-12-19/chatgpt-dot 2026-12-19/cmwe 2026-12-19/lifearcbench 2026-12-19/proseek-bench 2026-12-19/proxiima 2026-12-19/tenet 2026-12-22/o-machine 2026-12-24/item-34 2026-12-25/session-master-kit -->
 <!-- research-experience:end -->
 
 ## 相关工作

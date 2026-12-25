@@ -43,6 +43,7 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **决策效用选忆**：固定预算下应按对当前决策的边际贡献选忆，而非表面相似度；联合评估冲突、互补、不确定性与未来可访问性，并用反事实或跨轮进展归因收益与代价。
+   - [EMA：先判断后复用的经验管理](../../updates/2026-12-25/#ema) · 2026-12-25
    - [Experience-Guided Behavior Adaptation：不确定性感知经验复用](../../updates/2026-12-24/#experience-guided-behavior-adaptation) · 2026-12-24
    - [VAM：决策价值式记忆筛选](../../updates/2026-12-19/#vam) · 2026-12-19
    - [RNP：强化学习式在线记忆策略](../../updates/2026-12-19/#rnp) · 2026-12-19
@@ -96,6 +97,7 @@ toc = true
    - [检索即遍历：面向有状态长上下文智能体的价值索引记忆](../../updates/2026-10-30/#item-68) · 2026-10-30
    - [Select-TTT：查询条件化的选择性快速权重更新](../../updates/2026-10-29/#select-ttt) · 2026-10-29
 2. **写入期结构化**：写入时完成事件、角色归属、目标约束、协作关系与跨模态证据绑定，保留原文并预物化键—会话访问路径；检索沿预建路径分准入—排序—打包并留可查中间输出，使漏检可归因。
+   - [RMMMCHM：因果超图记忆自进化RAG](../../updates/2026-12-25/#rmmmchm-rag) · 2026-12-25
    - [SMASH：会话超图结构化记忆](../../updates/2026-12-24/#smash) · 2026-12-24
    - [TagGraph v2：层级5W标签可审计记忆检索](../../updates/2026-12-23/#taggraph-v2-5w) · 2026-12-23
    - [RepeatMem：作用域感知的智能体记忆检索](../../updates/2026-12-22/#repeatmem) · 2026-12-22
@@ -135,7 +137,8 @@ toc = true
    - [互补策展与整合驱动的智能体长期记忆](../../updates/2026-10-30/#item-70) · 2026-10-30
    - [TrawMem：面向任务角色自适应工作空间的智能体记忆](../../updates/2026-10-29/#trawmem) · 2026-10-29
    - [ETAMem：面向长期对话智能体的异构记忆解耦与对齐](../../updates/2026-10-29/#etamem) · 2026-10-29
-3. **证据溯源与验真**：长期记忆应保留来源、时态、原始证据及执行结果；未验证输出可供当步使用，但跨步复用须经更严格准入，未决假设持续修订，证据不足时拒绝裁决。
+3. **证据溯源与验真**：长期记忆应保留来源、时态、原始证据及执行结果；未验证输出可供当步使用，但跨步、跨轨迹复用须经更严格准入，未决假设持续修订，证据不足时拒绝裁决。
+   - [CoMATE：证据接地的跨轨迹记忆合并](../../updates/2026-12-25/#comate) · 2026-12-25
    - [SMASH：会话超图结构化记忆](../../updates/2026-12-24/#smash) · 2026-12-24
    - [Proxiima：溯源类型化连续记忆](../../updates/2026-12-19/#proxiima) · 2026-12-19
    - [ALICE：投机发声式全双工伴侣](../../updates/2026-12-19/#alice) · 2026-12-19
@@ -270,7 +273,9 @@ toc = true
    - [TrackMem：追踪长程金融对话中的动态信念](../../updates/2026-11-03/#trackmem) · 2026-11-03
    - [StreamVibe：面向意图演变的主动式视频智能体](../../updates/2026-10-29/#streamvibe) · 2026-10-29
    - [HABIT-Bench：评估智能体从长期弱证据中归纳用户习惯](../../updates/2026-10-29/#habit-bench) · 2026-10-29
-6. **技能化经验复用**：技能须保留可执行实例及其证据，再抽象执行顺序、纠错、适用前提与交接条件；按当前状态筛选或改写，沿“实例—行为—结果”逐轮归因，发现与验收以端到端执行效果为准，通过后固化并允许回退。
+6. **技能化经验复用**：技能须保留可执行实例及其证据，并结构化为可执行控制程序而非供阅读的文本；再抽象执行顺序、纠错与适用前提，按当前状态筛选或改写，以端到端执行效果验收，通过后固化并允许回退。
+   - [MemAP：执行经验而非重读记忆](../../updates/2026-12-25/#memap) · 2026-12-25
+   - [MEM-GEPA：变异记忆驱动的提示演化](../../updates/2026-12-25/#mem-gepa) · 2026-12-25
    - [VIVID：细粒度轨迹记忆自蒸馏](../../updates/2026-12-24/#vivid) · 2026-12-24
    - [执行轨迹聚类发现循环任务](../../updates/2026-12-24/#item-37) · 2026-12-24
    - [ICSL：原始轨迹提炼技能库](../../updates/2026-12-17/#icsl) · 2026-12-17
@@ -570,6 +575,7 @@ toc = true
     - [记忆陷阱：语言智能体从良性交互中过度泛化](../../updates/2026-11-08/#item-44) · 2026-11-08
     - [智能体自写交接摘要何时变成无依据指令？](../../updates/2026-11-06/#item-33) · 2026-11-06
 14. **状态证据分离**：长程交互应以紧凑结构完整维护目标、待办、关系、已确认行动及候选结论与正反证据，原始证据和工具结果独立持久化、按需重读；以决策、动作及崩溃续跑验收其实际使用。
+    - [Session Master Kit：跨会话长程自主循环](../../updates/2026-12-25/#session-master-kit) · 2026-12-25
     - [Ichnia：状态保持式医学深度研究](../../updates/2026-12-23/#ichnia) · 2026-12-23
     - [BeST：窗口外递归状态记忆](../../updates/2026-12-17/#best) · 2026-12-17
     - [队列栈提醒增强状态追踪](../../updates/2026-12-16/#item-35) · 2026-12-16
@@ -645,7 +651,7 @@ toc = true
     - [智能体需要睡眠吗？睡眠启发的记忆巩固](../../updates/2026-11-06/#item-129) · 2026-11-06
     - [Reglos：递归自我改进的自演化个人记忆智能体](../../updates/2026-11-05/#reglos) · 2026-11-05
     - [EvoGuard：缓解在线技能演化中的性能退化](../../updates/2026-11-05/#evoguard) · 2026-11-05
-<!-- experience-seen: 2026-12-17/act2see 2026-12-17/best 2026-12-17/borsi 2026-12-17/capabilitybench 2026-12-17/certmem 2026-12-17/dime 2026-12-17/fwem 2026-12-17/hebbian-update 2026-12-17/icsl 2026-12-17/item-77 2026-12-17/lcm-x 2026-12-17/looped-delta-n-gram 2026-12-17/memforage 2026-12-17/my-mom-is-not-your-mom 2026-12-17/online-context-distillation-lora 2026-12-17/selective-memory 2026-12-17/soft 2026-12-17/t-cache 2026-12-17/tacit 2026-12-17/verima 2026-12-18/evimem 2026-12-18/item-36 2026-12-18/losing-track-of-sources 2026-12-18/mrp 2026-12-18/penro-loop 2026-12-18/rocc 2026-12-18/streamduo 2026-12-18/verge-mem 2026-12-18/wela 2026-12-19/alice 2026-12-19/energygradmem 2026-12-19/evograph 2026-12-19/ffm 2026-12-19/inmem 2026-12-19/item-43 2026-12-19/item-95 2026-12-19/lifearcbench 2026-12-19/memdirector 2026-12-19/mute 2026-12-19/proxiima 2026-12-19/rnp 2026-12-19/skillzip-pro-max 2026-12-19/tenet 2026-12-19/ttt 2026-12-19/vam 2026-12-22/cls-rsi 2026-12-22/comp 2026-12-22/egm 2026-12-22/item-56 2026-12-22/memdelta-delta 2026-12-22/memvista 2026-12-22/messi 2026-12-22/qmembench 2026-12-22/rashomon-recall 2026-12-22/repeatmem 2026-12-22/solm-llm 2026-12-23/ichnia 2026-12-23/taggraph-v2-5w 2026-12-24/beliefgraph 2026-12-24/dcb 2026-12-24/duo-ntk-kv 2026-12-24/experience-guided-behavior-adaptation 2026-12-24/item-34 2026-12-24/item-37 2026-12-24/memorax-w1-rl 2026-12-24/smash 2026-12-24/vivid -->
+<!-- experience-seen: 2026-12-18/evimem 2026-12-18/item-36 2026-12-18/losing-track-of-sources 2026-12-18/mrp 2026-12-18/penro-loop 2026-12-18/rocc 2026-12-18/streamduo 2026-12-18/verge-mem 2026-12-18/wela 2026-12-19/alice 2026-12-19/energygradmem 2026-12-19/evograph 2026-12-19/ffm 2026-12-19/inmem 2026-12-19/item-43 2026-12-19/item-95 2026-12-19/lifearcbench 2026-12-19/memdirector 2026-12-19/mute 2026-12-19/proxiima 2026-12-19/rnp 2026-12-19/skillzip-pro-max 2026-12-19/tenet 2026-12-19/ttt 2026-12-19/vam 2026-12-22/cls-rsi 2026-12-22/comp 2026-12-22/egm 2026-12-22/item-56 2026-12-22/memdelta-delta 2026-12-22/memvista 2026-12-22/messi 2026-12-22/qmembench 2026-12-22/rashomon-recall 2026-12-22/repeatmem 2026-12-22/solm-llm 2026-12-23/ichnia 2026-12-23/taggraph-v2-5w 2026-12-24/beliefgraph 2026-12-24/dcb 2026-12-24/duo-ntk-kv 2026-12-24/experience-guided-behavior-adaptation 2026-12-24/item-34 2026-12-24/item-37 2026-12-24/memorax-w1-rl 2026-12-24/smash 2026-12-24/vivid 2026-12-25/comate 2026-12-25/ema 2026-12-25/mem-gepa 2026-12-25/memap 2026-12-25/rmmmchm-rag 2026-12-25/session-master-kit -->
 <!-- research-experience:end -->
 
 ## 相关工作

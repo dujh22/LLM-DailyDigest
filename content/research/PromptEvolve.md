@@ -52,7 +52,8 @@ toc = true
    - [Resolution Hypothesis：评测分辨率瓶颈](../../updates/2026-11-19/#resolution-hypothesis) · 2026-11-19
    - [DCPS：示例条件式提示搜索](../../updates/2026-11-18/#dcps) · 2026-11-18
    - [BiPA：用二部归因重新评估智能体技能优化](../../updates/2026-10-29/#bipa) · 2026-10-29
-2. **经验先策展**：先筛选可靠任务并检索成功轨迹，避免噪声反馈污染更新；失败样本只有按模式归纳后才适合沉淀为经验。
+2. **经验先策展**：先筛选可靠任务并检索成功轨迹，避免噪声反馈污染更新；失败样本按模式归纳后方可沉淀，变更的动机与结果也须结构化为可检索记忆，使演化累积而非孤立试错。
+   - [MEM-GEPA：变异记忆驱动的提示演化](../../updates/2026-12-25/#mem-gepa) · 2026-12-25
    - [UPO：无标签轨迹聚类提示优化](../../updates/2026-12-08/#upo) · 2026-12-08
    - [LCE：失败模式多样性诊断](../../updates/2026-11-25/#lce) · 2026-11-25
    - [GEPA-Curator：面向自改进智能体的经验策展学习](../../updates/2026-10-29/#gepa-curator) · 2026-10-29
@@ -115,7 +116,7 @@ toc = true
     - [PS-Harness：预算约束式提示优化](../../updates/2026-12-15/#ps-harness) · 2026-12-15
     - [BCOS：预算约束算子调度](../../updates/2026-12-12/#bcos) · 2026-12-12
     - [ReAPO：ReAct式提示优化](../../updates/2026-11-30/#reapo-react) · 2026-11-30
-<!-- experience-seen: 2026-12-17/item-99 2026-12-18/acumen 2026-12-19/alphapok 2026-12-19/skillzip-pro-max 2026-12-24/item-47 -->
+<!-- experience-seen: 2026-12-18/acumen 2026-12-19/alphapok 2026-12-19/skillzip-pro-max 2026-12-24/item-47 2026-12-25/mem-gepa -->
 <!-- research-experience:end -->
 
 ## 相关工作

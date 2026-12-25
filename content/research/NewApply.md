@@ -94,6 +94,7 @@ toc = true
    - [Pandora：模拟心理治疗来访者的个性化表达](../../updates/2026-11-05/#pandora) · 2026-11-05
    - [StreamVibe：面向意图演变的主动式视频智能体](../../updates/2026-10-29/#streamvibe) · 2026-10-29
 6. **反馈闭环归因**：反馈进入改进前应先做因果归因、量规化或可执行验证；经证据核验和人工审查的经验应版本化复用，再按剩余错误和回归风险协同更新模型、工具、脚手架与数据。
+   - [航天器交会设计智能体：把失败经验蒸馏成规则](../../updates/2026-12-25/#item-21) · 2026-12-25
    - [QwenPaw-Data 2.0：受审经验驱动企业分析](../../updates/2026-12-16/#qwenpaw-data-2-0) · 2026-12-16
    - [ColorGUI：模型脚手架协同演化](../../updates/2026-12-15/#colorgui) · 2026-12-15
    - [AIRun：失效驱动的MCP工具演化](../../updates/2026-12-15/#airun-mcp) · 2026-12-15
@@ -213,7 +214,7 @@ toc = true
     - [Grok Bot：约束验证驱动开发](../../updates/2026-11-23/#grok-bot) · 2026-11-23
     - [编程基准高分不等于实际产出](../../updates/2026-11-19/#item-49) · 2026-11-19
     - [GPT-6.2 Astra：基准满分却实务失灵](../../updates/2026-11-18/#gpt-6-2-astra) · 2026-11-18
-<!-- experience-seen: 2026-12-12/claude-duet 2026-12-12/resistancefeedback 2026-12-12/typed-decision-models 2026-12-15/airun-mcp 2026-12-15/chatgpt 2026-12-15/colorgui 2026-12-15/gemini-agent 2026-12-15/skydive 2026-12-16/gemini 2026-12-16/qwenpaw-data-2-0 2026-12-16/skydive 2026-12-16/sota 2026-12-17/claude-code-ship-pr 2026-12-17/gemini-titanium 2026-12-19/agent-365 2026-12-19/agentbox 2026-12-19/chatgpt-dot 2026-12-19/espa -->
+<!-- experience-seen: 2026-12-19/agent-365 2026-12-19/agentbox 2026-12-19/chatgpt-dot 2026-12-19/espa 2026-12-25/item-21 -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -111,6 +111,7 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
    - [CMU开源Hermit：统一Harness层RSI与持续学习框架](../../updates/2026-10-30/#cmu-hermit-harness-rsi) · 2026-10-30
    - [TTME：测试时记忆演化以更低成本助力科学发现](../../updates/2026-10-29/#ttme) · 2026-10-29
 3. **经验验真再入库**：经验入库须经执行、溯源、留出证伪、对照与反复核验，且同验有效性、局部性与泛化性，均值提升不足为永久保留之据；失败轨迹可拆出已验证局部成功，用反事实区分假设缺陷与执行干扰。资产与假设分层存放，按后续效用分配信用并保留版本。
+   - [CoMATE：证据接地的跨轨迹记忆合并](../../updates/2026-12-25/#comate) · 2026-12-25
    - [SPIRE：恢复经验同时改进技能与策略](../../updates/2026-12-24/#spire) · 2026-12-24
    - [SMASH：会话超图结构化记忆](../../updates/2026-12-24/#smash) · 2026-12-24
    - [DCB：反事实门控的教训记忆](../../updates/2026-12-24/#dcb) · 2026-12-24
@@ -184,6 +185,8 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
    - [ProactMem：面向事件驱动 LLM 智能体的主动记忆](../../updates/2026-10-29/#proactmem-llm) · 2026-10-29
    - [GEPA-Curator：面向自改进智能体的经验策展学习](../../updates/2026-10-29/#gepa-curator) · 2026-10-29
 4. **经验需要结构化**：将经验表示为带来源与权威标签的明示规则、任务状态、动作前置条件与效果及失败约束，比案例或自由文本更利于稳定采纳、跨任务复用和组合。
+   - [RMMMCHM：因果超图记忆自进化RAG](../../updates/2026-12-25/#rmmmchm-rag) · 2026-12-25
+   - [MEM-GEPA：变异记忆驱动的提示演化](../../updates/2026-12-25/#mem-gepa) · 2026-12-25
    - [ICSL：原始轨迹提炼技能库](../../updates/2026-12-17/#icsl) · 2026-12-17
    - [DiME：原则蒸馏式记忆演化](../../updates/2026-12-17/#dime) · 2026-12-17
    - [BoRSI：类脑记忆巩固式递归改进](../../updates/2026-12-17/#borsi) · 2026-12-17
@@ -224,7 +227,8 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
    - [MEMIG：面向抗体优化的自演化结构化记忆](../../updates/2026-11-02/#memig) · 2026-11-02
    - [CausGround：基于因果交互定位的自适应具身规划](../../updates/2026-10-30/#causground) · 2026-10-30
    - [TAM：以任务推进状态与监督增强 GUI 智能体能力](../../updates/2026-10-29/#tam-gui) · 2026-10-29
-5. **按状态路由资源**：按任务、进度、环境信念、收益、伤害及接管边界路由记忆、模型与规划，允许拒用高相关高风险记忆；经验施加方式与强度须随执行状态自适应，变化稀疏时仅沿失败方向恢复不确定性。
+5. **按状态路由资源**：按任务、进度、环境信念、收益、伤害及接管边界路由记忆、模型与规划，允许拒用高相关高风险记忆；复用瓶颈在适用性与证据判断而非相似检索，宜由带概率输出的判断模型裁定，经验库方能随积累持续增值；经验施加方式与强度须随执行状态自适应，变化稀疏时仅沿失败方向恢复不确定性。
+   - [EMA：先判断后复用的经验管理](../../updates/2026-12-25/#ema) · 2026-12-25
    - [Experience-Guided Behavior Adaptation：不确定性感知经验复用](../../updates/2026-12-24/#experience-guided-behavior-adaptation) · 2026-12-24
    - [记忆改写致可见规则违反与防护](../../updates/2026-12-22/#item-56) · 2026-12-22
    - [AEB：自适应经验绑定](../../updates/2026-12-22/#aeb) · 2026-12-22
@@ -315,7 +319,8 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
    - [Anthropic公开Claude离线“做梦”长期记忆架构](../../updates/2026-11-08/#anthropic-claude) · 2026-11-08
    - [智能体需要睡眠吗？睡眠启发的记忆巩固](../../updates/2026-11-06/#item-129) · 2026-11-06
    - [MemEvolve：智能体记忆架构的元进化](../../updates/2026-11-02/#memevolve) · 2026-11-02
-7. **确定性技能程序化**：将确定性步骤编译为带适用条件的可验证程序，只把歧义决策留给模型，可提升稳定性、审计性和复用率；该做法可延伸至全身运动等高维连续控制技能，免权重训练即可跨任务积累迁移。
+7. **确定性技能程序化**：将确定性步骤编译为带适用条件的可验证程序，只把歧义决策留给模型，可提升稳定性、审计性和复用率；经验记忆亦可编译为直接约束动作可用性与价值的控制程序，执行经验优于复述经验；该做法可延伸至全身运动等高维连续控制技能，免权重训练即可跨任务积累迁移。
+   - [MemAP：执行经验而非重读记忆](../../updates/2026-12-25/#memap) · 2026-12-25
    - [SIMON：智能体自改进运动合成](../../updates/2026-12-24/#simon) · 2026-12-24
    - [执行轨迹聚类发现循环任务](../../updates/2026-12-24/#item-37) · 2026-12-24
    - [AGenCode：智能体合成泛化代码策略](../../updates/2026-12-16/#agencode) · 2026-12-16
@@ -512,6 +517,7 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
     - [下一轮部署前：诊断策略更新引发的技能效用变化](../../updates/2026-10-30/#item-72) · 2026-10-30
     - [BiPA：用二部归因重新评估智能体技能优化](../../updates/2026-10-29/#bipa) · 2026-10-29
 12. **群体共享演化资产**：群体资产应分域授权，并按本地实效选择性传播；大规模协作宜去中心化组队与继承，避免中心汇聚瓶颈，跨域事实须重新授权。
+    - [CoMATE：证据接地的跨轨迹记忆合并](../../updates/2026-12-25/#comate) · 2026-12-25
     - [Experience-Guided Behavior Adaptation：不确定性感知经验复用](../../updates/2026-12-24/#experience-guided-behavior-adaptation) · 2026-12-24
     - [行为权限隔离：策略标签约束记忆迁移](../../updates/2026-12-08/#item-116) · 2026-12-08
     - [EvoMap：自组织蜂群继承经验](../../updates/2026-12-05/#evomap) · 2026-12-05
@@ -588,7 +594,7 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
     - [智能体机器人自学习中的模型、技能、反馈与课程控制研究](../../updates/2026-11-12/#item-202) · 2026-11-12
     - [SARBLOH：空间感知主导 ARC-AGI-3 交互推理](../../updates/2026-11-06/#sarbloh-arc-agi-3) · 2026-11-06
     - [Reviso：面向视频字幕生成的优先级引导主动观察](../../updates/2026-11-04/#reviso) · 2026-11-04
-<!-- experience-seen: 2026-12-17/arise 2026-12-17/borsi 2026-12-17/dime 2026-12-17/edl 2026-12-17/frames 2026-12-17/icsl 2026-12-17/item-59 2026-12-17/navrsi 2026-12-17/pinpatch 2026-12-17/roversi 2026-12-17/seed 2026-12-17/skillskepticbench 2026-12-17/t-cache 2026-12-18/acumen 2026-12-18/evimem 2026-12-18/evoinf 2026-12-18/item-2 2026-12-18/item-36 2026-12-18/mojo 2026-12-18/penro-loop 2026-12-18/prism-ds 2026-12-18/verge-mem 2026-12-19/alphapok 2026-12-19/evograph 2026-12-19/memdirector 2026-12-19/skillzip-pro-max 2026-12-19/subtlelens 2026-12-19/tenet 2026-12-19/texagent-skills 2026-12-19/triloupe 2026-12-19/vam 2026-12-22/aals-1t 2026-12-22/aeb 2026-12-22/cls-rsi 2026-12-22/eca 2026-12-22/egm 2026-12-22/harness 2026-12-22/item-56 2026-12-22/latch 2026-12-22/med-e1 2026-12-22/memdelta-delta 2026-12-22/reinforcement-learning-for-ai-agents-wit 2026-12-22/repeatmem 2026-12-22/ripple 2026-12-22/scale 2026-12-22/solm-llm 2026-12-23/flashrsi-rsi 2026-12-23/iclr-2027-296 2026-12-23/r-orch 2026-12-24/dcb 2026-12-24/experience-guided-behavior-adaptation 2026-12-24/item-37 2026-12-24/memorax-w1-rl 2026-12-24/simon 2026-12-24/skill-coe 2026-12-24/smash 2026-12-24/spire 2026-12-24/vivid -->
+<!-- experience-seen: 2026-12-18/acumen 2026-12-18/evimem 2026-12-18/evoinf 2026-12-18/item-2 2026-12-18/item-36 2026-12-18/mojo 2026-12-18/penro-loop 2026-12-18/prism-ds 2026-12-18/verge-mem 2026-12-19/alphapok 2026-12-19/evograph 2026-12-19/memdirector 2026-12-19/skillzip-pro-max 2026-12-19/subtlelens 2026-12-19/tenet 2026-12-19/texagent-skills 2026-12-19/triloupe 2026-12-19/vam 2026-12-22/aals-1t 2026-12-22/aeb 2026-12-22/cls-rsi 2026-12-22/eca 2026-12-22/egm 2026-12-22/harness 2026-12-22/item-56 2026-12-22/latch 2026-12-22/med-e1 2026-12-22/memdelta-delta 2026-12-22/reinforcement-learning-for-ai-agents-wit 2026-12-22/repeatmem 2026-12-22/ripple 2026-12-22/scale 2026-12-22/solm-llm 2026-12-23/flashrsi-rsi 2026-12-23/iclr-2027-296 2026-12-23/r-orch 2026-12-24/dcb 2026-12-24/experience-guided-behavior-adaptation 2026-12-24/item-37 2026-12-24/memorax-w1-rl 2026-12-24/simon 2026-12-24/skill-coe 2026-12-24/smash 2026-12-24/spire 2026-12-24/vivid 2026-12-25/comate 2026-12-25/ema 2026-12-25/mem-gepa 2026-12-25/memap 2026-12-25/rmmmchm-rag -->
 <!-- research-experience:end -->
 
 ## 相关工作

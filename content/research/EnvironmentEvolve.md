@@ -45,6 +45,7 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **执行验证共设计**：规模化合成任务须环境可执行、结果可验证、信息依赖可追踪，以必要状态变化而非预设轨迹定义成功。任务与动作皆代码化时，二值奖励即可免示教涌现；进步需隔离考试迁移。
+   - [TraceCraft：可执行环境轨迹合成与验证](../../updates/2026-12-25/#tracecraft) · 2026-12-25
    - [LLScenes：智能体建模可编辑3D场景](../../updates/2026-12-23/#llscenes-3d) · 2026-12-23
    - [PRIME：可编程物理世界多轮强化学习](../../updates/2026-12-22/#prime) · 2026-12-22
    - [PhysAgentGym：物理定律自动验真](../../updates/2026-12-17/#physagentgym) · 2026-12-17
@@ -127,6 +128,7 @@ toc = true
    - [ZEST-Search：零标签异构协同演化训练工具高效搜索智能体](../../updates/2026-10-30/#zest-search) · 2026-10-30
    - [The Trinity：能力驱动的多模态智能体递归自我改进](../../updates/2026-10-29/#the-trinity) · 2026-10-29
 6. **学习信号驱动课程**：按技能覆盖、失败率和策略—专家差距选题；验证器反事实变异可确定性定位盲区，摆脱评判依赖；题池以任务描述符传播稀疏反馈，可解失败反例改作边界练习，停滞时刷新题池。
+   - [CDUP：无环境轨迹学习的瓶颈上采样](../../updates/2026-12-25/#cdup) · 2026-12-25
    - [WitnessPlay：验证器反事实变异自博弈](../../updates/2026-12-22/#witnessplay) · 2026-12-22
    - [RTE：按模型弱点递归构建任务](../../updates/2026-12-22/#rte) · 2026-12-22
    - [Cirrus-Search：策略引导任务合成](../../updates/2026-12-18/#cirrus-search) · 2026-12-18
@@ -194,7 +196,8 @@ toc = true
     - [CubeSandbox：状态化微虚拟机沙箱](../../updates/2026-11-18/#cubesandbox) · 2026-11-18
     - [WebHarbor：面向 GUI 智能体的真实网站环境套件](../../updates/2026-11-06/#webharbor-gui) · 2026-11-06
     - [RSIGym：面向递归自我改进的真实训练环境](../../updates/2026-11-05/#rsigym) · 2026-11-05
-13. **可验证奖励闭环**：长程奖励应基于不可篡改、可离线复算的结果或事件证据，并归因到回合；目标探索与奖励实现解耦，执行奖励再经反事实实例复核。
+13. **可验证奖励闭环**：长程奖励应基于不可篡改、可离线复算的结果或事件证据，并归因到回合；目标探索与奖励实现解耦，执行奖励再经反事实实例复核；无真值时按校准置信度调度昂贵复核算力。
+    - [S1bylSense：S1 作为计算投资者改进验证器](../../updates/2026-12-25/#s1bylsense-s1) · 2026-12-25
     - [CreSTAL：晶体材料强化编辑](../../updates/2026-12-12/#crestal) · 2026-12-12
     - [OfficeRL：可验证任务合成训练](../../updates/2026-12-09/#officerl) · 2026-12-09
     - [Harbor：门禁探针式环境合成](../../updates/2026-12-05/#harbor) · 2026-12-05
@@ -225,7 +228,7 @@ toc = true
     - [MobileGym-Lite：完整覆盖与功能裁剪](../../updates/2026-11-19/#mobilegym-lite) · 2026-11-19
     - [RISE：全图交互环境扩展](../../updates/2026-11-17/#rise) · 2026-11-17
     - [EnvOpt：自动优化智能体的固定环境](../../updates/2026-11-06/#envopt) · 2026-11-06
-<!-- experience-seen: 2026-12-16/camel 2026-12-16/evo-mapf 2026-12-16/gist 2026-12-16/jit-world 2026-12-17/auraworld 2026-12-17/cybermaze-ctf 2026-12-17/ees 2026-12-17/physagentgym 2026-12-17/tracegym 2026-12-17/visualreasoninggym 2026-12-18/aoe 2026-12-18/apriel-agent 2026-12-18/cirrus-search 2026-12-19/3dscenebench 2026-12-19/amma 2026-12-22/code2anything 2026-12-22/intellect-4 2026-12-22/prime 2026-12-22/rte 2026-12-22/vibearena 2026-12-22/witnessplay 2026-12-22/worldopd 2026-12-23/csforge 2026-12-23/llscenes-3d -->
+<!-- experience-seen: 2026-12-18/aoe 2026-12-18/apriel-agent 2026-12-18/cirrus-search 2026-12-19/3dscenebench 2026-12-19/amma 2026-12-22/code2anything 2026-12-22/intellect-4 2026-12-22/prime 2026-12-22/rte 2026-12-22/vibearena 2026-12-22/witnessplay 2026-12-22/worldopd 2026-12-23/csforge 2026-12-23/llscenes-3d 2026-12-25/cdup 2026-12-25/s1bylsense-s1 2026-12-25/tracecraft -->
 <!-- research-experience:end -->
 
 ## 相关工作

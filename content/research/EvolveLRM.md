@@ -189,7 +189,8 @@ toc = true
    - [Shuffled OPSD：语义一致性何时损害在策略自蒸馏](../../updates/2026-11-06/#shuffled-opsd) · 2026-11-06
    - [在策略蒸馏用于强化学习后能力巩固的泛化局限](../../updates/2026-11-06/#item-14) · 2026-11-06
    - [RISE：交错 RLVR 与在策略蒸馏实现递归自我改进](../../updates/2026-10-31/#rise-rlvr) · 2026-10-31
-9. **自生成任务要可验**：自生成任务须以可执行规则、闭式规律或正逆闭环保证可验，并动态对齐能力边界；验证器反事实变异可定位盲区、免依赖评判模型；再验证总体进步、跨任务迁移与每词元增益。
+9. **自生成任务要可验**：自生成任务须以可执行规则、闭式规律或正逆闭环保证可验并动态对齐能力边界；模型共识放大共同错误，不可作真值锚；验证器反事实变异定位盲区；复验进步、迁移与词元增益。
+   - [ACE：以代码执行锚定自进化](../../updates/2026-12-25/#ace) · 2026-12-25
    - [WitnessPlay：验证器反事实变异自博弈](../../updates/2026-12-22/#witnessplay) · 2026-12-22
    - [VisualReasoningGym：自适应可验证题目生成](../../updates/2026-12-17/#visualreasoninggym) · 2026-12-17
    - [RuleZero：规则优先视觉自博弈](../../updates/2026-12-17/#rulezero) · 2026-12-17
@@ -306,7 +307,7 @@ toc = true
     - [AGN：自适应组数抑制遗忘](../../updates/2026-12-08/#agn) · 2026-12-08
     - [U-Statistics-Powered LLM Reasoning：悲观估计自适应组规模](../../updates/2026-11-26/#u-statistics-powered-llm-reasoning) · 2026-11-26
     - [群体依赖奖励下，GRPO会演变为零和锦标赛](../../updates/2026-11-06/#grpo) · 2026-11-06
-<!-- experience-seen: 2026-12-18/forge 2026-12-18/matched-outcome-paradox 2026-12-18/saki-rl 2026-12-18/vdra 2026-12-19/curse-of-corpus 2026-12-19/inference-scaling 2026-12-19/isoexec 2026-12-19/rlvr 2026-12-19/safer 2026-12-19/skipband 2026-12-22/groupot 2026-12-22/item-75 2026-12-22/l-ipg 2026-12-22/skill 2026-12-22/witnessplay 2026-12-23/r-orch 2026-12-24/bpo 2026-12-25/confucius4-t3po -->
+<!-- experience-seen: 2026-12-18/forge 2026-12-18/matched-outcome-paradox 2026-12-18/saki-rl 2026-12-18/vdra 2026-12-19/curse-of-corpus 2026-12-19/inference-scaling 2026-12-19/isoexec 2026-12-19/rlvr 2026-12-19/safer 2026-12-19/skipband 2026-12-22/groupot 2026-12-22/item-75 2026-12-22/l-ipg 2026-12-22/skill 2026-12-22/witnessplay 2026-12-23/r-orch 2026-12-24/bpo 2026-12-25/ace 2026-12-25/confucius4-t3po -->
 <!-- research-experience:end -->
 
 ## 相关工作

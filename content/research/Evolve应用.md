@@ -115,7 +115,8 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
    - [黎曼猜想：形式化证明独立验证](../../updates/2026-11-29/#item-3) · 2026-11-29
    - [OpenAI Math：AI批量生成数学证明](../../updates/2026-11-26/#openai-math-ai) · 2026-11-26
    - [Cogentic：自主证明分解复杂度](../../updates/2026-11-26/#cogentic) · 2026-11-26
-5. **混合式科学发现**：开放式科学发现宜由LLM编排候选生成，以可信领域求解器、可解释窄模型和符号工具提供反馈；用反例或数值检验校准中间目标，再以分区检验筛选。
+5. **混合式科学发现**：开放式科学发现宜由LLM编排候选生成，以可信领域求解器、可解释窄模型和符号工具提供反馈；变分上界等自带证书的目标让智能体自校验，用反例或数值检验校准后分区筛选。
+   - [Response Compression：AI 智能体发现 FeMoCo 轨道基](../../updates/2026-12-25/#response-compression-ai-femoco) · 2026-12-25
    - [PolyCoSci：循环反馈式聚合物发现](../../updates/2026-12-16/#polycosci) · 2026-12-16
    - [二维探针驱动RNA三维重建](../../updates/2026-12-15/#rna) · 2026-12-15
    - [Agentic AI：验证闭环量子电路优化](../../updates/2026-12-15/#agentic-ai) · 2026-12-15
@@ -169,7 +170,8 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
    - [PlayCompass：视觉锚定演化量规](../../updates/2026-12-01/#playcompass) · 2026-12-01
    - [GameAnything：灵感驱动可玩世界生成](../../updates/2026-11-28/#gameanything) · 2026-11-28
    - [Play2Evolve：趣味反馈驱动游戏演化](../../updates/2026-11-27/#play2evolve) · 2026-11-27
-10. **中间状态资产化**：长程演化或生成应把设计意图与跨阶段差异编码为可验证、可复用、带版本的主动状态，由智能体协同更新；不要只改代码或无限扩充上下文。
+10. **中间状态资产化**：长程演化或生成应把设计意图、失败经验与跨阶段差异编码为可验证、可复用、带版本的主动状态，由智能体协同更新，可替代人工专家规则；不要只改代码或无限扩充上下文。
+    - [航天器交会设计智能体：把失败经验蒸馏成规则](../../updates/2026-12-25/#item-21) · 2026-12-25
     - [组织智能：CMWE闭环驱动可靠工作](../../updates/2026-12-19/#cmwe) · 2026-12-19
     - [QwenPaw-Data 2.0：受审经验驱动企业分析](../../updates/2026-12-16/#qwenpaw-data-2-0) · 2026-12-16
     - [昆仑博：自组织对抗协同科研](../../updates/2026-12-15/#item-1) · 2026-12-15
@@ -196,7 +198,7 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
 15. **稀缺评测校准**：真实评测稀缺时，可用持续校准的本地代理维持递归改进；有仿真验证器时可由自身逐轮选择误差自动纠偏，人类则解释稀缺反馈并纠偏代理，而非逐步代做方法设计。
     - [AutoRSI：端到端驾驶的递归自我改进](../../updates/2026-12-22/#autorsi) · 2026-12-22
     - [Praxist-RA：人类引导递归改进](../../updates/2026-12-01/#praxist-ra) · 2026-12-01
-<!-- experience-seen: 2026-12-17/agentic-red-teaming 2026-12-17/coco-alpha 2026-12-17/foamrsi 2026-12-17/gpt-6-3-astra-arc 2026-12-17/item-16 2026-12-17/item-17 2026-12-17/tutorforge 2026-12-17/wiscientist 2026-12-18/apriel-agent 2026-12-18/claude 2026-12-18/claude-conjectures 2026-12-18/evimem 2026-12-18/item-16 2026-12-19/2026-ai 2026-12-19/aftd-lean 2026-12-19/claude 2026-12-19/cmwe 2026-12-19/espa 2026-12-19/foodbody 2026-12-19/gemini-helium 2026-12-19/lyncia-o1 2026-12-19/triloupe 2026-12-22/anthropic 2026-12-22/anthropic-ai-14 2026-12-22/autorsi 2026-12-22/evopart-llm 2026-12-22/item-14 2026-12-22/med-e1 2026-12-22/openai-896-bsd 2026-12-23/anthropic-ai 2026-12-23/crypto-notes-ai-222 2026-12-24/gemini 2026-12-24/metr-ai -->
+<!-- experience-seen: 2026-12-18/apriel-agent 2026-12-18/claude 2026-12-18/claude-conjectures 2026-12-18/evimem 2026-12-18/item-16 2026-12-19/2026-ai 2026-12-19/aftd-lean 2026-12-19/claude 2026-12-19/cmwe 2026-12-19/espa 2026-12-19/foodbody 2026-12-19/gemini-helium 2026-12-19/lyncia-o1 2026-12-19/triloupe 2026-12-22/anthropic 2026-12-22/anthropic-ai-14 2026-12-22/autorsi 2026-12-22/evopart-llm 2026-12-22/item-14 2026-12-22/med-e1 2026-12-22/openai-896-bsd 2026-12-23/anthropic-ai 2026-12-23/crypto-notes-ai-222 2026-12-24/gemini 2026-12-24/metr-ai 2026-12-25/item-21 2026-12-25/response-compression-ai-femoco -->
 <!-- research-experience:end -->
 
 ## 相关工作

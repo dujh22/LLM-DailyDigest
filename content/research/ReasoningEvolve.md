@@ -98,7 +98,8 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
    - [P-TAP：会话适配器渐进投毒](../../updates/2026-11-25/#p-tap) · 2026-11-25
    - [RoTTT：旋转监督式测试时训练](../../updates/2026-11-24/#rottt) · 2026-11-24
    - [LoCo-WAM：测试时训练延展长上下文](../../updates/2026-11-23/#loco-wam) · 2026-11-23
-3. **累积式自改进**：独立重采样不形成自进化，自我投票固化系统性错误，验证闭环须外部锚定：单标签识别正确程序即可重建全量真值奖励。可执行验证器反事实变异定位盲区；全错轨迹可提炼子问题；跨题复用须变量化认证。
+3. **累积式自改进**：独立重采样不形成自进化，自我投票固化系统性错误，验证闭环须确定性执行锚定，同一代码制品可兼供真值标签、过程监督与课程信号。可执行验证器反事实变异定位盲区；全错轨迹可提炼子问题；跨题复用须变量化认证。
+   - [ACE：以代码执行锚定自进化](../../updates/2026-12-25/#ace) · 2026-12-25
    - [DTR：单标签识别而非监督](../../updates/2026-12-24/#dtr) · 2026-12-24
    - [WitnessPlay：验证器反事实变异自博弈](../../updates/2026-12-22/#witnessplay) · 2026-12-22
    - [FORGE：失败轨迹引导式推理探索](../../updates/2026-12-18/#forge) · 2026-12-18
@@ -319,7 +320,7 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
     - [Online Learning for LLMs：激活保留免重放训练](../../updates/2026-12-01/#online-learning-for-llms) · 2026-12-01
     - [Gemini 4 Neon：低成本高分推理](../../updates/2026-11-25/#gemini-4-neon) · 2026-11-25
     - [Gemini 4 Hydrogen：半量Token高分推理](../../updates/2026-11-21/#gemini-4-hydrogen-token) · 2026-11-21
-<!-- experience-seen: 2026-12-17/ca-val 2026-12-17/evoreasoner 2026-12-17/fidelity-resolution-principle 2026-12-17/gemta 2026-12-17/gpt-6-3-astra-arc 2026-12-17/hebbian-update 2026-12-17/item-95 2026-12-17/looped-delta-n-gram 2026-12-17/mbcc 2026-12-17/online-context-distillation-lora 2026-12-17/rulezero 2026-12-17/skipstop 2026-12-17/soft 2026-12-17/tacit 2026-12-17/visualreasoninggym 2026-12-17/wsp 2026-12-18/cobir 2026-12-18/forge 2026-12-18/item-16 2026-12-18/matched-outcome-paradox 2026-12-18/vdra 2026-12-19/2026-ai 2026-12-19/closed-book-thinking-kv 2026-12-19/experience-updater 2026-12-19/inference-scaling 2026-12-19/rlvr 2026-12-19/safer 2026-12-19/scenecompiler 2026-12-22/atg 2026-12-22/openai-896-bsd 2026-12-22/witnessplay 2026-12-24/dtr -->
+<!-- experience-seen: 2026-12-18/cobir 2026-12-18/forge 2026-12-18/item-16 2026-12-18/matched-outcome-paradox 2026-12-18/vdra 2026-12-19/2026-ai 2026-12-19/closed-book-thinking-kv 2026-12-19/experience-updater 2026-12-19/inference-scaling 2026-12-19/rlvr 2026-12-19/safer 2026-12-19/scenecompiler 2026-12-22/atg 2026-12-22/openai-896-bsd 2026-12-22/witnessplay 2026-12-24/dtr 2026-12-25/ace -->
 <!-- research-experience:end -->
 
 ## 相关工作

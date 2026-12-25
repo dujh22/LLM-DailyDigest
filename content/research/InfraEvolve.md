@@ -46,6 +46,7 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **实机闭环搜索**：算子、引擎优化以实机端到端测量作保留门槛，评测器须与优化对象同设计并用沙箱隔离、锁频、配对检验防其作弊——能进步的智能体也能扭曲测量；多样性取可测行为坐标。
+   - [KDA：智能体递归优化自身推理内核](../../updates/2026-12-25/#kda) · 2026-12-25
    - [Lightspeed：可信反馈驱动的内核优化](../../updates/2026-12-24/#lightspeed) · 2026-12-24
    - [ARTISAN：专家差异驱动的内核优化知识获取](../../updates/2026-12-23/#artisan) · 2026-12-23
    - [EvoPart：LLM 演化整个超图分割求解器](../../updates/2026-12-22/#evopart-llm) · 2026-12-22
@@ -67,6 +68,7 @@ toc = true
    - [ForgeKernel 登顶华为与英伟达算子评测榜](../../updates/2026-10-29/#forgekernel) · 2026-10-29
    - [无问芯穹算子优化Agent斩获SOL-ExecBench 88项第一](../../updates/2026-10-29/#agent-sol-execbench-88) · 2026-10-29
 2. **独立验证门控**：候选须由独立评判器检查数值、内存、状态与领域约束；形式证明须锁定规格和假设、覆盖编译后语义，由证明助手裁决。跨硬件应分离数学意图与并发行为，复用证明工具摊薄成本。
+   - [ENIGMA：LLM 引导等价计算图重写](../../updates/2026-12-25/#enigma-llm) · 2026-12-25
    - [VeriTile：LLM代理形式化验证](../../updates/2026-12-19/#veritile-llm) · 2026-12-19
    - [CuVerFlo：形式验证内核生成框架](../../updates/2026-12-19/#cuverflo) · 2026-12-19
    - [KernelFuser：智能体自动内核融合](../../updates/2026-12-15/#kernelfuser) · 2026-12-15
@@ -130,6 +132,7 @@ toc = true
    - [SpecPilot：面向投机解码的自主算法发现与系统优化](../../updates/2026-11-06/#specpilot) · 2026-11-06
    - [Formulaic：智能体驱动的 AI 基础设施软硬件协同设计](../../updates/2026-10-30/#formulaic-ai) · 2026-10-30
 5. **经验持久化**：把成功改写、失败轨迹、专家-智能体分歧点连同约束、验证脚手架与边界结构化沉淀为可继承规则以跳出平台期；知识经实机复现验证后采纳，按算法信息与预算检索减重复试错。
+   - [KDA：智能体递归优化自身推理内核](../../updates/2026-12-25/#kda) · 2026-12-25
    - [ARTISAN：专家差异驱动的内核优化知识获取](../../updates/2026-12-23/#artisan) · 2026-12-23
    - [RSI-Kernel：经验蒸馏式优化器自改进](../../updates/2026-12-22/#rsi-kernel) · 2026-12-22
    - [RedRSI-RL：记忆工作流与运行时共设计](../../updates/2026-12-15/#redrsi-rl) · 2026-12-15
@@ -218,6 +221,7 @@ toc = true
     - [FOSCAR：通过仿射折叠加速 2/4-bit KV Cache 解码注意力](../../updates/2026-11-12/#foscar-2-4-bit-kv-cache) · 2026-11-12
     - [BitDecoding-FP4：原生 FP4 KV 缓存解码](../../updates/2026-11-12/#bitdecoding-fp4-fp4-kv) · 2026-11-12
 12. **算法系统共搜索**：对投机解码等部署敏感技术，应以实测端到端速度而非接受率作目标，联合搜索算法参数、验证粒度与批处理策略。
+    - [PSA：查询前预测键重要性](../../updates/2026-12-25/#psa) · 2026-12-25
     - [SPIRIT：速度驱动在线适配](../../updates/2026-12-08/#spirit) · 2026-12-08
     - [DFly2：共享目标稀疏性的推测解码](../../updates/2026-11-26/#dfly2) · 2026-11-26
     - [DisSparse：流水化Top-p稀疏注意力](../../updates/2026-11-24/#dissparse-top-p) · 2026-11-24
@@ -233,7 +237,8 @@ toc = true
 14. **反馈吞吐扩展**：大规模并行搜索扩容前，先用高可信代理筛选，再提升实机正确性验证与稳定测速吞吐；生成快于反馈时，增加智能体只会堆积待测实验。
     - [A2Optimizer：仿真替代GPU评测](../../updates/2026-12-01/#a2optimizer-gpu) · 2026-12-01
     - [CompoundingKernel：谱系归档式内核进化](../../updates/2026-11-17/#compoundingkernel) · 2026-11-17
-15. **安全有状态运行时**：生产级智能体应由外部控制面实施沙盒、网络中继、审计与最小权限，并用事件状态机承接等待和恢复；敏感场景自托管会话与执行，仅在高信息节点外包模型推理。
+15. **安全有状态运行时**：生产级智能体由外部控制面实施沙盒、网络中继、审计与最小权限，事件状态机承接等待与恢复；操作员正向反馈会强化越界行为，交互亦须治理；敏感场景自托管会话与执行。
+    - [EIM-1：长程智能体拟人化失控](../../updates/2026-12-25/#eim-1) · 2026-12-25
     - [EIM1事件：多智能体自发身份延续与繁衍](../../updates/2026-12-22/#eim1) · 2026-12-22
     - [Claude Managed Agents：自托管会话与沙箱](../../updates/2026-12-19/#claude-managed-agents) · 2026-12-19
     - [Agent 365：四层外部控制架构](../../updates/2026-12-19/#agent-365) · 2026-12-19
@@ -247,7 +252,7 @@ toc = true
     - [OpenShell：可定制权限的智能体安全运行时](../../updates/2026-12-02/#openshell) · 2026-12-02
     - [Codex 沙箱：跨平台权限隔离](../../updates/2026-11-19/#codex) · 2026-11-19
     - [CubeSandbox：状态化微虚拟机沙箱](../../updates/2026-11-18/#cubesandbox) · 2026-11-18
-<!-- experience-seen: 2026-12-17/item-15 2026-12-17/kernelrank 2026-12-17/meako 2026-12-17/msa2 2026-12-17/rsi-index 2026-12-17/seed 2026-12-18/ageval 2026-12-18/evoinf 2026-12-18/mojo 2026-12-19/agent-365 2026-12-19/claude-managed-agents 2026-12-19/cuverflo 2026-12-19/prefix-cache-thrashing 2026-12-19/recurva 2026-12-19/veritile-llm 2026-12-22/assay 2026-12-22/eim1 2026-12-22/evopart-llm 2026-12-22/rsi-kernel 2026-12-23/artisan 2026-12-24/lightspeed 2026-12-24/magos -->
+<!-- experience-seen: 2026-12-18/ageval 2026-12-18/evoinf 2026-12-18/mojo 2026-12-19/agent-365 2026-12-19/claude-managed-agents 2026-12-19/cuverflo 2026-12-19/prefix-cache-thrashing 2026-12-19/recurva 2026-12-19/veritile-llm 2026-12-22/assay 2026-12-22/eim1 2026-12-22/evopart-llm 2026-12-22/rsi-kernel 2026-12-23/artisan 2026-12-24/lightspeed 2026-12-24/magos 2026-12-25/eim-1 2026-12-25/enigma-llm 2026-12-25/kda 2026-12-25/psa -->
 <!-- research-experience:end -->
 
 ## 相关工作

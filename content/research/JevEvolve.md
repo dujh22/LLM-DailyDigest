@@ -101,6 +101,7 @@ toc = true
    - [Q64：共享上下文候选评分与联合适配读出网络](../../updates/2026-11-06/#q64) · 2026-11-06
    - [Glance：生成器即重排器](../../updates/2026-10-30/#glance) · 2026-10-30
 3. **轻量读出与蒸馏**：冻结或复用骨干时训练轻量读出、接口或蒸馏软分布；标签稀缺时仅重校准分数可胜过微调。数值读出须约束推理一致性；跨格式、生成者及模态接入须验证证据可读性与空间对应。
+   - [SDD：自推理蒸馏为单遍决策](../../updates/2026-12-25/#sdd) · 2026-12-25
    - [Translate and Refit：冻结模型重校准选项分数](../../updates/2026-12-24/#translate-and-refit) · 2026-12-24
    - [SafeJev：问题条件化激活监测](../../updates/2026-12-24/#safejev) · 2026-12-24
    - [LingDT-Decision-Extract：统一多粒度决策学习](../../updates/2026-12-17/#lingdt-decision-extract) · 2026-12-17
@@ -306,6 +307,7 @@ toc = true
     - [MMDM：大规模多任务决策能力评测基准](../../updates/2026-11-12/#mmdm) · 2026-11-12
     - [TandemBench：多智能体协作决策模型评测基准](../../updates/2026-11-06/#tandembench) · 2026-11-06
 14. **观测与计算自适应**：实时环境中应按状态变化与续推净收益分配计算：复用增量状态、浅层淘汰易例；无验证器时可用答案分布稳定性早停，难例再重复读取或深算，并核算校准与尾延迟。
+    - [ITR：先质询后读取的选择性观察访问](../../updates/2026-12-25/#itr) · 2026-12-25
     - [SkipStop：无验证器自蒸馏早停](../../updates/2026-12-17/#skipstop) · 2026-12-17
     - [JevPTS：预填充时计算扩展](../../updates/2026-12-11/#jevpts) · 2026-12-11
     - [GlanceDrive：增量视觉与单遍决策](../../updates/2026-12-09/#glancedrive) · 2026-12-09
@@ -321,7 +323,7 @@ toc = true
     - [RELOAD：通过层循环扩展类型化决策模型推理](../../updates/2026-11-08/#reload) · 2026-11-08
 15. **日志反馈校准**：只有已选动作反馈时，应采用适合日志化Bandit的评分规则训练决策头，避免把未观测候选当负例，并同步监控校准与选择性风险。
     - [基于日志化 Bandit 反馈学习校准决策头](../../updates/2026-11-13/#bandit) · 2026-11-13
-<!-- experience-seen: 2026-12-17/glancer 2026-12-17/item-72 2026-12-17/item-99 2026-12-17/jina-decision-v1 2026-12-17/lingdt-decision-extract 2026-12-17/nemotron-3-5-decision 2026-12-17/skipstop 2026-12-17/why-llm-routing-is-hard 2026-12-18/cobir 2026-12-19/j2list 2026-12-22/item-45 2026-12-22/order-blind 2026-12-23/jev 2026-12-24/af-jev 2026-12-24/miniskydive 2026-12-24/safejev 2026-12-24/sensenova-decision-4b 2026-12-24/translate-and-refit 2026-12-24/workx -->
+<!-- experience-seen: 2026-12-18/cobir 2026-12-19/j2list 2026-12-22/item-45 2026-12-22/order-blind 2026-12-23/jev 2026-12-24/af-jev 2026-12-24/miniskydive 2026-12-24/safejev 2026-12-24/sensenova-decision-4b 2026-12-24/translate-and-refit 2026-12-24/workx 2026-12-25/itr 2026-12-25/sdd -->
 <!-- research-experience:end -->
 
 ## 相关工作
