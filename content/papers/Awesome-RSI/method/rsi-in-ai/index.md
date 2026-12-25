@@ -341,8 +341,6 @@ reused_by = []     # 被哪些 content/research 研究二次利用，如 ['Evolv
 
 - 探索方向
 
-  ：
-
   - 将"有趣性"（interestingness）形式化为未来压缩进度的归纳启发式（Herrmann & Schmidhuber [190]的初步工作）
   - 元评估（meta-evaluation, Sui & Hooi [122]）的扩展：模型学习评估评估的能力边界
   - 通过构造实现可审计性（auditability-by-construction, Rasheed et al. [150]）：使生成主张的证据链可外部核查
@@ -367,8 +365,6 @@ reused_by = []     # 被哪些 content/research 研究二次利用，如 ['Evolv
 
 - 研究缺口
 
-  ：
-
   - 形式化验证方法（VASO [81]针对物理智能体的可验证技能进化）
   - 对抗性影响在跨代、跨代理传播中的**永久编码风险**（SkillMutator [79]、Lin et al. [82]）
   - 群体级自改进的定量分析（SAGE [67]）：共享经验何时产生孤立自改进无法实现的增益？
@@ -386,8 +382,6 @@ reused_by = []     # 被哪些 content/research 研究二次利用，如 ['Evolv
 
 - 具体机会
 
-  ：
-
   - 具身智能体的物理残差信号（Proprio [49]）
   - 无廉价执行反馈环境下的**形式化技能验证**（VASO [81]）
   - 多模态自一致性奖励的捷径问题（Shravan et al. [52]的视觉欠调节）
@@ -404,8 +398,6 @@ reused_by = []     # 被哪些 content/research 研究二次利用，如 ['Evolv
 - **问题**：这是论文识别的**最未被充分研究的空白**（most underpopulated niche）。现有技术无法提供可信减缓提案（credible slowdown proposals）所需的验证基础设施——即**证明训练循环未超过特定改进阈值**的可审计证据。
 
 - 具体需求
-
-  ：
 
   - 实时监测训练循环的"Grounding Ratio"（外部信号占比）
   - 评估器腐败的自动检测（如A-Evolve-Training [175]中的代理指标解耦检测）
@@ -452,8 +444,6 @@ reused_by = []     # 被哪些 content/research 研究二次利用，如 ['Evolv
 
 论文的核心论点是：**自改进的可靠性严格取决于验证信号的质量**。提出的四层验证层级为：
 
-
-
 形式验证器≻执行反馈≻学习评判器≻内在自评估
 
 - **顶层**（形式验证器、证明检查器）：可实现无限迭代而无虚假改进风险（如定理证明）
@@ -483,16 +473,6 @@ reused_by = []     # 被哪些 content/research 研究二次利用，如 ['Evolv
 其他优先方向包括：非可验证任务（研究品味）的评估理论、自改进循环的统一动力学理论，以及最小外部信号率的定量刻画（exchange rate of grounding）。
 
 **结论**：当前技术几乎全是**有界自改进**（human-on-the-loop），人类仍是验证层级的最后防线。开放式RSI的可行性取决于能否在不可验证任务上建立可靠的评估器——这正是Anthropic [5]所指的"研究方向设定"瓶颈。
-
-#### **Q7**: 想要进一步了解论文
-
-以上只是了解一篇论文的几个基本FAQ。如果你还想与Kimi进一步讨论该论文，请点击 [**这里** ](http://kimi.com/_prefill_chat?prefill_prompt= 我们要讨论的论文是Recursive Self-Improvement in AI%3A From Bounded Self-Refinement to Autonomous Research Loops，链接是  https://arxiv.org/pdf/2607.07663  ，已有的FAQ链接是  https://papers.cool/arxiv/kimi?paper=2607.07663  。请以此为基础，继续回答我后面的问题。&system_prompt=你是一个学术助手，后面的对话将围绕着以下论文内容进行，已经通过链接给出了论文的PDF和论文已有的FAQ。用户将继续向你咨询论文的相关问题，请你作出专业的回答，不要出现第一人称，当涉及到分点回答时，鼓励你以markdown格式输出。&send_immediately=false) 为你跳转Kimi AI网页版，并启动一个与该论文相关的新会话。
-
-
-
-------
-
-
 
 
 
