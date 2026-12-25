@@ -160,7 +160,8 @@ toc = true
    - [LOWN：证书引导视觉路由加速扩散视觉语言模型](../../updates/2026-10-31/#lown) · 2026-10-31
    - [扩散智能发布350亿参数Agent模型Clover-35B-A3B](../../updates/2026-10-30/#350-agent-clover-35b-a3b) · 2026-10-30
    - [GUI-JEPA：基于候选条件潜变量的移动端 GUI 智能体快速动作策略](../../updates/2026-10-29/#gui-jepa-gui) · 2026-10-29
-4. **训练配方分步验证**：规模训练应联动容量、数据难度、学习率与通信，并用早期检查点预测轨迹。数据配比由任务证据校准，离散梯度保留前向结构，信用分配覆盖交互延迟后果；后训练与脚手架同栈。
+4. **训练配方分步验证**：规模训练联动容量、数据难度、学习率与通信，早期检查点预测轨迹。数据配比由任务证据校准，离散梯度保留前向结构，信用分配覆盖交互延迟后果；后训练、脚手架与安全同栈。
+   - [Agent-Venus：能力与安全协同的内生安全 MoE 智能体](../../updates/2026-12-25/#agent-venus-moe) · 2026-12-25
    - [Intellect-4：模型-脚手架联合后训练](../../updates/2026-12-22/#intellect-4) · 2026-12-22
    - [Lyncia-o1：交互强化学习咨询](../../updates/2026-12-19/#lyncia-o1) · 2026-12-19
    - [Apriel Agent：可验证任务驱动后训练](../../updates/2026-12-18/#apriel-agent) · 2026-12-18
@@ -405,7 +406,7 @@ toc = true
     - [商汤开源循环架构模型 SenseNova Loop-9B-Preview](../../updates/2026-11-03/#sensenova-loop-9b-preview) · 2026-11-03
     - [LARC：统一多模态模型的连续空间潜在推理](../../updates/2026-11-03/#larc) · 2026-11-03
     - [Mistral发布万亿参数开放权重模型Large 4](../../updates/2026-10-31/#mistral-large-4) · 2026-10-31
-<!-- experience-seen: 2026-12-17/360-jepa 2026-12-17/edge-expert-vla 2026-12-17/evoreasoner 2026-12-17/gemini-titanium 2026-12-17/gpt-6-3-astra-arc 2026-12-17/innovatorvl-v2 2026-12-17/item-19 2026-12-17/jina-decision-v1 2026-12-17/lingdt-decision-extract 2026-12-17/msa2 2026-12-17/nemotron-3-5-decision 2026-12-17/tilestream 2026-12-18/apriel-agent 2026-12-18/ark 2026-12-18/mistral-5 2026-12-18/pixverse-omni 2026-12-18/ppvq 2026-12-19/ffm 2026-12-19/gemini-helium 2026-12-19/kwen 2026-12-19/livoice-simul 2026-12-19/lyncia-o1 2026-12-19/muse-glimmer-1-5 2026-12-22/claude-5-6 2026-12-22/halo 2026-12-22/intellect-4 2026-12-24/glm-5-4 2026-12-24/loop-rsi 2026-12-24/nested-moe 2026-12-24/sensenova-decision-4b -->
+<!-- experience-seen: 2026-12-18/apriel-agent 2026-12-18/ark 2026-12-18/mistral-5 2026-12-18/pixverse-omni 2026-12-18/ppvq 2026-12-19/ffm 2026-12-19/gemini-helium 2026-12-19/kwen 2026-12-19/livoice-simul 2026-12-19/lyncia-o1 2026-12-19/muse-glimmer-1-5 2026-12-22/claude-5-6 2026-12-22/halo 2026-12-22/intellect-4 2026-12-24/glm-5-4 2026-12-24/loop-rsi 2026-12-24/nested-moe 2026-12-24/sensenova-decision-4b 2026-12-25/agent-venus-moe -->
 <!-- research-experience:end -->
 
 ## 相关工作

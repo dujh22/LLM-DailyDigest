@@ -103,7 +103,8 @@ toc = true
    - [ReSI-Math：探索可恢复能力边界以高效提升数学推理](../../updates/2026-11-06/#resi-math) · 2026-11-06
    - [FADE：面向在线 RLVR 的能力—难度分解调度](../../updates/2026-11-06/#fade-rlvr) · 2026-11-06
    - [A-RSI：零数据多模态递归自我改进的自适应任务刷新](../../updates/2026-10-31/#a-rsi) · 2026-10-31
-4. **多信号优化先校准**：多任务或多验证器信号不应未经校准硬压成单分数；保留帕累托不可比关系，若需融合则按逐步互补误差学习校准，弱信号仅作主奖励平局裁决。
+4. **多信号优化先校准**：多任务或多验证器信号不应未经校准硬压成单分数，固定权重标量排序诱发次目标捷径；保留帕累托不可比关系，按主目标约束分层排序或互补误差校准，弱信号仅作平局裁决。
+   - [Confucius4-T3PO：帕累托策略优化同声翻译](../../updates/2026-12-25/#confucius4-t3po) · 2026-12-25
    - [PRM互补性：学习式分步融合](../../updates/2026-12-15/#prm) · 2026-12-15
    - [FT-GRPO：平局奖励注意力探针](../../updates/2026-12-08/#ft-grpo) · 2026-12-08
    - [PMOPD：子空间保护式多教师蒸馏](../../updates/2026-11-25/#pmopd) · 2026-11-25
@@ -305,7 +306,7 @@ toc = true
     - [AGN：自适应组数抑制遗忘](../../updates/2026-12-08/#agn) · 2026-12-08
     - [U-Statistics-Powered LLM Reasoning：悲观估计自适应组规模](../../updates/2026-11-26/#u-statistics-powered-llm-reasoning) · 2026-11-26
     - [群体依赖奖励下，GRPO会演变为零和锦标赛](../../updates/2026-11-06/#grpo) · 2026-11-06
-<!-- experience-seen: 2026-12-17/ca-val 2026-12-17/evoreasoner 2026-12-17/fidelity-resolution-principle 2026-12-17/item-95 2026-12-17/physagentgym 2026-12-17/rlvr 2026-12-17/rulezero 2026-12-17/skipstop 2026-12-17/visualreasoninggym 2026-12-18/forge 2026-12-18/matched-outcome-paradox 2026-12-18/saki-rl 2026-12-18/vdra 2026-12-19/curse-of-corpus 2026-12-19/inference-scaling 2026-12-19/isoexec 2026-12-19/rlvr 2026-12-19/safer 2026-12-19/skipband 2026-12-22/groupot 2026-12-22/item-75 2026-12-22/l-ipg 2026-12-22/skill 2026-12-22/witnessplay 2026-12-23/r-orch 2026-12-24/bpo -->
+<!-- experience-seen: 2026-12-18/forge 2026-12-18/matched-outcome-paradox 2026-12-18/saki-rl 2026-12-18/vdra 2026-12-19/curse-of-corpus 2026-12-19/inference-scaling 2026-12-19/isoexec 2026-12-19/rlvr 2026-12-19/safer 2026-12-19/skipband 2026-12-22/groupot 2026-12-22/item-75 2026-12-22/l-ipg 2026-12-22/skill 2026-12-22/witnessplay 2026-12-23/r-orch 2026-12-24/bpo 2026-12-25/confucius4-t3po -->
 <!-- research-experience:end -->
 
 ## 相关工作

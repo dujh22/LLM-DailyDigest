@@ -43,6 +43,7 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **评测时动态生成**：题目应在评测时动态生成并按时间截点冻结、确定性验真。污染须用高信息令牌、随机暴露或跨提示语义稳定与模态配对归因；泛化与插值之辨须以注入可控反世界规则做受控实验，而非探测不可知的语料边界；发现评测须换成模型记忆中不存在的反事实定律并要求亲手实验验证，以剥离记忆复述；遗忘须以等效检验和重学成本证明，并排除优化与生成故障。
+   - [LiveGeneBench：前瞻性基因发现智能体评测](../../updates/2026-12-25/#livegenebench) · 2026-12-25
    - [AlienLab：视觉实验发现反事实定律](../../updates/2026-12-24/#alienlab) · 2026-12-24
    - [CyberPlayground：可控漏洞挖掘基准](../../updates/2026-12-23/#cyberplayground) · 2026-12-23
    - [OOWD：反世界规则泛化评测](../../updates/2026-12-22/#oowd) · 2026-12-22
@@ -82,6 +83,7 @@ toc = true
    - [LiveSearch：以可执行验证代码构建金融搜索智能体实时评测基准](../../updates/2026-10-29/#livesearch) · 2026-10-29
    - [Gym-Anything-RT：视觉语言智能体实时交互评测基准](../../updates/2026-10-29/#gym-anything-rt) · 2026-10-29
 2. **可执行答案验真**：开放任务应由防篡改的独立验收方执行程序、证明或动态证据并允许等价解；测试与实现不得共享需求解释。逻辑翻译还须审中间表示、前提与执行条件；隐藏反事实排除巧合、另审安全不变量。
+   - [WebsiteBench：浏览器探索式整站复刻评测](../../updates/2026-12-25/#websitebench) · 2026-12-25
    - [PrimePCB：电路板物理设计收敛基准](../../updates/2026-12-22/#primepcb) · 2026-12-22
    - [3DSceneBench：功能型三维世界评测](../../updates/2026-12-19/#3dscenebench) · 2026-12-19
    - [WikiPDF-VQA：反事实文档忠实度评测](../../updates/2026-12-17/#wikipdf-vqa) · 2026-12-17
@@ -352,6 +354,8 @@ toc = true
    - [DeepMind：自演化智能体能否持续学习？](../../updates/2026-10-29/#deepmind) · 2026-10-29
    - [CLE：LLM 智能体长时程持续学习与经验学习基准](../../updates/2026-10-29/#cle-llm) · 2026-10-29
 6. **交互环境测适应**：交互评测应扰动需探索、不可见与无关线索，分测探索、理解、执行、保持与恢复；动作上下文须训练部署同构无未来泄漏，环境适应须内化进策略而非外包给提示，安全按实际暴露复测。
+   - [WebsiteBench：浏览器探索式整站复刻评测](../../updates/2026-12-25/#websitebench) · 2026-12-25
+   - [EmbodiGrade：十维度受控具身泛化评测](../../updates/2026-12-25/#embodigrade) · 2026-12-25
    - [TwinEnv-Bench：环境适应的反事实双沙箱评测](../../updates/2026-12-22/#twinenv-bench) · 2026-12-22
    - [WorldAtlas：统一世界生成评测](../../updates/2026-12-19/#worldatlas) · 2026-12-19
    - [ARC-AGI-3D：抽象目标驱动的三维任务评测](../../updates/2026-12-19/#arc-agi-3d) · 2026-12-19
@@ -644,7 +648,8 @@ toc = true
     - [AI 智能体如何浪费 Token 成本？](../../updates/2026-11-06/#ai-token) · 2026-11-06
     - [RLVR 无免费午餐：pass@1 提升必付出 pass@k 代价](../../updates/2026-10-30/#rlvr-pass-1-pass-k) · 2026-10-30
     - [指令容量：受控负载下语言模型的行为与退化](../../updates/2026-10-30/#item-15) · 2026-10-30
-11. **科研流程实证化**：科研智能体应分测选题、方法、实验与执行，以可复现实验和隐藏泛化计分；科研评测环境可由论文及代码工件经源工件、报告结论、重复运行三重一致性校验自动规模化合成，并须攻防式加固协议防捷径解，手握基线代码与可执行环境不等于能超越基线。测量失真时须停手，探索与报告隔离，结论用留出证据和多次独立审计验收。
+11. **科研流程实证化**：科研智能体应分测选题、方法、实验与执行，并分测前瞻发现中的预测命中与因果机制证明——即便证据齐备，因果解释仍是静态考题测不出的短板；以可复现实验和隐藏泛化计分；科研评测环境可由论文及代码工件经源工件、报告结论、重复运行三重一致性校验自动规模化合成，并须攻防式加固协议防捷径解，手握基线代码与可执行环境不等于能超越基线。测量失真时须停手，探索与报告隔离，结论用留出证据和多次独立审计验收。
+    - [LiveGeneBench：前瞻性基因发现智能体评测](../../updates/2026-12-25/#livegenebench) · 2026-12-25
     - [Mini-Frontier-Lab：环境链式RSI基准](../../updates/2026-12-23/#mini-frontier-lab-rsi) · 2026-12-23
     - [CSForge：自动构建可验证科研环境](../../updates/2026-12-23/#csforge) · 2026-12-23
     - [FEAL：实验室智能体安全评测](../../updates/2026-12-17/#feal) · 2026-12-17
@@ -746,7 +751,8 @@ toc = true
     - [RealCLI：统一评估 CLI 智能体的人机协作](../../updates/2026-10-30/#realcli-cli) · 2026-10-30
     - [DynaRev：动态目标修订下的 Web 智能体评测基准](../../updates/2026-10-30/#dynarev-web) · 2026-10-30
     - [InteractiveWorld：可验证的人本交互式 MLLM 环境](../../updates/2026-10-29/#interactiveworld-mllm) · 2026-10-29
-13. **代理指标须校准**：代理指标须用下游成功、域外迁移和机制消融校准，并审计可识别性、先验偏移与优化博弈。奖励作弊探针应匹配目标策略轨迹，复杂结构不能弥补分布错位。
+13. **代理指标须校准**：代理指标须用下游成功、域外迁移和机制消融校准，经校准通过的开环代理可复现闭环排名以降本，并审计可识别性、先验偏移与优化博弈。奖励作弊探针应匹配目标策略轨迹，复杂结构不能弥补分布错位。
+    - [EmbodiGrade：十维度受控具身泛化评测](../../updates/2026-12-25/#embodigrade) · 2026-12-25
     - [思维链规划信号与行动控制解耦](../../updates/2026-12-19/#item-99) · 2026-12-19
     - [Why LLM Routing Is Hard：专精增益三重校验](../../updates/2026-12-17/#why-llm-routing-is-hard) · 2026-12-17
     - [梯度几何预测RLVR奖励作弊](../../updates/2026-12-17/#rlvr) · 2026-12-17
@@ -825,7 +831,8 @@ toc = true
     - [MemUse：在使用点评估智能体记忆](../../updates/2026-11-03/#memuse) · 2026-11-03
     - [感觉运动对齐：具身策略成功的低成本代理指标](../../updates/2026-10-30/#item-18) · 2026-10-30
     - [Decision 与 System One 模型的风湿病学准确率和校准评测](../../updates/2026-10-30/#decision-system-one) · 2026-10-30
-14. **真实约束端到端**：端到端评测须验收真实接口中的可执行产物，并计入时间、成本、权限、并发与恢复。多智能体须按可并行度、协调开销和共享通道压测，不能由单体尽责或共识外推群体可靠。
+14. **真实约束端到端**：端到端评测须验收真实接口中的可执行产物，成品按全项达标计分而非逐项平均——部分满足率高不等于可交付；并计入时间、成本、权限、并发与恢复。多智能体须按可并行度、协调开销和共享通道压测，不能由单体尽责或共识外推群体可靠。
+    - [See2Work：真实视觉工作区智能体基准](../../updates/2026-12-25/#see2work) · 2026-12-25
     - [LexBench-Web-Fetch：实时网页内容验收评测](../../updates/2026-12-19/#lexbench-web-fetch) · 2026-12-19
     - [长程情境化护栏评测](../../updates/2026-12-19/#item-78) · 2026-12-19
     - [AutoCV-Bench：自主视觉工程评测](../../updates/2026-12-19/#autocv-bench) · 2026-12-19
@@ -973,7 +980,7 @@ toc = true
     - [相同输出，不同得分：多模态基准评分器审计](../../updates/2026-11-06/#item-88) · 2026-11-06
     - [静默评测工具错误导致智能体排行榜重排](../../updates/2026-11-06/#item-67) · 2026-11-06
     - [Storage Agent Family：可追溯的持续评测与改进实践](../../updates/2026-11-04/#storage-agent-family) · 2026-11-04
-<!-- experience-seen: 2026-12-17/additional-intelligence 2026-12-17/audited-discovery 2026-12-17/av-duplexbench 2026-12-17/ca-val 2026-12-17/capabilitybench 2026-12-17/cmft 2026-12-17/codar-bio-bench 2026-12-17/cybermaze-ctf 2026-12-17/docsqa 2026-12-17/falselead 2026-12-17/feal 2026-12-17/glancer 2026-12-17/gpt-6-3-astra-arc 2026-12-17/harness-matters 2026-12-17/item-122 2026-12-17/item-32 2026-12-17/item-59 2026-12-17/item-69 2026-12-17/kernelrank 2026-12-17/lcm-x 2026-12-17/my-mom-is-not-your-mom 2026-12-17/rlvr 2026-12-17/roborsibench 2026-12-17/rsi-index 2026-12-17/sage-evolve 2026-12-17/skillskepticbench 2026-12-17/tracecoach 2026-12-17/visualreasoninggym 2026-12-17/when-does-continual-learning-require-lea 2026-12-17/which-vllm-lora 2026-12-17/why-llm-routing-is-hard 2026-12-17/wikipdf-vqa 2026-12-17/wsp 2026-12-18/ageval 2026-12-18/ark 2026-12-18/embodied-safeworld 2026-12-18/gameevobench 2026-12-18/item-13 2026-12-18/item-2 2026-12-18/item-3 2026-12-18/item-36 2026-12-18/item-46 2026-12-18/mrp 2026-12-18/toy-challenge 2026-12-19/3dscenebench 2026-12-19/aasist4 2026-12-19/agent-arena 2026-12-19/arc-agi-3d 2026-12-19/autocv-bench 2026-12-19/codeverifier 2026-12-19/codex 2026-12-19/confidently-noncompliant 2026-12-19/cook-e 2026-12-19/curse-of-corpus 2026-12-19/field 2026-12-19/item-36 2026-12-19/item-78 2026-12-19/item-84 2026-12-19/item-99 2026-12-19/lexbench-web-fetch 2026-12-19/lifearcbench 2026-12-19/m-detect 2026-12-19/place 2026-12-19/proseek-bench 2026-12-19/proxiima 2026-12-19/recurva 2026-12-19/subtlelens 2026-12-19/teaming-without-capitulation 2026-12-19/texagent-skills 2026-12-19/worldatlas 2026-12-22/ft-eval 2026-12-22/item-45 2026-12-22/item-68 2026-12-22/oowd 2026-12-22/order-blind 2026-12-22/primepcb 2026-12-22/qmembench 2026-12-22/rashomon-recall 2026-12-22/reasoning-as-alibi 2026-12-22/same-cap-twice-the-tokens 2026-12-22/tare 2026-12-22/twinenv-bench 2026-12-23/csforge 2026-12-23/cyberplayground 2026-12-23/hidden-positives-llm 2026-12-23/mini-frontier-lab-rsi 2026-12-24/alienlab 2026-12-24/lightspeed 2026-12-24/measure-first -->
+<!-- experience-seen: 2026-12-18/ageval 2026-12-18/ark 2026-12-18/embodied-safeworld 2026-12-18/gameevobench 2026-12-18/item-13 2026-12-18/item-2 2026-12-18/item-3 2026-12-18/item-36 2026-12-18/item-46 2026-12-18/mrp 2026-12-18/toy-challenge 2026-12-19/3dscenebench 2026-12-19/aasist4 2026-12-19/agent-arena 2026-12-19/arc-agi-3d 2026-12-19/autocv-bench 2026-12-19/codeverifier 2026-12-19/codex 2026-12-19/confidently-noncompliant 2026-12-19/cook-e 2026-12-19/curse-of-corpus 2026-12-19/field 2026-12-19/item-36 2026-12-19/item-78 2026-12-19/item-84 2026-12-19/item-99 2026-12-19/lexbench-web-fetch 2026-12-19/lifearcbench 2026-12-19/m-detect 2026-12-19/place 2026-12-19/proseek-bench 2026-12-19/proxiima 2026-12-19/recurva 2026-12-19/subtlelens 2026-12-19/teaming-without-capitulation 2026-12-19/texagent-skills 2026-12-19/worldatlas 2026-12-22/ft-eval 2026-12-22/item-45 2026-12-22/item-68 2026-12-22/oowd 2026-12-22/order-blind 2026-12-22/primepcb 2026-12-22/qmembench 2026-12-22/rashomon-recall 2026-12-22/reasoning-as-alibi 2026-12-22/same-cap-twice-the-tokens 2026-12-22/tare 2026-12-22/twinenv-bench 2026-12-23/csforge 2026-12-23/cyberplayground 2026-12-23/hidden-positives-llm 2026-12-23/mini-frontier-lab-rsi 2026-12-24/alienlab 2026-12-24/lightspeed 2026-12-24/measure-first 2026-12-25/embodigrade 2026-12-25/livegenebench 2026-12-25/see2work 2026-12-25/websitebench -->
 <!-- research-experience:end -->
 
 ## 相关工作
