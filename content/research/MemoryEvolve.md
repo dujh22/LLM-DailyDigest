@@ -42,8 +42,9 @@ toc = true
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **决策效用选忆**：固定预算下应按对当前决策的边际贡献选忆，而非表面相似度；联合评估冲突、互补、不确定性与未来可访问性，并用反事实或跨轮进展归因收益与代价。
+1. **决策效用选忆**：固定预算下按对当前决策的边际贡献选忆而非相似度，选忆连同去重与排序宜由任务结果联合学习；评估冲突、互补、不确定性与可访问性，以反事实或跨轮进展归因收益与代价。
    - [EMA：先判断后复用的经验管理](../../updates/2026-12-25/#ema) · 2026-12-25
+   - [AdaMem：强化学习驱动的记忆选择与排序](../../updates/2026-12-25/#adamem) · 2026-12-25
    - [Experience-Guided Behavior Adaptation：不确定性感知经验复用](../../updates/2026-12-24/#experience-guided-behavior-adaptation) · 2026-12-24
    - [VAM：决策价值式记忆筛选](../../updates/2026-12-19/#vam) · 2026-12-19
    - [RNP：强化学习式在线记忆策略](../../updates/2026-12-19/#rnp) · 2026-12-19
@@ -174,7 +175,8 @@ toc = true
    - [智能体自写交接摘要何时变成无依据指令？](../../updates/2026-11-06/#item-33) · 2026-11-06
    - [MemSteer：从用户历史生成监督信号以优化智能体记忆](../../updates/2026-10-30/#memsteer) · 2026-10-30
    - [ProactMem：面向事件驱动 LLM 智能体的主动记忆](../../updates/2026-10-29/#proactmem-llm) · 2026-10-29
-4. **可恢复记忆压缩**：压缩应分离原始证据与可恢复索引，按任务证据分布选择摘要、原文或定长账本，并保留规则身份、参数语义和推理依赖闭包；以证据留存而非压缩率选型，内部压缩须按功能分区。
+4. **可恢复记忆压缩**：压缩补不回选择遗漏，所选完备性宜逐级查询认证；压缩须分离原始证据与可恢复索引，按证据分布选摘要、原文或账本，保留规则身份、参数语义与依赖闭包，内部按功能分区。
+   - [Certified Escalation：可认证的上下文选择升级](../../updates/2026-12-25/#certified-escalation) · 2026-12-25
    - [SMASH：会话超图结构化记忆](../../updates/2026-12-24/#smash) · 2026-12-24
    - [Duo-NTK：双域分工式KV记忆压缩](../../updates/2026-12-24/#duo-ntk-kv) · 2026-12-24
    - [WeLA：可验证证据瓶颈](../../updates/2026-12-18/#wela) · 2026-12-18
@@ -651,7 +653,7 @@ toc = true
     - [智能体需要睡眠吗？睡眠启发的记忆巩固](../../updates/2026-11-06/#item-129) · 2026-11-06
     - [Reglos：递归自我改进的自演化个人记忆智能体](../../updates/2026-11-05/#reglos) · 2026-11-05
     - [EvoGuard：缓解在线技能演化中的性能退化](../../updates/2026-11-05/#evoguard) · 2026-11-05
-<!-- experience-seen: 2026-12-18/evimem 2026-12-18/item-36 2026-12-18/losing-track-of-sources 2026-12-18/mrp 2026-12-18/penro-loop 2026-12-18/rocc 2026-12-18/streamduo 2026-12-18/verge-mem 2026-12-18/wela 2026-12-19/alice 2026-12-19/energygradmem 2026-12-19/evograph 2026-12-19/ffm 2026-12-19/inmem 2026-12-19/item-43 2026-12-19/item-95 2026-12-19/lifearcbench 2026-12-19/memdirector 2026-12-19/mute 2026-12-19/proxiima 2026-12-19/rnp 2026-12-19/skillzip-pro-max 2026-12-19/tenet 2026-12-19/ttt 2026-12-19/vam 2026-12-22/cls-rsi 2026-12-22/comp 2026-12-22/egm 2026-12-22/item-56 2026-12-22/memdelta-delta 2026-12-22/memvista 2026-12-22/messi 2026-12-22/qmembench 2026-12-22/rashomon-recall 2026-12-22/repeatmem 2026-12-22/solm-llm 2026-12-23/ichnia 2026-12-23/taggraph-v2-5w 2026-12-24/beliefgraph 2026-12-24/dcb 2026-12-24/duo-ntk-kv 2026-12-24/experience-guided-behavior-adaptation 2026-12-24/item-34 2026-12-24/item-37 2026-12-24/memorax-w1-rl 2026-12-24/smash 2026-12-24/vivid 2026-12-25/comate 2026-12-25/ema 2026-12-25/mem-gepa 2026-12-25/memap 2026-12-25/rmmmchm-rag 2026-12-25/session-master-kit -->
+<!-- experience-seen: 2026-12-18/evimem 2026-12-18/item-36 2026-12-18/losing-track-of-sources 2026-12-18/mrp 2026-12-18/penro-loop 2026-12-18/rocc 2026-12-18/streamduo 2026-12-18/verge-mem 2026-12-18/wela 2026-12-19/alice 2026-12-19/energygradmem 2026-12-19/evograph 2026-12-19/ffm 2026-12-19/inmem 2026-12-19/item-43 2026-12-19/item-95 2026-12-19/lifearcbench 2026-12-19/memdirector 2026-12-19/mute 2026-12-19/proxiima 2026-12-19/rnp 2026-12-19/skillzip-pro-max 2026-12-19/tenet 2026-12-19/ttt 2026-12-19/vam 2026-12-22/cls-rsi 2026-12-22/comp 2026-12-22/egm 2026-12-22/item-56 2026-12-22/memdelta-delta 2026-12-22/memvista 2026-12-22/messi 2026-12-22/qmembench 2026-12-22/rashomon-recall 2026-12-22/repeatmem 2026-12-22/solm-llm 2026-12-23/ichnia 2026-12-23/taggraph-v2-5w 2026-12-24/beliefgraph 2026-12-24/dcb 2026-12-24/duo-ntk-kv 2026-12-24/experience-guided-behavior-adaptation 2026-12-24/item-34 2026-12-24/item-37 2026-12-24/memorax-w1-rl 2026-12-24/smash 2026-12-24/vivid 2026-12-25/adamem 2026-12-25/certified-escalation 2026-12-25/comate 2026-12-25/ema 2026-12-25/mem-gepa 2026-12-25/memap 2026-12-25/rmmmchm-rag 2026-12-25/session-master-kit -->
 <!-- research-experience:end -->
 
 ## 相关工作

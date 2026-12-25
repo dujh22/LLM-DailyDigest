@@ -136,7 +136,8 @@ toc = true
    - [循环语言模型量化比想象中更容易：LoReS 状态量化](../../updates/2026-11-03/#lores) · 2026-11-03
    - [扩散语言模型的 KV Cache 量化](../../updates/2026-10-30/#kv-cache) · 2026-10-30
    - [低比特 GDN 循环状态量化：全局梯度感知分配与纯写滑动窗口](../../updates/2026-10-30/#gdn) · 2026-10-30
-5. **分层检索验证**：百万级上下文先用语义块、树或分页索引筛选，再对关键叶精确调入，并按逐查询质量界补漏；证书越紧回读越省，但执行收益与答案质量须分开核验。稀疏可靠性须做问题位置扰动，不能只看固定布局或保留比例。
+5. **分层检索验证**：百万级上下文先用语义块、树或分页索引筛选，再对关键叶精确调入，并按逐查询质量界补漏；证书越紧回读越省，但执行收益与答案质量须分开核验。稀疏可靠性须做问题位置扰动，不能只看固定布局或保留比例。选择遗漏与压缩损失不可互补：选择完备性可由浅入深查询分级认证，不达标则升级审计。
+   - [Certified Escalation：可认证的上下文选择升级](../../updates/2026-12-25/#certified-escalation) · 2026-12-25
    - [KeyWi：更紧误差界认证KV缓存读](../../updates/2026-12-22/#keywi-kv) · 2026-12-22
    - [PLACE：无位置先验稀疏预填](../../updates/2026-12-19/#place) · 2026-12-19
    - [MethodOff：多极近似KV虚拟化](../../updates/2026-12-15/#methodoff-kv) · 2026-12-15
@@ -324,7 +325,7 @@ toc = true
     - [LoopCache：置信更新与循环KV缓存](../../updates/2026-11-19/#loopcache-kv) · 2026-11-19
     - [KV Replay：跨迭代缓存复用](../../updates/2026-11-17/#kv-replay) · 2026-11-17
     - [Looped CED：零轮次 KV 增长的递归深度架构](../../updates/2026-11-12/#looped-ced-kv) · 2026-11-12
-<!-- experience-seen: 2026-12-18/aod 2026-12-18/ark 2026-12-18/faithkv 2026-12-18/item-39 2026-12-18/penro-loop 2026-12-18/rebasis 2026-12-18/rocc 2026-12-18/streamduo 2026-12-19/closed-book-thinking-kv 2026-12-19/diffcontext 2026-12-19/duck 2026-12-19/duplexkv 2026-12-19/espa 2026-12-19/fastrebase 2026-12-19/inmem 2026-12-19/item-95 2026-12-19/kwen 2026-12-19/place 2026-12-19/prefix-cache-thrashing 2026-12-19/rnp 2026-12-19/skillzip-pro-max 2026-12-22/delta3r-delta 2026-12-22/halo 2026-12-22/item-48 2026-12-22/keywi-kv 2026-12-22/lintree 2026-12-22/rapid-20-kv 2026-12-22/stridekv-kv 2026-12-22/zipback-kv 2026-12-23/bridgechain 2026-12-24/duo-ntk-kv 2026-12-25/atp 2026-12-25/godwit-kv 2026-12-25/psa 2026-12-25/the-2kb-token-kv-2kb -->
+<!-- experience-seen: 2026-12-18/aod 2026-12-18/ark 2026-12-18/faithkv 2026-12-18/item-39 2026-12-18/penro-loop 2026-12-18/rebasis 2026-12-18/rocc 2026-12-18/streamduo 2026-12-19/closed-book-thinking-kv 2026-12-19/diffcontext 2026-12-19/duck 2026-12-19/duplexkv 2026-12-19/espa 2026-12-19/fastrebase 2026-12-19/inmem 2026-12-19/item-95 2026-12-19/kwen 2026-12-19/place 2026-12-19/prefix-cache-thrashing 2026-12-19/rnp 2026-12-19/skillzip-pro-max 2026-12-22/delta3r-delta 2026-12-22/halo 2026-12-22/item-48 2026-12-22/keywi-kv 2026-12-22/lintree 2026-12-22/rapid-20-kv 2026-12-22/stridekv-kv 2026-12-22/zipback-kv 2026-12-23/bridgechain 2026-12-24/duo-ntk-kv 2026-12-25/atp 2026-12-25/certified-escalation 2026-12-25/godwit-kv 2026-12-25/psa 2026-12-25/the-2kb-token-kv-2kb -->
 <!-- research-experience:end -->
 
 ## 相关工作

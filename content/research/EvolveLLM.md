@@ -91,7 +91,8 @@ EvolveLLM 是关于**大语言模型自我进化 / 自我改进**的通用研究
    - [可执行环境持续学习：执行验证式技能积累](../../updates/2026-12-01/#item-72) · 2026-12-01
    - [The Frontier Must Grow：验证前沿扩展训练](../../updates/2026-11-17/#the-frontier-must-grow) · 2026-11-17
    - [A-RSI：零数据多模态递归自我改进的自适应任务刷新](../../updates/2026-10-31/#a-rsi) · 2026-10-31
-3. **奖励与更新校准**：固定或仅看结果的奖励易放大捷径与后门，准则宜随策略演化；纯自算奖励无法纠系统性错误，须外部锚定——单标签识别正确候选可重建全量真值奖励。融合异质信号前审计误差相关性，按作用粒度校正。
+3. **奖励与更新校准**：固定或仅看结果的奖励易放大捷径与后门，准则宜随策略演化；纯自算奖励无法纠系统性错误，须外部锚定——单标签识别正确候选可重建全量真值奖励。无验证器开放域中递归优化令模型评判共识自我强化、与人类偏好脱钩，跨模型一致不能充当锚定；融合异质信号前审计误差相关性，按作用粒度校正。
+   - [SlopBench：递归修订暴露评判盲区](../../updates/2026-12-25/#slopbench) · 2026-12-25
    - [DTR：单标签识别而非监督](../../updates/2026-12-24/#dtr) · 2026-12-24
    - [Rubric-as-a-Variable：受控改写审计评判可靠性](../../updates/2026-12-15/#rubric-as-a-variable) · 2026-12-15
    - [RA-Eval：四重校准消解训练伪象](../../updates/2026-12-15/#ra-eval) · 2026-12-15
@@ -275,7 +276,7 @@ EvolveLLM 是关于**大语言模型自我进化 / 自我改进**的通用研究
     - [CoEvoBench：模型与脚手架协同演化](../../updates/2026-11-23/#coevobench) · 2026-11-23
     - [Piccolo：模型数据协同自进化](../../updates/2026-11-20/#piccolo) · 2026-11-20
     - [Evo²：权重与Harness协同进化](../../updates/2026-11-20/#evo-harness) · 2026-11-20
-<!-- experience-seen: 2026-12-19/filter-learn-anchor 2026-12-19/item-95 2026-12-19/kwen 2026-12-19/safer 2026-12-19/tangent-geometry 2026-12-21/item-3 2026-12-22/evera 2026-12-22/groupot 2026-12-22/item-67 2026-12-22/l-ipg 2026-12-22/r-3 2026-12-22/ripple 2026-12-22/rsd 2026-12-22/skill 2026-12-24/dtr 2026-12-24/experience-guided-behavior-adaptation 2026-12-24/looped-llm 2026-12-25/digpro -->
+<!-- experience-seen: 2026-12-19/filter-learn-anchor 2026-12-19/item-95 2026-12-19/kwen 2026-12-19/safer 2026-12-19/tangent-geometry 2026-12-21/item-3 2026-12-22/evera 2026-12-22/groupot 2026-12-22/item-67 2026-12-22/l-ipg 2026-12-22/r-3 2026-12-22/ripple 2026-12-22/rsd 2026-12-22/skill 2026-12-24/dtr 2026-12-24/experience-guided-behavior-adaptation 2026-12-24/looped-llm 2026-12-25/digpro 2026-12-25/slopbench -->
 <!-- research-experience:end -->
 
 ## 相关工作

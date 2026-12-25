@@ -222,13 +222,14 @@ toc = true
     - [TSSDA：自主构建时序 Text-to-SQL 基准的智能体](../../updates/2026-11-06/#tssda-text-to-sql) · 2026-11-06
     - [GameVerse：面向长时程交互式世界建模的分钟级游戏数据集](../../updates/2026-11-06/#gameverse) · 2026-11-06
     - [Gym-Anything-RT：视觉语言智能体实时交互评测基准](../../updates/2026-10-29/#gym-anything-rt) · 2026-10-29
-15. **固定环境优化**：固定环境可裁剪无关功能，或联合设计任务、验证器与可访问信息，以低成本语义状态或本地仿真训练决策；须保留搜索空间、奖励路径与应用数据，避免预过滤泄露答案。
+15. **固定环境优化**：固定环境可裁剪无关功能或联合设计任务、验证器与可访问信息以低成本训练；改造环境适配智能体的经验因人类约定相通可跨环境复用；须保留搜索空间与奖励路径防预过滤泄露。
+    - [MetaEnv：经验迁移构建智能体原生环境](../../updates/2026-12-25/#metaenv) · 2026-12-25
     - [DR Tulu 2：任务环境协同合成](../../updates/2026-12-03/#dr-tulu-2) · 2026-12-03
     - [Argus：栅格自博弈迁移实景驾驶](../../updates/2026-12-01/#argus) · 2026-12-01
     - [MobileGym-Lite：完整覆盖与功能裁剪](../../updates/2026-11-19/#mobilegym-lite) · 2026-11-19
     - [RISE：全图交互环境扩展](../../updates/2026-11-17/#rise) · 2026-11-17
     - [EnvOpt：自动优化智能体的固定环境](../../updates/2026-11-06/#envopt) · 2026-11-06
-<!-- experience-seen: 2026-12-18/aoe 2026-12-18/apriel-agent 2026-12-18/cirrus-search 2026-12-19/3dscenebench 2026-12-19/amma 2026-12-22/code2anything 2026-12-22/intellect-4 2026-12-22/prime 2026-12-22/rte 2026-12-22/vibearena 2026-12-22/witnessplay 2026-12-22/worldopd 2026-12-23/csforge 2026-12-23/llscenes-3d 2026-12-25/cdup 2026-12-25/s1bylsense-s1 2026-12-25/tracecraft -->
+<!-- experience-seen: 2026-12-18/aoe 2026-12-18/apriel-agent 2026-12-18/cirrus-search 2026-12-19/3dscenebench 2026-12-19/amma 2026-12-22/code2anything 2026-12-22/intellect-4 2026-12-22/prime 2026-12-22/rte 2026-12-22/vibearena 2026-12-22/witnessplay 2026-12-22/worldopd 2026-12-23/csforge 2026-12-23/llscenes-3d 2026-12-25/cdup 2026-12-25/metaenv 2026-12-25/s1bylsense-s1 2026-12-25/tracecraft -->
 <!-- research-experience:end -->
 
 ## 相关工作
