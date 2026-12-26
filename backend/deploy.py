@@ -121,7 +121,10 @@ def _worker():
             reasons = list(_pending)
             _pending.clear()
         with _deploy_lock:
-            _commit_and_push(reasons)
+            res = _commit_and_push(reasons)
+        if not res.get("ok"):
+            # 失败（如 pre-push 的 Hugo 构建校验拦截）必须可见，否则线上会静默停更
+            print(f"[deploy] 自动部署失败：{res.get('message')}", file=sys.stderr, flush=True)
 
 
 def _ensure_worker():
