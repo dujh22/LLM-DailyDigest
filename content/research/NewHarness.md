@@ -47,7 +47,8 @@ NewHarness（new harness product watch）是本站的横向跟踪方向。与 [H
 1. **运行时可控性**：开发者型 Harness 应提供运行中介入、子智能体干预与失败原因展示，避免自主执行成为不可控黑箱。
    - [AGENTBOX：状态保持式智能体协作](../../updates/2026-12-19/#agentbox) · 2026-12-19
    - [Claude Code：本地配置起草与子智能体干预](../../updates/2026-12-05/#claude-code) · 2026-12-05
-2. **结构化工具边界**：Harness 宜先以封装工具和有状态环境收窄行动空间，再保留代码扩展；在小模型或具身跨任务场景中，这比堆叠任务模块更利于可靠迁移。
+2. **结构化工具边界**：Harness 宜先以封装工具和有状态环境收窄行动空间，再保留代码扩展；输入侧同理，锚定字节级可验证的封闭数据形态而非逐模态枚举，免训练即可泛化开放模态。
+   - [Omni-Agent：以封闭数据形态驾驭开放模态](../../updates/2026-12-26/#omni-agent) · 2026-12-26
    - [KEEL：脚手架替代模型容量](../../updates/2026-12-19/#keel) · 2026-12-19
    - [ATHENA：任务无关具身导航脚手架](../../updates/2026-12-18/#athena) · 2026-12-18
    - [DeciderGraph：程序图约束的低成本执行](../../updates/2026-12-09/#decidergraph) · 2026-12-09
@@ -87,7 +88,7 @@ NewHarness（new harness product watch）是本站的横向跟踪方向。与 [H
     - [O-Machine：异步多任务智能体脚手架](../../updates/2026-12-22/#o-machine) · 2026-12-22
 14. **双速率实时运行时**：实时人机场景的 Harness 宜把深思与交互分置不同速率层，并用显式不变量约束运行时：并发深推理不拖慢前台应答，不换更强模型也能长期稳定应对变化环境。
     - [AstraBrain-Agent：双速率容错实时机器人架构](../../updates/2026-12-24/#astrabrain-agent) · 2026-12-24
-<!-- experience-seen: 2026-12-17/agensh-1-5 2026-12-17/item-15 2026-12-17/roller-harness 2026-12-18/athena 2026-12-18/prism-ds 2026-12-19/agent-365 2026-12-19/agentbox 2026-12-19/claude-managed-agents 2026-12-19/cuverflo 2026-12-19/keel 2026-12-19/self-induced-livelock 2026-12-21/how-agentic 2026-12-22/o-machine 2026-12-24/astrabrain-agent 2026-12-24/loop-rsi -->
+<!-- experience-seen: 2026-12-19/agent-365 2026-12-19/agentbox 2026-12-19/claude-managed-agents 2026-12-19/cuverflo 2026-12-19/keel 2026-12-19/self-induced-livelock 2026-12-21/how-agentic 2026-12-22/o-machine 2026-12-24/astrabrain-agent 2026-12-24/loop-rsi 2026-12-26/omni-agent -->
 <!-- research-experience:end -->
 
 ## 相关工作

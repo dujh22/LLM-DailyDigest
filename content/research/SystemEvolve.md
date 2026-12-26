@@ -45,6 +45,7 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **冻结模型进化外层**：模型权重冻结时，优先改写提示、潜上下文、工具、记忆、控制流与部署配置；强模型少预设、弱模型多脚手架，外层方案须跨模型重验并设不可破坏约束。
+   - [RSIBench：智能体自改进脚手架评测](../../updates/2026-12-26/#rsibench) · 2026-12-26
    - [ICLR 2027 自进化趋势：296 篇论文六维拆解](../../updates/2026-12-23/#iclr-2027-296) · 2026-12-23
    - [SubtleLens：双人非语言感知脚手架演化](../../updates/2026-12-19/#subtlelens) · 2026-12-19
    - [AlphaPoké：实战复盘式脚手架进化](../../updates/2026-12-19/#alphapok) · 2026-12-19
@@ -221,6 +222,7 @@ toc = true
    - [LLM 智能体脚手架演化中的评估预算分配](../../updates/2026-10-29/#llm-2) · 2026-10-29
    - [批处理反思优化循环：并行候选让 GEPA 更快更优](../../updates/2026-10-29/#gepa) · 2026-10-29
 6. **验证随搜索加严**：搜索预算越大，指标漏洞、胜者诅咒与遗忘越易放大；选择与确证须用不同数据，以同起点同预算基线与密封留出分别审计系统与改进机制，经跨环境迁移和旧任务回归后晋升。
+   - [RSIBench：智能体自改进脚手架评测](../../updates/2026-12-26/#rsibench) · 2026-12-26
    - [Lightspeed：可信反馈驱动的内核优化](../../updates/2026-12-24/#lightspeed) · 2026-12-24
    - [ICLR 2027 自进化趋势：296 篇论文六维拆解](../../updates/2026-12-23/#iclr-2027-296) · 2026-12-23
    - [RAS：闭环实验递归改进科研脚手架](../../updates/2026-12-22/#ras) · 2026-12-22
@@ -392,11 +394,13 @@ toc = true
    - [The Trinity：能力驱动的多模态智能体递归自我改进](../../updates/2026-10-29/#the-trinity) · 2026-10-29
    - [Evolving Agent Teams：可演化智能体团队突破优化局部最优](../../updates/2026-10-29/#evolving-agent-teams) · 2026-10-29
 10. **能力课程驱动进化**：递归改进应主动生成可验证环境或选择当前可学习任务，并按可靠的单位词元能力增益筛选自生成轨迹，让失败内化为技能而非堆积无效数据。
+    - [RSI-Galaxy：智能体脚手架的演进与内化](../../updates/2026-12-26/#rsi-galaxy) · 2026-12-26
     - [按词元能力增益优化](../../updates/2026-12-08/#item-165) · 2026-12-08
     - [TMin：自适应任务池高效后训练](../../updates/2026-12-05/#tmin) · 2026-12-05
     - [R²Orch：通过技能内化与自博弈实现智能体编排的递归自我改进](../../updates/2026-11-03/#r-orch) · 2026-11-03
     - [The Trinity：能力驱动的多模态智能体递归自我改进](../../updates/2026-10-29/#the-trinity) · 2026-10-29
 11. **多层协同进化**：规划、工作流、模型、记忆、运行时及任务图—算子—调度等强耦合层应联合优化，忌分层调优；脚手架修订按下游行为分配信用，异步训练保持单轨迹策略一致并建模版本偏差。
+    - [RSI-Galaxy：智能体脚手架的演进与内化](../../updates/2026-12-26/#rsi-galaxy) · 2026-12-26
     - [MAGOS：智能体联合优化巨型内核](../../updates/2026-12-24/#magos) · 2026-12-24
     - [LEAH：动作与脚手架修订联合训练](../../updates/2026-12-23/#leah) · 2026-12-23
     - [Code2Anything：世界模型与脚手架协同演化](../../updates/2026-12-22/#code2anything) · 2026-12-22
@@ -620,7 +624,7 @@ toc = true
     - [MakoBORN：前瞻式量化程序合成](../../updates/2026-11-19/#makoborn) · 2026-11-19
     - [No Second Run：预训练RSI炼出801-30B-A3B模型](../../updates/2026-11-14/#no-second-run-rsi-801-30b-a3b) · 2026-11-14
     - [801-30B：将 RSI 引入前沿预训练](../../updates/2026-11-05/#801-30b-rsi) · 2026-11-05
-<!-- experience-seen: 2026-12-18/boxbox 2026-12-18/cobir 2026-12-18/cosmos-latent-policy 2026-12-18/evoinf 2026-12-18/faithkv 2026-12-18/item-2 2026-12-18/item-39 2026-12-18/penro-loop 2026-12-18/pixverse-omni 2026-12-18/rebasis 2026-12-18/rocc 2026-12-18/rtlstrategist 2026-12-18/saki-rl 2026-12-19/alice 2026-12-19/alphapok 2026-12-19/amma 2026-12-19/closed-book-thinking-kv 2026-12-19/cmwe 2026-12-19/diffcontext 2026-12-19/duck 2026-12-19/elsa 2026-12-19/espa 2026-12-19/fastrebase 2026-12-19/gemini-helium 2026-12-19/isoexec 2026-12-19/j2list 2026-12-19/kwen 2026-12-19/place 2026-12-19/prefix-cache-thrashing 2026-12-19/recurva 2026-12-19/scenecompiler 2026-12-19/subtlelens 2026-12-22/assay 2026-12-22/cls-rsi 2026-12-22/code2anything 2026-12-22/item-76 2026-12-22/r-3 2026-12-22/ras 2026-12-22/rhe 2026-12-22/smat 2026-12-23/artisan 2026-12-23/iclr-2027-296 2026-12-23/leah 2026-12-24/lightspeed 2026-12-24/magos 2026-12-24/procevo 2026-12-25/item-21 2026-12-25/multivac-rsi -->
+<!-- experience-seen: 2026-12-19/alice 2026-12-19/alphapok 2026-12-19/amma 2026-12-19/closed-book-thinking-kv 2026-12-19/cmwe 2026-12-19/diffcontext 2026-12-19/duck 2026-12-19/elsa 2026-12-19/espa 2026-12-19/fastrebase 2026-12-19/gemini-helium 2026-12-19/isoexec 2026-12-19/j2list 2026-12-19/kwen 2026-12-19/place 2026-12-19/prefix-cache-thrashing 2026-12-19/recurva 2026-12-19/scenecompiler 2026-12-19/subtlelens 2026-12-22/assay 2026-12-22/cls-rsi 2026-12-22/code2anything 2026-12-22/item-76 2026-12-22/r-3 2026-12-22/ras 2026-12-22/rhe 2026-12-22/smat 2026-12-23/artisan 2026-12-23/iclr-2027-296 2026-12-23/leah 2026-12-24/lightspeed 2026-12-24/magos 2026-12-24/procevo 2026-12-25/item-21 2026-12-25/multivac-rsi 2026-12-26/rsi-galaxy 2026-12-26/rsibench -->
 <!-- research-experience:end -->
 
 ## 相关工作

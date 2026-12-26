@@ -44,7 +44,8 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **持续学习多维评测**：连续任务流应分开评估知识更新、能力形成与静默环境漂移，并测有效边界、可塑性、稳定性、遗忘、故障诊修及未见迁移；持久状态提效不等于可追溯泛化，统一评测下多数自改进方法分布外呈负迁移。
+1. **持续学习多维评测**：连续任务流应分开评估知识更新、能力形成与静默环境漂移，并测有效边界、可塑性、稳定性、遗忘、故障诊修及未见迁移；持久状态提效不等于可追溯泛化，统一评测下多数自改进方法分布外呈负迁移，而脚手架自改进的泛化增益随模型×领域组合大幅波动，选型须在目标组合的未见任务上实测。
+   - [RSIBench：智能体自改进脚手架评测](../../updates/2026-12-26/#rsibench) · 2026-12-26
    - [FlashRSI：快照式统一RSI实验平台](../../updates/2026-12-23/#flashrsi-rsi) · 2026-12-23
    - [在岗学习评测：小模型工具学习潜力](../../updates/2026-12-18/#item-36) · 2026-12-18
    - [RSI-Drift：静默漂移下的演化评测](../../updates/2026-12-15/#rsi-drift) · 2026-12-15
@@ -76,6 +77,7 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
    - [DeepMind：自演化智能体能否持续学习？](../../updates/2026-10-29/#deepmind) · 2026-10-29
    - [CLE：LLM 智能体长时程持续学习与经验学习基准](../../updates/2026-10-29/#cle-llm) · 2026-10-29
 2. **外部状态优先演化**：参数冻结时优先更新外部记忆与Harness，并限定编辑范围：统一评测下受限编辑常优于放开全harness改写，基础能力多已够用，多改反而覆盖其正确判断；在可验证任务上可比测试时训练更省算力且更易部署。有仿真环境时，可让智能体自主搭建脚手架并训练技能与感知组件；单次人类演示宜作缺失技能的可检索素材而非模仿轨迹，配仿真微练习与课程可超越演示；逐步撤除已验证脚手架亦可自生课程信号。
+   - [RSIBench：智能体自改进脚手架评测](../../updates/2026-12-26/#rsibench) · 2026-12-26
    - [R²Orch：技能撤除驱动的递归自我对弈](../../updates/2026-12-23/#r-orch) · 2026-12-23
    - [ICLR 2027 自进化趋势：296 篇论文六维拆解](../../updates/2026-12-23/#iclr-2027-296) · 2026-12-23
    - [FlashRSI：快照式统一RSI实验平台](../../updates/2026-12-23/#flashrsi-rsi) · 2026-12-23
@@ -600,7 +602,7 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
     - [智能体机器人自学习中的模型、技能、反馈与课程控制研究](../../updates/2026-11-12/#item-202) · 2026-11-12
     - [SARBLOH：空间感知主导 ARC-AGI-3 交互推理](../../updates/2026-11-06/#sarbloh-arc-agi-3) · 2026-11-06
     - [Reviso：面向视频字幕生成的优先级引导主动观察](../../updates/2026-11-04/#reviso) · 2026-11-04
-<!-- experience-seen: 2026-12-18/acumen 2026-12-18/evimem 2026-12-18/evoinf 2026-12-18/item-2 2026-12-18/item-36 2026-12-18/mojo 2026-12-18/penro-loop 2026-12-18/prism-ds 2026-12-18/verge-mem 2026-12-19/alphapok 2026-12-19/evograph 2026-12-19/memdirector 2026-12-19/skillzip-pro-max 2026-12-19/subtlelens 2026-12-19/tenet 2026-12-19/texagent-skills 2026-12-19/triloupe 2026-12-19/vam 2026-12-22/aals-1t 2026-12-22/aeb 2026-12-22/cls-rsi 2026-12-22/eca 2026-12-22/egm 2026-12-22/harness 2026-12-22/item-56 2026-12-22/latch 2026-12-22/med-e1 2026-12-22/memdelta-delta 2026-12-22/reinforcement-learning-for-ai-agents-wit 2026-12-22/repeatmem 2026-12-22/ripple 2026-12-22/scale 2026-12-22/solm-llm 2026-12-23/flashrsi-rsi 2026-12-23/iclr-2027-296 2026-12-23/r-orch 2026-12-24/dcb 2026-12-24/experience-guided-behavior-adaptation 2026-12-24/item-37 2026-12-24/memorax-w1-rl 2026-12-24/simon 2026-12-24/skill-coe 2026-12-24/smash 2026-12-24/spire 2026-12-24/vivid 2026-12-25/adamem 2026-12-25/comate 2026-12-25/ema 2026-12-25/item-55 2026-12-25/mem-gepa 2026-12-25/memap 2026-12-25/pawl 2026-12-25/rmmmchm-rag 2026-12-25/tbs -->
+<!-- experience-seen: 2026-12-19/alphapok 2026-12-19/evograph 2026-12-19/memdirector 2026-12-19/skillzip-pro-max 2026-12-19/subtlelens 2026-12-19/tenet 2026-12-19/texagent-skills 2026-12-19/triloupe 2026-12-19/vam 2026-12-22/aals-1t 2026-12-22/aeb 2026-12-22/cls-rsi 2026-12-22/eca 2026-12-22/egm 2026-12-22/harness 2026-12-22/item-56 2026-12-22/latch 2026-12-22/med-e1 2026-12-22/memdelta-delta 2026-12-22/reinforcement-learning-for-ai-agents-wit 2026-12-22/repeatmem 2026-12-22/ripple 2026-12-22/scale 2026-12-22/solm-llm 2026-12-23/flashrsi-rsi 2026-12-23/iclr-2027-296 2026-12-23/r-orch 2026-12-24/dcb 2026-12-24/experience-guided-behavior-adaptation 2026-12-24/item-37 2026-12-24/memorax-w1-rl 2026-12-24/simon 2026-12-24/skill-coe 2026-12-24/smash 2026-12-24/spire 2026-12-24/vivid 2026-12-25/adamem 2026-12-25/comate 2026-12-25/ema 2026-12-25/item-55 2026-12-25/mem-gepa 2026-12-25/memap 2026-12-25/pawl 2026-12-25/rmmmchm-rag 2026-12-25/tbs 2026-12-26/rsibench -->
 <!-- research-experience:end -->
 
 ## 相关工作

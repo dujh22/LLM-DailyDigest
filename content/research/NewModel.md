@@ -232,7 +232,8 @@ toc = true
    - [智元发布具身智能模型 GO-3 Preview](../../updates/2026-11-02/#go-3-preview) · 2026-11-02
    - [Motubrain 2.0 开启 Physical AI 全流程训练直播](../../updates/2026-10-30/#motubrain-2-0-physical-ai) · 2026-10-30
    - [HuGe：基于自我中心经验的类人通用视觉-语言-动作模型](../../updates/2026-10-30/#huge) · 2026-10-30
-8. **视觉词元重在预算**：离散视觉表示的瓶颈不是离散化本身，而是有效比特与路由方式；因子化编码解耦局部细节，并按码率自适应分块，可在完整覆盖下让词元预算匹配信息密度。
+8. **视觉词元重在预算**：视觉词元瓶颈在有效比特与路由而非离散化本身；因子化解耦细节、按码率自适应分块在完整覆盖下让预算匹配信息密度。视频编解码器的压缩代价即免费活跃度信号。
+   - [LLaVA-OneVision-2.5：编解码器原生全帧率流式感知](../../updates/2026-12-26/#llava-onevision-2-5) · 2026-12-26
    - [PPVQ：重建梯度驱动全码学习](../../updates/2026-12-18/#ppvq) · 2026-12-18
    - [TileStream：码率引导的自适应分块](../../updates/2026-12-17/#tilestream) · 2026-12-17
    - [Qwen-Image-HD：分块自回归高清生成](../../updates/2026-11-26/#qwen-image-hd) · 2026-11-26
@@ -407,7 +408,7 @@ toc = true
     - [商汤开源循环架构模型 SenseNova Loop-9B-Preview](../../updates/2026-11-03/#sensenova-loop-9b-preview) · 2026-11-03
     - [LARC：统一多模态模型的连续空间潜在推理](../../updates/2026-11-03/#larc) · 2026-11-03
     - [Mistral发布万亿参数开放权重模型Large 4](../../updates/2026-10-31/#mistral-large-4) · 2026-10-31
-<!-- experience-seen: 2026-12-18/apriel-agent 2026-12-18/ark 2026-12-18/mistral-5 2026-12-18/pixverse-omni 2026-12-18/ppvq 2026-12-19/ffm 2026-12-19/gemini-helium 2026-12-19/kwen 2026-12-19/livoice-simul 2026-12-19/lyncia-o1 2026-12-19/muse-glimmer-1-5 2026-12-22/claude-5-6 2026-12-22/halo 2026-12-22/intellect-4 2026-12-24/glm-5-4 2026-12-24/loop-rsi 2026-12-24/nested-moe 2026-12-24/sensenova-decision-4b 2026-12-25/agent-venus-moe 2026-12-25/glm-5-4 -->
+<!-- experience-seen: 2026-12-19/ffm 2026-12-19/gemini-helium 2026-12-19/kwen 2026-12-19/livoice-simul 2026-12-19/lyncia-o1 2026-12-19/muse-glimmer-1-5 2026-12-22/claude-5-6 2026-12-22/halo 2026-12-22/intellect-4 2026-12-24/glm-5-4 2026-12-24/loop-rsi 2026-12-24/nested-moe 2026-12-24/sensenova-decision-4b 2026-12-25/agent-venus-moe 2026-12-25/glm-5-4 2026-12-26/llava-onevision-2-5 -->
 <!-- research-experience:end -->
 
 ## 相关工作

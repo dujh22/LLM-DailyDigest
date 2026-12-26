@@ -59,7 +59,8 @@ toc = true
    - [MiaodaBench：端到端应用构建双轴评测](../../updates/2026-12-23/#miaodabench) · 2026-12-23
    - [Multi-step SWE：编码智能体的长程持续开发评测](../../updates/2026-11-06/#multi-step-swe) · 2026-11-06
    - [终端长程任务的真实深度测量与合成](../../updates/2026-11-03/#item-30) · 2026-11-03
-4. **跨轮证据积累**：持续开发应保存版本状态、测试证据与未决缺陷，并让独立验收约束后续规划；单轮通过不能代表长期可维护。
+4. **跨轮证据积累**：持续开发应保存版本状态、测试证据与未决缺陷，并让独立验收约束后续规划；验收的测试项与预期须由历轮需求历史推导，只测最新会漏检回归并颠覆评测排名。
+   - [3DGameAgentBench：需求历史驱动的动态测试](../../updates/2026-12-26/#3dgameagentbench) · 2026-12-26
    - [TexAgent-Skills：仓库闭环写作验证](../../updates/2026-12-19/#texagent-skills) · 2026-12-19
    - [Harness-of-Harness：证据驱动持续开发](../../updates/2026-11-17/#harness-of-harness) · 2026-11-17
    - [Multi-step SWE：编码智能体的长程持续开发评测](../../updates/2026-11-06/#multi-step-swe) · 2026-11-06
@@ -111,7 +112,7 @@ toc = true
     - [FACT：受控轨迹动作归因](../../updates/2026-12-01/#fact) · 2026-12-01
 15. **任务本体显式化**：目标与约束表达不全时，应将实例关键点归纳为可验证、可复用的任务本体，并随新任务演化，避免经验仅依赖提示或参数记忆。
     - [LoopWriter：关键点与本体闭环学习](../../updates/2026-12-12/#loopwriter) · 2026-12-12
-<!-- experience-seen: 2026-12-17/auraworld 2026-12-18/cirrus-search 2026-12-19/3dscenebench 2026-12-19/gemini-helium 2026-12-19/texagent-skills 2026-12-22/ripple 2026-12-22/rte 2026-12-22/witnessplay 2026-12-23/miaodabench -->
+<!-- experience-seen: 2026-12-19/3dscenebench 2026-12-19/gemini-helium 2026-12-19/texagent-skills 2026-12-22/ripple 2026-12-22/rte 2026-12-22/witnessplay 2026-12-23/miaodabench 2026-12-26/3dgameagentbench -->
 <!-- research-experience:end -->
 
 ## 相关工作

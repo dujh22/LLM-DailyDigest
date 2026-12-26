@@ -294,7 +294,8 @@ toc = true
     - [谁为模型复制的知识买单？Rogers 悖论下的模型坍缩](../../updates/2026-11-05/#rogers) · 2026-11-05
 12. **按交互预算训练**：多轮RL主要增强错误恢复和长程韧性，且收益依赖交互预算；训练时混合预算，并按预算分层报告表现。
     - [多轮强化学习究竟提升了 LLM 智能体的什么能力？](../../updates/2026-11-05/#llm-3) · 2026-11-05
-13. **脚手架能力回迁**：脚手架演化应保留多种编排并对比成败轨迹，锚定当前执行证据；修改须门控复杂度、语义泛化与非回归，部署前将能力回迁到无辅助策略。
+13. **脚手架能力回迁**：脚手架演化应保留多种编排并对比成败轨迹，锚定当前执行证据；修改须门控复杂度、语义泛化与非回归，增益只在未见任务上度量，部署前将能力回迁到无辅助策略。
+    - [RSIBench：智能体自改进脚手架评测](../../updates/2026-12-26/#rsibench) · 2026-12-26
     - [TwinEnv-Bench：环境适应的反事实双沙箱评测](../../updates/2026-12-22/#twinenv-bench) · 2026-12-22
     - [MORL：多编排联合强化学习](../../updates/2026-12-17/#morl) · 2026-12-17
     - [Variable-Loop Transformer：深层自教浅层](../../updates/2026-12-15/#variable-loop-transformer) · 2026-12-15
@@ -332,7 +333,7 @@ toc = true
     - [SelfImprove-Bench：自改进智能体泛化能力评测](../../updates/2026-11-06/#selfimprove-bench) · 2026-11-06
     - [SARBLOH：空间感知主导 ARC-AGI-3 交互推理](../../updates/2026-11-06/#sarbloh-arc-agi-3) · 2026-11-06
     - [规模化 ConceptARC：评估推理模型的概念理解](../../updates/2026-11-06/#conceptarc) · 2026-11-06
-<!-- experience-seen: 2026-12-18/item-36 2026-12-18/ttt-e2e 2026-12-19/arc-agi-3d 2026-12-19/energygradmem 2026-12-19/experience-updater 2026-12-19/ffm 2026-12-19/tangent-geometry 2026-12-19/ttt 2026-12-22/evera 2026-12-22/l-ipg 2026-12-22/latch 2026-12-22/oowd 2026-12-22/twinenv-bench 2026-12-24/bpo 2026-12-25/digpro 2026-12-25/goodhart -->
+<!-- experience-seen: 2026-12-19/arc-agi-3d 2026-12-19/energygradmem 2026-12-19/experience-updater 2026-12-19/ffm 2026-12-19/tangent-geometry 2026-12-19/ttt 2026-12-22/evera 2026-12-22/l-ipg 2026-12-22/latch 2026-12-22/oowd 2026-12-22/twinenv-bench 2026-12-24/bpo 2026-12-25/digpro 2026-12-25/goodhart 2026-12-26/rsibench -->
 <!-- research-experience:end -->
 
 ## 相关工作

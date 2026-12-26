@@ -152,6 +152,7 @@ toc = true
    - [AI 智能体如何浪费 Token 成本？](../../updates/2026-11-06/#ai-token) · 2026-11-06
    - [MemUse：在使用点评估智能体记忆](../../updates/2026-11-03/#memuse) · 2026-11-03
 7. **反事实删减测冗余**：以剪枝、压缩或免调用后任务质量是否保持来判定Token与调用冗余，比按文本长度或推理自述分类更可靠。
+   - [QRAE：注意力熵式在线上下文压缩](../../updates/2026-12-26/#qrae) · 2026-12-26
    - [ALSW：分级预算下的工具调用评测](../../updates/2026-12-25/#alsw) · 2026-12-25
    - [MiniMax Code：上下文拓扑优化](../../updates/2026-12-10/#minimax-code) · 2026-12-10
    - [Commit Then Explore：推理早承诺晚探索](../../updates/2026-12-08/#commit-then-explore) · 2026-12-08
@@ -169,7 +170,8 @@ toc = true
    - [Think or Remember：智能体推理中的思考与记忆成本交换率](../../updates/2026-11-12/#think-or-remember) · 2026-11-12
    - [推理历史删除敏感性是模型级属性](../../updates/2026-11-12/#item-220) · 2026-11-12
    - [推理历史压缩对后续生成与智能体成本的因果影响](../../updates/2026-11-06/#item-82) · 2026-11-06
-9. **工具上下文主导成本**：大工具集、技能库与长返回可使输入成本暴涨；优先以高质量描述路由并按需加载，再收窄工具、稀疏读取和截断结果，或由上下文外轻量模型预判是否读取，同时按缓存价格核算。
+9. **工具上下文主导成本**：大工具集、技能库与长返回使输入成本暴涨；优先高质量描述路由并按需加载，再收窄工具、稀疏读取、截断结果，检索片段可按模型自身注意力熵在线过滤，并按缓存价格核算。
+   - [QRAE：注意力熵式在线上下文压缩](../../updates/2026-12-26/#qrae) · 2026-12-26
    - [ITR：先质询后读取的选择性观察访问](../../updates/2026-12-25/#itr) · 2026-12-25
    - [Claude Skills：三级按需加载省Token](../../updates/2026-12-09/#claude-skills-token) · 2026-12-09
    - [Beyond Plain MCP：代码模式压缩工具上下文](../../updates/2026-11-17/#beyond-plain-mcp) · 2026-11-17
@@ -233,7 +235,7 @@ toc = true
     - [Transport-Safe Evaluation：轨迹感知的随时有效审计](../../updates/2026-11-25/#transport-safe-evaluation) · 2026-11-25
     - [Verification Transport：抽象边界验证迁移](../../updates/2026-11-16/#verification-transport) · 2026-11-16
     - [EnvOS：动态环境下计算机使用智能体的审计与证据评估](../../updates/2026-10-30/#envos) · 2026-10-30
-<!-- experience-seen: 2026-12-18/item-46 2026-12-19/autocv-bench 2026-12-19/item-84 2026-12-19/item-99 2026-12-22/same-cap-twice-the-tokens 2026-12-25/alsw 2026-12-25/item-45 2026-12-25/itr -->
+<!-- experience-seen: 2026-12-19/autocv-bench 2026-12-19/item-84 2026-12-19/item-99 2026-12-22/same-cap-twice-the-tokens 2026-12-25/alsw 2026-12-25/item-45 2026-12-25/itr 2026-12-26/qrae -->
 <!-- research-experience:end -->
 
 ## 相关工作

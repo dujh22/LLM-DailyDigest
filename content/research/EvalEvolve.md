@@ -269,7 +269,8 @@ toc = true
    - [Epi2Diff：利用LLM推理轨迹量化试题难度](../../updates/2026-11-03/#epi2diff-llm) · 2026-11-03
    - [BHI：为158个大模型评测基准进行健康度评分](../../updates/2026-11-01/#bhi-158) · 2026-11-01
    - [基准测试是难度分布的经验度量](../../updates/2026-10-31/#item-13) · 2026-10-31
-5. **长周期任务流**：长周期评测应维护当前有效规格、状态替代与原始证据谱系，分测跨域查询规划、记忆写入、检索、使用和淘汰；记忆须按查询条件化直测目标条目是否被正确提供、分列未找到、未保留、误读三类失败，因基准的问题指向构成足以主导排名。跨版本验证行为一致性并复测旧状态干扰。
+5. **长周期任务流**：长周期评测应维护当前有效规格、状态替代与原始证据谱系，分测跨域查询规划、记忆写入、检索、使用和淘汰；记忆须按查询条件化直测目标条目是否被正确提供、分列未找到、未保留、误读三类失败，因基准的问题指向构成足以主导排名。跨版本验证行为一致性并复测旧状态干扰；演化需求下各版测试期待须由需求历史推导而非只测最新需求，否则会系统性漏检回归并颠覆排名。
+   - [3DGameAgentBench：需求历史驱动的动态测试](../../updates/2026-12-26/#3dgameagentbench) · 2026-12-26
    - [Rashomon Recall：基准决定记忆系统胜负](../../updates/2026-12-22/#rashomon-recall) · 2026-12-22
    - [QMemBench：查询条件化记忆直接评测](../../updates/2026-12-22/#qmembench) · 2026-12-22
    - [Proxiima：溯源类型化连续记忆](../../updates/2026-12-19/#proxiima) · 2026-12-19
@@ -755,7 +756,8 @@ toc = true
     - [RealCLI：统一评估 CLI 智能体的人机协作](../../updates/2026-10-30/#realcli-cli) · 2026-10-30
     - [DynaRev：动态目标修订下的 Web 智能体评测基准](../../updates/2026-10-30/#dynarev-web) · 2026-10-30
     - [InteractiveWorld：可验证的人本交互式 MLLM 环境](../../updates/2026-10-29/#interactiveworld-mllm) · 2026-10-29
-13. **代理指标须校准**：代理指标须用下游成功、域外迁移和机制消融校准，经校准通过的开环代理可复现闭环排名以降本，并审计可识别性、先验偏移与优化博弈。奖励作弊探针应匹配目标策略轨迹，复杂结构不能弥补分布错位。
+13. **代理指标须校准**：代理指标须用下游成功、域外迁移和机制消融校准，经校准通过的开环代理可复现闭环排名以降本，并审计可识别性、先验偏移与优化博弈。奖励作弊探针应匹配目标策略轨迹，复杂结构不能弥补分布错位。感知相似度类代理（CLIP/FID/FVD）会系统性奖励画面好但不跟随相机轨迹、破坏主体的生成，须先构造沿目标轨迹的多视角真值，把画面质量与几何、动态正确性分开评测。
+    - [RetakeBench：伪4D真值评测极端视角重摄](../../updates/2026-12-26/#retakebench-4d) · 2026-12-26
     - [EmbodiGrade：十维度受控具身泛化评测](../../updates/2026-12-25/#embodigrade) · 2026-12-25
     - [思维链规划信号与行动控制解耦](../../updates/2026-12-19/#item-99) · 2026-12-19
     - [Why LLM Routing Is Hard：专精增益三重校验](../../updates/2026-12-17/#why-llm-routing-is-hard) · 2026-12-17
@@ -986,7 +988,7 @@ toc = true
     - [相同输出，不同得分：多模态基准评分器审计](../../updates/2026-11-06/#item-88) · 2026-11-06
     - [静默评测工具错误导致智能体排行榜重排](../../updates/2026-11-06/#item-67) · 2026-11-06
     - [Storage Agent Family：可追溯的持续评测与改进实践](../../updates/2026-11-04/#storage-agent-family) · 2026-11-04
-<!-- experience-seen: 2026-12-18/ageval 2026-12-18/ark 2026-12-18/embodied-safeworld 2026-12-18/gameevobench 2026-12-18/item-13 2026-12-18/item-2 2026-12-18/item-3 2026-12-18/item-36 2026-12-18/item-46 2026-12-18/mrp 2026-12-18/toy-challenge 2026-12-19/3dscenebench 2026-12-19/aasist4 2026-12-19/agent-arena 2026-12-19/arc-agi-3d 2026-12-19/autocv-bench 2026-12-19/codeverifier 2026-12-19/codex 2026-12-19/confidently-noncompliant 2026-12-19/cook-e 2026-12-19/curse-of-corpus 2026-12-19/field 2026-12-19/item-36 2026-12-19/item-78 2026-12-19/item-84 2026-12-19/item-99 2026-12-19/lexbench-web-fetch 2026-12-19/lifearcbench 2026-12-19/m-detect 2026-12-19/place 2026-12-19/proseek-bench 2026-12-19/proxiima 2026-12-19/recurva 2026-12-19/subtlelens 2026-12-19/teaming-without-capitulation 2026-12-19/texagent-skills 2026-12-19/worldatlas 2026-12-22/ft-eval 2026-12-22/item-45 2026-12-22/item-68 2026-12-22/oowd 2026-12-22/order-blind 2026-12-22/primepcb 2026-12-22/qmembench 2026-12-22/rashomon-recall 2026-12-22/reasoning-as-alibi 2026-12-22/same-cap-twice-the-tokens 2026-12-22/tare 2026-12-22/twinenv-bench 2026-12-23/csforge 2026-12-23/cyberplayground 2026-12-23/hidden-positives-llm 2026-12-23/mini-frontier-lab-rsi 2026-12-24/alienlab 2026-12-24/lightspeed 2026-12-24/measure-first 2026-12-25/embodigrade 2026-12-25/fili-rsi4s-bench 2026-12-25/goodhart 2026-12-25/item-45 2026-12-25/livegenebench 2026-12-25/onecritic-rl 2026-12-25/s1bylsense-s1 2026-12-25/see2work 2026-12-25/websitebench -->
+<!-- experience-seen: 2026-12-19/3dscenebench 2026-12-19/aasist4 2026-12-19/agent-arena 2026-12-19/arc-agi-3d 2026-12-19/autocv-bench 2026-12-19/codeverifier 2026-12-19/codex 2026-12-19/confidently-noncompliant 2026-12-19/cook-e 2026-12-19/curse-of-corpus 2026-12-19/field 2026-12-19/item-36 2026-12-19/item-78 2026-12-19/item-84 2026-12-19/item-99 2026-12-19/lexbench-web-fetch 2026-12-19/lifearcbench 2026-12-19/m-detect 2026-12-19/place 2026-12-19/proseek-bench 2026-12-19/proxiima 2026-12-19/recurva 2026-12-19/subtlelens 2026-12-19/teaming-without-capitulation 2026-12-19/texagent-skills 2026-12-19/worldatlas 2026-12-22/ft-eval 2026-12-22/item-45 2026-12-22/item-68 2026-12-22/oowd 2026-12-22/order-blind 2026-12-22/primepcb 2026-12-22/qmembench 2026-12-22/rashomon-recall 2026-12-22/reasoning-as-alibi 2026-12-22/same-cap-twice-the-tokens 2026-12-22/tare 2026-12-22/twinenv-bench 2026-12-23/csforge 2026-12-23/cyberplayground 2026-12-23/hidden-positives-llm 2026-12-23/mini-frontier-lab-rsi 2026-12-24/alienlab 2026-12-24/lightspeed 2026-12-24/measure-first 2026-12-25/embodigrade 2026-12-25/fili-rsi4s-bench 2026-12-25/goodhart 2026-12-25/item-45 2026-12-25/livegenebench 2026-12-25/onecritic-rl 2026-12-25/s1bylsense-s1 2026-12-25/see2work 2026-12-25/websitebench 2026-12-26/3dgameagentbench 2026-12-26/retakebench-4d -->
 <!-- research-experience:end -->
 
 ## 相关工作
