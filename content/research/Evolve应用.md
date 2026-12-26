@@ -180,7 +180,8 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
     - [ADAGE：蓝图图演化竞价发现](../../updates/2026-12-08/#adage) · 2026-12-08
     - [DriveBlox：代码积木与实例级记忆](../../updates/2026-12-04/#driveblox) · 2026-12-04
     - [StateWeaver：故事状态转换协同](../../updates/2026-11-28/#stateweaver) · 2026-11-28
-11. **形式模块复用**：大规模形式化应把已验证定理封装为可导入模块，并统一证明接口；这样可并行拼装衍生结果，但必须显式传递上游公理与未验证前提。
+11. **形式模块复用**：大规模形式化应把已验证定理封装为可导入模块、统一证明接口，由机械检查器唯一裁决可解除参与门槛，使众包碎片无损累积成前沿成果；但须显式传递上游公理与未验证前提。
+    - [Our Goldbach：开放社区众包形式化证明](../../updates/2026-12-26/#our-goldbach) · 2026-12-26
     - [Left to Solve：众包智能体证明流水线](../../updates/2026-11-30/#left-to-solve) · 2026-11-30
     - [黎曼猜想衍生成果：Lean链式形式化验证](../../updates/2026-11-30/#lean) · 2026-11-30
     - [AxiomProver：模块复用与开曲线证明](../../updates/2026-11-30/#axiomprover) · 2026-11-30
@@ -198,7 +199,7 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
 15. **稀缺评测校准**：真实评测稀缺时，可用持续校准的本地代理维持递归改进；有仿真验证器时可由自身逐轮选择误差自动纠偏，人类则解释稀缺反馈并纠偏代理，而非逐步代做方法设计。
     - [AutoRSI：端到端驾驶的递归自我改进](../../updates/2026-12-22/#autorsi) · 2026-12-22
     - [Praxist-RA：人类引导递归改进](../../updates/2026-12-01/#praxist-ra) · 2026-12-01
-<!-- experience-seen: 2026-12-18/apriel-agent 2026-12-18/claude 2026-12-18/claude-conjectures 2026-12-18/evimem 2026-12-18/item-16 2026-12-19/2026-ai 2026-12-19/aftd-lean 2026-12-19/claude 2026-12-19/cmwe 2026-12-19/espa 2026-12-19/foodbody 2026-12-19/gemini-helium 2026-12-19/lyncia-o1 2026-12-19/triloupe 2026-12-22/anthropic 2026-12-22/anthropic-ai-14 2026-12-22/autorsi 2026-12-22/evopart-llm 2026-12-22/item-14 2026-12-22/med-e1 2026-12-22/openai-896-bsd 2026-12-23/anthropic-ai 2026-12-23/crypto-notes-ai-222 2026-12-24/gemini 2026-12-24/metr-ai 2026-12-25/item-21 2026-12-25/response-compression-ai-femoco -->
+<!-- experience-seen: 2026-12-19/2026-ai 2026-12-19/aftd-lean 2026-12-19/claude 2026-12-19/cmwe 2026-12-19/espa 2026-12-19/foodbody 2026-12-19/gemini-helium 2026-12-19/lyncia-o1 2026-12-19/triloupe 2026-12-22/anthropic 2026-12-22/anthropic-ai-14 2026-12-22/autorsi 2026-12-22/evopart-llm 2026-12-22/item-14 2026-12-22/med-e1 2026-12-22/openai-896-bsd 2026-12-23/anthropic-ai 2026-12-23/crypto-notes-ai-222 2026-12-24/gemini 2026-12-24/metr-ai 2026-12-25/item-21 2026-12-25/response-compression-ai-femoco 2026-12-26/our-goldbach -->
 <!-- research-experience:end -->
 
 ## 相关工作

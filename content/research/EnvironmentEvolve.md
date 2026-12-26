@@ -89,6 +89,7 @@ toc = true
    - [LegoEnv：通过模块化重组实现智能体环境自演化](../../updates/2026-11-03/#legoenv) · 2026-11-03
    - [从手工到自进化：Agent 环境扩展五篇论文](../../updates/2026-10-30/#agent) · 2026-10-30
 4. **闭环环境修复**：环境上线前用探测执行、质量锚点、对抗审计排查缺陷；按反事实影响排序修复，训练中异步修补验证器。沉淀的经验模板须带显式适用边界、子句级触发范围化更新，过期「已验证」抑制复核、静默致损。
+   - [BenchSage：从自然语言请求构建可执行基准](../../updates/2026-12-26/#benchsage) · 2026-12-26
    - [局部漂移下记忆卡的选择性更新](../../updates/2026-12-25/#item-55) · 2026-12-25
    - [CSForge：自动构建可验证科研环境](../../updates/2026-12-23/#csforge) · 2026-12-23
    - [VibeArena：代码构建的自进化可执行世界](../../updates/2026-12-22/#vibearena) · 2026-12-22
@@ -111,6 +112,7 @@ toc = true
    - [Gym-Anything：用编程智能体规模化构建机器人仿真](../../updates/2026-10-30/#gym-anything) · 2026-10-30
    - [WorkFactory：将职业意图转化为可执行任务以规模化训练智能体](../../updates/2026-10-29/#workfactory) · 2026-10-29
 5. **生成求解协同演化**：任务提出者、求解器、验证器、环境模型、脚手架及协作制度分工演化，以执行反馈更新任务分布与决策动力学；生成者可模拟求解者动作兼任环境；须审计接口偏差与归因失真。
+   - [GEAR：环境对齐评分规则协同演化](../../updates/2026-12-26/#gear) · 2026-12-26
    - [WorldOPD：教师模拟世界的在策略蒸馏](../../updates/2026-12-22/#worldopd) · 2026-12-22
    - [Intellect-4：模型-脚手架联合后训练](../../updates/2026-12-22/#intellect-4) · 2026-12-22
    - [Code2Anything：世界模型与脚手架协同演化](../../updates/2026-12-22/#code2anything) · 2026-12-22
@@ -230,7 +232,7 @@ toc = true
     - [MobileGym-Lite：完整覆盖与功能裁剪](../../updates/2026-11-19/#mobilegym-lite) · 2026-11-19
     - [RISE：全图交互环境扩展](../../updates/2026-11-17/#rise) · 2026-11-17
     - [EnvOpt：自动优化智能体的固定环境](../../updates/2026-11-06/#envopt) · 2026-11-06
-<!-- experience-seen: 2026-12-18/aoe 2026-12-18/apriel-agent 2026-12-18/cirrus-search 2026-12-19/3dscenebench 2026-12-19/amma 2026-12-22/code2anything 2026-12-22/intellect-4 2026-12-22/prime 2026-12-22/rte 2026-12-22/vibearena 2026-12-22/witnessplay 2026-12-22/worldopd 2026-12-23/csforge 2026-12-23/llscenes-3d 2026-12-25/cdup 2026-12-25/item-55 2026-12-25/metaenv 2026-12-25/s1bylsense-s1 2026-12-25/tracecraft -->
+<!-- experience-seen: 2026-12-19/3dscenebench 2026-12-19/amma 2026-12-22/code2anything 2026-12-22/intellect-4 2026-12-22/prime 2026-12-22/rte 2026-12-22/vibearena 2026-12-22/witnessplay 2026-12-22/worldopd 2026-12-23/csforge 2026-12-23/llscenes-3d 2026-12-25/cdup 2026-12-25/item-55 2026-12-25/metaenv 2026-12-25/s1bylsense-s1 2026-12-25/tracecraft 2026-12-26/benchsage 2026-12-26/gear -->
 <!-- research-experience:end -->
 
 ## 相关工作

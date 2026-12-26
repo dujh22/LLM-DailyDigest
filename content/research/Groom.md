@@ -138,7 +138,8 @@ toc = true
    - [基于闭合序列模式挖掘的网页导航智能体可解释早停](../../updates/2026-11-06/#item-153) · 2026-11-06
    - [GraphRail：搜索智能体的图结构步骤级验证](../../updates/2026-11-06/#graphrail) · 2026-11-06
    - [前缀可执行性：超越最终成功的工具智能体评估](../../updates/2026-10-30/#item-38) · 2026-10-30
-6. **Token按作用计量**：总Token或调用次数不能代表利用率；应把消耗关联到状态更新、信息增益、证据和下一有效动作，审计调用是否必要及输出是否真正参与答案生成，并计入错误历史负贡献。
+6. **Token按作用计量**：总Token或调用次数不能代表利用率，推理模型须把可见回答与隐藏思考分开计数，答案变短常反而推高总生成；消耗应关联信息增益与下一有效动作，计入错误历史负贡献。
+   - [答案变短不代表生成变少：双通道分离成本审计](../../updates/2026-12-26/#item-40) · 2026-12-26
    - [开源智能体系统成本审计：协作调用无增益](../../updates/2026-12-25/#item-45) · 2026-12-25
    - [ALSW：分级预算下的工具调用评测](../../updates/2026-12-25/#alsw) · 2026-12-25
    - [Swarms as Hot Molecules：智能体通信热力学](../../updates/2026-12-15/#swarms-as-hot-molecules) · 2026-12-15
@@ -235,7 +236,7 @@ toc = true
     - [Transport-Safe Evaluation：轨迹感知的随时有效审计](../../updates/2026-11-25/#transport-safe-evaluation) · 2026-11-25
     - [Verification Transport：抽象边界验证迁移](../../updates/2026-11-16/#verification-transport) · 2026-11-16
     - [EnvOS：动态环境下计算机使用智能体的审计与证据评估](../../updates/2026-10-30/#envos) · 2026-10-30
-<!-- experience-seen: 2026-12-19/autocv-bench 2026-12-19/item-84 2026-12-19/item-99 2026-12-22/same-cap-twice-the-tokens 2026-12-25/alsw 2026-12-25/item-45 2026-12-25/itr 2026-12-26/qrae -->
+<!-- experience-seen: 2026-12-19/autocv-bench 2026-12-19/item-84 2026-12-19/item-99 2026-12-22/same-cap-twice-the-tokens 2026-12-25/alsw 2026-12-25/item-45 2026-12-25/itr 2026-12-26/item-40 2026-12-26/qrae -->
 <!-- research-experience:end -->
 
 ## 相关工作

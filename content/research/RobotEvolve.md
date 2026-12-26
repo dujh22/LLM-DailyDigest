@@ -281,7 +281,8 @@ toc = true
     - [EmbodiGrade：十维度受控具身泛化评测](../../updates/2026-12-25/#embodigrade) · 2026-12-25
     - [VLA 有多少能力来自 kNN 检索？](../../updates/2026-11-12/#vla-knn) · 2026-11-12
     - [感觉运动对齐：具身策略成功的低成本代理指标](../../updates/2026-10-30/#item-18) · 2026-10-30
-14. **异步按需路由**：高层决策、运动生成与接触执行应分层异步解耦，接触层单独训练评测；按能力边界路由。完成与故障监控须轻量常驻，高不确定步骤可并发调用慢速复核而不阻塞前台，运行时以显式不变量容错。
+14. **异步按需路由**：高层决策、运动生成与接触执行应分层异步解耦，接触层单独训练评测；按能力边界路由，脚手架只做模型无法用自身代码替代的事，等不及模型回复的实时纠错与难撤销动作的预检归程序层。完成与故障监控须轻量常驻，高不确定步骤可并发调用慢速复核而不阻塞前台，运行时以显式不变量容错。
+    - [Robo-Pi：程序层实时纠错的机器人脚手架](../../updates/2026-12-26/#robo-pi) · 2026-12-26
     - [AstraBrain-Agent：双速率容错实时机器人架构](../../updates/2026-12-24/#astrabrain-agent) · 2026-12-24
     - [WBC-Agent：开放式探索驱动人形自进化](../../updates/2026-12-22/#wbc-agent) · 2026-12-22
     - [PEAR-Go：原子任务式高效机器人学习](../../updates/2026-12-19/#pear-go) · 2026-12-19
@@ -324,7 +325,7 @@ toc = true
     - [OVOGO：离线价值引导生成优化](../../updates/2026-11-25/#ovogo) · 2026-11-25
     - [JKO-GRPO：Wasserstein近端更新](../../updates/2026-11-25/#jko-grpo-wasserstein) · 2026-11-25
     - [强化学习扩展通用机器人策略的多任务改进能力](../../updates/2026-11-06/#item-25) · 2026-11-06
-<!-- experience-seen: 2026-12-19/cook-e 2026-12-19/iap 2026-12-19/pear-go 2026-12-19/persim-labs 2026-12-19/resoccer 2026-12-19/roboforcing 2026-12-22/aals-1t 2026-12-22/harness 2026-12-22/prime 2026-12-22/thinker-rsi 2026-12-22/vibearena 2026-12-22/vlm 2026-12-22/wbc-agent 2026-12-23/cosit 2026-12-23/leap-lean-4 2026-12-23/llscenes-3d 2026-12-23/swiftwam 2026-12-24/astrabrain-agent 2026-12-24/aurorua 2026-12-24/simon 2026-12-25/embodigrade 2026-12-25/lightmanip-0-token 2026-12-25/worldrua 2026-12-26/mora-world-3d -->
+<!-- experience-seen: 2026-12-19/cook-e 2026-12-19/iap 2026-12-19/pear-go 2026-12-19/persim-labs 2026-12-19/resoccer 2026-12-19/roboforcing 2026-12-22/aals-1t 2026-12-22/harness 2026-12-22/prime 2026-12-22/thinker-rsi 2026-12-22/vibearena 2026-12-22/vlm 2026-12-22/wbc-agent 2026-12-23/cosit 2026-12-23/leap-lean-4 2026-12-23/llscenes-3d 2026-12-23/swiftwam 2026-12-24/astrabrain-agent 2026-12-24/aurorua 2026-12-24/simon 2026-12-25/embodigrade 2026-12-25/lightmanip-0-token 2026-12-25/worldrua 2026-12-26/mora-world-3d 2026-12-26/robo-pi -->
 <!-- research-experience:end -->
 
 ## 相关工作

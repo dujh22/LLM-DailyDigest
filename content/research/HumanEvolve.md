@@ -111,7 +111,8 @@ AI 辅助的人类进化（AI-augmented human evolution）关注"人这一侧"�
     - [Claude Code：随机试验评估科研提效](../../updates/2026-12-08/#claude-code) · 2026-12-08
     - [Praxist-RA：人类引导递归改进](../../updates/2026-12-01/#praxist-ra) · 2026-12-01
     - [研究加速报告：量化智能体研发效能](../../updates/2026-11-19/#item-15) · 2026-11-19
-14. **机器证明分层验真**：长期机器证明应将陈述与证明按接口—实现解耦并版本化依赖；验真时先审计命题语义与关键证书，再用独立内核交叉复现。
+14. **机器证明分层验真**：长期机器证明应将陈述与证明按接口—实现解耦并版本化依赖；验真先审计命题语义与关键证书，再用独立内核交叉复现。裁决全交检查器后，碎片贡献可无损累积，不问身份水平。
+    - [Our Goldbach：开放社区众包形式化证明](../../updates/2026-12-26/#our-goldbach) · 2026-12-26
     - [SEEK-MATH：版本化数学研究编排](../../updates/2026-12-12/#seek-math) · 2026-12-12
     - [Riemann Proof Atlas：分布式形式证明审计](../../updates/2026-12-08/#riemann-proof-atlas) · 2026-12-08
     - [黎曼猜想：形式化证明独立验证](../../updates/2026-11-29/#item-3) · 2026-11-29
@@ -120,7 +121,7 @@ AI 辅助的人类进化（AI-augmented human evolution）关注"人这一侧"�
 15. **双目标任务分配**：人机分工要同时优化绩效与体验；声明的任务偏好须相对强默认用行为校验，言行冲突时先澄清，再按风险与决策主体调权。
     - [偏好询问：声明偏好难预测实际评分](../../updates/2026-12-05/#item-100) · 2026-12-05
     - [人机任务分配：绩效与体验协同权衡](../../updates/2026-11-25/#item-83) · 2026-11-25
-<!-- experience-seen: 2026-12-12/item-88 2026-12-12/resistancefeedback 2026-12-12/seek-math 2026-12-15/agreement-trap 2026-12-15/ai-ai 2026-12-15/item-113 2026-12-16/undercurrents 2026-12-17/additional-intelligence 2026-12-17/tutorforge 2026-12-18/item-3 2026-12-19/cook-e 2026-12-19/foodbody 2026-12-19/item-36 2026-12-19/item-56 2026-12-19/item-86 2026-12-19/teaming-without-capitulation -->
+<!-- experience-seen: 2026-12-19/cook-e 2026-12-19/foodbody 2026-12-19/item-36 2026-12-19/item-56 2026-12-19/item-86 2026-12-19/teaming-without-capitulation 2026-12-26/our-goldbach -->
 <!-- research-experience:end -->
 
 ## 相关工作

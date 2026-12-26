@@ -44,6 +44,7 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **持续学习四维评测**：持续学习不能只看末轮均值；应先沿领域接入与时间漂移分型，判断需写入权重还是外部支架已足够，再分时测可塑性、保持、干扰和迁移，并以域外对照与等效检验排除误判。
+   - [CoLES：LLM后训练持续学习评测套件](../../updates/2026-12-26/#coles-llm) · 2026-12-26
    - [When Does Continual Learning Require Learning：双轴持续学习评测](../../updates/2026-12-17/#when-does-continual-learning-require-lea) · 2026-12-17
    - [耦合衰减放大持续遗忘](../../updates/2026-12-17/#item-69) · 2026-12-17
    - [RA-Eval：四重校准消解训练伪象](../../updates/2026-12-15/#ra-eval) · 2026-12-15
@@ -84,6 +85,7 @@ toc = true
    - [编程智能体能否在持续演化中避免遗忘？](../../updates/2026-11-06/#item-94) · 2026-11-06
    - [Continual AutoResearch：智能体能否跨任务持续学习](../../updates/2026-11-06/#continual-autoresearch) · 2026-11-06
 3. **路由隔离任务干扰**：任务规模扩大或域漂移时，按原型、任务簇、域归属或在线可靠性路由隔离适配器、提示、记忆与统计，比共享状态更新更稳；须验接口兼容，并在不确定时回退基座。
+   - [CoLES：LLM后训练持续学习评测套件](../../updates/2026-12-26/#coles-llm) · 2026-12-26
    - [ScePA：球面路由与切比雪夫适配](../../updates/2026-12-13/#scepa) · 2026-12-13
    - [SLED-LoRA：无元数据流式专家发现](../../updates/2026-12-09/#sled-lora) · 2026-12-09
    - [RtR：冻结路由与适配识别解耦](../../updates/2026-12-05/#rtr) · 2026-12-05
@@ -220,6 +222,7 @@ toc = true
    - [RLVR 训练中的首因偏差](../../updates/2026-11-06/#rlvr) · 2026-11-06
    - [ReSI-Math：探索可恢复能力边界以高效提升数学推理](../../updates/2026-11-06/#resi-math) · 2026-11-06
 8. **同时报告采样曲线**：RLVR提升pass@1可能伴随覆盖坍缩和pass@k反转；应区分格式与正确性，报告跨条件采样曲线，并按奖励水平对基策略KL做信息投影，沿KL–准确率前沿权衡。
+   - [在策略蒸馏：泛化界与Pass@k权衡](../../updates/2026-12-26/#pass-k) · 2026-12-26
    - [βBPO：信息投影保持解法多样性](../../updates/2026-12-24/#bpo) · 2026-12-24
    - [L-IPG：熵正交投影防跨任务坍缩](../../updates/2026-12-22/#l-ipg) · 2026-12-22
    - [精确运气基线判别能力扩展](../../updates/2026-12-15/#item-128) · 2026-12-15
@@ -229,6 +232,7 @@ toc = true
    - [KAPPO：控制 LLM 后训练中的策略锐化](../../updates/2026-11-06/#kappo-llm) · 2026-11-06
    - [RLVR 无免费午餐：pass@1 提升必付出 pass@k 代价](../../updates/2026-10-30/#rlvr-pass-1-pass-k) · 2026-10-30
 9. **核验推理机制泛化**：高分或扰动后降分可能源于污染、答案先验、契约负担、标注错误或沙箱部署脱节；应以隔离新题、等价变换、因果干预或注入反世界规则分离核心能力与接口遵循，再验难度外推。
+   - [上下文RL对未见任务的推断停滞](../../updates/2026-12-26/#item-48) · 2026-12-26
    - [TwinEnv-Bench：环境适应的反事实双沙箱评测](../../updates/2026-12-22/#twinenv-bench) · 2026-12-22
    - [OOWD：反世界规则泛化评测](../../updates/2026-12-22/#oowd) · 2026-12-22
    - [Sage Evolve：黑盒动态观测自进化](../../updates/2026-12-17/#sage-evolve) · 2026-12-17
@@ -264,6 +268,7 @@ toc = true
    - [RLVR 推理策略并非都能泛化：可控方程求解案例](../../updates/2026-11-06/#rlvr-2) · 2026-11-06
    - [视频 RLVR 中的捷径放大与感知不确定性坍缩](../../updates/2026-10-29/#rlvr-2) · 2026-10-29
 10. **后训练泛化看数据**：“SFT记忆、RL泛化”并非定律；对齐预算后，应按接收模型成熟度评估更新。预训练任务覆盖、解法结构、样本时序与评判器比算法标签更决定迁移，窄域优化须回放未奖励能力。
+    - [How Models Memorize vs. Generalize：区分特征记忆与特征泛化](../../updates/2026-12-26/#how-models-memorize-vs-generalize) · 2026-12-26
     - [VideoGym：七级视频推理泛化评测](../../updates/2026-12-16/#videogym) · 2026-12-16
     - [TAM：点追踪器迁移操作策略](../../updates/2026-12-16/#tam) · 2026-12-16
     - [Post-Training Arithmetic：状态依赖式更新迁移](../../updates/2026-12-16/#post-training-arithmetic) · 2026-12-16
@@ -333,7 +338,7 @@ toc = true
     - [SelfImprove-Bench：自改进智能体泛化能力评测](../../updates/2026-11-06/#selfimprove-bench) · 2026-11-06
     - [SARBLOH：空间感知主导 ARC-AGI-3 交互推理](../../updates/2026-11-06/#sarbloh-arc-agi-3) · 2026-11-06
     - [规模化 ConceptARC：评估推理模型的概念理解](../../updates/2026-11-06/#conceptarc) · 2026-11-06
-<!-- experience-seen: 2026-12-19/arc-agi-3d 2026-12-19/energygradmem 2026-12-19/experience-updater 2026-12-19/ffm 2026-12-19/tangent-geometry 2026-12-19/ttt 2026-12-22/evera 2026-12-22/l-ipg 2026-12-22/latch 2026-12-22/oowd 2026-12-22/twinenv-bench 2026-12-24/bpo 2026-12-25/digpro 2026-12-25/goodhart 2026-12-26/rsibench -->
+<!-- experience-seen: 2026-12-19/arc-agi-3d 2026-12-19/energygradmem 2026-12-19/experience-updater 2026-12-19/ffm 2026-12-19/tangent-geometry 2026-12-19/ttt 2026-12-22/evera 2026-12-22/l-ipg 2026-12-22/latch 2026-12-22/oowd 2026-12-22/twinenv-bench 2026-12-24/bpo 2026-12-25/digpro 2026-12-25/goodhart 2026-12-26/coles-llm 2026-12-26/how-models-memorize-vs-generalize 2026-12-26/item-48 2026-12-26/pass-k 2026-12-26/rsibench -->
 <!-- research-experience:end -->
 
 ## 相关工作

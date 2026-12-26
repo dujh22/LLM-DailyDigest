@@ -162,7 +162,8 @@ toc = true
    - [FrontierPhysics：端到端物理研究智能体评测基准](../../updates/2026-11-06/#frontierphysics) · 2026-11-06
    - [Few Shots 开放 Agent 出题与可验证科学挑战](../../updates/2026-10-31/#few-shots-agent) · 2026-10-31
    - [PAPERBENCHX：跨学科科学复现实验基准](../../updates/2026-10-30/#paperbenchx) · 2026-10-30
-4. **结构化持久记忆**：持久化状态与可溯源知识能提效但不保证更优；长程压缩下应把候选答案、正反证据与待解问题外化为结构化状态，记忆区分假设缺陷与执行干扰，并把诊断落实为动作纠正。
+4. **结构化持久记忆**：持久化状态与可溯源知识能提效但不保证更优；长程压缩下应把候选答案、正反证据与待解问题外化为结构化状态，主张树由普通程序维护，使会话终止与判断退化不终结研究线。
+   - [Ramulus：主张树驱动的持续科研](../../updates/2026-12-26/#ramulus) · 2026-12-26
    - [Ichnia：状态保持式医学深度研究](../../updates/2026-12-23/#ichnia) · 2026-12-23
    - [EDL：证据驱动发现闭环](../../updates/2026-12-17/#edl) · 2026-12-17
    - [DiME：原则蒸馏式记忆演化](../../updates/2026-12-17/#dime) · 2026-12-17
@@ -437,7 +438,7 @@ toc = true
     - [AI编码、拟合与迭代科学模型](../../updates/2026-11-08/#item-22) · 2026-11-08
     - [SAGE：LLM 智能体发现复杂网络的分层控制方程](../../updates/2026-11-06/#sage-llm) · 2026-11-06
     - [RecRSI：机制引导的推荐算法自动发现框架](../../updates/2026-11-06/#recrsi) · 2026-11-06
-<!-- experience-seen: 2026-12-18/claude-conjectures 2026-12-18/lean4human 2026-12-19/2026-ai 2026-12-19/aftd-lean 2026-12-19/amma 2026-12-19/claude 2026-12-19/codex 2026-12-19/davinci-searcher 2026-12-19/formalecon 2026-12-19/makker 2026-12-19/triloupe 2026-12-22/atlas 2026-12-22/item-14 2026-12-22/openai-896-bsd 2026-12-22/ras 2026-12-22/surge-rsi 2026-12-22/tare 2026-12-22/thermarena 2026-12-23/crypto-notes-ai-222 2026-12-23/csforge 2026-12-23/ichnia 2026-12-23/mini-frontier-lab-rsi 2026-12-24/alienlab 2026-12-24/measure-first 2026-12-24/reef 2026-12-25/fili-rsi4s-bench 2026-12-25/livegenebench 2026-12-25/response-compression-ai-femoco -->
+<!-- experience-seen: 2026-12-19/2026-ai 2026-12-19/aftd-lean 2026-12-19/amma 2026-12-19/claude 2026-12-19/codex 2026-12-19/davinci-searcher 2026-12-19/formalecon 2026-12-19/makker 2026-12-19/triloupe 2026-12-22/atlas 2026-12-22/item-14 2026-12-22/openai-896-bsd 2026-12-22/ras 2026-12-22/surge-rsi 2026-12-22/tare 2026-12-22/thermarena 2026-12-23/crypto-notes-ai-222 2026-12-23/csforge 2026-12-23/ichnia 2026-12-23/mini-frontier-lab-rsi 2026-12-24/alienlab 2026-12-24/measure-first 2026-12-24/reef 2026-12-25/fili-rsi4s-bench 2026-12-25/livegenebench 2026-12-25/response-compression-ai-femoco 2026-12-26/ramulus -->
 <!-- research-experience:end -->
 
 ## 相关工作

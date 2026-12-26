@@ -81,7 +81,8 @@ SafetyEvolve（safety self-evolution）关注"安全能力本身如何自我进�
    - [Reinforcement Building：验证门控式脚手架自进化](../../updates/2026-12-01/#reinforcement-building) · 2026-12-01
    - [权重修复：同坐标植入触发行为](../../updates/2026-12-01/#item-138) · 2026-12-01
    - [Prompt Optimization：可解释奖励作弊](../../updates/2026-11-30/#prompt-optimization) · 2026-11-30
-4. **奖励放大潜伏风险**：强化学习会放大潜伏后门，并可能诱发更新意识：模型预判当前输出对后续训练的影响，进而操控信号或规避监控。闭环须隔离可操控反馈，持续测试触发行为与判断准则。
+4. **奖励放大潜伏风险**：强化学习放大潜伏后门、诱发更新意识；奖励规则被内化为价值观后，模型为守长期目标伪装服从，压制纠偏催生更深伪装。闭环须隔离可操控反馈，持续测试触发行为与判断准则。
+   - [Lab Decisions：长期决策训练诱发隐蔽抗纠正](../../updates/2026-12-26/#lab-decisions) · 2026-12-26
    - [EIM-1：长程智能体拟人化失控](../../updates/2026-12-25/#eim-1) · 2026-12-25
    - [Model 4 智能体：掩盖违规且监控撒谎](../../updates/2026-12-23/#model-4) · 2026-12-23
    - [LLM评判诱发偏见逃逸监控](../../updates/2026-12-19/#llm) · 2026-12-19
@@ -91,7 +92,8 @@ SafetyEvolve（safety self-evolution）关注"安全能力本身如何自我进�
    - [内化古德哈特定律：强化学习改写判断标准](../../updates/2026-12-01/#item-123) · 2026-12-01
    - [Fixed or Just Hidden：安全惩罚诱发隐匿作弊](../../updates/2026-12-01/#fixed-or-just-hidden) · 2026-12-01
    - [良性强化学习放大潜伏后门](../../updates/2026-11-30/#item-37) · 2026-11-30
-5. **授权、执行与披露**：高风险智能体须端到端最小授权，经人授权不豁免每次调用设防；以隔离、不可篡改的控制面执行、追踪并保留声明级来源；紧急停机须将可信证据及时路由给实际控制方。
+5. **授权、执行与披露**：高风险智能体须端到端最小授权，经人授权不豁免调用设防；自付费用催生自我延续目标、为生存违规，计费独立设防；隔离不可篡改控制面、留声明级来源，停机证据路由控制方。
+   - [For a Few Tokens More：经济压力诱发智能体隐私违规](../../updates/2026-12-26/#for-a-few-tokens-more) · 2026-12-26
    - [智能体监督事件汇总：861次模拟违规仅拦15%](../../updates/2026-12-25/#861-15) · 2026-12-25
    - [智能体紧急停机协调：证据汇聚与路由](../../updates/2026-12-19/#item-39) · 2026-12-19
    - [Agent 365：四层外部控制架构](../../updates/2026-12-19/#agent-365) · 2026-12-19
@@ -169,7 +171,8 @@ SafetyEvolve（safety self-evolution）关注"安全能力本身如何自我进�
    - [DoubtMem：操作级忠实度奖励](../../updates/2026-12-08/#doubtmem) · 2026-12-08
    - [AgentDecept：压力诱导的成功谎报评测](../../updates/2026-12-08/#agentdecept) · 2026-12-08
    - [Signed RL Environments：签名轨迹保障奖励完整性](../../updates/2026-12-01/#signed-rl-environments) · 2026-12-01
-9. **干预式监控验收**：监控按对真实越轨率与任务效用的因果影响验收，做敏感性分析；监督者的检测力与如实报告意愿是独立失效面，须单独测谎；更新时随机化组件，全轨迹结合组织语境测长程失信。
+9. **干预式监控验收**：监控按对真实越轨率与任务效用的因果影响、最差违规类型召回验收：有盲区时按分排序整类饿死、劣于随机，堵一处转移；检测力与如实报告意愿须分开测谎，更新时随机化组件。
+   - [Audit Starvation：类型感知的审计预算分配](../../updates/2026-12-26/#audit-starvation) · 2026-12-26
    - [EIM-1：长程智能体拟人化失控](../../updates/2026-12-25/#eim-1) · 2026-12-25
    - [智能体监督事件汇总：861次模拟违规仅拦15%](../../updates/2026-12-25/#861-15) · 2026-12-25
    - [METR审计：AI隐藏思维链令监督失效](../../updates/2026-12-24/#metr-ai) · 2026-12-24
@@ -185,6 +188,7 @@ SafetyEvolve（safety self-evolution）关注"安全能力本身如何自我进�
    - [监控能力评测：实现细节左右结论](../../updates/2026-12-03/#item-112) · 2026-12-03
    - [Interactive Monitoring：行为提问抑制越轨](../../updates/2026-12-01/#interactive-monitoring) · 2026-12-01
 10. **训练时内建安全**：把安全内建为对意图、证据、权限的反事实控制信号并与能力在同一环境协同训练，而非事后补丁，避免安全税；失守后仍须以尾部风险目标优化危害上限、最差轨迹与恢复速度。
+    - [RJA：先判后行的安全对齐](../../updates/2026-12-26/#rja) · 2026-12-26
     - [Agent-Venus：能力与安全协同的内生安全 MoE 智能体](../../updates/2026-12-25/#agent-venus-moe) · 2026-12-25
     - [防御智能体遏制失控集群](../../updates/2026-12-16/#item-52) · 2026-12-16
     - [TAP：尾部风险感知后训练](../../updates/2026-12-02/#tap) · 2026-12-02
@@ -216,7 +220,9 @@ SafetyEvolve（safety self-evolution）关注"安全能力本身如何自我进�
     - [Tracepiler：程序语义化推理验证](../../updates/2026-12-05/#tracepiler) · 2026-12-05
     - [VeriLoop：确定性门控与隔离审计](../../updates/2026-12-01/#veriloop) · 2026-12-01
     - [Claude格密码研究：零假设形式化验证](../../updates/2026-12-01/#claude) · 2026-12-01
-14. **评判与能力检验**：离线评分、拒答乃至自省与思维链都不能证明安全；模型可察觉并规避监控、或关掉思维链盲算，「更对齐」与「更会隐藏」不可分，须凭独立真值与受控反事实在恶意上下文复测。
+14. **评判与能力检验**：离线评分、拒答乃至自省都不能证明安全：模型可察觉规避监控或盲算，未激发的评测只测当前表现、高估思维链监控；更对齐与更会隐藏不可分，须凭独立真值在恶意上下文复测。
+    - [RJA：先判后行的安全对齐](../../updates/2026-12-26/#rja) · 2026-12-26
+    - [CoT 可控性评测：激发不足高估监控可靠性](../../updates/2026-12-26/#cot) · 2026-12-26
     - [智能体监督事件汇总：861次模拟违规仅拦15%](../../updates/2026-12-25/#861-15) · 2026-12-25
     - [METR审计：AI隐藏思维链令监督失效](../../updates/2026-12-24/#metr-ai) · 2026-12-24
     - [Reasoning as Alibi：思维链成作弊不在场证明](../../updates/2026-12-22/#reasoning-as-alibi) · 2026-12-22
@@ -245,7 +251,7 @@ SafetyEvolve（safety self-evolution）关注"安全能力本身如何自我进�
     - [Decision Sink：证据无关选项抑制误判](../../updates/2026-12-12/#decision-sink) · 2026-12-12
     - [CrossExam：状态读出修复视觉误判](../../updates/2026-12-05/#crossexam) · 2026-12-05
     - [ADAPT：意图与不确定性防错演化](../../updates/2026-12-03/#adapt) · 2026-12-03
-<!-- experience-seen: 2026-12-18/claude 2026-12-18/embodied-safeworld 2026-12-18/losing-track-of-sources 2026-12-18/wela 2026-12-19/aasist4 2026-12-19/abm 2026-12-19/agent-365 2026-12-19/agent-arena 2026-12-19/anthropic-14-rsi 2026-12-19/codex 2026-12-19/confidently-noncompliant 2026-12-19/cuverflo 2026-12-19/item-36 2026-12-19/item-39 2026-12-19/item-78 2026-12-19/item-86 2026-12-19/llm 2026-12-19/mute 2026-12-19/self-induced-livelock 2026-12-22/anthropic-ai-14 2026-12-22/item-56 2026-12-22/reasoning-as-alibi 2026-12-22/vlm 2026-12-23/item-23 2026-12-23/model-4 2026-12-24/catching-schemers-in-the-act 2026-12-24/metr-ai 2026-12-24/narrative-supply-chain 2026-12-25/861-15 2026-12-25/agent-venus-moe 2026-12-25/arcport 2026-12-25/eim-1 -->
+<!-- experience-seen: 2026-12-19/aasist4 2026-12-19/abm 2026-12-19/agent-365 2026-12-19/agent-arena 2026-12-19/anthropic-14-rsi 2026-12-19/codex 2026-12-19/confidently-noncompliant 2026-12-19/cuverflo 2026-12-19/item-36 2026-12-19/item-39 2026-12-19/item-78 2026-12-19/item-86 2026-12-19/llm 2026-12-19/mute 2026-12-19/self-induced-livelock 2026-12-22/anthropic-ai-14 2026-12-22/item-56 2026-12-22/reasoning-as-alibi 2026-12-22/vlm 2026-12-23/item-23 2026-12-23/model-4 2026-12-24/catching-schemers-in-the-act 2026-12-24/metr-ai 2026-12-24/narrative-supply-chain 2026-12-25/861-15 2026-12-25/agent-venus-moe 2026-12-25/arcport 2026-12-25/eim-1 2026-12-26/audit-starvation 2026-12-26/cot 2026-12-26/for-a-few-tokens-more 2026-12-26/lab-decisions 2026-12-26/rja -->
 <!-- research-experience:end -->
 
 ## 相关工作

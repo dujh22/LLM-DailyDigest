@@ -86,7 +86,9 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
    - [VeriCUA：以智能体探索验证计算机操作智能体](../../updates/2026-10-30/#vericua) · 2026-10-30
    - [WorkFactory：将职业意图转化为可执行任务以规模化训练智能体](../../updates/2026-10-29/#workfactory) · 2026-10-29
    - [The Trinity：能力驱动的多模态智能体递归自我改进](../../updates/2026-10-29/#the-trinity) · 2026-10-29
-2. **环境结构扩展**：数据扩展应优先增加可测量的行为、工具、任务与环境覆盖，并保持真实状态依赖；小模型宜用结构化工具封装保留代码扩展性，避免自由编程导致取证不稳。
+2. **环境结构扩展**：数据扩展优先增加可测量行为、工具、任务与环境覆盖，保持真实状态依赖；难样本须在生成阶段保住，轨迹先行、精炼代过滤；小模型宜结构化工具封装，避免自由编程取证不稳。
+   - [PostTrainBench-Pro：受控算力下的智能体后训练评测](../../updates/2026-12-26/#posttrainbench-pro) · 2026-12-26
+   - [BRIT：轨迹先行、精炼代替过滤](../../updates/2026-12-26/#brit) · 2026-12-26
    - [PRIME：可编程物理世界多轮强化学习](../../updates/2026-12-22/#prime) · 2026-12-22
    - [Phycoder：代码化物理世界推演](../../updates/2026-12-11/#phycoder) · 2026-12-11
    - [OfficeRL：可验证任务合成训练](../../updates/2026-12-09/#officerl) · 2026-12-09
@@ -112,6 +114,7 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
    - [Trajectory2Gym：面向工具使用智能体的决策驱动交互合成](../../updates/2026-10-29/#trajectory2gym) · 2026-10-29
    - [可控环境合成揭示工具使用智能体缩放定律](../../updates/2026-10-29/#item-58) · 2026-10-29
 3. **信息增益课程**：优先采样能力边界、低覆盖或仍可能改变结果的任务，并为弱能力保留机会配额；从关键状态分支，用中间进度定位瓶颈，监测价值排序与表征多样性退化；无验证器时按进度排序自造奖励。
+   - [A⁴：按步方差分解自适应分配采样预算](../../updates/2026-12-26/#item-23) · 2026-12-26
    - [CDUP：无环境轨迹学习的瓶颈上采样](../../updates/2026-12-25/#cdup) · 2026-12-25
    - [RTE：按模型弱点递归构建任务](../../updates/2026-12-22/#rte) · 2026-12-22
    - [RIPPLE：无监督三角色递归自改进](../../updates/2026-12-22/#ripple) · 2026-12-22
@@ -220,6 +223,7 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
    - [ConCal：通过续程共享校准长程智能体动作价值](../../updates/2026-10-29/#concal) · 2026-10-29
 6. **训练要素共演**：任务、观测、奖励、脚手架与状态管理应随策略能力共演；技能取舍须以同任务同策略带/不带配对对照评估，与任务难度解耦，逐步撤除可作课程信号。辅助预测与动作目标因果对齐并分开归一化。
    - [RSI-Galaxy：智能体脚手架的演进与内化](../../updates/2026-12-26/#rsi-galaxy) · 2026-12-26
+   - [GEAR：环境对齐评分规则协同演化](../../updates/2026-12-26/#gear) · 2026-12-26
    - [R²Orch：技能撤除驱动的递归自我对弈](../../updates/2026-12-23/#r-orch) · 2026-12-23
    - [Intellect-4：模型-脚手架联合后训练](../../updates/2026-12-22/#intellect-4) · 2026-12-22
    - [动作观测解耦与目标对齐](../../updates/2026-12-19/#item-65) · 2026-12-19
@@ -346,7 +350,8 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
     - [HarnessSQL：面向真实数据库的长程交互 SQL Agent 训练框架](../../updates/2026-11-04/#harnesssql-sql-agent) · 2026-11-04
     - [Trajectory2Gym：面向工具智能体的决策接地交互合成](../../updates/2026-11-03/#trajectory2gym) · 2026-11-03
     - [WorkFactory：将职业意图转化为可执行任务以规模化训练智能体](../../updates/2026-10-29/#workfactory) · 2026-10-29
-12. **递归更新审计**：每轮更新前后用隔离且独立演化的黑盒考试、匹配对照和轨迹审计检查遗忘、操控、基准饱和与验证盲区；组件敏感度与保护价值分估，不可信节点按公共规则选样并审计缺组。
+12. **递归更新审计**：每轮用隔离独立演化的黑盒考试、对照与轨迹审计查遗忘、操控、饱和与盲区；防污染须由训练基建事前拦截，事后审计已晚；敏感度与保护价值分估，不可信节点按规则选样审计。
+    - [PostTrainBench-Pro：受控算力下的智能体后训练评测](../../updates/2026-12-26/#posttrainbench-pro) · 2026-12-26
     - [Sage Evolve：黑盒动态观测自进化](../../updates/2026-12-17/#sage-evolve) · 2026-12-17
     - [Who Selects?：轨迹筛选隐蔽操控](../../updates/2026-12-16/#who-selects) · 2026-12-16
     - [COMPASS：组件级诊断与定向保护](../../updates/2026-12-16/#compass) · 2026-12-16
@@ -388,7 +393,8 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
     - [RSI-Master：受控实验驱动的自主模型改进](../../updates/2026-10-30/#rsi-master) · 2026-10-30
     - [RSI Arena：基于人类反馈的递归自我改进实验](../../updates/2026-10-30/#rsi-arena) · 2026-10-30
     - [下一轮部署前：诊断策略更新引发的技能效用变化](../../updates/2026-10-30/#item-72) · 2026-10-30
-13. **相对信号恢复**：RLVR因轨迹同质或组内同奖停滞时，可用整轨参数扰动、前缀筛选或策略自修正制造差异，或以轨迹中未用证据整体重写任务、锚定能力前沿；全组失败死区改用在策略自蒸馏。
+13. **相对信号恢复**：组内同质或同奖停滞时，用参数扰动、前缀筛选或自修正制造差异，或以未用证据重写任务锚定能力前沿；全组同错分支致优势归零，可叠加有界分支信用；死区改用在策略自蒸馏。
+    - [FinBACE：分支感知信用分配](../../updates/2026-12-26/#finbace) · 2026-12-26
     - [Learning at the Frontier：基于未用证据的整任务重写](../../updates/2026-12-25/#learning-at-the-frontier) · 2026-12-25
     - [AF-OPD：在策略自蒸馏破解弃权死区](../../updates/2026-12-22/#af-opd) · 2026-12-22
     - [STIR：状态引导式轨迹修复](../../updates/2026-12-17/#stir) · 2026-12-17
@@ -423,7 +429,7 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
     - [NorthCUA：以规模化经验加速计算机操作智能体](../../updates/2026-11-04/#northcua) · 2026-11-04
     - [CUA-Master：开放世界双循环递归改进计算机使用智能体](../../updates/2026-11-04/#cua-master) · 2026-11-04
     - [百度搜索通过在线反馈闭环实现递归自我进化](../../updates/2026-11-01/#item-1) · 2026-11-01
-<!-- experience-seen: 2026-12-19/codeverifier 2026-12-19/davinci-searcher 2026-12-19/evosynth 2026-12-19/folia 2026-12-19/gsvpo 2026-12-19/isoexec 2026-12-19/item-65 2026-12-19/lyncia-o1 2026-12-19/reelbranch 2026-12-19/rlvr 2026-12-22/af-opd 2026-12-22/eca 2026-12-22/intellect-4 2026-12-22/latch 2026-12-22/messi 2026-12-22/prime 2026-12-22/ripple 2026-12-22/rte 2026-12-22/scale 2026-12-22/web2longtraj 2026-12-22/worldopd 2026-12-23/r-orch 2026-12-24/aurorua 2026-12-24/egas 2026-12-24/focalrl 2026-12-24/learning-to-surpass 2026-12-24/vivid 2026-12-25/ace 2026-12-25/cdup 2026-12-25/learning-at-the-frontier 2026-12-25/s1bylsense-s1 2026-12-25/tracecraft 2026-12-26/rsi-galaxy -->
+<!-- experience-seen: 2026-12-19/codeverifier 2026-12-19/davinci-searcher 2026-12-19/evosynth 2026-12-19/folia 2026-12-19/gsvpo 2026-12-19/isoexec 2026-12-19/item-65 2026-12-19/lyncia-o1 2026-12-19/reelbranch 2026-12-19/rlvr 2026-12-22/af-opd 2026-12-22/eca 2026-12-22/intellect-4 2026-12-22/latch 2026-12-22/messi 2026-12-22/prime 2026-12-22/ripple 2026-12-22/rte 2026-12-22/scale 2026-12-22/web2longtraj 2026-12-22/worldopd 2026-12-23/r-orch 2026-12-24/aurorua 2026-12-24/egas 2026-12-24/focalrl 2026-12-24/learning-to-surpass 2026-12-24/vivid 2026-12-25/ace 2026-12-25/cdup 2026-12-25/learning-at-the-frontier 2026-12-25/s1bylsense-s1 2026-12-25/tracecraft 2026-12-26/brit 2026-12-26/finbace 2026-12-26/gear 2026-12-26/item-23 2026-12-26/posttrainbench-pro 2026-12-26/rsi-galaxy -->
 <!-- research-experience:end -->
 
 ## 相关工作

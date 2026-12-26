@@ -174,7 +174,8 @@ toc = true
     - [NorthCUA：以规模化经验加速计算机操作智能体](../../updates/2026-11-04/#northcua) · 2026-11-04
     - [百度搜索通过在线反馈闭环实现递归自我进化](../../updates/2026-11-01/#item-1) · 2026-11-01
     - [MemSteer：从用户历史生成监督信号以优化智能体记忆](../../updates/2026-10-30/#memsteer) · 2026-10-30
-11. **自动策展与编排**：数据策展不宜停在静态删除或全量重训；应分离数据的通用价值与任务匹配价值，将人工标准编码为管线验收，再按目标任务生成式改写、闭环重编排并校准代理。
+11. **自动策展与编排**：过滤会把难度砍成轻尾，难样本须在生成时修复保住；策展不宜停在删除或全量重训，应解耦通用与任务匹配价值、人工标准入管线验收，按目标任务改写、闭环重编排并校准代理。
+    - [BRIT：轨迹先行、精炼代替过滤](../../updates/2026-12-26/#brit) · 2026-12-26
     - [InnovatorVL-v2：全流程多模态数据策展](../../updates/2026-12-17/#innovatorvl-v2) · 2026-12-17
     - [OpenOCRv2：异构共识数据引擎](../../updates/2026-12-16/#openocrv2) · 2026-12-16
     - [N3-266B-Base：全语料管线级监督](../../updates/2026-12-15/#n3-266b-base) · 2026-12-15
@@ -232,7 +233,7 @@ toc = true
     - [PhysLoop：以 LLM 物理认知驱动视频生成模型自我改进](../../updates/2026-11-14/#physloop-llm) · 2026-11-14
     - [EDGAR：以合成失败样本高效优化高斯化身](../../updates/2026-11-08/#edgar) · 2026-11-08
     - [PROVE：自博弈视觉-语言验证器的组合理解训练](../../updates/2026-11-06/#prove) · 2026-11-06
-<!-- experience-seen: 2026-12-18/apriel-agent 2026-12-19/davinci-searcher 2026-12-19/evosynth 2026-12-19/filter-learn-anchor 2026-12-19/iap 2026-12-19/skipband 2026-12-22/dovas 2026-12-22/evera 2026-12-22/item-67 2026-12-22/rte 2026-12-22/web2longtraj 2026-12-22/witnessplay 2026-12-25/tracecraft -->
+<!-- experience-seen: 2026-12-19/davinci-searcher 2026-12-19/evosynth 2026-12-19/filter-learn-anchor 2026-12-19/iap 2026-12-19/skipband 2026-12-22/dovas 2026-12-22/evera 2026-12-22/item-67 2026-12-22/rte 2026-12-22/web2longtraj 2026-12-22/witnessplay 2026-12-25/tracecraft 2026-12-26/brit -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -86,9 +86,10 @@ NewHarness（new harness product watch）是本站的横向跟踪方向。与 [H
     - [Roller：跨Harness轨迹采评一体化](../../updates/2026-12-17/#roller-harness) · 2026-12-17
 13. **单智能体乐观并发**：并发任务可移植数据库乐观并发控制：多数任务语义可交换，单常驻智能体在共享快照上投机执行，提交前检查可交换性、效果不可撤销前合并即可，无需多智能体编排。
     - [O-Machine：异步多任务智能体脚手架](../../updates/2026-12-22/#o-machine) · 2026-12-22
-14. **双速率实时运行时**：实时人机场景的 Harness 宜把深思与交互分置不同速率层，并用显式不变量约束运行时：并发深推理不拖慢前台应答，不换更强模型也能长期稳定应对变化环境。
+14. **双速率实时运行时**：实时场景的 Harness 宜把深思与交互分置速率层，等不及模型回复的纠错与难撤销动作预检交程序层，可省输入词元；显式不变量约束下，不换更强模型也能长期稳定应对变化环境。
+    - [Robo-Pi：程序层实时纠错的机器人脚手架](../../updates/2026-12-26/#robo-pi) · 2026-12-26
     - [AstraBrain-Agent：双速率容错实时机器人架构](../../updates/2026-12-24/#astrabrain-agent) · 2026-12-24
-<!-- experience-seen: 2026-12-19/agent-365 2026-12-19/agentbox 2026-12-19/claude-managed-agents 2026-12-19/cuverflo 2026-12-19/keel 2026-12-19/self-induced-livelock 2026-12-21/how-agentic 2026-12-22/o-machine 2026-12-24/astrabrain-agent 2026-12-24/loop-rsi 2026-12-26/omni-agent -->
+<!-- experience-seen: 2026-12-19/agent-365 2026-12-19/agentbox 2026-12-19/claude-managed-agents 2026-12-19/cuverflo 2026-12-19/keel 2026-12-19/self-induced-livelock 2026-12-21/how-agentic 2026-12-22/o-machine 2026-12-24/astrabrain-agent 2026-12-24/loop-rsi 2026-12-26/omni-agent 2026-12-26/robo-pi -->
 <!-- research-experience:end -->
 
 ## 相关工作
