@@ -11,9 +11,10 @@ paper_zh = ''      # 可选：中文译文外链
 reused_by = []     # 被哪些 content/research 研究二次利用，如 ['EvolveLLM']（填写即达 80%）
 [build]
   publishResources = false   # 只发布页面引用到的资源（PDF 站内打开），代码等跳 GitHub
+
 +++
 
-> **一句话速读**：*（待补充）*
+> **一句话速读**：*RSI综述，从进化对象和闭环程度进行分类*
 
 ## 论文信息
 
