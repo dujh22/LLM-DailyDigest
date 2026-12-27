@@ -43,6 +43,7 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **形式化不替代审验**：重大主张应公开源码、依赖、可独立编译的机器证据及版本撤稿记录；变分上界类自带证书的目标可让智能体免人工自校验，但形式化仍只保证已编码链条，命题语义与假设需专家核对。
+   - [OpenAI强BSD猜想证明：合成算术上同调局部绕道](../../updates/2026-12-27/#openai-bsd) · 2026-12-27
    - [Response Compression：AI 智能体发现 FeMoCo 轨道基](../../updates/2026-12-25/#response-compression-ai-femoco) · 2026-12-25
    - [crypto-notes：AI 独著 222 项密码学笔记](../../updates/2026-12-23/#crypto-notes-ai-222) · 2026-12-23
    - [OpenAI：896 页证明 BSD 秩猜想](../../updates/2026-12-22/#openai-896-bsd) · 2026-12-22
@@ -230,7 +231,8 @@ toc = true
    - [科学智能体为何能治表却无法识因](../../updates/2026-11-06/#item-65) · 2026-11-06
    - [Principia：测试时假设与原理构建驱动科学发现](../../updates/2026-10-29/#principia) · 2026-10-29
    - [LLM 能否通过自由探索发现隐藏物理定律？](../../updates/2026-10-29/#llm) · 2026-10-29
-7. **提议与验证定上限**：候选生成廉价后，先审计剩余空间、无效循环与验证吞吐；模型困于重跑初始思路，瓶颈更在策略探索而非执行。应分配生成和验证预算，用分阶段实测及阴性结果校准排序与停止。
+7. **提议与验证定上限**：候选生成廉价后，先审计剩余空间、无效循环与验证吞吐；增益集中于少数关键提交，边际收益随时长骤降，瓶颈在突破频率而非时长算力。应分段实测及阴性结果校准排序与停止。
+   - [FrontierAI4S：AI科学家自主科研评测](../../updates/2026-12-27/#frontierai4s-ai) · 2026-12-27
    - [Mini-Frontier-Lab：环境链式RSI基准](../../updates/2026-12-23/#mini-frontier-lab-rsi) · 2026-12-23
    - [daVinci-Searcher：循环感知轨迹筛选](../../updates/2026-12-19/#davinci-searcher) · 2026-12-19
    - [Claude猜想：智能体集群挖掘生物学假设](../../updates/2026-12-19/#claude) · 2026-12-19
@@ -438,7 +440,7 @@ toc = true
     - [AI编码、拟合与迭代科学模型](../../updates/2026-11-08/#item-22) · 2026-11-08
     - [SAGE：LLM 智能体发现复杂网络的分层控制方程](../../updates/2026-11-06/#sage-llm) · 2026-11-06
     - [RecRSI：机制引导的推荐算法自动发现框架](../../updates/2026-11-06/#recrsi) · 2026-11-06
-<!-- experience-seen: 2026-12-19/2026-ai 2026-12-19/aftd-lean 2026-12-19/amma 2026-12-19/claude 2026-12-19/codex 2026-12-19/davinci-searcher 2026-12-19/formalecon 2026-12-19/makker 2026-12-19/triloupe 2026-12-22/atlas 2026-12-22/item-14 2026-12-22/openai-896-bsd 2026-12-22/ras 2026-12-22/surge-rsi 2026-12-22/tare 2026-12-22/thermarena 2026-12-23/crypto-notes-ai-222 2026-12-23/csforge 2026-12-23/ichnia 2026-12-23/mini-frontier-lab-rsi 2026-12-24/alienlab 2026-12-24/measure-first 2026-12-24/reef 2026-12-25/fili-rsi4s-bench 2026-12-25/livegenebench 2026-12-25/response-compression-ai-femoco 2026-12-26/ramulus -->
+<!-- experience-seen: 2026-12-22/atlas 2026-12-22/item-14 2026-12-22/openai-896-bsd 2026-12-22/ras 2026-12-22/surge-rsi 2026-12-22/tare 2026-12-22/thermarena 2026-12-23/crypto-notes-ai-222 2026-12-23/csforge 2026-12-23/ichnia 2026-12-23/mini-frontier-lab-rsi 2026-12-24/alienlab 2026-12-24/measure-first 2026-12-24/reef 2026-12-25/fili-rsi4s-bench 2026-12-25/livegenebench 2026-12-25/response-compression-ai-femoco 2026-12-26/ramulus 2026-12-27/frontierai4s-ai 2026-12-27/openai-bsd -->
 <!-- research-experience:end -->
 
 ## 相关工作

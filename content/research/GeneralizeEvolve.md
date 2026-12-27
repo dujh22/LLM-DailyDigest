@@ -326,7 +326,8 @@ toc = true
     - [示例解答会掩盖自生成训练数据中的规则组合能力成本](../../updates/2026-11-12/#item-106) · 2026-11-12
     - [数据策展究竟提升上限还是加速训练？](../../updates/2026-10-29/#item-73) · 2026-10-29
     - [BiPA：用二部归因重新评估智能体技能优化](../../updates/2026-10-29/#bipa) · 2026-10-29
-15. **抽象评测拆解瓶颈**：流体智能评测应按未见规则、指令抽象度、控制粒度及外推难度分级，拆分感知、目标理解、规划、执行、记忆与表征瓶颈；披露脚手架和推理预算，单一总分不代表抽象迁移。
+15. **抽象评测拆解瓶颈**：流体智能基准区分力数月即耗尽，分数须核对时点、官方验证与所用集；评测按未见规则与外推难度分级、拆分感知到表征瓶颈，披露脚手架与推理预算，单一总分不代表抽象迁移。
+    - [ARC-AGI-3：交互推理基准年内饱和](../../updates/2026-12-27/#arc-agi-3) · 2026-12-27
     - [ARC-AGI-3D：抽象目标驱动的三维任务评测](../../updates/2026-12-19/#arc-agi-3d) · 2026-12-19
     - [GPT-6.3 Astra：框架敏感的ARC新纪录](../../updates/2026-12-17/#gpt-6-3-astra-arc) · 2026-12-17
     - [VideoGym：七级视频推理泛化评测](../../updates/2026-12-16/#videogym) · 2026-12-16
@@ -338,7 +339,7 @@ toc = true
     - [SelfImprove-Bench：自改进智能体泛化能力评测](../../updates/2026-11-06/#selfimprove-bench) · 2026-11-06
     - [SARBLOH：空间感知主导 ARC-AGI-3 交互推理](../../updates/2026-11-06/#sarbloh-arc-agi-3) · 2026-11-06
     - [规模化 ConceptARC：评估推理模型的概念理解](../../updates/2026-11-06/#conceptarc) · 2026-11-06
-<!-- experience-seen: 2026-12-19/arc-agi-3d 2026-12-19/energygradmem 2026-12-19/experience-updater 2026-12-19/ffm 2026-12-19/tangent-geometry 2026-12-19/ttt 2026-12-22/evera 2026-12-22/l-ipg 2026-12-22/latch 2026-12-22/oowd 2026-12-22/twinenv-bench 2026-12-24/bpo 2026-12-25/digpro 2026-12-25/goodhart 2026-12-26/coles-llm 2026-12-26/how-models-memorize-vs-generalize 2026-12-26/item-48 2026-12-26/pass-k 2026-12-26/rsibench -->
+<!-- experience-seen: 2026-12-22/evera 2026-12-22/l-ipg 2026-12-22/latch 2026-12-22/oowd 2026-12-22/twinenv-bench 2026-12-24/bpo 2026-12-25/digpro 2026-12-25/goodhart 2026-12-26/coles-llm 2026-12-26/how-models-memorize-vs-generalize 2026-12-26/item-48 2026-12-26/pass-k 2026-12-26/rsibench 2026-12-27/arc-agi-3 -->
 <!-- research-experience:end -->
 
 ## 相关工作

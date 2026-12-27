@@ -323,7 +323,8 @@ toc = true
     - [OpenAI 发布 GPT-6.1 Terra：电脑操作能力比肩 Astra，成本降至十分之一](../../updates/2026-10-29/#openai-gpt-6-1-terra-astra) · 2026-10-29
     - [Liquid AI 发布 6 款 LFM3 端侧模型，2B 视觉模型追平 12B](../../updates/2026-10-29/#liquid-ai-6-lfm3-2b-12b) · 2026-10-29
     - [GUI-JEPA：基于候选条件潜变量的移动端 GUI 智能体快速动作策略](../../updates/2026-10-29/#gui-jepa-gui) · 2026-10-29
-13. **实验结论分级采信**：厂商基准、行为相似或未收敛实验不足以判定能力边界、权重继承或机制；能力边界可能来自厂商设限（科研话题回退旧版）。须复测任务与成本；架构归因固定压缩率并审计协议。
+13. **成果宣称分级采信**：厂商宣称、行为相似或未收敛实验不足以判定能力边界、权重继承或机制；能力边界可能来自厂商设限。复测任务与成本；架构归因固定压缩率；机器验证只保逻辑链，题面须另审。
+    - [OpenAI强BSD猜想证明：合成算术上同调局部绕道](../../updates/2026-12-27/#openai-bsd) · 2026-12-27
     - [Claude 5.6：编程登顶与空间智能跃升](../../updates/2026-12-22/#claude-5-6) · 2026-12-22
     - [Ark：保留折叠式路由记忆](../../updates/2026-12-18/#ark) · 2026-12-18
     - [GPT-6.3 Astra：框架敏感的ARC新纪录](../../updates/2026-12-17/#gpt-6-3-astra-arc) · 2026-12-17
@@ -409,7 +410,7 @@ toc = true
     - [商汤开源循环架构模型 SenseNova Loop-9B-Preview](../../updates/2026-11-03/#sensenova-loop-9b-preview) · 2026-11-03
     - [LARC：统一多模态模型的连续空间潜在推理](../../updates/2026-11-03/#larc) · 2026-11-03
     - [Mistral发布万亿参数开放权重模型Large 4](../../updates/2026-10-31/#mistral-large-4) · 2026-10-31
-<!-- experience-seen: 2026-12-19/ffm 2026-12-19/gemini-helium 2026-12-19/kwen 2026-12-19/livoice-simul 2026-12-19/lyncia-o1 2026-12-19/muse-glimmer-1-5 2026-12-22/claude-5-6 2026-12-22/halo 2026-12-22/intellect-4 2026-12-24/glm-5-4 2026-12-24/loop-rsi 2026-12-24/nested-moe 2026-12-24/sensenova-decision-4b 2026-12-25/agent-venus-moe 2026-12-25/glm-5-4 2026-12-26/llava-onevision-2-5 2026-12-26/mka -->
+<!-- experience-seen: 2026-12-22/claude-5-6 2026-12-22/halo 2026-12-22/intellect-4 2026-12-24/glm-5-4 2026-12-24/loop-rsi 2026-12-24/nested-moe 2026-12-24/sensenova-decision-4b 2026-12-25/agent-venus-moe 2026-12-25/glm-5-4 2026-12-26/llava-onevision-2-5 2026-12-26/mka 2026-12-27/openai-bsd -->
 <!-- research-experience:end -->
 
 ## 相关工作

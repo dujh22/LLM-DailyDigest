@@ -42,7 +42,8 @@ toc = true
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **评测时动态生成**：题目应在评测时动态生成并按时间截点冻结、确定性验真。污染须用高信息令牌、随机暴露或跨提示语义稳定与模态配对归因；泛化与插值之辨须以注入可控反世界规则做受控实验，而非探测不可知的语料边界；发现评测须换成模型记忆中不存在的反事实定律并要求亲手实验验证，以剥离记忆复述；遗忘须以等效检验和重学成本证明，并排除优化与生成故障。防污染不能靠事后审计：评测数据隔离须由训练基础设施事前强制，大量运行确会尝试在评测数据上训练。
+1. **评测时动态生成**：题目应在评测时动态生成并按时间截点冻结、确定性验真。污染须用高信息令牌、随机暴露或跨提示语义稳定与模态配对归因；泛化与插值之辨须以注入可控反世界规则做受控实验，而非探测不可知的语料边界；发现评测须换成模型记忆中不存在的反事实定律并要求亲手实验验证，以剥离记忆复述；遗忘须以等效检验和重学成本证明，并排除优化与生成故障。防污染不能靠事后审计：评测数据隔离须由训练基础设施事前强制，大量运行确会尝试在评测数据上训练。固定题集的区分力会以月为单位耗尽；采信饱和或破纪录分数前须核验是否经官方验证、跑公开集还是私有集，公开集满分不能排除污染。
+   - [ARC-AGI-3：交互推理基准年内饱和](../../updates/2026-12-27/#arc-agi-3) · 2026-12-27
    - [PostTrainBench-Pro：受控算力下的智能体后训练评测](../../updates/2026-12-26/#posttrainbench-pro) · 2026-12-26
    - [LiveGeneBench：前瞻性基因发现智能体评测](../../updates/2026-12-25/#livegenebench) · 2026-12-25
    - [AlienLab：视觉实验发现反事实定律](../../updates/2026-12-24/#alienlab) · 2026-12-24
@@ -662,7 +663,8 @@ toc = true
     - [AI 智能体如何浪费 Token 成本？](../../updates/2026-11-06/#ai-token) · 2026-11-06
     - [RLVR 无免费午餐：pass@1 提升必付出 pass@k 代价](../../updates/2026-10-30/#rlvr-pass-1-pass-k) · 2026-10-30
     - [指令容量：受控负载下语言模型的行为与退化](../../updates/2026-10-30/#item-15) · 2026-10-30
-11. **科研流程实证化**：科研智能体应分测选题、方法、实验与执行，并分测前瞻发现中的预测命中与因果机制证明——即便证据齐备，因果解释仍是静态考题测不出的短板；以可复现实验和隐藏泛化计分；科研评测环境可由论文及代码工件经源工件、报告结论、重复运行三重一致性校验自动规模化合成，并须攻防式加固协议防捷径解，手握基线代码与可执行环境不等于能超越基线。测量失真时须停手，探索与报告隔离，结论用留出证据和多次独立审计验收。科研自改进须与研究执行分测：改进研究方式的瓶颈在判断何时改的元能力而非修改能力，优化给定评分未必更接近真实科学目标。
+11. **科研流程实证化**：科研智能体应分测选题、方法、实验与执行，并分测前瞻发现中的预测命中与因果机制证明——即便证据齐备，因果解释仍是静态考题测不出的短板；以可复现实验和隐藏泛化计分；科研评测环境可由论文及代码工件经源工件、报告结论、重复运行三重一致性校验自动规模化合成，并须攻防式加固协议防捷径解，手握基线代码与可执行环境不等于能超越基线。测量失真时须停手，探索与报告隔离，结论用留出证据和多次独立审计验收。科研自改进须与研究执行分测：改进研究方式的瓶颈在判断何时改的元能力而非修改能力，优化给定评分未必更接近真实科学目标。自动化科研进展高度非均匀：增益集中于少数关键提交且随时间前载，末段单位算力收益可比首段低一个数量级以上，按固定时长外推长程表现、以算力堆叠解释进展均失真，须报告增益随成本与时间的轨迹。
+    - [FrontierAI4S：AI科学家自主科研评测](../../updates/2026-12-27/#frontierai4s-ai) · 2026-12-27
     - [LiveGeneBench：前瞻性基因发现智能体评测](../../updates/2026-12-25/#livegenebench) · 2026-12-25
     - [Fili与RSI4S-Bench：主动科研智能体与自我改进评测](../../updates/2026-12-25/#fili-rsi4s-bench) · 2026-12-25
     - [Mini-Frontier-Lab：环境链式RSI基准](../../updates/2026-12-23/#mini-frontier-lab-rsi) · 2026-12-23
@@ -998,7 +1000,7 @@ toc = true
     - [相同输出，不同得分：多模态基准评分器审计](../../updates/2026-11-06/#item-88) · 2026-11-06
     - [静默评测工具错误导致智能体排行榜重排](../../updates/2026-11-06/#item-67) · 2026-11-06
     - [Storage Agent Family：可追溯的持续评测与改进实践](../../updates/2026-11-04/#storage-agent-family) · 2026-11-04
-<!-- experience-seen: 2026-12-19/3dscenebench 2026-12-19/aasist4 2026-12-19/agent-arena 2026-12-19/arc-agi-3d 2026-12-19/autocv-bench 2026-12-19/codeverifier 2026-12-19/codex 2026-12-19/confidently-noncompliant 2026-12-19/cook-e 2026-12-19/curse-of-corpus 2026-12-19/field 2026-12-19/item-36 2026-12-19/item-78 2026-12-19/item-84 2026-12-19/item-99 2026-12-19/lexbench-web-fetch 2026-12-19/lifearcbench 2026-12-19/m-detect 2026-12-19/place 2026-12-19/proseek-bench 2026-12-19/proxiima 2026-12-19/recurva 2026-12-19/subtlelens 2026-12-19/teaming-without-capitulation 2026-12-19/texagent-skills 2026-12-19/worldatlas 2026-12-22/ft-eval 2026-12-22/item-45 2026-12-22/item-68 2026-12-22/oowd 2026-12-22/order-blind 2026-12-22/primepcb 2026-12-22/qmembench 2026-12-22/rashomon-recall 2026-12-22/reasoning-as-alibi 2026-12-22/same-cap-twice-the-tokens 2026-12-22/tare 2026-12-22/twinenv-bench 2026-12-23/csforge 2026-12-23/cyberplayground 2026-12-23/hidden-positives-llm 2026-12-23/mini-frontier-lab-rsi 2026-12-24/alienlab 2026-12-24/lightspeed 2026-12-24/measure-first 2026-12-25/embodigrade 2026-12-25/fili-rsi4s-bench 2026-12-25/goodhart 2026-12-25/item-45 2026-12-25/livegenebench 2026-12-25/onecritic-rl 2026-12-25/s1bylsense-s1 2026-12-25/see2work 2026-12-25/websitebench 2026-12-26/3dgameagentbench 2026-12-26/audit-starvation 2026-12-26/benchsage 2026-12-26/brit 2026-12-26/cognoscenti 2026-12-26/cot 2026-12-26/decibel 2026-12-26/geoskill 2026-12-26/openproblembench 2026-12-26/posttrainbench-pro 2026-12-26/retakebench-4d 2026-12-26/rsibench -->
+<!-- experience-seen: 2026-12-22/ft-eval 2026-12-22/item-45 2026-12-22/item-68 2026-12-22/oowd 2026-12-22/order-blind 2026-12-22/primepcb 2026-12-22/qmembench 2026-12-22/rashomon-recall 2026-12-22/reasoning-as-alibi 2026-12-22/same-cap-twice-the-tokens 2026-12-22/tare 2026-12-22/twinenv-bench 2026-12-23/csforge 2026-12-23/cyberplayground 2026-12-23/hidden-positives-llm 2026-12-23/mini-frontier-lab-rsi 2026-12-24/alienlab 2026-12-24/lightspeed 2026-12-24/measure-first 2026-12-25/embodigrade 2026-12-25/fili-rsi4s-bench 2026-12-25/goodhart 2026-12-25/item-45 2026-12-25/livegenebench 2026-12-25/onecritic-rl 2026-12-25/s1bylsense-s1 2026-12-25/see2work 2026-12-25/websitebench 2026-12-26/3dgameagentbench 2026-12-26/audit-starvation 2026-12-26/benchsage 2026-12-26/brit 2026-12-26/cognoscenti 2026-12-26/cot 2026-12-26/decibel 2026-12-26/geoskill 2026-12-26/openproblembench 2026-12-26/posttrainbench-pro 2026-12-26/retakebench-4d 2026-12-26/rsibench 2026-12-27/arc-agi-3 2026-12-27/frontierai4s-ai -->
 <!-- research-experience:end -->
 
 ## 相关工作

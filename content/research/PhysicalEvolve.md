@@ -78,6 +78,7 @@ toc = true
    - [自递归软硬件脚手架驱动自主光学实验](../../updates/2026-11-06/#item-64) · 2026-11-06
    - [EvoSim：自进化多物理场建模系统](../../updates/2026-11-01/#evosim) · 2026-11-01
 2. **多层递归改进**：将策略、训练程序、记忆、验证器及物理本体分层演化；跨具身先把形态差异封装到共享动作、决策接口或高层技能，权重修补只重校已有能力，新技能须改训练程序。
+   - [Sai RSI Agent：可验证经验驱动的递归自进化](../../updates/2026-12-27/#sai-rsi-agent) · 2026-12-27
    - [Thinker-RSI：递归自改进机器人全身控制](../../updates/2026-12-22/#thinker-rsi) · 2026-12-22
    - [RoboForcing：跨具身流式动作世界模型](../../updates/2026-12-19/#roboforcing) · 2026-12-19
    - [Refit：进化式路径算法适配](../../updates/2026-12-19/#refit) · 2026-12-19
@@ -374,7 +375,7 @@ toc = true
 15. **检索基线先行**：评估VLA学习或自进化前应先做近邻动作复用基线；高分可能来自演示检索，而非形成了可迁移的新策略。
     - [MXI-MemICL：自检索交互记忆](../../updates/2026-11-25/#mxi-memicl) · 2026-11-25
     - [VLA 有多少能力来自 kNN 检索？](../../updates/2026-11-12/#vla-knn) · 2026-11-12
-<!-- experience-seen: 2026-12-17/act2see 2026-12-17/anneal 2026-12-17/arma 2026-12-17/capabilitybench 2026-12-17/edge-expert-vla 2026-12-17/effective-physics 2026-12-17/glancer 2026-12-17/item-13 2026-12-17/item-19 2026-12-17/roborsibench 2026-12-17/touchcompass 2026-12-18/aoe 2026-12-18/athena 2026-12-18/cosmos-latent-policy 2026-12-18/embodied-safeworld 2026-12-18/ttt-e2e 2026-12-19/arc-agi-3d 2026-12-19/iap 2026-12-19/persim-labs 2026-12-19/refit 2026-12-19/resoccer 2026-12-19/roboforcing 2026-12-22/prime 2026-12-22/thermarena 2026-12-22/thinker-rsi 2026-12-24/reef -->
+<!-- experience-seen: 2026-12-22/prime 2026-12-22/thermarena 2026-12-22/thinker-rsi 2026-12-24/reef 2026-12-27/sai-rsi-agent -->
 <!-- research-experience:end -->
 
 ## 相关工作
