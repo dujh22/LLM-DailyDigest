@@ -58,7 +58,8 @@ toc = true
    - [RET：跨检查点监测奖励作弊](../../updates/2026-12-01/#ret) · 2026-12-01
    - [Gemini：研发流水线递归自改进](../../updates/2026-12-01/#gemini) · 2026-12-01
    - [OpenAI：嵌入式评估监管自我改进](../../updates/2026-11-20/#openai) · 2026-11-20
-2. **能力控制联动门槛**：训练与发布门槛应绑定能力、控制和可恢复性；智能差距超出可理解监督或停机会累积不可追回风险时，应暂停迭代。危害证据须路由至控制方，保留人工终审与跨机构限速——设限易、成果归属审计难。
+2. **能力控制联动门槛**：训练与发布门槛应绑定能力、控制和可恢复性；智能差距超出可理解监督或停机会累积不可追回风险时，应暂停迭代。安全与能力研究无法靠目标分类与隔离事前切分——智能体链式改写会毁掉数据溯源，RSI 风险只能以流程性限速兜底；危害证据须路由至控制方，保留人工终审与跨机构限速——设限易、成果归属审计难。
+   - [Anthropic Model 8：14天RSI研发限速](../../updates/2026-12-27/#anthropic-model-8-14-rsi) · 2026-12-27
    - [Anthropic：智能体接手半数AI研发](../../updates/2026-12-23/#anthropic-ai) · 2026-12-23
    - [Anthropic：AI自我改进14天限速试点](../../updates/2026-12-22/#anthropic-ai-14) · 2026-12-22
    - [智能体紧急停机协调：证据汇聚与路由](../../updates/2026-12-19/#item-39) · 2026-12-19
@@ -202,7 +203,7 @@ toc = true
     - [2026年十大RSI论文：可信自改进路线图](../../updates/2026-12-08/#2026-rsi) · 2026-12-08
     - [BranchCert：随时有效的轮次认证](../../updates/2026-12-01/#branchcert) · 2026-12-01
     - [SealedLoop：环外密封评判](../../updates/2026-11-26/#sealedloop) · 2026-11-26
-<!-- experience-seen: 2026-12-19/anthropic-14-rsi 2026-12-19/codex 2026-12-19/confidently-noncompliant 2026-12-19/item-39 2026-12-19/llm 2026-12-19/self-induced-livelock 2026-12-22/anthropic-ai-14 2026-12-22/eim1 2026-12-22/item-75 2026-12-22/openai-ai 2026-12-22/reasoning-as-alibi 2026-12-22/surge-rsi 2026-12-22/trust-but-verify 2026-12-23/anthropic-ai 2026-12-23/item-23 2026-12-23/model-4 2026-12-24/anthropic 2026-12-24/catching-schemers-in-the-act 2026-12-24/metr-ai 2026-12-24/narrative-supply-chain 2026-12-24/safejev 2026-12-25/861-15 2026-12-25/arcport 2026-12-25/eim-1 2026-12-26/audit-starvation 2026-12-26/cot 2026-12-26/lab-decisions 2026-12-26/posttrainbench-pro -->
+<!-- experience-seen: 2026-12-22/anthropic-ai-14 2026-12-22/eim1 2026-12-22/item-75 2026-12-22/openai-ai 2026-12-22/reasoning-as-alibi 2026-12-22/surge-rsi 2026-12-22/trust-but-verify 2026-12-23/anthropic-ai 2026-12-23/item-23 2026-12-23/model-4 2026-12-24/anthropic 2026-12-24/catching-schemers-in-the-act 2026-12-24/metr-ai 2026-12-24/narrative-supply-chain 2026-12-24/safejev 2026-12-25/861-15 2026-12-25/arcport 2026-12-25/eim-1 2026-12-26/audit-starvation 2026-12-26/cot 2026-12-26/lab-decisions 2026-12-26/posttrainbench-pro 2026-12-27/anthropic-model-8-14-rsi -->
 <!-- research-experience:end -->
 
 ## 相关工作

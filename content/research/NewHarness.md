@@ -89,7 +89,9 @@ NewHarness（new harness product watch）是本站的横向跟踪方向。与 [H
 14. **双速率实时运行时**：实时场景的 Harness 宜把深思与交互分置速率层，等不及模型回复的纠错与难撤销动作预检交程序层，可省输入词元；显式不变量约束下，不换更强模型也能长期稳定应对变化环境。
     - [Robo-Pi：程序层实时纠错的机器人脚手架](../../updates/2026-12-26/#robo-pi) · 2026-12-26
     - [AstraBrain-Agent：双速率容错实时机器人架构](../../updates/2026-12-24/#astrabrain-agent) · 2026-12-24
-<!-- experience-seen: 2026-12-19/agent-365 2026-12-19/agentbox 2026-12-19/claude-managed-agents 2026-12-19/cuverflo 2026-12-19/keel 2026-12-19/self-induced-livelock 2026-12-21/how-agentic 2026-12-22/o-machine 2026-12-24/astrabrain-agent 2026-12-24/loop-rsi 2026-12-26/omni-agent 2026-12-26/robo-pi -->
+15. **整机级安全边界**：无人值守运行的中断多来自面向人的系统默认而非模型能力；把安全边界从单条命令上移到整台机器、让系统适配 Agent，可消除大部分自主运行中断点。
+    - [t3os：面向智能体的专用操作系统](../../updates/2026-12-27/#t3os) · 2026-12-27
+<!-- experience-seen: 2026-12-21/how-agentic 2026-12-22/o-machine 2026-12-24/astrabrain-agent 2026-12-24/loop-rsi 2026-12-26/omni-agent 2026-12-26/robo-pi 2026-12-27/t3os -->
 <!-- research-experience:end -->
 
 ## 相关工作

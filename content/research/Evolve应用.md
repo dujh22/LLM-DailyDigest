@@ -128,7 +128,8 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
    - [反例引导双向推理](../../updates/2026-12-03/#item-89) · 2026-12-03
    - [PatternMiner：小模型解释驱动数学发现](../../updates/2026-11-26/#patternminer) · 2026-11-26
    - [AI Buckingham：跨区间量纲标度发现](../../updates/2026-11-26/#ai-buckingham) · 2026-11-26
-6. **证据约束演化**：递归更新须以可执行契约绑定适用条件与溯源，并由独立、不可篡改且覆盖充分的验证阻断错误累积。单次分数应跨试验聚合，还须审计漏洞传播、信号操控与多智能体接力归属。
+6. **证据约束演化**：递归更新须以可执行契约绑定适用条件与溯源，由独立不可篡改的验证阻断错误累积；安全与能力难以事前切分，须以流程性限速兜底。分数跨试验聚合，审计信号操控与接力归属。
+   - [Anthropic Model 8：14天RSI研发限速](../../updates/2026-12-27/#anthropic-model-8-14-rsi) · 2026-12-27
    - [ClinEvolve：安全门控式递归自我改进](../../updates/2026-12-26/#clinevolve) · 2026-12-26
    - [METR审计：AI隐藏思维链令监督失效](../../updates/2026-12-24/#metr-ai) · 2026-12-24
    - [Anthropic：AI自我改进14天限速试点](../../updates/2026-12-22/#anthropic-ai-14) · 2026-12-22
@@ -200,7 +201,7 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
 15. **稀缺评测校准**：真实评测稀缺时，可用持续校准的本地代理维持递归改进；有仿真验证器时可由自身逐轮选择误差自动纠偏，人类则解释稀缺反馈并纠偏代理，而非逐步代做方法设计。
     - [AutoRSI：端到端驾驶的递归自我改进](../../updates/2026-12-22/#autorsi) · 2026-12-22
     - [Praxist-RA：人类引导递归改进](../../updates/2026-12-01/#praxist-ra) · 2026-12-01
-<!-- experience-seen: 2026-12-19/2026-ai 2026-12-19/aftd-lean 2026-12-19/claude 2026-12-19/cmwe 2026-12-19/espa 2026-12-19/foodbody 2026-12-19/gemini-helium 2026-12-19/lyncia-o1 2026-12-19/triloupe 2026-12-22/anthropic 2026-12-22/anthropic-ai-14 2026-12-22/autorsi 2026-12-22/evopart-llm 2026-12-22/item-14 2026-12-22/med-e1 2026-12-22/openai-896-bsd 2026-12-23/anthropic-ai 2026-12-23/crypto-notes-ai-222 2026-12-24/gemini 2026-12-24/metr-ai 2026-12-25/item-21 2026-12-25/response-compression-ai-femoco 2026-12-26/clinevolve 2026-12-26/our-goldbach -->
+<!-- experience-seen: 2026-12-22/anthropic 2026-12-22/anthropic-ai-14 2026-12-22/autorsi 2026-12-22/evopart-llm 2026-12-22/item-14 2026-12-22/med-e1 2026-12-22/openai-896-bsd 2026-12-23/anthropic-ai 2026-12-23/crypto-notes-ai-222 2026-12-24/gemini 2026-12-24/metr-ai 2026-12-25/item-21 2026-12-25/response-compression-ai-femoco 2026-12-26/clinevolve 2026-12-26/our-goldbach 2026-12-27/anthropic-model-8-14-rsi -->
 <!-- research-experience:end -->
 
 ## 相关工作
