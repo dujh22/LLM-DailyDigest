@@ -44,6 +44,7 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **可验证环境闭环**：扩展任务前先保证环境、权限与版本可追溯重建；判分应依赖执行证据、提交后状态与独立行为约束，而非测试数量或多数投票。修复奖励捷径，安全控制置于智能体权限外，并用未见攻击验收。
+   - [RL 后训练综述：从 RLHF 到 Kimi K3 的演进](../../updates/2026-12-28/#rl-rlhf-kimi-k3) · 2026-12-28
    - [TraceCraft：可执行环境轨迹合成与验证](../../updates/2026-12-25/#tracecraft) · 2026-12-25
    - [S1bylSense：S1 作为计算投资者改进验证器](../../updates/2026-12-25/#s1bylsense-s1) · 2026-12-25
    - [ACE：以代码执行锚定自进化](../../updates/2026-12-25/#ace) · 2026-12-25
@@ -429,7 +430,7 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
     - [NorthCUA：以规模化经验加速计算机操作智能体](../../updates/2026-11-04/#northcua) · 2026-11-04
     - [CUA-Master：开放世界双循环递归改进计算机使用智能体](../../updates/2026-11-04/#cua-master) · 2026-11-04
     - [百度搜索通过在线反馈闭环实现递归自我进化](../../updates/2026-11-01/#item-1) · 2026-11-01
-<!-- experience-seen: 2026-12-19/codeverifier 2026-12-19/davinci-searcher 2026-12-19/evosynth 2026-12-19/folia 2026-12-19/gsvpo 2026-12-19/isoexec 2026-12-19/item-65 2026-12-19/lyncia-o1 2026-12-19/reelbranch 2026-12-19/rlvr 2026-12-22/af-opd 2026-12-22/eca 2026-12-22/intellect-4 2026-12-22/latch 2026-12-22/messi 2026-12-22/prime 2026-12-22/ripple 2026-12-22/rte 2026-12-22/scale 2026-12-22/web2longtraj 2026-12-22/worldopd 2026-12-23/r-orch 2026-12-24/aurorua 2026-12-24/egas 2026-12-24/focalrl 2026-12-24/learning-to-surpass 2026-12-24/vivid 2026-12-25/ace 2026-12-25/cdup 2026-12-25/learning-at-the-frontier 2026-12-25/s1bylsense-s1 2026-12-25/tracecraft 2026-12-26/brit 2026-12-26/finbace 2026-12-26/gear 2026-12-26/item-23 2026-12-26/posttrainbench-pro 2026-12-26/rsi-galaxy -->
+<!-- experience-seen: 2026-12-22/af-opd 2026-12-22/eca 2026-12-22/intellect-4 2026-12-22/latch 2026-12-22/messi 2026-12-22/prime 2026-12-22/ripple 2026-12-22/rte 2026-12-22/scale 2026-12-22/web2longtraj 2026-12-22/worldopd 2026-12-23/r-orch 2026-12-24/aurorua 2026-12-24/egas 2026-12-24/focalrl 2026-12-24/learning-to-surpass 2026-12-24/vivid 2026-12-25/ace 2026-12-25/cdup 2026-12-25/learning-at-the-frontier 2026-12-25/s1bylsense-s1 2026-12-25/tracecraft 2026-12-26/brit 2026-12-26/finbace 2026-12-26/gear 2026-12-26/item-23 2026-12-26/posttrainbench-pro 2026-12-26/rsi-galaxy 2026-12-28/rl-rlhf-kimi-k3 -->
 <!-- research-experience:end -->
 
 ## 相关工作

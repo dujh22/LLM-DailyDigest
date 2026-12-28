@@ -184,7 +184,7 @@ toc = true
 15. **符号化逻辑评测**：逻辑翻译不宜仅按文本相似度或答案正确率评分；应规范化为一阶逻辑图，并联合检查结构蕴含、执行条件、前提一致性与参考标注。
     - [FOL翻译评测：相似度与证明准确率失真](../../updates/2026-12-16/#fol) · 2026-12-16
     - [FOLBench：一阶逻辑图语义评测](../../updates/2026-12-01/#folbench) · 2026-12-01
-<!-- experience-seen: 2026-12-12/d-test 2026-12-13/openai 2026-12-13/play2evolve 2026-12-13/wise-grpo 2026-12-15/item-15 2026-12-16/fol 2026-12-16/openai-math 2026-12-17/evoreasoner 2026-12-18/claude 2026-12-18/item-16 2026-12-18/lean4human 2026-12-19/aftd-lean 2026-12-19/formalecon 2026-12-19/item-99 2026-12-19/veritile-llm -->
+<!-- experience-seen: 2026-12-28/nyt-strands -->
 <!-- research-experience:end -->
 
 ## 相关工作
