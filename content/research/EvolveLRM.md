@@ -115,6 +115,7 @@ toc = true
    - [TACE：多模态 RLVR 的分布式奖励校准与预算中性信用分配](../../updates/2026-10-30/#tace-rlvr) · 2026-10-30
    - [跨任务耦合驱动无监督 RLVR 策略坍缩](../../updates/2026-10-29/#rlvr) · 2026-10-29
 5. **验证奖励防投机**：验证器质量取决于缺口方向、暴露度与行为约束而非用例数；须交叉评分并以早期更新、独立执行校准增益。作弊监测须用行为特定准则而非通用异常评判，语义性顺从作弊是盲区。
+   - [RL 后训练综述：从 RLHF 到 Kimi K3 的演进](../../updates/2026-12-28/#rl-rlhf-kimi-k3) · 2026-12-28
    - [行为特定准则监测奖励作弊](../../updates/2026-12-22/#item-75) · 2026-12-22
    - [约束计数：多样验证器提升RLVR](../../updates/2026-12-19/#rlvr) · 2026-12-19
    - [梯度几何预测RLVR奖励作弊](../../updates/2026-12-17/#rlvr) · 2026-12-17
@@ -309,7 +310,7 @@ toc = true
     - [AGN：自适应组数抑制遗忘](../../updates/2026-12-08/#agn) · 2026-12-08
     - [U-Statistics-Powered LLM Reasoning：悲观估计自适应组规模](../../updates/2026-11-26/#u-statistics-powered-llm-reasoning) · 2026-11-26
     - [群体依赖奖励下，GRPO会演变为零和锦标赛](../../updates/2026-11-06/#grpo) · 2026-11-06
-<!-- experience-seen: 2026-12-22/groupot 2026-12-22/item-75 2026-12-22/l-ipg 2026-12-22/skill 2026-12-22/witnessplay 2026-12-23/r-orch 2026-12-24/bpo 2026-12-25/ace 2026-12-25/confucius4-t3po 2026-12-26/jupiter 2026-12-26/pass-k 2026-12-27/anthropic-model-8-14-rsi -->
+<!-- experience-seen: 2026-12-22/groupot 2026-12-22/item-75 2026-12-22/l-ipg 2026-12-22/skill 2026-12-22/witnessplay 2026-12-23/r-orch 2026-12-24/bpo 2026-12-25/ace 2026-12-25/confucius4-t3po 2026-12-26/jupiter 2026-12-26/pass-k 2026-12-27/anthropic-model-8-14-rsi 2026-12-28/rl-rlhf-kimi-k3 -->
 <!-- research-experience:end -->
 
 ## 相关工作

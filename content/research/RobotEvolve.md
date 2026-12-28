@@ -307,6 +307,7 @@ toc = true
     - [REA：异步脑-小脑控制的路由式具身智能体运行时](../../updates/2026-11-03/#rea) · 2026-11-03
     - [OSWAM：单步动作生成的世界动作模型](../../updates/2026-11-03/#oswam) · 2026-11-03
 15. **策略强化协同**：扩数据不应按时长均匀：预训练优化质量、多样性与配比；少量示范作缺失技能素材而非轨迹复制，种子化自主玩耍或微练习采数，塑造可从稀疏纠错适应的初始化。规模竞赛的主轴正从堆遥操作示教转向可验证的自主经验，具体策略几乎不可跨域复用，可跨任务迁移的是发现—探索—并行验证—持续进化的闭环乃至学习方式本身。后训练按失败补缺、信赖域更新；但当任务与动作本身是可执行代码时，纯二值奖励的多轮RL即可免示教从头训练——瓶颈在动作表示而非数据规模。
+    - [Sai RSI Agent：可验证经验驱动的物理智能自进化](../../updates/2026-12-28/#sai-rsi-agent) · 2026-12-28
     - [Sai RSI Agent：可验证经验驱动的递归自进化](../../updates/2026-12-27/#sai-rsi-agent) · 2026-12-27
     - [PRIME：可编程物理世界多轮强化学习](../../updates/2026-12-22/#prime) · 2026-12-22
     - [AALS-1T：单演示自主习得操作技能](../../updates/2026-12-22/#aals-1t) · 2026-12-22
@@ -326,7 +327,7 @@ toc = true
     - [OVOGO：离线价值引导生成优化](../../updates/2026-11-25/#ovogo) · 2026-11-25
     - [JKO-GRPO：Wasserstein近端更新](../../updates/2026-11-25/#jko-grpo-wasserstein) · 2026-11-25
     - [强化学习扩展通用机器人策略的多任务改进能力](../../updates/2026-11-06/#item-25) · 2026-11-06
-<!-- experience-seen: 2026-12-22/aals-1t 2026-12-22/harness 2026-12-22/prime 2026-12-22/thinker-rsi 2026-12-22/vibearena 2026-12-22/vlm 2026-12-22/wbc-agent 2026-12-23/cosit 2026-12-23/leap-lean-4 2026-12-23/llscenes-3d 2026-12-23/swiftwam 2026-12-24/astrabrain-agent 2026-12-24/aurorua 2026-12-24/simon 2026-12-25/embodigrade 2026-12-25/lightmanip-0-token 2026-12-25/worldrua 2026-12-26/mora-world-3d 2026-12-26/robo-pi 2026-12-27/sai-rsi-agent -->
+<!-- experience-seen: 2026-12-22/aals-1t 2026-12-22/harness 2026-12-22/prime 2026-12-22/thinker-rsi 2026-12-22/vibearena 2026-12-22/vlm 2026-12-22/wbc-agent 2026-12-23/cosit 2026-12-23/leap-lean-4 2026-12-23/llscenes-3d 2026-12-23/swiftwam 2026-12-24/astrabrain-agent 2026-12-24/aurorua 2026-12-24/simon 2026-12-25/embodigrade 2026-12-25/lightmanip-0-token 2026-12-25/worldrua 2026-12-26/mora-world-3d 2026-12-26/robo-pi 2026-12-27/sai-rsi-agent 2026-12-28/sai-rsi-agent -->
 <!-- research-experience:end -->
 
 ## 相关工作
