@@ -102,7 +102,8 @@ toc = true
    - [LowRAM：可组合的测试时 KV Cache 压缩](../../updates/2026-11-06/#lowram-kv-cache) · 2026-11-06
    - [BasisKV：面向通信优化与键路由的 Value 潜表示](../../updates/2026-11-06/#basiskv-value) · 2026-11-06
    - [SEED：浅层编码生成深层记忆](../../updates/2026-11-05/#seed) · 2026-11-05
-4. **状态演化感知量化**：KV量化应按查询、RoPE几何、层与寿命混精，并以未来续写行为而非瞬时注意力校准；注意力汇点可学静态舍入偏移。低位收益须用原生链路和任务准确率核验。
+4. **状态演化感知量化**：KV量化应按查询、RoPE几何、层与寿命混精，并以未来续写行为而非瞬时注意力校准；量化误差经缓存被后续块反复查询、逐块复合，校准预算应按对未来的传播影响分配而非均匀压低单块重建误差。注意力汇点可学静态舍入偏移。低位收益须用原生链路和任务准确率核验。
+   - [TRACER：时间响应感知的量化校准](../../updates/2026-12-29/#tracer) · 2026-12-29
    - [AOD：续写感知缓存压缩](../../updates/2026-12-18/#aod) · 2026-12-18
    - [SinkRound：注意力汇点学习舍入](../../updates/2026-12-15/#sinkround) · 2026-12-15
    - [ScaleShift：块尺度移位解码加速](../../updates/2026-12-15/#scaleshift) · 2026-12-15
@@ -332,7 +333,7 @@ toc = true
     - [LoopCache：置信更新与循环KV缓存](../../updates/2026-11-19/#loopcache-kv) · 2026-11-19
     - [KV Replay：跨迭代缓存复用](../../updates/2026-11-17/#kv-replay) · 2026-11-17
     - [Looped CED：零轮次 KV 增长的递归深度架构](../../updates/2026-11-12/#looped-ced-kv) · 2026-11-12
-<!-- experience-seen: 2026-12-19/closed-book-thinking-kv 2026-12-19/diffcontext 2026-12-19/duck 2026-12-19/duplexkv 2026-12-19/espa 2026-12-19/fastrebase 2026-12-19/inmem 2026-12-19/item-95 2026-12-19/kwen 2026-12-19/place 2026-12-19/prefix-cache-thrashing 2026-12-19/rnp 2026-12-19/skillzip-pro-max 2026-12-22/delta3r-delta 2026-12-22/halo 2026-12-22/item-48 2026-12-22/keywi-kv 2026-12-22/lintree 2026-12-22/rapid-20-kv 2026-12-22/stridekv-kv 2026-12-22/zipback-kv 2026-12-23/bridgechain 2026-12-24/duo-ntk-kv 2026-12-25/atp 2026-12-25/certified-escalation 2026-12-25/godwit-kv 2026-12-25/psa 2026-12-25/the-2kb-token-kv-2kb 2026-12-26/glass-box 2026-12-26/kvqsa 2026-12-26/manta 2026-12-26/mka 2026-12-26/qrae 2026-12-26/rankkv 2026-12-26/resink -->
+<!-- experience-seen: 2026-12-22/delta3r-delta 2026-12-22/halo 2026-12-22/item-48 2026-12-22/keywi-kv 2026-12-22/lintree 2026-12-22/rapid-20-kv 2026-12-22/stridekv-kv 2026-12-22/zipback-kv 2026-12-23/bridgechain 2026-12-24/duo-ntk-kv 2026-12-25/atp 2026-12-25/certified-escalation 2026-12-25/godwit-kv 2026-12-25/psa 2026-12-25/the-2kb-token-kv-2kb 2026-12-26/glass-box 2026-12-26/kvqsa 2026-12-26/manta 2026-12-26/mka 2026-12-26/qrae 2026-12-26/rankkv 2026-12-26/resink 2026-12-29/tracer -->
 <!-- research-experience:end -->
 
 ## 相关工作
