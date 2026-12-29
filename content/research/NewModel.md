@@ -256,7 +256,8 @@ toc = true
    - [V-JEPA-LM：反事实监督读取视频动态](../../updates/2026-11-17/#v-jepa-lm) · 2026-11-17
    - [JEPA 证明并改进柏拉图式表征假说](../../updates/2026-10-31/#jepa) · 2026-10-31
    - [GUI-JEPA：基于候选条件潜变量的移动端 GUI 智能体快速动作策略](../../updates/2026-10-29/#gui-jepa-gui) · 2026-10-29
-10. **多模态统一共享接口**：统一或迁移多模态能力时，可共享骨干、潜空间、嵌入、对象、代码或连续输出接口；师生离散表示不兼容时，改在可感知输出空间对齐，但须防任务间容量竞争。
+10. **多模态统一共享接口**：统一或迁移多模态能力时，可共享骨干、潜空间、嵌入、对象或代码接口，或冻结主干、经可微潜桥挂载新模态，以零漂移验收规避容量竞争；师生表示不兼容时改在输出空间对齐。
+    - [Skydive Duo：可微潜变量桥接实现零漂移多模态](../../updates/2026-12-29/#skydive-duo) · 2026-12-29
     - [π₁：动作视觉语言联合预训练](../../updates/2026-12-17/#item-19) · 2026-12-17
     - [WaveRL：波形桥接式语音蒸馏](../../updates/2026-12-15/#waverl) · 2026-12-15
     - [Qwen-Image-2.1：透明生成与缓存加速](../../updates/2026-12-15/#qwen-image-2-1) · 2026-12-15
@@ -412,7 +413,7 @@ toc = true
     - [商汤开源循环架构模型 SenseNova Loop-9B-Preview](../../updates/2026-11-03/#sensenova-loop-9b-preview) · 2026-11-03
     - [LARC：统一多模态模型的连续空间潜在推理](../../updates/2026-11-03/#larc) · 2026-11-03
     - [Mistral发布万亿参数开放权重模型Large 4](../../updates/2026-10-31/#mistral-large-4) · 2026-10-31
-<!-- experience-seen: 2026-12-22/claude-5-6 2026-12-22/halo 2026-12-22/intellect-4 2026-12-24/glm-5-4 2026-12-24/loop-rsi 2026-12-24/nested-moe 2026-12-24/sensenova-decision-4b 2026-12-25/agent-venus-moe 2026-12-25/glm-5-4 2026-12-26/llava-onevision-2-5 2026-12-26/mka 2026-12-27/openai-bsd 2026-12-29/asm 2026-12-29/basil-1b -->
+<!-- experience-seen: 2026-12-22/claude-5-6 2026-12-22/halo 2026-12-22/intellect-4 2026-12-24/glm-5-4 2026-12-24/loop-rsi 2026-12-24/nested-moe 2026-12-24/sensenova-decision-4b 2026-12-25/agent-venus-moe 2026-12-25/glm-5-4 2026-12-26/llava-onevision-2-5 2026-12-26/mka 2026-12-27/openai-bsd 2026-12-29/asm 2026-12-29/basil-1b 2026-12-29/skydive-duo -->
 <!-- research-experience:end -->
 
 ## 相关工作
