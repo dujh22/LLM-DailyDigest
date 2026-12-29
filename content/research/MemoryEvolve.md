@@ -43,6 +43,7 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **决策效用选忆**：固定预算下按对当前决策的边际贡献选忆而非相似度，选忆连同去重与排序宜由任务结果联合学习；评估冲突、互补、不确定性与可访问性，以反事实或跨轮进展归因收益与代价。
+   - [EgoSandbox：可组合日常经历的记忆基准](../../updates/2026-12-29/#egosandbox) · 2026-12-29
    - [EMA：先判断后复用的经验管理](../../updates/2026-12-25/#ema) · 2026-12-25
    - [AdaMem：强化学习驱动的记忆选择与排序](../../updates/2026-12-25/#adamem) · 2026-12-25
    - [Experience-Guided Behavior Adaptation：不确定性感知经验复用](../../updates/2026-12-24/#experience-guided-behavior-adaptation) · 2026-12-24
@@ -498,6 +499,7 @@ toc = true
     - [SUMONE：即插即用智能体记忆摘要器](../../updates/2026-11-06/#sumone) · 2026-11-06
     - [ModelBlaster：跨模型、内核与硬件后端的学习增强优化智能体](../../updates/2026-11-06/#modelblaster) · 2026-11-06
 12. **评测链路校准**：记忆评测应分解查询规划—写入—保留—检索—使用—执行，以查询条件化直测与存储审计区分可解码与实际使用；总分混并失败类型，排名受基准构成主导，长周期以结果验真。
+    - [EgoSandbox：可组合日常经历的记忆基准](../../updates/2026-12-29/#egosandbox) · 2026-12-29
     - [Cognoscenti：共享记忆四维信任评测](../../updates/2026-12-26/#cognoscenti) · 2026-12-26
     - [Rashomon Recall：基准决定记忆系统胜负](../../updates/2026-12-22/#rashomon-recall) · 2026-12-22
     - [QMemBench：查询条件化记忆直接评测](../../updates/2026-12-22/#qmembench) · 2026-12-22
@@ -661,7 +663,7 @@ toc = true
     - [智能体需要睡眠吗？睡眠启发的记忆巩固](../../updates/2026-11-06/#item-129) · 2026-11-06
     - [Reglos：递归自我改进的自演化个人记忆智能体](../../updates/2026-11-05/#reglos) · 2026-11-05
     - [EvoGuard：缓解在线技能演化中的性能退化](../../updates/2026-11-05/#evoguard) · 2026-11-05
-<!-- experience-seen: 2026-12-19/alice 2026-12-19/energygradmem 2026-12-19/evograph 2026-12-19/ffm 2026-12-19/inmem 2026-12-19/item-43 2026-12-19/item-95 2026-12-19/lifearcbench 2026-12-19/memdirector 2026-12-19/mute 2026-12-19/proxiima 2026-12-19/rnp 2026-12-19/skillzip-pro-max 2026-12-19/tenet 2026-12-19/ttt 2026-12-19/vam 2026-12-22/cls-rsi 2026-12-22/comp 2026-12-22/egm 2026-12-22/item-56 2026-12-22/memdelta-delta 2026-12-22/memvista 2026-12-22/messi 2026-12-22/qmembench 2026-12-22/rashomon-recall 2026-12-22/repeatmem 2026-12-22/solm-llm 2026-12-23/ichnia 2026-12-23/taggraph-v2-5w 2026-12-24/beliefgraph 2026-12-24/dcb 2026-12-24/duo-ntk-kv 2026-12-24/experience-guided-behavior-adaptation 2026-12-24/item-34 2026-12-24/item-37 2026-12-24/memorax-w1-rl 2026-12-24/smash 2026-12-24/vivid 2026-12-25/adamem 2026-12-25/certified-escalation 2026-12-25/comate 2026-12-25/ema 2026-12-25/item-55 2026-12-25/mem-gepa 2026-12-25/memap 2026-12-25/pawl 2026-12-25/rmmmchm-rag 2026-12-25/session-master-kit 2026-12-26/cognoscenti 2026-12-26/glass-box 2026-12-26/memory-in-the-last-place 2026-12-26/mka 2026-12-26/super-mem 2026-12-26/t-mem -->
+<!-- experience-seen: 2026-12-22/cls-rsi 2026-12-22/comp 2026-12-22/egm 2026-12-22/item-56 2026-12-22/memdelta-delta 2026-12-22/memvista 2026-12-22/messi 2026-12-22/qmembench 2026-12-22/rashomon-recall 2026-12-22/repeatmem 2026-12-22/solm-llm 2026-12-23/ichnia 2026-12-23/taggraph-v2-5w 2026-12-24/beliefgraph 2026-12-24/dcb 2026-12-24/duo-ntk-kv 2026-12-24/experience-guided-behavior-adaptation 2026-12-24/item-34 2026-12-24/item-37 2026-12-24/memorax-w1-rl 2026-12-24/smash 2026-12-24/vivid 2026-12-25/adamem 2026-12-25/certified-escalation 2026-12-25/comate 2026-12-25/ema 2026-12-25/item-55 2026-12-25/mem-gepa 2026-12-25/memap 2026-12-25/pawl 2026-12-25/rmmmchm-rag 2026-12-25/session-master-kit 2026-12-26/cognoscenti 2026-12-26/glass-box 2026-12-26/memory-in-the-last-place 2026-12-26/mka 2026-12-26/super-mem 2026-12-26/t-mem 2026-12-29/egosandbox -->
 <!-- research-experience:end -->
 
 ## 相关工作

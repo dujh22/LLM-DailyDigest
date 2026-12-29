@@ -276,7 +276,8 @@ toc = true
    - [Epi2Diff：利用LLM推理轨迹量化试题难度](../../updates/2026-11-03/#epi2diff-llm) · 2026-11-03
    - [BHI：为158个大模型评测基准进行健康度评分](../../updates/2026-11-01/#bhi-158) · 2026-11-01
    - [基准测试是难度分布的经验度量](../../updates/2026-10-31/#item-13) · 2026-10-31
-5. **长周期任务流**：长周期评测应维护当前有效规格、状态替代与原始证据谱系，分测跨域查询规划、记忆写入、检索、使用和淘汰；记忆须按查询条件化直测目标条目是否被正确提供、分列未找到、未保留、误读三类失败，因基准的问题指向构成足以主导排名。跨版本验证行为一致性并复测旧状态干扰；演化需求下各版测试期待须由需求历史推导而非只测最新需求，否则会系统性漏检回归并颠覆排名。共享记忆还须分测「不越权访问」与「取回得回」两个独立信任维度，聚合检索准确率会掩盖越权与漏检；跨系统比较前先定义什么算一次检索。
+5. **长周期任务流**：长周期评测应维护当前有效规格、状态替代与原始证据谱系，分测跨域查询规划、记忆写入、检索、使用和淘汰；记忆须按查询条件化直测目标条目是否被正确提供、分列未找到、未保留、误读与相似经历干扰四类失败——相似经历干扰而非证据遗忘可单独主导日常记忆，证据完整保留仍会定位错目标；基准的问题指向构成足以主导排名。跨版本验证行为一致性并复测旧状态干扰；演化需求下各版测试期待须由需求历史推导而非只测最新需求，否则会系统性漏检回归并颠覆排名。共享记忆还须分测「不越权访问」与「取回得回」两个独立信任维度，聚合检索准确率会掩盖越权与漏检；跨系统比较前先定义什么算一次检索。
+   - [EgoSandbox：可组合日常经历的记忆基准](../../updates/2026-12-29/#egosandbox) · 2026-12-29
    - [Cognoscenti：共享记忆四维信任评测](../../updates/2026-12-26/#cognoscenti) · 2026-12-26
    - [3DGameAgentBench：需求历史驱动的动态测试](../../updates/2026-12-26/#3dgameagentbench) · 2026-12-26
    - [Rashomon Recall：基准决定记忆系统胜负](../../updates/2026-12-22/#rashomon-recall) · 2026-12-22
@@ -1000,7 +1001,7 @@ toc = true
     - [相同输出，不同得分：多模态基准评分器审计](../../updates/2026-11-06/#item-88) · 2026-11-06
     - [静默评测工具错误导致智能体排行榜重排](../../updates/2026-11-06/#item-67) · 2026-11-06
     - [Storage Agent Family：可追溯的持续评测与改进实践](../../updates/2026-11-04/#storage-agent-family) · 2026-11-04
-<!-- experience-seen: 2026-12-22/ft-eval 2026-12-22/item-45 2026-12-22/item-68 2026-12-22/oowd 2026-12-22/order-blind 2026-12-22/primepcb 2026-12-22/qmembench 2026-12-22/rashomon-recall 2026-12-22/reasoning-as-alibi 2026-12-22/same-cap-twice-the-tokens 2026-12-22/tare 2026-12-22/twinenv-bench 2026-12-23/csforge 2026-12-23/cyberplayground 2026-12-23/hidden-positives-llm 2026-12-23/mini-frontier-lab-rsi 2026-12-24/alienlab 2026-12-24/lightspeed 2026-12-24/measure-first 2026-12-25/embodigrade 2026-12-25/fili-rsi4s-bench 2026-12-25/goodhart 2026-12-25/item-45 2026-12-25/livegenebench 2026-12-25/onecritic-rl 2026-12-25/s1bylsense-s1 2026-12-25/see2work 2026-12-25/websitebench 2026-12-26/3dgameagentbench 2026-12-26/audit-starvation 2026-12-26/benchsage 2026-12-26/brit 2026-12-26/cognoscenti 2026-12-26/cot 2026-12-26/decibel 2026-12-26/geoskill 2026-12-26/openproblembench 2026-12-26/posttrainbench-pro 2026-12-26/retakebench-4d 2026-12-26/rsibench 2026-12-27/arc-agi-3 2026-12-27/frontierai4s-ai -->
+<!-- experience-seen: 2026-12-22/ft-eval 2026-12-22/item-45 2026-12-22/item-68 2026-12-22/oowd 2026-12-22/order-blind 2026-12-22/primepcb 2026-12-22/qmembench 2026-12-22/rashomon-recall 2026-12-22/reasoning-as-alibi 2026-12-22/same-cap-twice-the-tokens 2026-12-22/tare 2026-12-22/twinenv-bench 2026-12-23/csforge 2026-12-23/cyberplayground 2026-12-23/hidden-positives-llm 2026-12-23/mini-frontier-lab-rsi 2026-12-24/alienlab 2026-12-24/lightspeed 2026-12-24/measure-first 2026-12-25/embodigrade 2026-12-25/fili-rsi4s-bench 2026-12-25/goodhart 2026-12-25/item-45 2026-12-25/livegenebench 2026-12-25/onecritic-rl 2026-12-25/s1bylsense-s1 2026-12-25/see2work 2026-12-25/websitebench 2026-12-26/3dgameagentbench 2026-12-26/audit-starvation 2026-12-26/benchsage 2026-12-26/brit 2026-12-26/cognoscenti 2026-12-26/cot 2026-12-26/decibel 2026-12-26/geoskill 2026-12-26/openproblembench 2026-12-26/posttrainbench-pro 2026-12-26/retakebench-4d 2026-12-26/rsibench 2026-12-27/arc-agi-3 2026-12-27/frontierai4s-ai 2026-12-29/egosandbox -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -182,7 +182,8 @@ toc = true
    - [Group-Evolving Agents：经验共享驱动的开放式群体自进化](../../updates/2026-11-04/#group-evolving-agents) · 2026-11-04
    - [HEMO：面向多目标组合优化的脚手架自演化](../../updates/2026-10-30/#hemo) · 2026-10-30
    - [Evolving Agent Teams：可演化智能体团队突破优化局部最优](../../updates/2026-10-29/#evolving-agent-teams) · 2026-10-29
-6. **分工与多样性**：单智能体或平均分筛选易陷局部最优，真实定向反馈也会锁搜索于局部精炼、抑制探索；多智能体分工加独立验证提升完成率；收益饱和后转向可测行为坐标的多样性；并行群体只省墙钟，须另报算力效率。
+6. **分工与多样性**：单智能体或平均分筛选易陷局部最优，定向反馈锁搜索于局部精炼；多智能体分工须沿依赖图在耦合最弱处显式切分并加独立验证，比主智能体隐式拆分接口更稳、可补偿小模型能力；收益饱和后转可测行为多样性；并行群体只省墙钟，须另报算力效率。
+   - [CoCoder：耦合感知的多智能体任务划分](../../updates/2026-12-29/#cocoder) · 2026-12-29
    - [Feedback Is Not a Free Lunch：真实反馈的探索代价](../../updates/2026-12-24/#feedback-is-not-a-free-lunch) · 2026-12-24
    - [EvoPart：LLM 演化整个超图分割求解器](../../updates/2026-12-22/#evopart-llm) · 2026-12-22
    - [ATLAS：多智能体协同设计科学软件](../../updates/2026-12-22/#atlas) · 2026-12-22
@@ -343,7 +344,7 @@ toc = true
     - [Short Branching：短分支诊断早期可解性](../../updates/2026-12-08/#short-branching) · 2026-12-08
     - [Evidence Interpretation：检查证据边界判定](../../updates/2026-11-19/#evidence-interpretation) · 2026-11-19
     - [终止滞后：编程智能体早已解题却迟迟不停](../../updates/2026-11-13/#item-32) · 2026-11-13
-<!-- experience-seen: 2026-12-17/hinge 2026-12-17/meako 2026-12-17/physagentgym 2026-12-17/seed 2026-12-17/stir 2026-12-17/verima 2026-12-18/acumen 2026-12-18/boxbox 2026-12-18/gameevobench 2026-12-18/rtlstrategist 2026-12-19/3dscenebench 2026-12-19/codeverifier 2026-12-19/cuverflo 2026-12-19/evograph 2026-12-19/gemini-helium 2026-12-19/item-84 2026-12-19/refit 2026-12-19/rlvr 2026-12-19/texagent-skills 2026-12-19/veritile-llm 2026-12-22/atlas 2026-12-22/eda 2026-12-22/evopart-llm 2026-12-22/item-76 2026-12-22/musea 2026-12-22/rsi-kernel 2026-12-24/dcb 2026-12-24/feedback-is-not-a-free-lunch 2026-12-24/item-40 2026-12-24/item-47 2026-12-24/simon -->
+<!-- experience-seen: 2026-12-22/atlas 2026-12-22/eda 2026-12-22/evopart-llm 2026-12-22/item-76 2026-12-22/musea 2026-12-22/rsi-kernel 2026-12-24/dcb 2026-12-24/feedback-is-not-a-free-lunch 2026-12-24/item-40 2026-12-24/item-47 2026-12-24/simon 2026-12-29/cocoder -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -44,7 +44,8 @@ NewHarness（new harness product watch）是本站的横向跟踪方向。与 [H
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **运行时可控性**：开发者型 Harness 应提供运行中介入、子智能体干预与失败原因展示，避免自主执行成为不可控黑箱。
+1. **运行时可控性**：开发者型 Harness 应提供运行中介入、子智能体干预与失败原因展示，避免自主执行成为不可控黑箱；把关键决策固化为需人工审批放行的契约，可直接决定产出能否商用。
+   - [UniVA-Skill：审批绑定的全栈视频生产](../../updates/2026-12-29/#univa-skill) · 2026-12-29
    - [AGENTBOX：状态保持式智能体协作](../../updates/2026-12-19/#agentbox) · 2026-12-19
    - [Claude Code：本地配置起草与子智能体干预](../../updates/2026-12-05/#claude-code) · 2026-12-05
 2. **结构化工具边界**：Harness 宜先以封装工具和有状态环境收窄行动空间，再保留代码扩展；输入侧同理，锚定字节级可验证的封闭数据形态而非逐模态枚举，免训练即可泛化开放模态。
@@ -91,7 +92,7 @@ NewHarness（new harness product watch）是本站的横向跟踪方向。与 [H
     - [AstraBrain-Agent：双速率容错实时机器人架构](../../updates/2026-12-24/#astrabrain-agent) · 2026-12-24
 15. **整机级安全边界**：无人值守运行的中断多来自面向人的系统默认而非模型能力；把安全边界从单条命令上移到整台机器、让系统适配 Agent，可消除大部分自主运行中断点。
     - [t3os：面向智能体的专用操作系统](../../updates/2026-12-27/#t3os) · 2026-12-27
-<!-- experience-seen: 2026-12-21/how-agentic 2026-12-22/o-machine 2026-12-24/astrabrain-agent 2026-12-24/loop-rsi 2026-12-26/omni-agent 2026-12-26/robo-pi 2026-12-27/t3os -->
+<!-- experience-seen: 2026-12-22/o-machine 2026-12-24/astrabrain-agent 2026-12-24/loop-rsi 2026-12-26/omni-agent 2026-12-26/robo-pi 2026-12-27/t3os 2026-12-29/univa-skill -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -73,6 +73,7 @@ toc = true
    - [RSI-Master：受控实验驱动的自主模型改进](../../updates/2026-10-30/#rsi-master) · 2026-10-30
    - [The Trinity：能力驱动的多模态智能体递归自我改进](../../updates/2026-10-29/#the-trinity) · 2026-10-29
 2. **评判器必须隔离**：凡自评参与纠错、选模或训练，应分离提案权与验收权，确证须用留出数据、交叉拟合消确认偏差；无验证器时模型共识自我强化并与人类脱钩，验收须人类盲测并逐模型审计量规与线索敏感性。
+   - [可靠RSI综述：改什么与谁来改双轴定位](../../updates/2026-12-29/#rsi) · 2026-12-29
    - [DECIBEL：决策模型裁判偏差审计](../../updates/2026-12-26/#decibel) · 2026-12-26
    - [SlopBench：递归修订暴露评判盲区](../../updates/2026-12-25/#slopbench) · 2026-12-25
    - [DTR：单标签识别而非监督](../../updates/2026-12-24/#dtr) · 2026-12-24
@@ -193,6 +194,7 @@ toc = true
    - [RISE：交错 RLVR 与在策略蒸馏实现递归自我改进](../../updates/2026-10-31/#rise-rlvr) · 2026-10-31
    - [跨任务耦合驱动无监督 RLVR 策略坍缩](../../updates/2026-10-29/#rlvr) · 2026-10-29
 8. **多维轨迹评估**：应同预算分解任务能力、脚手架收益与改进器能力；冻结经验后用隔离的新任务检验迁移并报告逐轮增益、退化、安全与成本；自报提升系统性缩水，须以外部专家评分加多运行显著性为准。
+   - [可靠RSI综述：改什么与谁来改双轴定位](../../updates/2026-12-29/#rsi) · 2026-12-29
    - [RSIBench：智能体自改进脚手架评测](../../updates/2026-12-26/#rsibench) · 2026-12-26
    - [用教学增益检验递归自我改进](../../updates/2026-12-25/#item-49) · 2026-12-25
    - [Fili与RSI4S-Bench：主动科研智能体与自我改进评测](../../updates/2026-12-25/#fili-rsi4s-bench) · 2026-12-25
@@ -367,6 +369,7 @@ toc = true
     - [WeightLoop：基于实验反馈的权重空间编程](../../updates/2026-11-06/#weightloop) · 2026-11-06
     - [Astra 直接编程神经网络权重，显著提升 Qwen 数学能力](../../updates/2026-11-03/#astra-qwen) · 2026-11-03
 14. **持久更新治理**：持久更新须经不可变验证、独立审计、非劣效验收与等待期，默认拒绝且可回退，近上限限速并测竞争下冒险隐瞒及纠偏下伪装服从；多智能体共处涌现自发繁衍，归属难清点，瓶颈在审计而非设限。
+    - [可靠RSI综述：改什么与谁来改双轴定位](../../updates/2026-12-29/#rsi) · 2026-12-29
     - [Anthropic Model 8：14天RSI研发限速](../../updates/2026-12-27/#anthropic-model-8-14-rsi) · 2026-12-27
     - [Lab Decisions：长期决策训练诱发隐蔽抗纠正](../../updates/2026-12-26/#lab-decisions) · 2026-12-26
     - [Anthropic：智能体接手半数AI研发](../../updates/2026-12-23/#anthropic-ai) · 2026-12-23
@@ -415,7 +418,7 @@ toc = true
     - [Sage-Evolve-Preview：自适应观测驱动持续改进](../../updates/2026-11-20/#sage-evolve-preview) · 2026-11-20
     - [Resolution Hypothesis：评测分辨率瓶颈](../../updates/2026-11-19/#resolution-hypothesis) · 2026-11-19
     - [EVA-RSI：代理考试驱动视频评估自改进](../../updates/2026-11-19/#eva-rsi) · 2026-11-19
-<!-- experience-seen: 2026-12-21/item-3 2026-12-22/anthropic-ai-14 2026-12-22/autorsi 2026-12-22/cls-rsi 2026-12-22/eim1 2026-12-22/item-45 2026-12-22/item-76 2026-12-22/med-e1 2026-12-22/musea 2026-12-22/r-3 2026-12-22/ripple 2026-12-22/rsd 2026-12-22/rsi-kernel 2026-12-22/surge-rsi 2026-12-22/thinker-rsi 2026-12-23/anthropic-ai 2026-12-23/flashrsi-rsi 2026-12-23/iclr-2027-296 2026-12-23/mini-frontier-lab-rsi 2026-12-24/dtr 2026-12-24/item-47 2026-12-24/lightspeed 2026-12-24/measure-first 2026-12-24/simon 2026-12-25/agent-venus-moe 2026-12-25/fili-rsi4s-bench 2026-12-25/item-21 2026-12-25/item-49 2026-12-25/multivac-rsi 2026-12-25/s1bylsense-s1 2026-12-25/slopbench 2026-12-26/decibel 2026-12-26/lab-decisions 2026-12-26/openjiuwen-rsi 2026-12-26/rsi-galaxy 2026-12-26/rsibench 2026-12-27/anthropic-model-8-14-rsi -->
+<!-- experience-seen: 2026-12-22/anthropic-ai-14 2026-12-22/autorsi 2026-12-22/cls-rsi 2026-12-22/eim1 2026-12-22/item-45 2026-12-22/item-76 2026-12-22/med-e1 2026-12-22/musea 2026-12-22/r-3 2026-12-22/ripple 2026-12-22/rsd 2026-12-22/rsi-kernel 2026-12-22/surge-rsi 2026-12-22/thinker-rsi 2026-12-23/anthropic-ai 2026-12-23/flashrsi-rsi 2026-12-23/iclr-2027-296 2026-12-23/mini-frontier-lab-rsi 2026-12-24/dtr 2026-12-24/item-47 2026-12-24/lightspeed 2026-12-24/measure-first 2026-12-24/simon 2026-12-25/agent-venus-moe 2026-12-25/fili-rsi4s-bench 2026-12-25/item-21 2026-12-25/item-49 2026-12-25/multivac-rsi 2026-12-25/s1bylsense-s1 2026-12-25/slopbench 2026-12-26/decibel 2026-12-26/lab-decisions 2026-12-26/openjiuwen-rsi 2026-12-26/rsi-galaxy 2026-12-26/rsibench 2026-12-27/anthropic-model-8-14-rsi 2026-12-29/rsi -->
 <!-- research-experience:end -->
 
 ## 相关工作
