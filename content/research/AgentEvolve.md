@@ -493,8 +493,9 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
     - [智能体自写交接摘要何时变成无依据指令？](../../updates/2026-11-06/#item-33) · 2026-11-06
     - [CoworkOS：面向真实世界自动化的长程智能体协作框架](../../updates/2026-11-04/#coworkos) · 2026-11-04
     - [CORAL：面向长程智能体的认知资源自分配](../../updates/2026-10-30/#coral) · 2026-10-30
-11. **增益归因控制噪声**：评估更新须用细粒度行为检查、配对重复、置换对照与样本外验证校准噪声，分开评测提议与选择；改进对象×反馈来源而非迭代形式决定自改进上限，任务智能体强度不预示改进器强度，跨代增益须逐代实验验证、不得由上升跑分曲线外推。统一基线和成本，测自主/引导执行及技能发现到执行的转化，分解组件边际贡献；归因粒度还可细到决策步——把轨迹建成树、按步分解方差，采样预算集中于少数高不确定决策点，均匀分配正是以往进化数据低效的根源。
+11. **增益归因控制噪声**：评估更新须用细粒度行为检查、配对重复、置换对照与样本外验证校准噪声，分开评测提议与选择；改进对象×反馈来源而非迭代形式决定自改进上限——求解器失败不止可用于决定练什么，回溯失败历史、一次生成多个替代动作并行探索、从纠正中学下一步动作方向，同等算力下可胜过纯强化学习；任务智能体强度不预示改进器强度，跨代增益须逐代实验验证、不得由上升跑分曲线外推。统一基线和成本，测自主/引导执行及技能发现到执行的转化，分解组件边际贡献；归因粒度还可细到决策步——把轨迹建成树、按步分解方差，采样预算集中于少数高不确定决策点，均匀分配正是以往进化数据低效的根源。
     - [可靠RSI综述：改什么与谁来改双轴定位](../../updates/2026-12-29/#rsi) · 2026-12-29
+    - [Dr. Scout：从失败回溯学改搜方向](../../updates/2026-12-29/#dr-scout) · 2026-12-29
     - [A⁴：按步方差分解自适应分配采样预算](../../updates/2026-12-26/#item-23) · 2026-12-26
     - [PAWL：随时有效的技能库看门狗](../../updates/2026-12-25/#pawl) · 2026-12-25
     - [VIVID：细粒度轨迹记忆自蒸馏](../../updates/2026-12-24/#vivid) · 2026-12-24
@@ -621,7 +622,7 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
     - [智能体机器人自学习中的模型、技能、反馈与课程控制研究](../../updates/2026-11-12/#item-202) · 2026-11-12
     - [SARBLOH：空间感知主导 ARC-AGI-3 交互推理](../../updates/2026-11-06/#sarbloh-arc-agi-3) · 2026-11-06
     - [Reviso：面向视频字幕生成的优先级引导主动观察](../../updates/2026-11-04/#reviso) · 2026-11-04
-<!-- experience-seen: 2026-12-22/aals-1t 2026-12-22/aeb 2026-12-22/cls-rsi 2026-12-22/eca 2026-12-22/egm 2026-12-22/harness 2026-12-22/item-56 2026-12-22/latch 2026-12-22/med-e1 2026-12-22/memdelta-delta 2026-12-22/reinforcement-learning-for-ai-agents-wit 2026-12-22/repeatmem 2026-12-22/ripple 2026-12-22/scale 2026-12-22/solm-llm 2026-12-23/flashrsi-rsi 2026-12-23/iclr-2027-296 2026-12-23/r-orch 2026-12-24/dcb 2026-12-24/experience-guided-behavior-adaptation 2026-12-24/item-37 2026-12-24/memorax-w1-rl 2026-12-24/simon 2026-12-24/skill-coe 2026-12-24/smash 2026-12-24/spire 2026-12-24/vivid 2026-12-25/adamem 2026-12-25/comate 2026-12-25/ema 2026-12-25/item-55 2026-12-25/mem-gepa 2026-12-25/memap 2026-12-25/pawl 2026-12-25/rmmmchm-rag 2026-12-25/tbs 2026-12-26/geoskill 2026-12-26/item-23 2026-12-26/memory-in-the-last-place 2026-12-26/openjiuwen-rsi 2026-12-26/rsi-galaxy 2026-12-26/rsibench 2026-12-26/s1skills 2026-12-26/skillweave 2026-12-26/super-mem 2026-12-27/t3os 2026-12-29/engram 2026-12-29/obs2act 2026-12-29/pesto 2026-12-29/rsi 2026-12-29/spatial-rsi 2026-12-29/univa-skill -->
+<!-- experience-seen: 2026-12-22/aals-1t 2026-12-22/aeb 2026-12-22/cls-rsi 2026-12-22/eca 2026-12-22/egm 2026-12-22/harness 2026-12-22/item-56 2026-12-22/latch 2026-12-22/med-e1 2026-12-22/memdelta-delta 2026-12-22/reinforcement-learning-for-ai-agents-wit 2026-12-22/repeatmem 2026-12-22/ripple 2026-12-22/scale 2026-12-22/solm-llm 2026-12-23/flashrsi-rsi 2026-12-23/iclr-2027-296 2026-12-23/r-orch 2026-12-24/dcb 2026-12-24/experience-guided-behavior-adaptation 2026-12-24/item-37 2026-12-24/memorax-w1-rl 2026-12-24/simon 2026-12-24/skill-coe 2026-12-24/smash 2026-12-24/spire 2026-12-24/vivid 2026-12-25/adamem 2026-12-25/comate 2026-12-25/ema 2026-12-25/item-55 2026-12-25/mem-gepa 2026-12-25/memap 2026-12-25/pawl 2026-12-25/rmmmchm-rag 2026-12-25/tbs 2026-12-26/geoskill 2026-12-26/item-23 2026-12-26/memory-in-the-last-place 2026-12-26/openjiuwen-rsi 2026-12-26/rsi-galaxy 2026-12-26/rsibench 2026-12-26/s1skills 2026-12-26/skillweave 2026-12-26/super-mem 2026-12-27/t3os 2026-12-29/dr-scout 2026-12-29/engram 2026-12-29/obs2act 2026-12-29/pesto 2026-12-29/rsi 2026-12-29/spatial-rsi 2026-12-29/univa-skill -->
 <!-- research-experience:end -->
 
 ## 相关工作

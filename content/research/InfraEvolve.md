@@ -132,8 +132,9 @@ toc = true
    - [AutoQS：大语言模型自动设计量化策略](../../updates/2026-11-12/#autoqs) · 2026-11-12
    - [SpecPilot：面向投机解码的自主算法发现与系统优化](../../updates/2026-11-06/#specpilot) · 2026-11-06
    - [Formulaic：智能体驱动的 AI 基础设施软硬件协同设计](../../updates/2026-10-30/#formulaic-ai) · 2026-10-30
-5. **经验持久化**：把成功改写、失败轨迹、分歧点、跨栈诊断连同约束、脚手架与边界沉淀为可继承案例资产以跳出平台期；知识经实机复现或社区上游合并采纳，按算法信息与预算检索减重复试错。
+5. **经验持久化**：把成功改写、失败轨迹与边界连同硬件护栏，沉淀为跨算子、跨芯片可复用的案例资产，孤立黑盒轨迹无法跨代迁移；知识经实机复现采纳，按预算检索减重复试错。
    - [NumericBridge：智能体修复跨栈数值差异](../../updates/2026-12-29/#numericbridge) · 2026-12-29
+   - [Kanon：递归自改进NPU内核优化](../../updates/2026-12-29/#kanon-npu) · 2026-12-29
    - [KDA：智能体递归优化自身推理内核](../../updates/2026-12-25/#kda) · 2026-12-25
    - [ARTISAN：专家差异驱动的内核优化知识获取](../../updates/2026-12-23/#artisan) · 2026-12-23
    - [RSI-Kernel：经验蒸馏式优化器自改进](../../updates/2026-12-22/#rsi-kernel) · 2026-12-22
@@ -254,7 +255,7 @@ toc = true
     - [OpenShell：可定制权限的智能体安全运行时](../../updates/2026-12-02/#openshell) · 2026-12-02
     - [Codex 沙箱：跨平台权限隔离](../../updates/2026-11-19/#codex) · 2026-11-19
     - [CubeSandbox：状态化微虚拟机沙箱](../../updates/2026-11-18/#cubesandbox) · 2026-11-18
-<!-- experience-seen: 2026-12-22/assay 2026-12-22/eim1 2026-12-22/evopart-llm 2026-12-22/rsi-kernel 2026-12-23/artisan 2026-12-24/lightspeed 2026-12-24/magos 2026-12-25/eim-1 2026-12-25/enigma-llm 2026-12-25/kda 2026-12-25/psa 2026-12-29/numericbridge 2026-12-29/supacoder-gpu -->
+<!-- experience-seen: 2026-12-22/assay 2026-12-22/eim1 2026-12-22/evopart-llm 2026-12-22/rsi-kernel 2026-12-23/artisan 2026-12-24/lightspeed 2026-12-24/magos 2026-12-25/eim-1 2026-12-25/enigma-llm 2026-12-25/kda 2026-12-25/psa 2026-12-29/kanon-npu 2026-12-29/numericbridge 2026-12-29/supacoder-gpu -->
 <!-- research-experience:end -->
 
 ## 相关工作

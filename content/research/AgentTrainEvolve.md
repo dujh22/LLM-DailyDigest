@@ -278,7 +278,8 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
    - [R²Orch：通过技能内化与自博弈实现智能体编排的递归自我改进](../../updates/2026-11-03/#r-orch) · 2026-11-03
    - [ZEST-Search：零标签异构协同演化训练工具高效搜索智能体](../../updates/2026-10-30/#zest-search) · 2026-10-30
    - [The Trinity：能力驱动的多模态智能体递归自我改进](../../updates/2026-10-29/#the-trinity) · 2026-10-29
-8. **失败恢复训练**：多轮RL应显式训练错误恢复：保留失败现场与续跑结果，从失败根因定向恢复、由反思审计指路；失败轨迹转正须经独立执行认证或跨任务已验证动作救援，不能仅凭局部测试。
+8. **失败恢复训练**：多轮RL应显式训练错误恢复：保留失败现场与续跑结果，从根因定向恢复；自产修正可作监督、常优于同算力纯RL；转正须独立执行认证或已验证动作救援，不能仅凭局部测试。
+   - [Dr. Scout：从失败回溯学改搜方向](../../updates/2026-12-29/#dr-scout) · 2026-12-29
    - [AuroRUA：反思引导的错误恢复自训练](../../updates/2026-12-24/#aurorua) · 2026-12-24
    - [TraceGym：失败驱动环境合成](../../updates/2026-12-17/#tracegym) · 2026-12-17
    - [STIR：状态引导式轨迹修复](../../updates/2026-12-17/#stir) · 2026-12-17
@@ -433,7 +434,7 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
     - [NorthCUA：以规模化经验加速计算机操作智能体](../../updates/2026-11-04/#northcua) · 2026-11-04
     - [CUA-Master：开放世界双循环递归改进计算机使用智能体](../../updates/2026-11-04/#cua-master) · 2026-11-04
     - [百度搜索通过在线反馈闭环实现递归自我进化](../../updates/2026-11-01/#item-1) · 2026-11-01
-<!-- experience-seen: 2026-12-22/af-opd 2026-12-22/eca 2026-12-22/intellect-4 2026-12-22/latch 2026-12-22/messi 2026-12-22/prime 2026-12-22/ripple 2026-12-22/rte 2026-12-22/scale 2026-12-22/web2longtraj 2026-12-22/worldopd 2026-12-23/r-orch 2026-12-24/aurorua 2026-12-24/egas 2026-12-24/focalrl 2026-12-24/learning-to-surpass 2026-12-24/vivid 2026-12-25/ace 2026-12-25/cdup 2026-12-25/learning-at-the-frontier 2026-12-25/s1bylsense-s1 2026-12-25/tracecraft 2026-12-26/brit 2026-12-26/finbace 2026-12-26/gear 2026-12-26/item-23 2026-12-26/posttrainbench-pro 2026-12-26/rsi-galaxy 2026-12-28/rl-rlhf-kimi-k3 2026-12-29/rica 2026-12-29/supacoder-gpu -->
+<!-- experience-seen: 2026-12-22/af-opd 2026-12-22/eca 2026-12-22/intellect-4 2026-12-22/latch 2026-12-22/messi 2026-12-22/prime 2026-12-22/ripple 2026-12-22/rte 2026-12-22/scale 2026-12-22/web2longtraj 2026-12-22/worldopd 2026-12-23/r-orch 2026-12-24/aurorua 2026-12-24/egas 2026-12-24/focalrl 2026-12-24/learning-to-surpass 2026-12-24/vivid 2026-12-25/ace 2026-12-25/cdup 2026-12-25/learning-at-the-frontier 2026-12-25/s1bylsense-s1 2026-12-25/tracecraft 2026-12-26/brit 2026-12-26/finbace 2026-12-26/gear 2026-12-26/item-23 2026-12-26/posttrainbench-pro 2026-12-26/rsi-galaxy 2026-12-28/rl-rlhf-kimi-k3 2026-12-29/dr-scout 2026-12-29/rica 2026-12-29/supacoder-gpu -->
 <!-- research-experience:end -->
 
 ## 相关工作
