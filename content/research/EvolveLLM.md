@@ -52,7 +52,8 @@ EvolveLLM 是关于**大语言模型自我进化 / 自我改进**的通用研究
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **可审计改进闭环**：递归改进宜以改进能力而非任务表现为进化目标；单独有益的机制共享学习者可联合致受保护目标退化而自评仍显示进展，审计须以耦合系统为单位，辅以路径分解与隔离外评。
+1. **可审计改进闭环**：递归改进宜以改进能力而非任务表现为目标；更优答案未带来更快学习，瓶颈在巩固与干扰；单独有益机制共享学习者可联合致退化而自评仍显进展，审计须以耦合系统为单位。
+   - [Do Better Answers Make Better Learners?：自答巩固式递归自我改进检验](../../updates/2026-12-29/#do-better-answers-make-better-learners) · 2026-12-29
    - [RSD：多机制耦合致递归自退化](../../updates/2026-12-22/#rsd) · 2026-12-22
    - [R^3：改写改进者自身的递归自改进](../../updates/2026-12-22/#r-3) · 2026-12-22
    - [Sage Evolve：黑盒动态观测自进化](../../updates/2026-12-17/#sage-evolve) · 2026-12-17
@@ -280,7 +281,7 @@ EvolveLLM 是关于**大语言模型自我进化 / 自我改进**的通用研究
     - [CoEvoBench：模型与脚手架协同演化](../../updates/2026-11-23/#coevobench) · 2026-11-23
     - [Piccolo：模型数据协同自进化](../../updates/2026-11-20/#piccolo) · 2026-11-20
     - [Evo²：权重与Harness协同进化](../../updates/2026-11-20/#evo-harness) · 2026-11-20
-<!-- experience-seen: 2026-12-21/item-3 2026-12-22/evera 2026-12-22/groupot 2026-12-22/item-67 2026-12-22/l-ipg 2026-12-22/r-3 2026-12-22/ripple 2026-12-22/rsd 2026-12-22/skill 2026-12-24/dtr 2026-12-24/experience-guided-behavior-adaptation 2026-12-24/looped-llm 2026-12-25/digpro 2026-12-25/slopbench 2026-12-26/coles-llm 2026-12-26/pass-k 2026-12-28/rl-rlhf-kimi-k3 -->
+<!-- experience-seen: 2026-12-22/evera 2026-12-22/groupot 2026-12-22/item-67 2026-12-22/l-ipg 2026-12-22/r-3 2026-12-22/ripple 2026-12-22/rsd 2026-12-22/skill 2026-12-24/dtr 2026-12-24/experience-guided-behavior-adaptation 2026-12-24/looped-llm 2026-12-25/digpro 2026-12-25/slopbench 2026-12-26/coles-llm 2026-12-26/pass-k 2026-12-28/rl-rlhf-kimi-k3 2026-12-29/do-better-answers-make-better-learners -->
 <!-- research-experience:end -->
 
 ## 相关工作

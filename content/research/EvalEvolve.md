@@ -474,6 +474,7 @@ toc = true
    - [决策模型作为幻觉检测评判器](../../updates/2026-10-29/#item-65) · 2026-10-29
    - [Ai2 发布新颖性评判基准，揭示 LLM 裁判高度不稳定](../../updates/2026-10-29/#ai2-llm) · 2026-10-29
 8. **搜索确认分配预算**：自改进须先重复运行实测评测噪声底（噪声由运行自身估计而非外部给定，运行间波动可盖过真实改进，单次运行的分数差不可判为改进），并确认基本成功能力，再在同预算密封题上分测提议与选择，以细粒度检查提高反馈分辨率；对比须把双方调参搜索试验次数当一等公民从轨迹记账并审计，努力差本身即买来增益。弱模型需外部正确监督，并验证迁移与旧技能保持。昂贵验证算力的投向应由校准置信度决定：无真值递归构建验证器的瓶颈在概率校准与分辨率，而非判别准确率。
+   - [Edit还是Rerun：拆解反思式提示优化的修复增益](../../updates/2026-12-29/#edit-rerun) · 2026-12-29
    - [S1bylSense：S1 作为计算投资者改进验证器](../../updates/2026-12-25/#s1bylsense-s1) · 2026-12-25
    - [Measure First：噪声底支配自主研究循环决策](../../updates/2026-12-24/#measure-first) · 2026-12-24
    - [Lightspeed：可信反馈驱动的内核优化](../../updates/2026-12-24/#lightspeed) · 2026-12-24
@@ -665,6 +666,7 @@ toc = true
     - [RLVR 无免费午餐：pass@1 提升必付出 pass@k 代价](../../updates/2026-10-30/#rlvr-pass-1-pass-k) · 2026-10-30
     - [指令容量：受控负载下语言模型的行为与退化](../../updates/2026-10-30/#item-15) · 2026-10-30
 11. **科研流程实证化**：科研智能体应分测选题、方法、实验与执行，并分测前瞻发现中的预测命中与因果机制证明——即便证据齐备，因果解释仍是静态考题测不出的短板；以可复现实验和隐藏泛化计分；科研评测环境可由论文及代码工件经源工件、报告结论、重复运行三重一致性校验自动规模化合成，并须攻防式加固协议防捷径解，手握基线代码与可执行环境不等于能超越基线。测量失真时须停手，探索与报告隔离，结论用留出证据和多次独立审计验收。科研自改进须与研究执行分测：改进研究方式的瓶颈在判断何时改的元能力而非修改能力，优化给定评分未必更接近真实科学目标。自动化科研进展高度非均匀：增益集中于少数关键提交且随时间前载，末段单位算力收益可比首段低一个数量级以上，按固定时长外推长程表现、以算力堆叠解释进展均失真，须报告增益随成本与时间的轨迹。
+    - [SciEnv-Paper：顶刊论文规模化合成可验证环境](../../updates/2026-12-29/#scienv-paper) · 2026-12-29
     - [FrontierAI4S：AI科学家自主科研评测](../../updates/2026-12-27/#frontierai4s-ai) · 2026-12-27
     - [LiveGeneBench：前瞻性基因发现智能体评测](../../updates/2026-12-25/#livegenebench) · 2026-12-25
     - [Fili与RSI4S-Bench：主动科研智能体与自我改进评测](../../updates/2026-12-25/#fili-rsi4s-bench) · 2026-12-25
@@ -1001,7 +1003,7 @@ toc = true
     - [相同输出，不同得分：多模态基准评分器审计](../../updates/2026-11-06/#item-88) · 2026-11-06
     - [静默评测工具错误导致智能体排行榜重排](../../updates/2026-11-06/#item-67) · 2026-11-06
     - [Storage Agent Family：可追溯的持续评测与改进实践](../../updates/2026-11-04/#storage-agent-family) · 2026-11-04
-<!-- experience-seen: 2026-12-22/ft-eval 2026-12-22/item-45 2026-12-22/item-68 2026-12-22/oowd 2026-12-22/order-blind 2026-12-22/primepcb 2026-12-22/qmembench 2026-12-22/rashomon-recall 2026-12-22/reasoning-as-alibi 2026-12-22/same-cap-twice-the-tokens 2026-12-22/tare 2026-12-22/twinenv-bench 2026-12-23/csforge 2026-12-23/cyberplayground 2026-12-23/hidden-positives-llm 2026-12-23/mini-frontier-lab-rsi 2026-12-24/alienlab 2026-12-24/lightspeed 2026-12-24/measure-first 2026-12-25/embodigrade 2026-12-25/fili-rsi4s-bench 2026-12-25/goodhart 2026-12-25/item-45 2026-12-25/livegenebench 2026-12-25/onecritic-rl 2026-12-25/s1bylsense-s1 2026-12-25/see2work 2026-12-25/websitebench 2026-12-26/3dgameagentbench 2026-12-26/audit-starvation 2026-12-26/benchsage 2026-12-26/brit 2026-12-26/cognoscenti 2026-12-26/cot 2026-12-26/decibel 2026-12-26/geoskill 2026-12-26/openproblembench 2026-12-26/posttrainbench-pro 2026-12-26/retakebench-4d 2026-12-26/rsibench 2026-12-27/arc-agi-3 2026-12-27/frontierai4s-ai 2026-12-29/egosandbox -->
+<!-- experience-seen: 2026-12-22/ft-eval 2026-12-22/item-45 2026-12-22/item-68 2026-12-22/oowd 2026-12-22/order-blind 2026-12-22/primepcb 2026-12-22/qmembench 2026-12-22/rashomon-recall 2026-12-22/reasoning-as-alibi 2026-12-22/same-cap-twice-the-tokens 2026-12-22/tare 2026-12-22/twinenv-bench 2026-12-23/csforge 2026-12-23/cyberplayground 2026-12-23/hidden-positives-llm 2026-12-23/mini-frontier-lab-rsi 2026-12-24/alienlab 2026-12-24/lightspeed 2026-12-24/measure-first 2026-12-25/embodigrade 2026-12-25/fili-rsi4s-bench 2026-12-25/goodhart 2026-12-25/item-45 2026-12-25/livegenebench 2026-12-25/onecritic-rl 2026-12-25/s1bylsense-s1 2026-12-25/see2work 2026-12-25/websitebench 2026-12-26/3dgameagentbench 2026-12-26/audit-starvation 2026-12-26/benchsage 2026-12-26/brit 2026-12-26/cognoscenti 2026-12-26/cot 2026-12-26/decibel 2026-12-26/geoskill 2026-12-26/openproblembench 2026-12-26/posttrainbench-pro 2026-12-26/retakebench-4d 2026-12-26/rsibench 2026-12-27/arc-agi-3 2026-12-27/frontierai4s-ai 2026-12-29/edit-rerun 2026-12-29/egosandbox 2026-12-29/scienv-paper -->
 <!-- research-experience:end -->
 
 ## 相关工作

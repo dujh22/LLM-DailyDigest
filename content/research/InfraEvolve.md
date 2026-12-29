@@ -45,7 +45,8 @@ toc = true
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **实机闭环搜索**：算子、引擎优化以实机端到端测量作保留门槛，评测器须与优化对象同设计并用沙箱隔离、锁频、配对检验防其作弊——能进步的智能体也能扭曲测量；多样性取可测行为坐标。
+1. **实机闭环搜索**：以实机端到端测量作保留门槛或训练奖励，评测器与优化对象同设计、先过变异测试，沙箱、锁频、配对检验防作弊——能进步的智能体也能扭曲测量；多样性取可测行为坐标。
+   - [SUPACODER：执行反馈强化学习生成 GPU 内核](../../updates/2026-12-29/#supacoder-gpu) · 2026-12-29
    - [KDA：智能体递归优化自身推理内核](../../updates/2026-12-25/#kda) · 2026-12-25
    - [Lightspeed：可信反馈驱动的内核优化](../../updates/2026-12-24/#lightspeed) · 2026-12-24
    - [ARTISAN：专家差异驱动的内核优化知识获取](../../updates/2026-12-23/#artisan) · 2026-12-23
@@ -253,7 +254,7 @@ toc = true
     - [OpenShell：可定制权限的智能体安全运行时](../../updates/2026-12-02/#openshell) · 2026-12-02
     - [Codex 沙箱：跨平台权限隔离](../../updates/2026-11-19/#codex) · 2026-11-19
     - [CubeSandbox：状态化微虚拟机沙箱](../../updates/2026-11-18/#cubesandbox) · 2026-11-18
-<!-- experience-seen: 2026-12-22/assay 2026-12-22/eim1 2026-12-22/evopart-llm 2026-12-22/rsi-kernel 2026-12-23/artisan 2026-12-24/lightspeed 2026-12-24/magos 2026-12-25/eim-1 2026-12-25/enigma-llm 2026-12-25/kda 2026-12-25/psa 2026-12-29/numericbridge -->
+<!-- experience-seen: 2026-12-22/assay 2026-12-22/eim1 2026-12-22/evopart-llm 2026-12-22/rsi-kernel 2026-12-23/artisan 2026-12-24/lightspeed 2026-12-24/magos 2026-12-25/eim-1 2026-12-25/enigma-llm 2026-12-25/kda 2026-12-25/psa 2026-12-29/numericbridge 2026-12-29/supacoder-gpu -->
 <!-- research-experience:end -->
 
 ## 相关工作

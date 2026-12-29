@@ -96,7 +96,8 @@ toc = true
    - [表面之下：智能体演化中被忽视的可靠性、成本与迁移问题](../../updates/2026-11-08/#item-41) · 2026-11-08
    - [智能体脚手架显著影响固定 LLM 的银行合规表现](../../updates/2026-11-05/#llm-2) · 2026-11-05
    - [TraceTrial-Bench：智能体运行框架可靠性与故障归因基准](../../updates/2026-10-29/#tracetrial-bench) · 2026-10-29
-3. **全链路证据留痕**：过程归因应记录查询、决策、工具、状态与产物的可验证关联，将事实与原因推断分层；真实引用也须审计其出现前的假设与查询，防止先猜后搜。
+3. **全链路证据留痕**：过程归因应记录查询、决策、工具、状态与产物的可验证关联，将事实与原因推断分层；真实引用与高风险行动都须审计决策前证据完备度，防止先猜后搜或无据执行。
+   - [Lookup Is Not All You Need：决策前证据审计](../../updates/2026-12-29/#lookup-is-not-all-you-need) · 2026-12-29
    - [独立解析式收件人审计](../../updates/2026-12-18/#item-46) · 2026-12-18
    - [搜索夹带：先猜答案再凑证据](../../updates/2026-12-11/#item-18) · 2026-12-11
    - [TraceMetis：目标树重构智能体轨迹](../../updates/2026-12-09/#tracemetis) · 2026-12-09
@@ -236,7 +237,7 @@ toc = true
     - [Transport-Safe Evaluation：轨迹感知的随时有效审计](../../updates/2026-11-25/#transport-safe-evaluation) · 2026-11-25
     - [Verification Transport：抽象边界验证迁移](../../updates/2026-11-16/#verification-transport) · 2026-11-16
     - [EnvOS：动态环境下计算机使用智能体的审计与证据评估](../../updates/2026-10-30/#envos) · 2026-10-30
-<!-- experience-seen: 2026-12-19/autocv-bench 2026-12-19/item-84 2026-12-19/item-99 2026-12-22/same-cap-twice-the-tokens 2026-12-25/alsw 2026-12-25/item-45 2026-12-25/itr 2026-12-26/item-40 2026-12-26/qrae -->
+<!-- experience-seen: 2026-12-22/same-cap-twice-the-tokens 2026-12-25/alsw 2026-12-25/item-45 2026-12-25/itr 2026-12-26/item-40 2026-12-26/qrae 2026-12-29/lookup-is-not-all-you-need -->
 <!-- research-experience:end -->
 
 ## 相关工作

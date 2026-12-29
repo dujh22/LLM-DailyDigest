@@ -203,7 +203,8 @@ toc = true
    - [Co-Design Bench：智能体多模态协作编码评测](../../updates/2026-10-31/#co-design-bench) · 2026-10-31
    - [VeriCUA：以智能体探索验证计算机操作智能体](../../updates/2026-10-30/#vericua) · 2026-10-30
    - [TauIndianBankBench：银行工具智能体的流程感知评测](../../updates/2026-10-30/#tauindianbankbench) · 2026-10-30
-5. **自演化质量门**：自动改写锁定分项目标，成本计入分数、搜性能-成本帕累托，安全门控。分开验证任务与机制增益，密封留出、故障分叉和独立外评验泛化非回归；泛化结论不跨模型-领域外推。
+5. **自演化质量门**：自改写锁定分项目标、成本计入分数、搜性能-成本帕累托；无真值域以领域可计算验证器门控每次改动。密封留出与独立外评分验任务与机制增益泛化非回归，不跨模型领域外推。
+   - [Spatial-RSI：几何反馈驱动的脚手架自演化](../../updates/2026-12-29/#spatial-rsi) · 2026-12-29
    - [RSIBench：智能体自改进脚手架评测](../../updates/2026-12-26/#rsibench) · 2026-12-26
    - [智谱Loop+RSI：循环换深度，自演化算成本](../../updates/2026-12-24/#loop-rsi) · 2026-12-24
    - [RAS：闭环实验递归改进科研脚手架](../../updates/2026-12-22/#ras) · 2026-12-22
@@ -370,6 +371,7 @@ toc = true
    - [EvoGroup：面向共享上下文群体智能体的自演化脚手架](../../updates/2026-11-06/#evogroup) · 2026-11-06
    - [GEPA-Curator：面向自改进智能体的经验策展学习](../../updates/2026-10-29/#gepa-curator) · 2026-10-29
 8. **评判器协同演化**：固定或显露目标易诱发定向适配，评判器可提案但不得自验，须配对检验与负对照、账本隔离隐藏结果，再验泛化。目标漂移使评判器过时：脚手架快改、RL内化权重、再精简外挂，交替承载。
+   - [Spatial-RSI：几何反馈驱动的脚手架自演化](../../updates/2026-12-29/#spatial-rsi) · 2026-12-29
    - [OneCritic：脚手架-RL双向自进化视频评测](../../updates/2026-12-25/#onecritic-rl) · 2026-12-25
    - [RSI-Verifier：双阶段校准验证](../../updates/2026-12-15/#rsi-verifier) · 2026-12-15
    - [Onus：配对验收式智能体自进化](../../updates/2026-12-15/#onus) · 2026-12-15
@@ -522,7 +524,7 @@ toc = true
     - [智能体恢复审计：公开报告证据评估](../../updates/2026-11-24/#item-60) · 2026-11-24
     - [AgentFaultBench：状态验证式故障恢复评测](../../updates/2026-11-17/#agentfaultbench) · 2026-11-17
     - [ReTrace：以目标导向动作重放评测计算机操作智能体恢复能力](../../updates/2026-11-04/#retrace) · 2026-11-04
-<!-- experience-seen: 2026-12-19/agent-365 2026-12-19/alphapok 2026-12-19/autocv-bench 2026-12-19/cuverflo 2026-12-19/keel 2026-12-19/lexbench-web-fetch 2026-12-19/recurva 2026-12-19/self-induced-livelock 2026-12-19/subtlelens 2026-12-22/code2anything 2026-12-22/ft-eval 2026-12-22/item-68 2026-12-22/o-machine 2026-12-22/ras 2026-12-22/reinforcement-learning-for-ai-agents-wit 2026-12-22/rhe 2026-12-22/vharness 2026-12-24/item-40 2026-12-24/loop-rsi 2026-12-25/diffscope 2026-12-25/freehand 2026-12-25/item-45 2026-12-25/model-and-harness 2026-12-25/onecritic-rl 2026-12-26/robo-pi 2026-12-26/rsi-galaxy 2026-12-26/rsibench -->
+<!-- experience-seen: 2026-12-22/code2anything 2026-12-22/ft-eval 2026-12-22/item-68 2026-12-22/o-machine 2026-12-22/ras 2026-12-22/reinforcement-learning-for-ai-agents-wit 2026-12-22/rhe 2026-12-22/vharness 2026-12-24/item-40 2026-12-24/loop-rsi 2026-12-25/diffscope 2026-12-25/freehand 2026-12-25/item-45 2026-12-25/model-and-harness 2026-12-25/onecritic-rl 2026-12-26/robo-pi 2026-12-26/rsi-galaxy 2026-12-26/rsibench 2026-12-29/spatial-rsi -->
 <!-- research-experience:end -->
 
 ## 相关工作

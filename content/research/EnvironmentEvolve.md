@@ -175,7 +175,9 @@ toc = true
     - [Veritas：面向智能体任务的自动验证器生成框架](../../updates/2026-11-12/#veritas) · 2026-11-12
     - [VeriCUA：以智能体探索验证计算机操作智能体](../../updates/2026-10-30/#vericua) · 2026-10-30
     - [EnvOS：动态环境下计算机使用智能体的审计与证据评估](../../updates/2026-10-30/#envos) · 2026-10-30
-11. **真实来源合成**：从真实服务轨迹、职业工作流、多格式文件与真实扫描抽取结构再合成，可兼顾规模与真实性并支持分布外迁移；产物宜代码化、以原始观测一致性自动验证，保持可编辑。
+11. **真实来源合成**：从真实轨迹、工作流、文件、扫描及科研会话与论文资产回溯合成，兼顾规模、真实性与分布外迁移；科研域忠实回放、以复现为奖励锚，产物代码化、按原始观测验证、可编辑。
+    - [SciEnv-Paper：顶刊论文规模化合成可验证环境](../../updates/2026-12-29/#scienv-paper) · 2026-12-29
+    - [Sci-Universe：轨迹回溯构建可验证科学环境](../../updates/2026-12-29/#sci-universe) · 2026-12-29
     - [LLScenes：智能体建模可编辑3D场景](../../updates/2026-12-23/#llscenes-3d) · 2026-12-23
     - [CSForge：自动构建可验证科研环境](../../updates/2026-12-23/#csforge) · 2026-12-23
     - [EES：手册驱动企业环境合成](../../updates/2026-12-17/#ees) · 2026-12-17
@@ -232,7 +234,7 @@ toc = true
     - [MobileGym-Lite：完整覆盖与功能裁剪](../../updates/2026-11-19/#mobilegym-lite) · 2026-11-19
     - [RISE：全图交互环境扩展](../../updates/2026-11-17/#rise) · 2026-11-17
     - [EnvOpt：自动优化智能体的固定环境](../../updates/2026-11-06/#envopt) · 2026-11-06
-<!-- experience-seen: 2026-12-19/3dscenebench 2026-12-19/amma 2026-12-22/code2anything 2026-12-22/intellect-4 2026-12-22/prime 2026-12-22/rte 2026-12-22/vibearena 2026-12-22/witnessplay 2026-12-22/worldopd 2026-12-23/csforge 2026-12-23/llscenes-3d 2026-12-25/cdup 2026-12-25/item-55 2026-12-25/metaenv 2026-12-25/s1bylsense-s1 2026-12-25/tracecraft 2026-12-26/benchsage 2026-12-26/gear -->
+<!-- experience-seen: 2026-12-22/code2anything 2026-12-22/intellect-4 2026-12-22/prime 2026-12-22/rte 2026-12-22/vibearena 2026-12-22/witnessplay 2026-12-22/worldopd 2026-12-23/csforge 2026-12-23/llscenes-3d 2026-12-25/cdup 2026-12-25/item-55 2026-12-25/metaenv 2026-12-25/s1bylsense-s1 2026-12-25/tracecraft 2026-12-26/benchsage 2026-12-26/gear 2026-12-29/sci-universe 2026-12-29/scienv-paper -->
 <!-- research-experience:end -->
 
 ## 相关工作

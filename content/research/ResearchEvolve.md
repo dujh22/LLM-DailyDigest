@@ -193,6 +193,7 @@ toc = true
    - [MEMIG：面向抗体优化的自演化结构化记忆](../../updates/2026-11-02/#memig) · 2026-11-02
    - [TTME：测试时记忆演化以更低成本助力科学发现](../../updates/2026-10-29/#ttme) · 2026-10-29
 5. **闭环必须可证伪**：实验闭环应包含竞争假设、未知空隙探查与反驳性实验，把成败转化为对生成假设的证据更新；筛选策略时对照实验证据可胜过人类先验，允许否决初步结论以免循环固化错误。
+   - [AutoResearch-SQL：评测智能体自主科研能力](../../updates/2026-12-29/#autoresearch-sql) · 2026-12-29
    - [ThermArena：智能体自主完成热模型研发](../../updates/2026-12-22/#thermarena) · 2026-12-22
    - [TriLoupe：自进化三模态物种鉴定](../../updates/2026-12-19/#triloupe) · 2026-12-19
    - [Owl-AuraID 2.0：科学理解驱动闭环仪器](../../updates/2026-12-15/#owl-auraid-2-0) · 2026-12-15
@@ -382,7 +383,9 @@ toc = true
     - [MatOS：证据驱动的科研资产进化](../../updates/2026-11-18/#matos) · 2026-11-18
     - [WeightLoop：基于实验反馈的权重空间编程](../../updates/2026-11-06/#weightloop) · 2026-11-06
     - [TTME：测试时记忆演化以更低成本助力科学发现](../../updates/2026-10-29/#ttme) · 2026-10-29
-13. **复现包即研究产物**：论文叙述不足以供智能体复现；应将代码、环境、决策规范与执行契约封装为可强制、逐结果溯源的复现包，可由论文与代码自动合成、校验结论与重跑一致并攻防加固防捷径。
+13. **复现包即研究产物**：论文叙述不足以供智能体复现；应将代码、环境与执行契约封装为逐结果溯源的复现包，可由论文规模化合成或忠实回放真实会话，检查独立于参考解，复现通过率可作奖励锚点。
+    - [SciEnv-Paper：顶刊论文规模化合成可验证环境](../../updates/2026-12-29/#scienv-paper) · 2026-12-29
+    - [Sci-Universe：轨迹回溯构建可验证科学环境](../../updates/2026-12-29/#sci-universe) · 2026-12-29
     - [CSForge：自动构建可验证科研环境](../../updates/2026-12-23/#csforge) · 2026-12-23
     - [WiScientist：研究契约保障可验证科研](../../updates/2026-12-17/#wiscientist) · 2026-12-17
     - [方法决策点监督对齐](../../updates/2026-12-17/#item-52) · 2026-12-17
@@ -440,7 +443,7 @@ toc = true
     - [AI编码、拟合与迭代科学模型](../../updates/2026-11-08/#item-22) · 2026-11-08
     - [SAGE：LLM 智能体发现复杂网络的分层控制方程](../../updates/2026-11-06/#sage-llm) · 2026-11-06
     - [RecRSI：机制引导的推荐算法自动发现框架](../../updates/2026-11-06/#recrsi) · 2026-11-06
-<!-- experience-seen: 2026-12-22/atlas 2026-12-22/item-14 2026-12-22/openai-896-bsd 2026-12-22/ras 2026-12-22/surge-rsi 2026-12-22/tare 2026-12-22/thermarena 2026-12-23/crypto-notes-ai-222 2026-12-23/csforge 2026-12-23/ichnia 2026-12-23/mini-frontier-lab-rsi 2026-12-24/alienlab 2026-12-24/measure-first 2026-12-24/reef 2026-12-25/fili-rsi4s-bench 2026-12-25/livegenebench 2026-12-25/response-compression-ai-femoco 2026-12-26/ramulus 2026-12-27/frontierai4s-ai 2026-12-27/openai-bsd -->
+<!-- experience-seen: 2026-12-22/atlas 2026-12-22/item-14 2026-12-22/openai-896-bsd 2026-12-22/ras 2026-12-22/surge-rsi 2026-12-22/tare 2026-12-22/thermarena 2026-12-23/crypto-notes-ai-222 2026-12-23/csforge 2026-12-23/ichnia 2026-12-23/mini-frontier-lab-rsi 2026-12-24/alienlab 2026-12-24/measure-first 2026-12-24/reef 2026-12-25/fili-rsi4s-bench 2026-12-25/livegenebench 2026-12-25/response-compression-ai-femoco 2026-12-26/ramulus 2026-12-27/frontierai4s-ai 2026-12-27/openai-bsd 2026-12-29/autoresearch-sql 2026-12-29/sci-universe 2026-12-29/scienv-paper -->
 <!-- research-experience:end -->
 
 ## 相关工作

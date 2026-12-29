@@ -105,7 +105,8 @@ toc = true
    - [前沿编程 LLM 是在编码还是作弊？](../../updates/2026-11-12/#llm-7) · 2026-11-12
    - [AutoRefine：基于工作流结果自动校准代码评判器](../../updates/2026-11-12/#autorefine) · 2026-11-12
    - [不可能代码，评分几乎不变：代码评判模型复现实验](../../updates/2026-11-03/#item-39) · 2026-11-03
-3. **目标硬件闭环**：系统性能搜索须闭环到目标硬件实测，并按测量方差分配复测；功能正确后报告跨形状性能门槛覆盖率，不能只报相对加速比，且须联合硬件能力、生产语义契约与成本。
+3. **目标硬件闭环**：性能搜索与内核训练须闭环到目标硬件：执行反馈可当奖励，评估器先过变异测试，按方差分配复测；功能正确后报跨形状门槛覆盖率、硬件能力、语义契约与成本，不只报加速比。
+   - [SUPACODER：执行反馈强化学习生成 GPU 内核](../../updates/2026-12-29/#supacoder-gpu) · 2026-12-29
    - [SEED：执行证据引导的预取器进化](../../updates/2026-12-17/#seed) · 2026-12-17
    - [Marlin：变异成本感知采样](../../updates/2026-12-15/#marlin) · 2026-12-15
    - [Dragstrip：GPU代码加速评测](../../updates/2026-12-15/#dragstrip-gpu) · 2026-12-15
@@ -345,7 +346,7 @@ toc = true
     - [Short Branching：短分支诊断早期可解性](../../updates/2026-12-08/#short-branching) · 2026-12-08
     - [Evidence Interpretation：检查证据边界判定](../../updates/2026-11-19/#evidence-interpretation) · 2026-11-19
     - [终止滞后：编程智能体早已解题却迟迟不停](../../updates/2026-11-13/#item-32) · 2026-11-13
-<!-- experience-seen: 2026-12-22/atlas 2026-12-22/eda 2026-12-22/evopart-llm 2026-12-22/item-76 2026-12-22/musea 2026-12-22/rsi-kernel 2026-12-24/dcb 2026-12-24/feedback-is-not-a-free-lunch 2026-12-24/item-40 2026-12-24/item-47 2026-12-24/simon 2026-12-29/cocoder 2026-12-29/numericbridge -->
+<!-- experience-seen: 2026-12-22/atlas 2026-12-22/eda 2026-12-22/evopart-llm 2026-12-22/item-76 2026-12-22/musea 2026-12-22/rsi-kernel 2026-12-24/dcb 2026-12-24/feedback-is-not-a-free-lunch 2026-12-24/item-40 2026-12-24/item-47 2026-12-24/simon 2026-12-29/cocoder 2026-12-29/numericbridge 2026-12-29/supacoder-gpu -->
 <!-- research-experience:end -->
 
 ## 相关工作

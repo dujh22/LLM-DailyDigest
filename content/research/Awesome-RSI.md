@@ -47,6 +47,8 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **可验证闭环优先**：优先选择能自动生成并独立验证反馈的任务；纯自算奖励无法纠正系统性错误，锚点须对改进器隐藏，可见门控会被拟合而致违规；监督稀缺时标签宜识别正确候选而非逐题监督。
+   - [Spatial-RSI：几何反馈驱动的脚手架自演化](../../updates/2026-12-29/#spatial-rsi) · 2026-12-29
+   - [Do Better Answers Make Better Learners?：自答巩固式递归自我改进检验](../../updates/2026-12-29/#do-better-answers-make-better-learners) · 2026-12-29
    - [SlopBench：递归修订暴露评判盲区](../../updates/2026-12-25/#slopbench) · 2026-12-25
    - [验证器信号决定自改进规范违背](../../updates/2026-12-24/#item-47) · 2026-12-24
    - [DTR：单标签识别而非监督](../../updates/2026-12-24/#dtr) · 2026-12-24
@@ -117,6 +119,8 @@ toc = true
    - [AI适应过程：达尔文式、拉马克式与智能体定向演化](../../updates/2026-11-06/#item-23) · 2026-11-06
    - [RSI 系统优化 Agent 的 Reward Hacking 与验证边界](../../updates/2026-11-04/#rsi-agent-reward-hacking) · 2026-11-04
 4. **脚手架协同演化**：协同演化提示、工具、记忆、控制流和模型比只改输出更持久，插件级改进可跨家族复用；编辑范围宜由小放大——基础能力常已足够，全量改写反易覆盖正确判断；准入须验有效性、局部性与泛化。
+   - [Spatial-RSI：几何反馈驱动的脚手架自演化](../../updates/2026-12-29/#spatial-rsi) · 2026-12-29
+   - [EvoPMG-Nav：物理记忆图上的递归自改进导航](../../updates/2026-12-29/#evopmg-nav) · 2026-12-29
    - [RSI-Galaxy：智能体脚手架的演进与内化](../../updates/2026-12-26/#rsi-galaxy) · 2026-12-26
    - [SIMON：智能体自改进运动合成](../../updates/2026-12-24/#simon) · 2026-12-24
    - [ICLR 2027 自进化趋势：296 篇论文六维拆解](../../updates/2026-12-23/#iclr-2027-296) · 2026-12-23
@@ -418,7 +422,7 @@ toc = true
     - [Sage-Evolve-Preview：自适应观测驱动持续改进](../../updates/2026-11-20/#sage-evolve-preview) · 2026-11-20
     - [Resolution Hypothesis：评测分辨率瓶颈](../../updates/2026-11-19/#resolution-hypothesis) · 2026-11-19
     - [EVA-RSI：代理考试驱动视频评估自改进](../../updates/2026-11-19/#eva-rsi) · 2026-11-19
-<!-- experience-seen: 2026-12-22/anthropic-ai-14 2026-12-22/autorsi 2026-12-22/cls-rsi 2026-12-22/eim1 2026-12-22/item-45 2026-12-22/item-76 2026-12-22/med-e1 2026-12-22/musea 2026-12-22/r-3 2026-12-22/ripple 2026-12-22/rsd 2026-12-22/rsi-kernel 2026-12-22/surge-rsi 2026-12-22/thinker-rsi 2026-12-23/anthropic-ai 2026-12-23/flashrsi-rsi 2026-12-23/iclr-2027-296 2026-12-23/mini-frontier-lab-rsi 2026-12-24/dtr 2026-12-24/item-47 2026-12-24/lightspeed 2026-12-24/measure-first 2026-12-24/simon 2026-12-25/agent-venus-moe 2026-12-25/fili-rsi4s-bench 2026-12-25/item-21 2026-12-25/item-49 2026-12-25/multivac-rsi 2026-12-25/s1bylsense-s1 2026-12-25/slopbench 2026-12-26/decibel 2026-12-26/lab-decisions 2026-12-26/openjiuwen-rsi 2026-12-26/rsi-galaxy 2026-12-26/rsibench 2026-12-27/anthropic-model-8-14-rsi 2026-12-29/rsi -->
+<!-- experience-seen: 2026-12-22/anthropic-ai-14 2026-12-22/autorsi 2026-12-22/cls-rsi 2026-12-22/eim1 2026-12-22/item-45 2026-12-22/item-76 2026-12-22/med-e1 2026-12-22/musea 2026-12-22/r-3 2026-12-22/ripple 2026-12-22/rsd 2026-12-22/rsi-kernel 2026-12-22/surge-rsi 2026-12-22/thinker-rsi 2026-12-23/anthropic-ai 2026-12-23/flashrsi-rsi 2026-12-23/iclr-2027-296 2026-12-23/mini-frontier-lab-rsi 2026-12-24/dtr 2026-12-24/item-47 2026-12-24/lightspeed 2026-12-24/measure-first 2026-12-24/simon 2026-12-25/agent-venus-moe 2026-12-25/fili-rsi4s-bench 2026-12-25/item-21 2026-12-25/item-49 2026-12-25/multivac-rsi 2026-12-25/s1bylsense-s1 2026-12-25/slopbench 2026-12-26/decibel 2026-12-26/lab-decisions 2026-12-26/openjiuwen-rsi 2026-12-26/rsi-galaxy 2026-12-26/rsibench 2026-12-27/anthropic-model-8-14-rsi 2026-12-29/do-better-answers-make-better-learners 2026-12-29/evopmg-nav 2026-12-29/rsi 2026-12-29/spatial-rsi -->
 <!-- research-experience:end -->
 
 ## 相关工作
