@@ -42,6 +42,8 @@ toc = true
 <!-- human-only:start 自研经验｜仅限人类手动编辑：AI 与自动化流程不得修改，确需修改必须先询问人类并获得同意 -->
 
 1. 直接基于 Pi 或者 Claude 或者 OpenAI 的 Agent SDK 封装，甚至把一个已经跑的还不错的 Agent 拷贝下来去魔改，都不是困难的事情。
+2. 让 AI 观察智能体轨迹、提出优化方案、修改代码并在隔离任务中自动验证
+3. 人大FlashRSI把15种RSI算法、33个基准、8个harness打包成统一框架：一条命令即可组合15种RSI算法（OPRO、GEPA、EvoPrompt、SkillOpt、ACE、Evo-Harness、AHE、ADAS、Meta-Harness、RRSI等）、33个基准（问答、推理、数学、代码、网页研究、工具调用）、8个harness（MiniAgent、Claude Code、Codex、Pi、Hermes、OpenClaw、OpenCode、JiuwenSwarm），轨迹、快照、分数全量落盘可复现。
 
 <!-- human-only:end 自研经验 -->
 
