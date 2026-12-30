@@ -30,7 +30,10 @@ toc = true
 
 <!-- human-only:start 自研洞察｜仅限人类手动编辑：AI 与自动化流程不得修改，确需修改必须先询问人类并获得同意 -->
 
-*（待人工补充）*
+1. 单任务的上限取决于模型能力，多任务的上限取决于人的注意力
+2. 编程体验80%靠基模，好Harness都在拼命做减法
+3. 和现在**skill**优化**trace**的进化有什么区别，为什么不那样做
+4. 为什么gpt-6都能解决到100%逼近了，在我们的测试上只有20%
 
 <!-- human-only:end 自研洞察 -->
 
@@ -45,6 +48,7 @@ toc = true
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
+
 1. **模型接口耦合**：固定模型跨Harness比较混淆接口上限与策略适配；报告同接口横比、跨模型跨预算迁移矩阵。选对脚手架收益可超换模型；缺快验证新域极简外壳常胜，专用框架须证增益。
    - [Model and Harness：反事实回放归因与框架修复](../../updates/2026-12-25/#model-and-harness) · 2026-12-25
    - [Freehand：极简外壳胜过专用逆合成框架](../../updates/2026-12-25/#freehand) · 2026-12-25
@@ -526,7 +530,9 @@ toc = true
     - [智能体恢复审计：公开报告证据评估](../../updates/2026-11-24/#item-60) · 2026-11-24
     - [AgentFaultBench：状态验证式故障恢复评测](../../updates/2026-11-17/#agentfaultbench) · 2026-11-17
     - [ReTrace：以目标导向动作重放评测计算机操作智能体恢复能力](../../updates/2026-11-04/#retrace) · 2026-11-04
+
 <!-- experience-seen: 2026-12-24/item-40 2026-12-24/loop-rsi 2026-12-25/diffscope 2026-12-25/freehand 2026-12-25/item-45 2026-12-25/model-and-harness 2026-12-25/onecritic-rl 2026-12-26/robo-pi 2026-12-26/rsi-galaxy 2026-12-26/rsibench 2026-12-29/spatial-rsi 2026-12-30/agent-evolution -->
+
 <!-- research-experience:end -->
 
 ## 相关工作
