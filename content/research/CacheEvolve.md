@@ -314,7 +314,8 @@ toc = true
     - [PrefixChain：链式低秩前缀缓存](../../updates/2026-12-01/#prefixchain) · 2026-12-01
     - [FrontierReplay：无切分精确前缀缓存](../../updates/2026-11-20/#frontierreplay) · 2026-11-20
     - [HST：混合线性注意力 LLM 的跨模型状态移交](../../updates/2026-11-08/#hst-llm) · 2026-11-08
-14. **在线记忆更新**：在线记忆更新须前缀对齐、归一化且非扩张；训练可保持跨块前向状态、截断块间反传，以解耦长期记忆与信用范围。反复编辑须解耦擦写，删除要传播反事实状态；训练期回访过往写入作纠偏信号，可学会抗覆盖写入策略，推理期无需额外机制。
+14. **在线记忆更新**：在线记忆更新须前缀对齐、归一化且非扩张；训练可保持跨块前向状态、截断块间反传，以解耦长期记忆与信用范围。反复编辑须解耦擦写，删除要传播反事实状态；训练期回访过往写入作纠偏信号，可学会抗覆盖写入策略，推理期无需额外机制。纠错写入的残差须对应真实预测误差：读写键绑定同一预测事件（如以上一步查询作写入键），可防纠错信号因键构造而虚假消失。
+    - [Forecast：查询复用作写入键](../../updates/2026-12-30/#forecast) · 2026-12-30
     - [MKA：训练期纠偏保护早期写入](../../updates/2026-12-26/#mka) · 2026-12-26
     - [DUCK：跨块梯度解耦训练](../../updates/2026-12-19/#duck) · 2026-12-19
     - [Online Context Distillation：单前向在线LoRA蒸馏](../../updates/2026-12-17/#online-context-distillation-lora) · 2026-12-17
@@ -341,7 +342,7 @@ toc = true
     - [LoopCache：置信更新与循环KV缓存](../../updates/2026-11-19/#loopcache-kv) · 2026-11-19
     - [KV Replay：跨迭代缓存复用](../../updates/2026-11-17/#kv-replay) · 2026-11-17
     - [Looped CED：零轮次 KV 增长的递归深度架构](../../updates/2026-11-12/#looped-ced-kv) · 2026-11-12
-<!-- experience-seen: 2026-12-23/bridgechain 2026-12-24/duo-ntk-kv 2026-12-25/atp 2026-12-25/certified-escalation 2026-12-25/godwit-kv 2026-12-25/psa 2026-12-25/the-2kb-token-kv-2kb 2026-12-26/glass-box 2026-12-26/kvqsa 2026-12-26/manta 2026-12-26/mka 2026-12-26/qrae 2026-12-26/rankkv 2026-12-26/resink 2026-12-29/hapc-kv 2026-12-29/item-15 2026-12-29/length-temporal-lre 2026-12-29/pinforge-quasiquant-kv 2026-12-29/tracer 2026-12-30/brace-kv 2026-12-30/evictonce-kv 2026-12-30/quadscan -->
+<!-- experience-seen: 2026-12-23/bridgechain 2026-12-24/duo-ntk-kv 2026-12-25/atp 2026-12-25/certified-escalation 2026-12-25/godwit-kv 2026-12-25/psa 2026-12-25/the-2kb-token-kv-2kb 2026-12-26/glass-box 2026-12-26/kvqsa 2026-12-26/manta 2026-12-26/mka 2026-12-26/qrae 2026-12-26/rankkv 2026-12-26/resink 2026-12-29/hapc-kv 2026-12-29/item-15 2026-12-29/length-temporal-lre 2026-12-29/pinforge-quasiquant-kv 2026-12-29/tracer 2026-12-30/brace-kv 2026-12-30/evictonce-kv 2026-12-30/forecast 2026-12-30/quadscan -->
 <!-- research-experience:end -->
 
 ## 相关工作

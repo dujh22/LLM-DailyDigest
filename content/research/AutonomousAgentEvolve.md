@@ -49,8 +49,9 @@ toc = true
    - [Gemini Agent：连续对话跨应用执行](../../updates/2026-12-15/#gemini-agent) · 2026-12-15
    - [Bots：消息驱动的常驻智能体](../../updates/2026-12-01/#bots) · 2026-12-01
    - [持续在线个人智能：三模块持续闭环](../../updates/2026-11-17/#item-1) · 2026-11-17
-2. **事件驱动休眠**：长程 Agent 应默认让高成本推理休眠，由外部事件或轻量后果预测按需唤醒；触发条件宜为小型契约语言，状态交由传统控制面，可靠续跑属系统工程；任务可预测时再做有界预计算。
+2. **事件驱动休眠**：长程 Agent 默认休眠高成本推理，由外部事件或后果预测唤醒；触发用小型契约语言，状态交传统控制面；计时不可外置的连续流中让模型显式承诺目标时刻，胜过计时微调；任务可预测时做有界预计算。
    - [TriggerDSL：事件驱动的智能体休眠唤醒](../../updates/2026-12-30/#triggerdsl) · 2026-12-30
+   - [TimeCommit：流式视频模型的显式时间承诺](../../updates/2026-12-30/#timecommit) · 2026-12-30
    - [Mojo：事件驱动的智能体研发底座](../../updates/2026-12-18/#mojo) · 2026-12-18
    - [HabitController：亚线性不确定性唤醒](../../updates/2026-12-15/#habitcontroller) · 2026-12-15
    - [Hy-Embodied-Apexio-1.0：分层常驻感知行动](../../updates/2026-12-10/#hy-embodied-apexio-1-0) · 2026-12-10
@@ -137,7 +138,7 @@ toc = true
     - [Proact-VL2：开放式主动交互强化学习](../../updates/2026-12-05/#proact-vl2) · 2026-12-05
     - [ρ-bench：角色智能体主动性评测](../../updates/2026-12-05/#bench) · 2026-12-05
     - [DriveStreamBench：用户条件驾驶流告警评测](../../updates/2026-12-02/#drivestreambench) · 2026-12-02
-<!-- experience-seen: 2026-12-24/item-34 2026-12-25/session-master-kit 2026-12-26/cognoscenti 2026-12-26/for-a-few-tokens-more 2026-12-27/t3os 2026-12-30/histbound 2026-12-30/smat 2026-12-30/triggerdsl -->
+<!-- experience-seen: 2026-12-24/item-34 2026-12-25/session-master-kit 2026-12-26/cognoscenti 2026-12-26/for-a-few-tokens-more 2026-12-27/t3os 2026-12-30/histbound 2026-12-30/smat 2026-12-30/timecommit 2026-12-30/triggerdsl -->
 <!-- research-experience:end -->
 
 ## 相关工作
