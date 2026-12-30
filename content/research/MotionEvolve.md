@@ -13,7 +13,7 @@ toc = true
 
 ## 研究范畴
 
-MotionEvolve（原 CVTransformer）研究的是**视频中的动作质量如何被可靠评估并持续改进**，而非生成训练计划。系统从单目视频提取关键点，经动作有效区间过滤（CVPrefilter）、重复计数（RepCount）与规则量化，给出带测量值、规则版本和证据帧的反馈；当视频不足以支持判断或没有适用规则时，分别返回 `not_observable` 或 `not_calibrated`。
+MotionEvolve 研究的是**视频中的动作质量如何被可靠评估并持续改进**，而非生成训练计划。系统从单目视频提取关键点，经动作有效区间过滤（CVPrefilter）、重复计数（RepCount）与规则量化，给出带测量值、规则版本和证据帧的反馈；当视频不足以支持判断或没有适用规则时，分别返回 `not_observable` 或 `not_calibrated`。
 
 本项目以 **MCR（Measure、Calibrate、Refuse）** 为评估骨架：测量回答“动作被量化成了什么”，校准回答“阈值属于谁、能否迁移”，拒判回答“系统是否在不可信输入上保留输出”。自进化闭环则把真实使用中的回流标注接入个人 config 与通用规则：先用通用规则跑评测，再拟合用户补丁，经过留出、前瞻和并入通用的守门后才允许更新。其证据契约要求：系统每增加一个自适应或人工辅助自由度，评估中就要有对应的独立性来源。
 
@@ -28,7 +28,7 @@ MotionEvolve（原 CVTransformer）研究的是**视频中的动作质量如何�
 
 ## 自研项目
 
-- [MotionEvolve / CVTransformer](https://github.com/dujh22/MotionEvolve) — 面向健身 / 康复动作质量评估的单目视频管线，包含 CVPrefilter、RepCount、规则量化、逐用户 config、回流标注、评测中台与 MCR 审计。
+- [MotionEvolve](https://github.com/dujh22/MotionEvolve) — 面向健身 / 康复动作质量评估的单目视频管线，包含 CVPrefilter、RepCount、规则量化、逐用户 config、回流标注、评测中台与 MCR 审计。
 - [逐用户规则 config 闭环](https://github.com/dujh22/MotionEvolve/tree/main/public/code/deployment/cloud/user_config) — 打通“回流 → 标注 → 通用 / 用户评测 → 调优 → 守门 → 前瞻验证 → 并入通用”的工程链路；首轮 45 个完成标注视频、481 个 rep×维度上，通用与用户 LOVO 准确率均为 0.813，尚未证明个性化增益。
 - [ICLR 2027 投稿工作区：Auditing Video-Based Exercise Feedback: Measure, Calibrate, and Refuse](https://github.com/dujh22/MotionEvolve/tree/main/private/paper/ICLR2027) — 将测量、校准和拒判拆成可独立审计的主张，并给出用户级聚合、嵌套自适应、盲法标注、Bland–Altman 一致性与覆盖率–风险分析的评估协议。
 

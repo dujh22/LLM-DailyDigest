@@ -20,7 +20,7 @@ content/papers/
 │           └── cache/            # 即用即下的数据 / 模型（git 与 Hugo 均忽略，可随时删）
 ```
 
-当前在研：EvolveLLM、Awesome-RSI、LogicEvolve、EvolveLRM、EvalEvolve、DataEvolve、Groom、HarnessEvolve、SwarmEvolve、CVTransformer、JevEvolve（改 `_index.md` 的 `active_research` 即可增删）。
+当前在研：EvolveLLM、Awesome-RSI、LogicEvolve、EvolveLRM、EvalEvolve、DataEvolve、Groom、HarnessEvolve、SwarmEvolve、MotionEvolve、JevEvolve（改 `_index.md` 的 `active_research` 即可增删）。
 
 还没确定属于哪个研究的工作放 `未归档/`，确定后整个目录 `git mv` 到对应研究下（在 front matter `aliases` 留旧地址）。
 
