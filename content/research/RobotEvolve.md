@@ -43,7 +43,8 @@ toc = true
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **双路径自进化**：部署后可冻结权重，用记忆、评论器或外接模块生成分布外候选并门控，可行域可形式化为规范、执行前机械认证并允许有理由拒绝；空间与决策遗忘属记忆架构而非参数问题，外部持久记忆加离线规则进化即可免训练递归自改进，其余缺失再训练策略或世界模型。内化须经预演与实测双重验证且不退化，危险约束不可破坏。
+1. **双路径自进化**：部署后可冻结权重，用记忆、评论器或外接模块生成分布外候选并门控，可行域可形式化为规范、执行前机械认证并允许有理由拒绝；空间与决策遗忘属记忆架构而非参数问题，外部持久记忆加离线规则进化即可免训练递归自改进；模型注意力已定位动作相关区域而动作未条件化于它的落差，可遮蔽该区构造负参考、放大流速度对比，测试时免训练补足；其余缺失再训练策略或世界模型。内化须经预演与实测双重验证且不退化，危险约束不可破坏。
+   - [ContrastFlow：测试时对比流改进通才策略](../../updates/2026-12-30/#contrastflow) · 2026-12-30
    - [Obs2Act：从执行反馈协同演进工具与经验](../../updates/2026-12-29/#obs2act) · 2026-12-29
    - [EvoPMG-Nav：物理记忆图上的递归自改进导航](../../updates/2026-12-29/#evopmg-nav) · 2026-12-29
    - [WorldRUA：排练认证式零样本机器人操作](../../updates/2026-12-25/#worldrua) · 2026-12-25
@@ -331,7 +332,7 @@ toc = true
     - [OVOGO：离线价值引导生成优化](../../updates/2026-11-25/#ovogo) · 2026-11-25
     - [JKO-GRPO：Wasserstein近端更新](../../updates/2026-11-25/#jko-grpo-wasserstein) · 2026-11-25
     - [强化学习扩展通用机器人策略的多任务改进能力](../../updates/2026-11-06/#item-25) · 2026-11-06
-<!-- experience-seen: 2026-12-22/aals-1t 2026-12-22/harness 2026-12-22/prime 2026-12-22/thinker-rsi 2026-12-22/vibearena 2026-12-22/vlm 2026-12-22/wbc-agent 2026-12-23/cosit 2026-12-23/leap-lean-4 2026-12-23/llscenes-3d 2026-12-23/swiftwam 2026-12-24/astrabrain-agent 2026-12-24/aurorua 2026-12-24/simon 2026-12-25/embodigrade 2026-12-25/lightmanip-0-token 2026-12-25/worldrua 2026-12-26/mora-world-3d 2026-12-26/robo-pi 2026-12-27/sai-rsi-agent 2026-12-28/sai-rsi-agent 2026-12-29/evopmg-nav 2026-12-29/item-30 2026-12-29/obs2act -->
+<!-- experience-seen: 2026-12-23/cosit 2026-12-23/leap-lean-4 2026-12-23/llscenes-3d 2026-12-23/swiftwam 2026-12-24/astrabrain-agent 2026-12-24/aurorua 2026-12-24/simon 2026-12-25/embodigrade 2026-12-25/lightmanip-0-token 2026-12-25/worldrua 2026-12-26/mora-world-3d 2026-12-26/robo-pi 2026-12-27/sai-rsi-agent 2026-12-28/sai-rsi-agent 2026-12-29/evopmg-nav 2026-12-29/item-30 2026-12-29/obs2act 2026-12-30/contrastflow -->
 <!-- research-experience:end -->
 
 ## 相关工作

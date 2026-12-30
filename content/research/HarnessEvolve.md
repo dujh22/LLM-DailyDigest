@@ -204,6 +204,7 @@ toc = true
    - [VeriCUA：以智能体探索验证计算机操作智能体](../../updates/2026-10-30/#vericua) · 2026-10-30
    - [TauIndianBankBench：银行工具智能体的流程感知评测](../../updates/2026-10-30/#tauindianbankbench) · 2026-10-30
 5. **自演化质量门**：自改写锁定分项目标、成本计入分数、搜性能-成本帕累托；无真值域以领域可计算验证器门控每次改动。密封留出与独立外评分验任务与机制增益泛化非回归，不跨模型领域外推。
+   - [阿里云百炼 Agent Evolution：轨迹驱动的自进化闭环](../../updates/2026-12-30/#agent-evolution) · 2026-12-30
    - [Spatial-RSI：几何反馈驱动的脚手架自演化](../../updates/2026-12-29/#spatial-rsi) · 2026-12-29
    - [RSIBench：智能体自改进脚手架评测](../../updates/2026-12-26/#rsibench) · 2026-12-26
    - [智谱Loop+RSI：循环换深度，自演化算成本](../../updates/2026-12-24/#loop-rsi) · 2026-12-24
@@ -337,6 +338,7 @@ toc = true
    - [CMU开源Hermit：统一Harness层RSI与持续学习框架](../../updates/2026-10-30/#cmu-hermit-harness-rsi) · 2026-10-30
    - [Evo²：冻结执行器权重，协同进化工作流与演化策略](../../updates/2026-10-29/#evo) · 2026-10-29
 7. **经验策展机制**：自改进经验应拆为可独立归因、估值、淘汰的规则，以实现无关行为量表表达以利跨实现迁移；保留修改因果、验证证据与适用边界，按环境反事实与后续效用删汰，失效即撤。
+   - [阿里云百炼 Agent Evolution：轨迹驱动的自进化闭环](../../updates/2026-12-30/#agent-evolution) · 2026-12-30
    - [RHE：行为量表驱动的脚手架自演化](../../updates/2026-12-22/#rhe) · 2026-12-22
    - [acumen：迭代评测优化包专属技能](../../updates/2026-12-18/#acumen) · 2026-12-18
    - [SkillSkepticBench：反事实技能适用性审计](../../updates/2026-12-17/#skillskepticbench) · 2026-12-17
@@ -524,7 +526,7 @@ toc = true
     - [智能体恢复审计：公开报告证据评估](../../updates/2026-11-24/#item-60) · 2026-11-24
     - [AgentFaultBench：状态验证式故障恢复评测](../../updates/2026-11-17/#agentfaultbench) · 2026-11-17
     - [ReTrace：以目标导向动作重放评测计算机操作智能体恢复能力](../../updates/2026-11-04/#retrace) · 2026-11-04
-<!-- experience-seen: 2026-12-22/code2anything 2026-12-22/ft-eval 2026-12-22/item-68 2026-12-22/o-machine 2026-12-22/ras 2026-12-22/reinforcement-learning-for-ai-agents-wit 2026-12-22/rhe 2026-12-22/vharness 2026-12-24/item-40 2026-12-24/loop-rsi 2026-12-25/diffscope 2026-12-25/freehand 2026-12-25/item-45 2026-12-25/model-and-harness 2026-12-25/onecritic-rl 2026-12-26/robo-pi 2026-12-26/rsi-galaxy 2026-12-26/rsibench 2026-12-29/spatial-rsi -->
+<!-- experience-seen: 2026-12-24/item-40 2026-12-24/loop-rsi 2026-12-25/diffscope 2026-12-25/freehand 2026-12-25/item-45 2026-12-25/model-and-harness 2026-12-25/onecritic-rl 2026-12-26/robo-pi 2026-12-26/rsi-galaxy 2026-12-26/rsibench 2026-12-29/spatial-rsi 2026-12-30/agent-evolution -->
 <!-- research-experience:end -->
 
 ## 相关工作

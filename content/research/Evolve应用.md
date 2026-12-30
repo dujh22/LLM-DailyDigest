@@ -45,6 +45,7 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **全流程结果闭环**：自主系统应以系统级指标定位全流程瓶颈；自动化科研收益集中于少数关键突破、边际随算力骤降，勿按短程外推，应让突破更早更频；闭环纳入专家与真实结果，按成本切换验证。
+   - [Flint：自动化科研流水线速训端侧模型](../../updates/2026-12-30/#flint) · 2026-12-30
    - [FrontierAI4S：AI科学家自主科研评测](../../updates/2026-12-27/#frontierai4s-ai) · 2026-12-27
    - [Anthropic：智能体接手半数AI研发](../../updates/2026-12-23/#anthropic-ai) · 2026-12-23
    - [Anthropic 研发报告：智能体支出年增约百倍](../../updates/2026-12-22/#anthropic) · 2026-12-22
@@ -190,7 +191,8 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
     - [Left to Solve：众包智能体证明流水线](../../updates/2026-11-30/#left-to-solve) · 2026-11-30
     - [黎曼猜想衍生成果：Lean链式形式化验证](../../updates/2026-11-30/#lean) · 2026-11-30
     - [AxiomProver：模块复用与开曲线证明](../../updates/2026-11-30/#axiomprover) · 2026-11-30
-12. **部署漂移适应**：部署后适应分布漂移时，应按反馈条件选择更新信号：有交互轨迹时蒸馏可迁移经验，无标签数据流则持续测试时学习。
+12. **部署漂移适应**：部署后适应分布漂移时，应按反馈条件选择更新信号：有交互轨迹时归因纠错、蒸馏可迁移经验或可复用规则并经回归验证再上线；无标签数据流则持续测试时学习。
+    - [阿里云百炼 Agent Evolution：轨迹驱动的自进化闭环](../../updates/2026-12-30/#agent-evolution) · 2026-12-30
     - [CoCo-Alpha：长程技能在策略自蒸馏](../../updates/2026-12-17/#coco-alpha) · 2026-12-17
     - [供应链持续测试时学习：无标签在线适应](../../updates/2026-12-03/#item-94) · 2026-12-03
     - [OEAR：在策略经验蒸馏](../../updates/2026-11-30/#oear) · 2026-11-30
@@ -205,7 +207,7 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
     - [Sai RSI Agent：可验证经验驱动的物理智能自进化](../../updates/2026-12-28/#sai-rsi-agent) · 2026-12-28
     - [AutoRSI：端到端驾驶的递归自我改进](../../updates/2026-12-22/#autorsi) · 2026-12-22
     - [Praxist-RA：人类引导递归改进](../../updates/2026-12-01/#praxist-ra) · 2026-12-01
-<!-- experience-seen: 2026-12-22/anthropic 2026-12-22/anthropic-ai-14 2026-12-22/autorsi 2026-12-22/evopart-llm 2026-12-22/item-14 2026-12-22/med-e1 2026-12-22/openai-896-bsd 2026-12-23/anthropic-ai 2026-12-23/crypto-notes-ai-222 2026-12-24/gemini 2026-12-24/metr-ai 2026-12-25/item-21 2026-12-25/response-compression-ai-femoco 2026-12-26/clinevolve 2026-12-26/our-goldbach 2026-12-27/anthropic-model-8-14-rsi 2026-12-27/frontierai4s-ai 2026-12-27/openai-bsd 2026-12-28/openai-bsd 2026-12-28/sai-rsi-agent -->
+<!-- experience-seen: 2026-12-23/anthropic-ai 2026-12-23/crypto-notes-ai-222 2026-12-24/gemini 2026-12-24/metr-ai 2026-12-25/item-21 2026-12-25/response-compression-ai-femoco 2026-12-26/clinevolve 2026-12-26/our-goldbach 2026-12-27/anthropic-model-8-14-rsi 2026-12-27/frontierai4s-ai 2026-12-27/openai-bsd 2026-12-28/openai-bsd 2026-12-28/sai-rsi-agent 2026-12-30/agent-evolution 2026-12-30/flint -->
 <!-- research-experience:end -->
 
 ## 相关工作

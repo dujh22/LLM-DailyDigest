@@ -121,7 +121,7 @@ AI 辅助的人类进化（AI-augmented human evolution）关注"人这一侧"�
 15. **双目标任务分配**：人机分工要同时优化绩效与体验；声明的任务偏好须相对强默认用行为校验，言行冲突时先澄清，再按风险与决策主体调权。
     - [偏好询问：声明偏好难预测实际评分](../../updates/2026-12-05/#item-100) · 2026-12-05
     - [人机任务分配：绩效与体验协同权衡](../../updates/2026-11-25/#item-83) · 2026-11-25
-<!-- experience-seen: 2026-12-19/cook-e 2026-12-19/foodbody 2026-12-19/item-36 2026-12-19/item-56 2026-12-19/item-86 2026-12-19/teaming-without-capitulation 2026-12-26/our-goldbach -->
+<!-- experience-seen: 2026-12-26/our-goldbach 2026-12-30/decision-assistants -->
 <!-- research-experience:end -->
 
 ## 相关工作

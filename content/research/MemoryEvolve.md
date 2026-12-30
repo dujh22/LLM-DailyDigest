@@ -180,6 +180,7 @@ toc = true
    - [MemSteer：从用户历史生成监督信号以优化智能体记忆](../../updates/2026-10-30/#memsteer) · 2026-10-30
    - [ProactMem：面向事件驱动 LLM 智能体的主动记忆](../../updates/2026-10-29/#proactmem-llm) · 2026-10-29
 4. **可恢复记忆压缩**：压缩补不回选择遗漏，完备性宜逐级查询认证；压缩损失多源于结构漂移而非信息量，留删宜为可追踪图编辑，分离原始证据与可恢复索引，保留簇间关系、规则身份与依赖闭包。
+   - [FileMem：多保真度个人文件记忆](../../updates/2026-12-30/#filemem) · 2026-12-30
    - [Super-Mem：结构保持式长期记忆](../../updates/2026-12-26/#super-mem) · 2026-12-26
    - [Glass-Box：图编辑式透明记忆压缩](../../updates/2026-12-26/#glass-box) · 2026-12-26
    - [Certified Escalation：可认证的上下文选择升级](../../updates/2026-12-25/#certified-escalation) · 2026-12-25
@@ -668,7 +669,7 @@ toc = true
     - [智能体需要睡眠吗？睡眠启发的记忆巩固](../../updates/2026-11-06/#item-129) · 2026-11-06
     - [Reglos：递归自我改进的自演化个人记忆智能体](../../updates/2026-11-05/#reglos) · 2026-11-05
     - [EvoGuard：缓解在线技能演化中的性能退化](../../updates/2026-11-05/#evoguard) · 2026-11-05
-<!-- experience-seen: 2026-12-22/cls-rsi 2026-12-22/comp 2026-12-22/egm 2026-12-22/item-56 2026-12-22/memdelta-delta 2026-12-22/memvista 2026-12-22/messi 2026-12-22/qmembench 2026-12-22/rashomon-recall 2026-12-22/repeatmem 2026-12-22/solm-llm 2026-12-23/ichnia 2026-12-23/taggraph-v2-5w 2026-12-24/beliefgraph 2026-12-24/dcb 2026-12-24/duo-ntk-kv 2026-12-24/experience-guided-behavior-adaptation 2026-12-24/item-34 2026-12-24/item-37 2026-12-24/memorax-w1-rl 2026-12-24/smash 2026-12-24/vivid 2026-12-25/adamem 2026-12-25/certified-escalation 2026-12-25/comate 2026-12-25/ema 2026-12-25/item-55 2026-12-25/mem-gepa 2026-12-25/memap 2026-12-25/pawl 2026-12-25/rmmmchm-rag 2026-12-25/session-master-kit 2026-12-26/cognoscenti 2026-12-26/glass-box 2026-12-26/memory-in-the-last-place 2026-12-26/mka 2026-12-26/super-mem 2026-12-26/t-mem 2026-12-29/egosandbox 2026-12-29/engram 2026-12-29/evopmg-nav 2026-12-29/length-temporal-lre 2026-12-29/pesto -->
+<!-- experience-seen: 2026-12-23/ichnia 2026-12-23/taggraph-v2-5w 2026-12-24/beliefgraph 2026-12-24/dcb 2026-12-24/duo-ntk-kv 2026-12-24/experience-guided-behavior-adaptation 2026-12-24/item-34 2026-12-24/item-37 2026-12-24/memorax-w1-rl 2026-12-24/smash 2026-12-24/vivid 2026-12-25/adamem 2026-12-25/certified-escalation 2026-12-25/comate 2026-12-25/ema 2026-12-25/item-55 2026-12-25/mem-gepa 2026-12-25/memap 2026-12-25/pawl 2026-12-25/rmmmchm-rag 2026-12-25/session-master-kit 2026-12-26/cognoscenti 2026-12-26/glass-box 2026-12-26/memory-in-the-last-place 2026-12-26/mka 2026-12-26/super-mem 2026-12-26/t-mem 2026-12-29/egosandbox 2026-12-29/engram 2026-12-29/evopmg-nav 2026-12-29/length-temporal-lre 2026-12-29/pesto 2026-12-30/filemem -->
 <!-- research-experience:end -->
 
 ## 相关工作

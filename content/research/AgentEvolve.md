@@ -405,6 +405,7 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
    - [LegalEvolver：量规引导自进化的法律判决预测智能体](../../updates/2026-11-05/#legalevolver) · 2026-11-05
    - [RuHarness：评判准则与智能体脚手架协同演化](../../updates/2026-10-29/#ruharness) · 2026-10-29
 9. **闭环必须可验证**：自进化闭环须由执行器、硬件或独立任务提供可复核反馈，缺乏真值评判时可用领域内可计算验证器（如几何仿真）把每次自改写当假设测过再保留；监督含噪时将改动生成与后续验证解耦。用反事实重放或教师接管探针拆分故障，长轨迹根因归因宜先摘要定位、再回查原始记录，使改进建议带证据可复核且诊断成本随轨迹变长摊薄；反例纳入回归集，验证器须独测，且评价器自身演化时内部分数上升可能只是口径漂移或钻空子，须以独立参照与版本对照审计。
+   - [阿里云百炼 Agent Evolution：轨迹驱动的自进化闭环](../../updates/2026-12-30/#agent-evolution) · 2026-12-30
    - [Spatial-RSI：几何反馈驱动的脚手架自演化](../../updates/2026-12-29/#spatial-rsi) · 2026-12-29
    - [可靠RSI综述：改什么与谁来改双轴定位](../../updates/2026-12-29/#rsi) · 2026-12-29
    - [openJiuwen轨迹诊断：让RSI演进有据可查](../../updates/2026-12-26/#openjiuwen-rsi) · 2026-12-26
@@ -622,7 +623,7 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
     - [智能体机器人自学习中的模型、技能、反馈与课程控制研究](../../updates/2026-11-12/#item-202) · 2026-11-12
     - [SARBLOH：空间感知主导 ARC-AGI-3 交互推理](../../updates/2026-11-06/#sarbloh-arc-agi-3) · 2026-11-06
     - [Reviso：面向视频字幕生成的优先级引导主动观察](../../updates/2026-11-04/#reviso) · 2026-11-04
-<!-- experience-seen: 2026-12-22/aals-1t 2026-12-22/aeb 2026-12-22/cls-rsi 2026-12-22/eca 2026-12-22/egm 2026-12-22/harness 2026-12-22/item-56 2026-12-22/latch 2026-12-22/med-e1 2026-12-22/memdelta-delta 2026-12-22/reinforcement-learning-for-ai-agents-wit 2026-12-22/repeatmem 2026-12-22/ripple 2026-12-22/scale 2026-12-22/solm-llm 2026-12-23/flashrsi-rsi 2026-12-23/iclr-2027-296 2026-12-23/r-orch 2026-12-24/dcb 2026-12-24/experience-guided-behavior-adaptation 2026-12-24/item-37 2026-12-24/memorax-w1-rl 2026-12-24/simon 2026-12-24/skill-coe 2026-12-24/smash 2026-12-24/spire 2026-12-24/vivid 2026-12-25/adamem 2026-12-25/comate 2026-12-25/ema 2026-12-25/item-55 2026-12-25/mem-gepa 2026-12-25/memap 2026-12-25/pawl 2026-12-25/rmmmchm-rag 2026-12-25/tbs 2026-12-26/geoskill 2026-12-26/item-23 2026-12-26/memory-in-the-last-place 2026-12-26/openjiuwen-rsi 2026-12-26/rsi-galaxy 2026-12-26/rsibench 2026-12-26/s1skills 2026-12-26/skillweave 2026-12-26/super-mem 2026-12-27/t3os 2026-12-29/dr-scout 2026-12-29/engram 2026-12-29/obs2act 2026-12-29/pesto 2026-12-29/rsi 2026-12-29/spatial-rsi 2026-12-29/univa-skill -->
+<!-- experience-seen: 2026-12-23/flashrsi-rsi 2026-12-23/iclr-2027-296 2026-12-23/r-orch 2026-12-24/dcb 2026-12-24/experience-guided-behavior-adaptation 2026-12-24/item-37 2026-12-24/memorax-w1-rl 2026-12-24/simon 2026-12-24/skill-coe 2026-12-24/smash 2026-12-24/spire 2026-12-24/vivid 2026-12-25/adamem 2026-12-25/comate 2026-12-25/ema 2026-12-25/item-55 2026-12-25/mem-gepa 2026-12-25/memap 2026-12-25/pawl 2026-12-25/rmmmchm-rag 2026-12-25/tbs 2026-12-26/geoskill 2026-12-26/item-23 2026-12-26/memory-in-the-last-place 2026-12-26/openjiuwen-rsi 2026-12-26/rsi-galaxy 2026-12-26/rsibench 2026-12-26/s1skills 2026-12-26/skillweave 2026-12-26/super-mem 2026-12-27/t3os 2026-12-29/dr-scout 2026-12-29/engram 2026-12-29/obs2act 2026-12-29/pesto 2026-12-29/rsi 2026-12-29/spatial-rsi 2026-12-29/univa-skill 2026-12-30/agent-evolution -->
 <!-- research-experience:end -->
 
 ## 相关工作

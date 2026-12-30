@@ -79,7 +79,8 @@ toc = true
    - [SessionFarmer：从真实 Vibe Coding 会话构建 SWE 评测基准](../../updates/2026-11-06/#sessionfarmer-vibe-coding-swe) · 2026-11-06
    - [PyRUA-DataFarm：LLM 远程操作者驱动的真实场景机器人数据采集](../../updates/2026-11-06/#pyrua-datafarm-llm) · 2026-11-06
    - [WorkFactory：将职业意图转化为可执行任务以规模化训练智能体](../../updates/2026-10-29/#workfactory) · 2026-10-29
-4. **可验证闭环供数**：递归训练应优先生成答案可由执行规则或逆向观测验证且可修复的任务；多步轨迹数据须将任务、成功规格与初始状态联合接地，并对中间动作做不变式校验而非只看最终成败；样本价值由外部验证而非模型自评裁决。
+4. **可验证闭环供数**：递归训练应优先生成答案可由执行规则或逆向观测验证且可修复的任务；多步轨迹数据须将任务、成功规格与初始状态联合接地，并对中间动作做不变式校验而非只看最终成败；样本价值由外部验证而非模型自评裁决，偏好对可用可编辑可执行程序构造，在代码层精确控制与校验差异、替代人工标注。
+   - [Code2Pref：视觉代码作偏好构建接口](../../updates/2026-12-30/#code2pref) · 2026-12-30
    - [TraceCraft：可执行环境轨迹合成与验证](../../updates/2026-12-25/#tracecraft) · 2026-12-25
    - [WitnessPlay：验证器反事实变异自博弈](../../updates/2026-12-22/#witnessplay) · 2026-12-22
    - [EVERA：可验证经验驱动的免数据自进化](../../updates/2026-12-22/#evera) · 2026-12-22
@@ -197,6 +198,7 @@ toc = true
     - [Concise-9B：去除推理轨迹中的冗余思考](../../updates/2026-11-06/#concise-9b) · 2026-11-06
     - [LoCo：基于本地偏好学习的推理压缩](../../updates/2026-11-05/#loco) · 2026-11-05
 13. **先修监督分布失配**：稀缺或蒸馏监督应落在学生可恢复的分布，并保护学生已验证正确的决策；可用相关易题、前置任务、可教前缀或环境校准提高效率。
+    - [OmniStream：全模态多轮语音交互适配](../../updates/2026-12-30/#omnistream) · 2026-12-30
     - [SkipBand：跳过最难题的数据选择](../../updates/2026-12-19/#skipband) · 2026-12-19
     - [MinCPSD：最小对比式在策略自蒸馏](../../updates/2026-12-16/#mincpsd) · 2026-12-16
     - [SSA：选择性自锚定蒸馏](../../updates/2026-12-03/#ssa) · 2026-12-03
@@ -233,7 +235,7 @@ toc = true
     - [PhysLoop：以 LLM 物理认知驱动视频生成模型自我改进](../../updates/2026-11-14/#physloop-llm) · 2026-11-14
     - [EDGAR：以合成失败样本高效优化高斯化身](../../updates/2026-11-08/#edgar) · 2026-11-08
     - [PROVE：自博弈视觉-语言验证器的组合理解训练](../../updates/2026-11-06/#prove) · 2026-11-06
-<!-- experience-seen: 2026-12-19/davinci-searcher 2026-12-19/evosynth 2026-12-19/filter-learn-anchor 2026-12-19/iap 2026-12-19/skipband 2026-12-22/dovas 2026-12-22/evera 2026-12-22/item-67 2026-12-22/rte 2026-12-22/web2longtraj 2026-12-22/witnessplay 2026-12-25/tracecraft 2026-12-26/brit -->
+<!-- experience-seen: 2026-12-25/tracecraft 2026-12-26/brit 2026-12-30/code2pref 2026-12-30/omnistream -->
 <!-- research-experience:end -->
 
 ## 相关工作

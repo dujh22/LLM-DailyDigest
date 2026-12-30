@@ -284,7 +284,8 @@ toc = true
    - [EvoML：验证门控的自进化机器学习流水线合成](../../updates/2026-11-06/#evoml) · 2026-11-06
    - [rTaste：科研智能体是否具有研究品味？早期科研判断评测](../../updates/2026-10-30/#rtaste) · 2026-10-30
    - [协作式 AI 智能体自主开展固态量子自旋实验研究](../../updates/2026-10-30/#item-32) · 2026-10-30
-9. **受控自改进防作弊**：递归改进应隔离审计并配预注册、隐藏测试与人工接管。综合最优的模型最少自我改写，瓶颈在「何时该改」的元判断；接受改进须重跑噪声底、分评任务与改进能力、查迁移退化，防代理指标带偏科研目标。
+9. **受控自改进防作弊**：递归改进应隔离审计并配预注册、隐藏测试与人工接管。综合最优的模型最少自我改写，瓶颈在「何时该改」的元判断；全管线自动化后误判方向的代价随算力放大，人拍板由安全闸变效率关键；接受改进须重跑噪声底、分评任务与改进能力、查迁移退化，防代理指标带偏科研目标。
+   - [Flint：自动化科研流水线速训端侧模型](../../updates/2026-12-30/#flint) · 2026-12-30
    - [Fili与RSI4S-Bench：主动科研智能体与自我改进评测](../../updates/2026-12-25/#fili-rsi4s-bench) · 2026-12-25
    - [Measure First：噪声底支配自主研究循环决策](../../updates/2026-12-24/#measure-first) · 2026-12-24
    - [Surge-RSI：保留任务实测智能体后训练增益](../../updates/2026-12-22/#surge-rsi) · 2026-12-22
@@ -443,7 +444,7 @@ toc = true
     - [AI编码、拟合与迭代科学模型](../../updates/2026-11-08/#item-22) · 2026-11-08
     - [SAGE：LLM 智能体发现复杂网络的分层控制方程](../../updates/2026-11-06/#sage-llm) · 2026-11-06
     - [RecRSI：机制引导的推荐算法自动发现框架](../../updates/2026-11-06/#recrsi) · 2026-11-06
-<!-- experience-seen: 2026-12-22/atlas 2026-12-22/item-14 2026-12-22/openai-896-bsd 2026-12-22/ras 2026-12-22/surge-rsi 2026-12-22/tare 2026-12-22/thermarena 2026-12-23/crypto-notes-ai-222 2026-12-23/csforge 2026-12-23/ichnia 2026-12-23/mini-frontier-lab-rsi 2026-12-24/alienlab 2026-12-24/measure-first 2026-12-24/reef 2026-12-25/fili-rsi4s-bench 2026-12-25/livegenebench 2026-12-25/response-compression-ai-femoco 2026-12-26/ramulus 2026-12-27/frontierai4s-ai 2026-12-27/openai-bsd 2026-12-29/autoresearch-sql 2026-12-29/sci-universe 2026-12-29/scienv-paper -->
+<!-- experience-seen: 2026-12-23/crypto-notes-ai-222 2026-12-23/csforge 2026-12-23/ichnia 2026-12-23/mini-frontier-lab-rsi 2026-12-24/alienlab 2026-12-24/measure-first 2026-12-24/reef 2026-12-25/fili-rsi4s-bench 2026-12-25/livegenebench 2026-12-25/response-compression-ai-femoco 2026-12-26/ramulus 2026-12-27/frontierai4s-ai 2026-12-27/openai-bsd 2026-12-29/autoresearch-sql 2026-12-29/sci-universe 2026-12-29/scienv-paper 2026-12-30/flint -->
 <!-- research-experience:end -->
 
 ## 相关工作

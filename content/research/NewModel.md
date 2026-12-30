@@ -131,7 +131,8 @@ toc = true
    - [Mistral 开放 1T 参数旗舰模型 Large 4 权重](../../updates/2026-10-30/#mistral-1t-large-4) · 2026-10-30
    - [扩散智能发布350亿参数Agent模型Clover-35B-A3B](../../updates/2026-10-30/#350-agent-clover-35b-a3b) · 2026-10-30
    - [蚂蚁百灵开源面向 Personal Agent 的 Ling-3.1-flash-1019](../../updates/2026-10-29/#personal-agent-ling-3-1-flash-1019) · 2026-10-29
-3. **动态分配推理计算**：低延迟模型应按输入、词元、步骤或任务时长动态分配计算，并并行独立工具调用。流式生成须分开评测首包延迟与持续流畅度；长任务可拆为实时前台和异步后台。
+3. **动态分配推理计算**：低延迟模型按输入、词元、步骤或任务时长动态分配计算，并行独立工具调用。流式须分测首包延迟与流畅度；长任务拆为前台与异步后台；全双工以统一因果时间轴对齐听、说、委派，胜过逐模块提速。
+   - [LLaDA3.0-Live：全双工语音对话与任务委派](../../updates/2026-12-30/#llada3-0-live) · 2026-12-30
    - [LIVoice-Simul：读写决策式流式语音翻译](../../updates/2026-12-19/#livoice-simul) · 2026-12-19
    - [StreamJIT：双工推理提前备答](../../updates/2026-12-15/#streamjit) · 2026-12-15
    - [GPT-6.3 Astra：原生音视频与持续推理](../../updates/2026-12-15/#gpt-6-3-astra) · 2026-12-15
@@ -414,7 +415,7 @@ toc = true
     - [商汤开源循环架构模型 SenseNova Loop-9B-Preview](../../updates/2026-11-03/#sensenova-loop-9b-preview) · 2026-11-03
     - [LARC：统一多模态模型的连续空间潜在推理](../../updates/2026-11-03/#larc) · 2026-11-03
     - [Mistral发布万亿参数开放权重模型Large 4](../../updates/2026-10-31/#mistral-large-4) · 2026-10-31
-<!-- experience-seen: 2026-12-22/claude-5-6 2026-12-22/halo 2026-12-22/intellect-4 2026-12-24/glm-5-4 2026-12-24/loop-rsi 2026-12-24/nested-moe 2026-12-24/sensenova-decision-4b 2026-12-25/agent-venus-moe 2026-12-25/glm-5-4 2026-12-26/llava-onevision-2-5 2026-12-26/mka 2026-12-27/openai-bsd 2026-12-29/apus-reflex4-10m 2026-12-29/asm 2026-12-29/basil-1b 2026-12-29/skydive-duo -->
+<!-- experience-seen: 2026-12-24/glm-5-4 2026-12-24/loop-rsi 2026-12-24/nested-moe 2026-12-24/sensenova-decision-4b 2026-12-25/agent-venus-moe 2026-12-25/glm-5-4 2026-12-26/llava-onevision-2-5 2026-12-26/mka 2026-12-27/openai-bsd 2026-12-29/apus-reflex4-10m 2026-12-29/asm 2026-12-29/basil-1b 2026-12-29/skydive-duo 2026-12-30/llada3-0-live -->
 <!-- research-experience:end -->
 
 ## 相关工作

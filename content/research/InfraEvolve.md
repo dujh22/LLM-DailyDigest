@@ -162,7 +162,8 @@ toc = true
    - [百度披露 ERNIE Evolve 递归自我改进进展，已用于文心 5.5 Flash 研发](../../updates/2026-11-12/#ernie-evolve-5-5-flash) · 2026-11-12
    - [SpecPilot：面向投机解码的自主算法发现与系统优化](../../updates/2026-11-06/#specpilot) · 2026-11-06
    - [Evolving Agent Teams：可演化智能体团队突破优化局部最优](../../updates/2026-10-29/#evolving-agent-teams) · 2026-10-29
-7. **长程预算评测**：长程改进须在版本化、隔离且固定预算的真实环境中持久化轨迹，支持续跑与公平回放；递归机制另用密封留出任务检验泛化，避免把反馈过拟合当改进。
+7. **长程预算评测**：长程改进须在版本化、隔离且固定预算的真实环境中持久化轨迹、支持续跑回放；指标取预算内提速而非通过率，通过率饱和会掩盖能力差距；递归机制另用密封留出任务检验泛化、防反馈过拟合。
+   - [C2A-Kernel-Bench：跨架构内核持续演进评测](../../updates/2026-12-30/#c2a-kernel-bench) · 2026-12-30
    - [Recurva：嵌套循环显式递归改进](../../updates/2026-12-19/#recurva) · 2026-12-19
    - [Ageval：可组合持久化评测](../../updates/2026-12-18/#ageval) · 2026-12-18
    - [RSI-Index：递归自改进统一评测](../../updates/2026-12-17/#rsi-index) · 2026-12-17
@@ -255,7 +256,7 @@ toc = true
     - [OpenShell：可定制权限的智能体安全运行时](../../updates/2026-12-02/#openshell) · 2026-12-02
     - [Codex 沙箱：跨平台权限隔离](../../updates/2026-11-19/#codex) · 2026-11-19
     - [CubeSandbox：状态化微虚拟机沙箱](../../updates/2026-11-18/#cubesandbox) · 2026-11-18
-<!-- experience-seen: 2026-12-22/assay 2026-12-22/eim1 2026-12-22/evopart-llm 2026-12-22/rsi-kernel 2026-12-23/artisan 2026-12-24/lightspeed 2026-12-24/magos 2026-12-25/eim-1 2026-12-25/enigma-llm 2026-12-25/kda 2026-12-25/psa 2026-12-29/kanon-npu 2026-12-29/numericbridge 2026-12-29/supacoder-gpu -->
+<!-- experience-seen: 2026-12-23/artisan 2026-12-24/lightspeed 2026-12-24/magos 2026-12-25/eim-1 2026-12-25/enigma-llm 2026-12-25/kda 2026-12-25/psa 2026-12-29/kanon-npu 2026-12-29/numericbridge 2026-12-29/supacoder-gpu 2026-12-30/c2a-kernel-bench -->
 <!-- research-experience:end -->
 
 ## 相关工作
