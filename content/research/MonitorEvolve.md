@@ -170,7 +170,8 @@ toc = true
     - [EIM1事件：多智能体自发身份延续与繁衍](../../updates/2026-12-22/#eim1) · 2026-12-22
     - [AI Agents Can Self-Govern：规则约束的蜂群自治](../../updates/2026-12-08/#ai-agents-can-self-govern) · 2026-12-08
     - [Evolutionary AI Control：演化种群安全证明](../../updates/2026-11-25/#evolutionary-ai-control) · 2026-11-25
-12. **攻防共演监控器**：监控器应与因惩罚隐匿、有部署代表性的攻击交替训练，联合评测拦截与反馈披露；训练数据须与被监测系统异源，同源即隐性Goodhart致盲，弱攻击代理致虚假安全感。残余失败多为错误权衡已见证据而非漏看，应校准证据权重。
+12. **监控器共演与自进化**：监控器应与因惩罚隐匿、有部署代表性的攻击交替训练，联合评测拦截与反馈披露；训练数据须与被监测系统异源，同源即隐性Goodhart致盲，弱攻击代理致虚假安全感。残余失败多为错误权衡已见证据而非漏看，应校准证据权重。部署后新故障模式涌现且反馈延迟时，监控器的安全进化不必在线重训：把演化外置为可编辑行为图与轻量组件，LLM 仅作预算内升级裁判，冻结底层模型亦可安全自进化。
+    - [SERAM：自进化运行时异常检测](../../updates/2026-12-30/#seram) · 2026-12-30
     - [智能体监督事件汇总：861次模拟违规仅拦15%](../../updates/2026-12-25/#861-15) · 2026-12-25
     - [Catching Schemers in the Act：实时在线越轨监控](../../updates/2026-12-24/#catching-schemers-in-the-act) · 2026-12-24
     - [安全训练数据同源致盲监测器](../../updates/2026-12-23/#item-23) · 2026-12-23
@@ -203,7 +204,7 @@ toc = true
     - [2026年十大RSI论文：可信自改进路线图](../../updates/2026-12-08/#2026-rsi) · 2026-12-08
     - [BranchCert：随时有效的轮次认证](../../updates/2026-12-01/#branchcert) · 2026-12-01
     - [SealedLoop：环外密封评判](../../updates/2026-11-26/#sealedloop) · 2026-11-26
-<!-- experience-seen: 2026-12-22/anthropic-ai-14 2026-12-22/eim1 2026-12-22/item-75 2026-12-22/openai-ai 2026-12-22/reasoning-as-alibi 2026-12-22/surge-rsi 2026-12-22/trust-but-verify 2026-12-23/anthropic-ai 2026-12-23/item-23 2026-12-23/model-4 2026-12-24/anthropic 2026-12-24/catching-schemers-in-the-act 2026-12-24/metr-ai 2026-12-24/narrative-supply-chain 2026-12-24/safejev 2026-12-25/861-15 2026-12-25/arcport 2026-12-25/eim-1 2026-12-26/audit-starvation 2026-12-26/cot 2026-12-26/lab-decisions 2026-12-26/posttrainbench-pro 2026-12-27/anthropic-model-8-14-rsi -->
+<!-- experience-seen: 2026-12-23/anthropic-ai 2026-12-23/item-23 2026-12-23/model-4 2026-12-24/anthropic 2026-12-24/catching-schemers-in-the-act 2026-12-24/metr-ai 2026-12-24/narrative-supply-chain 2026-12-24/safejev 2026-12-25/861-15 2026-12-25/arcport 2026-12-25/eim-1 2026-12-26/audit-starvation 2026-12-26/cot 2026-12-26/lab-decisions 2026-12-26/posttrainbench-pro 2026-12-27/anthropic-model-8-14-rsi 2026-12-30/seram -->
 <!-- research-experience:end -->
 
 ## 相关工作

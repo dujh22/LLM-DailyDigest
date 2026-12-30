@@ -156,6 +156,7 @@ toc = true
    - [Decision 与 System One 模型的风湿病学准确率和校准评测](../../updates/2026-10-30/#decision-system-one) · 2026-10-30
    - [决策模型作为幻觉检测评判器](../../updates/2026-10-29/#item-65) · 2026-10-29
 5. **按需路由与程序搜索**：路由前先审计互补性、宿主能力与工作流，确认增益非评测噪声且可在线预测；升级看答案置信度，按净收益在风险、覆盖与预算下更新。切换可细到每轮，共享执行历史即保连贯。
+   - [GlotCrawl-60：决策模型驱动的低资源语言爬取](../../updates/2026-12-30/#glotcrawl-60) · 2026-12-30
    - [WorkX：按复杂度路由端云模型](../../updates/2026-12-24/#workx) · 2026-12-24
    - [Why LLM Routing Is Hard：专精增益三重校验](../../updates/2026-12-17/#why-llm-routing-is-hard) · 2026-12-17
    - [Nemotron 3.5 Decision：单次前向概率决策](../../updates/2026-12-17/#nemotron-3-5-decision) · 2026-12-17
@@ -272,7 +273,8 @@ toc = true
     - [Microsoft-Decision-1.1：校准置信度与弃权](../../updates/2026-11-18/#microsoft-decision-1-1) · 2026-11-18
     - [ZeroPoint：轻量级能量决策模型](../../updates/2026-11-12/#zeropoint) · 2026-11-12
     - [决策模型充当编程智能体策略门：显式边界提升风险检测并减少误报](../../updates/2026-11-06/#item-131) · 2026-11-06
-12. **结构化语义输入**：记忆按决策效用检索，长历史压入定长状态；固定预算驱逐评分先中和长度伪相关，再叠时序与语义信号。个体偏好用共享模型从少量选择推断，标签、工具与选项定义显式建模。
+12. **结构化语义输入**：记忆按决策效用检索，长历史压入定长状态；驱逐评分先中和长度伪相关再叠时序语义。个体偏好用共享模型从少量选择推断，标签、工具、选项及模型推不出的派生值须显式写出。
+    - [Jev：人类可读值弥合幻觉检测差距](../../updates/2026-12-30/#jev) · 2026-12-30
     - [Length+Temporal LRE：长度中和与时序语义驱逐](../../updates/2026-12-29/#length-temporal-lre) · 2026-12-29
     - [TFM-as-Policy：表格模型上下文策略学习](../../updates/2026-12-15/#tfm-as-policy) · 2026-12-15
     - [QBS：问句分解专家判断](../../updates/2026-12-12/#qbs) · 2026-12-12
@@ -330,7 +332,7 @@ toc = true
     - [RELOAD：通过层循环扩展类型化决策模型推理](../../updates/2026-11-08/#reload) · 2026-11-08
 15. **日志反馈校准**：只有已选动作反馈时，应采用适合日志化Bandit的评分规则训练决策头，避免把未观测候选当负例，并同步监控校准与选择性风险。
     - [基于日志化 Bandit 反馈学习校准决策头](../../updates/2026-11-13/#bandit) · 2026-11-13
-<!-- experience-seen: 2026-12-23/jev 2026-12-24/af-jev 2026-12-24/miniskydive 2026-12-24/safejev 2026-12-24/sensenova-decision-4b 2026-12-24/translate-and-refit 2026-12-24/workx 2026-12-25/itr 2026-12-25/sdd 2026-12-26/decibel 2026-12-26/s1skills 2026-12-29/apus-reflex4-10m 2026-12-29/length-temporal-lre 2026-12-30/decision-assistants 2026-12-30/speedcua -->
+<!-- experience-seen: 2026-12-23/jev 2026-12-24/af-jev 2026-12-24/miniskydive 2026-12-24/safejev 2026-12-24/sensenova-decision-4b 2026-12-24/translate-and-refit 2026-12-24/workx 2026-12-25/itr 2026-12-25/sdd 2026-12-26/decibel 2026-12-26/s1skills 2026-12-29/apus-reflex4-10m 2026-12-29/length-temporal-lre 2026-12-30/decision-assistants 2026-12-30/glotcrawl-60 2026-12-30/jev 2026-12-30/speedcua -->
 <!-- research-experience:end -->
 
 ## 相关工作

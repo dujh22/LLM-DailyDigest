@@ -89,6 +89,7 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
    - [WorkFactory：将职业意图转化为可执行任务以规模化训练智能体](../../updates/2026-10-29/#workfactory) · 2026-10-29
    - [The Trinity：能力驱动的多模态智能体递归自我改进](../../updates/2026-10-29/#the-trinity) · 2026-10-29
 2. **环境结构扩展**：数据扩展优先增加可测量行为、工具、任务与环境覆盖，保持真实状态依赖；难样本须在生成阶段保住，轨迹先行、精炼代过滤；小模型宜结构化工具封装，避免自由编程取证不稳。
+   - [SWE-Flip：补丁测试角色互换派生测试任务](../../updates/2026-12-30/#swe-flip) · 2026-12-30
    - [PostTrainBench-Pro：受控算力下的智能体后训练评测](../../updates/2026-12-26/#posttrainbench-pro) · 2026-12-26
    - [BRIT：轨迹先行、精炼代替过滤](../../updates/2026-12-26/#brit) · 2026-12-26
    - [PRIME：可编程物理世界多轮强化学习](../../updates/2026-12-22/#prime) · 2026-12-22
@@ -226,6 +227,7 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
    - [WorkRover：递归环境演化扩展长程协同智能体训练](../../updates/2026-10-30/#workrover) · 2026-10-30
    - [ConCal：通过续程共享校准长程智能体动作价值](../../updates/2026-10-29/#concal) · 2026-10-29
 6. **训练要素共演**：任务、观测、奖励、脚手架与状态管理应随策略能力共演；技能取舍须以同任务同策略带/不带配对对照评估，与任务难度解耦，逐步撤除可作课程信号。辅助预测与动作目标因果对齐并分开归一化。
+   - [SwitchPoint：反事实分支学策略切换时机](../../updates/2026-12-30/#switchpoint) · 2026-12-30
    - [RSI-Galaxy：智能体脚手架的演进与内化](../../updates/2026-12-26/#rsi-galaxy) · 2026-12-26
    - [GEAR：环境对齐评分规则协同演化](../../updates/2026-12-26/#gear) · 2026-12-26
    - [R²Orch：技能撤除驱动的递归自我对弈](../../updates/2026-12-23/#r-orch) · 2026-12-23
@@ -358,6 +360,8 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
     - [Trajectory2Gym：面向工具智能体的决策接地交互合成](../../updates/2026-11-03/#trajectory2gym) · 2026-11-03
     - [WorkFactory：将职业意图转化为可执行任务以规模化训练智能体](../../updates/2026-10-29/#workfactory) · 2026-10-29
 12. **递归更新审计**：每轮用隔离独立演化的黑盒考试、对照与轨迹审计查遗忘、操控、饱和与盲区；防污染须由训练基建事前拦截，事后审计已晚；敏感度与保护价值分估，不可信节点按规则选样审计。
+    - [TAM：梯度封顶防长尾知识坍缩](../../updates/2026-12-30/#tam) · 2026-12-30
+    - [ReAscent：蒸馏重启递归自我改进](../../updates/2026-12-30/#reascent) · 2026-12-30
     - [PostTrainBench-Pro：受控算力下的智能体后训练评测](../../updates/2026-12-26/#posttrainbench-pro) · 2026-12-26
     - [Sage Evolve：黑盒动态观测自进化](../../updates/2026-12-17/#sage-evolve) · 2026-12-17
     - [Who Selects?：轨迹筛选隐蔽操控](../../updates/2026-12-16/#who-selects) · 2026-12-16
@@ -412,6 +416,7 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
     - [BuggyMLE：可控注错扩展工程难度](../../updates/2026-11-20/#buggymle) · 2026-11-20
     - [终端长程任务的真实深度测量与合成](../../updates/2026-11-03/#item-30) · 2026-11-03
 15. **部署经验飞轮**：真实执行经验按后续增益策展，验证修复后分阶段再训练成飞轮；动力学漂移用无奖励交互适应。存参数或外置脚手架逐批实测择优；内化经安全门控，时机看修正可实现性与跨查询一致性。
+    - [MemDist：记忆引导式自蒸馏](../../updates/2026-12-30/#memdist) · 2026-12-30
     - [RSI-Galaxy：智能体脚手架的演进与内化](../../updates/2026-12-26/#rsi-galaxy) · 2026-12-26
     - [SCALE：技能-策略协同演化](../../updates/2026-12-22/#scale) · 2026-12-22
     - [Latch：选择性演化时机预测](../../updates/2026-12-22/#latch) · 2026-12-22
@@ -436,7 +441,7 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
     - [NorthCUA：以规模化经验加速计算机操作智能体](../../updates/2026-11-04/#northcua) · 2026-11-04
     - [CUA-Master：开放世界双循环递归改进计算机使用智能体](../../updates/2026-11-04/#cua-master) · 2026-11-04
     - [百度搜索通过在线反馈闭环实现递归自我进化](../../updates/2026-11-01/#item-1) · 2026-11-01
-<!-- experience-seen: 2026-12-23/r-orch 2026-12-24/aurorua 2026-12-24/egas 2026-12-24/focalrl 2026-12-24/learning-to-surpass 2026-12-24/vivid 2026-12-25/ace 2026-12-25/cdup 2026-12-25/learning-at-the-frontier 2026-12-25/s1bylsense-s1 2026-12-25/tracecraft 2026-12-26/brit 2026-12-26/finbace 2026-12-26/gear 2026-12-26/item-23 2026-12-26/posttrainbench-pro 2026-12-26/rsi-galaxy 2026-12-28/rl-rlhf-kimi-k3 2026-12-29/dr-scout 2026-12-29/rica 2026-12-29/supacoder-gpu 2026-12-30/chronicle 2026-12-30/speedcua -->
+<!-- experience-seen: 2026-12-23/r-orch 2026-12-24/aurorua 2026-12-24/egas 2026-12-24/focalrl 2026-12-24/learning-to-surpass 2026-12-24/vivid 2026-12-25/ace 2026-12-25/cdup 2026-12-25/learning-at-the-frontier 2026-12-25/s1bylsense-s1 2026-12-25/tracecraft 2026-12-26/brit 2026-12-26/finbace 2026-12-26/gear 2026-12-26/item-23 2026-12-26/posttrainbench-pro 2026-12-26/rsi-galaxy 2026-12-28/rl-rlhf-kimi-k3 2026-12-29/dr-scout 2026-12-29/rica 2026-12-29/supacoder-gpu 2026-12-30/chronicle 2026-12-30/memdist 2026-12-30/reascent 2026-12-30/speedcua 2026-12-30/swe-flip 2026-12-30/switchpoint 2026-12-30/tam -->
 <!-- research-experience:end -->
 
 ## 相关工作

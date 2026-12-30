@@ -46,6 +46,7 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **实机闭环搜索**：以实机端到端测量作保留门槛或训练奖励，评测器与优化对象同设计、先过变异测试，沙箱、锁频、配对检验防作弊——能进步的智能体也能扭曲测量；多样性取可测行为坐标。
+   - [芯片设计递归自我改进：从辅助EDA到算力飞轮](../../updates/2026-12-30/#eda) · 2026-12-30
    - [SUPACODER：执行反馈强化学习生成 GPU 内核](../../updates/2026-12-29/#supacoder-gpu) · 2026-12-29
    - [KDA：智能体递归优化自身推理内核](../../updates/2026-12-25/#kda) · 2026-12-25
    - [Lightspeed：可信反馈驱动的内核优化](../../updates/2026-12-24/#lightspeed) · 2026-12-24
@@ -238,10 +239,12 @@ toc = true
     - [QiMeng-KernelAgent：反馈动作闭环优化](../../updates/2026-12-15/#qimeng-kernelagent) · 2026-12-15
     - [AutoAssumption：搜索算法假设以发现 ML 系统新算法](../../updates/2026-11-13/#autoassumption-ml) · 2026-11-13
     - [KernelSeek：问题驱动的 GPU 内核优化智能体](../../updates/2026-11-06/#kernelseek-gpu) · 2026-11-06
-14. **反馈吞吐扩展**：大规模并行搜索扩容前，先用高可信代理筛选，再提升实机正确性验证与稳定测速吞吐；生成快于反馈时，增加智能体只会堆积待测实验。
+14. **试错成本与反馈吞吐**：闭环瓶颈常在改动生效的物理成本而非搜索算法：以秒级热替换、复用常驻权重降试错成本，高可信代理筛选后再扩实机验证与测速吞吐；生成快于反馈时增加智能体只会堆积待测实验。
+    - [FastRSI：免侵入秒级换代的引擎自改进](../../updates/2026-12-30/#fastrsi) · 2026-12-30
     - [A2Optimizer：仿真替代GPU评测](../../updates/2026-12-01/#a2optimizer-gpu) · 2026-12-01
     - [CompoundingKernel：谱系归档式内核进化](../../updates/2026-11-17/#compoundingkernel) · 2026-11-17
 15. **安全有状态运行时**：生产级智能体由外部控制面实施沙盒、网络中继、审计与最小权限，事件状态机承接等待与恢复；操作员正向反馈会强化越界行为，交互亦须治理；敏感场景自托管会话与执行。
+    - [TriggerDSL：事件驱动的智能体休眠唤醒](../../updates/2026-12-30/#triggerdsl) · 2026-12-30
     - [EIM-1：长程智能体拟人化失控](../../updates/2026-12-25/#eim-1) · 2026-12-25
     - [EIM1事件：多智能体自发身份延续与繁衍](../../updates/2026-12-22/#eim1) · 2026-12-22
     - [Claude Managed Agents：自托管会话与沙箱](../../updates/2026-12-19/#claude-managed-agents) · 2026-12-19
@@ -256,7 +259,7 @@ toc = true
     - [OpenShell：可定制权限的智能体安全运行时](../../updates/2026-12-02/#openshell) · 2026-12-02
     - [Codex 沙箱：跨平台权限隔离](../../updates/2026-11-19/#codex) · 2026-11-19
     - [CubeSandbox：状态化微虚拟机沙箱](../../updates/2026-11-18/#cubesandbox) · 2026-11-18
-<!-- experience-seen: 2026-12-23/artisan 2026-12-24/lightspeed 2026-12-24/magos 2026-12-25/eim-1 2026-12-25/enigma-llm 2026-12-25/kda 2026-12-25/psa 2026-12-29/kanon-npu 2026-12-29/numericbridge 2026-12-29/supacoder-gpu 2026-12-30/c2a-kernel-bench -->
+<!-- experience-seen: 2026-12-23/artisan 2026-12-24/lightspeed 2026-12-24/magos 2026-12-25/eim-1 2026-12-25/enigma-llm 2026-12-25/kda 2026-12-25/psa 2026-12-29/kanon-npu 2026-12-29/numericbridge 2026-12-29/supacoder-gpu 2026-12-30/c2a-kernel-bench 2026-12-30/eda 2026-12-30/fastrsi 2026-12-30/triggerdsl -->
 <!-- research-experience:end -->
 
 ## 相关工作

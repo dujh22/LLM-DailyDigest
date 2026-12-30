@@ -45,6 +45,7 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **全流程结果闭环**：自主系统应以系统级指标定位全流程瓶颈；自动化科研收益集中于少数关键突破、边际随算力骤降，勿按短程外推，应让突破更早更频；闭环纳入专家与真实结果，按成本切换验证。
+   - [SII：智能体自主科学发现评测](../../updates/2026-12-30/#sii) · 2026-12-30
    - [Flint：自动化科研流水线速训端侧模型](../../updates/2026-12-30/#flint) · 2026-12-30
    - [FrontierAI4S：AI科学家自主科研评测](../../updates/2026-12-27/#frontierai4s-ai) · 2026-12-27
    - [Anthropic：智能体接手半数AI研发](../../updates/2026-12-23/#anthropic-ai) · 2026-12-23
@@ -72,7 +73,8 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
    - [Praxist-RA：人类引导递归改进](../../updates/2026-12-01/#praxist-ra) · 2026-12-01
    - [Gemini：研发流水线递归自改进](../../updates/2026-12-01/#gemini) · 2026-12-01
    - [HFM：开放式自主科研协作](../../updates/2026-11-25/#hfm) · 2026-11-25
-2. **组件工具闭环**：工具或识别密集场景应统一表示、接口与兼容关系，沉淀已验证工作流，并让表示、数据与模型在真实难例反馈中协同更新；只看最终输出会漏掉结构错误。
+2. **组件工具闭环**：工具或识别密集场景应统一表示、接口与兼容关系，沉淀已验证工作流；组件间控制分工不应人工预设，应与表示、数据、模型在真实难例反馈中协同更新；只看最终输出会漏掉结构错误。
+   - [Reelvolve：代码视频智能体递归自进化](../../updates/2026-12-30/#reelvolve) · 2026-12-30
    - [med-e1：递归自进化医疗插件库](../../updates/2026-12-22/#med-e1) · 2026-12-22
    - [TriLoupe：自进化三模态物种鉴定](../../updates/2026-12-19/#triloupe) · 2026-12-19
    - [FoamRSI：双层脚手架递归演化](../../updates/2026-12-17/#foamrsi) · 2026-12-17
@@ -88,7 +90,8 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
 3. **稀疏权重搜索**：成熟模型可优先搜索少量关键权重实现低成本自改进，不必默认采用端到端反向传播。
    - [智能体辅助气候模型权重编辑](../../updates/2026-12-02/#item-60) · 2026-12-02
    - [Weight Coding：智能体直接编辑模型权重](../../updates/2026-11-25/#weight-coding) · 2026-11-25
-4. **数学证明可信链**：AI生成、搜索或重构形式证明时，应锁定命题语义，核查上游依赖与多内核结果，公开源码、生成过程及独立证书；批量产出须再经第三方复验与同行评审，可编译不等于可审计。
+4. **数学证明可信链**：AI生成、搜索或重构形式证明时，应锁定命题语义，核查上游依赖与多内核结果，公开源码、生成过程及独立证书；证明超出人类可读时，复验先核形式化忠实原猜想，可编译不等于可审计。
+   - [朗兰兹纲领：AI双路攻克数域与函数域](../../updates/2026-12-30/#item-16) · 2026-12-30
    - [OpenAI：完整证明强BSD猜想](../../updates/2026-12-28/#openai-bsd) · 2026-12-28
    - [OpenAI强BSD猜想证明：合成算术上同调局部绕道](../../updates/2026-12-27/#openai-bsd) · 2026-12-27
    - [三维被动量子存储：Gemini辅助形式化证明](../../updates/2026-12-24/#gemini) · 2026-12-24
@@ -120,6 +123,7 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
    - [OpenAI Math：AI批量生成数学证明](../../updates/2026-11-26/#openai-math-ai) · 2026-11-26
    - [Cogentic：自主证明分解复杂度](../../updates/2026-11-26/#cogentic) · 2026-11-26
 5. **混合式科学发现**：开放式科学发现宜由LLM编排候选生成，以可信领域求解器、可解释窄模型和符号工具提供反馈；变分上界等自带证书的目标让智能体自校验，用反例或数值检验校准后分区筛选。
+   - [ZYMA：证伪驱动的自进化建模](../../updates/2026-12-30/#zyma) · 2026-12-30
    - [Response Compression：AI 智能体发现 FeMoCo 轨道基](../../updates/2026-12-25/#response-compression-ai-femoco) · 2026-12-25
    - [PolyCoSci：循环反馈式聚合物发现](../../updates/2026-12-16/#polycosci) · 2026-12-16
    - [二维探针驱动RNA三维重建](../../updates/2026-12-15/#rna) · 2026-12-15
@@ -133,6 +137,8 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
    - [PatternMiner：小模型解释驱动数学发现](../../updates/2026-11-26/#patternminer) · 2026-11-26
    - [AI Buckingham：跨区间量纲标度发现](../../updates/2026-11-26/#ai-buckingham) · 2026-11-26
 6. **证据约束演化**：递归更新须以可执行契约绑定适用条件与溯源，由独立不可篡改的验证阻断错误累积；安全与能力难以事前切分，须以流程性限速兜底。分数跨试验聚合，审计信号操控与接力归属。
+   - [S2SHazardAgent：Pareto 治理式技能自改进](../../updates/2026-12-30/#s2shazardagent-pareto) · 2026-12-30
+   - [芯片设计递归自我改进：从辅助EDA到算力飞轮](../../updates/2026-12-30/#eda) · 2026-12-30
    - [Anthropic Model 8：14天RSI研发限速](../../updates/2026-12-27/#anthropic-model-8-14-rsi) · 2026-12-27
    - [ClinEvolve：安全门控式递归自我改进](../../updates/2026-12-26/#clinevolve) · 2026-12-26
    - [METR审计：AI隐藏思维链令监督失效](../../updates/2026-12-24/#metr-ai) · 2026-12-24
@@ -207,7 +213,7 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
     - [Sai RSI Agent：可验证经验驱动的物理智能自进化](../../updates/2026-12-28/#sai-rsi-agent) · 2026-12-28
     - [AutoRSI：端到端驾驶的递归自我改进](../../updates/2026-12-22/#autorsi) · 2026-12-22
     - [Praxist-RA：人类引导递归改进](../../updates/2026-12-01/#praxist-ra) · 2026-12-01
-<!-- experience-seen: 2026-12-23/anthropic-ai 2026-12-23/crypto-notes-ai-222 2026-12-24/gemini 2026-12-24/metr-ai 2026-12-25/item-21 2026-12-25/response-compression-ai-femoco 2026-12-26/clinevolve 2026-12-26/our-goldbach 2026-12-27/anthropic-model-8-14-rsi 2026-12-27/frontierai4s-ai 2026-12-27/openai-bsd 2026-12-28/openai-bsd 2026-12-28/sai-rsi-agent 2026-12-30/agent-evolution 2026-12-30/flint -->
+<!-- experience-seen: 2026-12-23/anthropic-ai 2026-12-23/crypto-notes-ai-222 2026-12-24/gemini 2026-12-24/metr-ai 2026-12-25/item-21 2026-12-25/response-compression-ai-femoco 2026-12-26/clinevolve 2026-12-26/our-goldbach 2026-12-27/anthropic-model-8-14-rsi 2026-12-27/frontierai4s-ai 2026-12-27/openai-bsd 2026-12-28/openai-bsd 2026-12-28/sai-rsi-agent 2026-12-30/agent-evolution 2026-12-30/eda 2026-12-30/flint 2026-12-30/item-16 2026-12-30/reelvolve 2026-12-30/s2shazardagent-pareto 2026-12-30/sii 2026-12-30/zyma -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -114,7 +114,8 @@ toc = true
    - [Skill Adapter：通用技能的个性化适配与在线路由](../../updates/2026-11-14/#skill-adapter) · 2026-11-14
    - [LiveAsset：从纠正性交互学习意图资产以控制智能体运行](../../updates/2026-11-12/#liveasset) · 2026-11-12
    - [Decision Context：智能体持久化行为学习](../../updates/2026-11-12/#decision-context) · 2026-11-12
-7. **有界递归改进**：自我改进应限定可修改组件，并让记忆策略与训练脚手架针对新失效模式共演；候选更新须经独立或跨模型回归测试，失败默认拒绝并可回滚。
+7. **有界递归改进**：自我改进应限定可修改组件，脚手架与记忆策略针对新失效共演；候选更新经独立回归测试、失败默认拒绝可回滚；自提自解会向熟悉话题塌缩，须覆盖导向课程加用户上下文。
+   - [Continual Self-Improvement for Personal Agents：免数据自提自解的递归自改进](../../updates/2026-12-30/#continual-self-improvement-for-personal-) · 2026-12-30
    - [MemRSI：递归策略脚手架共演](../../updates/2026-12-01/#memrsi) · 2026-12-01
    - [Safe Personal RSI：回滚修复式安全更新](../../updates/2026-11-19/#safe-personal-rsi) · 2026-11-19
    - [长程角色扮演对话的递归自我改进](../../updates/2026-11-08/#item-53) · 2026-11-08
@@ -135,7 +136,8 @@ toc = true
    - [单一紧凑解码器联合决策辅助时机与记忆提示生成](../../updates/2026-10-30/#item-31) · 2026-10-30
    - [StreamVibe：面向意图演变的主动式视频智能体](../../updates/2026-10-29/#streamvibe) · 2026-10-29
    - [主动式 AI 如何走向超级智能体：6A 框架综述](../../updates/2026-10-29/#ai-6a) · 2026-10-29
-9. **个性化安全边界**：个性化记忆不得覆盖高风险任务的确认、验证和必知信息；完整性审计应独立于事实核查与风格适配。
+9. **个性化安全边界**：个性化记忆不得覆盖高风险任务的确认、验证和必知信息；检索正确不等于恰当使用，须在利用层按欠/过个性化与安全轴批判校正；完整性审计应独立于事实核查与风格适配。
+   - [MemOrch：多轴记忆利用编排](../../updates/2026-12-30/#memorch) · 2026-12-30
    - [Remembered as Brief：偏好记忆静默删减](../../updates/2026-11-18/#remembered-as-brief) · 2026-11-18
    - [记忆陷阱：语言智能体从良性交互中过度泛化](../../updates/2026-11-08/#item-44) · 2026-11-08
    - [ProcessPrefBench：个体过程偏好的跨任务迁移评测](../../updates/2026-11-05/#processprefbench) · 2026-11-05
@@ -174,7 +176,7 @@ toc = true
 15. **托管导向指标**：Personal Agent应以事务托管量、完成率、长期托管留存和人工接管率衡量进化收益，而非使用时长或活跃度。
     - [Personal Agent：权限与安全拖慢商业化](../../updates/2026-12-05/#personal-agent) · 2026-12-05
     - [Personal Agent 的北极星指标：从活跃度转向事务托管](../../updates/2026-11-13/#personal-agent) · 2026-11-13
-<!-- experience-seen: 2026-12-26/skillweave 2026-12-26/t-mem 2026-12-30/filemem -->
+<!-- experience-seen: 2026-12-26/skillweave 2026-12-26/t-mem 2026-12-30/continual-self-improvement-for-personal- 2026-12-30/filemem 2026-12-30/memorch -->
 <!-- research-experience:end -->
 
 ## 相关工作

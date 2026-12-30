@@ -180,6 +180,7 @@ toc = true
    - [MemSteer：从用户历史生成监督信号以优化智能体记忆](../../updates/2026-10-30/#memsteer) · 2026-10-30
    - [ProactMem：面向事件驱动 LLM 智能体的主动记忆](../../updates/2026-10-29/#proactmem-llm) · 2026-10-29
 4. **可恢复记忆压缩**：压缩补不回选择遗漏，完备性宜逐级查询认证；压缩损失多源于结构漂移而非信息量，留删宜为可追踪图编辑，分离原始证据与可恢复索引，保留簇间关系、规则身份与依赖闭包。
+   - [MemGist：混合表征的自主记忆管理](../../updates/2026-12-30/#memgist) · 2026-12-30
    - [FileMem：多保真度个人文件记忆](../../updates/2026-12-30/#filemem) · 2026-12-30
    - [Super-Mem：结构保持式长期记忆](../../updates/2026-12-26/#super-mem) · 2026-12-26
    - [Glass-Box：图编辑式透明记忆压缩](../../updates/2026-12-26/#glass-box) · 2026-12-26
@@ -361,6 +362,7 @@ toc = true
    - [ReScopeBench：演化环境中的智能体经验生命周期评测](../../updates/2026-11-06/#rescopebench) · 2026-11-06
    - [Meta提出路由式持续学习架构Routed CL](../../updates/2026-11-03/#meta-routed-cl) · 2026-11-03
 8. **双时标记忆协同**：易变状态与证据宜留在外部快记忆，稳定规律经学习价值筛选固化入慢状态或参数；持续写入须解耦修订方向与强度，保持有界更新、正遗忘与秩监测，防跨会话干扰和静默坍缩。
+   - [MemDist：记忆引导式自蒸馏](../../updates/2026-12-30/#memdist) · 2026-12-30
    - [MKA：训练期纠偏保护早期写入](../../updates/2026-12-26/#mka) · 2026-12-26
    - [VIVID：细粒度轨迹记忆自蒸馏](../../updates/2026-12-24/#vivid) · 2026-12-24
    - [Duo-NTK：双域分工式KV记忆压缩](../../updates/2026-12-24/#duo-ntk-kv) · 2026-12-24
@@ -404,6 +406,8 @@ toc = true
    - [TTME：测试时记忆演化以更低成本助力科学发现](../../updates/2026-10-29/#ttme) · 2026-10-29
    - [Select-TTT：查询条件化的选择性快速权重更新](../../updates/2026-10-29/#select-ttt) · 2026-10-29
 9. **记忆策略自动优化**：记忆策略可联合学习、程序搜索或分别蒸馏；奖励宜锚定操作后保留态的可答性而非检索命中；单样本优化宜聚合跨轮重复错误降噪，脚手架须随失效模式演化，组合前验证接口。
+   - [MemSP：自博弈训练长期记忆智能体](../../updates/2026-12-30/#memsp) · 2026-12-30
+   - [MemGist：混合表征的自主记忆管理](../../updates/2026-12-30/#memgist) · 2026-12-30
    - [MemoraX W1：两阶段RL专用记忆写入器](../../updates/2026-12-24/#memorax-w1-rl) · 2026-12-24
    - [Messi：记忆保留态信用分配](../../updates/2026-12-22/#messi) · 2026-12-22
    - [MemVista：误差驱动的用户记忆演化](../../updates/2026-12-22/#memvista) · 2026-12-22
@@ -488,6 +492,7 @@ toc = true
     - [Memory Tax：剖析智能体记忆的净价值](../../updates/2026-10-29/#memory-tax) · 2026-10-29
     - [ETAMem：面向长期对话智能体的异构记忆解耦与对齐](../../updates/2026-10-29/#etamem) · 2026-10-29
 11. **跨模型记忆接口**：将经验状态与宿主模型解耦，并记录变更理由、效果、适配边界与验证环境，可使长期记忆跨数据集与模型迁移而无需重建；宿主冻结时，自改进可全由外挂记忆与离线规则演化承担。
+    - [MemDist：记忆引导式自蒸馏](../../updates/2026-12-30/#memdist) · 2026-12-30
     - [EvoPMG-Nav：物理记忆图上的递归自改进导航](../../updates/2026-12-29/#evopmg-nav) · 2026-12-29
     - [Experience-Guided Behavior Adaptation：不确定性感知经验复用](../../updates/2026-12-24/#experience-guided-behavior-adaptation) · 2026-12-24
     - [HarnessKG：知识超图记忆演化](../../updates/2026-12-15/#harnesskg) · 2026-12-15
@@ -504,6 +509,7 @@ toc = true
     - [SUMONE：即插即用智能体记忆摘要器](../../updates/2026-11-06/#sumone) · 2026-11-06
     - [ModelBlaster：跨模型、内核与硬件后端的学习增强优化智能体](../../updates/2026-11-06/#modelblaster) · 2026-11-06
 12. **评测链路校准**：记忆评测应分解查询规划—写入—保留—检索—使用—执行，以查询条件化直测与存储审计区分可解码与实际使用；总分混并失败类型，排名受基准构成主导，长周期以结果验真。
+    - [MemOrch：多轴记忆利用编排](../../updates/2026-12-30/#memorch) · 2026-12-30
     - [EgoSandbox：可组合日常经历的记忆基准](../../updates/2026-12-29/#egosandbox) · 2026-12-29
     - [Cognoscenti：共享记忆四维信任评测](../../updates/2026-12-26/#cognoscenti) · 2026-12-26
     - [Rashomon Recall：基准决定记忆系统胜负](../../updates/2026-12-22/#rashomon-recall) · 2026-12-22
@@ -669,7 +675,7 @@ toc = true
     - [智能体需要睡眠吗？睡眠启发的记忆巩固](../../updates/2026-11-06/#item-129) · 2026-11-06
     - [Reglos：递归自我改进的自演化个人记忆智能体](../../updates/2026-11-05/#reglos) · 2026-11-05
     - [EvoGuard：缓解在线技能演化中的性能退化](../../updates/2026-11-05/#evoguard) · 2026-11-05
-<!-- experience-seen: 2026-12-23/ichnia 2026-12-23/taggraph-v2-5w 2026-12-24/beliefgraph 2026-12-24/dcb 2026-12-24/duo-ntk-kv 2026-12-24/experience-guided-behavior-adaptation 2026-12-24/item-34 2026-12-24/item-37 2026-12-24/memorax-w1-rl 2026-12-24/smash 2026-12-24/vivid 2026-12-25/adamem 2026-12-25/certified-escalation 2026-12-25/comate 2026-12-25/ema 2026-12-25/item-55 2026-12-25/mem-gepa 2026-12-25/memap 2026-12-25/pawl 2026-12-25/rmmmchm-rag 2026-12-25/session-master-kit 2026-12-26/cognoscenti 2026-12-26/glass-box 2026-12-26/memory-in-the-last-place 2026-12-26/mka 2026-12-26/super-mem 2026-12-26/t-mem 2026-12-29/egosandbox 2026-12-29/engram 2026-12-29/evopmg-nav 2026-12-29/length-temporal-lre 2026-12-29/pesto 2026-12-30/filemem -->
+<!-- experience-seen: 2026-12-23/ichnia 2026-12-23/taggraph-v2-5w 2026-12-24/beliefgraph 2026-12-24/dcb 2026-12-24/duo-ntk-kv 2026-12-24/experience-guided-behavior-adaptation 2026-12-24/item-34 2026-12-24/item-37 2026-12-24/memorax-w1-rl 2026-12-24/smash 2026-12-24/vivid 2026-12-25/adamem 2026-12-25/certified-escalation 2026-12-25/comate 2026-12-25/ema 2026-12-25/item-55 2026-12-25/mem-gepa 2026-12-25/memap 2026-12-25/pawl 2026-12-25/rmmmchm-rag 2026-12-25/session-master-kit 2026-12-26/cognoscenti 2026-12-26/glass-box 2026-12-26/memory-in-the-last-place 2026-12-26/mka 2026-12-26/super-mem 2026-12-26/t-mem 2026-12-29/egosandbox 2026-12-29/engram 2026-12-29/evopmg-nav 2026-12-29/length-temporal-lre 2026-12-29/pesto 2026-12-30/filemem 2026-12-30/memdist 2026-12-30/memgist 2026-12-30/memorch 2026-12-30/memsp -->
 <!-- research-experience:end -->
 
 ## 相关工作

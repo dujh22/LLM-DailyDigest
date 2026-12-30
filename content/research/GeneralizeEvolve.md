@@ -150,6 +150,7 @@ toc = true
    - [Google「睡眠框架」缓解大模型灾难性遗忘](../../updates/2026-10-31/#google) · 2026-10-31
    - [Google 为大模型引入「睡眠」机制，缓解灾难性遗忘](../../updates/2026-10-30/#google) · 2026-10-30
 5. **选择性自训练适应**：测试时更新须先元训练可从纠错获益的初始化，再筛查样本、核验方向、按任务分布校准强度；信号可来自伪标签、可验证变化或失败反馈，仅当修正跨查询一致且收益为正才内化。
+   - [RCTS：反思条件化的测试时强化学习](../../updates/2026-12-30/#rcts) · 2026-12-30
    - [Latch：选择性演化时机预测](../../updates/2026-12-22/#latch) · 2026-12-22
    - [Experience Updater：样例聚合式单层适配](../../updates/2026-12-19/#experience-updater) · 2026-12-19
    - [TTT-E2E：稀疏纠错式测试时训练](../../updates/2026-12-18/#ttt-e2e) · 2026-12-18
@@ -313,6 +314,7 @@ toc = true
     - [Harness-S：从同源脚手架学习实现可泛化智能体训练](../../updates/2026-11-06/#harness-s) · 2026-11-06
     - [The Trinity：能力驱动的多模态智能体递归自我改进](../../updates/2026-10-29/#the-trinity) · 2026-10-29
 14. **增益归因控制成本**：开发集增益应扣除随模型而异的判分偏差及交互、词元、能耗成本，分开审计累计收益、编辑可靠性与能力上限；Best-of-n增益须Oracle抽审，静态补测不可靠。
+    - [Beyond Warm Starts：发现优势≠部署增益](../../updates/2026-12-30/#beyond-warm-starts) · 2026-12-30
     - [Goodhart幻象：基准判分错误扭曲排行与优化](../../updates/2026-12-25/#goodhart) · 2026-12-25
     - [已知生成过程审计：验证增益测真](../../updates/2026-12-15/#item-106) · 2026-12-15
     - [ZGCM-1.5-27B：环境任务递归后训练](../../updates/2026-12-08/#zgcm-1-5-27b) · 2026-12-08
@@ -339,7 +341,7 @@ toc = true
     - [SelfImprove-Bench：自改进智能体泛化能力评测](../../updates/2026-11-06/#selfimprove-bench) · 2026-11-06
     - [SARBLOH：空间感知主导 ARC-AGI-3 交互推理](../../updates/2026-11-06/#sarbloh-arc-agi-3) · 2026-11-06
     - [规模化 ConceptARC：评估推理模型的概念理解](../../updates/2026-11-06/#conceptarc) · 2026-11-06
-<!-- experience-seen: 2026-12-22/evera 2026-12-22/l-ipg 2026-12-22/latch 2026-12-22/oowd 2026-12-22/twinenv-bench 2026-12-24/bpo 2026-12-25/digpro 2026-12-25/goodhart 2026-12-26/coles-llm 2026-12-26/how-models-memorize-vs-generalize 2026-12-26/item-48 2026-12-26/pass-k 2026-12-26/rsibench 2026-12-27/arc-agi-3 -->
+<!-- experience-seen: 2026-12-24/bpo 2026-12-25/digpro 2026-12-25/goodhart 2026-12-26/coles-llm 2026-12-26/how-models-memorize-vs-generalize 2026-12-26/item-48 2026-12-26/pass-k 2026-12-26/rsibench 2026-12-27/arc-agi-3 2026-12-30/beyond-warm-starts 2026-12-30/rcts -->
 <!-- research-experience:end -->
 
 ## 相关工作

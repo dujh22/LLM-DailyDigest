@@ -237,7 +237,7 @@ toc = true
     - [Transport-Safe Evaluation：轨迹感知的随时有效审计](../../updates/2026-11-25/#transport-safe-evaluation) · 2026-11-25
     - [Verification Transport：抽象边界验证迁移](../../updates/2026-11-16/#verification-transport) · 2026-11-16
     - [EnvOS：动态环境下计算机使用智能体的审计与证据评估](../../updates/2026-10-30/#envos) · 2026-10-30
-<!-- experience-seen: 2026-12-22/same-cap-twice-the-tokens 2026-12-25/alsw 2026-12-25/item-45 2026-12-25/itr 2026-12-26/item-40 2026-12-26/qrae 2026-12-29/lookup-is-not-all-you-need -->
+<!-- experience-seen: 2026-12-25/alsw 2026-12-25/item-45 2026-12-25/itr 2026-12-26/item-40 2026-12-26/qrae 2026-12-29/lookup-is-not-all-you-need 2026-12-30/wsp-compiler -->
 <!-- research-experience:end -->
 
 ## 相关工作

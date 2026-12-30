@@ -473,7 +473,9 @@ toc = true
    - [Co-Design Bench：智能体多模态协作编码评测](../../updates/2026-10-31/#co-design-bench) · 2026-10-31
    - [决策模型作为幻觉检测评判器](../../updates/2026-10-29/#item-65) · 2026-10-29
    - [Ai2 发布新颖性评判基准，揭示 LLM 裁判高度不稳定](../../updates/2026-10-29/#ai2-llm) · 2026-10-29
-8. **搜索确认分配预算**：自改进须先重复运行实测评测噪声底（噪声由运行自身估计而非外部给定，运行间波动可盖过真实改进，单次运行的分数差不可判为改进），并确认基本成功能力，再在同预算密封题上分测提议与选择，以细粒度检查提高反馈分辨率；对比须把双方调参搜索试验次数当一等公民从轨迹记账并审计，努力差本身即买来增益。弱模型需外部正确监督，并验证迁移与旧技能保持。昂贵验证算力的投向应由校准置信度决定：无真值递归构建验证器的瓶颈在概率校准与分辨率，而非判别准确率。
+8. **搜索确认分配预算**：自改进须先重复运行实测评测噪声底（噪声由运行自身估计而非外部给定，运行间波动可盖过真实改进，单次运行的分数差不可判为改进），并确认基本成功能力，再在同预算密封题上分测提议与选择，且以部署后增益而非发现期最优计分——发现占优、递归宏复用与「编辑赢家」未必转化为有限反馈下的部署收益，发现与部署是可分离能力；验证预算与停止时机应随噪声与分数差自适应分配而非取固定阈值，可用更少评测资源保住真实增益。对比须把双方调参搜索试验次数当一等公民从轨迹记账并审计，努力差本身即买来增益。弱模型需外部正确监督，并验证迁移与旧技能保持。昂贵验证算力的投向应由校准置信度决定：无真值递归构建验证器的瓶颈在概率校准与分辨率，而非判别准确率。
+   - [Ruler-SI：噪声校准的自适应验证](../../updates/2026-12-30/#ruler-si) · 2026-12-30
+   - [Beyond Warm Starts：发现优势≠部署增益](../../updates/2026-12-30/#beyond-warm-starts) · 2026-12-30
    - [Edit还是Rerun：拆解反思式提示优化的修复增益](../../updates/2026-12-29/#edit-rerun) · 2026-12-29
    - [S1bylSense：S1 作为计算投资者改进验证器](../../updates/2026-12-25/#s1bylsense-s1) · 2026-12-25
    - [Measure First：噪声底支配自主研究循环决策](../../updates/2026-12-24/#measure-first) · 2026-12-24
@@ -602,8 +604,9 @@ toc = true
    - [VbD：无外部反馈下执行与评估协同演化](../../updates/2026-11-13/#vbd) · 2026-11-13
    - [AutoRefine：基于工作流结果自动校准代码评判器](../../updates/2026-11-12/#autorefine) · 2026-11-12
    - [RuHarness：评判准则与智能体脚手架协同演化](../../updates/2026-10-29/#ruharness) · 2026-10-29
-10. **多预算能力曲线**：模型排序随时长、采样和解码预算改变，应跨种子与提示报告能力—成本曲线、pass@k及方差；固定上限的榜单排名不能认证等成本排名，须按长度报告计数方可事后认证。正确率饱和的优化任务，通过率同高的智能体性能仍悬殊，须改以固定时间预算内持续优化增益区分。测试时扩展须配对分离续想、停点覆盖与分配、格式长度及截断效应，并审计投入与验证器噪声。
+10. **多预算能力曲线**：模型排序随时长、采样和解码预算改变，应跨种子与提示报告能力—成本曲线、pass@k及方差；固定上限的榜单排名不能认证等成本排名，须按长度报告计数方可事后认证。正确率饱和的优化任务，通过率同高的智能体性能仍悬殊，须改以固定时间预算内持续优化增益区分；专家为发表打磨的原版实现仍普遍留成倍提速空间，可作此类任务底座，性能上限不能以专家实现为参照。测试时扩展须配对分离续想、停点覆盖与分配、格式长度及截断效应，并审计投入与验证器噪声。
     - [C2A-Kernel-Bench：跨架构内核持续演进评测](../../updates/2026-12-30/#c2a-kernel-bench) · 2026-12-30
+    - [AlgoEng：专家优化代码再加速评测](../../updates/2026-12-30/#algoeng) · 2026-12-30
     - [Same Cap, Twice the Tokens：榜单能否认证等成本排名](../../updates/2026-12-22/#same-cap-twice-the-tokens) · 2026-12-22
     - [AI代码审查：限评语成本效益评测](../../updates/2026-12-19/#item-84) · 2026-12-19
     - [WSP：终止与格式修复](../../updates/2026-12-17/#wsp) · 2026-12-17
@@ -1004,7 +1007,7 @@ toc = true
     - [相同输出，不同得分：多模态基准评分器审计](../../updates/2026-11-06/#item-88) · 2026-11-06
     - [静默评测工具错误导致智能体排行榜重排](../../updates/2026-11-06/#item-67) · 2026-11-06
     - [Storage Agent Family：可追溯的持续评测与改进实践](../../updates/2026-11-04/#storage-agent-family) · 2026-11-04
-<!-- experience-seen: 2026-12-23/csforge 2026-12-23/cyberplayground 2026-12-23/hidden-positives-llm 2026-12-23/mini-frontier-lab-rsi 2026-12-24/alienlab 2026-12-24/lightspeed 2026-12-24/measure-first 2026-12-25/embodigrade 2026-12-25/fili-rsi4s-bench 2026-12-25/goodhart 2026-12-25/item-45 2026-12-25/livegenebench 2026-12-25/onecritic-rl 2026-12-25/s1bylsense-s1 2026-12-25/see2work 2026-12-25/websitebench 2026-12-26/3dgameagentbench 2026-12-26/audit-starvation 2026-12-26/benchsage 2026-12-26/brit 2026-12-26/cognoscenti 2026-12-26/cot 2026-12-26/decibel 2026-12-26/geoskill 2026-12-26/openproblembench 2026-12-26/posttrainbench-pro 2026-12-26/retakebench-4d 2026-12-26/rsibench 2026-12-27/arc-agi-3 2026-12-27/frontierai4s-ai 2026-12-29/edit-rerun 2026-12-29/egosandbox 2026-12-29/scienv-paper 2026-12-30/c2a-kernel-bench -->
+<!-- experience-seen: 2026-12-23/csforge 2026-12-23/cyberplayground 2026-12-23/hidden-positives-llm 2026-12-23/mini-frontier-lab-rsi 2026-12-24/alienlab 2026-12-24/lightspeed 2026-12-24/measure-first 2026-12-25/embodigrade 2026-12-25/fili-rsi4s-bench 2026-12-25/goodhart 2026-12-25/item-45 2026-12-25/livegenebench 2026-12-25/onecritic-rl 2026-12-25/s1bylsense-s1 2026-12-25/see2work 2026-12-25/websitebench 2026-12-26/3dgameagentbench 2026-12-26/audit-starvation 2026-12-26/benchsage 2026-12-26/brit 2026-12-26/cognoscenti 2026-12-26/cot 2026-12-26/decibel 2026-12-26/geoskill 2026-12-26/openproblembench 2026-12-26/posttrainbench-pro 2026-12-26/retakebench-4d 2026-12-26/rsibench 2026-12-27/arc-agi-3 2026-12-27/frontierai4s-ai 2026-12-29/edit-rerun 2026-12-29/egosandbox 2026-12-29/scienv-paper 2026-12-30/algoeng 2026-12-30/beyond-warm-starts 2026-12-30/c2a-kernel-bench 2026-12-30/ruler-si -->
 <!-- research-experience:end -->
 
 ## 相关工作
