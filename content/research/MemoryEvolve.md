@@ -42,7 +42,8 @@ toc = true
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **决策效用选忆**：固定预算下按对决策的边际贡献选忆与保留而非相似度，评分由任务结果联合学习，但须先中和长度等伪相关再叠加时序信号；评估冲突、互补与不确定性，以反事实归因收益与代价。
+1. **决策效用选忆**：固定预算下按对决策的边际贡献选忆与保留而非相似度，效用评分可联合学习或免训练估计，但须先中和长度等伪相关再叠加时序信号；评估冲突、互补与不确定性，以反事实归因收益与代价。
+   - [GATE：基于效用的长期记忆访问](../../updates/2026-12-30/#gate) · 2026-12-30
    - [Length+Temporal LRE：长度中和与时序语义驱逐](../../updates/2026-12-29/#length-temporal-lre) · 2026-12-29
    - [EgoSandbox：可组合日常经历的记忆基准](../../updates/2026-12-29/#egosandbox) · 2026-12-29
    - [EMA：先判断后复用的经验管理](../../updates/2026-12-25/#ema) · 2026-12-25
@@ -675,7 +676,7 @@ toc = true
     - [智能体需要睡眠吗？睡眠启发的记忆巩固](../../updates/2026-11-06/#item-129) · 2026-11-06
     - [Reglos：递归自我改进的自演化个人记忆智能体](../../updates/2026-11-05/#reglos) · 2026-11-05
     - [EvoGuard：缓解在线技能演化中的性能退化](../../updates/2026-11-05/#evoguard) · 2026-11-05
-<!-- experience-seen: 2026-12-23/ichnia 2026-12-23/taggraph-v2-5w 2026-12-24/beliefgraph 2026-12-24/dcb 2026-12-24/duo-ntk-kv 2026-12-24/experience-guided-behavior-adaptation 2026-12-24/item-34 2026-12-24/item-37 2026-12-24/memorax-w1-rl 2026-12-24/smash 2026-12-24/vivid 2026-12-25/adamem 2026-12-25/certified-escalation 2026-12-25/comate 2026-12-25/ema 2026-12-25/item-55 2026-12-25/mem-gepa 2026-12-25/memap 2026-12-25/pawl 2026-12-25/rmmmchm-rag 2026-12-25/session-master-kit 2026-12-26/cognoscenti 2026-12-26/glass-box 2026-12-26/memory-in-the-last-place 2026-12-26/mka 2026-12-26/super-mem 2026-12-26/t-mem 2026-12-29/egosandbox 2026-12-29/engram 2026-12-29/evopmg-nav 2026-12-29/length-temporal-lre 2026-12-29/pesto 2026-12-30/filemem 2026-12-30/memdist 2026-12-30/memgist 2026-12-30/memorch 2026-12-30/memsp -->
+<!-- experience-seen: 2026-12-23/ichnia 2026-12-23/taggraph-v2-5w 2026-12-24/beliefgraph 2026-12-24/dcb 2026-12-24/duo-ntk-kv 2026-12-24/experience-guided-behavior-adaptation 2026-12-24/item-34 2026-12-24/item-37 2026-12-24/memorax-w1-rl 2026-12-24/smash 2026-12-24/vivid 2026-12-25/adamem 2026-12-25/certified-escalation 2026-12-25/comate 2026-12-25/ema 2026-12-25/item-55 2026-12-25/mem-gepa 2026-12-25/memap 2026-12-25/pawl 2026-12-25/rmmmchm-rag 2026-12-25/session-master-kit 2026-12-26/cognoscenti 2026-12-26/glass-box 2026-12-26/memory-in-the-last-place 2026-12-26/mka 2026-12-26/super-mem 2026-12-26/t-mem 2026-12-29/egosandbox 2026-12-29/engram 2026-12-29/evopmg-nav 2026-12-29/length-temporal-lre 2026-12-29/pesto 2026-12-30/filemem 2026-12-30/gate 2026-12-30/memdist 2026-12-30/memgist 2026-12-30/memorch 2026-12-30/memsp -->
 <!-- research-experience:end -->
 
 ## 相关工作
