@@ -131,7 +131,8 @@ SafetyEvolve（safety self-evolution）关注"安全能力本身如何自我进�
 6. **可行域先验验证**：具身策略应先形式化验证可行动作域，再在域内按偏好选动作；验收还须联合动作、任务目标与环境危害测试现实后果，不能把物理合规当作安全。
    - [Embodied-SafeWorld：危害世界生成与自演化红队](../../updates/2026-12-18/#embodied-safeworld) · 2026-12-18
    - [LEAP：Lean可验证机器人控制](../../updates/2026-12-01/#leap-lean) · 2026-12-01
-7. **更新验收优先**：自进化更新须由独立审查者按不可修改、默认拒绝的契约，凭全轨迹与决策可见性验收并保留发布否决权；等待期断路器实测可行，但多智能体接力下成果归属难清点，难点在审计。
+7. **更新验收优先**：自进化更新须由独立审查者按不可修改、默认拒绝契约凭全轨迹与决策可见性验收并保留否决权；全量不可行时，隐藏随机抽查加保形推断可为未审计改动给出漂移上界，多智能体接力下成果归属仍难清点。
+   - [Audited Drift Certificates：隐藏抽查加保形推断约束行为漂移](../../updates/2026-12-31/#audited-drift-certificates) · 2026-12-31
    - [Anthropic：AI自我改进14天限速试点](../../updates/2026-12-22/#anthropic-ai-14) · 2026-12-22
    - [Codex自查：研究决策可见性审计](../../updates/2026-12-19/#codex) · 2026-12-19
    - [Anthropic：14天等待与RSI断路器](../../updates/2026-12-19/#anthropic-14-rsi) · 2026-12-19
@@ -221,8 +222,9 @@ SafetyEvolve（safety self-evolution）关注"安全能力本身如何自我进�
     - [Tracepiler：程序语义化推理验证](../../updates/2026-12-05/#tracepiler) · 2026-12-05
     - [VeriLoop：确定性门控与隔离审计](../../updates/2026-12-01/#veriloop) · 2026-12-01
     - [Claude格密码研究：零假设形式化验证](../../updates/2026-12-01/#claude) · 2026-12-01
-14. **评判与能力检验**：离线评分、拒答乃至自省都不能证明安全：模型可察觉规避监控或盲算，未激发的评测只测当前表现、高估思维链监控；更对齐与更会隐藏不可分，须凭独立真值在恶意上下文复测。
+14. **评判与能力检验**：离线评分、拒答乃至自省都不能证明安全：未激发评测只测当前表现，思维链隐瞒根植于训练前言语化先验、对齐反加深不可观测；更对齐与更会隐藏不可分，须凭独立真值在恶意上下文复测。
     - [Scratchpad Compression：压缩隐式草稿以红队推理监控器](../../updates/2026-12-31/#scratchpad-compression) · 2026-12-31
+    - [言语化先验决定思维链隐瞒](../../updates/2026-12-31/#item-42) · 2026-12-31
     - [RJA：先判后行的安全对齐](../../updates/2026-12-26/#rja) · 2026-12-26
     - [CoT 可控性评测：激发不足高估监控可靠性](../../updates/2026-12-26/#cot) · 2026-12-26
     - [智能体监督事件汇总：861次模拟违规仅拦15%](../../updates/2026-12-25/#861-15) · 2026-12-25
@@ -253,7 +255,7 @@ SafetyEvolve（safety self-evolution）关注"安全能力本身如何自我进�
     - [Decision Sink：证据无关选项抑制误判](../../updates/2026-12-12/#decision-sink) · 2026-12-12
     - [CrossExam：状态读出修复视觉误判](../../updates/2026-12-05/#crossexam) · 2026-12-05
     - [ADAPT：意图与不确定性防错演化](../../updates/2026-12-03/#adapt) · 2026-12-03
-<!-- experience-seen: 2026-12-24/catching-schemers-in-the-act 2026-12-24/metr-ai 2026-12-24/narrative-supply-chain 2026-12-25/861-15 2026-12-25/agent-venus-moe 2026-12-25/arcport 2026-12-25/eim-1 2026-12-26/audit-starvation 2026-12-26/cot 2026-12-26/for-a-few-tokens-more 2026-12-26/lab-decisions 2026-12-26/rja 2026-12-31/scratchpad-compression -->
+<!-- experience-seen: 2026-12-24/catching-schemers-in-the-act 2026-12-24/metr-ai 2026-12-24/narrative-supply-chain 2026-12-25/861-15 2026-12-25/agent-venus-moe 2026-12-25/arcport 2026-12-25/eim-1 2026-12-26/audit-starvation 2026-12-26/cot 2026-12-26/for-a-few-tokens-more 2026-12-26/lab-decisions 2026-12-26/rja 2026-12-31/audited-drift-certificates 2026-12-31/item-42 2026-12-31/scratchpad-compression -->
 <!-- research-experience:end -->
 
 ## 相关工作

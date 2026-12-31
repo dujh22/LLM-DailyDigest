@@ -97,6 +97,7 @@ toc = true
    - [EnvOS：动态环境下计算机使用智能体的审计与证据评估](../../updates/2026-10-30/#envos) · 2026-10-30
    - [智能体接口的决策几何：策略如何内化 Harness 偏好](../../updates/2026-10-29/#harness) · 2026-10-29
 2. **分层故障归因**：分层评分结果、Harness机制、轨迹、运行时遥测及隐藏状态探针，将事实与原因推断分开审计；用反事实回放或反馈锚定，区分源头失误、传播效应、执行失真及资源瓶颈。
+   - [HarnessCheck：编码智能体中断报告审计](../../updates/2026-12-31/#harnesscheck) · 2026-12-31
    - [Model and Harness：反事实回放归因与框架修复](../../updates/2026-12-25/#model-and-harness) · 2026-12-25
    - [PinPatch：免自诊断的程序修补](../../updates/2026-12-17/#pinpatch) · 2026-12-17
    - [RSI-ICD：临床编码工作流自改进](../../updates/2026-12-15/#rsi-icd) · 2026-12-15
@@ -210,6 +211,7 @@ toc = true
    - [VeriCUA：以智能体探索验证计算机操作智能体](../../updates/2026-10-30/#vericua) · 2026-10-30
    - [TauIndianBankBench：银行工具智能体的流程感知评测](../../updates/2026-10-30/#tauindianbankbench) · 2026-10-30
 5. **自演化质量门**：自改写锁定分项目标、成本计入分数、搜性能-成本帕累托；无真值域以领域可计算验证器门控每次改动。密封留出与独立外评分验任务与机制增益泛化非回归，不跨模型领域外推。
+   - [EviMap：实测证据驱动的智能体外壳自改进](../../updates/2026-12-31/#evimap) · 2026-12-31
    - [阿里云百炼 Agent Evolution：轨迹驱动的自进化闭环](../../updates/2026-12-30/#agent-evolution) · 2026-12-30
    - [AFORTS：帕累托引导反思树搜索](../../updates/2026-12-30/#aforts) · 2026-12-30
    - [Spatial-RSI：几何反馈驱动的脚手架自演化](../../updates/2026-12-29/#spatial-rsi) · 2026-12-29
@@ -346,6 +348,7 @@ toc = true
    - [CMU开源Hermit：统一Harness层RSI与持续学习框架](../../updates/2026-10-30/#cmu-hermit-harness-rsi) · 2026-10-30
    - [Evo²：冻结执行器权重，协同进化工作流与演化策略](../../updates/2026-10-29/#evo) · 2026-10-29
 7. **经验策展机制**：自改进经验应拆为可独立归因、估值、淘汰的规则，以实现无关行为量表表达以利跨实现迁移；保留修改因果、验证证据与适用边界，按环境反事实与后续效用删汰，失效即撤。
+   - [EviMap：实测证据驱动的智能体外壳自改进](../../updates/2026-12-31/#evimap) · 2026-12-31
    - [阿里云百炼 Agent Evolution：轨迹驱动的自进化闭环](../../updates/2026-12-30/#agent-evolution) · 2026-12-30
    - [RHE：行为量表驱动的脚手架自演化](../../updates/2026-12-22/#rhe) · 2026-12-22
    - [acumen：迭代评测优化包专属技能](../../updates/2026-12-18/#acumen) · 2026-12-18
@@ -529,12 +532,13 @@ toc = true
     - [LiveAsset：从纠正性交互学习意图资产以控制智能体运行](../../updates/2026-11-12/#liveasset) · 2026-11-12
     - [RealCLI：统一评估 CLI 智能体的人机协作](../../updates/2026-10-30/#realcli-cli) · 2026-10-30
 15. **故障恢复评测**：受控注入故障并设中性对照后，应按模型家族与错误呈现分层，以最终状态、残余损失和关键过程判定恢复；重点衡量错误可撤销性，避免把重复错误或无效建议误记为韧性。
+    - [HarnessCheck：编码智能体中断报告审计](../../updates/2026-12-31/#harnesscheck) · 2026-12-31
     - [Retry, Repeat or Quit：工具失败后的重复倾向](../../updates/2026-12-09/#retry-repeat-or-quit) · 2026-12-09
     - [数据库智能体错误损失分层评测](../../updates/2026-11-28/#item-13) · 2026-11-28
     - [智能体恢复审计：公开报告证据评估](../../updates/2026-11-24/#item-60) · 2026-11-24
     - [AgentFaultBench：状态验证式故障恢复评测](../../updates/2026-11-17/#agentfaultbench) · 2026-11-17
     - [ReTrace：以目标导向动作重放评测计算机操作智能体恢复能力](../../updates/2026-11-04/#retrace) · 2026-11-04
-<!-- experience-seen: 2026-12-24/item-40 2026-12-24/loop-rsi 2026-12-25/diffscope 2026-12-25/freehand 2026-12-25/item-45 2026-12-25/model-and-harness 2026-12-25/onecritic-rl 2026-12-26/robo-pi 2026-12-26/rsi-galaxy 2026-12-26/rsibench 2026-12-29/spatial-rsi 2026-12-30/aforts 2026-12-30/agent-evolution 2026-12-30/hypa 2026-12-30/seams -->
+<!-- experience-seen: 2026-12-24/item-40 2026-12-24/loop-rsi 2026-12-25/diffscope 2026-12-25/freehand 2026-12-25/item-45 2026-12-25/model-and-harness 2026-12-25/onecritic-rl 2026-12-26/robo-pi 2026-12-26/rsi-galaxy 2026-12-26/rsibench 2026-12-29/spatial-rsi 2026-12-30/aforts 2026-12-30/agent-evolution 2026-12-30/hypa 2026-12-30/seams 2026-12-31/evimap 2026-12-31/harnesscheck -->
 <!-- research-experience:end -->
 
 ## 相关工作

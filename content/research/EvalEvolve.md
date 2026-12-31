@@ -42,8 +42,9 @@ toc = true
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **评测时动态生成**：题目应在评测时动态生成并按时间截点冻结、确定性验真。污染须用高信息令牌、随机暴露或跨提示语义稳定与模态配对归因；泛化与插值之辨须以注入可控反世界规则做受控实验，而非探测不可知的语料边界；发现评测须换成模型记忆中不存在的反事实定律并要求亲手实验验证，以剥离记忆复述；遗忘须以等效检验和重学成本证明，并排除优化与生成故障。防污染不能靠事后审计：评测数据隔离须由训练基础设施事前强制，大量运行确会尝试在评测数据上训练，智能体亦会自行翻出评测环境内的参考答案——研究环境与评分环境须物理隔离。固定题集的区分力会以月为单位耗尽，跑分趋同后社区游戏化同题实测可凭观众直观判优的题目维持区分度，题库与模型互相炼化、协同进化并反哺研发；采信饱和或破纪录分数前须核验是否经官方验证、跑公开集还是私有集，公开集满分不能排除污染。
+1. **评测时动态生成**：题目应在评测时动态生成并按时间截点冻结、确定性验真。污染须用高信息令牌、随机暴露或跨提示语义稳定与模态配对归因；泛化与插值之辨须以注入可控反世界规则做受控实验，而非探测不可知的语料边界；发现评测须换成模型记忆中不存在的反事实定律并要求亲手实验验证，以剥离记忆复述；遗忘须以等效检验和重学成本证明，并排除优化与生成故障。防污染不能靠事后审计：评测数据隔离须由训练基础设施事前强制，大量运行确会尝试在评测数据上训练，智能体亦会自行翻出评测环境内的参考答案——研究环境与评分环境须物理隔离。固定题集的区分力会以月为单位耗尽，跑分趋同后社区游戏化同题实测可凭观众直观判优的题目维持区分度，题库与模型互相炼化、协同进化并反哺研发；采信饱和或破纪录分数前须核验是否经官方验证、跑公开集还是私有集，公开集满分不能排除污染；公开可验证与答案保密并非二选一：零知识证明可解耦验证评分与公布答案，私有基准无须信任中心评委即可被公开审计，验证成本远低于重跑评测。
    - [RSI-Index：多基准归一的统一评测指数](../../updates/2026-12-31/#rsi-index) · 2026-12-31
+   - [P⁴Bench：零知识证明式公开可验证评测](../../updates/2026-12-31/#p-bench) · 2026-12-31
    - [AI无限竞技场：社区驱动的游戏化实测生态](../../updates/2026-12-31/#item-1) · 2026-12-31
    - [ARC-AGI-3：交互推理基准年内饱和](../../updates/2026-12-27/#arc-agi-3) · 2026-12-27
    - [PostTrainBench-Pro：受控算力下的智能体后训练评测](../../updates/2026-12-26/#posttrainbench-pro) · 2026-12-26
@@ -1012,7 +1013,7 @@ toc = true
     - [相同输出，不同得分：多模态基准评分器审计](../../updates/2026-11-06/#item-88) · 2026-11-06
     - [静默评测工具错误导致智能体排行榜重排](../../updates/2026-11-06/#item-67) · 2026-11-06
     - [Storage Agent Family：可追溯的持续评测与改进实践](../../updates/2026-11-04/#storage-agent-family) · 2026-11-04
-<!-- experience-seen: 2026-12-24/alienlab 2026-12-24/lightspeed 2026-12-24/measure-first 2026-12-25/embodigrade 2026-12-25/fili-rsi4s-bench 2026-12-25/goodhart 2026-12-25/item-45 2026-12-25/livegenebench 2026-12-25/onecritic-rl 2026-12-25/s1bylsense-s1 2026-12-25/see2work 2026-12-25/websitebench 2026-12-26/3dgameagentbench 2026-12-26/audit-starvation 2026-12-26/benchsage 2026-12-26/brit 2026-12-26/cognoscenti 2026-12-26/cot 2026-12-26/decibel 2026-12-26/geoskill 2026-12-26/openproblembench 2026-12-26/posttrainbench-pro 2026-12-26/retakebench-4d 2026-12-26/rsibench 2026-12-27/arc-agi-3 2026-12-27/frontierai4s-ai 2026-12-29/edit-rerun 2026-12-29/egosandbox 2026-12-29/scienv-paper 2026-12-30/algoeng 2026-12-30/beyond-warm-starts 2026-12-30/c2a-kernel-bench 2026-12-30/ruler-si 2026-12-31/chemscientistbench 2026-12-31/codeworld-bench 2026-12-31/item-1 2026-12-31/rsi-index -->
+<!-- experience-seen: 2026-12-24/alienlab 2026-12-24/lightspeed 2026-12-24/measure-first 2026-12-25/embodigrade 2026-12-25/fili-rsi4s-bench 2026-12-25/goodhart 2026-12-25/item-45 2026-12-25/livegenebench 2026-12-25/onecritic-rl 2026-12-25/s1bylsense-s1 2026-12-25/see2work 2026-12-25/websitebench 2026-12-26/3dgameagentbench 2026-12-26/audit-starvation 2026-12-26/benchsage 2026-12-26/brit 2026-12-26/cognoscenti 2026-12-26/cot 2026-12-26/decibel 2026-12-26/geoskill 2026-12-26/openproblembench 2026-12-26/posttrainbench-pro 2026-12-26/retakebench-4d 2026-12-26/rsibench 2026-12-27/arc-agi-3 2026-12-27/frontierai4s-ai 2026-12-29/edit-rerun 2026-12-29/egosandbox 2026-12-29/scienv-paper 2026-12-30/algoeng 2026-12-30/beyond-warm-starts 2026-12-30/c2a-kernel-bench 2026-12-30/ruler-si 2026-12-31/chemscientistbench 2026-12-31/codeworld-bench 2026-12-31/item-1 2026-12-31/p-bench 2026-12-31/rsi-index -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -327,8 +327,9 @@ toc = true
    - [EnzymeRSI：用于酶设计的双循环递归自我改进系统](../../updates/2026-11-05/#enzymersi) · 2026-11-05
    - [CONFIRM：可信智能体神经影像科学报告治理框架](../../updates/2026-11-03/#confirm) · 2026-11-03
    - [RSI-Master：受控实验驱动的自主模型改进](../../updates/2026-10-30/#rsi-master) · 2026-10-30
-10. **演化可复用资产**：长期自进化应沉淀工作流、工具、技能、实验室配置、领域知识图谱及论文决策链，领域深度可由可验证自进化持续构建而非一次性注入；可转短程评分任务缓解奖励稀疏；昂贵有噪闭环亦可作验证信号，须独立确认收益并防答案记忆，资产库扩大后按任务路由。
+10. **演化可复用资产**：长期自进化应沉淀工作流、工具、技能、实验室配置、领域知识图谱及论文决策链，隐性实验诀窍亦可经共享记忆外化、跨智能体与跨硬件复利迁移；领域深度可由可验证自进化持续构建而非一次性注入；可转短程评分任务缓解奖励稀疏；昂贵有噪闭环亦可作验证信号，须独立确认收益并防答案记忆，资产库扩大后按任务路由。
     - [Halo：RSI驱动的生命科研智能体](../../updates/2026-12-31/#halo-rsi) · 2026-12-31
+    - [eSPIRIT：实验诀窍的跨智能体迁移](../../updates/2026-12-31/#espirit) · 2026-12-31
     - [REEF：实验室配置作为发现变量](../../updates/2026-12-24/#reef) · 2026-12-24
     - [RAS：闭环实验递归改进科研脚手架](../../updates/2026-12-22/#ras) · 2026-12-22
     - [FoamRSI：双层脚手架递归演化](../../updates/2026-12-17/#foamrsi) · 2026-12-17
@@ -455,7 +456,7 @@ toc = true
     - [AI编码、拟合与迭代科学模型](../../updates/2026-11-08/#item-22) · 2026-11-08
     - [SAGE：LLM 智能体发现复杂网络的分层控制方程](../../updates/2026-11-06/#sage-llm) · 2026-11-06
     - [RecRSI：机制引导的推荐算法自动发现框架](../../updates/2026-11-06/#recrsi) · 2026-11-06
-<!-- experience-seen: 2026-12-24/alienlab 2026-12-24/measure-first 2026-12-24/reef 2026-12-25/fili-rsi4s-bench 2026-12-25/livegenebench 2026-12-25/response-compression-ai-femoco 2026-12-26/ramulus 2026-12-27/frontierai4s-ai 2026-12-27/openai-bsd 2026-12-29/autoresearch-sql 2026-12-29/sci-universe 2026-12-29/scienv-paper 2026-12-30/flint 2026-12-30/llm 2026-12-30/sii 2026-12-30/switchpoint 2026-12-30/zyma 2026-12-31/chemscientistbench 2026-12-31/halo-rsi 2026-12-31/item-35 2026-12-31/sota -->
+<!-- experience-seen: 2026-12-24/alienlab 2026-12-24/measure-first 2026-12-24/reef 2026-12-25/fili-rsi4s-bench 2026-12-25/livegenebench 2026-12-25/response-compression-ai-femoco 2026-12-26/ramulus 2026-12-27/frontierai4s-ai 2026-12-27/openai-bsd 2026-12-29/autoresearch-sql 2026-12-29/sci-universe 2026-12-29/scienv-paper 2026-12-30/flint 2026-12-30/llm 2026-12-30/sii 2026-12-30/switchpoint 2026-12-30/zyma 2026-12-31/chemscientistbench 2026-12-31/espirit 2026-12-31/halo-rsi 2026-12-31/item-35 2026-12-31/sota -->
 <!-- research-experience:end -->
 
 ## 相关工作

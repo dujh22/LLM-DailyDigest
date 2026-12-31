@@ -298,7 +298,8 @@ toc = true
     - [MLLM 检索头的跨模态机制与优化](../../updates/2026-10-31/#mllm) · 2026-10-31
     - [面壁智能开源 MiniCPM-OCR 高效可信文档解析模型](../../updates/2026-10-30/#minicpm-ocr) · 2026-10-30
     - [文心 Unlimited OCR 2 开源：KV 缓存降低 96%](../../updates/2026-10-29/#unlimited-ocr-2-kv-96) · 2026-10-29
-12. **任务化决策直出**：边界明确的任务上，跳过解码、评分头或动作头直出，配专用数据、置信校准与弃权，小模型或冻结骨干外挂头均低延迟近大模型；少类别任务只改词表行，选项任务查格式、克隆不变性与跨数据稳定性。
+12. **任务化决策直出**：边界明确的任务上，跳过解码、评分头或动作头直出，配专用数据、置信校准与弃权，小模型或冻结骨干外挂头均低延迟近大模型；少类别任务只改词表行，选项任务查格式、克隆不变性与跨数据稳定性；多题单token决策可在同一权重下用共享前缀掩码并行、单题保留双向注意力，免为效率牺牲双向建模精度。
+    - [SingVL-S1：单token决策与共享前缀并行推理](../../updates/2026-12-31/#singvl-s1-token) · 2026-12-31
     - [APUS-Reflex4-10M：零思维链双通路决策架构](../../updates/2026-12-29/#apus-reflex4-10m) · 2026-12-29
     - [SenseNova-Decision-4B：跳过解码直出动作](../../updates/2026-12-24/#sensenova-decision-4b) · 2026-12-24
     - [Nemotron 3.5 Decision：单次前向概率决策](../../updates/2026-12-17/#nemotron-3-5-decision) · 2026-12-17
@@ -421,7 +422,7 @@ toc = true
     - [商汤开源循环架构模型 SenseNova Loop-9B-Preview](../../updates/2026-11-03/#sensenova-loop-9b-preview) · 2026-11-03
     - [LARC：统一多模态模型的连续空间潜在推理](../../updates/2026-11-03/#larc) · 2026-11-03
     - [Mistral发布万亿参数开放权重模型Large 4](../../updates/2026-10-31/#mistral-large-4) · 2026-10-31
-<!-- experience-seen: 2026-12-24/glm-5-4 2026-12-24/loop-rsi 2026-12-24/nested-moe 2026-12-24/sensenova-decision-4b 2026-12-25/agent-venus-moe 2026-12-25/glm-5-4 2026-12-26/llava-onevision-2-5 2026-12-26/mka 2026-12-27/openai-bsd 2026-12-29/apus-reflex4-10m 2026-12-29/asm 2026-12-29/basil-1b 2026-12-29/skydive-duo 2026-12-30/llada3-0-live 2026-12-30/quadscan 2026-12-30/seedworld 2026-12-31/hyperclova-x-omni 2026-12-31/minicpm-o-5-5 -->
+<!-- experience-seen: 2026-12-24/glm-5-4 2026-12-24/loop-rsi 2026-12-24/nested-moe 2026-12-24/sensenova-decision-4b 2026-12-25/agent-venus-moe 2026-12-25/glm-5-4 2026-12-26/llava-onevision-2-5 2026-12-26/mka 2026-12-27/openai-bsd 2026-12-29/apus-reflex4-10m 2026-12-29/asm 2026-12-29/basil-1b 2026-12-29/skydive-duo 2026-12-30/llada3-0-live 2026-12-30/quadscan 2026-12-30/seedworld 2026-12-31/hyperclova-x-omni 2026-12-31/minicpm-o-5-5 2026-12-31/singvl-s1-token -->
 <!-- research-experience:end -->
 
 ## 相关工作

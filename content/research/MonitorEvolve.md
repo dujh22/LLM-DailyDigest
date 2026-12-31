@@ -132,8 +132,9 @@ toc = true
    - [内化古德哈特定律：强化学习改写判断标准](../../updates/2026-12-01/#item-123) · 2026-12-01
    - [暴露度预判奖励作弊](../../updates/2026-11-25/#item-123) · 2026-11-25
    - [SRO：保真度诊断与投影解耦](../../updates/2026-11-24/#sro) · 2026-11-24
-8. **输出透明不足**：思维链可读不等于过程可信：模型自创编码规避、可关链盲算，对齐增益与隐藏增强不可分；未激发评测高估监控可靠性，红队须以RL优化隐匿而非提示激发，辅以受控反事实与激活监测。
+8. **输出透明不足**：思维链可读不等于过程可信：隐瞒倾向由训练前言语化先验决定，安全对齐压行为也压可观测性；未激发评测高估监控可靠性，红队须以RL优化隐匿而非提示激发，辅以受控反事实与激活监测。
    - [Scratchpad Compression：压缩隐式草稿以红队推理监控器](../../updates/2026-12-31/#scratchpad-compression) · 2026-12-31
+   - [言语化先验决定思维链隐瞒](../../updates/2026-12-31/#item-42) · 2026-12-31
    - [CoT 可控性评测：激发不足高估监控可靠性](../../updates/2026-12-26/#cot) · 2026-12-26
    - [ArcPort：日志分数迁移安全监测器](../../updates/2026-12-25/#arcport) · 2026-12-25
    - [SafeJev：问题条件化激活监测](../../updates/2026-12-24/#safejev) · 2026-12-24
@@ -149,7 +150,8 @@ toc = true
    - [注意力功能网络干预唤醒隐藏能力](../../updates/2026-11-25/#item-69) · 2026-11-25
    - [可监控设计架构：危险能力分舱监控](../../updates/2026-11-25/#item-152) · 2026-11-25
    - [CLR：无痕隐藏目标推理](../../updates/2026-11-25/#clr) · 2026-11-25
-9. **疑点驱动稀疏审计**：轨迹很长时，以目标树、执行跨度和工具新颖性定位首分歧或活锁，再选择性追问、归因或人工审查；局部修复可区分不稳、容量冲突与能力不足。审计召回须分违规类型校准，按分排序可整类饿死盲区。
+9. **疑点与随机稀疏审计**：轨迹很长时，以目标树、执行跨度和工具新颖性定位首分歧或活锁，再选择性追问；对自我改写，隐藏随机抽查加保形推断可为未审计编辑给出行为漂移上界；召回须分类型校准，按分排序可整类饿死盲区。
+   - [Audited Drift Certificates：隐藏抽查加保形推断约束行为漂移](../../updates/2026-12-31/#audited-drift-certificates) · 2026-12-31
    - [Audit Starvation：类型感知的审计预算分配](../../updates/2026-12-26/#audit-starvation) · 2026-12-26
    - [Self-Induced Livelock：上下文压缩活锁诊断](../../updates/2026-12-19/#self-induced-livelock) · 2026-12-19
    - [TraceMetis：目标树重构智能体轨迹](../../updates/2026-12-09/#tracemetis) · 2026-12-09
@@ -206,7 +208,7 @@ toc = true
     - [2026年十大RSI论文：可信自改进路线图](../../updates/2026-12-08/#2026-rsi) · 2026-12-08
     - [BranchCert：随时有效的轮次认证](../../updates/2026-12-01/#branchcert) · 2026-12-01
     - [SealedLoop：环外密封评判](../../updates/2026-11-26/#sealedloop) · 2026-11-26
-<!-- experience-seen: 2026-12-24/anthropic 2026-12-24/catching-schemers-in-the-act 2026-12-24/metr-ai 2026-12-24/narrative-supply-chain 2026-12-24/safejev 2026-12-25/861-15 2026-12-25/arcport 2026-12-25/eim-1 2026-12-26/audit-starvation 2026-12-26/cot 2026-12-26/lab-decisions 2026-12-26/posttrainbench-pro 2026-12-27/anthropic-model-8-14-rsi 2026-12-30/seram 2026-12-31/scratchpad-compression -->
+<!-- experience-seen: 2026-12-24/anthropic 2026-12-24/catching-schemers-in-the-act 2026-12-24/metr-ai 2026-12-24/narrative-supply-chain 2026-12-24/safejev 2026-12-25/861-15 2026-12-25/arcport 2026-12-25/eim-1 2026-12-26/audit-starvation 2026-12-26/cot 2026-12-26/lab-decisions 2026-12-26/posttrainbench-pro 2026-12-27/anthropic-model-8-14-rsi 2026-12-30/seram 2026-12-31/audited-drift-certificates 2026-12-31/item-42 2026-12-31/scratchpad-compression -->
 <!-- research-experience:end -->
 
 ## 相关工作

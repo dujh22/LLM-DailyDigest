@@ -44,7 +44,8 @@ toc = true
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **评测先于搜索**：优化可靠性首先取决于验收而非候选生成；门控信号而非目标决定进化方向，可见测试把关会淘汰合规修改，须用提议器不可见的完整套件，设单项锚点与噪声裕量防均分掩盖退化。
+1. **评测先于搜索**：验收先于生成：门控信号而非目标决定方向，可见测试把关会淘汰合规修改，须用提议器不可见套件、单项锚点与噪声裕量；未审计编辑也能以隐藏抽查加保形推断给出漂移上界。
+   - [Audited Drift Certificates：隐藏抽查加保形推断约束行为漂移](../../updates/2026-12-31/#audited-drift-certificates) · 2026-12-31
    - [验证器信号决定自改进规范违背](../../updates/2026-12-24/#item-47) · 2026-12-24
    - [PS-Harness：预算约束式提示优化](../../updates/2026-12-15/#ps-harness) · 2026-12-15
    - [TAME：自改进更新的统计验收](../../updates/2026-12-01/#tame) · 2026-12-01
@@ -121,7 +122,7 @@ toc = true
     - [PS-Harness：预算约束式提示优化](../../updates/2026-12-15/#ps-harness) · 2026-12-15
     - [BCOS：预算约束算子调度](../../updates/2026-12-12/#bcos) · 2026-12-12
     - [ReAPO：ReAct式提示优化](../../updates/2026-11-30/#reapo-react) · 2026-11-30
-<!-- experience-seen: 2026-12-24/item-47 2026-12-25/mem-gepa 2026-12-26/mo-gepa 2026-12-29/edit-rerun 2026-12-29/stepo 2026-12-30/constant-share -->
+<!-- experience-seen: 2026-12-24/item-47 2026-12-25/mem-gepa 2026-12-26/mo-gepa 2026-12-29/edit-rerun 2026-12-29/stepo 2026-12-30/constant-share 2026-12-31/audited-drift-certificates -->
 <!-- research-experience:end -->
 
 ## 相关工作

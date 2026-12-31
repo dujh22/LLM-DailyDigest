@@ -44,6 +44,8 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **约束空间直接评分**：输出可约束时，优先外置最小完备的合法动作、选项或跨度接口并单次前向评分；万级候选集下瓶颈是宿主上下文预算而非判断力。仍须评估候选召回，为缺失或无证据设置出口。
+   - [SingVL-S1：单token决策与共享前缀并行推理](../../updates/2026-12-31/#singvl-s1-token) · 2026-12-31
+   - [RPAF：答案先行零解码推理](../../updates/2026-12-31/#rpaf) · 2026-12-31
    - [S1Skills：双系统分工选技能](../../updates/2026-12-26/#s1skills) · 2026-12-26
    - [SenseNova-Decision-4B：跳过解码直出动作](../../updates/2026-12-24/#sensenova-decision-4b) · 2026-12-24
    - [Nemotron 3.5 Decision：单次前向概率决策](../../updates/2026-12-17/#nemotron-3-5-decision) · 2026-12-17
@@ -90,6 +92,7 @@ toc = true
    - [决策模型作为幻觉检测评判器](../../updates/2026-10-29/#item-65) · 2026-10-29
    - [GUI-JEPA：基于候选条件潜变量的移动端 GUI 智能体快速动作策略](../../updates/2026-10-29/#gui-jepa-gui) · 2026-10-29
 2. **共享状态摊销**：同一上下文含多候选时，应共享预填充并隔离分支状态；混合循环架构不能只靠注意力掩码。排序等相对任务宜先筛证据再联合比较，其他交互仅在确有依赖且经定向训练时启用。
+   - [SingVL-S1：单token决策与共享前缀并行推理](../../updates/2026-12-31/#singvl-s1-token) · 2026-12-31
    - [J2List：双层列表式长文档重排](../../updates/2026-12-19/#j2list) · 2026-12-19
    - [Rev：隔离循环状态消除位置偏差](../../updates/2026-12-15/#rev) · 2026-12-15
    - [多模态决策模型：统一接口工业分类](../../updates/2026-12-08/#item-111) · 2026-12-08
@@ -102,6 +105,7 @@ toc = true
    - [Q64：共享上下文候选评分与联合适配读出网络](../../updates/2026-11-06/#q64) · 2026-11-06
    - [Glance：生成器即重排器](../../updates/2026-10-30/#glance) · 2026-10-30
 3. **轻量读出与蒸馏**：冻结或复用骨干时训练轻量读出或蒸馏软分布；答案与动作意图在解码前隐状态中已编码可读。标签稀缺时仅重校准可胜过微调；读出须验证一致性、跨模态证据可读性与空间对应。
+   - [RPAF：答案先行零解码推理](../../updates/2026-12-31/#rpaf) · 2026-12-31
    - [PreMo：从冻结VLM直读运动轨迹](../../updates/2026-12-31/#premo-vlm) · 2026-12-31
    - [PEAR：生成前从隐藏状态读出答案](../../updates/2026-12-31/#pear) · 2026-12-31
    - [APUS-Reflex4-10M：零思维链双通路决策架构](../../updates/2026-12-29/#apus-reflex4-10m) · 2026-12-29
@@ -336,7 +340,7 @@ toc = true
     - [RELOAD：通过层循环扩展类型化决策模型推理](../../updates/2026-11-08/#reload) · 2026-11-08
 15. **日志反馈校准**：只有已选动作反馈时，应采用适合日志化Bandit的评分规则训练决策头，避免把未观测候选当负例，并同步监控校准与选择性风险。
     - [基于日志化 Bandit 反馈学习校准决策头](../../updates/2026-11-13/#bandit) · 2026-11-13
-<!-- experience-seen: 2026-12-24/af-jev 2026-12-24/miniskydive 2026-12-24/safejev 2026-12-24/sensenova-decision-4b 2026-12-24/translate-and-refit 2026-12-24/workx 2026-12-25/itr 2026-12-25/sdd 2026-12-26/decibel 2026-12-26/s1skills 2026-12-29/apus-reflex4-10m 2026-12-29/length-temporal-lre 2026-12-30/decision-assistants 2026-12-30/glotcrawl-60 2026-12-30/jev 2026-12-30/speedcua 2026-12-31/pear 2026-12-31/premo-vlm 2026-12-31/rasc -->
+<!-- experience-seen: 2026-12-24/af-jev 2026-12-24/miniskydive 2026-12-24/safejev 2026-12-24/sensenova-decision-4b 2026-12-24/translate-and-refit 2026-12-24/workx 2026-12-25/itr 2026-12-25/sdd 2026-12-26/decibel 2026-12-26/s1skills 2026-12-29/apus-reflex4-10m 2026-12-29/length-temporal-lre 2026-12-30/decision-assistants 2026-12-30/glotcrawl-60 2026-12-30/jev 2026-12-30/speedcua 2026-12-31/pear 2026-12-31/premo-vlm 2026-12-31/rasc 2026-12-31/rpaf 2026-12-31/singvl-s1-token -->
 <!-- research-experience:end -->
 
 ## 相关工作
