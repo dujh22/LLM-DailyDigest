@@ -300,7 +300,9 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
    - [Meta提出路由式持续学习架构Routed CL](../../updates/2026-11-03/#meta-routed-cl) · 2026-11-03
    - [JitSkill：基于长程状态追踪的即时技能检索](../../updates/2026-11-03/#jitskill) · 2026-11-03
    - [检索即遍历：面向有状态长上下文智能体的价值索引记忆](../../updates/2026-10-30/#item-68) · 2026-10-30
-6. **经验系统联合演化**：内容趋于饱和时，应联合搜索存储媒介、表示、写入、组织、检索、遗忘与变换；写入须解耦修订方向与写入强度，二者耦合会使跨会话保留与覆写相互干扰，且写入器宜专用化：小模型经奖励训练可按质量/成本档位部署，优于提示通用大模型。按知识缺口筛选经验并以收敛证据停止验证，压缩须优化含缓存复用与失效代价的全周期成本，其性能损失多源于结构漂移而非信息量减少——保留簇间关系与证据连接比保留更多原文更能决定长期记忆的可靠性。
+6. **经验系统联合演化**：内容趋于饱和时，应联合搜索存储媒介、表示、写入、组织、检索、遗忘与变换，且保留规则无跨数据流的固定最优，宜以事后任务支持度成对监督蒸馏为随流自适应的在线策略；写入须解耦修订方向与写入强度，二者耦合会使跨会话保留与覆写相互干扰，写时对账还要求schema声明槽位多重性与别名——不完整声明比不声明更危险，且规则须被抽取器采纳方生效——写入器宜专用化：小模型经奖励训练可按质量/成本档位部署，优于提示通用大模型。按知识缺口筛选经验并以收敛证据停止验证，压缩须优化含缓存复用与失效代价的全周期成本，其性能损失多源于结构漂移而非信息量减少——保留簇间关系与证据连接比保留更多原文更能决定长期记忆的可靠性。
+   - [Vayl：记忆槽位须声明多重性](../../updates/2026-12-31/#vayl) · 2026-12-31
+   - [SAVOR：事后成对监督的在线记忆保留](../../updates/2026-12-31/#savor) · 2026-12-31
    - [Super-Mem：结构保持式长期记忆](../../updates/2026-12-26/#super-mem) · 2026-12-26
    - [TBS：双层优化学习可复用技能](../../updates/2026-12-25/#tbs) · 2026-12-25
    - [MemoraX W1：两阶段RL专用记忆写入器](../../updates/2026-12-24/#memorax-w1-rl) · 2026-12-24
@@ -551,7 +553,8 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
     - [EvoGuard：缓解在线技能演化中的性能退化](../../updates/2026-11-05/#evoguard) · 2026-11-05
     - [下一轮部署前：诊断策略更新引发的技能效用变化](../../updates/2026-10-30/#item-72) · 2026-10-30
     - [BiPA：用二部归因重新评估智能体技能优化](../../updates/2026-10-29/#bipa) · 2026-10-29
-12. **群体共享演化资产**：群体资产应分域授权，并按本地实效选择性传播；大规模协作宜去中心化组队与继承，避免中心汇聚瓶颈，跨域事实须重新授权；共享记忆须逐笔核算检索与审查成本，只有具体、可验证且高价值的复用才净正，泛泛共享多为净负。
+12. **群体共享演化资产**：群体资产应分域授权，并按本地实效选择性传播；大规模协作宜去中心化组队与继承，避免中心汇聚瓶颈，跨域事实须重新授权；同伴成功示范亦须策略感知筛选——策略不一致时照搬完整动作序列比无记忆更糟，可迁移的是检查要点与条件化教训，遮蔽策略依赖步骤免训练即可受益；共享记忆须逐笔核算检索与审查成本，只有具体、可验证且高价值的复用才净正，泛泛共享多为净负。
+    - [FLEET：策略感知的选择性经验迁移](../../updates/2026-12-31/#fleet) · 2026-12-31
     - [Engram：验证式共享记忆与成本核算复用](../../updates/2026-12-29/#engram) · 2026-12-29
     - [CoMATE：证据接地的跨轨迹记忆合并](../../updates/2026-12-25/#comate) · 2026-12-25
     - [Experience-Guided Behavior Adaptation：不确定性感知经验复用](../../updates/2026-12-24/#experience-guided-behavior-adaptation) · 2026-12-24
@@ -634,7 +637,7 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
     - [智能体机器人自学习中的模型、技能、反馈与课程控制研究](../../updates/2026-11-12/#item-202) · 2026-11-12
     - [SARBLOH：空间感知主导 ARC-AGI-3 交互推理](../../updates/2026-11-06/#sarbloh-arc-agi-3) · 2026-11-06
     - [Reviso：面向视频字幕生成的优先级引导主动观察](../../updates/2026-11-04/#reviso) · 2026-11-04
-<!-- experience-seen: 2026-12-23/flashrsi-rsi 2026-12-23/iclr-2027-296 2026-12-23/r-orch 2026-12-24/dcb 2026-12-24/experience-guided-behavior-adaptation 2026-12-24/item-37 2026-12-24/memorax-w1-rl 2026-12-24/simon 2026-12-24/skill-coe 2026-12-24/smash 2026-12-24/spire 2026-12-24/vivid 2026-12-25/adamem 2026-12-25/comate 2026-12-25/ema 2026-12-25/item-55 2026-12-25/mem-gepa 2026-12-25/memap 2026-12-25/pawl 2026-12-25/rmmmchm-rag 2026-12-25/tbs 2026-12-26/geoskill 2026-12-26/item-23 2026-12-26/memory-in-the-last-place 2026-12-26/openjiuwen-rsi 2026-12-26/rsi-galaxy 2026-12-26/rsibench 2026-12-26/s1skills 2026-12-26/skillweave 2026-12-26/super-mem 2026-12-27/t3os 2026-12-29/dr-scout 2026-12-29/engram 2026-12-29/obs2act 2026-12-29/pesto 2026-12-29/rsi 2026-12-29/spatial-rsi 2026-12-29/univa-skill 2026-12-30/aforts 2026-12-30/agent-evolution 2026-12-30/beyond-warm-starts 2026-12-30/cadence 2026-12-30/continual-self-improvement-for-personal- 2026-12-30/memdist 2026-12-30/ruler-si 2026-12-30/schemarua 2026-12-30/skillmonitor -->
+<!-- experience-seen: 2026-12-24/dcb 2026-12-24/experience-guided-behavior-adaptation 2026-12-24/item-37 2026-12-24/memorax-w1-rl 2026-12-24/simon 2026-12-24/skill-coe 2026-12-24/smash 2026-12-24/spire 2026-12-24/vivid 2026-12-25/adamem 2026-12-25/comate 2026-12-25/ema 2026-12-25/item-55 2026-12-25/mem-gepa 2026-12-25/memap 2026-12-25/pawl 2026-12-25/rmmmchm-rag 2026-12-25/tbs 2026-12-26/geoskill 2026-12-26/item-23 2026-12-26/memory-in-the-last-place 2026-12-26/openjiuwen-rsi 2026-12-26/rsi-galaxy 2026-12-26/rsibench 2026-12-26/s1skills 2026-12-26/skillweave 2026-12-26/super-mem 2026-12-27/t3os 2026-12-29/dr-scout 2026-12-29/engram 2026-12-29/obs2act 2026-12-29/pesto 2026-12-29/rsi 2026-12-29/spatial-rsi 2026-12-29/univa-skill 2026-12-30/aforts 2026-12-30/agent-evolution 2026-12-30/beyond-warm-starts 2026-12-30/cadence 2026-12-30/continual-self-improvement-for-personal- 2026-12-30/memdist 2026-12-30/ruler-si 2026-12-30/schemarua 2026-12-30/skillmonitor 2026-12-31/browsa 2026-12-31/fleet 2026-12-31/savor 2026-12-31/vayl -->
 <!-- research-experience:end -->
 
 ## 相关工作

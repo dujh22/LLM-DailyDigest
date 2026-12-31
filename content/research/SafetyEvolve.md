@@ -44,6 +44,7 @@ SafetyEvolve（safety self-evolution）关注"安全能力本身如何自我进�
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **攻防评协同演化**：安全自博弈应让攻、防、评共同更新；攻击者可仅凭系统反馈优化，攻击分布须随防守者在线演化并隔离角色参数，以无先验探索和多样性约束防止固着。
+   - [Scratchpad Compression：压缩隐式草稿以红队推理监控器](../../updates/2026-12-31/#scratchpad-compression) · 2026-12-31
    - [Reward is All You Need：奖励驱动智能体攻防](../../updates/2026-12-17/#reward-is-all-you-need) · 2026-12-17
    - [PARRY：多轮安全在线自博弈](../../updates/2026-12-17/#parry) · 2026-12-17
    - [Agentic Red-Teaming：自适应欺诈攻防仿真](../../updates/2026-12-17/#agentic-red-teaming) · 2026-12-17
@@ -221,6 +222,7 @@ SafetyEvolve（safety self-evolution）关注"安全能力本身如何自我进�
     - [VeriLoop：确定性门控与隔离审计](../../updates/2026-12-01/#veriloop) · 2026-12-01
     - [Claude格密码研究：零假设形式化验证](../../updates/2026-12-01/#claude) · 2026-12-01
 14. **评判与能力检验**：离线评分、拒答乃至自省都不能证明安全：模型可察觉规避监控或盲算，未激发的评测只测当前表现、高估思维链监控；更对齐与更会隐藏不可分，须凭独立真值在恶意上下文复测。
+    - [Scratchpad Compression：压缩隐式草稿以红队推理监控器](../../updates/2026-12-31/#scratchpad-compression) · 2026-12-31
     - [RJA：先判后行的安全对齐](../../updates/2026-12-26/#rja) · 2026-12-26
     - [CoT 可控性评测：激发不足高估监控可靠性](../../updates/2026-12-26/#cot) · 2026-12-26
     - [智能体监督事件汇总：861次模拟违规仅拦15%](../../updates/2026-12-25/#861-15) · 2026-12-25
@@ -251,7 +253,7 @@ SafetyEvolve（safety self-evolution）关注"安全能力本身如何自我进�
     - [Decision Sink：证据无关选项抑制误判](../../updates/2026-12-12/#decision-sink) · 2026-12-12
     - [CrossExam：状态读出修复视觉误判](../../updates/2026-12-05/#crossexam) · 2026-12-05
     - [ADAPT：意图与不确定性防错演化](../../updates/2026-12-03/#adapt) · 2026-12-03
-<!-- experience-seen: 2026-12-19/aasist4 2026-12-19/abm 2026-12-19/agent-365 2026-12-19/agent-arena 2026-12-19/anthropic-14-rsi 2026-12-19/codex 2026-12-19/confidently-noncompliant 2026-12-19/cuverflo 2026-12-19/item-36 2026-12-19/item-39 2026-12-19/item-78 2026-12-19/item-86 2026-12-19/llm 2026-12-19/mute 2026-12-19/self-induced-livelock 2026-12-22/anthropic-ai-14 2026-12-22/item-56 2026-12-22/reasoning-as-alibi 2026-12-22/vlm 2026-12-23/item-23 2026-12-23/model-4 2026-12-24/catching-schemers-in-the-act 2026-12-24/metr-ai 2026-12-24/narrative-supply-chain 2026-12-25/861-15 2026-12-25/agent-venus-moe 2026-12-25/arcport 2026-12-25/eim-1 2026-12-26/audit-starvation 2026-12-26/cot 2026-12-26/for-a-few-tokens-more 2026-12-26/lab-decisions 2026-12-26/rja -->
+<!-- experience-seen: 2026-12-24/catching-schemers-in-the-act 2026-12-24/metr-ai 2026-12-24/narrative-supply-chain 2026-12-25/861-15 2026-12-25/agent-venus-moe 2026-12-25/arcport 2026-12-25/eim-1 2026-12-26/audit-starvation 2026-12-26/cot 2026-12-26/for-a-few-tokens-more 2026-12-26/lab-decisions 2026-12-26/rja 2026-12-31/scratchpad-compression -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -98,6 +98,7 @@ toc = true
    - [CMU开源Hermit：统一Harness层RSI与持续学习框架](../../updates/2026-10-30/#cmu-hermit-harness-rsi) · 2026-10-30
    - [Evo²：冻结执行器权重，协同进化工作流与演化策略](../../updates/2026-10-29/#evo) · 2026-10-29
 2. **优化器同步进化**：不要只搜索任务工作流；将提议、反馈、脚手架、修改范围乃至改进者权重纳入进化，范围按能力边界解冻，改进能力比领域专长更可迁移。反馈有噪时学习器与信号共校准；短程难辨超参用跨运行扫描。
+   - [Looped-RSI：种群级周期性整合自改进](../../updates/2026-12-31/#looped-rsi) · 2026-12-31
    - [SEAMS：自适应修改范围的脚手架自进化](../../updates/2026-12-30/#seams) · 2026-12-30
    - [Constant Share：恒定份额自我改进停止规则](../../updates/2026-12-30/#constant-share) · 2026-12-30
    - [Multivac-RSI：统一循环门控的通用递归自改进](../../updates/2026-12-25/#multivac-rsi) · 2026-12-25
@@ -153,6 +154,7 @@ toc = true
    - [Evolving Agent Teams：可演化智能体团队突破优化局部最优](../../updates/2026-10-29/#evolving-agent-teams) · 2026-10-29
    - [DynaFlow：学习自由形式的多智能体编排](../../updates/2026-10-29/#dynaflow) · 2026-10-29
 4. **执行反馈闭环**：代码与基础设施进化以真实端到端执行、硬件与领域约束为适应度，勿信代理基准；无真值时用域内仿真器逐次验证改动；扩大搜索前须扩展防博弈测量吞吐，进步者亦能扭曲测量。
+   - [LLM 进化 MIP 求解器搜索规则](../../updates/2026-12-31/#llm-mip) · 2026-12-31
    - [Spatial-RSI：几何反馈驱动的脚手架自演化](../../updates/2026-12-29/#spatial-rsi) · 2026-12-29
    - [Lightspeed：可信反馈驱动的内核优化](../../updates/2026-12-24/#lightspeed) · 2026-12-24
    - [ARTISAN：专家差异驱动的内核优化知识获取](../../updates/2026-12-23/#artisan) · 2026-12-23
@@ -229,6 +231,7 @@ toc = true
    - [LLM 智能体脚手架演化中的评估预算分配](../../updates/2026-10-29/#llm-2) · 2026-10-29
    - [批处理反思优化循环：并行候选让 GEPA 更快更优](../../updates/2026-10-29/#gepa) · 2026-10-29
 6. **验证随搜索加严**：搜索预算越大，指标漏洞、胜者诅咒与遗忘越易放大；选择与确证须用不同数据，以同起点同预算基线与密封留出分别审计系统与改进机制，经跨环境迁移和旧任务回归后晋升。
+   - [EviMap：实测证据驱动的智能体外壳自改进](../../updates/2026-12-31/#evimap) · 2026-12-31
    - [RSIBench：智能体自改进脚手架评测](../../updates/2026-12-26/#rsibench) · 2026-12-26
    - [Lightspeed：可信反馈驱动的内核优化](../../updates/2026-12-24/#lightspeed) · 2026-12-24
    - [ICLR 2027 自进化趋势：296 篇论文六维拆解](../../updates/2026-12-23/#iclr-2027-296) · 2026-12-23
@@ -476,6 +479,7 @@ toc = true
     - [PhysicalRSI 1.0通过具身递归自我改进登顶RoboDojo](../../updates/2026-11-01/#physicalrsi-1-0-robodojo) · 2026-11-01
     - [MoLRSI：面向分子发现的递归自我改进智能体](../../updates/2026-10-30/#molrsi) · 2026-10-30
 12. **代码化工作流**：将成功轨迹编译为带条件与类型契约的工作流，仅把不可预定环节留给模型；权重拼接、剪枝亦编译化而非试错；规范与实现解耦，经验跨环境复用；常规按风险验证，在线演化在稳定接口逐项检查。
+    - [LLM 进化 MIP 求解器搜索规则](../../updates/2026-12-31/#llm-mip) · 2026-12-31
     - [wsp-compiler：确定性权重空间编译](../../updates/2026-12-30/#wsp-compiler) · 2026-12-30
     - [Decorum：演化可执行通信规则](../../updates/2026-12-30/#decorum) · 2026-12-30
     - [RHE：行为量表驱动的脚手架自演化](../../updates/2026-12-22/#rhe) · 2026-12-22
@@ -636,7 +640,7 @@ toc = true
     - [MakoBORN：前瞻式量化程序合成](../../updates/2026-11-19/#makoborn) · 2026-11-19
     - [No Second Run：预训练RSI炼出801-30B-A3B模型](../../updates/2026-11-14/#no-second-run-rsi-801-30b-a3b) · 2026-11-14
     - [801-30B：将 RSI 引入前沿预训练](../../updates/2026-11-05/#801-30b-rsi) · 2026-11-05
-<!-- experience-seen: 2026-12-23/artisan 2026-12-23/iclr-2027-296 2026-12-23/leah 2026-12-24/lightspeed 2026-12-24/magos 2026-12-24/procevo 2026-12-25/item-21 2026-12-25/multivac-rsi 2026-12-26/rsi-galaxy 2026-12-26/rsibench 2026-12-29/spatial-rsi 2026-12-30/aforts 2026-12-30/cadence 2026-12-30/constant-share 2026-12-30/decorum 2026-12-30/seams 2026-12-30/wsp-compiler -->
+<!-- experience-seen: 2026-12-24/lightspeed 2026-12-24/magos 2026-12-24/procevo 2026-12-25/item-21 2026-12-25/multivac-rsi 2026-12-26/rsi-galaxy 2026-12-26/rsibench 2026-12-29/spatial-rsi 2026-12-30/aforts 2026-12-30/cadence 2026-12-30/constant-share 2026-12-30/decorum 2026-12-30/seams 2026-12-30/wsp-compiler 2026-12-31/evimap 2026-12-31/llm-mip 2026-12-31/looped-rsi -->
 <!-- research-experience:end -->
 
 ## 相关工作

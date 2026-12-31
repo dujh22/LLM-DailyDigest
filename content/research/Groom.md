@@ -51,6 +51,7 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **终局成功不等于有效**：成功率会掩盖中间失效、冗余动作和偶然恢复；应联合评估终态、步骤合法性与轨迹质量，并检验过程分数相对结果、成本和行为统计的增量信息。
+   - [EviMap：实测证据驱动的智能体外壳自改进](../../updates/2026-12-31/#evimap) · 2026-12-31
    - [开源智能体系统成本审计：协作调用无增益](../../updates/2026-12-25/#item-45) · 2026-12-25
    - [ALSW：分级预算下的工具调用评测](../../updates/2026-12-25/#alsw) · 2026-12-25
    - [DocsQA：文档检索与答案覆盖评测](../../updates/2026-12-17/#docsqa) · 2026-12-17
@@ -78,6 +79,7 @@ toc = true
    - [TauIndianBankBench：银行工具智能体的流程感知评测](../../updates/2026-10-30/#tauindianbankbench) · 2026-10-30
    - [前缀可执行性：超越最终成功的工具智能体评估](../../updates/2026-10-30/#item-38) · 2026-10-30
 2. **组合体是验证单元**：同一模型会因提示、工具、记忆、审查流程和执行环境而改变合规、成本乃至排名；横评应锁定完整组合，能力归因则需模型与脚手架充分交叉。
+   - [HarnessCheck：编码智能体中断报告审计](../../updates/2026-12-31/#harnesscheck) · 2026-12-31
    - [开源智能体系统成本审计：协作调用无增益](../../updates/2026-12-25/#item-45) · 2026-12-25
    - [Roller：跨Harness轨迹采评一体化](../../updates/2026-12-17/#roller-harness) · 2026-12-17
    - [HarnessTax：编程框架成本税评测](../../updates/2026-12-09/#harnesstax) · 2026-12-09
@@ -179,7 +181,8 @@ toc = true
    - [Beyond Plain MCP：代码模式压缩工具上下文](../../updates/2026-11-17/#beyond-plain-mcp) · 2026-11-17
    - [SparseRead：面向 AI 智能体的高效稀疏读取层](../../updates/2026-11-13/#sparseread-ai) · 2026-11-13
    - [OpenRouter 实测 MCP、CLI 与 Skills 的上下文 Token 成本](../../updates/2026-11-12/#openrouter-mcp-cli-skills-token) · 2026-11-12
-10. **返回协议决定可靠性**：工具接口须显式声明交互与返回语义，否则假成功、超时和无效Token会被误算为推理失败。
+10. **返回协议决定可靠性**：工具接口须显式声明交互与返回语义，否则假成功、超时和无效Token会被误算为推理失败；调用中断后只应报告框架已知信息，臆断结果会诱发模型重复有副作用的动作。
+    - [HarnessCheck：编码智能体中断报告审计](../../updates/2026-12-31/#harnesscheck) · 2026-12-31
     - [Beyond Plain MCP：代码模式压缩工具上下文](../../updates/2026-11-17/#beyond-plain-mcp) · 2026-11-17
     - [RECEIPT：测量并修复智能体工具调用的返回假设](../../updates/2026-11-03/#receipt) · 2026-11-03
 11. **首次解题到终止**：应回放定位首次满足任务状态与实际停止，预算耗尽时验证遗留产物；早停评测须按长度报告计数而非只报上限精度，方能认证等成本排名，续跑可能无益甚至破坏结果。
@@ -237,7 +240,7 @@ toc = true
     - [Transport-Safe Evaluation：轨迹感知的随时有效审计](../../updates/2026-11-25/#transport-safe-evaluation) · 2026-11-25
     - [Verification Transport：抽象边界验证迁移](../../updates/2026-11-16/#verification-transport) · 2026-11-16
     - [EnvOS：动态环境下计算机使用智能体的审计与证据评估](../../updates/2026-10-30/#envos) · 2026-10-30
-<!-- experience-seen: 2026-12-25/alsw 2026-12-25/item-45 2026-12-25/itr 2026-12-26/item-40 2026-12-26/qrae 2026-12-29/lookup-is-not-all-you-need 2026-12-30/wsp-compiler -->
+<!-- experience-seen: 2026-12-25/alsw 2026-12-25/item-45 2026-12-25/itr 2026-12-26/item-40 2026-12-26/qrae 2026-12-29/lookup-is-not-all-you-need 2026-12-30/wsp-compiler 2026-12-31/evimap 2026-12-31/harnesscheck -->
 <!-- research-experience:end -->
 
 ## 相关工作

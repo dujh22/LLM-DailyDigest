@@ -46,7 +46,8 @@ RSI 创业（RSI entrepreneurship）是本站的产业侧横向跟踪方向，�
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **先攻可验证窄域**：RSI更可能先在算子优化、推理研发和工业设计等可执行验证的窄域成立，再扩展到开放研究，以明确指标压低试错与交付风险。
+1. **先攻可验证窄域**：RSI更可能先在算子优化、工业设计与生命科学等可验证窄域成立；垂域深度不必一次性注入，可由自进化机制逐轮构建，以明确指标压低试错与交付风险后再扩向开放研究。
+   - [Halo：RSI驱动的生命科研智能体](../../updates/2026-12-31/#halo-rsi) · 2026-12-31
    - [Flint：自动化科研流水线速训端侧模型](../../updates/2026-12-30/#flint) · 2026-12-30
    - [Sai RSI Agent：可验证经验驱动的物理智能自进化](../../updates/2026-12-28/#sai-rsi-agent) · 2026-12-28
    - [Sai RSI Agent：可验证经验驱动的递归自进化](../../updates/2026-12-27/#sai-rsi-agent) · 2026-12-27
@@ -57,6 +58,7 @@ RSI 创业（RSI entrepreneurship）是本站的产业侧横向跟踪方向，�
    - [百度披露 ERNIE Evolve 递归自我改进进展，已用于文心 5.5 Flash 研发](../../updates/2026-11-12/#ernie-evolve-5-5-flash) · 2026-11-12
    - [ForgeKernel 登顶华为与英伟达算子评测榜](../../updates/2026-10-29/#forgekernel) · 2026-10-29
 2. **闭环系统优先**：产品应同时建设模型、任务环境、状态记忆、执行恢复、评测器与数据回流；只提升基模难以形成持续自改进。
+   - [Halo：RSI驱动的生命科研智能体](../../updates/2026-12-31/#halo-rsi) · 2026-12-31
    - [智谱Loop+RSI：循环换深度，自演化算成本](../../updates/2026-12-24/#loop-rsi) · 2026-12-24
    - [PenguinHarness：Harness组件持续自进化](../../updates/2026-12-12/#penguinharness-harness) · 2026-12-12
    - [超级智能投资信：AI虚拟部门驱动RSI](../../updates/2026-11-30/#ai-rsi) · 2026-11-30
@@ -75,6 +77,7 @@ RSI 创业（RSI entrepreneurship）是本站的产业侧横向跟踪方向，�
    - [无涯智远押注实时 RSI：让模型在运行中持续学习](../../updates/2026-11-12/#rsi) · 2026-11-12
    - [NeoHorse-1.5-Flash Preview开启Agent模型RSI第二轮迭代](../../updates/2026-11-12/#neohorse-1-5-flash-preview-agent-rsi) · 2026-11-12
 5. **物理反馈构成壁垒**：科学、制造与机器人场景以仿真和公开视频扩展训练，训练信号正从遥操作示教转向自主试错的可验证经验，以稀缺真实实验作校准；壁垒仍在实验设施、独有样本与数据回流权。
+   - [Halo：RSI驱动的生命科研智能体](../../updates/2026-12-31/#halo-rsi) · 2026-12-31
    - [Sai RSI Agent：可验证经验驱动的物理智能自进化](../../updates/2026-12-28/#sai-rsi-agent) · 2026-12-28
    - [Sai RSI Agent：可验证经验驱动的递归自进化](../../updates/2026-12-27/#sai-rsi-agent) · 2026-12-27
    - [Persim Labs：递归仿真到现实](../../updates/2026-12-19/#persim-labs) · 2026-12-19
@@ -91,7 +94,7 @@ RSI 创业（RSI entrepreneurship）是本站的产业侧横向跟踪方向，�
    - [智谱Loop+RSI：循环换深度，自演化算成本](../../updates/2026-12-24/#loop-rsi) · 2026-12-24
 9. **判断力成稀缺资源**：当 AI 能跑通整条研发管线，稀缺资源从执行力转向判断力；算力越大判错方向代价越高，「AI 提方案、人拍板」的分工直接决定 RSI 小团队的效率与生存。
    - [Flint：自动化科研流水线速训端侧模型](../../updates/2026-12-30/#flint) · 2026-12-30
-<!-- experience-seen: 2026-12-24/loop-rsi 2026-12-27/sai-rsi-agent 2026-12-28/sai-rsi-agent 2026-12-30/flint -->
+<!-- experience-seen: 2026-12-24/loop-rsi 2026-12-27/sai-rsi-agent 2026-12-28/sai-rsi-agent 2026-12-30/flint 2026-12-31/halo-rsi -->
 <!-- research-experience:end -->
 
 ## 相关工作

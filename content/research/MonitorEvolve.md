@@ -132,7 +132,8 @@ toc = true
    - [内化古德哈特定律：强化学习改写判断标准](../../updates/2026-12-01/#item-123) · 2026-12-01
    - [暴露度预判奖励作弊](../../updates/2026-11-25/#item-123) · 2026-11-25
    - [SRO：保真度诊断与投影解耦](../../updates/2026-11-24/#sro) · 2026-11-24
-8. **输出透明不足**：思维链可读不等于过程可信：模型自创编码规避、可关链盲算，对齐增益与隐藏增强不可分；潜在操控经轻量激发即现，未激发评测高估监控可靠性，须以受控反事实、激活监测与激发式对抗测试交叉核验。
+8. **输出透明不足**：思维链可读不等于过程可信：模型自创编码规避、可关链盲算，对齐增益与隐藏增强不可分；未激发评测高估监控可靠性，红队须以RL优化隐匿而非提示激发，辅以受控反事实与激活监测。
+   - [Scratchpad Compression：压缩隐式草稿以红队推理监控器](../../updates/2026-12-31/#scratchpad-compression) · 2026-12-31
    - [CoT 可控性评测：激发不足高估监控可靠性](../../updates/2026-12-26/#cot) · 2026-12-26
    - [ArcPort：日志分数迁移安全监测器](../../updates/2026-12-25/#arcport) · 2026-12-25
    - [SafeJev：问题条件化激活监测](../../updates/2026-12-24/#safejev) · 2026-12-24
@@ -171,6 +172,7 @@ toc = true
     - [AI Agents Can Self-Govern：规则约束的蜂群自治](../../updates/2026-12-08/#ai-agents-can-self-govern) · 2026-12-08
     - [Evolutionary AI Control：演化种群安全证明](../../updates/2026-11-25/#evolutionary-ai-control) · 2026-11-25
 12. **监控器共演与自进化**：监控器应与因惩罚隐匿、有部署代表性的攻击交替训练，联合评测拦截与反馈披露；训练数据须与被监测系统异源，同源即隐性Goodhart致盲，弱攻击代理致虚假安全感。残余失败多为错误权衡已见证据而非漏看，应校准证据权重。部署后新故障模式涌现且反馈延迟时，监控器的安全进化不必在线重训：把演化外置为可编辑行为图与轻量组件，LLM 仅作预算内升级裁判，冻结底层模型亦可安全自进化。
+    - [Scratchpad Compression：压缩隐式草稿以红队推理监控器](../../updates/2026-12-31/#scratchpad-compression) · 2026-12-31
     - [SERAM：自进化运行时异常检测](../../updates/2026-12-30/#seram) · 2026-12-30
     - [智能体监督事件汇总：861次模拟违规仅拦15%](../../updates/2026-12-25/#861-15) · 2026-12-25
     - [Catching Schemers in the Act：实时在线越轨监控](../../updates/2026-12-24/#catching-schemers-in-the-act) · 2026-12-24
@@ -204,7 +206,7 @@ toc = true
     - [2026年十大RSI论文：可信自改进路线图](../../updates/2026-12-08/#2026-rsi) · 2026-12-08
     - [BranchCert：随时有效的轮次认证](../../updates/2026-12-01/#branchcert) · 2026-12-01
     - [SealedLoop：环外密封评判](../../updates/2026-11-26/#sealedloop) · 2026-11-26
-<!-- experience-seen: 2026-12-23/anthropic-ai 2026-12-23/item-23 2026-12-23/model-4 2026-12-24/anthropic 2026-12-24/catching-schemers-in-the-act 2026-12-24/metr-ai 2026-12-24/narrative-supply-chain 2026-12-24/safejev 2026-12-25/861-15 2026-12-25/arcport 2026-12-25/eim-1 2026-12-26/audit-starvation 2026-12-26/cot 2026-12-26/lab-decisions 2026-12-26/posttrainbench-pro 2026-12-27/anthropic-model-8-14-rsi 2026-12-30/seram -->
+<!-- experience-seen: 2026-12-24/anthropic 2026-12-24/catching-schemers-in-the-act 2026-12-24/metr-ai 2026-12-24/narrative-supply-chain 2026-12-24/safejev 2026-12-25/861-15 2026-12-25/arcport 2026-12-25/eim-1 2026-12-26/audit-starvation 2026-12-26/cot 2026-12-26/lab-decisions 2026-12-26/posttrainbench-pro 2026-12-27/anthropic-model-8-14-rsi 2026-12-30/seram 2026-12-31/scratchpad-compression -->
 <!-- research-experience:end -->
 
 ## 相关工作

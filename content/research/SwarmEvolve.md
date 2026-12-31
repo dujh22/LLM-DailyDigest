@@ -69,7 +69,8 @@ toc = true
    - [EvoTeam：通过团队演化增强多智能体协作](../../updates/2026-10-30/#evoteam) · 2026-10-30
    - [Evolving Agent Teams：可演化智能体团队突破优化局部最优](../../updates/2026-10-29/#evolving-agent-teams) · 2026-10-29
    - [DynaFlow：学习自由形式的多智能体编排](../../updates/2026-10-29/#dynaflow) · 2026-10-29
-2. **经验筛选与适配**：跨代经验应保留失败、证据与适用条件，实体群还需异步容错；策略提炼宜比较同一决策点的分支结果，共享前验证并匹配接收者状态，避免负迁移。
+2. **经验筛选与适配**：跨代经验保留失败、证据与适用条件，实体群异步容错；策略提炼比较同决策点分支，共享前验证并匹配接收者状态。策略冲突时迁验证要点而非动作序列，未筛选复制劣于无记忆。
+   - [FLEET：策略感知的选择性经验迁移](../../updates/2026-12-31/#fleet) · 2026-12-31
    - [EvoSVA：验证轨迹技能演化](../../updates/2026-12-08/#evosva) · 2026-12-08
    - [EvoMap：自组织蜂群继承经验](../../updates/2026-12-05/#evomap) · 2026-12-05
    - [Group Evolution：证据盲审式群体演化](../../updates/2026-12-03/#group-evolution) · 2026-12-03
@@ -226,7 +227,7 @@ toc = true
     - [多准则攻防种群竞争共演化](../../updates/2026-11-17/#item-83) · 2026-11-17
 15. **异构能力分层委派**：保留强模型负责规划与验收，将低难度、可验证子任务委派给本地小模型；按难度路由可降成本而不损害质量。
     - [Delegent：小模型子任务委派](../../updates/2026-11-26/#delegent) · 2026-11-26
-<!-- experience-seen: 2026-12-24/anthropic 2026-12-24/procevo 2026-12-25/llm 2026-12-26/elpac 2026-12-26/pruning-control-for-ai-swarms 2026-12-29/cocoder 2026-12-30/decorum 2026-12-30/normgenesis-evo 2026-12-30/smat -->
+<!-- experience-seen: 2026-12-24/anthropic 2026-12-24/procevo 2026-12-25/llm 2026-12-26/elpac 2026-12-26/pruning-control-for-ai-swarms 2026-12-29/cocoder 2026-12-30/decorum 2026-12-30/normgenesis-evo 2026-12-30/smat 2026-12-31/fleet -->
 <!-- research-experience:end -->
 
 ## 相关工作

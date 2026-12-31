@@ -43,7 +43,8 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **可验证环境闭环**：扩展任务前先保证环境、权限与版本可追溯重建；判分应依赖执行证据、提交后状态与独立行为约束，而非测试数量或多数投票。修复奖励捷径，安全控制置于智能体权限外，并用未见攻击验收。
+1. **可验证环境闭环**：扩展任务前先保证环境、权限与版本可追溯重建；判分应依赖执行证据、提交后状态与独立行为约束，而非测试数量或多数投票；无参考解时先自定改进度量、以击败自设基线判分。修复奖励捷径，安全控制置于智能体权限外，并用未见攻击验收。
+   - [CREST：无参考解的自进化优化环境](../../updates/2026-12-31/#crest) · 2026-12-31
    - [SUPACODER：执行反馈强化学习生成 GPU 内核](../../updates/2026-12-29/#supacoder-gpu) · 2026-12-29
    - [RL 后训练综述：从 RLHF 到 Kimi K3 的演进](../../updates/2026-12-28/#rl-rlhf-kimi-k3) · 2026-12-28
    - [TraceCraft：可执行环境轨迹合成与验证](../../updates/2026-12-25/#tracecraft) · 2026-12-25
@@ -161,7 +162,9 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
    - [SWE-Trail：历史引导的编码智能体轨迹收集](../../updates/2026-11-04/#swe-trail) · 2026-11-04
    - [GUI 智能体的高效自适应训练：学习位置与 rollout 范围联合优化](../../updates/2026-10-30/#gui-rollout) · 2026-10-30
    - [ConCal：通过续程共享校准长程智能体动作价值](../../updates/2026-10-29/#concal) · 2026-10-29
-5. **长程信用细化**：先用奖励跃迁阶刻画依赖拓扑；信用粒度须匹配估值保真度。步骤奖励应看完整后续因果，再借里程碑、动作后验或同状态比较下沉；局部惩罚由失败门控，并保留无偏终局反馈。
+5. **长程信用细化**：先用奖励跃迁阶刻画依赖拓扑；信用粒度须匹配估值保真度，估值不准时以环境评价准则作特权信息只喂批评家。步骤奖励看完整后续因果，借里程碑或同状态比较下沉，局部惩罚由失败门控；无过程奖励时，回合结果经动作词元加权即可自学。
+   - [Privileged PPO：评价准则注入价值网络](../../updates/2026-12-31/#privileged-ppo) · 2026-12-31
+   - [Multi-Turn FlowBalance：回合级结果自改进](../../updates/2026-12-31/#multi-turn-flowbalance) · 2026-12-31
    - [Chronicle：双脑语音智能体训练评测一体化](../../updates/2026-12-30/#chronicle) · 2026-12-30
    - [RICA：回顾式多粒度信用归因](../../updates/2026-12-29/#rica) · 2026-12-29
    - [VIVID：细粒度轨迹记忆自蒸馏](../../updates/2026-12-24/#vivid) · 2026-12-24
@@ -442,7 +445,7 @@ Agent 训练侧自进化（training-time agent self-evolution）关注如何把 
     - [NorthCUA：以规模化经验加速计算机操作智能体](../../updates/2026-11-04/#northcua) · 2026-11-04
     - [CUA-Master：开放世界双循环递归改进计算机使用智能体](../../updates/2026-11-04/#cua-master) · 2026-11-04
     - [百度搜索通过在线反馈闭环实现递归自我进化](../../updates/2026-11-01/#item-1) · 2026-11-01
-<!-- experience-seen: 2026-12-24/aurorua 2026-12-24/egas 2026-12-24/focalrl 2026-12-24/learning-to-surpass 2026-12-24/vivid 2026-12-25/ace 2026-12-25/cdup 2026-12-25/learning-at-the-frontier 2026-12-25/s1bylsense-s1 2026-12-25/tracecraft 2026-12-26/brit 2026-12-26/finbace 2026-12-26/gear 2026-12-26/item-23 2026-12-26/posttrainbench-pro 2026-12-26/rsi-galaxy 2026-12-28/rl-rlhf-kimi-k3 2026-12-29/dr-scout 2026-12-29/rica 2026-12-29/supacoder-gpu 2026-12-30/chronicle 2026-12-30/memdist 2026-12-30/reascent 2026-12-30/speedcua 2026-12-30/swe-flip 2026-12-30/switchpoint 2026-12-30/tam 2026-12-31/lossslice -->
+<!-- experience-seen: 2026-12-24/aurorua 2026-12-24/egas 2026-12-24/focalrl 2026-12-24/learning-to-surpass 2026-12-24/vivid 2026-12-25/ace 2026-12-25/cdup 2026-12-25/learning-at-the-frontier 2026-12-25/s1bylsense-s1 2026-12-25/tracecraft 2026-12-26/brit 2026-12-26/finbace 2026-12-26/gear 2026-12-26/item-23 2026-12-26/posttrainbench-pro 2026-12-26/rsi-galaxy 2026-12-28/rl-rlhf-kimi-k3 2026-12-29/dr-scout 2026-12-29/rica 2026-12-29/supacoder-gpu 2026-12-30/chronicle 2026-12-30/memdist 2026-12-30/reascent 2026-12-30/speedcua 2026-12-30/swe-flip 2026-12-30/switchpoint 2026-12-30/tam 2026-12-31/crest 2026-12-31/lossslice 2026-12-31/multi-turn-flowbalance 2026-12-31/privileged-ppo -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -90,7 +90,9 @@ NewAgent（new agent product watch）是本站的横向跟踪方向，与 [NewMo
    - [ChatGPT：统一对话自适应推理](../../updates/2026-12-15/#chatgpt) · 2026-12-15
 10. **可审计意图原型**：主动 Agent 判断何时介入时，可用可命名、可分解的稀疏意图原型压缩活动历史；具体协助内容仍需实例记忆补足。
     - [SIMPL：稀疏意图原型干预](../../updates/2026-12-16/#simpl) · 2026-12-16
-<!-- experience-seen: 2026-12-15/chatgpt 2026-12-15/gemini-agent 2026-12-15/qimeng-kernelagent 2026-12-15/sakana-code-fugu-max-v2 2026-12-15/skydive 2026-12-15/trae-agent-team 2026-12-16/gemini 2026-12-16/gemini-agent 2026-12-16/simpl 2026-12-16/skydive 2026-12-17/claude-code-ship-pr 2026-12-17/item-16 2026-12-17/molmoweb2 2026-12-19/alice 2026-12-19/autocv-bench 2026-12-19/chatgpt-dot 2026-12-19/claude-managed-agents 2026-12-22/smat -->
+11. **自进化垂直壁垒**：垂直智能体构筑领域深度，与其一次性注入数据，不如用可验证的自进化机制（如 RSI 迭代扩展知识图谱）持续构建；同一基座从第 16 升至第 1，壁垒在机制而非模型。
+    - [Halo：RSI驱动的生命科研智能体](../../updates/2026-12-31/#halo-rsi) · 2026-12-31
+<!-- experience-seen: 2026-12-31/halo-rsi -->
 <!-- research-experience:end -->
 
 ## 相关工作

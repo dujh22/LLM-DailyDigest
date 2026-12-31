@@ -48,6 +48,7 @@ toc = true
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **可验证闭环优先**：优先选择能自动生成并独立验证反馈的任务；纯自算奖励无法纠正系统性错误，锚点须对改进器隐藏且评分环境与研究环境物理隔离，智能体会自行找到参考答案；监督稀缺时标签宜识别正确候选。
    - [RSI-Index：多基准归一的统一评测指数](../../updates/2026-12-31/#rsi-index) · 2026-12-31
+   - [CREST：无参考解的自进化优化环境](../../updates/2026-12-31/#crest) · 2026-12-31
    - [芯片设计递归自我改进：从辅助EDA到算力飞轮](../../updates/2026-12-30/#eda) · 2026-12-30
    - [Spatial-RSI：几何反馈驱动的脚手架自演化](../../updates/2026-12-29/#spatial-rsi) · 2026-12-29
    - [Do Better Answers Make Better Learners?：自答巩固式递归自我改进检验](../../updates/2026-12-29/#do-better-answers-make-better-learners) · 2026-12-29
@@ -162,7 +163,8 @@ toc = true
    - [Harness 自进化研究进展与趋势盘点](../../updates/2026-10-30/#harness) · 2026-10-30
    - [The Trinity：能力驱动的多模态智能体递归自我改进](../../updates/2026-10-29/#the-trinity) · 2026-10-29
    - [RuHarness：评判准则与智能体脚手架协同演化](../../updates/2026-10-29/#ruharness) · 2026-10-29
-5. **状态驱动刷新与转向**：按能力与知识状态刷新题池与证据，依据正确率与优势信号选择干预，勿把证据缺失当能力错误，重复无增益即换思路；长程瓶颈多在探索转向而非单步执行，无监督按进度排序造稠密奖励。
+5. **状态驱动刷新与转向**：按能力与知识状态刷新题池与证据，依据正确率与优势信号选择干预，勿把证据缺失当能力错误，重复无增益即换思路；长程瓶颈多在探索转向而非单步执行，宜周期性整合各谱系互补发现入后继；无监督按进度排序造稠密奖励。
+   - [Looped-RSI：种群级周期性整合自改进](../../updates/2026-12-31/#looped-rsi) · 2026-12-31
    - [Fili与RSI4S-Bench：主动科研智能体与自我改进评测](../../updates/2026-12-25/#fili-rsi4s-bench) · 2026-12-25
    - [Mini-Frontier-Lab：环境链式RSI基准](../../updates/2026-12-23/#mini-frontier-lab-rsi) · 2026-12-23
    - [RIPPLE：无监督三角色递归自改进](../../updates/2026-12-22/#ripple) · 2026-12-22
@@ -191,7 +193,8 @@ toc = true
    - [Reglos：递归自我改进的自演化个人记忆智能体](../../updates/2026-11-05/#reglos) · 2026-11-05
    - [ReTerm：让Code Agent从失败恢复中递归自我改进](../../updates/2026-11-04/#reterm-code-agent) · 2026-11-04
    - [读完 DGM：对 RSI 自我进化的几点判断](../../updates/2026-11-04/#dgm-rsi) · 2026-11-04
-7. **抑制自训练坍缩**：无监督自训练需监控自评保真度、策略多样性、持续采集能力及跨轮分布漂移；采用分布约束、概率加权、基座锚定、投影解耦或动态教师，避免阈值性坍缩。
+7. **抑制自训练坍缩**：无监督自训练需监控自评保真度、策略多样性、持续采集能力及跨轮分布漂移；二值奖励会混同正确前缀与发散后错误而致遗忘，宜只修正发散后动作并锚定共享表征；分布约束、概率加权、基座锚定、投影解耦或动态教师防阈值性坍缩。
+   - [SOLVER：免遗忘的VLA递归自改进](../../updates/2026-12-31/#solver-vla) · 2026-12-31
    - [ReAscent：蒸馏重启递归自我改进](../../updates/2026-12-30/#reascent) · 2026-12-30
    - [Continual Self-Improvement for Personal Agents：免数据自提自解的递归自改进](../../updates/2026-12-30/#continual-self-improvement-for-personal-) · 2026-12-30
    - [RGSP：原则保持式递归自博弈](../../updates/2026-12-10/#rgsp) · 2026-12-10
@@ -437,7 +440,7 @@ toc = true
     - [Sage-Evolve-Preview：自适应观测驱动持续改进](../../updates/2026-11-20/#sage-evolve-preview) · 2026-11-20
     - [Resolution Hypothesis：评测分辨率瓶颈](../../updates/2026-11-19/#resolution-hypothesis) · 2026-11-19
     - [EVA-RSI：代理考试驱动视频评估自改进](../../updates/2026-11-19/#eva-rsi) · 2026-11-19
-<!-- experience-seen: 2026-12-24/dtr 2026-12-24/item-47 2026-12-24/lightspeed 2026-12-24/measure-first 2026-12-24/simon 2026-12-25/agent-venus-moe 2026-12-25/fili-rsi4s-bench 2026-12-25/item-21 2026-12-25/item-49 2026-12-25/multivac-rsi 2026-12-25/s1bylsense-s1 2026-12-25/slopbench 2026-12-26/decibel 2026-12-26/lab-decisions 2026-12-26/openjiuwen-rsi 2026-12-26/rsi-galaxy 2026-12-26/rsibench 2026-12-27/anthropic-model-8-14-rsi 2026-12-29/do-better-answers-make-better-learners 2026-12-29/evopmg-nav 2026-12-29/kanon-npu 2026-12-29/rsi 2026-12-29/spatial-rsi 2026-12-30/beyond-warm-starts 2026-12-30/cadence 2026-12-30/constant-share 2026-12-30/continual-self-improvement-for-personal- 2026-12-30/eda 2026-12-30/fastrsi 2026-12-30/foresightedit 2026-12-30/reascent 2026-12-30/ruler-si 2026-12-30/when-agents-can-rewrite-model-weights 2026-12-30/wsp-compiler 2026-12-31/rsi-index -->
+<!-- experience-seen: 2026-12-24/dtr 2026-12-24/item-47 2026-12-24/lightspeed 2026-12-24/measure-first 2026-12-24/simon 2026-12-25/agent-venus-moe 2026-12-25/fili-rsi4s-bench 2026-12-25/item-21 2026-12-25/item-49 2026-12-25/multivac-rsi 2026-12-25/s1bylsense-s1 2026-12-25/slopbench 2026-12-26/decibel 2026-12-26/lab-decisions 2026-12-26/openjiuwen-rsi 2026-12-26/rsi-galaxy 2026-12-26/rsibench 2026-12-27/anthropic-model-8-14-rsi 2026-12-29/do-better-answers-make-better-learners 2026-12-29/evopmg-nav 2026-12-29/kanon-npu 2026-12-29/rsi 2026-12-29/spatial-rsi 2026-12-30/beyond-warm-starts 2026-12-30/cadence 2026-12-30/constant-share 2026-12-30/continual-self-improvement-for-personal- 2026-12-30/eda 2026-12-30/fastrsi 2026-12-30/foresightedit 2026-12-30/reascent 2026-12-30/ruler-si 2026-12-30/when-agents-can-rewrite-model-weights 2026-12-30/wsp-compiler 2026-12-31/crest 2026-12-31/looped-rsi 2026-12-31/rsi-index 2026-12-31/solver-vla -->
 <!-- research-experience:end -->
 
 ## 相关工作

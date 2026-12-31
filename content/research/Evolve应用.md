@@ -92,6 +92,7 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
    - [智能体辅助气候模型权重编辑](../../updates/2026-12-02/#item-60) · 2026-12-02
    - [Weight Coding：智能体直接编辑模型权重](../../updates/2026-11-25/#weight-coding) · 2026-11-25
 4. **数学证明可信链**：AI生成、搜索或重构形式证明时，应锁定命题语义，核查上游依赖与多内核结果，公开源码、生成过程及独立证书；证明超出人类可读时，复验先核形式化忠实原猜想，可编译不等于可审计。
+   - [匿名朗兰兹纲领证明：1816 万行代码攻克大黎曼猜想](../../updates/2026-12-31/#1816) · 2026-12-31
    - [朗兰兹纲领：AI双路攻克数域与函数域](../../updates/2026-12-30/#item-16) · 2026-12-30
    - [OpenAI：完整证明强BSD猜想](../../updates/2026-12-28/#openai-bsd) · 2026-12-28
    - [OpenAI强BSD猜想证明：合成算术上同调局部绕道](../../updates/2026-12-27/#openai-bsd) · 2026-12-27
@@ -183,7 +184,8 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
    - [PlayCompass：视觉锚定演化量规](../../updates/2026-12-01/#playcompass) · 2026-12-01
    - [GameAnything：灵感驱动可玩世界生成](../../updates/2026-11-28/#gameanything) · 2026-11-28
    - [Play2Evolve：趣味反馈驱动游戏演化](../../updates/2026-11-27/#play2evolve) · 2026-11-27
-10. **中间状态资产化**：长程演化或生成应把设计意图、失败经验与跨阶段差异编码为可验证、可复用、带版本的主动状态，由智能体协同更新，可替代人工专家规则；不要只改代码或无限扩充上下文。
+10. **中间状态资产化**：长程演化应把设计意图、失败经验、跨阶段差异与领域知识编码为可验证、可复用、带版本的主动状态，由智能体协同更新，替代专家规则或一次性注入；勿只改代码或堆上下文。
+    - [Halo：RSI驱动的生命科研智能体](../../updates/2026-12-31/#halo-rsi) · 2026-12-31
     - [航天器交会设计智能体：把失败经验蒸馏成规则](../../updates/2026-12-25/#item-21) · 2026-12-25
     - [组织智能：CMWE闭环驱动可靠工作](../../updates/2026-12-19/#cmwe) · 2026-12-19
     - [QwenPaw-Data 2.0：受审经验驱动企业分析](../../updates/2026-12-16/#qwenpaw-data-2-0) · 2026-12-16
@@ -214,7 +216,7 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
     - [Sai RSI Agent：可验证经验驱动的物理智能自进化](../../updates/2026-12-28/#sai-rsi-agent) · 2026-12-28
     - [AutoRSI：端到端驾驶的递归自我改进](../../updates/2026-12-22/#autorsi) · 2026-12-22
     - [Praxist-RA：人类引导递归改进](../../updates/2026-12-01/#praxist-ra) · 2026-12-01
-<!-- experience-seen: 2026-12-24/gemini 2026-12-24/metr-ai 2026-12-25/item-21 2026-12-25/response-compression-ai-femoco 2026-12-26/clinevolve 2026-12-26/our-goldbach 2026-12-27/anthropic-model-8-14-rsi 2026-12-27/frontierai4s-ai 2026-12-27/openai-bsd 2026-12-28/openai-bsd 2026-12-28/sai-rsi-agent 2026-12-30/agent-evolution 2026-12-30/eda 2026-12-30/flint 2026-12-30/item-16 2026-12-30/reelvolve 2026-12-30/s2shazardagent-pareto 2026-12-30/sii 2026-12-30/zyma 2026-12-31/forgetrain-ai -->
+<!-- experience-seen: 2026-12-24/gemini 2026-12-24/metr-ai 2026-12-25/item-21 2026-12-25/response-compression-ai-femoco 2026-12-26/clinevolve 2026-12-26/our-goldbach 2026-12-27/anthropic-model-8-14-rsi 2026-12-27/frontierai4s-ai 2026-12-27/openai-bsd 2026-12-28/openai-bsd 2026-12-28/sai-rsi-agent 2026-12-30/agent-evolution 2026-12-30/eda 2026-12-30/flint 2026-12-30/item-16 2026-12-30/reelvolve 2026-12-30/s2shazardagent-pareto 2026-12-30/sii 2026-12-30/zyma 2026-12-31/1816 2026-12-31/forgetrain-ai 2026-12-31/halo-rsi -->
 <!-- research-experience:end -->
 
 ## 相关工作
