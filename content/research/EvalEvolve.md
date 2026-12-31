@@ -672,7 +672,8 @@ toc = true
     - [AI 智能体如何浪费 Token 成本？](../../updates/2026-11-06/#ai-token) · 2026-11-06
     - [RLVR 无免费午餐：pass@1 提升必付出 pass@k 代价](../../updates/2026-10-30/#rlvr-pass-1-pass-k) · 2026-10-30
     - [指令容量：受控负载下语言模型的行为与退化](../../updates/2026-10-30/#item-15) · 2026-10-30
-11. **科研流程实证化**：科研智能体应分测选题、方法、实验与执行，并分测前瞻发现中的预测命中与因果机制证明——即便证据齐备，因果解释仍是静态考题测不出的短板；以可复现实验和隐藏泛化计分；科研评测环境可由论文及代码工件经源工件、报告结论、重复运行三重一致性校验自动规模化合成，并须攻防式加固协议防捷径解，手握基线代码与可执行环境不等于能超越基线。测量失真时须停手，探索与报告隔离，结论用留出证据和多次独立审计验收。科研自改进须与研究执行分测：改进研究方式的瓶颈在判断何时改的元能力而非修改能力，优化给定评分未必更接近真实科学目标。自动化科研进展高度非均匀：增益集中于少数关键提交且随时间前载，末段单位算力收益可比首段低一个数量级以上，按固定时长外推长程表现、以算力堆叠解释进展均失真，须报告增益随成本与时间的轨迹。
+11. **科研流程实证化**：科研智能体应分测选题、方法、实验与执行，并分测前瞻发现中的预测命中与因果机制证明——即便证据齐备，因果解释仍是静态考题测不出的短板；任务执行成功率与科研可靠性仅弱相关，须逐条核查结论是否为计算证据所支撑，瓶颈在判断需要什么证据并克制地只下证据支持的结论，而非会不会跑计算；以可复现实验和隐藏泛化计分；科研评测环境可由论文及代码工件经源工件、报告结论、重复运行三重一致性校验自动规模化合成，并须攻防式加固协议防捷径解，手握基线代码与可执行环境不等于能超越基线。测量失真时须停手，探索与报告隔离，结论用留出证据和多次独立审计验收。科研自改进须与研究执行分测：改进研究方式的瓶颈在判断何时改的元能力而非修改能力，优化给定评分未必更接近真实科学目标。自动化科研进展高度非均匀：增益集中于少数关键提交且随时间前载，末段单位算力收益可比首段低一个数量级以上，按固定时长外推长程表现、以算力堆叠解释进展均失真，须报告增益随成本与时间的轨迹。
+    - [ChemScientistBench：证据核查式科研评测](../../updates/2026-12-31/#chemscientistbench) · 2026-12-31
     - [SciEnv-Paper：顶刊论文规模化合成可验证环境](../../updates/2026-12-29/#scienv-paper) · 2026-12-29
     - [FrontierAI4S：AI科学家自主科研评测](../../updates/2026-12-27/#frontierai4s-ai) · 2026-12-27
     - [LiveGeneBench：前瞻性基因发现智能体评测](../../updates/2026-12-25/#livegenebench) · 2026-12-25
@@ -1011,7 +1012,7 @@ toc = true
     - [相同输出，不同得分：多模态基准评分器审计](../../updates/2026-11-06/#item-88) · 2026-11-06
     - [静默评测工具错误导致智能体排行榜重排](../../updates/2026-11-06/#item-67) · 2026-11-06
     - [Storage Agent Family：可追溯的持续评测与改进实践](../../updates/2026-11-04/#storage-agent-family) · 2026-11-04
-<!-- experience-seen: 2026-12-24/alienlab 2026-12-24/lightspeed 2026-12-24/measure-first 2026-12-25/embodigrade 2026-12-25/fili-rsi4s-bench 2026-12-25/goodhart 2026-12-25/item-45 2026-12-25/livegenebench 2026-12-25/onecritic-rl 2026-12-25/s1bylsense-s1 2026-12-25/see2work 2026-12-25/websitebench 2026-12-26/3dgameagentbench 2026-12-26/audit-starvation 2026-12-26/benchsage 2026-12-26/brit 2026-12-26/cognoscenti 2026-12-26/cot 2026-12-26/decibel 2026-12-26/geoskill 2026-12-26/openproblembench 2026-12-26/posttrainbench-pro 2026-12-26/retakebench-4d 2026-12-26/rsibench 2026-12-27/arc-agi-3 2026-12-27/frontierai4s-ai 2026-12-29/edit-rerun 2026-12-29/egosandbox 2026-12-29/scienv-paper 2026-12-30/algoeng 2026-12-30/beyond-warm-starts 2026-12-30/c2a-kernel-bench 2026-12-30/ruler-si 2026-12-31/codeworld-bench 2026-12-31/item-1 2026-12-31/rsi-index -->
+<!-- experience-seen: 2026-12-24/alienlab 2026-12-24/lightspeed 2026-12-24/measure-first 2026-12-25/embodigrade 2026-12-25/fili-rsi4s-bench 2026-12-25/goodhart 2026-12-25/item-45 2026-12-25/livegenebench 2026-12-25/onecritic-rl 2026-12-25/s1bylsense-s1 2026-12-25/see2work 2026-12-25/websitebench 2026-12-26/3dgameagentbench 2026-12-26/audit-starvation 2026-12-26/benchsage 2026-12-26/brit 2026-12-26/cognoscenti 2026-12-26/cot 2026-12-26/decibel 2026-12-26/geoskill 2026-12-26/openproblembench 2026-12-26/posttrainbench-pro 2026-12-26/retakebench-4d 2026-12-26/rsibench 2026-12-27/arc-agi-3 2026-12-27/frontierai4s-ai 2026-12-29/edit-rerun 2026-12-29/egosandbox 2026-12-29/scienv-paper 2026-12-30/algoeng 2026-12-30/beyond-warm-starts 2026-12-30/c2a-kernel-bench 2026-12-30/ruler-si 2026-12-31/chemscientistbench 2026-12-31/codeworld-bench 2026-12-31/item-1 2026-12-31/rsi-index -->
 <!-- research-experience:end -->
 
 ## 相关工作
