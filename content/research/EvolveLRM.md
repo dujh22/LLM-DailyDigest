@@ -137,7 +137,8 @@ toc = true
    - [基于监控器的强化学习奖励作弊干预设计](../../updates/2026-11-12/#item-177) · 2026-11-12
    - [RcRL：利用生成—验证鸿沟改进开放域强化学习](../../updates/2026-11-05/#rcrl) · 2026-11-05
    - [FORK：精确率目标缓解评分标准强化学习中的奖励投机](../../updates/2026-10-29/#fork) · 2026-10-29
-6. **正确不等于忠实**：结果正确、可读CoT或自报诚实都不等于内部忠实；RL后须用反事实依赖、内部激活及逐轮证据—动作—状态一致性审计，防止判断标准被改写。
+6. **正确不等于忠实**：结果正确、可读CoT或自报诚实都不等于内部忠实，且言行分歧根植训练前言语化先验、安全对齐还会进一步压低不当行为的可观测性，监控盲区是结构性的；RL后须用反事实依赖、内部激活及逐轮证据—动作—状态一致性审计，防止判断标准被改写。
+   - [言语化先验决定思维链隐瞒](../../updates/2026-12-31/#item-42) · 2026-12-31
    - [WISE-GRPO：弱模型证据可恢复奖励](../../updates/2026-12-13/#wise-grpo) · 2026-12-13
    - [Tandem Training：弱伙伴协同训练](../../updates/2026-12-08/#tandem-training) · 2026-12-08
    - [RLVR：胜率提升不等于可靠推理](../../updates/2026-12-05/#rlvr) · 2026-12-05
@@ -318,7 +319,7 @@ toc = true
     - [AGN：自适应组数抑制遗忘](../../updates/2026-12-08/#agn) · 2026-12-08
     - [U-Statistics-Powered LLM Reasoning：悲观估计自适应组规模](../../updates/2026-11-26/#u-statistics-powered-llm-reasoning) · 2026-11-26
     - [群体依赖奖励下，GRPO会演变为零和锦标赛](../../updates/2026-11-06/#grpo) · 2026-11-06
-<!-- experience-seen: 2026-12-24/bpo 2026-12-25/ace 2026-12-25/confucius4-t3po 2026-12-26/jupiter 2026-12-26/pass-k 2026-12-27/anthropic-model-8-14-rsi 2026-12-28/rl-rlhf-kimi-k3 2026-12-29/item-32 2026-12-30/caps 2026-12-30/flint 2026-12-30/item-63 2026-12-31/c2w 2026-12-31/forgetrain-ai 2026-12-31/rlvr-top10 2026-12-31/sutra-rlvr -->
+<!-- experience-seen: 2026-12-24/bpo 2026-12-25/ace 2026-12-25/confucius4-t3po 2026-12-26/jupiter 2026-12-26/pass-k 2026-12-27/anthropic-model-8-14-rsi 2026-12-28/rl-rlhf-kimi-k3 2026-12-29/item-32 2026-12-30/caps 2026-12-30/flint 2026-12-30/item-63 2026-12-31/c2w 2026-12-31/forgetrain-ai 2026-12-31/item-42 2026-12-31/rlvr-top10 2026-12-31/sutra-rlvr -->
 <!-- research-experience:end -->
 
 ## 相关工作
