@@ -45,6 +45,7 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **全流程结果闭环**：自主系统应以系统级指标定位全流程瓶颈；自动化科研收益集中于少数关键突破、边际随算力骤降，勿按短程外推，应让突破更早更频；闭环纳入专家与真实结果，按成本切换验证。
+   - [ForgeTrain：AI自主编写预训练框架](../../updates/2026-12-31/#forgetrain-ai) · 2026-12-31
    - [SII：智能体自主科学发现评测](../../updates/2026-12-30/#sii) · 2026-12-30
    - [Flint：自动化科研流水线速训端侧模型](../../updates/2026-12-30/#flint) · 2026-12-30
    - [FrontierAI4S：AI科学家自主科研评测](../../updates/2026-12-27/#frontierai4s-ai) · 2026-12-27
@@ -213,7 +214,7 @@ Evolve 应用（evolve application watch）是本站的横向跟踪方向，与�
     - [Sai RSI Agent：可验证经验驱动的物理智能自进化](../../updates/2026-12-28/#sai-rsi-agent) · 2026-12-28
     - [AutoRSI：端到端驾驶的递归自我改进](../../updates/2026-12-22/#autorsi) · 2026-12-22
     - [Praxist-RA：人类引导递归改进](../../updates/2026-12-01/#praxist-ra) · 2026-12-01
-<!-- experience-seen: 2026-12-23/anthropic-ai 2026-12-23/crypto-notes-ai-222 2026-12-24/gemini 2026-12-24/metr-ai 2026-12-25/item-21 2026-12-25/response-compression-ai-femoco 2026-12-26/clinevolve 2026-12-26/our-goldbach 2026-12-27/anthropic-model-8-14-rsi 2026-12-27/frontierai4s-ai 2026-12-27/openai-bsd 2026-12-28/openai-bsd 2026-12-28/sai-rsi-agent 2026-12-30/agent-evolution 2026-12-30/eda 2026-12-30/flint 2026-12-30/item-16 2026-12-30/reelvolve 2026-12-30/s2shazardagent-pareto 2026-12-30/sii 2026-12-30/zyma -->
+<!-- experience-seen: 2026-12-24/gemini 2026-12-24/metr-ai 2026-12-25/item-21 2026-12-25/response-compression-ai-femoco 2026-12-26/clinevolve 2026-12-26/our-goldbach 2026-12-27/anthropic-model-8-14-rsi 2026-12-27/frontierai4s-ai 2026-12-27/openai-bsd 2026-12-28/openai-bsd 2026-12-28/sai-rsi-agent 2026-12-30/agent-evolution 2026-12-30/eda 2026-12-30/flint 2026-12-30/item-16 2026-12-30/reelvolve 2026-12-30/s2shazardagent-pareto 2026-12-30/sii 2026-12-30/zyma 2026-12-31/forgetrain-ai -->
 <!-- research-experience:end -->
 
 ## 相关工作

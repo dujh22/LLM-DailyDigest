@@ -271,7 +271,8 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
     - [CLR：无痕隐藏目标推理](../../updates/2026-11-25/#clr) · 2026-11-25
     - [APRM：内部注意力过程奖励](../../updates/2026-11-25/#aprm) · 2026-11-25
     - [二维推理：语义图量化推理忠实与效率](../../updates/2026-11-24/#item-67) · 2026-11-24
-12. **外部能力内化**：外部轨迹与教师标注可作脚手架；蒸馏崩塌或源于师生语义鸿沟，或源于KL逐点裁剪等实现细节。教师偏好收益集中于易题、压低难题Pass@k，须护难题覆盖与探索熵。
+12. **外部能力内化**：外部轨迹与教师标注可作脚手架；自身轨迹逐词自监督可取代稀疏终局奖励。增益须过随机奖励对照，排除裁剪放大先验；教师偏好压难题Pass@k，须护难题覆盖与探索熵。
+    - [RLVR高引Top10：在策略自蒸馏成新主线](../../updates/2026-12-31/#rlvr-top10) · 2026-12-31
     - [在策略自蒸馏：KL逐点裁剪与训练后期漂移](../../updates/2026-12-30/#item-63) · 2026-12-30
     - [在策略蒸馏：泛化界与Pass@k权衡](../../updates/2026-12-26/#pass-k) · 2026-12-26
     - [Jupiter：思维模式评审式自蒸馏](../../updates/2026-12-26/#jupiter) · 2026-12-26
@@ -331,7 +332,7 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
     - [Online Learning for LLMs：激活保留免重放训练](../../updates/2026-12-01/#online-learning-for-llms) · 2026-12-01
     - [Gemini 4 Neon：低成本高分推理](../../updates/2026-11-25/#gemini-4-neon) · 2026-11-25
     - [Gemini 4 Hydrogen：半量Token高分推理](../../updates/2026-11-21/#gemini-4-hydrogen-token) · 2026-11-21
-<!-- experience-seen: 2026-12-24/dtr 2026-12-25/ace 2026-12-26/jupiter 2026-12-26/pass-k 2026-12-30/contrastflow 2026-12-30/item-63 2026-12-30/past 2026-12-30/rcts 2026-12-30/when-agents-can-rewrite-model-weights -->
+<!-- experience-seen: 2026-12-24/dtr 2026-12-25/ace 2026-12-26/jupiter 2026-12-26/pass-k 2026-12-30/contrastflow 2026-12-30/item-63 2026-12-30/past 2026-12-30/rcts 2026-12-30/when-agents-can-rewrite-model-weights 2026-12-31/rlvr-top10 -->
 <!-- research-experience:end -->
 
 ## 相关工作

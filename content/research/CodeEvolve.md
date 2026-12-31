@@ -77,6 +77,7 @@ toc = true
    - [AI 智能体自主优化原子模拟数值算法](../../updates/2026-11-12/#item-94) · 2026-11-12
    - [ServerBench：编码智能体设计专用 LLM 服务系统的评测基准](../../updates/2026-11-06/#serverbench-llm) · 2026-11-06
 2. **证据边界校准**：代码评判不能只看单一参考、模型分、可执行性或测试数量；测试须独立于实现，并联合规格、独立行为约束、中间状态、产品质量和跨窗口复验。行为不可见不等于信息已清除。
+   - [CodeWorld-Bench：代码转视频全流程评测](../../updates/2026-12-31/#codeworld-bench) · 2026-12-31
    - [约束计数：多样验证器提升RLVR](../../updates/2026-12-19/#rlvr) · 2026-12-19
    - [3DSceneBench：功能型三维世界评测](../../updates/2026-12-19/#3dscenebench) · 2026-12-19
    - [Rubric Reward：超越正确性的奖励设计](../../updates/2026-12-12/#rubric-reward) · 2026-12-12
@@ -351,7 +352,7 @@ toc = true
     - [Short Branching：短分支诊断早期可解性](../../updates/2026-12-08/#short-branching) · 2026-12-08
     - [Evidence Interpretation：检查证据边界判定](../../updates/2026-11-19/#evidence-interpretation) · 2026-11-19
     - [终止滞后：编程智能体早已解题却迟迟不停](../../updates/2026-11-13/#item-32) · 2026-11-13
-<!-- experience-seen: 2026-12-24/dcb 2026-12-24/feedback-is-not-a-free-lunch 2026-12-24/item-40 2026-12-24/item-47 2026-12-24/simon 2026-12-29/cocoder 2026-12-29/numericbridge 2026-12-29/supacoder-gpu 2026-12-30/algoeng 2026-12-30/c2a-kernel-bench 2026-12-30/past 2026-12-30/reelvolve 2026-12-30/swe-flip -->
+<!-- experience-seen: 2026-12-24/dcb 2026-12-24/feedback-is-not-a-free-lunch 2026-12-24/item-40 2026-12-24/item-47 2026-12-24/simon 2026-12-29/cocoder 2026-12-29/numericbridge 2026-12-29/supacoder-gpu 2026-12-30/algoeng 2026-12-30/c2a-kernel-bench 2026-12-30/past 2026-12-30/reelvolve 2026-12-30/swe-flip 2026-12-31/codeworld-bench -->
 <!-- research-experience:end -->
 
 ## 相关工作

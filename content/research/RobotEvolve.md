@@ -129,7 +129,8 @@ toc = true
    - [AeroRSI：续飞验证式递归自改进](../../updates/2026-11-19/#aerorsi) · 2026-11-19
    - [智能体机器人自学习中的模型、技能、反馈与课程控制研究](../../updates/2026-11-12/#item-202) · 2026-11-12
    - [Rollback：世界模型中的经验回溯与策略改进](../../updates/2026-10-29/#rollback) · 2026-10-29
-4. **自动仿真审计**：自动生成环境、资产与轨迹不能只扩量；优先扩空间结构分布，审计去重、可解性、动作可验证性、来源追溯、物理执行与接触时序；由真机扫描重建的场景可用原视角渲染一致性自动核验；成败经验沉淀为规则，随证据精炼或退役。
+4. **自动仿真审计**：自动生成环境、资产与轨迹不能只扩量；优先扩空间结构分布，审计去重、可解性、动作可验证性、来源追溯、物理执行与接触时序；由真机扫描重建的场景可用原视角渲染一致性自动核验；生成式重渲染扩增数据时瓶颈不在生成质量而在动作一致性，录制动作应作不可变约束、按源与生成视频的机器人与物体轨迹对齐自动门控；成败经验沉淀为规则，随证据精炼或退役。
+   - [ManyWorlds：质量感知重渲染扩增机器人数据](../../updates/2026-12-31/#manyworlds) · 2026-12-31
    - [LLScenes：智能体建模可编辑3D场景](../../updates/2026-12-23/#llscenes-3d) · 2026-12-23
    - [VibeArena：代码构建的自进化可执行世界](../../updates/2026-12-22/#vibearena) · 2026-12-22
    - [Harness²：智能体自主搭建机器人操控脚手架](../../updates/2026-12-22/#harness) · 2026-12-22
@@ -155,6 +156,7 @@ toc = true
    - [优必选发布Thinker-Sim具身智能仿真平台](../../updates/2026-11-03/#thinker-sim) · 2026-11-03
    - [Gym-Anything：用编程智能体规模化构建机器人仿真](../../updates/2026-10-30/#gym-anything) · 2026-10-30
 5. **主动孪生校准**：sim-to-real应利用真实交互，优先校准会改变策略决策的动力学，而非全面复刻物理；物理保真交引擎、视觉逼真交生成渲染、动作可控交显式3D引导，级联承载可迁移的试错经验；再协同更新仿真与策略，复杂接触可用少量成功轨迹自举，少量真机演示亦可经生成式仿真扩增为训练数据。
+   - [ManyWorlds：质量感知重渲染扩增机器人数据](../../updates/2026-12-31/#manyworlds) · 2026-12-31
    - [MoRA-World：视频生成融合3D引导](../../updates/2026-12-26/#mora-world-3d) · 2026-12-26
    - [CoSiT：仿真试错经验迁移到真机](../../updates/2026-12-23/#cosit) · 2026-12-23
    - [AOE：动力学驱动的虚实协同演化](../../updates/2026-12-18/#aoe) · 2026-12-18
@@ -337,7 +339,7 @@ toc = true
     - [OVOGO：离线价值引导生成优化](../../updates/2026-11-25/#ovogo) · 2026-11-25
     - [JKO-GRPO：Wasserstein近端更新](../../updates/2026-11-25/#jko-grpo-wasserstein) · 2026-11-25
     - [强化学习扩展通用机器人策略的多任务改进能力](../../updates/2026-11-06/#item-25) · 2026-11-06
-<!-- experience-seen: 2026-12-23/cosit 2026-12-23/leap-lean-4 2026-12-23/llscenes-3d 2026-12-23/swiftwam 2026-12-24/astrabrain-agent 2026-12-24/aurorua 2026-12-24/simon 2026-12-25/embodigrade 2026-12-25/lightmanip-0-token 2026-12-25/worldrua 2026-12-26/mora-world-3d 2026-12-26/robo-pi 2026-12-27/sai-rsi-agent 2026-12-28/sai-rsi-agent 2026-12-29/evopmg-nav 2026-12-29/item-30 2026-12-29/obs2act 2026-12-30/codewm-rl 2026-12-30/contrastflow 2026-12-30/hypa 2026-12-30/item-15 2026-12-30/schemarua -->
+<!-- experience-seen: 2026-12-24/astrabrain-agent 2026-12-24/aurorua 2026-12-24/simon 2026-12-25/embodigrade 2026-12-25/lightmanip-0-token 2026-12-25/worldrua 2026-12-26/mora-world-3d 2026-12-26/robo-pi 2026-12-27/sai-rsi-agent 2026-12-28/sai-rsi-agent 2026-12-29/evopmg-nav 2026-12-29/item-30 2026-12-29/obs2act 2026-12-30/codewm-rl 2026-12-30/contrastflow 2026-12-30/hypa 2026-12-30/item-15 2026-12-30/schemarua 2026-12-31/manyworlds -->
 <!-- research-experience:end -->
 
 ## 相关工作
