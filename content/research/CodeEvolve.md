@@ -284,7 +284,8 @@ toc = true
     - [Agent Trajectories：轨迹证据化质量审查](../../updates/2026-11-18/#agent-trajectories) · 2026-11-18
     - [Harness-of-Harness：证据驱动持续开发](../../updates/2026-11-17/#harness-of-harness) · 2026-11-17
     - [Soei：面向多智能体软件工程的证据与意图结构化可观测性](../../updates/2026-10-30/#soei) · 2026-10-30
-12. **机制引导搜索**：机制假设与设计意图编码为可替换决策函数，LLM 离线进化、不进运行时；高度耦合问题搜索算法而非调参，低层反馈或反例约束方向，晋级只认系统级端到端性能。
+12. **机制引导搜索**：机制假设编码为可替换决策函数，LLM 离线进化、不进运行时；高度耦合问题搜索算法而非调参、演化设计空间而非单点求解器——后者跨任务泛化差，按优化状态组配算子更稳；低层反馈约束方向，晋级只认端到端性能。
+    - [Meta²：状态条件化算法自动设计](../../updates/2026-12-31/#meta) · 2026-12-31
     - [LLM 进化 MIP 求解器搜索规则](../../updates/2026-12-31/#llm-mip) · 2026-12-31
     - [EvoPart：LLM 演化整个超图分割求解器](../../updates/2026-12-22/#evopart-llm) · 2026-12-22
     - [Refit：进化式路径算法适配](../../updates/2026-12-19/#refit) · 2026-12-19
@@ -353,7 +354,7 @@ toc = true
     - [Short Branching：短分支诊断早期可解性](../../updates/2026-12-08/#short-branching) · 2026-12-08
     - [Evidence Interpretation：检查证据边界判定](../../updates/2026-11-19/#evidence-interpretation) · 2026-11-19
     - [终止滞后：编程智能体早已解题却迟迟不停](../../updates/2026-11-13/#item-32) · 2026-11-13
-<!-- experience-seen: 2026-12-24/dcb 2026-12-24/feedback-is-not-a-free-lunch 2026-12-24/item-40 2026-12-24/item-47 2026-12-24/simon 2026-12-29/cocoder 2026-12-29/numericbridge 2026-12-29/supacoder-gpu 2026-12-30/algoeng 2026-12-30/c2a-kernel-bench 2026-12-30/past 2026-12-30/reelvolve 2026-12-30/swe-flip 2026-12-31/codeworld-bench 2026-12-31/llm-mip -->
+<!-- experience-seen: 2026-12-24/dcb 2026-12-24/feedback-is-not-a-free-lunch 2026-12-24/item-40 2026-12-24/item-47 2026-12-24/simon 2026-12-29/cocoder 2026-12-29/numericbridge 2026-12-29/supacoder-gpu 2026-12-30/algoeng 2026-12-30/c2a-kernel-bench 2026-12-30/past 2026-12-30/reelvolve 2026-12-30/swe-flip 2026-12-31/codeworld-bench 2026-12-31/llm-mip 2026-12-31/meta -->
 <!-- research-experience:end -->
 
 ## 相关工作

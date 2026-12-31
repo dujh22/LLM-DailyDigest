@@ -60,7 +60,8 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **无梯度能力写入**：无梯度写入可改写激活、表示或参数；元学习可把样例聚合为局部更新，但强度须按任务分布校准。须拆分格式、截断收益与内容能力，并审计目标子空间及解码可达性。
+1. **无梯度能力写入**：无梯度写入可改写激活、表示或参数；元学习可把样例聚合为局部更新，供体技能亦可经隐状态线性对齐跨架构编译进权重，但强度须按任务分布校准。须拆分格式、截断、偏置移除与内容能力，并审计目标子空间及解码可达性。
+   - [TTL：零梯度跨架构技能编译](../../updates/2026-12-31/#ttl) · 2026-12-31
    - [When Agents Can Rewrite Model Weights：权重编辑能控行为、不能增能力](../../updates/2026-12-30/#when-agents-can-rewrite-model-weights) · 2026-12-30
    - [ContrastFlow：测试时对比流改进通才策略](../../updates/2026-12-30/#contrastflow) · 2026-12-30
    - [ATG：算术张量几何免反向传播微调](../../updates/2026-12-22/#atg) · 2026-12-22
@@ -334,7 +335,7 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
     - [Online Learning for LLMs：激活保留免重放训练](../../updates/2026-12-01/#online-learning-for-llms) · 2026-12-01
     - [Gemini 4 Neon：低成本高分推理](../../updates/2026-11-25/#gemini-4-neon) · 2026-11-25
     - [Gemini 4 Hydrogen：半量Token高分推理](../../updates/2026-11-21/#gemini-4-hydrogen-token) · 2026-11-21
-<!-- experience-seen: 2026-12-24/dtr 2026-12-25/ace 2026-12-26/jupiter 2026-12-26/pass-k 2026-12-30/contrastflow 2026-12-30/item-63 2026-12-30/past 2026-12-30/rcts 2026-12-30/when-agents-can-rewrite-model-weights 2026-12-31/c2w 2026-12-31/rlvr-top10 2026-12-31/sutra-rlvr -->
+<!-- experience-seen: 2026-12-24/dtr 2026-12-25/ace 2026-12-26/jupiter 2026-12-26/pass-k 2026-12-30/contrastflow 2026-12-30/item-63 2026-12-30/past 2026-12-30/rcts 2026-12-30/when-agents-can-rewrite-model-weights 2026-12-31/c2w 2026-12-31/rlvr-top10 2026-12-31/sutra-rlvr 2026-12-31/ttl -->
 <!-- research-experience:end -->
 
 ## 相关工作
