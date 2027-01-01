@@ -861,7 +861,8 @@ toc = true
     - [MemUse：在使用点评估智能体记忆](../../updates/2026-11-03/#memuse) · 2026-11-03
     - [感觉运动对齐：具身策略成功的低成本代理指标](../../updates/2026-10-30/#item-18) · 2026-10-30
     - [Decision 与 System One 模型的风湿病学准确率和校准评测](../../updates/2026-10-30/#decision-system-one) · 2026-10-30
-14. **真实约束端到端**：端到端评测须验收真实接口中的可执行产物，成品按全项达标计分而非逐项平均——部分满足率高不等于可交付；并计入时间、成本、权限、并发与恢复。多阶段生成管线须整链评测并按环节归因失败：末端生成器会忠实复现上游计划的错误，只评生成端会系统性漏判上游缺陷。多智能体须按可并行度、协调开销和共享通道压测，不能由单体尽责或共识外推群体可靠。须审计哪些协作调用的输出真正到达生成提示——成倍协作开销可能买不来准确率，并分阶段报告成本、单测成员失败场景。
+14. **真实约束端到端**：端到端评测须验收真实接口中的可执行产物，成品按全项达标计分而非逐项平均——部分满足率高不等于可交付；并计入时间、成本、权限、并发与恢复。多阶段生成管线须整链评测并按环节归因失败：末端生成器会忠实复现上游计划的错误，只评生成端会系统性漏判上游缺陷；专业工作流的失败更多源于交付完整性与感知理解而非工具执行，问答式基准会掩盖该瓶颈。多智能体须按可并行度、协调开销和共享通道压测，不能由单体尽责或共识外推群体可靠。须审计哪些协作调用的输出真正到达生成提示——成倍协作开销可能买不来准确率，并分阶段报告成本、单测成员失败场景。
+    - [OmniALE：视听长程专业任务基准](../../updates/2027-01-01/#omniale) · 2027-01-01
     - [CodeWorld-Bench：代码转视频全流程评测](../../updates/2026-12-31/#codeworld-bench) · 2026-12-31
     - [See2Work：真实视觉工作区智能体基准](../../updates/2026-12-25/#see2work) · 2026-12-25
     - [开源智能体系统成本审计：协作调用无增益](../../updates/2026-12-25/#item-45) · 2026-12-25
@@ -1013,7 +1014,7 @@ toc = true
     - [相同输出，不同得分：多模态基准评分器审计](../../updates/2026-11-06/#item-88) · 2026-11-06
     - [静默评测工具错误导致智能体排行榜重排](../../updates/2026-11-06/#item-67) · 2026-11-06
     - [Storage Agent Family：可追溯的持续评测与改进实践](../../updates/2026-11-04/#storage-agent-family) · 2026-11-04
-<!-- experience-seen: 2026-12-24/alienlab 2026-12-24/lightspeed 2026-12-24/measure-first 2026-12-25/embodigrade 2026-12-25/fili-rsi4s-bench 2026-12-25/goodhart 2026-12-25/item-45 2026-12-25/livegenebench 2026-12-25/onecritic-rl 2026-12-25/s1bylsense-s1 2026-12-25/see2work 2026-12-25/websitebench 2026-12-26/3dgameagentbench 2026-12-26/audit-starvation 2026-12-26/benchsage 2026-12-26/brit 2026-12-26/cognoscenti 2026-12-26/cot 2026-12-26/decibel 2026-12-26/geoskill 2026-12-26/openproblembench 2026-12-26/posttrainbench-pro 2026-12-26/retakebench-4d 2026-12-26/rsibench 2026-12-27/arc-agi-3 2026-12-27/frontierai4s-ai 2026-12-29/edit-rerun 2026-12-29/egosandbox 2026-12-29/scienv-paper 2026-12-30/algoeng 2026-12-30/beyond-warm-starts 2026-12-30/c2a-kernel-bench 2026-12-30/ruler-si 2026-12-31/chemscientistbench 2026-12-31/codeworld-bench 2026-12-31/item-1 2026-12-31/p-bench 2026-12-31/rsi-index -->
+<!-- experience-seen: 2026-12-25/embodigrade 2026-12-25/fili-rsi4s-bench 2026-12-25/goodhart 2026-12-25/item-45 2026-12-25/livegenebench 2026-12-25/onecritic-rl 2026-12-25/s1bylsense-s1 2026-12-25/see2work 2026-12-25/websitebench 2026-12-26/3dgameagentbench 2026-12-26/audit-starvation 2026-12-26/benchsage 2026-12-26/brit 2026-12-26/cognoscenti 2026-12-26/cot 2026-12-26/decibel 2026-12-26/geoskill 2026-12-26/openproblembench 2026-12-26/posttrainbench-pro 2026-12-26/retakebench-4d 2026-12-26/rsibench 2026-12-27/arc-agi-3 2026-12-27/frontierai4s-ai 2026-12-29/edit-rerun 2026-12-29/egosandbox 2026-12-29/scienv-paper 2026-12-30/algoeng 2026-12-30/beyond-warm-starts 2026-12-30/c2a-kernel-bench 2026-12-30/ruler-si 2026-12-31/chemscientistbench 2026-12-31/codeworld-bench 2026-12-31/item-1 2026-12-31/p-bench 2026-12-31/rsi-index 2027-01-01/omniale -->
 <!-- research-experience:end -->
 
 ## 相关工作

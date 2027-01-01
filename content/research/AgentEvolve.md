@@ -44,7 +44,8 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
 ## 研究经验
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
-1. **持续学习多维评测**：连续任务流应分开评估知识更新、能力形成与静默环境漂移，并测有效边界、可塑性、稳定性、遗忘、故障诊修及未见迁移；持久状态提效不等于可追溯泛化，统一评测下多数自改进方法分布外呈负迁移，而脚手架自改进的泛化增益随模型×领域组合大幅波动，选型须在目标组合的未见任务上实测。
+1. **持续学习多维评测**：连续任务流应分开评估知识更新、能力形成与静默环境漂移，并测有效边界、可塑性、稳定性、遗忘、故障诊修及未见迁移，旧题回放为必查项——新题增益常伴随旧题退步；持久状态提效不等于可追溯泛化，统一评测下多数自改进方法分布外呈负迁移，而脚手架自改进的泛化增益随模型×领域组合大幅波动，选型须在目标组合的未见任务上实测；收益与修改层次须分维分层显式验收，能改代码仓库不等于真改了改进器，不得由单条上升曲线或名义可编辑范围推断。
+   - [SelfImprove-Bench：五级阶梯检验Agent自进化](../../updates/2027-01-01/#selfimprove-bench-agent) · 2027-01-01
    - [RSIBench：智能体自改进脚手架评测](../../updates/2026-12-26/#rsibench) · 2026-12-26
    - [FlashRSI：快照式统一RSI实验平台](../../updates/2026-12-23/#flashrsi-rsi) · 2026-12-23
    - [在岗学习评测：小模型工具学习潜力](../../updates/2026-12-18/#item-36) · 2026-12-18
@@ -340,7 +341,8 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
    - [Anthropic公开Claude离线“做梦”长期记忆架构](../../updates/2026-11-08/#anthropic-claude) · 2026-11-08
    - [智能体需要睡眠吗？睡眠启发的记忆巩固](../../updates/2026-11-06/#item-129) · 2026-11-06
    - [MemEvolve：智能体记忆架构的元进化](../../updates/2026-11-02/#memevolve) · 2026-11-02
-7. **确定性技能程序化**：将确定性步骤编译为带适用条件的可验证程序，只把歧义决策留给模型，可提升稳定性、审计性和复用率；经验记忆亦可编译为直接约束动作可用性与价值的控制程序，执行经验优于复述经验；该做法可延伸至全身运动等高维连续控制与感知技能——感知工具与文字策略闭环互馈、协同演进，免权重训练即可跨任务积累迁移并抑制上下文膨胀。
+7. **确定性技能程序化**：将确定性步骤编译为带适用条件的可验证程序，只把歧义决策留给模型，可提升稳定性、审计性和复用率；慢系统把跨任务验证过的推理结构蒸馏为快系统可复用程序，可把效率本身作为自进化目标——一次探索省下后续重复推理、执行Token大幅下降而质量不降；经验记忆亦可编译为直接约束动作可用性与价值的控制程序，执行经验优于复述经验；该做法可延伸至全身运动等高维连续控制与感知技能——感知工具与文字策略闭环互馈、协同演进，免权重训练即可跨任务积累迁移并抑制上下文膨胀。
+   - [GeneLoop：结构与语义分离的效率自进化](../../updates/2027-01-01/#geneloop) · 2027-01-01
    - [SchemaRUA：双时间尺度技能自举与重自举](../../updates/2026-12-30/#schemarua) · 2026-12-30
    - [Obs2Act：从执行反馈协同演进工具与经验](../../updates/2026-12-29/#obs2act) · 2026-12-29
    - [MemAP：执行经验而非重读记忆](../../updates/2026-12-25/#memap) · 2026-12-25
@@ -504,6 +506,7 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
     - [CoworkOS：面向真实世界自动化的长程智能体协作框架](../../updates/2026-11-04/#coworkos) · 2026-11-04
     - [CORAL：面向长程智能体的认知资源自分配](../../updates/2026-10-30/#coral) · 2026-10-30
 11. **增益归因控制噪声**：评估更新须用细粒度行为检查、配对重复、置换对照与样本外验证校准噪声，验证预算应随评测噪声与分数差自适应分配而非固定阈值，分开评测提议与选择；改进对象×反馈来源而非迭代形式决定自改进上限——求解器失败不止可用于决定练什么，回溯失败历史、一次生成多个替代动作并行探索、从纠正中学下一步动作方向，同等算力下可胜过纯强化学习；任务智能体强度不预示改进器强度，发现期最优候选亦不预示部署增益、须按部署收益而非池内最优评测，跨代增益须逐代实验验证、不得由上升跑分曲线外推。统一基线和成本，测自主/引导执行及技能发现到执行的转化，分解组件边际贡献；归因粒度还可细到决策步——把轨迹建成树、按步分解方差，采样预算集中于少数高不确定决策点，均匀分配正是以往进化数据低效的根源。学会改进技能的元级学习并非天然获益：仅当历史比较有信息量、对应反馈上下文会重现且后续决策价值足够大时才严格胜出，投入编辑器学习前宜先验此三条件。
+    - [SelfImprove-Bench：五级阶梯检验Agent自进化](../../updates/2027-01-01/#selfimprove-bench-agent) · 2027-01-01
     - [Agent Skill RSI：技能编辑获益的有限预算理论](../../updates/2026-12-31/#agent-skill-rsi) · 2026-12-31
     - [Ruler-SI：噪声校准的自适应验证](../../updates/2026-12-30/#ruler-si) · 2026-12-30
     - [Beyond Warm Starts：发现优势≠部署增益](../../updates/2026-12-30/#beyond-warm-starts) · 2026-12-30
@@ -639,7 +642,7 @@ Agent 推理时自进化（inference-time / deployment-time agent self-evolution
     - [智能体机器人自学习中的模型、技能、反馈与课程控制研究](../../updates/2026-11-12/#item-202) · 2026-11-12
     - [SARBLOH：空间感知主导 ARC-AGI-3 交互推理](../../updates/2026-11-06/#sarbloh-arc-agi-3) · 2026-11-06
     - [Reviso：面向视频字幕生成的优先级引导主动观察](../../updates/2026-11-04/#reviso) · 2026-11-04
-<!-- experience-seen: 2026-12-24/dcb 2026-12-24/experience-guided-behavior-adaptation 2026-12-24/item-37 2026-12-24/memorax-w1-rl 2026-12-24/simon 2026-12-24/skill-coe 2026-12-24/smash 2026-12-24/spire 2026-12-24/vivid 2026-12-25/adamem 2026-12-25/comate 2026-12-25/ema 2026-12-25/item-55 2026-12-25/mem-gepa 2026-12-25/memap 2026-12-25/pawl 2026-12-25/rmmmchm-rag 2026-12-25/tbs 2026-12-26/geoskill 2026-12-26/item-23 2026-12-26/memory-in-the-last-place 2026-12-26/openjiuwen-rsi 2026-12-26/rsi-galaxy 2026-12-26/rsibench 2026-12-26/s1skills 2026-12-26/skillweave 2026-12-26/super-mem 2026-12-27/t3os 2026-12-29/dr-scout 2026-12-29/engram 2026-12-29/obs2act 2026-12-29/pesto 2026-12-29/rsi 2026-12-29/spatial-rsi 2026-12-29/univa-skill 2026-12-30/aforts 2026-12-30/agent-evolution 2026-12-30/beyond-warm-starts 2026-12-30/cadence 2026-12-30/continual-self-improvement-for-personal- 2026-12-30/memdist 2026-12-30/ruler-si 2026-12-30/schemarua 2026-12-30/skillmonitor 2026-12-31/agent-skill-rsi 2026-12-31/browsa 2026-12-31/espirit 2026-12-31/fleet 2026-12-31/savor 2026-12-31/vayl -->
+<!-- experience-seen: 2026-12-25/adamem 2026-12-25/comate 2026-12-25/ema 2026-12-25/item-55 2026-12-25/mem-gepa 2026-12-25/memap 2026-12-25/pawl 2026-12-25/rmmmchm-rag 2026-12-25/tbs 2026-12-26/geoskill 2026-12-26/item-23 2026-12-26/memory-in-the-last-place 2026-12-26/openjiuwen-rsi 2026-12-26/rsi-galaxy 2026-12-26/rsibench 2026-12-26/s1skills 2026-12-26/skillweave 2026-12-26/super-mem 2026-12-27/t3os 2026-12-29/dr-scout 2026-12-29/engram 2026-12-29/obs2act 2026-12-29/pesto 2026-12-29/rsi 2026-12-29/spatial-rsi 2026-12-29/univa-skill 2026-12-30/aforts 2026-12-30/agent-evolution 2026-12-30/beyond-warm-starts 2026-12-30/cadence 2026-12-30/continual-self-improvement-for-personal- 2026-12-30/memdist 2026-12-30/ruler-si 2026-12-30/schemarua 2026-12-30/skillmonitor 2026-12-31/agent-skill-rsi 2026-12-31/browsa 2026-12-31/espirit 2026-12-31/fleet 2026-12-31/savor 2026-12-31/vayl 2027-01-01/geneloop 2027-01-01/selfimprove-bench-agent -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -105,6 +105,7 @@ toc = true
    - [Q64：共享上下文候选评分与联合适配读出网络](../../updates/2026-11-06/#q64) · 2026-11-06
    - [Glance：生成器即重排器](../../updates/2026-10-30/#glance) · 2026-10-30
 3. **轻量读出与蒸馏**：冻结或复用骨干时训练轻量读出或蒸馏软分布；答案与动作意图在解码前隐状态中已编码可读。标签稀缺时仅重校准可胜过微调；读出须验证一致性、跨模态证据可读性与空间对应。
+   - [SkyCUA：快慢双速计算机操作智能体](../../updates/2027-01-01/#skycua) · 2027-01-01
    - [RPAF：答案先行零解码推理](../../updates/2026-12-31/#rpaf) · 2026-12-31
    - [PreMo：从冻结VLM直读运动轨迹](../../updates/2026-12-31/#premo-vlm) · 2026-12-31
    - [PEAR：生成前从隐藏状态读出答案](../../updates/2026-12-31/#pear) · 2026-12-31
@@ -206,6 +207,8 @@ toc = true
    - [System-1 门控 System-2：以条件交互提升 AGI 扩展效率](../../updates/2026-10-30/#system-1-system-2-agi) · 2026-10-30
    - [单一紧凑解码器联合决策辅助时机与记忆提示生成](../../updates/2026-10-30/#item-31) · 2026-10-30
 6. **异步分层控制**：快层持续运行，按可修正性异步选慢层指导或接管并保留局部轨迹、蒸馏干预；漂移定向恢复、停滞硬预算兜底。全双工可解耦免训练；分工亦可共享奖励自博弈内化，免阻塞编排。
+   - [SkyCUA：快慢双速计算机操作智能体](../../updates/2027-01-01/#skycua) · 2027-01-01
+   - [GeneLoop：结构与语义分离的效率自进化](../../updates/2027-01-01/#geneloop) · 2027-01-01
    - [RASC：可逆性感知推测级联](../../updates/2026-12-31/#rasc) · 2026-12-31
    - [SpeedCUA：非对称自博弈实时操作](../../updates/2026-12-30/#speedcua) · 2026-12-30
    - [MiniSkydive：免训练全双工实时桌面智能体](../../updates/2026-12-24/#miniskydive) · 2026-12-24
@@ -340,7 +343,7 @@ toc = true
     - [RELOAD：通过层循环扩展类型化决策模型推理](../../updates/2026-11-08/#reload) · 2026-11-08
 15. **日志反馈校准**：只有已选动作反馈时，应采用适合日志化Bandit的评分规则训练决策头，避免把未观测候选当负例，并同步监控校准与选择性风险。
     - [基于日志化 Bandit 反馈学习校准决策头](../../updates/2026-11-13/#bandit) · 2026-11-13
-<!-- experience-seen: 2026-12-24/af-jev 2026-12-24/miniskydive 2026-12-24/safejev 2026-12-24/sensenova-decision-4b 2026-12-24/translate-and-refit 2026-12-24/workx 2026-12-25/itr 2026-12-25/sdd 2026-12-26/decibel 2026-12-26/s1skills 2026-12-29/apus-reflex4-10m 2026-12-29/length-temporal-lre 2026-12-30/decision-assistants 2026-12-30/glotcrawl-60 2026-12-30/jev 2026-12-30/speedcua 2026-12-31/pear 2026-12-31/premo-vlm 2026-12-31/rasc 2026-12-31/rpaf 2026-12-31/singvl-s1-token -->
+<!-- experience-seen: 2026-12-25/itr 2026-12-25/sdd 2026-12-26/decibel 2026-12-26/s1skills 2026-12-29/apus-reflex4-10m 2026-12-29/length-temporal-lre 2026-12-30/decision-assistants 2026-12-30/glotcrawl-60 2026-12-30/jev 2026-12-30/speedcua 2026-12-31/pear 2026-12-31/premo-vlm 2026-12-31/rasc 2026-12-31/rpaf 2026-12-31/singvl-s1-token 2027-01-01/geneloop 2027-01-01/skycua -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -211,6 +211,7 @@ toc = true
    - [VeriCUA：以智能体探索验证计算机操作智能体](../../updates/2026-10-30/#vericua) · 2026-10-30
    - [TauIndianBankBench：银行工具智能体的流程感知评测](../../updates/2026-10-30/#tauindianbankbench) · 2026-10-30
 5. **自演化质量门**：自改写锁定分项目标、成本计入分数、搜性能-成本帕累托；无真值域以领域可计算验证器门控每次改动。密封留出与独立外评分验任务与机制增益泛化非回归，不跨模型领域外推。
+   - [GeneLoop：结构与语义分离的效率自进化](../../updates/2027-01-01/#geneloop) · 2027-01-01
    - [EviMap：实测证据驱动的智能体外壳自改进](../../updates/2026-12-31/#evimap) · 2026-12-31
    - [阿里云百炼 Agent Evolution：轨迹驱动的自进化闭环](../../updates/2026-12-30/#agent-evolution) · 2026-12-30
    - [AFORTS：帕累托引导反思树搜索](../../updates/2026-12-30/#aforts) · 2026-12-30
@@ -272,6 +273,7 @@ toc = true
    - [HarnessEvolve：基于参考轨迹的可靠智能体自我进化](../../updates/2026-11-02/#harnessevolve) · 2026-11-02
    - [Harness 自进化研究进展与趋势盘点](../../updates/2026-10-30/#harness) · 2026-10-30
 6. **全栈模块演化**：冻结模型，外置演化提示、工具、记忆、控制流与上下文；算力买深度不买知识，权重是记忆硬上限，知识或跨层瓶颈以RL联动训练环境与评测。各模块独立归因、校准与回滚。
+   - [GeneLoop：结构与语义分离的效率自进化](../../updates/2027-01-01/#geneloop) · 2027-01-01
    - [SEAMS：自适应修改范围的脚手架自进化](../../updates/2026-12-30/#seams) · 2026-12-30
    - [RSI-Galaxy：智能体脚手架的演进与内化](../../updates/2026-12-26/#rsi-galaxy) · 2026-12-26
    - [智谱Loop+RSI：循环换深度，自演化算成本](../../updates/2026-12-24/#loop-rsi) · 2026-12-24
@@ -411,6 +413,7 @@ toc = true
    - [CivHarness：以回放反馈训练长程 Freeciv 智能体](../../updates/2026-11-02/#civharness-freeciv) · 2026-11-02
    - [WorkRover：递归环境演化扩展长程协同智能体训练](../../updates/2026-10-30/#workrover) · 2026-10-30
 10. **分层预算与剪枝**：效率优化须按完整执行图核算信息复用、前置条件与反馈分支，避免局部省算反增总成本；按需检索工具，搜索先广筛再确认，按状态分配深度且剪枝须验等价。步限耗尽按遗留可用成果计分。
+    - [GeneLoop：结构与语义分离的效率自进化](../../updates/2027-01-01/#geneloop) · 2027-01-01
     - [开源智能体系统成本审计：协作调用无增益](../../updates/2026-12-25/#item-45) · 2026-12-25
     - [AutoCV-Bench：自主视觉工程评测](../../updates/2026-12-19/#autocv-bench) · 2026-12-19
     - [AtomHarness：原子动作分层执行](../../updates/2026-12-16/#atomharness) · 2026-12-16
@@ -538,7 +541,7 @@ toc = true
     - [智能体恢复审计：公开报告证据评估](../../updates/2026-11-24/#item-60) · 2026-11-24
     - [AgentFaultBench：状态验证式故障恢复评测](../../updates/2026-11-17/#agentfaultbench) · 2026-11-17
     - [ReTrace：以目标导向动作重放评测计算机操作智能体恢复能力](../../updates/2026-11-04/#retrace) · 2026-11-04
-<!-- experience-seen: 2026-12-24/item-40 2026-12-24/loop-rsi 2026-12-25/diffscope 2026-12-25/freehand 2026-12-25/item-45 2026-12-25/model-and-harness 2026-12-25/onecritic-rl 2026-12-26/robo-pi 2026-12-26/rsi-galaxy 2026-12-26/rsibench 2026-12-29/spatial-rsi 2026-12-30/aforts 2026-12-30/agent-evolution 2026-12-30/hypa 2026-12-30/seams 2026-12-31/evimap 2026-12-31/harnesscheck -->
+<!-- experience-seen: 2026-12-25/diffscope 2026-12-25/freehand 2026-12-25/item-45 2026-12-25/model-and-harness 2026-12-25/onecritic-rl 2026-12-26/robo-pi 2026-12-26/rsi-galaxy 2026-12-26/rsibench 2026-12-29/spatial-rsi 2026-12-30/aforts 2026-12-30/agent-evolution 2026-12-30/hypa 2026-12-30/seams 2026-12-31/evimap 2026-12-31/harnesscheck 2027-01-01/geneloop -->
 <!-- research-experience:end -->
 
 ## 相关工作

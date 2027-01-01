@@ -122,7 +122,8 @@ toc = true
    - [TRUST：具备统计保证的可信递归自我改进](../../updates/2026-11-12/#trust) · 2026-11-12
    - [AI适应过程：达尔文式、拉马克式与智能体定向演化](../../updates/2026-11-06/#item-23) · 2026-11-06
    - [RSI 系统优化 Agent 的 Reward Hacking 与验证边界](../../updates/2026-11-04/#rsi-agent-reward-hacking) · 2026-11-04
-4. **脚手架协同演化**：协同演化提示、工具、记忆、控制流和模型比只改输出更持久，插件级改进可跨家族复用；编辑范围宜由小放大——基础能力常已足够，全量改写反易覆盖正确判断；准入须验有效性、局部性与泛化，学技能编辑器仅当反馈上下文会重现且后续决策价值够大时才严格获益。
+4. **脚手架协同演化**：协同演化提示、工具、记忆、控制流和模型比只改输出更持久，插件级改进可跨家族复用；编辑范围宜由小放大——基础能力常已足够，全量改写反易覆盖正确判断；准入须验有效性、局部性与泛化，学技能编辑器仅当反馈上下文会重现且后续决策价值够大时才严格获益。但脚手架层改进连同堆算力、多Agent仍属继承人类路径的范式内工程提效；范式突破须向上递归一层，让AI自主设计搜索空间与学习机制，乃至从预训练重设数据与架构。
+   - [田渊栋年终总结：RSI不能只靠堆算力](../../updates/2027-01-01/#rsi) · 2027-01-01
    - [Agent Skill RSI：技能编辑获益的有限预算理论](../../updates/2026-12-31/#agent-skill-rsi) · 2026-12-31
    - [Cadence：双节奏有界递归自我改进](../../updates/2026-12-30/#cadence) · 2026-12-30
    - [Spatial-RSI：几何反馈驱动的脚手架自演化](../../updates/2026-12-29/#spatial-rsi) · 2026-12-29
@@ -441,7 +442,7 @@ toc = true
     - [Sage-Evolve-Preview：自适应观测驱动持续改进](../../updates/2026-11-20/#sage-evolve-preview) · 2026-11-20
     - [Resolution Hypothesis：评测分辨率瓶颈](../../updates/2026-11-19/#resolution-hypothesis) · 2026-11-19
     - [EVA-RSI：代理考试驱动视频评估自改进](../../updates/2026-11-19/#eva-rsi) · 2026-11-19
-<!-- experience-seen: 2026-12-24/dtr 2026-12-24/item-47 2026-12-24/lightspeed 2026-12-24/measure-first 2026-12-24/simon 2026-12-25/agent-venus-moe 2026-12-25/fili-rsi4s-bench 2026-12-25/item-21 2026-12-25/item-49 2026-12-25/multivac-rsi 2026-12-25/s1bylsense-s1 2026-12-25/slopbench 2026-12-26/decibel 2026-12-26/lab-decisions 2026-12-26/openjiuwen-rsi 2026-12-26/rsi-galaxy 2026-12-26/rsibench 2026-12-27/anthropic-model-8-14-rsi 2026-12-29/do-better-answers-make-better-learners 2026-12-29/evopmg-nav 2026-12-29/kanon-npu 2026-12-29/rsi 2026-12-29/spatial-rsi 2026-12-30/beyond-warm-starts 2026-12-30/cadence 2026-12-30/constant-share 2026-12-30/continual-self-improvement-for-personal- 2026-12-30/eda 2026-12-30/fastrsi 2026-12-30/foresightedit 2026-12-30/reascent 2026-12-30/ruler-si 2026-12-30/when-agents-can-rewrite-model-weights 2026-12-30/wsp-compiler 2026-12-31/agent-skill-rsi 2026-12-31/crest 2026-12-31/looped-rsi 2026-12-31/rsi-index 2026-12-31/solver-vla -->
+<!-- experience-seen: 2026-12-25/agent-venus-moe 2026-12-25/fili-rsi4s-bench 2026-12-25/item-21 2026-12-25/item-49 2026-12-25/multivac-rsi 2026-12-25/s1bylsense-s1 2026-12-25/slopbench 2026-12-26/decibel 2026-12-26/lab-decisions 2026-12-26/openjiuwen-rsi 2026-12-26/rsi-galaxy 2026-12-26/rsibench 2026-12-27/anthropic-model-8-14-rsi 2026-12-29/do-better-answers-make-better-learners 2026-12-29/evopmg-nav 2026-12-29/kanon-npu 2026-12-29/rsi 2026-12-29/spatial-rsi 2026-12-30/beyond-warm-starts 2026-12-30/cadence 2026-12-30/constant-share 2026-12-30/continual-self-improvement-for-personal- 2026-12-30/eda 2026-12-30/fastrsi 2026-12-30/foresightedit 2026-12-30/reascent 2026-12-30/ruler-si 2026-12-30/when-agents-can-rewrite-model-weights 2026-12-30/wsp-compiler 2026-12-31/agent-skill-rsi 2026-12-31/crest 2026-12-31/looped-rsi 2026-12-31/rsi-index 2026-12-31/solver-vla 2027-01-01/rsi -->
 <!-- research-experience:end -->
 
 ## 相关工作

@@ -44,6 +44,7 @@ toc = true
 
 <!-- research-experience:start｜随日报整备自动更新：每条经验是面向整个研究社区的洞察或方法论，后附支撑它的具体工作。可人工修订，下次自动更新会在此基础上增量合并 -->
 1. **持续学习四维评测**：持续学习不能只看末轮均值；应先沿领域接入与时间漂移分型，判断需写入权重还是外部支架已足够，再分时测可塑性、保持、干扰和迁移，并以域外对照与等效检验排除误判。
+   - [SelfImprove-Bench：五级阶梯检验Agent自进化](../../updates/2027-01-01/#selfimprove-bench-agent) · 2027-01-01
    - [CoLES：LLM后训练持续学习评测套件](../../updates/2026-12-26/#coles-llm) · 2026-12-26
    - [When Does Continual Learning Require Learning：双轴持续学习评测](../../updates/2026-12-17/#when-does-continual-learning-require-lea) · 2026-12-17
    - [耦合衰减放大持续遗忘](../../updates/2026-12-17/#item-69) · 2026-12-17
@@ -300,7 +301,8 @@ toc = true
     - [谁为模型复制的知识买单？Rogers 悖论下的模型坍缩](../../updates/2026-11-05/#rogers) · 2026-11-05
 12. **按交互预算训练**：多轮RL主要增强错误恢复和长程韧性，且收益依赖交互预算；训练时混合预算，并按预算分层报告表现。
     - [多轮强化学习究竟提升了 LLM 智能体的什么能力？](../../updates/2026-11-05/#llm-3) · 2026-11-05
-13. **脚手架能力回迁**：脚手架演化应保留多种编排并对比成败轨迹，锚定当前执行证据；修改须门控复杂度、语义泛化与非回归，增益只在未见任务上度量，部署前将能力回迁到无辅助策略。
+13. **脚手架能力回迁**：脚手架演化应保留多种编排并对比成败轨迹；修改须门控复杂度、语义泛化与非回归，名义可编辑不等于改进器被实际改进；增益只在未见任务上度量，部署前回迁到无辅助策略。
+    - [SelfImprove-Bench：五级阶梯检验Agent自进化](../../updates/2027-01-01/#selfimprove-bench-agent) · 2027-01-01
     - [RSIBench：智能体自改进脚手架评测](../../updates/2026-12-26/#rsibench) · 2026-12-26
     - [TwinEnv-Bench：环境适应的反事实双沙箱评测](../../updates/2026-12-22/#twinenv-bench) · 2026-12-22
     - [MORL：多编排联合强化学习](../../updates/2026-12-17/#morl) · 2026-12-17
@@ -341,7 +343,7 @@ toc = true
     - [SelfImprove-Bench：自改进智能体泛化能力评测](../../updates/2026-11-06/#selfimprove-bench) · 2026-11-06
     - [SARBLOH：空间感知主导 ARC-AGI-3 交互推理](../../updates/2026-11-06/#sarbloh-arc-agi-3) · 2026-11-06
     - [规模化 ConceptARC：评估推理模型的概念理解](../../updates/2026-11-06/#conceptarc) · 2026-11-06
-<!-- experience-seen: 2026-12-24/bpo 2026-12-25/digpro 2026-12-25/goodhart 2026-12-26/coles-llm 2026-12-26/how-models-memorize-vs-generalize 2026-12-26/item-48 2026-12-26/pass-k 2026-12-26/rsibench 2026-12-27/arc-agi-3 2026-12-30/beyond-warm-starts 2026-12-30/rcts -->
+<!-- experience-seen: 2026-12-25/digpro 2026-12-25/goodhart 2026-12-26/coles-llm 2026-12-26/how-models-memorize-vs-generalize 2026-12-26/item-48 2026-12-26/pass-k 2026-12-26/rsibench 2026-12-27/arc-agi-3 2026-12-30/beyond-warm-starts 2026-12-30/rcts 2027-01-01/selfimprove-bench-agent -->
 <!-- research-experience:end -->
 
 ## 相关工作
