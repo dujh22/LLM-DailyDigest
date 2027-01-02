@@ -309,7 +309,8 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
     - [ThinkMorph-SSL：前置任务扩展交错推理](../../updates/2026-11-26/#thinkmorph-ssl) · 2026-11-26
     - [科学论证迁移：显式脚手架训练](../../updates/2026-11-23/#item-25) · 2026-11-23
     - [Space-X：证据链驱动空间自进化](../../updates/2026-11-21/#space-x) · 2026-11-21
-14. **参数适配几何**：参数适配应匹配预训练结构的可达更新流形；改变计算方式可冻结骨干重接图，或把递归执行作为训练偏置。持续合并宜对齐生成潜空间，严格稳定会排除周期能力。
+14. **参数适配几何**：参数适配应匹配预训练结构的可达更新流形；改变计算方式可冻结骨干重接图，或把递归执行作为训练偏置——循环精度与短思维链收益应归因逐词元计算扩展而非参数复用，参数绑定仅是省显存手段。持续合并宜对齐生成潜空间，严格稳定会排除周期能力。
+    - [循环收益来自计算扩展非参数复用](../../updates/2027-01-02/#item-3) · 2027-01-02
     - [LoopBit：低比特循环精炼](../../updates/2026-12-12/#loopbit) · 2026-12-12
     - [MiMiMo：专家绑定式循环架构](../../updates/2026-12-11/#mimimo) · 2026-12-11
     - [Latent Depth Recursion：递归感知后训练](../../updates/2026-12-08/#latent-depth-recursion) · 2026-12-08
@@ -335,7 +336,7 @@ ReasoningEvolve 把"推理"从一次性消耗算力的环节，变成模型持�
     - [Online Learning for LLMs：激活保留免重放训练](../../updates/2026-12-01/#online-learning-for-llms) · 2026-12-01
     - [Gemini 4 Neon：低成本高分推理](../../updates/2026-11-25/#gemini-4-neon) · 2026-11-25
     - [Gemini 4 Hydrogen：半量Token高分推理](../../updates/2026-11-21/#gemini-4-hydrogen-token) · 2026-11-21
-<!-- experience-seen: 2026-12-24/dtr 2026-12-25/ace 2026-12-26/jupiter 2026-12-26/pass-k 2026-12-30/contrastflow 2026-12-30/item-63 2026-12-30/past 2026-12-30/rcts 2026-12-30/when-agents-can-rewrite-model-weights 2026-12-31/c2w 2026-12-31/rlvr-top10 2026-12-31/sutra-rlvr 2026-12-31/ttl -->
+<!-- experience-seen: 2026-12-26/jupiter 2026-12-26/pass-k 2026-12-30/contrastflow 2026-12-30/item-63 2026-12-30/past 2026-12-30/rcts 2026-12-30/when-agents-can-rewrite-model-weights 2026-12-31/c2w 2026-12-31/rlvr-top10 2026-12-31/sutra-rlvr 2026-12-31/ttl 2027-01-02/item-3 -->
 <!-- research-experience:end -->
 
 ## 相关工作
