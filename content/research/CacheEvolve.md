@@ -333,7 +333,8 @@ toc = true
     - [Toaster：目标传播式非线性记忆](../../updates/2026-11-19/#toaster) · 2026-11-19
     - [KRA：协方差引导选择性遗忘](../../updates/2026-11-19/#kra) · 2026-11-19
     - [Falcon快速权重注意力实现持续学习](../../updates/2026-11-02/#falcon) · 2026-11-02
-15. **递归深度共享缓存**：深度递归可共享潜变量或同组KV，但冻结KV会阻碍多步通信；浅层复用须保留注意力沉降结构并按需加深少量词元。训练需匹配共享拓扑，质量应以自由生成核验。
+15. **递归深度共享缓存**：深度递归可共享潜变量或同组KV，但冻结KV会阻碍多步通信；浅层复用须保留注意力沉降结构并按需加深少量词元。训练需匹配共享拓扑，质量应以自由生成核验。循环的精度与短思维链收益来自逐词元计算扩展而非参数复用，权重绑定仅是省显存手段、不增能力。
+    - [循环收益来自计算扩展非参数复用](../../updates/2027-01-02/#item-3) · 2027-01-02
     - [SinkLoop：沉降点保持式KV复用](../../updates/2026-12-17/#sinkloop-kv) · 2026-12-17
     - [LoopExit：预填充早退与缓存共享](../../updates/2026-12-13/#loopexit) · 2026-12-13
     - [LT/FLT：跨循环更新揭示冻结KV瓶颈](../../updates/2026-12-09/#lt-flt-kv) · 2026-12-09
@@ -344,7 +345,7 @@ toc = true
     - [LoopCache：置信更新与循环KV缓存](../../updates/2026-11-19/#loopcache-kv) · 2026-11-19
     - [KV Replay：跨迭代缓存复用](../../updates/2026-11-17/#kv-replay) · 2026-11-17
     - [Looped CED：零轮次 KV 增长的递归深度架构](../../updates/2026-11-12/#looped-ced-kv) · 2026-11-12
-<!-- experience-seen: 2026-12-24/duo-ntk-kv 2026-12-25/atp 2026-12-25/certified-escalation 2026-12-25/godwit-kv 2026-12-25/psa 2026-12-25/the-2kb-token-kv-2kb 2026-12-26/glass-box 2026-12-26/kvqsa 2026-12-26/manta 2026-12-26/mka 2026-12-26/qrae 2026-12-26/rankkv 2026-12-26/resink 2026-12-29/hapc-kv 2026-12-29/item-15 2026-12-29/length-temporal-lre 2026-12-29/pinforge-quasiquant-kv 2026-12-29/tracer 2026-12-30/brace-kv 2026-12-30/evictonce-kv 2026-12-30/forecast 2026-12-30/quadscan 2026-12-31/browsa 2026-12-31/savor -->
+<!-- experience-seen: 2026-12-26/glass-box 2026-12-26/kvqsa 2026-12-26/manta 2026-12-26/mka 2026-12-26/qrae 2026-12-26/rankkv 2026-12-26/resink 2026-12-29/hapc-kv 2026-12-29/item-15 2026-12-29/length-temporal-lre 2026-12-29/pinforge-quasiquant-kv 2026-12-29/tracer 2026-12-30/brace-kv 2026-12-30/evictonce-kv 2026-12-30/forecast 2026-12-30/quadscan 2026-12-31/browsa 2026-12-31/savor 2027-01-02/item-3 -->
 <!-- research-experience:end -->
 
 ## 相关工作

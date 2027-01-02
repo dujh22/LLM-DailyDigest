@@ -183,6 +183,7 @@ toc = true
     - [VeriCUA：以智能体探索验证计算机操作智能体](../../updates/2026-10-30/#vericua) · 2026-10-30
     - [EnvOS：动态环境下计算机使用智能体的审计与证据评估](../../updates/2026-10-30/#envos) · 2026-10-30
 11. **真实来源合成**：从真实轨迹、工作流、文件、扫描及科研会话与论文资产回溯合成，兼顾规模、真实性与分布外迁移；科研域忠实回放、以复现为奖励锚，产物代码化、按原始观测验证、可编辑。
+    - [VisionCoder：把世界重建为可执行代码](../../updates/2027-01-02/#visioncoder) · 2027-01-02
     - [SciEnv-Paper：顶刊论文规模化合成可验证环境](../../updates/2026-12-29/#scienv-paper) · 2026-12-29
     - [Sci-Universe：轨迹回溯构建可验证科学环境](../../updates/2026-12-29/#sci-universe) · 2026-12-29
     - [LLScenes：智能体建模可编辑3D场景](../../updates/2026-12-23/#llscenes-3d) · 2026-12-23
@@ -242,7 +243,7 @@ toc = true
     - [MobileGym-Lite：完整覆盖与功能裁剪](../../updates/2026-11-19/#mobilegym-lite) · 2026-11-19
     - [RISE：全图交互环境扩展](../../updates/2026-11-17/#rise) · 2026-11-17
     - [EnvOpt：自动优化智能体的固定环境](../../updates/2026-11-06/#envopt) · 2026-11-06
-<!-- experience-seen: 2026-12-25/cdup 2026-12-25/item-55 2026-12-25/metaenv 2026-12-25/s1bylsense-s1 2026-12-25/tracecraft 2026-12-26/benchsage 2026-12-26/gear 2026-12-29/sci-universe 2026-12-29/scienv-paper 2026-12-30/codewm-rl 2026-12-30/coema 2026-12-30/hypa 2026-12-30/swe-flip 2026-12-31/aveg 2026-12-31/crest -->
+<!-- experience-seen: 2026-12-26/benchsage 2026-12-26/gear 2026-12-29/sci-universe 2026-12-29/scienv-paper 2026-12-30/codewm-rl 2026-12-30/coema 2026-12-30/hypa 2026-12-30/swe-flip 2026-12-31/aveg 2026-12-31/crest 2027-01-02/visioncoder -->
 <!-- research-experience:end -->
 
 ## 相关工作
